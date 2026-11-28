@@ -465,8 +465,9 @@ TELUGU_FOLDED = {
 }
 
 # Pairs the variant rules (variant_of) would make one word that are two: సిద్ధుడు "a siddha" is no సిద్ధం "ready", చప్ప
-# "insipid" no చప్పుడు "noise", మ్రోయు "to ring" no మోయు "to carry", ఘంటం "a stylus" no ఘంట "a bell".
-VARIANTS_APART = {"సిద్ధుడు", "చప్ప", "మ్రోయు", "ఘంటం"}
+# "insipid" no చప్పుడు "noise", మ్రోయు "to ring" no మోయు "to carry", ఘంటం "a stylus" no ఘంట "a bell", పాకుడు "moss" no
+# పాకం "syrup", పారం "the far shore" no ఫారం "a form", కాలంచేయు "to pass away" no కాలం "time".
+VARIANTS_APART = {"సిద్ధుడు", "చప్ప", "మ్రోయు", "ఘంటం", "పాకుడు", "పారం", "కాలంచేయు"}
 ASPIRATES = dict(zip("కగచజటడతదపబ", "ఖఘఛఝఠఢథధఫభ"))
 ASPIRATES.update({b: a for a, b in list(ASPIRATES.items())})
 
@@ -1310,10 +1311,11 @@ def build(found, size, label, weights=None):
             del scores[word]
 
     # A stem, a light verb's compound or a spelling of another listed word (variant_of) is counted for the commoner of the two.
+    by_hand_out = TELUGU_NOT_LISTED | set(TELUGU_FOLDED)
     for word in sorted(scores, key=lambda w: (scores[w], w)):
-        if word in TELUGU_WORDS or word in VARIANTS_APART:
+        if word in TELUGU_WORDS or word in VARIANTS_APART or word in by_hand_out:
             continue
-        others = [o for o in variant_of(word, kinds) if o in scores and o not in VARIANTS_APART
+        others = [o for o in variant_of(word, kinds) if o in scores and o not in VARIANTS_APART and o not in by_hand_out
                   and (scores[o], o) > (scores[word], word)]
         if others:
             into = max(others, key=lambda o: (scores[o], o))
