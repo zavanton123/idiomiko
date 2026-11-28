@@ -14,13 +14,16 @@ The pack lacks thousands of everyday words (लक्ष, विभाग, प�
 (induce), from the forms no word of the pack explains, as the Bengali and Punjabi lists find them. A form spelled with the
 other i or u than an explained one (करुन, सुरु) is a slip of it. Names are left out: those the sentences show before the
 honorific यांनी or a word of place (corpus_names), and by hand (INDUCED_NOT_WORDS), with pieces of words cut at a number and
-abbreviations (FRAGMENTS).
+abbreviations (FRAGMENTS). A found word that is a commoner word's form, spelling or case written as one goes to that word
+(fold_into_higher: पुराचे, नेतृत्वाखालील, त्याठिकाणी), and abbreviations, Hindi, English in Devanagari and the names the
+sentences show after titles and names are left out, with the names' forms (drop_noise: जीएसटी, में, ओपन, साताऱ्यात).
 
 The news corpus of 2016 was converted from an old font: it writes the eyelash ra as ऱ with no virama (दुसऱया) and the
 conjunct -्य as य़ (मोठय़ा); such spellings are read as the ones texts and the reader have (marathi_fold).
 """
 import heapq
 import io
+import itertools
 import json
 import math
 import os
@@ -849,6 +852,352 @@ def induce(unexplained, claimers):
     return chosen
 
 
+# The endings a word found in the corpus (induce) may be another's form by, on a stem of that word (fold_into_higher): the
+# cases and postpositions, and the words written on a genitive (समितीच्यावतीने, शहराच्यावेळी) or on a noun (नेतृत्वाखालील,
+# अध्यक्षपदी, आठवडाभर, मोठ्याप्रमाणात) as one.
+JOINED_TAILS = ["देखील", "वेळी", "प्रसंगी", "च्यावतीने", "च्यावतीनं", "वतीने", "च्यावेळी", "च्यादृष्टीने", "च्यासमवेत", "समवेत",
+                "प्रकरणी", "प्रश्नी", "प्रमाणात",
+                "पुरता", "पुरती", "पुरते", "पुरतं", "भर", "खालील", "खालून", "खालचा", "खालची", "खालचे", "खालच्या", "पदी", "लगत",
+                "स्तरावर", "पातळीवर"]
+# The genitives of a locative in -ी (वर्षीचे, कमालीचे), and the adjective in -ील of a place (समोरील, शेजारील).
+LOCATIVE_GENITIVES = ["ीचा", "ीची", "ीचे", "ीच्या", "ीचं", "ीही", "ीच", "ील"]
+# An English plural on a loan (हॉटेल्स, पोस्टर्स).
+FOLD_TAILS = sorted(set(with_clitics(OBLIQUE_TAILS)) | set(JOINED_TAILS) | set(LOCATIVE_GENITIVES) | {"्स"},
+                    key=lambda t: (-len(t), t))
+# A verb's first-person future (वाढवू, उद्भवू), which induce leaves out of a verb's forms (its imperative in -ा is often a
+# noun: थांबा, ठेवा).
+VERB_FOLD_TAILS = ("ू",)
+# Of those, the ones too short or too common at a word's end to fold by on the word itself (संगत, मानस, सावंत): only on an
+# oblique two of its forms show.
+OBLIQUE_ONLY_TAILS = {"त", "स", "ं", "ंत", "ना", "नी", "शी"}
+# The words written before another as one (त्याठिकाणी, अशाप्रकारचे, गेल्यावर्षी, अनेकवेळा): another word's oblique in -्या
+# (not a word's own -्या: कन्यादान, विद्यामंदिर), or these.
+JOINED_FIRST = {"या", "ह्या", "त्या", "ज्या", "अशा", "तशा", "कशा", "जशा", "अनेक", "प्रत्येक", "याच", "त्याच"}
+# Spellings and forms of words fold_into_higher does not tell: word -> the word it is of.
+HAND_FOLDS = {"संबध": "संबंध", "सबंध": "संबंध", "पारंपारिक": "पारंपरिक", "उन्ह": "ऊन", "बहुतांशी": "बहुतांश", "प्रवाशी": "प्रवासी",
+              "मोठ्ठे": "मोठे", "उध्वस्त": "उद्ध्वस्त", "त्यांनतर": "त्यानंतर", "तांदळा": "तांदूळ", "स्वता": "स्वतः",
+              "आत्तापर्यंत": "आतापर्यंत", "महत्वपूर्ण": "महत्त्वपूर्ण", "सबंधी": "संबंधी", "वषी": "वर्ष", "र्वष": "वर्ष",
+              "करणो": "करणे", "रहिवाशी": "रहिवासी", "म्हंटल": "म्हणणे", "असतान": "असणे", "गव्हाचे": "गहू", "बसेसचे": "बस",
+              "जिल्ह": "जिल्हा", "केल": "करणे", "थोड": "थोडे", "दोघींना": "दोघी", "अर्थिक": "आर्थिक", "म्हणले": "म्हणणे",
+              "र्निबध": "निर्बंध", "माङो": "मी", "फेबुवारी": "फेब्रुवारी", "नुस्ते": "नुसते", "उद्धवस्त": "उद्ध्वस्त",
+              "आपआपले": "आपापले", "उदघाटन": "उद्घाटन", "कुठलं": "कुठे", "फ्ल्यू": "फ्लू", "व्यावसाय": "व्यवसाय",
+              "दुर्देवी": "दुर्दैवी", "पोहचू": "पोहोचणे", "थांबवा": "थांबवणे", "काढ": "काढणे", "महिती": "माहिती",
+              "अमिष": "आमिष", "अहे": "असणे", "आह़े": "असणे", "आधिकारी": "अधिकारी", "सर्वागीण": "सर्वांगीण",
+              "आंतराष्ट्रीय": "आंतरराष्ट्रीय", "प्रकिया": "प्रक्रिया", "उद्दिष्ट्य": "उद्दिष्ट", "आत्महत्त्या": "आत्महत्या",
+              "पाहाणे": "पाहणे", "राहाणे": "राहणे", "यावषी": "वर्ष", "सदृश्य": "सदृश", "वगैरेंचे": "वगैरे",
+              "बऱ्याचवेळा": "वेळ", "दहावीचे": "दहावी"}
+# Words of their own that fold_into_higher would take for others' forms.
+INDUCED_OWN = {"उसने", "सत्याग्रह", "एकाएकी", "एके", "मार्गे", "रोखे", "म्हणी", "अज्ञात"}
+# A word in -ी is another's locative (क्षणी, निवासस्थानी, बालपणी) when the sentences have it after a genitive or a
+# demonstrative LOCATIVE_AFTER of the times (त्या क्षणी, यांच्या निवासस्थानी); an adjective in -ी is not (लोखंडी पूल).
+LOCATIVE_AFTER = 0.3
+LOCATIVE_BEFORE = {"या", "ह्या", "त्या", "ज्या", "एका", "कोणत्या", "दुसऱ्या", "गेल्या", "पुढच्या", "मागच्या", "अशा", "त्याच", "याच",
+                   "प्रत्येक", "दर", "पहिल्या", "शेवटच्या", "आपल्या", "माझ्या", "त्यांच्या", "यांच्या", "त्याच्या", "तिच्या"}
+FOLDED = []
+CONTEXT = {}
+
+
+# Titles before a name (श्री, डॉ. as the sentences have them, without the dot).
+TITLES = {"श्री", "डॉ", "प्रा", "सौ", "श्रीमती", "कु", "अॅड", "ऍड", "ॲड", "स्व", "पं", "मा", "कै", "मिस्टर", "मिसेस", "सर", "सेंट"}
+# Words of Hindi that Marathi has not: a sentence with two of them is Hindi (a song, a quote), and a word the sentences have
+# in Hindi ones HINDI_SHARE of the times is Hindi (में, हम, अच्छा).
+HINDI_MARKS = {"है", "हैं", "में", "और", "नहीं", "यह", "था", "थी", "थे", "मैं", "को", "भी", "लिए", "गया", "गई", "रहा", "रही", "हुआ",
+               "कहा", "किया", "अपने", "उन्होंने", "इस", "उस", "वह", "हम", "कोई", "कुछ", "साथ", "बहुत", "मेरा", "मेरी", "तुम"}
+HINDI_SHARE = 0.5
+# A word the corpus has that the sentences show after a title NAME_AFTER_TITLE of the times, or after a name NAME_AFTER of the
+# times and before one less than NAME_BETWEEN (a surname: कोहली after विराट; not a title between names: पक्षप्रमुख), is a
+# name.
+NAME_AFTER_TITLE = 0.2
+NAME_AFTER = 0.4
+NAME_BETWEEN = 0.2
+# The English letters' names as Marathi writes them: a word that is two or more of them (जीएसटी, आयटी, सीईओ), or one of these
+# alone, with or without a case (बीएसईचा), is an abbreviation.
+LETTER_NAMES = ["ए", "बी", "सी", "डी", "ई", "एफ", "जी", "एच", "आय", "आई", "जे", "के", "एल", "एम", "एन", "ओ", "पी", "क्यू", "आर",
+                "एस", "टी", "यू", "यु", "व्ही", "वी", "डब्ल्यू", "डब्लू", "एक्स", "वाय", "झेड", "जेड", "इ"]
+LONE_LETTERS = {"एच", "एफ", "एल", "एम", "एन", "क्यू", "डब्ल्यू", "डब्लू", "एक्स", "झेड", "जेड", "व्ही", "आर", "एस", "डी", "बी",
+                "सी", "टी", "पी", "जे"}
+# An English word written in Devanagari (ओपन, सेंट, फ्रॉम, सिव्हिल) the corpus has mostly in English names and phrases (फ्रेंच
+# ओपन, सेंट झेविअर्स, सिव्हिल हॉस्पिटल): one that sounds as a word of the English list (en.tsv, by the English dictionary's
+# pronunciations), written bare ENGLISH_BARE of the times, and beside another such word ENGLISH_BESIDE of the times. A short
+# one (three sounds) needs a letter of English loans (ऑ, ॅ, ट, ड, फ, व्ह: जेट, डे, आर्ट).
+ENGLISH_BARE = 0.8
+ENGLISH_BESIDE = 0.5
+ENGLISH_SEEN = 3e-8
+ENGLISH_LETTERS = re.compile("[ॅॉऑॲऍटडफ]|व्ह")
+EN_LIST = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "feature", "frequency", "src", "commonMain",
+                       "composeResources", "files", "frequency", "en.tsv")
+# English sounds as Marathi writes them (t, d as ट, ड; θ, ð as थ, द): R an r a non-rhotic transcription leaves out (ɑː), F a
+# final schwa (-a or -er), S another schwa (any vowel or none), A ɑ (आ or ऑ).
+IPA_SOUNDS = sorted([
+    ("tʃ", "c"), ("dʒ", "j"), ("eɪ", "e"), ("aɪ", "ay"), ("aʊ", "au"), ("ɔɪ", "oy"), ("oʊ", "o"), ("əʊ", "o"), ("ɪə", "iy"),
+    ("eə", "e"), ("ɛə", "e"), ("ʊə", "u"), ("ɑː", "aR"), ("ɔː", "oR"), ("ɜː", "aR"), ("ŋɡ", "ng"), ("ŋk", "nk"), ("ŋ", "ng"),
+    ("ə", "F"), ("ʌ", "a"), ("ɐ", "a"), ("ɑ", "A"), ("æ", "a"), ("ɜ", "a"), ("ɚ", "ar"), ("ɝ", "ar"), ("a", "a"), ("ɒ", "o"),
+    ("ɔ", "o"), ("o", "o"), ("e", "e"), ("ɛ", "e"), ("ɪ", "i"), ("i", "i"), ("ɨ", "i"), ("ʊ", "u"), ("u", "u"), ("ɵ", "o"),
+    ("θ", "θ"), ("ð", "ð"), ("ʃ", "s"), ("ʒ", "j"), ("ɡ", "g"), ("g", "g"), ("k", "k"), ("x", "k"), ("t", "T"), ("ɾ", "T"),
+    ("d", "D"), ("n", "n"), ("m", "m"), ("p", "p"), ("b", "b"), ("f", "f"), ("v", "v"), ("w", "v"), ("j", "y"), ("s", "s"),
+    ("z", "z"), ("l", "l"), ("ɫ", "l"), ("ɹ", "r"), ("r", "r"), ("ɻ", "r"), ("h", "h"), ("ç", "s")], key=lambda p: -len(p[0]))
+SOUND_CHOICES = {"R": ("", "r"), "F": ("a", "ar"), "A": ("a", "o"), "S": ("a", "i", "e", "o", "u", "")}
+MARATHI_SOUNDS = {ch: sound for letters, sound in [
+    ("क", "k"), ("ख", "kh"), ("ग", "g"), ("घ", "gh"), ("च", "c"), ("छ", "ch"), ("ज", "j"), ("झ", "z"), ("ट", "T"), ("ठ", "Th"),
+    ("ड", "D"), ("ढ", "Dh"), ("त", "t"), ("थ", "θ"), ("द", "ð"), ("ध", "dh"), ("नणञङ", "n"), ("प", "p"), ("फ", "f"), ("ब", "b"),
+    ("भ", "bh"), ("म", "m"), ("य", "y"), ("रऱ", "r"), ("लळ", "l"), ("व", "v"), ("शषस", "s"), ("ह", "h")] for ch in letters}
+MARATHI_SIGN_SOUNDS = {"ा": "a", "ि": "i", "ी": "i", "ु": "u", "ू": "u", "े": "e", "ै": "ay", "ो": "o", "ौ": "au", "ॅ": "a", "ॉ": "o",
+                       "ृ": "ru"}
+MARATHI_VOWEL_SOUNDS = {"अ": "a", "आ": "a", "इ": "i", "ई": "i", "उ": "u", "ऊ": "u", "ए": "e", "ऐ": "ay", "ओ": "o", "औ": "au",
+                        "ऑ": "o", "ॲ": "a", "ऍ": "a", "ं": "n", "ँ": "n"}
+DROPPED_WORDS = []
+
+
+def squashed(sounds):
+    return re.sub(r"(.)\1+", r"\1", sounds).replace("iy", "y")
+
+
+def ipa_sounds(ipa):
+    """The ways Marathi may write a word pronounced [ipa] (the English dictionary's), as sounds (MARATHI_SOUNDS)."""
+    out = set()
+    for one in re.split("[,;]", ipa):
+        one = one.strip().strip("/[]")
+        for variant in {re.sub(r"\(([^)]*)\)", r"\1", one), re.sub(r"\([^)]*\)", "", one)}:
+            variant = unicodedata.normalize("NFD", variant)
+            variant = unicodedata.normalize("NFC", re.sub("[ˈˌ.ˑ̯̩̃͡‿ ʰ]", "", variant))
+            sounds, i = "", 0
+            while i < len(variant):
+                for ipa_sound, sound in IPA_SOUNDS:
+                    if variant.startswith(ipa_sound, i):
+                        sounds += sound
+                        i += len(ipa_sound)
+                        break
+                else:
+                    i += 1
+            sounds = sounds[:-1].replace("F", "S") + sounds[-1:]
+            parts = [p for p in re.split("([RFAS])", sounds) if p]
+            if len(parts) > 12:
+                continue
+            for combo in itertools.islice(itertools.product(*[SOUND_CHOICES.get(p, (p,)) for p in parts]), 256):
+                out.add(squashed("".join(combo)))
+    return out - {""}
+
+
+def marathi_sounds(word):
+    """How [word] sounds, as ipa_sounds has English (व्ह as v; each inherent a between consonants also left out: हिटलर)."""
+    word = unicodedata.normalize("NFC", word.replace("़", "")).replace("व्ह", "व")
+    spots = [i for i in range(1, len(word) - 1) if word[i] in MARATHI_SOUNDS and word[i + 1] in MARATHI_SOUNDS]
+    out = set()
+    for drop in itertools.product((False, True), repeat=min(len(spots), 4)):
+        letters = list(word)
+        for i, d in zip(spots, drop):
+            if d:
+                letters[i] += "्"
+        spelled, sounds, i = "".join(letters), "", 0
+        while i < len(spelled):
+            ch, after = spelled[i], spelled[i + 1] if i + 1 < len(spelled) else ""
+            if ch in MARATHI_SOUNDS:
+                sounds += MARATHI_SOUNDS[ch]
+                if after == "्":
+                    i += 1
+                elif after and after in MARATHI_SIGN_SOUNDS:
+                    sounds += MARATHI_SIGN_SOUNDS[after]
+                    i += 1
+                elif after:
+                    sounds += "a"
+            elif ch in MARATHI_VOWEL_SOUNDS:
+                sounds += MARATHI_VOWEL_SOUNDS[ch]
+            i += 1
+        out.add(squashed(sounds))
+    return out
+
+
+def english_sounds(dictionaries):
+    """The sounds (ipa_sounds) of the words of the English list, as the English dictionary pronounces them."""
+    with open(EN_LIST, encoding="utf-8") as f:
+        common = {line.split("\t")[0] for line in f if not line.startswith("#")}
+    common = {w for w in common if re.fullmatch("[a-z]+", w)}
+    db = sqlite3.connect(os.path.join(dictionaries, "en-en.sqlite"))
+    out = set()
+    for word, ipa in db.execute("SELECT word_lc, ipa FROM entries WHERE ipa != ''"):
+        if word in common:
+            out |= ipa_sounds(ipa)
+    return out
+
+
+def abbreviation(word):
+    """Whether [word] is English letters' names (LETTER_NAMES), with or without a case (बीएसईचा)."""
+    def letters(rest):
+        if not rest:
+            return 0
+        counts = [1 + n for name in LETTER_NAMES if rest.startswith(name) for n in [letters(rest[len(name):])] if n >= 0]
+        return max(counts, default=-1)
+    for tail in [""] + FOLD_TAILS:
+        rest = word[:-len(tail)] if tail else word
+        if word.endswith(tail) and rest:
+            n = letters(rest)
+            if n >= 2 or n == 1 and rest in LONE_LETTERS:
+                return True
+    return False
+
+
+def drop_noise(scores, forms, induced, context, english, names):
+    """
+    Leaves out the words found in the corpus ([induced]) that are no Marathi words: abbreviations, Hindi, English (see
+    ENGLISH_BARE), names the sentences show after titles and names, and the forms of names (साताऱ्यात, कोल्हापुरात).
+    """
+    seen = context["seen"]
+    for word in sorted(induced & set(scores)):
+        n = seen.get(word, 0) or 1
+        bare = sum(forms[word].get(f, 0.0) for f in with_clitics({word})) / scores[word] if scores[word] else 1.0
+        sounds = marathi_sounds(word)
+        why = None
+        if word in INDUCED_OWN:
+            continue
+        if abbreviation(word):
+            why = "abbreviation"
+        elif word in HINDI_MARKS or context["hindi"].get(word, 0) >= HINDI_SHARE * n:
+            why = "Hindi"
+        elif (word in english and bare >= ENGLISH_BARE and context["beside_english"].get(word, 0) >= ENGLISH_BESIDE * n
+              and (max(map(len, sounds)) > 3 or ENGLISH_LETTERS.search(word))):
+            why = "English"
+        elif context["after_title"].get(word, 0) >= NAME_AFTER_TITLE * n:
+            why = "name after a title"
+        elif context["after_name"].get(word, 0) >= NAME_AFTER * n and context["before_name"].get(word, 0) < NAME_BETWEEN * n:
+            why = "name after a name"
+        if why:
+            DROPPED_WORDS.append((word, why))
+            del scores[word], forms[word]
+    # A name's forms, but for those the corpus has more often than the name (आढावा, संत, लस), the name in any spelling.
+    names = set(names) | {w for w, why in DROPPED_WORDS if why.startswith("name")}
+    written = defaultdict(float)
+    for form, n in COUNTS.items():
+        key = slipped(form)
+        written[key] = max(written[key], n)
+    spelled_names = defaultdict(float)
+    for name in names:
+        if len(name) >= 3:
+            for form in eyelash(name_forms(name)):
+                key = slipped(form)
+                spelled_names[key] = max(spelled_names[key], written[slipped(name)])
+    for word in sorted(induced & set(scores)):
+        if word not in INDUCED_OWN and COUNTS.get(word, 0.0) <= spelled_names.get(slipped(word), -1.0):
+            DROPPED_WORDS.append((word, "a name's form"))
+            del scores[word], forms[word]
+
+
+def corpus_context(corpora, wanted, names, english):
+    """
+    For each word [wanted], how often the sentences have it: in all; after a genitive or demonstrative (LOCATIVE_BEFORE);
+    after a title (TITLES), after or before one of [names]; beside one of [english]; and in a Hindi sentence (HINDI_MARKS).
+    """
+    keys = ("seen", "after_genitive", "after_title", "after_name", "before_name", "beside_english", "hindi")
+    out = {key: Counter() for key in keys}
+    for words in sentences(corpora):
+        hindi = len(HINDI_MARKS.intersection(words)) >= 2
+        for i, word in enumerate(words):
+            if word not in wanted:
+                continue
+            before, after = words[i - 1] if i else "", words[i + 1] if i + 1 < len(words) else ""
+            out["seen"][word] += 1
+            out["after_genitive"][word] += before in LOCATIVE_BEFORE or before.endswith("च्या")
+            out["after_title"][word] += before in TITLES
+            out["after_name"][word] += before in names
+            out["before_name"][word] += after in names
+            out["beside_english"][word] += before in english or after in english
+            out["hindi"][word] += hindi
+    return out
+
+
+def fold_into_higher(scores, forms, induced, context):
+    """
+    A word found in the corpus ([induced]) that is a commoner word's form goes to that word, its forms with it: another
+    spelling of its form (slipped: पुराचे of पूर, उर्जा of ऊर्जा, राबवित of राबवणे), a case, postposition or word written as
+    one on its stem (हजारचे, नेतृत्वाखालील, वर्षीचे, समितीच्यावतीने), its locative in -ी (क्षणी), or its form written
+    after another word as one (त्याठिकाणी, गेल्यावर्षी).
+    """
+    order = sorted(scores, key=lambda w: (-scores[w], w))
+    position = {w: i for i, w in enumerate(order)}
+    holder, stem_of = {}, {}
+    for word in order:
+        verb = word.endswith("णे")
+        shown = defaultdict(set)
+        for form in list(forms[word]) + [word]:
+            holder.setdefault(slipped(form), word)
+            for tail in STEM_SHOWING:
+                stem = form[:-len(tail)]
+                if form.endswith(tail) and len(stem) >= 2 and (not verb or stem.endswith("ण्या")):
+                    shown[slipped(stem)].add(tail)
+        for stem, tails in shown.items():
+            if len(tails) >= 2:
+                stem_of.setdefault(stem, (word, True))
+        if not verb:
+            # The obliques its ending gives it (पिढ्यां- of पिढी, बायकां-), the forms the corpus has or not, and with a long
+            # vowel before its last consonant left out (तारखे- of तारीख, जोखमी- of जोखीम).
+            for stems, _ in noun_classes(word):
+                for stem in stems:
+                    stem_of.setdefault(slipped(stem), (word, True))
+            if len(word) > 3 and not vowel_final(word) and word[-2] in "ीिूु":
+                for end in ("े", "ी", "ा", "ां"):
+                    stem_of.setdefault(slipped(word[:-2] + word[-1] + end), (word, True))
+            stem_of.setdefault(slipped(word), (word, False))
+    FOLDED.clear()
+    for word in order:
+        if word not in induced or word not in scores or word in INDUCED_OWN:
+            continue
+
+        def higher(other):
+            return other is not None and other != word and other in scores and position[other] < position[word]
+
+        target, why = holder.get(slipped(word)), "spelling"
+        if word in HAND_FOLDS and HAND_FOLDS[word] in scores:
+            target, why = HAND_FOLDS[word], "by hand"
+        elif not higher(target):
+            # The longest stem of a commoner word it is that word's ending on (वृद्धी-चे, not वृद्ध-ीचे).
+            target, best = None, 0
+            for tail in FOLD_TAILS:
+                stem = word[:-len(tail)]
+                if not word.endswith(tail) or len(stem) < 3 or len(stem) <= best:
+                    continue
+                other, oblique = stem_of.get(slipped(stem), (None, False))
+                if higher(other) and (oblique or tail not in OBLIQUE_ONLY_TAILS):
+                    target, why, best = other, "ending " + tail, len(stem)
+        if not target and word.endswith(VERB_FOLD_TAILS) and higher(word[:-1] + "णे"):
+            target, why = word[:-1] + "णे", "verb"
+        # A plural (ओढे of ओढा, नियुक्त्या of नियुक्ती, पोती of पोते, कलमे of कलम) or a spoken neuter (डोकं of डोके).
+        for tail, single in (("े", "ा"), ("्या", "ी"), ("ी", "े"), ("े", ""), ("ं", "े")):
+            if (not target and word.endswith(tail) and len(word) > len(tail) + 1 and higher(word[:-len(tail)] + single)
+                    and not (word[:-len(tail)] + single).endswith("णे")):
+                target, why = word[:-len(tail)] + single, "plural"
+        if not target and word[-1] == "ी" and len(word) > 3:
+            other, _ = stem_of.get(slipped(word[:-1]), (None, False))
+            seen = context["seen"].get(word, 0)
+            if higher(other) and seen and context["after_genitive"].get(word, 0) >= LOCATIVE_AFTER * seen:
+                target, why = other, "locative"
+        if not target:
+            for cut in range(2, len(word) - 2):
+                first, rest = word[:cut], word[cut:]
+                owner = holder.get(slipped(first))
+                if first in JOINED_FIRST or first.endswith("\u094dया") and higher(owner) and owner != first:
+                    other = holder.get(slipped(rest))
+                    if higher(other) and len(rest) >= 3:
+                        target, why = other, "joined " + first
+                        break
+        # Or it is a word the corpus has mostly in one case named by it (घटनास्थळाचा): named by its stem.
+        if not target:
+            for tail in ("ाचा", "ाची", "ाचे", "ाच्या", "ाला", "ाने", "ातील", "ावर", "ाकडे", "ासाठी"):
+                base = word[:-len(tail)]
+                if (word.endswith(tail) and len(base) >= 3 and not vowel_final(base) and base not in KINDS
+                        and slipped(base) not in holder and COUNTS.get(base, 0.0) >= 0.1 * COUNTS.get(word, 0.0)):
+                    if base in scores and base != word:
+                        target, why = base, "named"
+                    elif COUNTS.get(base, 0.0) > 0 and base not in scores:
+                        scores[base], forms[base] = scores.pop(word), forms.pop(word)
+                        position[base] = position[word]
+                        FOLDED.append((word, base, "renamed"))
+                    break
+        if target:
+            FOLDED.append((word, target, why))
+            scores[target] += scores.pop(word)
+            for form, n in forms.pop(word).items():
+                forms[target][form] = forms[target].get(form, 0.0) + n
+
+
 def build(found, size, label, corpora=()):
     """The list: the pack's words and those the corpus shows (induce), by their forms' counts in [found]."""
     dictionaries = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "dictionaries")
@@ -999,10 +1348,20 @@ def build(found, size, label, corpora=()):
 
     wanted = {f for f, n in unexplained.items() if n >= INDUCED_BARE}
     claimers = names | NOT_WORDS | INDUCED_NOT_WORDS | corpus_names(corpora, wanted)
-    for word, made in induce(unexplained, claimers).items():
+    induced = induce(unexplained, claimers)
+    for word, made in induced.items():
         for form in sorted(made):
             scores[word] += counts[form]
             forms[word][form] = forms[word].get(form, 0.0) + counts[form]
+    found_words = set(induced) - set(kinds)
+    sounds = english_sounds(dictionaries)
+    english = {form for form, n in counts.items() if n >= ENGLISH_SEEN and marathi_sounds(form) & sounds}
+    context = corpus_context(corpora, found_words, claimers, english)
+    CONTEXT.clear()
+    CONTEXT.update(context)
+    DROPPED_WORDS.clear()
+    drop_noise(scores, forms, found_words, context, english, claimers)
+    fold_into_higher(scores, forms, found_words, context)
 
     ranked = sorted(scores, key=lambda w: (-scores[w], w))[:size]
     lines = [f"# source: {label}", f"# words: {len(ranked)}"]
