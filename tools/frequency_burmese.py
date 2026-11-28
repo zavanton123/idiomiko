@@ -146,6 +146,8 @@ WORDS = {
     # as words it could not look up (ပိုက်ကွန် "net", နှောင့်ယှက် "to disturb", ညွှန်ပြ "to point out").
     "ဂစ်တာ": "noun", "ဆိုင်ကယ်": "noun", "ဒရုန်း": "noun", "အက်ပ်": "noun", "ဆည်းလည်း": "noun", "ပိုက်ကွန်": "noun",
     "စိတ်ပညာရှင်": "noun", "ဗလာ": "adj", "နှောင့်ယှက်": "verb", "ညွှန်ပြ": "verb", "လှုံ့ဆော်": "verb",
+    # And ကလဲ့စား "revenge", whose ကလဲ့ the cut left alone.
+    "ကလဲ့စား": "noun",
 }
 
 # Entries of ICU's list the pack lacks that the reader reads as the pack's words (make_lexicon), besides those it finds.
