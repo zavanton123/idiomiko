@@ -362,6 +362,7 @@ OVERRIDES["fa"] = frequency_persian.PERSIAN_OVERRIDES
 EXCLUDE["fa"] = frequency_persian.PERSIAN_EXCLUDE
 import frequency_cornish  # noqa: E402
 import frequency_breton  # noqa: E402
+import frequency_manx  # noqa: E402
 
 OVERRIDES["br"].update({form: [word] for form, word in frequency_breton.WORDS.items()})
 OVERRIDES["kw"] = frequency_cornish.CORNISH_OVERRIDES
@@ -4548,7 +4549,7 @@ def manx_wikipedia_counts(language, limit):
     if path is None:
         return None
     counts = defaultdict(int)
-    page, in_text, namespace = [], False, None
+    page, in_text, namespace, pages = [], False, None, 0
     with bz2.open(path, "rt", encoding="utf-8") as f:
         for line in f:
             if "<ns>" in line:
@@ -4572,6 +4573,8 @@ def manx_wikipedia_counts(language, limit):
             text = WIKI_LINK.sub(r"\1", text)
             for word in manx_words(text):
                 manx_count(counts, "wikipedia", word)
+            pages += 1
+            frequency_manx.note_page(text, pages, manx_words)
     top = sorted(counts.items(), key=lambda kv: -kv[1])[:limit]
     return dict(top), "gv.wikipedia.org articles"
 
@@ -8100,6 +8103,10 @@ def build_list(language, found, size, required=frozenset(), verbal_nouns=None, c
             scores[lemma] += share * part
             forms[lemma][form] = forms[lemma].get(form, 0) + share * part
 
+    if language == "gv":
+        # Names, other spellings and words too seldom written to tell their sense (frequency_manx).
+        frequency_manx.fold(scores, forms, pos, MANX_CASE, MANX_NAMED_WORDS, DICTIONARIES, manx_unmutated,
+                            lambda w: english_share(w) >= max(freq.get(w, 0), 1e-9))
     if language == "kw":
         # A Cornish word written mutated, in another spelling, or as a plural or verb form of a word of the list is that word's.
         frequency_cornish.fold(scores, forms, pos, DICTIONARIES)
