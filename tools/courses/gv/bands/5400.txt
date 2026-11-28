@@ -1,100 +1,100 @@
-1	5301	geal	
-2	5302	apocryphoil	
-3	5303	brooinney	
-4	5304	dridder	
-5	5305	baaghtagh	
-6	5306	spore	sporeyn
-7	5307	shollaney	
-8	5308	slouree	sloureeyn
-9	5309	obbaltagh	
-10	5310	çhaghnoayllee	
-11	5311	tuarymagh	
-12	5312	brishtag	
-13	5313	mwane	mwaneyn
-14	5314	creeoilid	
-15	5315	dooraght	dooraghtyn
-16	5316	astraghey	
-17	5317	foalsid	foalsidyn
-18	5318	feaynys	
-19	5319	meainoayllys	
-20	5320	singlaid	singlaidyn
-21	5321	carbeig	
-22	5322	releef	
-23	5323	freggyraght	
-24	5324	shimmeadraght	
-25	5325	shlissag	shlissagyn
-26	5326	rovreearagh	
-27	5327	onid	
-28	5328	cooinaghtagh	
-29	5329	caaoil	
-30	5330	mianagh	
-31	5331	feaysleyder	veaysleyderyn
-32	5332	tilgeyr	tilgeyryn
-33	5333	faghidagh	
-34	5334	ymmyrçh	
-35	5335	sheabrey	
-36	5336	shappeyder	
-37	5337	covooinjeragh	
-38	5338	maaigagh	
-39	5339	covroojagh	chovroojagh
-40	5340	claaseyr	
-41	5341	colhiabbagh	
-42	5342	lagg	
-43	5343	asslayntagh	
-44	5344	sluggid	
-45	5345	lheiy	
-46	5346	jeigh	
-47	5347	sheeabyn	
-48	5348	kialgeyragh	
-49	5349	laair	
-50	5350	saveenys	
-51	5351	sheadanagh	
-52	5352	rinkey	
-53	5353	coolley	coollaghyn
-54	5354	brack	
-55	5355	brattag	
-56	5356	scraa	
-57	5357	plaastyr	
-58	5358	neuymmyrçhagh	
-59	5359	captanys	chaptanys
-60	5360	sidooraght	
-61	5361	creoilagh	
-62	5362	kiarklagh	
-63	5363	stait	
-64	5364	fooilliagh	
-65	5365	farchrackan	
-66	5366	pragmatagh	
-67	5367	feaillys	
-68	5368	dooishtagh	
-69	5369	gastragh	
-70	5370	snaieagh	
-71	5371	binjean	
-72	5372	posteyr	
-73	5373	lacyr	
-74	5374	ardscoill	
-75	5375	jeeas	
-76	5376	neuchreestee	
-77	5377	martyrys	
-78	5378	eebrit	
-79	5379	wagaantagh	
-80	5380	nabooagh	
-81	5381	staddagh	
-82	5382	lommeyder	lommeyderyn
-83	5383	frapperaght	rapperaght
-84	5384	bwilleen	
-85	5385	crottal	crottalyn
-86	5386	flagoon	
-87	5387	pollinee	pollinaghey
-88	5388	slieh	
-89	5389	ketçhup	
-90	5390	goord	
-91	5391	drunt	druntyn
-92	5392	aneemaght	
-93	5393	pastyr	
-94	5394	ooilaghey	
-95	5395	kenjallys	chenjallys
-96	5396	jea	yea
-97	5397	tartragh	
-98	5398	sliss	slissyn
-99	5399	stroan	stroanyn
-100	5400	bayreen	
+1	5301	voteyr	voteyryn
+2	5302	kiuttag	
+3	5303	serfagh	serfee
+4	5304	mimmey	
+5	5305	foalsee	foalsaghey
+6	5306	seihltagh	
+7	5307	lambaanagh	
+8	5308	mwarree	
+9	5309	breag	breagyn
+10	5310	purgaid	
+11	5311	scooir	scooirey
+12	5312	lioaraghan	
+13	5313	poinsh	poinsheil
+14	5314	prismagh	
+15	5315	corveeyl	corveeylyn
+16	5316	taffeta	
+17	5317	braggartee	braggartaghey
+18	5318	meerioose	
+19	5319	colaashtagh	
+20	5320	muilteen	
+21	5321	kiog	kiogyn
+22	5322	flid	
+23	5323	oastey	
+24	5324	neuscartagh	
+25	5325	faitagh	
+26	5326	fortan	
+27	5327	amateyr	
+28	5328	impressionaghys	
+29	5329	linneydeyrys	
+30	5330	crokay	
+31	5331	eadolys	
+32	5332	credjoonit	
+33	5333	dooyt	dooytyn
+34	5334	meshtallys	
+35	5335	neuspeeideilagh	
+36	5336	companaght	
+37	5337	aascellaght	
+38	5338	gauin	ghauin
+39	5339	ookalaailee	
+40	5340	skillad	
+41	5341	nymphagh	
+42	5342	jargallys	
+43	5343	dragoon	
+44	5344	baysh	
+45	5345	meeinid	
+46	5346	streeuailtagh	
+47	5347	assaar	
+48	5348	anappee	
+49	5349	canniblagh	
+50	5350	anooasle	
+51	5351	scriptyragh	
+52	5352	leighoilys	
+53	5353	rouan	rouanyn
+54	5354	bink	
+55	5355	miljeyder	
+56	5356	clippeyr	
+57	5357	arkyssagh	
+58	5358	gliminagh	
+59	5359	neuagglagh	
+60	5360	contaart	
+61	5361	persoonee	persoonit
+62	5362	macaintagh	
+63	5363	boorsagh	
+64	5364	çhellegram	
+65	5365	scarreyder	scarreyderyn
+66	5366	spollag	spollagyn
+67	5367	stratafeyr	
+68	5368	feeackleyr	
+69	5369	cogherjys	
+70	5370	kiaulldrameydagh	
+71	5371	neuhickyrys	
+72	5372	kicklipaidagh	
+73	5373	onnoree	onnorit
+74	5374	coasan	
+75	5375	treechoshagh	
+76	5376	kiunys	chiunys
+77	5377	lossyr	
+78	5378	traileyr	
+79	5379	earrooaghtagh	
+80	5380	eesotoypagh	
+81	5381	clougraafagh	
+82	5382	keshalagh	
+83	5383	veeoiley	
+84	5384	pleadeyr	
+85	5385	aghlagh	
+86	5386	shenndeeaght	çhenndeeaght
+87	5387	kerragh	
+88	5388	sondagh	
+89	5389	steelys	
+90	5390	riggin	
+91	5391	beaynid	
+92	5392	neuchyndagh	
+93	5393	faskule	faskuleyn
+94	5394	beaynee	beayneeyn
+95	5395	kioorad	
+96	5396	cliweder	
+97	5397	iuderagh	
+98	5398	mastodon	
+99	5399	troiddagh	
+100	5400	mieys	

@@ -1,100 +1,100 @@
-1	5001	geodeseeaght	gheodeseeaght
-2	5002	creagh	chreagh
-3	5003	dailleyder	dailleyderyn
-4	5004	capitlaghys	chapitlaghys
-5	5005	kynneeaghys	chynneeaghys
-6	5006	bannoo	bannooyn
-7	5007	colbagh	colbeeyn
-8	5008	crub	crubbyn
-9	5009	anchreest	anchreesteenyn
-10	5010	attey	atteeyn
-11	5011	juail	yuail
-12	5012	frasseeagh	frasseeaghyn rasseeagh
-13	5013	trappagh	drappee
-14	5014	kidrys	chidrys
-15	5015	keay	cheay
-16	5016	eem	neem
-17	5017	gluttyn	gluttynyn
-18	5018	scan	scanaghyn scaney
-19	5019	keshagh	cheshagh
-20	5020	poggaid	poggaidyn
-21	5021	callinagh	challinagh
-22	5022	buinneyder	buinneyderyn
-23	5023	keshleen	cheshleen
-24	5024	girrid	ghirrid
-25	5025	jargan	jarganyn
-26	5026	battree	battreeyn
-27	5027	cliejeen	cliejeenyn
-28	5028	sporran	sporranyn
-29	5029	kereneen	chereneen
-30	5030	boulleraght	voulleraght
-31	5031	seaghyn	teaghyn
-32	5032	taiphoon	taiphoonyn
-33	5033	keeaghagh	cheeaghagh
-34	5034	waggon	waggonyn
-35	5035	fieaumanagh	fieaumanee
-36	5036	coayll	goayll
-37	5037	shleh	leh
-38	5038	oural	ouralley
-39	5039	plinthey	phlinthey
-40	5040	broiet	vroiet
-41	5041	ansoor	ansooryn
-42	5042	losteyder	losteyderyn
-43	5043	bonkan	vonkan
-44	5044	caayneyder	chaayneyderyn
-45	5045	glonnoil	ghlonnoil
-46	5046	aanoagh	aanoaghit
-47	5047	joarrey	joarraghyn
-48	5048	jeir	jeiryn
-49	5049	shallid	shallidyn
-50	5050	creatlagh	chreatlagh
-51	5051	brahder	vrahderyn
-52	5052	comyssagh	chomyssagh
-53	5053	pash	phash
-54	5054	faaue	faaueyn
-55	5055	boghtynid	voghtynid
-56	5056	booisal	bwooisal
-57	5057	stoagh	stoee
-58	5058	freeghtane	freeghtaneyn
-59	5059	baccagh	vaccee
-60	5060	scarrag	scarragyn
-61	5061	molteyragh	volteyragh
-62	5062	shennaghee	çhennaghee
-63	5063	trasnee	hrasnaghey trasnaghey
-64	5064	cruitçhchoardey	cruitçhchoardaghyn
-65	5065	soailleeaght	toailleeaght
-66	5066	gloyroil	ghloyroil
-67	5067	çhent	hent çhentyn
-68	5068	beaynchrooagh	
-69	5069	goanlyssagh	
-70	5070	keylann	
-71	5071	maail	
-72	5072	coloayrtysagh	
-73	5073	feeaghanagh	feeaghanee
-74	5074	baylee	vayleeyn
-75	5075	ward	wardyn
-76	5076	sheeyntane	
-77	5077	peccoil	
-78	5078	dorrin	dorrinyn
-79	5079	boggoil	
-80	5080	feayraght	
-81	5081	meadyr	
-82	5082	gleckoil	
-83	5083	skibbyltys	
-84	5084	magnaid	
-85	5085	eirit	
-86	5086	reealtys	
-87	5087	gleck	gleckey
-88	5088	symneyder	
-89	5089	raih	raiee
-90	5090	lajeree	lajerys
-91	5091	lhonglann	lhonglannyn
-92	5092	credjoonaght	
-93	5093	erbaghtallys	
-94	5094	trughanys	
-95	5095	fraueoilaght	
-96	5096	treealaght	
-97	5097	gaselle	
-98	5098	aarleyder	aarleyderyn
-99	5099	scoald	scoaldey
-100	5100	truck	truckyn
+1	5001	lawrencium	
+2	5002	niodymium	
+3	5003	oarpium	
+4	5004	prashodymmium	
+5	5005	promaiçhum	
+6	5006	samaarium	
+7	5007	thulium	
+8	5008	ytterbium	
+9	5009	nobelium	
+10	5010	mendelevium	
+11	5011	nepçhunium	
+12	5012	roobyl	
+13	5013	oainjyragh	
+14	5014	çherraghtyn	herraghtyn
+15	5015	magnaidaghey	
+16	5016	tanjent	tanjentyn
+17	5017	oblaidagh	
+18	5018	noodyl	
+19	5019	boirrit	
+20	5020	lensey	
+21	5021	uncheillaghys	
+22	5022	neulheiltys	
+23	5023	kegeesh	
+24	5024	frioosagh	
+25	5025	trooragh	
+26	5026	astroayllee	
+27	5027	neuchialgagh	
+28	5028	shingaarey	shingaaraghyn
+29	5029	coptyr	
+30	5030	osoan	
+31	5031	laineyr	
+32	5032	furrym	
+33	5033	sheeanaght	
+34	5034	keirdeeaght	
+35	5035	danjeyr	
+36	5036	jeelt	
+37	5037	gollree	
+38	5038	aainsh	
+39	5039	earisheraght	
+40	5040	mwyllaragh	
+41	5041	croutagh	
+42	5042	aahellooderys	
+43	5043	treishteilys	
+44	5044	feeudagh	
+45	5045	curteish	
+46	5046	caabyr	caabyryn
+47	5047	ardys	
+48	5048	staydoilagh	
+49	5049	polt	
+50	5050	joarreeaght	
+51	5051	lhiannooagh	
+52	5052	brockeyr	
+53	5053	dubbey	dubbaghyn
+54	5054	shelgeraght	
+55	5055	smuir	
+56	5056	scruppylagh	
+57	5057	apocryphoil	
+58	5058	brooinney	
+59	5059	dridder	
+60	5060	baaghtagh	
+61	5061	spore	sporeyn
+62	5062	slouree	sloureeyn
+63	5063	obbaltagh	
+64	5064	çhaghnoayllee	
+65	5065	creeoilid	
+66	5066	foalsid	foalsidyn
+67	5067	meainoayllys	
+68	5068	releef	
+69	5069	freggyraght	
+70	5070	shimmeadraght	
+71	5071	shlissag	shlissagyn
+72	5072	rovreearagh	
+73	5073	cooinaghtagh	
+74	5074	mianagh	
+75	5075	feaysleyder	veaysleyderyn
+76	5076	tilgeyr	tilgeyryn
+77	5077	faghidagh	
+78	5078	ymmyrçh	
+79	5079	sheabrey	
+80	5080	shappeyder	
+81	5081	covooinjeragh	
+82	5082	covroojagh	chovroojagh
+83	5083	claaseyr	
+84	5084	colhiabbagh	
+85	5085	asslayntagh	
+86	5086	sluggid	
+87	5087	lheiy	
+88	5088	jeigh	
+89	5089	kialgeyragh	
+90	5090	laair	
+91	5091	sheadanagh	
+92	5092	rinkey	
+93	5093	scraa	
+94	5094	plaastyr	
+95	5095	neuymmyrçhagh	
+96	5096	captanys	chaptanys
+97	5097	sidooraght	
+98	5098	kiarklagh	
+99	5099	fooilliagh	
+100	5100	farchrackan	

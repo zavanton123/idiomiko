@@ -1,100 +1,100 @@
-1	5201	fermium	
-2	5202	gadolinnium	
-3	5203	hafnium	
-4	5204	raadon	
-5	5205	holmium	
-6	5206	kerrium	
-7	5207	lantanum	
-8	5208	lootaiçhum	
-9	5209	spoareyder	spoareyderyn
-10	5210	neeobium	
-11	5211	pallaadjum	
-12	5212	rainium	
-13	5213	roydjum	
-14	5214	rutainium	
-15	5215	rutherfordium	
-16	5216	serconiu	
-17	5217	tantalum	
-18	5218	vanaadjum	
-19	5219	lawrencium	
-20	5220	niodymium	
-21	5221	oarpium	
-22	5222	prashodymmium	
-23	5223	promaiçhum	
-24	5224	samaarium	
-25	5225	thulium	
-26	5226	ytterbium	
-27	5227	nobelium	
-28	5228	mendelevium	
-29	5229	nepçhunium	
-30	5230	roobyl	
-31	5231	traaghan	
-32	5232	oainjyragh	
-33	5233	mar	marit
-34	5234	liehaghys	
-35	5235	çherraghtyn	herraghtyn
-36	5236	magnaidaghey	
-37	5237	tanjent	tanjentyn
-38	5238	oblaidagh	
-39	5239	noodyl	
-40	5240	boirrit	
-41	5241	lensey	
-42	5242	uncheillaghys	
-43	5243	neulheiltys	
-44	5244	laggeyder	
-45	5245	myngyr	vyngyragh
-46	5246	kegeesh	
-47	5247	doorey	dooraghyn
-48	5248	lheamys	
-49	5249	glast	
-50	5250	binnid	vinnidyn
-51	5251	frioosagh	
-52	5252	aslane	
-53	5253	trooragh	
-54	5254	astroayllee	
-55	5255	neuchialgagh	
-56	5256	dress	dressyn
-57	5257	shingaarey	shingaaraghyn
-58	5258	moll	
-59	5259	baarail	baarailyn
-60	5260	coptyr	
-61	5261	osoan	
-62	5262	laineyr	
-63	5263	reailleyder	
-64	5264	furrym	
-65	5265	focklee	ockleeagh
-66	5266	sheeanaght	
-67	5267	neuchoard	neuchoardail
-68	5268	plug	phlug
-69	5269	keirdeeaght	
-70	5270	danjeyr	
-71	5271	jeelt	
-72	5272	gollree	
-73	5273	aainsh	
-74	5274	earisheraght	
-75	5275	mwyllaragh	
-76	5276	croutagh	
-77	5277	aahellooderys	
-78	5278	scudlagh	
-79	5279	treishteilys	
-80	5280	fargagh	
-81	5281	feeudagh	
-82	5282	curteish	
-83	5283	caabyr	caabyryn
-84	5284	fysseraght	
-85	5285	neuammyssagh	
-86	5286	ardys	
-87	5287	staydoilagh	
-88	5288	polt	
-89	5289	joarreeaght	
-90	5290	troggallagh	
-91	5291	lhiannooagh	
-92	5292	brockeyr	
-93	5293	dubbey	dubbaghyn
-94	5294	shelgeraght	
-95	5295	smuir	
-96	5296	sproghan	sproghanyn
-97	5297	folmee	olmys
-98	5298	currey	
-99	5299	scruppylagh	
-100	5300	feeshag	
+1	5201	wollad	wolladyn
+2	5202	foilleyr	foilleyryn
+3	5203	meereen	
+4	5204	baarnagh	baarnee
+5	5205	shaslagh	
+6	5206	aahoshiaghey	
+7	5207	countee	
+8	5208	troshid	
+9	5209	steip	
+10	5210	sonnad	sonnadyn
+11	5211	ollooscoillaght	
+12	5212	snaiean	snaieanyn
+13	5213	parafeen	
+14	5214	pituitagh	
+15	5215	limfey	
+16	5216	ahlea	
+17	5217	drillin	drillinyn
+18	5218	lectree	lectrit
+19	5219	stroinagh	stroinee
+20	5220	shismey	çhismey
+21	5221	siyr	hiyr
+22	5222	pishag	pishagyn
+23	5223	jeeys	
+24	5224	mergagh	
+25	5225	lhiaseyder	lhiaseyderyn
+26	5226	roobeen	
+27	5227	saffeer	
+28	5228	screebeyder	
+29	5229	raghtagh	
+30	5230	booag	
+31	5231	earrey	
+32	5232	sulfait	
+33	5233	dramane	
+34	5234	gonad	
+35	5235	fockleyrys	
+36	5236	allerjee	allerjeeyn
+37	5237	shleeast	leeast
+38	5238	shastaght	
+39	5239	daunsin	
+40	5240	bollad	
+41	5241	toarey	toaraghyn
+42	5242	heraldys	
+43	5243	neese	
+44	5244	pensyl	
+45	5245	crontagh	
+46	5246	apostrophee	
+47	5247	ethicoil	
+48	5248	teim	
+49	5249	fashan	
+50	5250	tinshur	tinshuryn
+51	5251	eiyreyder	
+52	5252	ermyn	ermynyn
+53	5253	aaheet	
+54	5254	gramafone	
+55	5255	sheeanal	
+56	5256	pishin	
+57	5257	sigar	
+58	5258	molteyr	
+59	5259	flideragh	
+60	5260	soddag	
+61	5261	smarage	smarageyn
+62	5262	sooie	
+63	5263	mrastyr	
+64	5264	kenjal	
+65	5265	damaskagh	
+66	5266	cliaght	cliaghtee
+67	5267	granganagh	
+68	5268	ruillickeyr	
+69	5269	cosheyrooisht	
+70	5270	elgys	
+71	5271	riyr	
+72	5272	bwoyagh	
+73	5273	eamaghey	
+74	5274	fockleyreen	
+75	5275	sadaghys	
+76	5276	skee	
+77	5277	kiaulleeagh	
+78	5278	cheet	
+79	5279	ferroogh	ferrooghyn
+80	5280	rosag	rosagyn
+81	5281	pluck	pluckey
+82	5282	figgeen	
+83	5283	pluggey	pluggaghyn
+84	5284	mooadagher	
+85	5285	ymmodagh	
+86	5286	dovergit	
+87	5287	custameyr	custameyryn
+88	5288	miandagh	
+89	5289	glieemianagh	
+90	5290	eillit	
+91	5291	pashagh	
+92	5292	porslyn	
+93	5293	scaipailtagh	
+94	5294	çhiooneyder	
+95	5295	caddoyd	
+96	5296	lhiastagh	
+97	5297	aagherrit	
+98	5298	taksee	
+99	5299	accanagh	accanee
+100	5300	neuhaitnysagh	

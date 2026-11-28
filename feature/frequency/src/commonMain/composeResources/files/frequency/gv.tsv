@@ -1,5 +1,5 @@
 # source: Leipzig Corpora Collection glv_wikipedia_2021_10K (terms at https://wortschatz.uni-leipzig.de/en/download) + gv.wikipedia.org articles (CC BY-SA 4.0)
-# words: 5884
+# words: 5455
 ta	ta t'
 as	as 's
 ny	ny
@@ -4100,12 +4100,31 @@ feu	feu
 flibbag	flibbagyn
 fliughys	fliughys
 foayragh	foayragh
-folaue	folaue
+anney	anney annaghyn nanney
+guinney	guinney guinnaghyn
+mwane	mwane mwaneyn
+form	form formyn
+script	script scriptyn
+bannag	bannag bannagyn
+robot	robot robotyn
+polo	polo bolo pholo
+gillid	ghillid gillid
+bolgagh	volgagh volgee
+feh	veh fehyn
+console	console consoleyn chonsoleyn chonsole
+mask	maskyn mask
+kiarneen	chiarneen kiarneenyn
+mosaic	mosaicyn mosaic
+plantal	phlantal plantalyn
+baarail	baarail baarailyn
+giarreyder	ghiarreyder giarreyderyn giarreyder
+plug	plug phlug
+raisin	raisinyn raisin
+daahder	daahder ghaahder
+graaf	graafyn ghraaf
+tessenane	tessenaneyn hessenane
+seshoon	seshoonyn heshoon
 foshlaght	foshlaght
-frankincense	frankincense
-fritlagagh	fritlagagh
-froaishid	froaishid
-fyrryn	fyrryn
 gannidagh	gannidagh
 gennid	gennid
 gerjoilagh	gerjoilagh
@@ -4113,83 +4132,48 @@ geyree	geyraghey
 gennallys	ghennallys
 gleashtaneyr	gleashtaneyryn
 gleiy	gleiy
-collish	gollish collish
 gorrymagh	gorrymagh
 gortagh	gortagh
-graaf	graafyn
 graddane	graddaneyn
 greimmaltagh	greimmaltagh
 grenaidagh	grenaidee
 gryle	gryle
-guinney	guinnaghyn
 guirrlan	guirrlan
-eaghtyran	eaghtyran
-tilgagh	hilgee
 hoghtad	hoghtadyn
 impiroilaghys	impiroilaghys
 iuder	iuderyn
-jaddag	jaddag
-jeeaghtagh	jeeaghtagh
-jeelymagh	jeelymagh
-jeenys	jeenys
 jeeraght	jeeraght
-jeirr	jeirr
-jelleenagh	jelleenagh
 jouyllagh	jouyllagh
-keainal	keainal
-kummyn	chummynyn
 kellaloys	kellaloys
-kentimedar	kentimedaryn
 kerçheenagh	kerçheenagh
-kerçheenys	kerçheenysyn
-kiarailagh	kiarailee
 kicklone	kicklone
 kilowatt	kilowatt
 kinseyr	kinseyryn
-kioot	kioot
-kyndaghey	kyndaghey
 laarvagh	laarvagh
 laylac	laylac
-lhiannag	lhiannagyn
-lhiare	lhiare
 lhiastid	lhiastid
 lhieeneydagh	lhieeneydagh
-lhunney	lhunnaghyn
-sloc	lic
 liggrys	liggrys
-loauys	loauys
-loggyr	loggyr
 manglym	manglymyn
 marmyragh	marmyragh
-mask	maskyn
 meereggyragh	meereggyragh
 meeslayntoil	meeslayntoil
 meestiurey	meestiurey
 mennickaght	mennickaght
 meshtey	meshtey
 molk	molkey
-moon	moonagh
-moost	moostey
-mosaic	mosaicyn
 myghinagh	myghinagh
-mynchooishaght	mynchooishaght
-mynn	mynney
 mynvrish	mynvrishey
 naghtyreen	naghtyreen
 naitraid	naitraidyn
-nearee	nearit
-neuaashideyr	neuaashideyr
 neuhreishteilys	neuhreishteilys
 neuloghtynid	neuloghtynid
 neuphersoonagh	neuphersoonagh
 neuvarvaanys	neuvarvaanys
-oalan	oalan
-olla	olla
 ombyr	ombyr
 ourallagh	ourallagh
 paganaght	paganaght
 palçhid	palçhid
-pasheyder	pasheyder
 peedyr	peedyryn
 pemmad	pemmadyn
 piggyl	piggyl
@@ -4198,80 +4182,44 @@ polyheedrane	polyheedrane
 pynt	pynt
 queigad	queigad
 quiggal	quiggal
-raghtanagh	raghtanagh
-roayrt	roayrt
 raipagh	raipagh
-raisin	raisinyn
 rangoilagh	rangoilagh
 rangoil	rangoilyn
 ransheyr	ransheyr
 resooneyder	resooneyderyn
-rimlagh	rimlagh
 ronneyder	ronneyder
 sago	sago
 salamander	salamanderyn
 sallaid	sallaidyn
-scaailagh	scaailagh
-sceau	sceau
-screeagh	screeaghee
-seyrraad	seyrraadyn
 sharrooid	sharrooid
-sheeleyder	sheeleyder
-sheid	sheidit
-shilleeid	shilleeid
 shirg	shirgaghey
 shlearee	shlearit
 shliawin	shliawinagh
-skirr	skirrey
-skon	skon
-skorran	skorranyn
-slumm	slumm
 smullish	smullish
 snaipyr	snaipyr
-sneih	sneih
-snug	snuggal
-soalley	soalley
 soaralagh	soaralagh
-sourinagh	sourinagh
 spyrrydoilaghys	spyrrydoilaghys
 sthrap	sthrap
-strollagh	strollagh
 surdey	surdey
-symm	symmyn
 taarit	taarit
 tanneen	tanneen
-teaymid	teaymidyn
 teih	teih
-teihyssagh	teihyssagh
-tessenane	tessenaneyn
-thortagh	thortagh
 toghteen	toghteen
-toghteyder	toghteyder
 tooish	tooish
 tortys	tortys
 traastey	traastey
-tunney	tunnaghyn
 turcaid	turcaid
 uddan	uddanyn
-ullag	ullag
 undaahagh	undaahagh
 unraghey	unraghey
-unsheeanagh	unsheeanagh
 varnish	varnish
 marvaanagh	varvaanee
 wheddyragh	wheddyragh
-yngin	ynginyn
-ynsheelraghey	ynsheelraghey
-çhaplyn	çhaplyn
-çhemmalagh	çhemmalagh
-çhuintys	çhuintys
 çhymsit	çhymsit
-bioghey	bioghey vioghey
+bioghey	bioghey
 stroialtys	stroialtys
-fysserree	fysserree
 shamrag	shamrag
 shaghrynys	shaghrynys
-seshoon	seshoonyn
 jeesaid	jeesaid
 fyshoayllee	fyshoayllee
 aignagh	aignagh
@@ -4287,10 +4235,8 @@ spittal	spittal spittalyn
 lhon	lhon lhonyn
 skeilt	skeilt skeiltey
 kaartgraafee	kaartgraafee chaartgraafee
-kiap	kip kiap
 beasagh	beasagh veasagh
 breearagh	breearagh vreearagh
-anney	annaghyn nanney
 nastey	nastaghyn nastey
 sheckter	sheckter heckter
 freeney	freeney freeniaghyn freenaghyn
@@ -4305,11 +4251,10 @@ bloose	bloose blooseyn
 cluic	cluicyn cluic
 moyrnagh	moyrnagh voyrnagh
 quallian	quallianyn whallian quallian
-console	consoleyn chonsoleyn chonsole
-furnish	furnish urnish
 kiune	kiune chiune
 sheshaghtagh	heshaghtagh sheshaghtagh
 çheorit	çheorit jeorit
+broit	broit broiet vroiet
 crogheydane	crogheydane chrogheydane
 rejiment	rejiment rejimentyn
 calcalys	calcalys chalcalys
@@ -4317,19 +4262,10 @@ speeikear	speeikear speeikearyn
 oraatoir	oraatoir oraatoiryn
 sladdagh	claddagh claddeeyn chladdagh
 cliaghteyr	chliaghteyr cliaghteyr cliaghteyryn
-pen	phen
 fockleoaylleeaght	fockleoaylleeaght
-kinneig	kinneigyn
 kroym	kroym
-mooaran	mooaran
-neuhastagh	neuhastagh
-neuheiltynagh	neuheiltynagh
 niauagh	niauagh
 foaddan	oaddan
-paagh	paagh
-geddin	geddin
-scrialtys	scrialtys
-fuinn	vuinn
 jeantys	jeantys
 livreys	livreys
 tennys	tennys
@@ -4337,13 +4273,11 @@ traghtal	traghtal
 jeeveanit	jeeveanit
 deynlaght	deynlaght
 ouryssagh	ouryssagh
-pye	pye
 accrys	accrys
 arreydagh	arreydee
 aghtinnium	aghtinnium
 scroig	scroig
 monocseed	monocseed
-sie	sie
 feoh	feoh
 gareydys	gareydys
 skeeragh	skeeragh
@@ -4351,7 +4285,6 @@ fairaigagh	fairaigagh
 feillagh	feillagh
 gild	gild
 skedjal	skedjal
-reilltagh	reilltagh
 trooreen	trooreen
 sheayn	sheayney
 dooishtid	dooishtid
@@ -4359,18 +4292,15 @@ lectraneaghys	lectraneaghys
 farvoalley	farvoalley
 velvad	velvad
 meechorrymid	meechorrymid
-gillid	gillid
 banceyraght	banceyraght vanceyraght
 docamadys	docamadys nocamadys
 camerey	camerey cameraghyn
-scaailley	scaailley scaaillaghyn
 cooag	cooag cooagyn
 skibbag	skibbag skibbagyn
 kionedeeagh	kionedeeagh chionedeeagh
 soylagh	soylagh hoylagh
 tharmane	tharmane tharmaneyn
 anvea	anvea anveayn
-taart	taartyn taart
 imleyder	imleyder imleyderyn
 glennee	glennee ghlennee
 cassit	cassit chassit
@@ -4380,10 +4310,10 @@ cleuinys	cleuinys chleuinys
 stiureydaght	stiureydaght stiureydaghtyn
 palçhey	palçhey phalçhey
 blod	blod bluit
-polaase	polaase polaaseyn pholaase
 frigaid	frigaidyn frigaid rigaid
 gaaue	gaaue gaauin ghaaue
 roih	roih roihaghyn
+giau	ghiau giau
 mynorgaanagh	mynorgaanee mynorgaanagh vynorgaanee
 rovreear	rovreear rovreearyn
 berreen	berreen berreenyn verreen
@@ -4391,25 +4321,23 @@ moar	moar moarit
 jinnair	jinnair jinnairyn yinnairagh
 canoin	canoin canoinyn
 tilgane	tilgane tilganeyn
+gaalagh	ghaalagh ghaalee
 roltage	roltage roltageyn
 jeelane	jeelane jeelaneyn
 brialtys	vrialtys brialtys
 perkin	perkin pherkin
-coagyr	choagyree coagyragh
 cost	chost costyn cost
 baljys	valjys baljys baljysyn
 perkyn	perkynyn pherkyn perkyn
 kaylif	kaylif chaylif kaylifyn
 deyll	deyil deyll deyill
 strilleen	strilleen trilleen strilleenyn
+baar	baarit baaryn maar marit
 noon	noon
 eggyssagh	eggyssagh
 jantyssaght	jantyssaght
-treealys	treealys
 ontoaylleeaght	ontoaylleeaght
-gour	gour
 cleaynagh	cleaynagh
-shibber	shibber
 ruissagh	ruissagh
 gruaie	gruaie
 obbraghys	obbraghys
@@ -4432,10 +4360,8 @@ pryssoonys	pryssoonys
 bentynagh	bentynagh
 roonagh	roonagh
 liuree	liuraghey
-broit	broit
 eddyrvoggyl	eddyrvoggyl
 aagherr	aagherrym
-raah	raah
 anleighalagh	anleighalagh
 rumbyl	rumbyl
 tendeilagh	tendeilagh
@@ -4443,12 +4369,9 @@ mangrove	mangrove
 bayrn	bayrn
 junt	junt
 aavuilltagh	aavuilltagh
-omer	omer
-reis	reis
 colloonagh	colloonagh
 sheealtaght	sheealtaght
 bundeil	bundeilit
-shang	shang
 prowaltagh	prowaltagh
 rooishtid	rooishtid
 suffragaid	suffragaid
@@ -4463,7 +4386,6 @@ meechredjuagh	meechredjuagh meechredjuee
 daawheeyl	daawheeylyn daawheeyl
 scruteyr	scruteyryn scruteyr
 crottag	crottag crottagyn
-tweet	tweetyn tweetal
 treshlen	treshlen treshlenyn
 condughteyr	condughteyr chondughteyryn
 croiaght	chroiaght croiaght
@@ -4475,17 +4397,14 @@ tharmaneagh	tharmaneagh harmaneagh
 spooill	spooilley spooillee
 farkyl	farkyl farkylyn
 thioll	thiolley thiollit
+mannor	vannor mannoryn
 barbaragh	barbaragh varbaragh
 garrastan	garrastan garrastanyn
 preaçheil	preaçheil phreaçheil
 aashag	aashag aashagyn
-cheb	heb hebagh
 raane	raane raaneyn
 speek	speek speekyn
 fraueoil	fraueoil raueoil
-farney	varney farnaghyn
-berr	berraghtyn merrin
-faillt	faillt aillt
 tesmad	tesmad hesmad
 cahnaght	cahnaght chahnaght
 sacsafone	sacsafone tacsafone
@@ -4493,9 +4412,11 @@ breagagh	breagagh vreagagh
 comissar	chomissar comissar
 frass	frass frassyn
 crayderaght	crayderaght chrayderaght
+urryssaght	urryssaght urrysaght
 bioyr	vioyr bioyr
 treishteilaght	treishteilaght hreishteilaght
 geodesagh	geodesagh geodesee
+jouyll	jouyll youyl jouyl
 eairkag	eairkagyn eairkag
 corryl	corryl corrylyn
 snaid	snaidyn snaid
@@ -4506,27 +4427,22 @@ sheeltaght	heeltaght sheeltaght çheeltaght
 thammag	thammag hammag thammagyn
 saggyrtys	saggyrtys taggyrtys
 parrad	parrad parradyn pharrad
-baar	baarit baaryn maar
 margeeaght	vargeeaght margeeaght
 jerkallagh	jerkallagh jerkallee yerkallagh
-caart	chaartyn caart caartyn
 myrneen	vyrneen myrneen
 crayder	crayder crayderyn chrayderyn
+miolee	miolaghey miolagh
 macaw	macaw macawyn
 jeelaad	jeelaad jeelaadey jeelaadit
 neuellanagh	neuellanagh
-chiarn	chiarn
 cloagey	cloagey
 stubbin	stubbin
-fyssyree	fyssyree
 toght	toghtey
-bassag	bassag
 snooker	snooker
 ashlinagh	ashlinagh
 craaynagh	craaynagh
 lhongvrishey	lhongvrishaghyn
 aaniartaghey	aaniartaghey
-anjeeal	anjeeal
 anvroie	anvroie
 aggagh	aggagh
 deinagh	gheinee
@@ -4535,9 +4451,7 @@ fainnagh	fainnagh
 fushag	fushag
 faasaagagh	faasaagagh
 sclate	sclate
-laggee	laggaghey
 guint	guint
-puss	puss
 dwoaie	dwoaie
 coheshaghtys	coheshaghtys
 cooyrteyr	cooyrteyr
@@ -4561,19 +4475,14 @@ leejoon	leejoon
 niagh	niaghyn
 meoiragh	meoiragh
 algeerey	algeerey
-enmysit	enmysit
 greme	greme
-robot	robotyn
-branlaadys	branlaadys
 aalhiemmaght	aalhiemmaght
 torpaid	torpaid
 clistagh	clistagh
 reajyssagh	reajyssagh
 curmeydagh	curmeydagh
-rank	rankyn
 tromman	tromman
 treeghaagh	treeghaagh
-chaghteraght	haghteraght
 kiaulleeaght	kiaulleeaght
 sonreeaght	sonreeaght
 ryddimagh	ryddimagh
@@ -4582,8 +4491,6 @@ failtagh	failtagh
 fea	fea
 eddyrinsh	eddyrinsh
 caabylagh	caabylagh
-castaght	castaght
-fasn	asnagh
 pedryl	pedryl
 nicoteen	nicoteen
 kelk	kelk
@@ -4592,13 +4499,9 @@ jeihoil	jeihoil
 çheeroydjagh	çheeroydjagh
 tranlaasagh	tranlaasagh
 jeebyrtagh	jeebyrtagh
-arbyllagh	arbyllagh
 sniaghtagh	sniaghtagh
-form	formyn
 ainjyssagh	ainjyssagh
 caaynt	caaynt
-neayragh	neayragh
-goail	goail
 kiaullaneagh	kiaullaneagh
 meechraueeaght	meechraueeaght
 niaghan	niaghan
@@ -4612,7 +4515,6 @@ bolgit	bolgit
 taishbyner	taishbyner
 spoiy	spoiy
 follan	follan
-chiaghtoo	hiaghtoo
 rolteenys	rolteenys
 deyrsnys	deyrsnys
 baanrit	baanrit
@@ -4625,7 +4527,6 @@ benaeglagh	benaeglee
 skedjalley	skedjalley
 retrick	retrick
 aighoil	aighoil
-ineen	ineen
 amreiltagh	amreiltagh
 neuchiangltagh	neuchiangltagh
 noanagh	noanee
@@ -4633,7 +4534,6 @@ lynks	lynks
 greimmag	greimmag
 fasteen	fasteen
 holter	holter
-soogh	soogh hoogh
 freaylley	freaylley reaylley
 barrantoilid	varrantoilid barrantoilid
 soalt	soailt soalt
@@ -4654,25 +4554,23 @@ freggyrtaght	reggyrtaght freggyrtaght
 kayeeagh	kayeeagh chayeeagh
 mairagh	vairagh mairagh
 cumraagys	cumraagys chumraagys
-lhiggeyder	lhiggeyder lhiggeyderyn
 tapeish	tapeish tapeishyn
 beashnyseyr	veashnyseyr beashnyseyr
 preevaadjys	preevaadjys phreevaadjys
 keynnagh	keynnee keynnagh
 therapey	therapey therapaghyn
-soieaghey	soieaghey hoieaghey
 brigaid	brigaid vrigaid
-cheid	cheid heid
 coirrey	coirrey coirraghyn
 doarn	doarn duirn
 foill	foill foiljyn
+coardailagh	choardailagh coardailee
 imleig	imleig imleigyn
 cruick	cruick chruick
-crooag	crooagyn crooag
 finneig	finneigyn finneig
-nast	nast nastagh
 tarchuirreyder	tarchuirreyder tarchuirreyderyn
+gollagagh	gollagagh gollageagh
 dhiane	dhianeyn ghianeyn
+jyst	jystyn yyst
 sheeansey	sheeansey sheeansaghyn
 moidjyn	voidjyn moidjyn
 reeoilid	reeoilid reeoilidyn
@@ -4685,7 +4583,6 @@ lorree	lorree lorreeyn
 mainshtyraght	mainshtyraght vainshtyraght
 slayntoil	slayntoil layntoil
 blennick	blennick vlennick
-tooran	tooran tooranyn
 carpad	carpad charpad
 kialgagh	chialgagh kialgagh
 moylleyder	moylleyder voylleyderyn
@@ -4695,19 +4592,14 @@ kiarkys	chiarkys kiarkys
 talleyder	talleyderyn talleyder
 cott	gott cott
 treead	treead treeadyn
+gunneyder	gunneyderyn ghunneyder
 vacseen	vacseen vacseenyn
+babbaney	babbanaghyn vabbaney
 failleydagh	failleydee failleydagh
-crogh	crogh chrogh
 torçhagh	torçhagh horçhee
-kiartagh	chiartagh kiartagh
 aaronseyder	aaronseyder aaronseyderyn
 leayrid	leayrid leayridyn
-polo	bolo pholo
-fooag	fooagyn fooag
-gliooneen	gliooneen gliooneenyn
-creoie	creoie chreoie
 mayl	mayl maillee
-boir	boir boiree moiragh
 fedjag	fedjagyn edjag fedjag
 brah	vrah brahit brah
 craid	craid craidey chraidagh
@@ -4716,20 +4608,16 @@ feagh	eagh feagh neagh
 shansyleyraght	çhansyleyraght hansyleyraght shansyleyraght
 kesmad	kesmad kesmadyn chesmad
 coraail	choraail coraail choraailyn
-bochillaght	bochillaght bochillagh
+bochillaght	bochillaght
 sheyad	sheyad
 creenaght	creenaght
 lhieh	lhieh
 elgyssagh	elgyssagh
 paa	paa
 anjee	anjee
-urryssaght	urryssaght
 priseil	priseil
 penisillin	penisillin
-anchorragh	anchorragh
-urrysaght	urrysaght
 firrinaght	firrinaght
-shooill	shooill
 ooastyr	ooastyryn
 tuittymys	tuittymys
 kinjaght	kinjaght
@@ -4739,7 +4627,6 @@ laggagh	laggagh
 gobbagh	gobbagh
 coillaragh	coillaragh
 jallyn	jallyn
-merre	merre
 feoiltys	feoiltys
 yeearreydys	yeearreydys
 enmysaght	enmysaght
@@ -4752,17 +4639,13 @@ crockanys	crockanys
 fuillaghtys	fuillaghtys
 streebeeys	streebeeys
 homocheintys	homocheintys
-çhymbyl	çhymbyl
 planneyder	planneyder
 retrickee	retrickee
 çhengeyder	çhengeyder
 gengeyr	gengeyr
 stroialtagh	stroialtagh
 eelipsoyd	eelipsoyd
-miol	miolagh
-janoo	janoo
 tost	tost
-focus	ocus
 talkeyder	talkeyderyn
 mooads	mooads
 frankium	frankium
@@ -4778,33 +4661,23 @@ osmium	osmium
 scandjum	scandjum
 yttrium	yttrium
 protaghtinnium	protaghtinnium
-barb	barb
 fark	farkee
 gypsum	gypsum
 starkey	starkey
-bannag	bannagyn
 ammyssagh	ammyssagh
 gaskeydagh	gaskeydagh
-aghtallagh	aghtallagh
 gleashaghtys	gleashaghtys
-feiy	feiy
 aachaignagh	aachaignagh
 feayrit	feayrit
 dooid	dooid
 neuaash	neuaash
 ylrey	ylrey
-rowl	rowlal
 meeammyssagh	meeammyssagh
 trooaneaghtagh	trooaneaghtagh
 keint	keint
-neuvaghtallagh	neuvaghtallagh
-jouyll	jouyll
 saynt	saynt
-farrar	farrar
 plaiynt	plaiyntyn
 caays	caays
-kiartee	chiartee
-mandrake	mandrake
 leeideilys	leeideilys
 masteen	masteen
 cuishley	cuishley
@@ -4818,26 +4691,19 @@ olkyssagh	olkyssagh
 readan	readan
 scammalt	scammalt
 mynchoontey	mynchoontey
-kianglit	kianglit
 recortysser	recortysser
 keiltynagh	keiltynagh
 messoil	messoil
 çhionnag	çhionnagyn
-kort	gortyn
 çhellvaneys	çhellvaneys
 rimmey	rimmey
 slanechreckeyder	slanechreckeyderyn
-uail	uail
 çhaghterys	çhaghterys
-cord	cordail
 jeerid	jeerid
 tork	tork
 bwaagaght	bwaagaght
-mwing	vingyn
 seihlt	seihlt
 niumoan	niumoan
-feeam	feeam
-plantal	plantalyn
 antraks	antraks
 amrid	amrid
 maynrys	maynrys
@@ -4846,98 +4712,68 @@ keoie	keoie
 sheealagh	sheealagh
 slongan	slongan
 skeet	skeet
-lhiannagagh	lhiannagagh
 shoushan	çhoushan
 crammanagh	crammanagh
 droopeen	droopeenyn
 speiy	speiy
 mamm	mammyn
 plooreen	plooreen
-milljan	milljan
 caffeen	caffeen
 jeiragh	jeiragh
 skeaban	skeaban
-caign	caignee
-sooillagh	sooillagh
 shampane	shampane
-troagyr	troagyraght
 tannys	tannyssyn
 carob	carob
 sheekagh	sheekagh
-giau	giau
 turban	turban
 cruitçh	cruitçh
 cruitçheragh	cruitçheragh
 fiddyl	fiddyl
 mandalyn	mandalyn
-colaik	colaik
 pumkin	pumkin
 noteyr	noteyr
 raccoon	raccoonyn
 ardreiltagh	ardreiltagh
 erreeish	erreeish
 faasaag	faasaag
-chemmal	hemmal
 noght	noght
 ommidagh	ommidagh
-arraght	arraght
 anaasoil	anaasoil
 plead	pleadeil
-gollagagh	gollagagh
-join	yoin
 cainleyr	cainleyryn
 giffag	giffagyn
 folmit	folmit
-aghinagh	aghinagh
-commyssey	commyssey
 arreydys	arreydys
-jyst	jystyn
 kiangleyder	kiangleyder
-shliee	shliee
 mwyllarys	mwyllarys
 limfagh	limfagh
-pollyn	pollyn
 crea	chrea
 ooilit	ooilit
 focasagh	focasagh
 meeteil	meeteil
-brann	brann
-fess	fess
-fritlag	fritlag
 sellar	sellar
-foadd	foaddit
-assaaragh	assaaragh
-saineen	saineen
 hetracheintyssagh	hetracheintyssagh
-pearl	phearl
 anreiltagh	anreiltagh
 beealag	beealag
 screeblagh	screeblagh
-shooyll	shooyll
 gollage	gollage
 ardghoo	ardghoo
 ynrickys	ynrickys
-script	scriptyn
 meegrafoyn	meegrafoynyn
 obbraidee	obbraidee
-kiarneen	kiarneenyn
 clinicoil	clinicoil
 jeirkagh	jeirkagh
 jymmoose	jymmoose
 shickeeatragh	shickeeatragh
 coronavirus	coronavirus
-cannyssagh	cannyssagh
 lowanse	lowanse
 gortaghey	gortaghey
 keishtey	keishtaghyn
 myskidagh	myskidagh
 stroak	stroak
 sneeuane	sneeuane
-lhiannee	lhiannaghey
 anlught	anlught
 croshag	croshag
-gaalagh	ghaalee
-gunneyder	gunneyderyn
 akeraght	akeraght
 sterrymagh	sterrymagh
 fuinneyder	fuinneyder
@@ -4945,23 +4781,16 @@ meaineyder	meaineyderyn
 jiulean	jiulean
 shaner	shaner
 sonaid	sonaidyn
-skilleig	skilleigyn
 trombone	trombone
 skeolley	skeolley
 errooid	errooid
 biootane	biootane
-shiaulteyragh	shiaulteyragh
-oayllaashagh	oayllaashagh
-fou	fou
-babbaney	babbanaghyn
 arkys	arkys
 riftan	riftanyn
-miolee	miolaghey
 loghtagh	loghtagh
 pillar	pillaryn
 raifyl	raifyl
 aascellagh	aascellagh
-streel	streel
 sestet	sestet
 ymskeaylley	ymskeaylley
 sniem	sniem
@@ -4969,35 +4798,29 @@ keirdaght	keirdaght
 cruinnane	cruinnane cruinnaneyn
 neughlennid	neughlennid neughlennidyn
 slummey	slummaghyn slummey
-feddagh	eddagh feddagh
-jouyl	youyl jouyl
 caraig	caraig caraigyn
+truck	truck truckyn
 eoylley	eoylley eoyllaghyn
 aeroabagh	aeroabee aeroabagh
-poll	phollys pholl
 cairagh	chairagh cairagh
 kereenagh	chereenagh kereenagh
 boglee	bogleeyn boglee
 bolvaneagh	volvaneagh bolvaneagh
 cleeauagh	cleeauagh chleeauagh
 snaueyder	snaueyderyn snaueyder
+teiyder	teiyderyn seiyder
+curtan	churtan curtanyn
 lhuingysser	lhuingysser lhuingysseryn
-giarreyder	giarreyderyn giarreyder
+baboon	baboon baboonyn
 oltooan	oltooanit oltooan
-baill	baill maill
 cronchor	chronchor cronchor
 prelaid	prelaid prelaidyn
-dooghysagh	ghooghysagh dooghysagh
-clist	clist chlist
 meeinee	meeinaghey meeinit
 crockan	crockan crockanyn
 shleeu	shleeuee leeu
 shennayragh	shennayragh hennayragh
-taal	taal taalyn
-teaymagh	teaymagh heaymagh
 sadagh	sadee sadagh
 criticoil	criticoil chriticoil
-deamagh	deamagh gheamagh
 connspeagh	connspeagh connspeaghyn
 kiebbey	chiebbey kiebbey
 geodeseeaght	geodeseeaght gheodeseeaght
@@ -5009,44 +4832,31 @@ bannoo	bannooyn bannoo
 colbagh	colbagh colbeeyn
 crub	crub crubbyn
 anchreest	anchreest anchreesteenyn
-attey	attey atteeyn
-juail	yuail juail
-frasseeagh	frasseeaghyn rasseeagh
-trappagh	drappee trappagh
 kidrys	chidrys kidrys
-keay	keay cheay
-eem	neem eem
 gluttyn	gluttyn gluttynyn
-scan	scaney scanaghyn
 keshagh	keshagh cheshagh
 poggaid	poggaidyn poggaid
-callinagh	callinagh challinagh
 buinneyder	buinneyder buinneyderyn
 keshleen	cheshleen keshleen
-girrid	girrid ghirrid
 jargan	jargan jarganyn
 battree	battree battreeyn
 cliejeen	cliejeenyn cliejeen
+credjaltagh	chredjaltee chredjaltagh
 sporran	sporranyn sporran
-kereneen	kereneen chereneen
 boulleraght	voulleraght boulleraght
 seaghyn	teaghyn seaghyn
 taiphoon	taiphoon taiphoonyn
+jingit	jingit yingit
 keeaghagh	cheeaghagh keeaghagh
 waggon	waggon waggonyn
-fieaumanagh	fieaumanee fieaumanagh
-coayll	goayll coayll
-shleh	leh shleh
+potash	potash photash
 oural	ouralley oural
 plinthey	plinthey phlinthey
-broiet	broiet vroiet
 ansoor	ansooryn ansoor
 losteyder	losteyder losteyderyn
 bonkan	vonkan bonkan
-caayneyder	chaayneyderyn caayneyder
 glonnoil	glonnoil ghlonnoil
 aanoagh	aanoaghit aanoagh
-joarrey	joarrey joarraghyn
 jeir	jeir jeiryn
 shallid	shallid shallidyn
 creatlagh	creatlagh chreatlagh
@@ -5066,21 +4876,16 @@ trasnee	hrasnaghey trasnaghey
 cruitçhchoardey	cruitçhchoardaghyn cruitçhchoardey
 soailleeaght	toailleeaght soailleeaght
 gloyroil	gloyroil ghloyroil
-çhent	hent çhentyn
-beaynchrooagh	beaynchrooagh
 goanlyssagh	goanlyssagh
 keylann	keylann
 maail	maail
 coloayrtysagh	coloayrtysagh
 feeaghanagh	feeaghanee
-baylee	vayleeyn
-ward	wardyn
 sheeyntane	sheeyntane
 peccoil	peccoil
 dorrin	dorrinyn
 boggoil	boggoil
 feayraght	feayraght
-meadyr	meadyr
 gleckoil	gleckoil
 skibbyltys	skibbyltys
 magnaid	magnaid
@@ -5089,34 +4894,25 @@ reealtys	reealtys
 gleck	gleckey
 symneyder	symneyder
 raih	raiee
-lajeree	lajerys
 lhonglann	lhonglannyn
 credjoonaght	credjoonaght
-erbaghtallys	erbaghtallys
 trughanys	trughanys
 fraueoilaght	fraueoilaght
 treealaght	treealaght
 gaselle	gaselle
 aarleyder	aarleyderyn
 scoald	scoaldey
-truck	truckyn
 breckan	breckan
 gobbag	gobbagyn
-mannor	mannoryn
-coardailagh	coardailee
-ouyrys	ouyrys
 aileagh	aileagh
 cleunys	cleunys
 baarelagh	baarelagh
 çhymmyltagh	çhymmyltagh
 keyllagh	keyllagh
-yndyr	yndyragh
 aaghiennaghtyn	aaghiennaghtyn
 moalit	moalit
 keeayllid	keeayllidyn
-cap	capyn
 slissag	slissagyn
-preevaaidjagh	preevaaidjagh
 chillee	hillee
 semaphore	semaphore
 sabbad	sabbad
@@ -5129,23 +4925,16 @@ eairkan	eairkan
 brollagh	brollagh
 alk	alk
 dobberan	dobberan
-voltagh	voltee
 beealerey	beealerey
-truitlag	truitlag
 shennskyl	shennskyl
 corvaal	corvaal
 feayshlit	feayshlit
-teiyder	teiyderyn
 neufailleydys	neufailleydys
 çhynskylaght	çhynskylaght
-erroo	errooyn
 doaltattymagh	doaltattymagh
 meeviallys	meeviallys
 gedjey	gedjey
-doltys	doltys
 consyllaght	consyllaght
-poblaght	poblaghtyn
-roort	roort
 çhellegrafagh	çhellegrafagh
 streeanaght	streeanaght
 greaseeaght	greaseeaght
@@ -5154,12 +4943,9 @@ lamprey	lampraghyn
 neuvaghagh	neuvaghagh
 faasrey	faasrey
 doccarys	doccarys
-frough	frough
 tushtaght	tushtaght
 covooinjerys	covooinjerys
-polaasee	polaaseeyn
 recorteyder	recorteyderyn
-mealaastey	mealaastey
 shiaulteyrys	shiaulteyrys
 daayt	daayt
 spyrrydagh	spyrrydagh
@@ -5180,11 +4966,7 @@ lauee	lauee
 polonium	polonium
 antimoan	antimoan
 torcan	torcan
-heurin	heurinyn
-cloareen	cloareen
-yiarnee	yiarnaghey
 yiarnagh	yiarnagh
-sarocseed	sarocseed
 indjum	indjum
 thallium	thallium
 shellainium	shellainium
@@ -5230,10 +5012,7 @@ nobelium	nobelium
 mendelevium	mendelevium
 nepçhunium	nepçhunium
 roobyl	roobyl
-traaghan	traaghan
 oainjyragh	oainjyragh
-mar	marit
-liehaghys	liehaghys
 çherraghtyn	herraghtyn
 magnaidaghey	magnaidaghey
 tanjent	tanjentyn
@@ -5243,31 +5022,17 @@ boirrit	boirrit
 lensey	lensey
 uncheillaghys	uncheillaghys
 neulheiltys	neulheiltys
-laggeyder	laggeyder
-myngyr	vyngyragh
 kegeesh	kegeesh
-doorey	dooraghyn
-lheamys	lheamys
-glast	glast
-binnid	vinnidyn
 frioosagh	frioosagh
-aslane	aslane
 trooragh	trooragh
 astroayllee	astroayllee
 neuchialgagh	neuchialgagh
-dress	dressyn
 shingaarey	shingaaraghyn
-moll	moll
-baarail	baarailyn
 coptyr	coptyr
 osoan	osoan
 laineyr	laineyr
-reailleyder	reailleyder
 furrym	furrym
-focklee	ockleeagh
 sheeanaght	sheeanaght
-neuchoard	neuchoardail
-plug	phlug
 keirdeeaght	keirdeeaght
 danjeyr	danjeyr
 jeelt	jeelt
@@ -5277,58 +5042,37 @@ earisheraght	earisheraght
 mwyllaragh	mwyllaragh
 croutagh	croutagh
 aahellooderys	aahellooderys
-scudlagh	scudlagh
 treishteilys	treishteilys
-fargagh	fargagh
 feeudagh	feeudagh
 curteish	curteish
 caabyr	caabyryn
-fysseraght	fysseraght
-neuammyssagh	neuammyssagh
 ardys	ardys
 staydoilagh	staydoilagh
 polt	polt
 joarreeaght	joarreeaght
-troggallagh	troggallagh
 lhiannooagh	lhiannooagh
 brockeyr	brockeyr
 dubbey	dubbaghyn
 shelgeraght	shelgeraght
 smuir	smuir
-sproghan	sproghanyn
-folmee	olmys
-currey	currey
 scruppylagh	scruppylagh
-feeshag	feeshag
-geal	geal
 apocryphoil	apocryphoil
 brooinney	brooinney
 dridder	dridder
 baaghtagh	baaghtagh
 spore	sporeyn
-shollaney	shollaney
 slouree	sloureeyn
 obbaltagh	obbaltagh
 çhaghnoayllee	çhaghnoayllee
-tuarymagh	tuarymagh
-brishtag	brishtag
-mwane	mwaneyn
 creeoilid	creeoilid
-dooraght	dooraghtyn
-astraghey	astraghey
 foalsid	foalsidyn
-feaynys	feaynys
 meainoayllys	meainoayllys
-singlaid	singlaidyn
-carbeig	carbeig
 releef	releef
 freggyraght	freggyraght
 shimmeadraght	shimmeadraght
 shlissag	shlissagyn
 rovreearagh	rovreearagh
-onid	onid
 cooinaghtagh	cooinaghtagh
-caaoil	caaoil
 mianagh	mianagh
 feaysleyder	veaysleyderyn
 tilgeyr	tilgeyryn
@@ -5337,32 +5081,23 @@ ymmyrçh	ymmyrçh
 sheabrey	sheabrey
 shappeyder	shappeyder
 covooinjeragh	covooinjeragh
-maaigagh	maaigagh
 covroojagh	chovroojagh
 claaseyr	claaseyr
 colhiabbagh	colhiabbagh
-lagg	lagg
 asslayntagh	asslayntagh
 sluggid	sluggid
 lheiy	lheiy
 jeigh	jeigh
-sheeabyn	sheeabyn
 kialgeyragh	kialgeyragh
 laair	laair
-saveenys	saveenys
 sheadanagh	sheadanagh
 rinkey	rinkey
-coolley	coollaghyn
-brack	brack
-brattag	brattag
 scraa	scraa
 plaastyr	plaastyr
 neuymmyrçhagh	neuymmyrçhagh
 captanys	chaptanys
 sidooraght	sidooraght
-creoilagh	creoilagh
 kiarklagh	kiarklagh
-stait	stait
 fooilliagh	fooilliagh
 farchrackan	farchrackan
 pragmatagh	pragmatagh
@@ -5382,12 +5117,10 @@ wagaantagh	wagaantagh
 nabooagh	nabooagh
 staddagh	staddagh
 lommeyder	lommeyderyn
-frapperaght	rapperaght
 bwilleen	bwilleen
 crottal	crottalyn
 flagoon	flagoon
 pollinee	pollinaghey
-slieh	slieh
 ketçhup	ketçhup
 goord	goord
 drunt	druntyn
@@ -5398,7 +5131,6 @@ kenjallys	chenjallys
 jea	yea
 tartragh	tartragh
 sliss	slissyn
-stroan	stroanyn
 bayreen	bayreen
 arroghyr	arroghyr
 liargagh	liargagh
@@ -5415,37 +5147,26 @@ slayntagh	slayntagh
 pleat	pleatyn
 greasee	greasee
 juit	juit
-taggad	taggad
 miasmagh	miasmagh
 seaghnee	seaghnit
-baboon	baboonyn
 capeen	capeen
-bussallagh	bussallagh
 mactullagh	mactullagh
-thurrick	thurrick
 bundeiler	bundeiler
-scroddagh	scroddagh
 ahjioogh	ahjioogh
 readanagh	readanagh
 glasheen	glasheen
-fadeyraght	fadeyraght
 ead	ead
 camphor	camphor
-çhymmyltey	çhymmyltaghyn
 shivaid	shivaid
 çhimpansee	çhimpanseeyn
 tannystys	tannystys
-jaght	jaghtit
 monagraf	monagrafyn
 kioob	chioobyn
 greigh	greighey
-ceautagh	ceautagh
 jymmoosagh	jymmoosagh
 marvaanaght	marvaanaght
 marvaanys	marvaanys
 graynoil	graynoil
-surdremagh	surdremagh
-ayraght	ayraght
 laanid	laanid
 feminee	feminee
 dooblag	dooblag
@@ -5453,11 +5174,9 @@ curleid	curleid
 jastanagh	jastanagh
 kiareyder	kiareyder
 akerit	akerit
-fledjyn	fledjyn
 burdoge	burdogeyn
 prayn	praynyn
 rolt	rolt
-rontage	rontage
 fotosfeir	fotosfeir
 wardoon	wardoon
 anoayllys	anoayllys
@@ -5466,66 +5185,44 @@ bee'm	bee'm
 eit	eit
 mynthey	mynthey
 opossum	opossum
-gennish	gennish
-fannidys	fannidys
-ingyr	ingyr
-oasht	oashtyn
 infinnidagh	infinnidagh
 dorryser	dorryser
 craagh	craagh
 tankeyr	tankeyryn
 aiee	aiee
-knock	chnock
-creen	creen
-rheynnydys	rheynnydys
 garg	garg
 bwilloght	bwilloght
-fiosagh	fiosagh
 laggin	laggin
 treoghan	hreoghan
 anchinjagh	anchinjagh
-credjaltagh	chredjaltee
 karreyder	karreyder
 fardailagh	fardailagh
 kiaullaneyder	kiaullaneyder
 studeyragh	studeyragh
 doarnane	doarnane
 wollad	wolladyn
-spagey	spagey
 foilleyr	foilleyryn
-sooaghan	sooaghan
 meereen	meereen
 baarnagh	baarnee
 shaslagh	shaslagh
 aahoshiaghey	aahoshiaghey
-fyrrynagh	fyrrynee
-jeshal	jeshal
-rahgyl	rahgyl
 countee	countee
-cartage	cartage
 troshid	troshid
 steip	steip
 sonnad	sonnadyn
-reuyr	reuyrey
 ollooscoillaght	ollooscoillaght
 snaiean	snaieanyn
-unskelf	unskelfyn
 parafeen	parafeen
 pituitagh	pituitagh
 limfey	limfey
 ahlea	ahlea
-feh	fehyn
 drillin	drillinyn
 lectree	lectrit
 stroinagh	stroinee
 shismey	çhismey
-sheelane	sheelaneyn
-bleddyr	bleddyr
-costalagh	costalagh
 siyr	hiyr
 pishag	pishagyn
 jeeys	jeeys
-psalm	psalmyn
 mergagh	mergagh
 lhiaseyder	lhiaseyderyn
 roobeen	roobeen
@@ -5536,37 +5233,25 @@ booag	booag
 earrey	earrey
 sulfait	sulfait
 dramane	dramane
-joanlagh	joanlagh
 gonad	gonad
 fockleyrys	fockleyrys
-tallee	tallit
-carragh	carragh
-rann	rann
-keayll	keayllyn
-mullag	mullagyn
 allerjee	allerjeeyn
-corpeen	chorpeenyn
 shleeast	leeast
 shastaght	shastaght
 daunsin	daunsin
 bollad	bollad
 toarey	toaraghyn
-watt	wattyn
 heraldys	heraldys
-potacaraght	potacaraght
 neese	neese
 pensyl	pensyl
 crontagh	crontagh
 apostrophee	apostrophee
-reiltane	reiltane
 ethicoil	ethicoil
 teim	teim
 fashan	fashan
-gollageagh	gollageagh
 tinshur	tinshuryn
 eiyreyder	eiyreyder
 ermyn	ermynyn
-ynvaartey	ynvaartey
 aaheet	aaheet
 gramafone	gramafone
 sheeanal	sheeanal
@@ -5574,43 +5259,27 @@ pishin	pishin
 sigar	sigar
 molteyr	molteyr
 flideragh	flideragh
-ughtvoalley	ughtvoalley
-fadeyrys	fadeyrys
 soddag	soddag
 smarage	smarageyn
 sooie	sooie
 mrastyr	mrastyr
-taffee	taffee
-kirbyl	kirbyl
 kenjal	kenjal
-jioarey	jioarey
 damaskagh	damaskagh
-graag	graagyn
-cab	cabyn
 cliaght	cliaghtee
 granganagh	granganagh
 ruillickeyr	ruillickeyr
 cosheyrooisht	cosheyrooisht
-bungalow	vungalowyn
 elgys	elgys
-bolgagh	volgee
-gioaldee	gioaldit
 riyr	riyr
-neuloghtagh	neuloghtagh
-pulgeydory	pulgeydory
 bwoyagh	bwoyagh
 eamaghey	eamaghey
-curp	curpyn
 fockleyreen	fockleyreen
-puttey	puttey
 sadaghys	sadaghys
 skee	skee
 kiaulleeagh	kiaulleeagh
 cheet	cheet
 ferroogh	ferrooghyn
-scrie	scrial
 rosag	rosagyn
-smarrey	smarrey
 pluck	pluckey
 figgeen	figgeen
 pluggey	pluggaghyn
@@ -5619,11 +5288,7 @@ ymmodagh	ymmodagh
 dovergit	dovergit
 custameyr	custameyryn
 miandagh	miandagh
-jelliu	jelliu
 glieemianagh	glieemianagh
-faagailagh	faagailee
-kynn	kynn
-solley	solley
 eillit	eillit
 pashagh	pashagh
 porslyn	porslyn
@@ -5633,44 +5298,28 @@ caddoyd	caddoyd
 lhiastagh	lhiastagh
 aagherrit	aagherrit
 taksee	taksee
-gioldeeaght	gioldeeaght
-craader	craader
-geamneeaght	geamneeaght
-kiaullanee	kiaullanaghey
 accanagh	accanee
 neuhaitnysagh	neuhaitnysagh
 voteyr	voteyryn
 kiuttag	kiuttag
-fanntagh	fanntagh
 serfagh	serfee
-crie	crie
-feaysleydys	feaysleydys
 mimmey	mimmey
 foalsee	foalsaghey
 seihltagh	seihltagh
 lambaanagh	lambaanagh
 mwarree	mwarree
-kesteyder	kesteyder
 breag	breagyn
 purgaid	purgaid
 scooir	scooirey
 lioaraghan	lioaraghan
 poinsh	poinsheil
 prismagh	prismagh
-lhemyn	lhemyn
 corveeyl	corveeylyn
-croagan	croaganyn
 taffeta	taffeta
 braggartee	braggartaghey
-doolaneagh	doolaneagh
-faghid	faghid
-labbree	labbreeyn
-shaghrane	shaghraneyn
 meerioose	meerioose
 colaashtagh	colaashtagh
-caboon	caboon
 muilteen	muilteen
-freaynagh	reaynagh
 kiog	kiogyn
 flid	flid
 oastey	oastey
@@ -5680,48 +5329,33 @@ fortan	fortan
 amateyr	amateyr
 impressionaghys	impressionaghys
 linneydeyrys	linneydeyrys
-gyere	gyere
-laddoge	laddoge
 crokay	crokay
-naisht	naishtit
 eadolys	eadolys
 credjoonit	credjoonit
 dooyt	dooytyn
 meshtallys	meshtallys
-daahder	ghaahder
 neuspeeideilagh	neuspeeideilagh
 companaght	companaght
 aascellaght	aascellaght
-teaymey	teaymey
 gauin	ghauin
 ookalaailee	ookalaailee
 skillad	skillad
 nymphagh	nymphagh
-osney	osnaghyn
 jargallys	jargallys
 dragoon	dragoon
-bagatelle	bagatelle
-piggylit	piggylit
-speilt	speiltyn
-çhymlee	çhymleeyn
 baysh	baysh
 meeinid	meeinid
 streeuailtagh	streeuailtagh
-glooid	ghlooid
 assaar	assaar
 anappee	anappee
 canniblagh	canniblagh
-straaid	straaidyn
 anooasle	anooasle
 scriptyragh	scriptyragh
 leighoilys	leighoilys
 rouan	rouanyn
 bink	bink
 miljeyder	miljeyder
-loshtey	loshtey
-tiarkaght	tiarkaght
 clippeyr	clippeyr
-creoiys	creoiys
 arkyssagh	arkyssagh
 gliminagh	gliminagh
 neuagglagh	neuagglagh
@@ -5730,61 +5364,37 @@ persoonee	persoonit
 macaintagh	macaintagh
 boorsagh	boorsagh
 çhellegram	çhellegram
-anloaghtys	anloaghtys
 scarreyder	scarreyderyn
-galaantagh	galaantagh
-jummallagh	jummallagh
-jeeltys	jeeltys
 spollag	spollagyn
-potash	photash
 stratafeyr	stratafeyr
 feeackleyr	feeackleyr
 cogherjys	cogherjys
-lainoil	lainoil
-curtan	curtanyn
 kiaulldrameydagh	kiaulldrameydagh
 neuhickyrys	neuhickyrys
 kicklipaidagh	kicklipaidagh
 onnoree	onnorit
 coasan	coasan
 treechoshagh	treechoshagh
-figgan	igganyn
-boggys	boggys
 kiunys	chiunys
 lossyr	lossyr
 traileyr	traileyr
-girr	girrit
 earrooaghtagh	earrooaghtagh
 eesotoypagh	eesotoypagh
 clougraafagh	clougraafagh
-barganeagh	barganeaghyn
-stooaltee	stooaltaghey
-stroolinnagh	stroolinnagh
 keshalagh	keshalagh
-correyder	correyder
-callee	callee
 veeoiley	veeoiley
 pleadeyr	pleadeyr
-charbaa	harbaa
 aghlagh	aghlagh
-staiy	staiy
-boggysagh	boggysagh
 shenndeeaght	çhenndeeaght
 kerragh	kerragh
-basht	basht
 sondagh	sondagh
-cheyoo	heyoo
-sevreain	sevreain
 steelys	steelys
-anveanagh	anveanagh
 riggin	riggin
 beaynid	beaynid
 neuchyndagh	neuchyndagh
 faskule	faskuleyn
-seaghnagh	seaghnagh
 beaynee	beayneeyn
 kioorad	kioorad
-fanneyder	anneyderyn
 cliweder	cliweder
 iuderagh	iuderagh
 mastodon	mastodon
@@ -5792,95 +5402,56 @@ troiddagh	troiddagh
 mieys	mieys
 commisaraght	commisaraght
 stroieder	stroiederyn
-shualtagh	hualtee
 graadaghey	graadaghey
 sheckterys	sheckterys
 capitlaghey	capitlaghey
-seiyder	seiyder
 spiosee	spiosit
-fest	festit
-dolteynys	dolteynys
 maarderys	maarderys
 loghtanagh	loghtanagh
 buitçheraght	buitçheraght
 valse	valseyn
 polkey	polkaghyn
 masoorkey	masoorkaghyn
-milleen	milleen
 toghyr	toghyr
 imneagh	imneagh
 mynimmeeaghtyn	mynimmeeaghtyn
 garaghtagh	garaghtagh
-quigg	quiggyn
-plandailee	plandailee
 penneyr	penneyr
-sheeyntaght	sheeyntaght
 rouaill	rouailley
 pooarit	pooarit
-rhollan	rhollan
 goanlys	goanlys
 neulhaihagh	neulhaihagh
-liebage	liebage
 teeal	teeal
 aggindagh	aggindagh
 lonragh	lonragh
-crow	crowal
 neuarryltagh	neuarryltagh
-groamey	groamey
 moirys	moirys
 breim	breimeragh
-lhuirid	lhuirid
-niaght	niaght
 naightanee	naightanee
 naightphabyr	naightphabyr
 treanagh	treanee
 jalloonys	jalloonys
-craght	craght
 marçhanys	marçhanys
-conrieughid	conrieughid
 meeoil	meeoil
-breeagh	breeagh
 feeaihagh	feeaihagh
 leaghteyrys	leaghteyrys
-jioogh	jioogh
 blaagheyder	blaagheyder
 queigaid	queigaid
-farran	farranyn
-carthan	carthan
-sleeuit	sleeuit
-trouise	trouise
 danjeyragh	danjeyragh
 injillagh	injillagh
 injillid	injillid
-chaglym	haglymyn
-anvaaragh	anvaaragh
 tackish	tackish
-possible	phossible
 breearragh	breearragh
-dronvaccart	dronvaccart
 boasteil	boasteil
 faineyder	faineyder
 croymmagh	croymmagh
 colgane	colgane
-sack	taick
 currymagh	currymagh
-robbee	robbeeyn
 pyjamaghyn	pyjamaghyn
-filltag	filltag
-smeg	smeg
 fuaill	fuaillit
-loauid	loauid
-slayntaghys	slayntaghys
-moggaid	moggaid
-lossain	lossain
 brocaid	brocaid
-cuilleig	chuilleigyn
 lieckan	lieckanyn
 neuchostallagh	neuchostallagh
-feolagh	feolagh
-failteyr	failteyr
 coavin	coavin
-feiyr	feiyr
-jingit	yingit
 mwyllar	mwyllar
-bochil	bochillagh
+bochil	

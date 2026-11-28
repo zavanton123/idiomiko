@@ -1,100 +1,100 @@
-1	4701	aaronseyder	aaronseyderyn
-2	4702	leayrid	leayridyn
-3	4703	polo	bolo pholo
-4	4704	fooag	fooagyn
-5	4705	gliooneen	gliooneenyn
-6	4706	creoie	chreoie
-7	4707	mayl	maillee
-8	4708	boir	boiree moiragh
-9	4709	fedjag	edjag fedjagyn
-10	4710	brah	brahit vrah
-11	4711	craid	chraidagh craidey
-12	4712	tholtanagh	holtanagh tholtanee
-13	4713	feagh	eagh neagh
-14	4714	shansyleyraght	hansyleyraght çhansyleyraght
-15	4715	kesmad	chesmad kesmadyn
-16	4716	coraail	choraail choraailyn
-17	4717	bochillaght	bochillagh
-18	4718	sheyad	
-19	4719	creenaght	
-20	4720	lhieh	
-21	4721	elgyssagh	
-22	4722	paa	
-23	4723	anjee	
-24	4724	urryssaght	
-25	4725	priseil	
-26	4726	penisillin	
-27	4727	anchorragh	
-28	4728	urrysaght	
-29	4729	firrinaght	
-30	4730	shooill	
-31	4731	ooastyr	ooastyryn
-32	4732	tuittymys	
-33	4733	kinjaght	
-34	4734	niee	
-35	4735	aghtallys	
-36	4736	laggagh	
-37	4737	gobbagh	
-38	4738	coillaragh	
-39	4739	jallyn	
-40	4740	merre	
-41	4741	feoiltys	
-42	4742	yeearreydys	
-43	4743	enmysaght	
-44	4744	jeer	
-45	4745	fuilltagh	
-46	4746	spooilleyder	spooilleyderyn
-47	4747	traartyssagh	
-48	4748	coreggyrtys	
-49	4749	crockanys	
-50	4750	fuillaghtys	
-51	4751	streebeeys	
-52	4752	homocheintys	
-53	4753	çhymbyl	
-54	4754	planneyder	
-55	4755	retrickee	
-56	4756	çhengeyder	
-57	4757	gengeyr	
-58	4758	stroialtagh	
-59	4759	eelipsoyd	
-60	4760	miol	miolagh
-61	4761	janoo	
-62	4762	tost	
-63	4763	focus	ocus
-64	4764	talkeyder	talkeyderyn
-65	4765	mooads	
-66	4766	frankium	
-67	4767	germaanium	
-68	4768	manganaish	
-69	4769	çhellurium	
-70	4770	çhitaanium	
-71	4771	cromium	
-72	4772	einsteinium	
-73	4773	raadjum	
-74	4774	iriddjum	
-75	4775	osmium	
-76	4776	scandjum	
-77	4777	yttrium	
-78	4778	protaghtinnium	
-79	4779	barb	
-80	4780	fark	farkee
-81	4781	gypsum	
-82	4782	starkey	
-83	4783	bannag	bannagyn
-84	4784	ammyssagh	
-85	4785	gaskeydagh	
-86	4786	aghtallagh	
-87	4787	gleashaghtys	
-88	4788	feiy	
-89	4789	aachaignagh	
-90	4790	feayrit	
-91	4791	dooid	
-92	4792	neuaash	
-93	4793	ylrey	
-94	4794	rowl	rowlal
-95	4795	meeammyssagh	
-96	4796	trooaneaghtagh	
-97	4797	keint	
-98	4798	neuvaghtallagh	
-99	4799	jouyll	
-100	4800	saynt	
+1	4701	tork	
+2	4702	bwaagaght	
+3	4703	seihlt	
+4	4704	niumoan	
+5	4705	antraks	
+6	4706	amrid	
+7	4707	maynrys	
+8	4708	croobagh	
+9	4709	keoie	
+10	4710	sheealagh	
+11	4711	slongan	
+12	4712	skeet	
+13	4713	shoushan	çhoushan
+14	4714	crammanagh	
+15	4715	droopeen	droopeenyn
+16	4716	speiy	
+17	4717	mamm	mammyn
+18	4718	plooreen	
+19	4719	caffeen	
+20	4720	jeiragh	
+21	4721	skeaban	
+22	4722	shampane	
+23	4723	tannys	tannyssyn
+24	4724	carob	
+25	4725	sheekagh	
+26	4726	turban	
+27	4727	cruitçh	
+28	4728	cruitçheragh	
+29	4729	fiddyl	
+30	4730	mandalyn	
+31	4731	pumkin	
+32	4732	noteyr	
+33	4733	raccoon	raccoonyn
+34	4734	ardreiltagh	
+35	4735	erreeish	
+36	4736	faasaag	
+37	4737	noght	
+38	4738	ommidagh	
+39	4739	anaasoil	
+40	4740	plead	pleadeil
+41	4741	cainleyr	cainleyryn
+42	4742	giffag	giffagyn
+43	4743	folmit	
+44	4744	arreydys	
+45	4745	kiangleyder	
+46	4746	mwyllarys	
+47	4747	limfagh	
+48	4748	crea	chrea
+49	4749	ooilit	
+50	4750	focasagh	
+51	4751	meeteil	
+52	4752	sellar	
+53	4753	hetracheintyssagh	
+54	4754	anreiltagh	
+55	4755	beealag	
+56	4756	screeblagh	
+57	4757	gollage	
+58	4758	ardghoo	
+59	4759	ynrickys	
+60	4760	meegrafoyn	meegrafoynyn
+61	4761	obbraidee	
+62	4762	clinicoil	
+63	4763	jeirkagh	
+64	4764	jymmoose	
+65	4765	shickeeatragh	
+66	4766	coronavirus	
+67	4767	lowanse	
+68	4768	gortaghey	
+69	4769	keishtey	keishtaghyn
+70	4770	myskidagh	
+71	4771	stroak	
+72	4772	sneeuane	
+73	4773	anlught	
+74	4774	croshag	
+75	4775	akeraght	
+76	4776	sterrymagh	
+77	4777	fuinneyder	
+78	4778	meaineyder	meaineyderyn
+79	4779	jiulean	
+80	4780	shaner	
+81	4781	sonaid	sonaidyn
+82	4782	trombone	
+83	4783	skeolley	
+84	4784	errooid	
+85	4785	biootane	
+86	4786	arkys	
+87	4787	riftan	riftanyn
+88	4788	loghtagh	
+89	4789	pillar	pillaryn
+90	4790	raifyl	
+91	4791	aascellagh	
+92	4792	sestet	
+93	4793	ymskeaylley	
+94	4794	sniem	
+95	4795	keirdaght	
+96	4796	cruinnane	cruinnaneyn
+97	4797	neughlennid	neughlennidyn
+98	4798	slummey	slummaghyn
+99	4799	caraig	caraigyn
+100	4800	truck	truckyn

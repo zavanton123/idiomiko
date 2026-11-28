@@ -1,100 +1,100 @@
-1	5101	breckan	
-2	5102	gobbag	gobbagyn
-3	5103	mannor	mannoryn
-4	5104	coardailagh	coardailee
-5	5105	ouyrys	
-6	5106	aileagh	
-7	5107	cleunys	
-8	5108	baarelagh	
-9	5109	çhymmyltagh	
-10	5110	keyllagh	
-11	5111	yndyr	yndyragh
-12	5112	aaghiennaghtyn	
-13	5113	moalit	
-14	5114	keeayllid	keeayllidyn
-15	5115	cap	capyn
-16	5116	slissag	slissagyn
-17	5117	preevaaidjagh	
-18	5118	chillee	hillee
-19	5119	semaphore	
-20	5120	sabbad	
-21	5121	neulhaihderys	
-22	5122	arrag	
-23	5123	fulmyr	
-24	5124	cormorant	
-25	5125	mooaralagh	
-26	5126	eairkan	
-27	5127	brollagh	
-28	5128	alk	
-29	5129	dobberan	
-30	5130	voltagh	voltee
-31	5131	beealerey	
-32	5132	truitlag	
-33	5133	shennskyl	
-34	5134	corvaal	
-35	5135	feayshlit	
-36	5136	teiyder	teiyderyn
-37	5137	neufailleydys	
-38	5138	çhynskylaght	
-39	5139	erroo	errooyn
-40	5140	doaltattymagh	
-41	5141	meeviallys	
-42	5142	gedjey	
-43	5143	doltys	
-44	5144	consyllaght	
-45	5145	poblaght	poblaghtyn
-46	5146	roort	
-47	5147	çhellegrafagh	
-48	5148	streeanaght	
-49	5149	greaseeaght	
-50	5150	kiaroil	
-51	5151	lamprey	lampraghyn
-52	5152	neuvaghagh	
-53	5153	faasrey	
-54	5154	doccarys	
-55	5155	frough	
-56	5156	tushtaght	
-57	5157	covooinjerys	
-58	5158	polaasee	polaaseeyn
-59	5159	recorteyder	recorteyderyn
-60	5160	mealaastey	
-61	5161	shiaulteyrys	
-62	5162	daayt	
-63	5163	spyrrydagh	
-64	5164	oalyssagh	
-65	5165	oikreilleyder	
-66	5166	grammeydeyr	
-67	5167	leshtallagh	
-68	5168	farling	
-69	5169	gleashtanys	
-70	5170	shaghneyder	haghneyderyn
-71	5171	spoaragh	
-72	5172	obeel	
-73	5173	kesh	
-74	5174	graihoil	
-75	5175	mooaralys	
-76	5176	gounsternee	
-77	5177	lauee	
-78	5178	polonium	
-79	5179	antimoan	
-80	5180	torcan	
-81	5181	heurin	heurinyn
-82	5182	cloareen	
-83	5183	yiarnee	yiarnaghey
-84	5184	yiarnagh	
-85	5185	sarocseed	
-86	5186	indjum	
-87	5187	thallium	
-88	5188	shellainium	
-89	5189	silicoin	
-90	5190	shinc	
-91	5191	americium	
-92	5192	baarium	
-93	5193	berkelium	
-94	5194	bismut	
-95	5195	californium	
-96	5196	çheghnaiçhum	
-97	5197	çherbium	
-98	5198	curium	
-99	5199	dysproshum	
-100	5200	erbium	
+1	5101	pragmatagh	
+2	5102	feaillys	
+3	5103	dooishtagh	
+4	5104	gastragh	
+5	5105	snaieagh	
+6	5106	binjean	
+7	5107	posteyr	
+8	5108	lacyr	
+9	5109	ardscoill	
+10	5110	jeeas	
+11	5111	neuchreestee	
+12	5112	martyrys	
+13	5113	eebrit	
+14	5114	wagaantagh	
+15	5115	nabooagh	
+16	5116	staddagh	
+17	5117	lommeyder	lommeyderyn
+18	5118	bwilleen	
+19	5119	crottal	crottalyn
+20	5120	flagoon	
+21	5121	pollinee	pollinaghey
+22	5122	ketçhup	
+23	5123	goord	
+24	5124	drunt	druntyn
+25	5125	aneemaght	
+26	5126	pastyr	
+27	5127	ooilaghey	
+28	5128	kenjallys	chenjallys
+29	5129	jea	yea
+30	5130	tartragh	
+31	5131	sliss	slissyn
+32	5132	bayreen	
+33	5133	arroghyr	
+34	5134	liargagh	
+35	5135	balsym	
+36	5136	grianey	
+37	5137	fenaghtyn	
+38	5138	graynoge	
+39	5139	cobbyragh	
+40	5140	baateyr	baateyryn
+41	5141	trollag	trollagyn
+42	5142	galloon	
+43	5143	shoggyl	
+44	5144	slayntagh	
+45	5145	pleat	pleatyn
+46	5146	greasee	
+47	5147	juit	
+48	5148	miasmagh	
+49	5149	seaghnee	seaghnit
+50	5150	capeen	
+51	5151	mactullagh	
+52	5152	bundeiler	
+53	5153	ahjioogh	
+54	5154	readanagh	
+55	5155	glasheen	
+56	5156	ead	
+57	5157	camphor	
+58	5158	shivaid	
+59	5159	çhimpansee	çhimpanseeyn
+60	5160	tannystys	
+61	5161	monagraf	monagrafyn
+62	5162	kioob	chioobyn
+63	5163	greigh	greighey
+64	5164	jymmoosagh	
+65	5165	marvaanaght	
+66	5166	marvaanys	
+67	5167	graynoil	
+68	5168	laanid	
+69	5169	feminee	
+70	5170	dooblag	
+71	5171	curleid	
+72	5172	jastanagh	
+73	5173	kiareyder	
+74	5174	akerit	
+75	5175	burdoge	burdogeyn
+76	5176	prayn	praynyn
+77	5177	rolt	
+78	5178	fotosfeir	
+79	5179	wardoon	
+80	5180	anoayllys	
+81	5181	pabreydys	
+82	5182	bee'm	
+83	5183	eit	
+84	5184	mynthey	
+85	5185	opossum	
+86	5186	infinnidagh	
+87	5187	dorryser	
+88	5188	craagh	
+89	5189	tankeyr	tankeyryn
+90	5190	aiee	
+91	5191	garg	
+92	5192	bwilloght	
+93	5193	laggin	
+94	5194	treoghan	hreoghan
+95	5195	anchinjagh	
+96	5196	karreyder	
+97	5197	fardailagh	
+98	5198	kiaullaneyder	
+99	5199	studeyragh	
+100	5200	doarnane	
