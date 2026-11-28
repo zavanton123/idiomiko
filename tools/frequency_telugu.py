@@ -525,6 +525,29 @@ NAME_GLOSS = re.compile(r"given name|dynasty|\bname of\b|\btitle of\b|epithet|\b
                         r"town|city|village|district|river|mountain|kingdom|wife|husband|sons?|daughter|father|mother|brother|"
                         r"sister)\b", re.I)
 KEPT_NAME_GLOSS = re.compile(r"surname|telugu year|zodiac|month|festival|language|day of", re.I)
+# A noun all of whose glosses are of the gods, the epics, the Puranas and the Vedas (శ్రీవత్సం "a mark on the breast of
+# Vishnu", ఇంద్రలోకం "the heaven of Indra", ఉపపురాణం "a minor Purana", బీజాక్షరం "the syllables of a mantra"), or one
+# gloss of which is a name in capitals saying so or naming a place (పుష్పకం "Pushpaka (mythical aerial chariot)", ఖాండవం
+# "Khandava (forest in the Mahabharata)", గోకులం "Gokula (Krishna's village)"), is a name too: not a day or month named for
+# a god (కృష్ణాష్టమి, రామనవమి) nor a god's worshipper or poet (శైవుడు, శివకవి).
+MYTH_GLOSS = re.compile(r"\b(?:Vishnu|Visnu|Viṣṇu|Shiva|Siva|Śiva|Krishna|Kṛṣṇa|Rama's|of Rama|Rama|Indra|Indra's|Brahma|Brahmā|"
+                        r"Kubera|Kūbēra|Lakshmi|Lakṣmī|Parvati|Pārvatī|Durga|Ganapati|Ganesa|Ganesha|Gaṇeśa|Hanuman|Kartikeya|"
+                        r"Kārtikēya|Skanda|Agni|Pandavas?|Kauravas?|Mahabharata?|Mahābhārata|Ramayana|Rāmāyaṇa|Puranas?|Purāṇa|"
+                        r"Vedas?|Upanishads?|mantra|myth\w*|celestial|Hindu paradise|demigod|avatar|divine weapon|Tirthankara|"
+                        r"Jain saint|supernatural)\b", re.I)
+MYTH_KEPT_GLOSS = re.compile(r"worshipp|devotee|follower|poet|versed in|\bday\b|celebrated|lunar month|festival", re.I)
+CAPITAL_NAME_GLOSS = re.compile(r"^(?:the )?[A-Z][^\s(]*(?: [A-Z][^\s(]*)* \((.+)\)$")
+PLACE_GLOSS = re.compile(r"\b(?:forest|village|city|town|region|river|mountain|kingdom|abode|chariot|conch|bow|discus)\b", re.I)
+
+
+def mythic(glosses):
+    """Whether [glosses] are all of the gods and the epics, or one is a name in capitals saying so or naming a place."""
+    if not glosses or any(MYTH_KEPT_GLOSS.search(g) for g in glosses):
+        return False
+    if all(MYTH_GLOSS.search(g) for g in glosses):
+        return True
+    return any((m := CAPITAL_NAME_GLOSS.match(g)) and (MYTH_GLOSS.search(m.group(1)) or PLACE_GLOSS.search(m.group(1)))
+               for g in glosses)
 
 
 def lexicon(dictionaries):
@@ -595,6 +618,8 @@ def lexicon(dictionaries):
             name_glosses[word] += glosses
     named = {w for w, glosses in name_glosses.items() if w in kinds and w not in TELUGU_WORDS
              and any(NAME_GLOSS.search(g) for g in glosses) and not any(KEPT_NAME_GLOSS.search(g) for g in glosses)}
+    named |= {w for w, glosses in word_glosses.items() if w in kinds and w not in TELUGU_WORDS and kinds[w] <= {"noun", "adj"}
+              and mythic(glosses)}
     return kinds, pack_forms, names - set(kinds), spellings, named
 
 
