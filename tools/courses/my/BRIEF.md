@@ -3,8 +3,8 @@
 Each course teaches one band of 100 words from the Burmese word frequency list (`bands/<rankUpTo>.txt`: index,
 rank, word, its forms). Course `my-mini-0300` teaches ranks 201–300 and may use every word ranked 1–300. Ten
 lessons, each introducing about ten of the band's words, so the course covers the band; a learner who finishes
-it knows the 300 most common words. `themes.tsv` gives each course its theme. The list has 7,183 words: the
-courses are `my-mini-0100` to `my-mini-7200` (the last band has 83 words).
+it knows the 300 most common words. `themes.tsv` gives each course its theme. The list has 7,129 words: the
+courses are `my-mini-0100` to `my-mini-7200` (the last band has 29 words).
 
 ## What the lessons are: mini stories
 
@@ -147,5 +147,10 @@ cuts exactly as the reader. It follows that:
 - **two nouns ICU's list joins that the dictionary lacks are those nouns**: *ခရုခွံ* is *ခရု* + *ခွံ*, *ခြင်ဆေး*
   *ခြင်* + *ဆေး*, and so are *အဖျားတက်* (*အဖျား* + *တက်*) and *လျှပ်ပြက်* (*လျှပ်* + *ပြက်*). A pair the dictionary
   has stays one word (*ဆန်မှုန့်* "rice flour" is no use of *မှုန့်*).
+- **so is a word and a head ICU's list joins**: a word and *မှု*, *ရေး*, *ချက်* or *သမား* (*ရှာဖွေရေး* is *ရှာဖွေ* +
+  *ရေး*, *ရာဇဝတ်မှု* *ရာဇဝတ်* + *မှု*), a noun and *ရောင်* or *နေ့* (*ခရမ်းရောင်*, *စနေနေ့*), and *ဆွဲငင်အား*,
+  *သားဖွား*. The loanwords *ဂစ်တာ*, *ဆိုင်ကယ်*, *ဒရုန်း*, *ဗလာ*, *အက်ပ်* and *ဆည်းလည်း* are whole words, and so
+  are *ပိုက်ကွန်*, *နှောင့်ယှက်*, *ညွှန်ပြ*, *လှုံ့ဆော်*, *ကလဲ့စား* and *စိတ်ပညာရှင်*: the list has them past rank 4200,
+  though the dictionary pack has no entry for them.
 - **a name must start and end where the reader's words do**, or it runs into the words around it and the checker
   fails the lesson; list every name in `names`.
