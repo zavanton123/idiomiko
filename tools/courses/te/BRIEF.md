@@ -4,8 +4,8 @@ Each course teaches one band of 100 words from the Telugu word frequency list
 (`bands/<rankUpTo>.txt`: index, rank, word, its common forms). Course `te-mini-0300` teaches ranks
 201–300 and may use every word ranked 1–300. Ten lessons, each introducing about ten of the band's
 words, so the course covers the band; a learner who finishes it knows the 300 most common words.
-`themes.tsv` gives each course its theme. The list has 6,902 words: the last course is `te-mini-7000`
-(2 words).
+`themes.tsv` gives each course its theme. The list has 6,811 words: the last course is `te-mini-6900`
+(11 words).
 
 ## The list
 
@@ -43,6 +43,13 @@ nominative, a verb's citation form in -ు), and the forms are listed after it. 
   letters and pieces of other words are left out by hand (రాహువు, కోమటి, కోనసీమ, చో, నట్టు). Spellings
   and forms the rules missed are filed under their word (ఇచట under ఇచ్చట, మాటాడు under మాట్లాడు,
   రక్షించుట under రక్షించు, ఇళ్లకు under ఇల్లు). Expect about 3–5 noise words per band.
+- **Past rank 6100 it was rebuilt a third time** (ranks 1–6100 and their bands are as they were): nouns
+  glossed only as the gods', the epics' or the scriptures' things are left out (శ్రీవత్సం, ఇంద్రలోకం,
+  ఉపపురాణం, పాంచజన్యం), with more names, titles and films by hand (వరుణం, విశ్వంభర, తొలిప్రేమ); a
+  stem and its -ుడు or -త (హతం, హతుడు; సఫలం, సఫలత), a noun with చేయు, వచ్చు or ఆడు (వంటచేయు), a verb
+  with కొను, and spellings with an aspirate or ్ర (షష్టి, ప్రొద్దు, త్రొక్కు) are the commoner word's;
+  free phrases the texts write apart (అటుతర్వాత, చిన్నకథ, మామిడిపండు, సవతితల్లి) are left out. Expect
+  about 2–4 noise words per band.
 
 ## What the lessons are: mini stories
 
@@ -97,7 +104,7 @@ lesson never needs another lesson to make sense.
   - ranks 3001–5000: a richer written register: the Sanskrit-derived words of newspapers and books
     beside their everyday ones, made plain by context; a column, a letter, an interview, a short
     essay that weighs two sides; long sentences that stay easy to parse;
-  - ranks 5001–6902 (C1): the same, with the specialised words of the sciences, the arts and
+  - ranks 5001–6811 (C1): the same, with the specialised words of the sciences, the arts and
     public life, each made clear by its context.
   After rank 1000 sentences get longer and dialogue can carry more of the story; a story may be told
   by a first-person narrator or as a letter, a message or a diary entry. From rank 2000 a lesson may
