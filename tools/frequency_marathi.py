@@ -48,11 +48,19 @@ def marathi_fold(form):
     # ऱ with no virama before a consonant (दुसऱया), and य़ after a consonant (मोठय़ा), are the old font's ऱ्य and ्य.
     form = re.sub(f"\u0931(?=[{CONSONANTS}])", "\u0931\u094d", form)
     form = re.sub(f"(?<=[{CONSONANTS}])\u092f\u093c", "\u094d\u092f", form).replace("\u094d\u092f\u093c", "\u094d\u092f")
-    # A nukta after a vowel sign or at the start is a slip (आहे़).
+    # A nukta after a vowel sign or at the start is a slip (आहे़), and so are आ typed as अ and the sign ा (अाहे), and ऑ, ॲ as
+    # आ, अ and the sign ॅ (आॅनलाइन).
     form = re.sub(f"(?<![{CONSONANTS}])\u093c", "", form)
+    form = form.replace("अा", "आ").replace("आॅ", "ऑ").replace("अॅ", "ॲ").replace("ाॅ", "ॉ")
+    # The old font's झ्य as ङय (माङया), क्य as क्मय (शक्मयता), ल्ह्य as ह्य (जिह्यात), ृ as फ (मफत्यू), and its reph
+    # after the cluster it goes before (पाश्र्वभूमी, रिझव्र्ह, विद्याथ्र्यांना): OLD_FONT.
+    for old, new in OLD_FONT:
+        form = form.replace(old, new)
     return form
 
 
+OLD_FONT = [("ङय", "झ्य"), ("क्मय", "क्य"), ("जिह्य", "जिल्ह्य"), ("मफत्यू", "मृत्यू"), ("गफह", "गृह"), ("पाश्र्व", "पार्श्व"),
+            ("व्र्ह", "र्व्ह"), ("श्र्व", "श्व"), ("थ्र्य", "र्थ्य")]
 # A joiner left after folding (two after the व् of रिझर्व्ह, as one site types it) is a typing slip.
 JOINER = re.compile("[\u200c\u200d]")
 
