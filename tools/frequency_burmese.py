@@ -93,6 +93,16 @@ EXCLUDE |= set("""
 ဗလ ပဉ္စ စတု နဝ နယ ဝိပါက် ပဒ တေဇော ဒီဃ မဏိ ရုပ်ကလာပ် မုနိ ဉာဏ ဝိဟာရ ပဏ္ဍိတ နိဿယ နိကာယ ပစ္စယာ ဝစီ ဥတ္တရ ဂီရိ ပူရ
 ကဝိ ဇယ တိပိဋက ဘဒ္ဒန္တ မာရ်နတ် မာရ် ခမာ အာဒမ် ဇော်ဂျီ ရိုဟင်ဂျာ ဘာလီ ဆူးလေ ဖရန့် အက်ဖ်
 """.split())
+# And those past rank 4200 (list fix 2): syllables of names, foreign ones among them (ရှဲ of မီရှဲ "Michelle", ယာမာ of
+# Japanese names, ဆယ်လ of ဆယ်လဗာဒေါ "El Salvador", အဘီ of Arabic ones, သော်က, ငူ, ဂံ, ဘောင်း, သိန်, ညဲ, ဘဲ့ of
+# Burmese ones and place names); pieces of words the reader cut, or that the texts write with a space (ရည်း of ရည်းစား
+# "lover", ဘေးမ of ဘေး + မ, သွေ of တသွေမတိမ်း, ရက်သား of သိရက်နဲ့, ဖင့် of စဖင့် "sphinx", ဝင့်, ကွန်, အအ, တရ); and Pali
+# words of the texts' Pali passages and terms (ယောနိ of ယောနိသော, သောမနဿ, ဒက္ခိဏ "south", ဒွိ "two", တြိ "three", ရဋ္ဌ,
+# ကေသာ, ဣန္ဒာ, ပဇာ, ပစ္စက္ခ, ဝါစက, ကဘီလူး).
+EXCLUDE |= set("""
+ရှဲ ယာမာ ဆယ်လ အဘီ သော်က ငူ ဂံ ဘောင်း သိန် ညဲ ဘဲ့ ရည်း ဘေးမ သွေ ရက်သား ဖင့် ဝင့် ကွန် အအ တရ
+ယောနိ သောမနဿ ဒက္ခိဏ ဒွိ တြိ ရဋ္ဌ ကေသာ ဣန္ဒာ ပဇာ ပစ္စက္ခ ဝါစက ကဘီလူး
+""".split())
 
 # Syllables of foreign words and names that are no word alone in ordinary Burmese, or whose own word (ယာ "upland field", ကေ
 # "hair") is rare beside them: the Latin letters (ဘီ, ဂျီ, ပီ, အေ), the vowels' names, and the syllables the texts spell
