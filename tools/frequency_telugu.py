@@ -464,6 +464,45 @@ TELUGU_FOLDED = {
     "పదునాలుగవ": "పద్నాలుగు",
 }
 
+# Pairs the variant rules (variant_of) would make one word that are two: సిద్ధుడు "a siddha" is no సిద్ధం "ready", చప్ప
+# "insipid" no చప్పుడు "noise", మ్రోయు "to ring" no మోయు "to carry", ఘంటం "a stylus" no ఘంట "a bell".
+VARIANTS_APART = {"సిద్ధుడు", "చప్ప", "మ్రోయు", "ఘంటం"}
+ASPIRATES = dict(zip("కగచజటడతదపబ", "ఖఘఛఝఠఢథధఫభ"))
+ASPIRATES.update({b: a for a, b in list(ASPIRATES.items())})
+
+
+def variant_of(word, kinds):
+    """The words [word] may be a stem, a light verb's compound or a spelling of: the -ం and the -ుడు or -త of one stem
+    (ముష్కరం, ముష్కరుడు; విధేయం, విధేయత), an adjective's stem and its -ుడు (ధీర, ధీరుడు), a noun with చేయు, వచ్చు or ఆడు
+    (పూజచేయు, గుర్తువచ్చు, నాటకమాడు of పూజ, గుర్తు, నాటకం), a word with కొను (గుంజుకొను, ఎదురుకొను), ఎదురుకొను for
+    ఎదుర్కొను, a spelling with one consonant aspirated or not (చాయ, ఛాయ), and one with ్ర after the first (క్రుంగు, కుంగు)."""
+    out = []
+    if word.endswith(ANUSVARA):
+        out += [word[:-1] + "\u0c41డు", word[:-1] + "త"]
+    if word[-1] in CONSONANTS and "adj" in kinds.get(word, ()):
+        out.append(word + "\u0c41డు")
+    if word.endswith("\u0c41డు") and len(word) > 4:
+        out += [word[:-3] + ANUSVARA] + ([word[:-3]] if "adj" in kinds.get(word[:-3], ()) else [])
+    if word.endswith("త") and len(word) > 3:
+        out.append(word[:-1] + ANUSVARA)
+    if word.endswith("\u0c41") and "verb" in kinds.get(word, ()):
+        out.append(word + "కొను")
+    for light in ("చేయు", "వచ్చు"):
+        if word.endswith(light) and len(word) > len(light) + 1:
+            out.append(word[:-len(light)])
+    if word.endswith("మాడు") and len(word) > 5:
+        out.append(word[:-3] + ANUSVARA)
+    if word.endswith("కొను") and len(word) > 5:
+        out.append(word[:-4])
+        if word[-5] == "\u0c41":
+            out.append(word[:-5] + VIRAMA + "కొను")
+    for i, letter in enumerate(word):
+        if letter in ASPIRATES:
+            out.append(word[:i] + ASPIRATES[letter] + word[i + 1:])
+    if len(word) > 3 and word[0] in CONSONANTS and word[1:3] == VIRAMA + "ర":
+        out.append(word[0] + word[3:])
+    return [w for w in out if w != word]
+
 
 def swap(word, sign):
     """[word] with its last vowel made [sign]: a vowel sign replaced, the inherent a or a final ం (as మ) taking it."""
@@ -1269,6 +1308,19 @@ def build(found, size, label, weights=None):
         lost_here = sum(min(u[2][f], u[0][f]) for u in usage.values() for f in forms[word])
         if seen_here >= NAMED_LEAST and lost_here >= NAMED_SHARE * seen_here:
             del scores[word]
+
+    # A stem, a light verb's compound or a spelling of another listed word (variant_of) is counted for the commoner of the two.
+    for word in sorted(scores, key=lambda w: (scores[w], w)):
+        if word in TELUGU_WORDS or word in VARIANTS_APART:
+            continue
+        others = [o for o in variant_of(word, kinds) if o in scores and o not in VARIANTS_APART
+                  and (scores[o], o) > (scores[word], word)]
+        if others:
+            into = max(others, key=lambda o: (scores[o], o))
+            scores[into] += scores.pop(word)
+            uses[into] += uses[word]
+            for f, share in forms[word].items():
+                forms[into][f] = forms[into].get(f, 0.0) + share
 
     # TELUGU_NOT_LISTED's words are left out, and TELUGU_FOLDED's counted for their words.
     for word in sorted(set(scores) & (TELUGU_NOT_LISTED | set(TELUGU_FOLDED))):
