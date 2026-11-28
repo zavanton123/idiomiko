@@ -6219,7 +6219,8 @@ def build_burmese(size):
     word or name (frequency_burmese.FRAGMENTS), nor such a syllable itself; nor as a name's (frequency_burmese.name_words),
     nor as a piece of a longer word of the pack or of ICU's list that the cut reads as its pieces (frequency_burmese.inside).
     A word the texts use as a name's frequency_burmese.NAMED_SHARE of the times is left out, and so is one the pack has as a
-    name too that the subtitles use less than MY_NAME_SUBTITLES as often as the articles (frequency_burmese.named).
+    name too that the subtitles use less than MY_NAME_SUBTITLES as often as the articles (frequency_burmese.named), and one
+    the pack glosses as a piece of other words; one it glosses as another's spelling is that word's (gloss_words).
     """
     normalise = frequency_burmese.my_normalise
     pack = frequency_burmese.pack_words()
@@ -6227,15 +6228,20 @@ def build_burmese(size):
     # A noun's or pronoun's induced creaky tone (ဘုရင့်, ကမ္ဘာ့) is its form, unless the pack has it as a word of its own; and
     # a spelling of frequency_burmese.SPELLINGS is its word's.
     db = sqlite3.connect(os.path.join(DICTIONARIES, "my-en.sqlite"))
+    # A word the pack glosses as a piece of words is left out, and one it glosses as another's spelling is that word's.
+    spellings, pieces = frequency_burmese.gloss_words(db, pack)
+    EXCLUDE["my"] = frequency_burmese.EXCLUDE | pieces
+    fragments = frequency_burmese.FRAGMENTS
     creaky = {}
     for (word,) in db.execute("SELECT DISTINCT word_lc FROM entries WHERE pos IN ('noun', 'pron')"):
         form = frequency_burmese.creaky(normalise(word))
-        if form and form not in pack:
+        # Not a left-out word's nor a syllable's (ယာ့, အေ့, ကေဒါ့), which would bring it back.
+        if form and form not in pack and normalise(word) not in EXCLUDE["my"] | fragments:
             creaky.setdefault(form, [normalise(word)])
     creaky.update({form: [word] for form, word in frequency_burmese.SPELLINGS.items()})
+    creaky.update({form: [word] for form, word in spellings.items() if form not in creaky})
     OVERRIDES["my"] = creaky
     lexicon |= set(creaky)
-    fragments = frequency_burmese.FRAGMENTS
     verbs = {normalise(w) for (w,) in db.execute("SELECT word_lc FROM entries WHERE pos IN ('verb', 'adj')")}
     compounds = lexicon | frequency_burmese.icu_words(
         download(frequency_burmese.ICU_DICT, f"icu-{frequency_burmese.ICU_VERSION}-burmesedict.txt"), pack)

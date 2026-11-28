@@ -222,6 +222,32 @@ def inside(pieces, words):
     return out
 
 
+# Glosses that make an entry of the pack no word of its own: a spelling of another word of the pack (ငှါး "alternative
+# spelling of ငှား", သုဒ္ဓါ "misspelling of သုဓာ", ဂျူလိုင် "alternative spelling of ဇူလိုင်"), which the list files under
+# that word as its form; or a piece of the words it names (ဖွေ "only used in ရှာဖွေ", နောင်း "used in နွဲ့နောင်း"), which
+# it leaves out (gloss_words).
+SPELLING_GLOSS = re.compile(r"(?:misspelling|alternative spelling|archaic spelling|superseded spelling) of (\S+)")
+PIECE_GLOSS = re.compile(r"(?:only )?used in ")
+
+
+def gloss_words(db, pack):
+    """
+    The words of the pack [db] each of whose glosses is a spelling of one other word of [pack] (SPELLING_GLOSS), each with
+    that word, and those each of whose glosses is a piece's (PIECE_GLOSS).
+    """
+    glosses = {}
+    for word, senses in db.execute("SELECT word_lc, senses FROM entries"):
+        glosses.setdefault(my_normalise(word), []).extend(g for s in json.loads(senses) for g in s.get("glosses", []))
+    spellings, pieces = {}, set()
+    for word, gs in sorted(glosses.items()):
+        targets = {my_normalise(m.group(1)) for m in map(SPELLING_GLOSS.match, gs) if m}
+        if gs and all(SPELLING_GLOSS.match(g) for g in gs) and len(targets) == 1 and targets <= pack - {word}:
+            spellings[word] = targets.pop()
+        elif gs and all(PIECE_GLOSS.match(g) for g in gs):
+            pieces.add(word)
+    return {word: spellings.get(target, target) for word, target in spellings.items()}, pieces
+
+
 # The pack's names, given names and royal titles, but for the days and months the pack has as names too.
 NAME_GLOSS = re.compile(r"given name|royal title|surname")
 CALENDAR_GLOSS = re.compile(r"day|January|February|March|April|May|June|July|August|September|October|November|December|month")
