@@ -116,6 +116,8 @@ EXTRA_WORDS = ("အိုကေ", "တီဗီ", "တီဗွီ")
 SPELLINGS = {
     "အကို": "အစ်ကို", "တစ်လျောက်": "တစ်လျှောက်", "တလျှောက်": "တစ်လျှောက်", "တလျောက်": "တစ်လျှောက်",
     "မွတ်ဆလင်": "မွတ်စလင်", "မွတ်စလင်မ်": "မွတ်စလင်", "တကယ့်": "တကယ်", "အကျော်ကြား": "ကျော်ကြား", "တဝိုက်": "တစ်ဝိုက်",
+    # And လှုံဆော် for လှုံ့ဆော် "to rouse" (WORDS), which the cut read as လှုံ "to bask" + ဆော်.
+    "လှုံဆော်": "လှုံ့ဆော်",
 }
 
 # Words the pack lacks that the texts use most, each with its kind: ICU's list has them, and the reader reads them as words
@@ -139,10 +141,32 @@ WORDS = {
     "ချီးမြှင့်": "verb", "လှူဒါန်း": "verb", "ရိုက်ကူး": "verb", "ပေးအပ်": "verb", "ရောင်းချ": "verb", "ကြိုးပမ်း": "verb",
     "နှစ်သက်": "verb", "ဂုဏ်ယူ": "verb", "မူတည်": "verb", "မေးမြန်း": "verb", "ရည်ညွှန်း": "verb", "ရပ်တန့်": "verb",
     "ဝယ်ယူ": "verb", "ဖြတ်သန်း": "verb", "ဖော်ထုတ်": "verb", "အသုံးချ": "verb",
+    # And those the courses past rank 2700 needed (list fix 2): loanwords the reader cut into syllables or a piece and a word
+    # (ဂစ်တာ as ဂစ် + တာ, ဆိုင်ကယ် as ဆိုင် + ကယ်, ဒရုန်း as ဒ + ရုန်း, ဗလာ as ဗ + လာ), and words of ICU's list it read
+    # as words it could not look up (ပိုက်ကွန် "net", နှောင့်ယှက် "to disturb", ညွှန်ပြ "to point out").
+    "ဂစ်တာ": "noun", "ဆိုင်ကယ်": "noun", "ဒရုန်း": "noun", "အက်ပ်": "noun", "ဆည်းလည်း": "noun", "ပိုက်ကွန်": "noun",
+    "စိတ်ပညာရှင်": "noun", "ဗလာ": "adj", "နှောင့်ယှက်": "verb", "ညွှန်ပြ": "verb", "လှုံ့ဆော်": "verb",
 }
 
 # Entries of ICU's list the pack lacks that the reader reads as the pack's words (make_lexicon), besides those it finds.
-CUT = {"ခြင်ဆေး": ["ခြင်", "ဆေး"], "အဖျားတက်": ["အဖျား", "တက်"], "လျှပ်ပြက်": ["လျှပ်", "ပြက်"]}
+CUT = {"ခြင်ဆေး": ["ခြင်", "ဆေး"], "အဖျားတက်": ["အဖျား", "တက်"], "လျှပ်ပြက်": ["လျှပ်", "ပြက်"],
+       "ဆွဲငင်အား": ["ဆွဲငင်", "အား"], "သားဖွား": ["သား", "ဖွား"]}
+# The words that end a noun made of a word of the pack (ရှာဖွေရေး "search" is ရှာဖွေ + ရေး, ရာဇဝတ်မှု "crime" ရာဇဝတ် +
+# မှု, ဆုံးဖြတ်ချက်, ကူးတို့သမား), and those of a colour or a day, which end a noun of the pack (ခရမ်းရောင် "purple" is
+# ခရမ်း + ရောင်, စနေနေ့ "Saturday" စနေ + နေ့): an entry of ICU's list the pack lacks that is such a word and one of them is
+# read as the two (make_lexicon), but not after a lone letter (မ + နေ့, က + နေ့) or တစ် "one".
+HEADS = ("မှု", "ရေး", "ချက်", "သမား")
+NOUN_HEADS = ("ရောင်", "နေ့")
+
+
+def head_cut(word, pack, nouns):
+    """[word] as a word of [pack] and one of HEADS, or a noun of [nouns] and one of NOUN_HEADS; None if it is neither."""
+    for head in HEADS + NOUN_HEADS:
+        rest = word[:-len(head)]
+        if (word.endswith(head) and len(rest) > 1 and my_break(word, len(rest)) and rest != "တစ်"
+                and rest in (nouns if head in NOUN_HEADS else pack)):
+            return [rest, head]
+    return None
 
 # The titles written before a person's name (ဦး "U", ဒေါ် "Daw", ဆရာတော် "Sayadaw", အသျှင် "Ashin", ဘဒ္ဒန္တ before a
 # monk's name), whose name is made of ordinary words or of Pali ones (ဦးတင်ဦး, ဒေါ်ခင်စန်း, ဆရာတော်ဦးဝဏ္ဏ): the name's
@@ -303,8 +327,9 @@ def icu_words(icu_path, pack):
 def make_lexicon(icu_path):
     """
     The app's Burmese word list from ICU's (icu_words), without the entries the pack lacks that are two of its nouns, cut
-    between syllables (ခရုခွံ "snail shell" is ခရု "snail" + ခွံ "shell", လေယာဉ်ကွင်း လေယာဉ် + ကွင်း), nor those of CUT:
-    the reader reads them as the pack's words, which it can look up, as it reads Lao's phrases (LaoParser). Not two words
+    between syllables (ခရုခွံ "snail shell" is ခရု "snail" + ခွံ "shell", လေယာဉ်ကွင်း လေယာဉ် + ကွင်း), nor those that are
+    a word and one of HEADS (head_cut), nor those of CUT: the reader reads them as the pack's words, which it can look up,
+    as it reads Lao's phrases (LaoParser). Not two words
     of another kind, which are often one word, a pair of verbs that mean one thing (လုံလောက် "enough", သန်မာ "strong"), nor
     a word twice (ဖေဖေ "daddy"). The pack's words they are cut into are on the list too, for a reader without the pack; and
     so are EXTRA_WORDS, the spellings of SPELLINGS and the words the frequency list adds by hand (WORDS).
@@ -319,6 +344,9 @@ def make_lexicon(icu_path):
     own = set(EXTRA_WORDS) | set(SPELLINGS) | set(WORDS)
     kept, pieces = set(), set()
     for word in sorted(words):
+        if word not in pack and word not in own and word not in CUT and head_cut(word, pack, nouns):
+            pieces.update(head_cut(word, pack, nouns))
+            continue
         cut = None if word in pack or word in own else CUT.get(word) or pack_cut(word, pack)
         if word not in CUT and (cut is None or len(cut) != 2 or cut[0] == cut[1] or not all(p in nouns for p in cut)):
             kept.add(word)
