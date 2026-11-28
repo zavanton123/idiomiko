@@ -943,6 +943,14 @@ NAME_PARTS = set("""
 గారు గారి గారికి గారిని గారితో గారే రెడ్డి నాయుడు శర్మ చౌదరి వర్మ శాస్త్రి గౌడ్ యాదవ్ పటేల్ ఖాన్ సింగ్ కుమార్ ప్రసాద్ రావు
 మూర్తి గాంధీ అలీ ముదిరాజ్ రాజ్ దాస్ నాథ్ జీ
 """.split())
+# The words for a film, a magazine, a novel or a serial, which follow its title (బంగారు బుల్లోడు చిత్రంలో, గృహలక్ష్మి
+# పత్రికలో, ఒక్కటే జిందగీ సినిమాల): a word before one is a title's piece.
+TITLE_WORDS = set("""
+సినిమా సినిమాలో సినిమాను సినిమాకు సినిమాకి సినిమాతో సినిమాలు సినిమాల సినిమాలను సినిమాలతో చిత్రం చిత్రంలో చిత్రంలోని
+చిత్రాన్ని చిత్రానికి చిత్రంతో చిత్రాలు చిత్రాల చిత్రాలను మూవీ పత్రిక పత్రికలో పత్రికకు పత్రికను పత్రికలు పత్రికల
+మాసపత్రిక మాసపత్రికలో వారపత్రిక వారపత్రికలో దినపత్రిక దినపత్రికలో నవల నవలలో నవలను నవలకు సీరియల్ సీరియల్‌లో
+ధారావాహిక ధారావాహికలో
+""".split())
 # Honorifics after a name, which may follow its two pieces (రామ మోహన్ గారు).
 HONORIFICS = set("గారు గారి గారికి గారిని గారితో గారే గారూ".split())
 INITIALS = set("ఎ బి సి డి ఇ ఎఫ్ జి హెచ్ ఐ జె కె ఎల్ ఎం ఎన్ ఓ పి క్యూ ఆర్ ఎస్ టి యు వి డబ్ల్యూ ఎక్స్ వై జెడ్ జడ్".split())
@@ -1013,7 +1021,8 @@ def read_usage(dictionaries, corpora, known):
             after2 = tokens[i + 2][0] if i < last - 1 and after and not tokens[i + 1][1] else ""
             loan = word.endswith(VIRAMA) and any(n == "latin" or n.endswith(VIRAMA) for n in (before, after) if n)
             if (before in TITLES or before in INITIALS or before == "initial" or after in NAME_PARTS or foreign(before)
-                    or foreign(after) or loan or before2 in TITLES or before2 == "initial" or after2 in HONORIFICS):
+                    or foreign(after) or loan or before2 in TITLES or before2 == "initial" or after2 in HONORIFICS
+                    or after in TITLE_WORDS):
                 lost[word] += 1
             if after and after not in ("latin", "initial") and word + after in known:
                 pairs[word, after] += 1
