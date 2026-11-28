@@ -3,7 +3,7 @@
 Each course teaches one band of 100 words from the Manx word frequency list (`bands/<rankUpTo>.txt`: index,
 rank, word, its common forms). Course `gv-mini-0300` teaches ranks 201–300 and may use every word ranked 1–300.
 Ten lessons, each introducing about ten of the band's words, so the course covers the band. `themes.tsv` gives
-each course its theme. The list has 5,884 words, so the courses stop at `gv-mini-5900` (ranks 5801–5884, a short
+each course its theme. The list has 5,455 words, so the courses stop at `gv-mini-5500` (ranks 5401–5455, a short
 band).
 
 ## The register
@@ -55,7 +55,7 @@ title), not one serial story; a lesson never needs another lesson to make sense.
     *roish my*, purpose with *dy* + verbal noun, the object before the verbal noun (*Ren eh y lioar y lhaih.*), indirect questions;
   - ranks 2001–4000: a fuller written style: clauses inside one another, connectors (*ansherbee*, *er-y-fa shen*, *er y laue elley*),
     sayings explained by context; first-person stories, letters, diary entries and short opinion texts are fine;
-  - ranks 4001–5900 (C1): abstract and specialised content (the essay, the interview, the review, science and the arts), made
+  - ranks 4001–5500 (C1): abstract and specialised content (the essay, the interview, the review, science and the arts), made
     clear by its context.
 - **Repetition on purpose**: new words three times or more where it reads naturally.
 - **Questions at the end**: after the story, a paragraph starting `Feyshtyn:` with 3–6 simple questions, each followed on its
