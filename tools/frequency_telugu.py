@@ -473,13 +473,13 @@ TELUGU_FOLDED = {
     "పదునాలుగవ": "పద్నాలుగు",
     "మువ్వురు": "ముగ్గురు", "షుగరు": "షుగర్", "ఆవ": "ఆవాలు", "నాన్నమ్మ": "నానమ్మ", "పలుచన": "పలుచని", "సింగం": "సింహం",
     "ఖండిత": "ఖండితం", "ఉదాహరణం": "ఉదాహరణ", "ప్రేతం": "ప్రేత", "బూరుగ": "బూరుగు", "తూరుపు": "తూర్పు", "నేయి": "నెయ్యి",
-    "ఇలు": "ఇల్లు", "ఉమ్మివేయు": "ఉమ్మి", "అప్పిచ్చు": "అప్పు", "ఆటాడు": "ఆడు", "తుప్పుపట్టు": "తుప్పు",
+    "ఇలు": "ఇల్లు", "ధీర": "ధీరుడు", "ఉమ్మివేయు": "ఉమ్మి", "అప్పిచ్చు": "అప్పు", "ఆటాడు": "ఆడు", "తుప్పుపట్టు": "తుప్పు",
 }
 
 # Pairs the variant rules (variant_of) would make one word that are two: సిద్ధుడు "a siddha" is no సిద్ధం "ready", చప్ప
 # "insipid" no చప్పుడు "noise", మ్రోయు "to ring" no మోయు "to carry", ఘంటం "a stylus" no ఘంట "a bell", పాకుడు "moss" no
-# పాకం "syrup", పారం "the far shore" no ఫారం "a form", కాలంచేయు "to pass away" no కాలం "time".
-VARIANTS_APART = {"సిద్ధుడు", "చప్ప", "మ్రోయు", "ఘంటం", "పాకుడు", "పారం", "కాలంచేయు"}
+# పాకం "syrup", పారం "the far shore" no ఫారం "a form", కాలంచేయు "to pass away" no కాలం "time", పాయం no ప్రాయం "age".
+VARIANTS_APART = {"సిద్ధుడు", "చప్ప", "మ్రోయు", "ఘంటం", "పాకుడు", "పారం", "కాలంచేయు", "పాయం"}
 ASPIRATES = dict(zip("కగచజటడతదపబ", "ఖఘఛఝఠఢథధఫభ"))
 ASPIRATES.update({b: a for a, b in list(ASPIRATES.items())})
 
@@ -498,7 +498,7 @@ def variant_of(word, kinds):
         out += [word[:-3] + ANUSVARA] + ([word[:-3]] if "adj" in kinds.get(word[:-3], ()) else [])
     if word.endswith("త") and len(word) > 3:
         out.append(word[:-1] + ANUSVARA)
-    if word.endswith("\u0c41") and "verb" in kinds.get(word, ()):
+    if word.endswith("\u0c41"):
         out.append(word + "కొను")
     for light in ("చేయు", "వచ్చు"):
         if word.endswith(light) and len(word) > len(light) + 1:
@@ -514,6 +514,8 @@ def variant_of(word, kinds):
             out.append(word[:i] + ASPIRATES[letter] + word[i + 1:])
     if len(word) > 3 and word[0] in CONSONANTS and word[1:3] == VIRAMA + "ర":
         out.append(word[0] + word[3:])
+    elif len(word) > 1 and word[0] in CONSONANTS and word[1] != VIRAMA:
+        out.append(word[0] + VIRAMA + "ర" + word[1:])
     return [w for w in out if w != word]
 
 # A word written as two listed words joined, which the sentences write apart PHRASE_LEAST times and at least as often as
