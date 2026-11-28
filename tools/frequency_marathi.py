@@ -93,7 +93,7 @@ VERB_LIKE_TAILS = ("ला", "लाच", "लाही", "त", "तील")
 # the endings of the stem before -ाय (करायचा, करायला) and the infinitive's oblique (करण्यासाठी).
 PRESENT_TAILS = ["त", "तो", "ते", "ता", "तात", "तोस", "तेस", "तं", "तोय", "तेय", "ताय", "तायत", "ताहेत", "ताना", "तील", "तेत",
                  "तच", "तोच", "तेच", "ताच", "त्या", "ती"]
-FUTURE_TAILS = ["ेन", "ीन", "शील", "ेल", "ू", "ाल", "तील", "ेल", "ूया", "ूयात", "ा", "ावा", "ावी", "ावे", "ाव्या", "ावं", "ावेत",
+FUTURE_TAILS = ["ेन", "ीन", "शील", "ेल", "ू", "ाल", "तील", "ेल", "ूया", "ूयात", "ा", "ावा", "ावी", "ावे", "ाव्या", "ाव्यात", "ावं", "ावेत",
                 "ावीत", "ावेसे", "ावेसा", "ावेसं", "ावेसेच", "ायचा", "ायची", "ायचे", "ायच्या", "ायचं", "ायचो", "ायचास", "ायला",
                 "ायलाच", "ायलाही", "ावयाचे", "ावयाचा", "ावयाची", "ावयाच्या", "ून", "ूनही", "ूनच", "ूनसुद्धा", "ू नका", "ेपर्यंत",
                 "ेना"]
@@ -105,30 +105,30 @@ INFINITIVE_TAILS = ["णे", "णं", "णार", "णारा", "णार�
 INFINITIVE_OBLIQUE_TAILS = ["ला", "त", "ची", "चा", "चे", "च्या", "चं", "स", "ने", "साठी", "पूर्वी", "आधी", "बद्दल", "मुळे", "पेक्षा",
                             "ऐवजी", "विषयी", "करिता", "पासून", "वर", "सारखे", "सारखी", "सारखा", "सारखं", "ऐवढे", "इतके", "ची", "तच", "तही",
                             "लाच", "साठीच", "पुरते"]
-# A past's endings by gender, number and person (केला, केली, केले, केल्या, केलं, केलो, केलास, केलात, केलेत, केलीस) and its
-# participle's (केलेला, केलेल्या) and oblique's (केल्याने, केल्यावर, केल्यास, केल्यानंतर).
+# A past's endings by gender, number and person (केला, केली, केले, केल्या, केलं, केलो, केलास, केलात, केलेत, केलीस), with
+# the spoken -य of आहे (झालाय, झालंय), and its participle's (केलेला, केलेल्या) and oblique's (केल्याने, केल्यावर, केल्यास).
 PAST_TAILS = ["ा", "ी", "े", "्या", "ं", "ो", "ास", "ात", "ेत", "ीत", "ीस", "्यात", "ेला", "ेली", "ेले", "ेल्या", "ेलं", "ेलो",
               "ेल्यां", "ेल्यांना", "ेल्यांनी", "ेल्यांचा", "ेल्यांची", "ेल्यांचे", "ेल्यांच्या", "ेल्याला", "ेल्याचा", "ेल्याची",
               "ेल्याचे", "ेल्याच्या", "्याने", "्यानं", "्यावर", "्यास", "्यानंतर", "्यामुळे", "्याशिवाय", "्याबद्दल", "्याप्रमाणे",
               "्याचा", "्याची", "्याचे", "्याच्या", "्याचं", "्यावरही", "्यासारखे", "्यासारखा", "्यासारखी", "्यापासून", "ाच", "ीच",
-              "ेच", "्याच", "ाही", "ीही", "ेही", "्याही", "्यानेच", "्यावरच", "ेलेच", "ेलेही", "ेलेल्याच"]
+              "ेच", "्याच", "ाही", "ीही", "ेही", "्याही", "्यानेच", "्यावरच", "ेलेच", "ेलेही", "ेलेल्याच", "ाय", "ीय", "ंय", "ेय"]
 
 # Forms the rules make wrongly or not at all, by hand: form -> word. The pronouns' forms are their obliques with the cases
 # and postpositions (OBLIQUE_TAILS) and clitics; MARATHI_PRONOUNS gives each pronoun's own ones and its oblique stems.
 MARATHI_PRONOUNS = {
     "मी": ("मला मलाच मलाही माझा माझी माझे माझ्या माझं माझेच माझाच माझीच माझ्याच मीच मीही मीसुद्धा मज मजला", ["माझ्या"]),
     "तू": ("तुला तुलाच तुलाही तुझा तुझी तुझे तुझ्या तुझं तुझेच तुझाच तुझीच तूच तूही तुज", ["तुझ्या"]),
-    "आम्ही": ("आम्हाला आम्हांला आम्हीच आम्हीही आमचा आमची आमचे आमच्या आमचं आमचेच आम्हां आम्हास", ["आमच्या", "आम्हां"]),
+    "आम्ही": ("आम्हा आम्हाला आम्हांला आम्हीच आम्हीही आमचा आमची आमचे आमच्या आमचं आमचेच आम्हां आम्हास", ["आमच्या", "आम्हां"]),
     "तुम्ही": ("तुम्हाला तुम्हांला तुम्हीच तुम्हीही तुमचा तुमची तुमचे तुमच्या तुमचं तुमचेच तुम्हां तुम्हास", ["तुमच्या", "तुम्हां"]),
-    "आपण": ("आपल्याला आपला आपली आपले आपल्या आपलं आपलेच आपलाच आपलीच आपणच आपणही आपणास आपणांस", ["आपल्या"]),
+    "आपण": ("आपणा आपल्याला आपला आपली आपले आपल्या आपलं आपलेच आपलाच आपलीच आपणच आपणही आपणास आपणांस", ["आपल्या"]),
     "तो": ("त्या त्याला त्याने त्यानं त्याचा त्याची त्याचे त्याच्या त्याचं त्याच त्यास तोच तोही त्याचाच त्याचीच त्याचेच", ["त्या", "त्याच्या"]),
     "ती": ("तिला तिने तिनं तिचा तिची तिचे तिच्या तिचं तीच तीही तिलाच तिचाच तिचीच तिचेच", ["तिच्या"]),
     "ते": ("त्यांना त्यांनी त्यांचा त्यांची त्यांचे त्यांच्या त्यांचं तेच तेही त्यांनाच त्यांचाच त्यांचीच त्यांचेच त्यांच्याच त्यांस",
            ["त्यां", "त्यांच्या"]),
     "हा": ("या ह्या याला याने यानं याचा याची याचे याच्या याचं हाच हाही ह्याला ह्याने ह्याचा ह्याची ह्याचे ह्याच्या ह्याचं यास", ["या", "ह्या", "याच्या"]),
-    "ही": ("हिला हिने हिचा हिची हिचे हिच्या हिचं हीच", []),
+    "ही": ("हिला हिने हिचा हिची हिचे हिच्या हिचं हीच", ["हिच्या"]),
     "हे": ("यांना यांनी यांचा यांची यांचे यांच्या यांचं हेच हेही ह्यांना ह्यांनी ह्यांचा ह्यांची ह्यांचे ह्यांच्या", ["यां", "ह्यां", "यांच्या"]),
-    "कोण": ("कोणाला कोणी कोणाचा कोणाची कोणाचे कोणाच्या कोणाचं कोणाशी कोणीही कोणाही कोणालाही कुणाला कुणाचा कुणाची कुणाचे कुणाच्या "
+    "कोण": ("कोणा कुणा कोणाला कोणी कोणाचा कोणाची कोणाचे कोणाच्या कोणाचं कोणाशी कोणीही कोणाही कोणालाही कुणाला कुणाचा कुणाची कुणाचे कुणाच्या "
             "कोणच कोणता कोणती कोणते कोणत्या कोणतं कोणतीही कोणताही कोणतेही कोणत्याही", ["कोणा", "कुणा", "कोणत्या", "कोणाच्या"]),
     "काय": ("कशाला कशाचा कशाची कशाचे कशाच्या कशात कशानं कशाने कशामुळे कशासाठी कशावर कशाबद्दल कायच कायही", ["कशा"]),
     "जो": ("ज्या ज्याला ज्याने ज्याचा ज्याची ज्याचे ज्याच्या ज्याचं जी जे ज्यांना ज्यांनी ज्यांचा ज्यांची ज्यांचे ज्यांच्या जोच", ["ज्या", "ज्यां", "ज्याच्या", "ज्यांच्या"]),
@@ -163,7 +163,7 @@ MARATHI_FORMS = {
     "घ्या": "घेणे", "घे": "घेणे", "घेईल": "घेणे", "घेईन": "घेणे", "घ्याल": "घेणे", "घेतील": "घेणे", "घ्यावे": "घेणे",
     "घ्यावा": "घेणे", "घ्यावी": "घेणे", "घ्यायला": "घेणे", "घ्यायचे": "घेणे", "घ्यायचा": "घेणे", "घ्यायची": "घेणे",
     # करणे's past on के- (केला: the table's), खाणे's (खाल्ला), पिणे's (प्यायला), पाहणे's (पाहिला), सांगणे's (सांगितला).
-    "कर": "करणे", "करा": "करणे", "करीत": "करणे", "करीन": "करणे",
+    "कर": "करणे", "करा": "करणे", "करीत": "करणे", "करीन": "करणे", "करील": "करणे", "गाई": "गाय",
     "प्या": "पिणे", "पी": "पिणे", "प्यायला": "पिणे", "प्यायले": "पिणे", "प्यायली": "पिणे", "प्यायचा": "पिणे", "प्यायचे": "पिणे",
     "प्यावे": "पिणे", "पितो": "पिणे", "पिते": "पिणे", "पितात": "पिणे", "पित": "पिणे",
     # शकणे "can" and पाहिजे "must" (a word of its own).
@@ -186,13 +186,17 @@ MARATHI_FORMS = {
     "पहिल्यांदा": "पहिले", "पहिल्यांदाच": "पहिले",
     # The genitives of adverbs of place (पुढचा "next", मागचा, खालचा, वरचा, आतला).
     **{stem + t: word for stem, word, tails in (("पुढ", "पुढे", "च"), ("माग", "मागे", "च"), ("खाल", "खाली", "च"), ("वर", "वर", "च"),
-                                                ("आत", "आत", "ल"))
+                                                ("आत", "आत", "ल"), ("पुढ", "पुढे", "ल"), ("पलीकड", "पलीकडे", "च"),
+                                                ("अलीकड", "अलीकडे", "च"))
        for t in (tails + e + c for e in ("ा", "ी", "े", "्या", "ं") for c in ("", "च", "ही"))},
     # स्त्री's plural स्त्रिया, on स्त्रियां- in the cases (स्त्रियांना).
     **{f: "स्त्री" for f in ["स्त्रिया"] + [c + t for c in ("स्त्रियां",) for t in CASES + POSTPOSITIONS]},
     # Spellings of conjunctives with व for ऊ, or ऊ for वू (घेवून for घेऊन, ठेऊन for ठेवून).
     "घेवून": "घेणे", "देवून": "देणे", "येवून": "येणे", "होवून": "होणे", "ठेऊन": "ठेवणे", "ठेऊ": "ठेवणे", "जावून": "जाणे",
-    "होवू": "होणे", "पहा": "पाहणे", "रहा": "राहणे",
+    "होवू": "होणे", "पहा": "पाहणे", "रहा": "राहणे", "मधे": "मध्ये", "जाई": "जाणे", "अशे": "असे", "पहावयास": "पाहणे",
+    # राहणे's and पाहणे's present on राहा-, रहा- (राहात, रहातो), and कडे's ablative कडून.
+    **{stem + t: verb for stem, verb in (("राहा", "राहणे"), ("रहा", "राहणे"), ("पाहा", "पाहणे")) for t in ("त", "तो", "ते", "तात", "ताना")},
+    **{"कड" + t: "कडे" for t in ("ून", "ुन", "ूनही", "ूनच", "ूनसुद्धा")},
     # घर's genitive on its direct form (घरचा "of the house, home-made"; घरच्यांना "to the family").
     **{"घर" + t + c: "घर" for t in ("चा", "ची", "चे", "च्या", "चं", "च्यां", "च्यांना", "च्यांनी", "च्यांचा", "च्यांची", "च्यांचे",
                                     "च्यांच्या") for c in ("", "ही")}, "दुसरीकडे": "दुसरे", "दुसरीकडून": "दुसरे", "दुसरीकडेच": "दुसरे",
@@ -234,7 +238,7 @@ DROPPED = {"वेळा", "ज्या", "शीस"}
 # Pasts of verbs the rules make wrongly: the past stem (for PAST_TAILS) by verb.
 # The stem the future's and desiderative's endings in -व-, -य- go on of verbs whose stem changes (यावे, घ्यायला, न्यायचे).
 VOWEL_STEMS = {"येणे": "या", "घेणे": "घ्या", "देणे": "द्या", "नेणे": "न्या", "पिणे": "प्या", "होणे": "व्हा"}
-DESIDERATIVE_TAILS = ["वे", "वी", "वा", "वेत", "वीत", "वं", "व्या", "यला", "यलाच", "यलाही", "यचा", "यची", "यचे", "यच्या", "यचं",
+DESIDERATIVE_TAILS = ["वे", "वी", "वा", "वेत", "वीत", "वं", "व्या", "व्यात", "यला", "यलाच", "यलाही", "यचा", "यची", "यचे", "यच्या", "यचं",
                       "यचो", "वयाचा", "वयाची", "वयाचे", "वयाच्या", "वेसे", "वेसा", "वेसं"]
 PAST_STEMS = {"करणे": ["केल"], "जाणे": ["गेल"], "येणे": ["आल"], "देणे": ["दिल"], "घेणे": ["घेतल"], "होणे": ["झाल"], "असणे": ["असल"],
               "खाणे": ["खाल्ल"], "पिणे": ["प्यायल", "पील"], "पाहणे": ["पाहिल"], "सांगणे": ["सांगितल"], "बघणे": ["बघितल"],
@@ -290,6 +294,12 @@ def lexicon(dictionaries):
     for word, kind in MARATHI_WORDS.items():
         kinds[word].add(kind)
     folded = {variant: word for variant, word in SPELLINGS.items() if variant in kinds and word in kinds and variant != word}
+    # A verb in -विणे is its -वणे's (थांबविणे, थांबवणे; पाठविणे): its forms on -वि- are counted for the -वणे (VI_SPELLINGS).
+    VI_SPELLINGS.clear()
+    for word in sorted(kinds):
+        if word.endswith("विणे") and "verb" in kinds[word] and len(word) > 5:
+            VI_SPELLINGS[word] = folded[word] = word[:-4] + "वणे"
+            kinds[word[:-4] + "वणे"].add("verb")
     for word in DROPPED:
         kinds.pop(word, None)
     # The pack has some words in two spellings: a neuter's spoken -ं beside its -े (सोनं, सोने), an adjective in its masculine
@@ -659,7 +669,9 @@ HONORIFIC = ("यां", "ह्यां")
 PLACE_AFTER = {"येथे", "येथील", "येथून", "इथे", "इथल्या", "जिल्ह्यातील", "जिल्ह्यात", "जिल्ह्याच्या", "जिल्हा", "तालुक्यातील",
                "तालुक्यात", "तालुका", "शहरात", "शहरातील", "शहर", "गावात", "गावातील", "राज्यात", "राज्यातील", "राज्याच्या", "देशात"}
 # Words the corpus shows that are others' spellings: induce files their forms under these.
-INDUCED_SPELLINGS = {"पहणे": "पाहणे", "पहाणे": "पाहणे", "रहणे": "राहणे", "रहाणे": "राहणे", "लिहणे": "लिहिणे"}
+INDUCED_SPELLINGS = {"पहणे": "पाहणे", "पहाणे": "पाहणे", "रहणे": "राहणे", "रहाणे": "राहणे", "लिहणे": "लिहिणे", "पोहचणे": "पोहोचणे",
+                     "पोहचवणे": "पोहोचवणे"}
+VI_SPELLINGS = {}
 
 
 def sentences(corpora):
@@ -715,10 +727,22 @@ def name_forms(name):
     return with_clitics(stems | {stem + t for stem in stems for t in OBLIQUE_TAILS})
 
 
+# A nasal with the virama before a consonant of its own class, as the anusvara writes it (केन्द्र, केंद्र; सिद्धान्त).
+CLASS_NASAL = re.compile("ङ्(?=[कखगघ])|ञ्(?=[चछजझ])|ण्(?=[टठडढ])|न्(?=[तथदध])|म्(?=[पफबभ])")
+
+
 def slipped(form):
-    """[form] with its long and short i and u alike (करुन, करून; सुरु, सुरू), a य after a consonant with or without the virama
-    (मोठया, मोठ्या) and the old ध्द as द्ध (पध्दत, पद्धत)."""
-    return form.replace("ी", "ि").replace("ू", "ु").replace("\u094dय", "य").replace("ध्द", "द्ध")
+    """[form] with the slips and other spellings of the same word made alike: the long and short i and u, as signs and as
+    letters (करुन, करून; सुरु, सुरू; उर्जा, ऊर्जा), a य after a consonant with or without the virama (मोठया, मोठ्या), the old
+    ध्द as द्ध (पध्दत, पद्धत), a class nasal as the anusvara (केन्द्र, केंद्र), त्त्व as त्व (महत्त्व, महत्व), ज्ये as जे
+    (ज्येष्ठ, जेष्ठ), ह्म and ह्न as म्ह and न्ह (ब्राह्मण, ब्राम्हण), ष as श (दृश्य, दृष्य), no visarga (अक्षरशः, अक्षरश), the
+    old ांव and ेंव्ह and a slipped ांन (गांव, गाव; तेंव्हा, तेव्हा; यानी, यांनी), वू for ऊ after a vowel (देवू, देऊ)
+    and a verb's -वि- before its endings as -व- (राबवित, राबवत; पाठविले, पाठवले)."""
+    form = re.sub("(?<=[ेोा])वू", "ऊ", form).replace("ज्ये", "जे")
+    form = form.replace("ी", "ि").replace("ू", "ु").replace("ई", "इ").replace("ऊ", "उ").replace("\u094dय", "य")
+    form = CLASS_NASAL.sub("ं", form.replace("ध्द", "द्ध")).replace("त्त्व", "त्व").replace("ह्म", "म्ह").replace("ह्न", "न्ह")
+    form = form.replace("ः", "").replace("ष", "श").replace("ांव", "ाव").replace("ांन", "ान").replace("ेंव्ह", "ेव्ह")
+    return re.sub("वि(?=[तलण])", "व", form)
 
 
 def telling_tail(tail):
@@ -884,7 +908,7 @@ def build(found, size, label, corpora=()):
 
     for word, ks in kinds.items():
         add(word, word, ks)
-    for variant, word in SPELLINGS.items():
+    for variant, word in list(SPELLINGS.items()) + list(VI_SPELLINGS.items()):
         if word in kinds and variant != word:
             add(variant, word, kinds[word])
             if variant in counts:
@@ -929,15 +953,20 @@ def build(found, size, label, corpora=()):
         return own, others
 
     found_heads = {form: candidates(form) for form in counts}
-    # A form no word explains is a slip of the form spelled with the other i or u (करुन of करून, सुरु of सुरू) that is
-    # written at least as often, and goes where that goes.
+    # A form no word explains is a slip or another spelling (slipped) of a form spelled with the other i or u (करुन of
+    # करून, सुरु of सुरू) or so that is written at least as often, or is of a word written more often than it, and goes
+    # where that goes (गरिबांना of गरीब, पुराचे of पूर).
     spelled = defaultdict(list)
+    written = defaultdict(float)
     for form, (own, others) in found_heads.items():
         if own or others:
             spelled[slipped(form)].append(form)
+            for head in others or {own}:
+                written[head] += counts[form]
     for form, (own, others) in list(found_heads.items()):
         if not own and not others and form not in NOT_WORDS and form not in names:
-            right = [f for f in spelled.get(slipped(form), ()) if counts[f] >= counts[form]]
+            right = [f for f in spelled.get(slipped(form), ()) if counts[f] >= counts[form]
+                     or any(written[h] > counts[form] for h in found_heads[f][1] or {found_heads[f][0]})]
             heads = {h for f in right for h in found_heads[f][1] or {found_heads[f][0]}}
             if heads:
                 found_heads[form] = (None, heads)
