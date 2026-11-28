@@ -504,6 +504,33 @@ def variant_of(word, kinds):
         out.append(word[0] + word[3:])
     return [w for w in out if w != word]
 
+# A word written as two listed words joined, which the sentences write apart PHRASE_LEAST times and at least as often as
+# joined, is a free phrase whose meaning is its parts' (ఆవుపాలు, తీవ్రగాయాలు, అటుతర్వాత, చిన్నకథ), and left out; so is a
+# word with లేని "without" (రంగులేని). Not a compound with a meaning of its own (కుంకుమపువ్వు "saffron", ముష్టియుద్ధం
+# "boxing").
+PHRASE_LEAST = 3
+PHRASES_KEPT = {"కుంకుమపువ్వు", "ముష్టియుద్ధం"}
+JOINING_SIGNS = set(SIGNS) | {VIRAMA, ANUSVARA, "\u0c03", "\u0c01", "\u0c55", "\u0c56"}
+
+
+def phrase_splits(word, head_of):
+    """The ways [word] is two listed words or forms joined (head_of: form -> its words)."""
+    return [(word[:k], word[k:]) for k in range(2, len(word) - 1)
+            if word[k] not in JOINING_SIGNS and head_of.get(word[:k], {word}) - {word} and head_of.get(word[k:], {word}) - {word}]
+
+
+def apart_counts(dictionaries, pairs, words):
+    """How often the sentences write each of [pairs] apart, one after the other, and each of [words]."""
+    apart, whole = Counter(), Counter()
+    for corpora in TELUGU_CORPORA.values():
+        for _, tokens in _sentences(dictionaries, corpora):
+            for i, (word, _) in enumerate(tokens):
+                if word in words:
+                    whole[word] += 1
+                if i + 1 < len(tokens) and (word, tokens[i + 1][0]) in pairs:
+                    apart[word, tokens[i + 1][0]] += 1
+    return apart, whole
+
 
 def swap(word, sign):
     """[word] with its last vowel made [sign]: a vowel sign replaced, the inherent a or a final ం (as మ) taking it."""
@@ -1323,6 +1350,19 @@ def build(found, size, label, weights=None):
             uses[into] += uses[word]
             for f, share in forms[word].items():
                 forms[into][f] = forms[into].get(f, 0.0) + share
+
+    # Free phrases (phrase_splits) are left out.
+    head_of = defaultdict(set)
+    for word in scores:
+        for f in forms[word]:
+            head_of[f].add(word)
+    splits = {w: phrase_splits(w, head_of) for w in sorted(scores) if w not in TELUGU_WORDS and w not in PHRASES_KEPT}
+    splits = {w: ps for w, ps in splits.items() if ps}
+    apart, whole = apart_counts(dictionaries, {p for ps in splits.values() for p in ps}, set(splits))
+    for word, ps in sorted(splits.items()):
+        most = max(apart[p] for p in ps)
+        if any(b == "లేని" for _, b in ps) or (most >= PHRASE_LEAST and most >= whole[word]):
+            del scores[word]
 
     # TELUGU_NOT_LISTED's words are left out, and TELUGU_FOLDED's counted for their words.
     for word in sorted(set(scores) & (TELUGU_NOT_LISTED | set(TELUGU_FOLDED))):
