@@ -5896,16 +5896,24 @@ KHMER_PAIR_OTHER = 0.05
 KHMER_PAIR_MIN = 10
 
 
-def khmer_inside(words, counts):
-    """How often each of [words] is written inside a longer one of [counts], where a word may end, by the counts."""
+def khmer_inside(words, counts, holders=None):
+    """
+    How often each of [words] is written inside a longer one of [counts], where a word may end, by the counts; and in
+    [holders], if given, how often inside the commonest longer one.
+    """
     inside = defaultdict(int)
     for longer, n in counts.items():
+        held = set()
         for i in range(len(longer)):
             if not khmer_break(longer, i):
                 continue
             for j in range(i + 1, min(len(longer), i + 16) + 1):
                 if (i, j) != (0, len(longer)) and longer[i:j] in words and khmer_break(longer, j):
                     inside[longer[i:j]] += n
+                    held.add(longer[i:j])
+        if holders is not None:
+            for word in held:
+                holders[word] = max(holders.get(word, 0), n)
     return inside
 
 
@@ -5966,16 +5974,21 @@ def khmer_phrase(word, words):
 # A word the list would have is a piece of longer ones and left out (khmer_pieces) when the cut finds it, as a word, in less
 # than KHMER_PIECE_WHOLE of the places it is written, the rest inside longer words it found (សំណ of សំណង់ and សំណល់, សុភ of
 # សុភមង្គល), and the articles write it whole in less than KHMER_PIECE_WRITTEN of the times they write it; or when
-# KHMER_PIECE_BESIDE of its uses are next to letters no word covers, the rest of a word the cut lacks (រតិ, ង៉ា, កម).
+# KHMER_PIECE_BESIDE of its uses are next to letters no word covers, the rest of a word the cut lacks (រតិ, ង៉ា, កម); or
+# when one longer word the cut found holds it KHMER_PIECE_ONE times as often as it is found alone: the half of a couplet or
+# compound written whole (ជ្រាវ of ស្រាវជ្រាវ, ខ្ចាយ of ខ្ចាត់ខ្ចាយ, រំលំ of ផ្ដួលរំលំ, អាថ៌ of អាថ៌កំបាំង), which a learner
+# meets in it.
 KHMER_PIECE_WHOLE = 0.05
 KHMER_PIECE_WRITTEN = 0.1
 KHMER_PIECE_BESIDE = 0.3
+KHMER_PIECE_ONE = 3
 
 
 def khmer_pieces(uses, pairs, written, words):
     """The words the cut ([uses], [pairs]) found that are pieces of others (KHMER_PIECE_WHOLE, KHMER_PIECE_BESIDE), folded."""
     found = {w for w in uses if khmer_word(w, words)}
-    inside = khmer_inside(found, uses)
+    holders = {}
+    inside = khmer_inside(found, uses, holders)
     beside = defaultdict(int)
     for (a, b), n in pairs.items():
         if not khmer_word(b, words):
@@ -5988,7 +6001,7 @@ def khmer_pieces(uses, pairs, written, words):
         n = uses[word]
         alone = written.get(word, 0)
         if n < KHMER_PIECE_WHOLE * (n + inside[word]) and alone < KHMER_PIECE_WRITTEN * (alone + inside_written[word]) \
-                or beside[word] >= KHMER_PIECE_BESIDE * n:
+                or beside[word] >= KHMER_PIECE_BESIDE * n or holders.get(word, 0) >= KHMER_PIECE_ONE * n:
             pieces.add(word)
     return pieces - {khmer_fold(w) for w in frequency_km.KHMER_WORDS}
 
