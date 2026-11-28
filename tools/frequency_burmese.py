@@ -173,8 +173,13 @@ def head_cut(word, pack, nouns):
 # words, up to NAME_WORDS of them, written after it or after it and a space, count for nothing (name_words). ကို "Ko", မ "Ma"
 # and မောင် "Maung" are titles too, but ကို is the object particle and မ "not" as well: they count only first in a stretch
 # of letters, and only before a word the pack has as no verb or adjective (one after them is ကို's or မ's: မသွားဘူး).
-TITLES = frozenset(["ဦး", "ဒေါ်", "ဆရာတော်", "အသျှင်", "ဦးဇင်း", "ဦးပဉ္ဇင်း", "ဘဒ္ဒန္တ", "ဒေါက်တာ", "ဗိုလ်ချုပ်", "သခင်"])
-FIRST_TITLES = frozenset(["ကို", "မ", "မောင်"])
+TITLES = frozenset(["ဦး", "ဒေါ်", "ဆရာတော်", "အသျှင်", "ဦးဇင်း", "ဦးပဉ္ဇင်း", "ဘဒ္ဒန္တ", "ဒေါက်တာ", "ဗိုလ်ချုပ်", "သခင်",
+                    # And အရှင် "Ashin" as spelled now, the ranks (ဗိုလ်မှူး "Major", ပါမောက္ခ "Professor") and the titles of
+                    # the Shan, Chin, Mon and Kachin (စိုင်း, ဆလိုင်း, သမိန်, ဒူဝါ).
+                    "အရှင်", "ဗိုလ်မှူး", "ဗိုလ်ကြီး", "ဗိုလ်မှူးကြီး", "ဗိုလ်ချုပ်ကြီး", "ပါမောက္ခ", "စိုင်း", "ဆလိုင်း",
+                    "သမိန်", "ဒူဝါ"])
+# စော "Saw" (also "early"), နော် "Naw" and နန်း "Nang" (also "palace") are such titles too.
+FIRST_TITLES = frozenset(["ကို", "မ", "မောင်", "စော", "နော်", "နန်း"])
 NAME_WORDS = 3
 # A name ends at a particle or postposition: the ENDINGS and these.
 NAME_ENDS = frozenset(ENDINGS + ("တွင်", "အား", "ဖြင့်", "၏", "ကား", "သည်", "တို့", "ဟု", "လို့"))
