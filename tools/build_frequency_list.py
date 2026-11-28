@@ -5899,7 +5899,7 @@ KHMER_PAIR_MIN = 10
 def khmer_inside(words, counts, holders=None):
     """
     How often each of [words] is written inside a longer one of [counts], where a word may end, by the counts; and in
-    [holders], if given, how often inside the commonest longer one.
+    [holders], if given, the commonest longer one holding it, with how often it is written.
     """
     inside = defaultdict(int)
     for longer, n in counts.items():
@@ -5913,7 +5913,7 @@ def khmer_inside(words, counts, holders=None):
                     held.add(longer[i:j])
         if holders is not None:
             for word in held:
-                holders[word] = max(holders.get(word, 0), n)
+                holders[word] = max(holders.get(word, (0, "")), (n, longer))
     return inside
 
 
@@ -5977,11 +5977,20 @@ def khmer_phrase(word, words):
 # KHMER_PIECE_BESIDE of its uses are next to letters no word covers, the rest of a word the cut lacks (រតិ, ង៉ា, កម); or
 # when one longer word the cut found holds it KHMER_PIECE_ONE times as often as it is found alone: the half of a couplet or
 # compound written whole (ជ្រាវ of ស្រាវជ្រាវ, ខ្ចាយ of ខ្ចាត់ខ្ចាយ, រំលំ of ផ្ដួលរំលំ, អាថ៌ of អាថ៌កំបាំង), which a learner
-# meets in it.
+# meets in it. Not when that word is the name of a kind of thing with the word for the kind before it (ផ្លែប៉ោម "apple",
+# ថ្ងៃពុធ "Wednesday", សួនច្បារ "garden", ទឹកជំនន់ "flood"): the word says the same alone.
 KHMER_PIECE_WHOLE = 0.05
 KHMER_PIECE_WRITTEN = 0.1
 KHMER_PIECE_BESIDE = 0.3
 KHMER_PIECE_ONE = 3
+KHMER_KINDS = ("ផ្លែ", "ផ្កា", "ថ្ងៃ", "ខែ", "ឆ្នាំ", "ទឹក", "សួន", "ភព", "ភាសា", "ត្រី", "សត្វ", "ដើម", "គ្រឿង", "ស្លឹក", "ជំងឺ",
+               "ទេព", "ពណ៌", "ឈើ", "នំ")
+
+
+def khmer_held(word, n, holders):
+    """Whether the commonest longer word holding [word] ([holders]) holds it KHMER_PIECE_ONE times as often as its [n] uses."""
+    held, longer = holders.get(word, (0, ""))
+    return held >= KHMER_PIECE_ONE * n and not any(longer == kind + word for kind in KHMER_KINDS)
 
 
 def khmer_pieces(uses, pairs, written, words):
@@ -6001,7 +6010,7 @@ def khmer_pieces(uses, pairs, written, words):
         n = uses[word]
         alone = written.get(word, 0)
         if n < KHMER_PIECE_WHOLE * (n + inside[word]) and alone < KHMER_PIECE_WRITTEN * (alone + inside_written[word]) \
-                or beside[word] >= KHMER_PIECE_BESIDE * n or holders.get(word, 0) >= KHMER_PIECE_ONE * n:
+                or beside[word] >= KHMER_PIECE_BESIDE * n or khmer_held(word, n, holders):
             pieces.add(word)
     return pieces - {khmer_fold(w) for w in frequency_km.KHMER_WORDS}
 
