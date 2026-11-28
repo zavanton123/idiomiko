@@ -492,7 +492,7 @@ def variant_of(word, kinds):
         if word.endswith(light) and len(word) > len(light) + 1:
             out.append(word[:-len(light)])
     if word.endswith("మాడు") and len(word) > 5:
-        out.append(word[:-3] + ANUSVARA)
+        out.append(word[:-4] + ANUSVARA)
     if word.endswith("కొను") and len(word) > 5:
         out.append(word[:-4])
         if word[-5] == "\u0c41":
