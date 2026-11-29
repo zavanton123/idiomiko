@@ -12,6 +12,10 @@ A form of several words is shared between them by how common each is by its form
 A form no word of the pack explains may be a word's other spelling (variants: শ্রেণি, শ্রেণির of শ্রেণী), a slip of a form
 spelled right (SLIPS: আক্রমন of আক্রমণ), or the form of a word the pack lacks, which the corpus shows (induce: চারপাশ,
 চারপাশে; ভিড়); names and English of names are left out by hand (INDUCED_NOT_WORDS).
+
+Past the courses written the pack's and the corpus's noise is left out by rule too (pack_noise, induced_noise): English loans
+Bengali has a word for, the pack's variants and forms glossed as such, names, places, English letters, dialect, phrases written
+solid and pieces of words; and a rare word the corpus shows only when it is made of the pack's words (built_of).
 """
 import heapq
 import json
@@ -122,6 +126,11 @@ BENGALI_FORMS.update({
     # পা "foot", which the table of পাওয়া "to get" also lists as its imperative.
     "পা": "পা",
 })
+# Spoken, dialect and sadhu forms past the courses written (list fix 1): এইগুলা, যাহা, আপনে. Those the pack has as words are
+# no words of their own.
+LATE_FORMS = {
+}
+BENGALI_FORMS.update(LATE_FORMS)
 # Spellings the pack has the other way, or lacks (বেশি, the reformed spelling, as বেশী; ভেতর as ভিতর): each is declined as
 # the word it is a spelling of, and its forms counted for it.
 SPELLINGS = {
@@ -295,14 +304,327 @@ def untabled_verb_forms(word):
     return set()
 
 
+# The pack's words that are no words to teach past the courses written (list fix 1), by rule: an English word written in
+# Bengali letters where Bengali has a word of its own as common (রিসার্চ, গবেষণা "research"), a spelling the pack glosses as
+# another word's variant, misspelling or form (ব্যপার of ব্যাপার, সংঘে of সংঘ), a phrase written solid ("(= আমি তো)"), a
+# person's name from Arabic or Persian or a surname that also has a rare sense (রহিম, খন্দকার), English letters (এসএসসি),
+# and a word every sense of which is dialect or archaic (মু). By hand: the loans Bengali has no everyday word for (ফ্যান,
+# ডাক্তার), the names that are words first (কদর "regard"), and the rest.
+VARIANT_OF = re.compile(r"(?:^|\()(?:a |common |colloquial )?(umlauted form|variant(?: spelling)?|misspelling|form|colloquial "
+                        r"form|colloquial spelling|dated spelling|nuqta spelling|vanga form|noakhali form|sadhu form|locative|"
+                        r"genitive(?: plural)?|objective|plural|conjunctive|infinitive|present|future|conditional|"
+                        r"(?:[a-z]+ )?imperative|respectful present or imperative|(?:dhaka )?colloquial|abbreviation) "
+                        r"(?:of|for) ([ঀ-৿]+)( [ঀ-৿])?", re.I)
+# A place the pack has as a noun, not a country or a city (Kamalganj (upazila in Moulvibazar)).
+PLACE = re.compile(r"^[A-Z][\w'-]*(?: [A-Z][\w'-]*)* \((?:a |an |the )?(?:[a-z]+ )?(?:upazila|district|village|union|"
+                   r"neighbou?rhood|state|province|division|thana)\b")
+# A gloss that says the word is a piece of others (হীন "(often as a suffix)", ত্রি "three (in compounds)").
+PIECE = re.compile(r"\b(?:in compounds|as (?:a )?suffix|prefixal form|combining form)\b|^\((?:suffix|prefix)\)", re.I)
+# A number and these written as one word are two (পাঁচবার, তিনদিন).
+COUNTED = ("বার", "দিন", "ঘণ্টা", "বছর", "মাস", "সপ্তাহ", "মিনিট", "রাত", "সেকেন্ড", "দশক")
+SOLID_PHRASE = re.compile(r"^\(= ([ঀ-৿ ]+)\)")
+PERSON_NAME = re.compile(r"\bfrom (?:Arabic|Persian|Urdu)\b|\bsurname\b")
+DIALECT_TAGS = {"dialectal", "archaic", "obsolete", "Varendra", "Vanga", "Rarh", "Noakhali"}
+# English letters as Bengali spells them (এসএসসি, পিএইচডি).
+LETTER_NAMES = ("এ বি সি ডি ই এফ জি এইচ আই জে কে এল এম এন ও পি কিউ আর এস টি ইউ ভি ডব্লিউ ডাব্লিউ এক্স ওয়াই জেড "
+                "জেট").split()
+ACRONYM_GLOSS = re.compile(r"^[A-Z][A-Za-z.&]*[A-Z][a-z]?\b")
+# A loan is left out when a Bengali word glossed alike is at least LOAN_SYNONYM times as common, and an English word only
+# counts as a loan's source at ENGLISH_ZIPF.
+LOAN_SYNONYM = 0.5
+ENGLISH_ZIPF = 3.5
+# A corpus word the pack lacks is English when it spells an English word this common, or a phrase written solid (মনেহয়,
+# তারমানে) when its two words are each SOLID_TIMES as common as it, and a piece of words (মূলক, কারী) when the words it ends or
+# starts are PIECE_TIMES as common as it.
+INDUCED_ENGLISH_ZIPF = 4.0
+# What Bengali writes English with and its own words seldom: ্যা and অ্যা for the vowel of "cat", the clusters English starts
+# words with (স্ট, ক্ল, ফ্র), -ing, the plural -s after a consonant, and ওয় for w.
+ENGLISH_LOOK = re.compile("্যা|অ্যা|^(?:স্[টকপলনম]|[কবগপফ]্ল|[টডফ]্র)|িং$|(?:ন্ট|ন্ড|ক|প|ড|ট)স$|ওয়")
+SOLID_TIMES = 20
+SOLID_SHARE = 1e-4
+SOLID_TOP = 1e-3
+# Words that end compounds as suffixes do (পদ্ধতিগত, অর্থপূর্ণ), which no phrase written solid ends in.
+SUFFIX_WORDS = {"গত", "পূর্ণ", "পর", "মত", "ময়", "হীন", "কর", "বাদ"}
+PIECE_TIMES = 3
+ENGLISH_WORDS = 40_000
+# Loans that are the everyday word (ফ্যান, not পাখা; ডাক্তার, not চিকিৎসক).
+LOANS_KEPT = set("""
+ফ্যান ফিচার পেজ বাস ডাক্তার ক্রিসমাস মাস্ক ডেলিভারি ট্যাবলেট
+""".split())
+# Names of the pack that are words first (কদর "regard", তাজ "crown").
+NAMES_KEPT = set("""
+কদর তাজ মোগল ওঝা মনিব
+""".split())
+# The rest by hand: names, titles, places, English, pieces of words, dialect and English letters the rules miss.
+NOISE_BY_HAND = set("""
+বেটা পোলা
+""".split())
+# Letters for English, as English letters (t, d) are written ট, ড and the dental ত, দ are Bengali's.
+SOUND_KEYS = {}
+for letters, key in (("কখ", "K"), ("গঘ", "G"), ("চছ", "C"), ("জঝয", "J"), ("টঠ", "T"), ("তথৎ", "t"), ("ডঢ", "D"), ("দধ", "d"),
+                     ("নণংঙঞ", "N"), ("প", "P"), ("ফ", "F"), ("বভ", "B"), ("ম", "M"), ("র", "R"), ("ল", "L"), ("শষস", "S")):
+    for letter in letters:
+        SOUND_KEYS[letter] = key
+ENGLISH_SOUNDS = [("tion", "Sn"), ("sion", "Sn"), ("ture", "Cr"), ("ph", "f"), ("ch", "C"), ("sh", "s"), ("th", "Q"), ("ck", "k"),
+                  ("qu", "k"), ("x", "ks"), ("c(?=[eiy])", "s"), ("g(?=[eiy])", "j"), ("dg", "j"), ("ng$", "n")]
+# The consonants English spells and may not say (island, Christmas, knight, sign).
+SILENT = set("STDKG")
+# Letters Bengali writes no English with: aspirates English has not, the dental ত (English t is ট), the Sanskrit ণ, ঋ,
+# ৃ, ক্ষ and the visarga.
+NATIVE_LETTERS = re.compile("[ঘঝঢধণঋৃতঃ]|ক্ষ")
+ENGLISH_KEYS = {"c": "K", "k": "K", "q": "K", "g": "G", "G": "G", "C": "C", "j": "J", "z": "J", "t": "T", "Q": "t", "d": "D", "n": "N",
+                "p": "P", "f": "F", "b": "B", "v": "B", "m": "M", "r": "R", "l": "L", "s": "S", "S": "S"}
+
+
+def keyed(letters, keys):
+    out = []
+    for letter in letters:
+        key = keys.get(letter)
+        if key and (not out or out[-1] != key):
+            out.append(key)
+    return "".join(out)
+
+
+def sound_key(word):
+    """[word]'s consonants as English would spell them (রিসার্চ RSRC), glides and h left out."""
+    for a, b in (("ড়", "র"), ("ঢ়", "র"), ("য়", ""), ("্য", ""), ("ক্স", "কস")):
+        word = word.replace(a, b)
+    return keyed(word, SOUND_KEYS)
+
+
+def english_keys(word):
+    """[word]'s consonants as sound_key has them (research RSRC), with ch as in church and as in tech, g as in gem and in girl."""
+    if not re.fullmatch("[a-z]+", word):
+        return set()
+    out = set()
+    for spelled in {word, word.replace("ch", "k"), word.replace("g", "G"), word.replace("ch", "k").replace("g", "G")}:
+        for a, b in ENGLISH_SOUNDS:
+            spelled = re.sub(a, b, spelled)
+        out.add(keyed(spelled, ENGLISH_KEYS))
+    return out - {""}
+
+
+def sounds_like(word, english):
+    """Whether [word] is [english] in Bengali letters: their consonants alike, or but for one English does not say (island,
+    আইল্যান্ড)."""
+    key = sound_key(word)
+    if len(key) < 2 and key not in ("T", "D"):
+        return False
+    for other in english_keys(english):
+        if key == other or len(key) >= 3 and any(
+                other[i] in SILENT and key == other[:i] + other[i + 1:] for i in range(len(other))):
+            return True
+    return False
+
+
+def english_zipf():
+    """English words by how common they are (wordfreq's Zipf scale), the most common ENGLISH_WORDS."""
+    import wordfreq
+    return {w: wordfreq.zipf_frequency(w, "en") for w in wordfreq.top_n_list("en", ENGLISH_WORDS)}
+
+
+def gloss_phrases(gloss):
+    """A gloss's meanings, one per comma or semicolon, without notes in brackets or a leading article or "to"."""
+    out = []
+    for phrase in re.split(r"[;,]", re.sub(r"\([^)]*\)", "", gloss)):
+        phrase = re.sub(r"^(?:a|an|the|to)\s+", "", phrase.strip().lower())
+        if phrase:
+            out.append(phrase)
+    return out
+
+
+def letter_names(word):
+    """Whether [word] is two or more English letters as Bengali spells them (এসএসসি, পিএইচডি)."""
+    ends = {0: 0}
+    for i in range(len(word)):
+        if i in ends:
+            for name in LETTER_NAMES:
+                if word.startswith(name, i):
+                    ends[i + len(name)] = max(ends.get(i + len(name), 0), ends[i] + 1)
+    return ends.get(len(word), 0) >= 2
+
+
+def hand_made(word):
+    return (word in BENGALI_WORDS or word in KEEP or word in BENGALI_FORMS or word in PRONOUNS or word in SPELLINGS
+            or word in SPELLINGS.values())
+
+
+def pack_noise(kinds, entries, counts):
+    """
+    The pack's words that are no words to teach ([entries]: word -> (kind, senses) of each entry, names too; [counts]: the
+    corpus's): (variant -> word, the spellings the pack glosses as another word's; word -> why it is left out).
+    """
+    spelled, noise, umlauted, sources = {}, {}, {}, {}
+    zipf = english_zipf()
+    phrases = defaultdict(list)
+    for word, rows in entries.items():
+        senses = [s for pos, ss in rows if pos != "name" for s in ss]
+        if word not in kinds or not senses:
+            continue
+        for s in senses:
+            for g in s.get("glosses", ()):
+                phrases[word] += gloss_phrases(g)
+        if hand_made(word):
+            continue
+        first = " ".join(senses[0].get("glosses", []))
+        sources[word] = [] if NATIVE_LETTERS.search(word) else gloss_phrases(first)
+        solid = SOLID_PHRASE.match(first)
+        variant = VARIANT_OF.search(first)
+        if solid and " " in solid.group(1).strip() or variant and variant.group(3):
+            noise[word] = "solid"
+        elif solid:
+            spelled[word] = solid.group(1).strip()
+        elif variant and variant.group(1).lower() == "umlauted form":
+            # The umlauted form is the spoken standard (ভেজা, মুঠো): the word it is a form of is folded into it.
+            umlauted[variant.group(2)] = word
+        elif variant:
+            spelled[word] = variant.group(2)
+        elif all(DIALECT_TAGS & set(s.get("tags", ())) for s in senses):
+            noise[word] = "dialect"
+        elif (word not in NAMES_KEPT and any(pos == "name" and any(PERSON_NAME.search(g) for s in ss for g in s.get("glosses", ()))
+                                             for pos, ss in rows)):
+            noise[word] = "name"
+        elif PLACE.match(first):
+            noise[word] = "place"
+        elif letter_names(word) and ACRONYM_GLOSS.match(first):
+            noise[word] = "letters"
+        elif PIECE.search(first):
+            noise[word] = "piece"
+        elif counted_solid(word, kinds) or "verb" not in kinds[word] and written_solid(word, counts):
+            noise[word] = "solid"
+    for word in NOISE_BY_HAND:
+        noise[word] = "hand"
+    # Two spellings of one word the pack has as two (উড়া and ওড়া "to fly", দেওয়াল and দেয়াল): one is folded into the other,
+    # when they mean alike or one is of BENGALI_WORDS.
+    for word in sorted(kinds):
+        for other in sorted(spelled_alike(word, kinds[word])):
+            if (other in kinds and word not in noise and other not in noise and word not in spelled and other not in spelled
+                    and (set(phrases[word]) & set(phrases[other]) or other in BENGALI_WORDS or word in BENGALI_WORDS)):
+                rare, common = sorted((word, other), key=lambda w: (counts.get(w, 0), w))
+                # The standard spellings: the verb's vowel unraised (ওড়া, not উড়া), the noun's -ো (টুকরো, not টুকরা).
+                if "verb" in kinds[word] and other == raised(word) or word.endswith("া") and other == word[:-1] + "ো":
+                    rare, common = word, other
+                    if "verb" in kinds[word] and other == raised(word):
+                        rare, common = other, word
+                if not hand_made(rare):
+                    spelled[rare] = common
+    for word, standard in umlauted.items():
+        if word in kinds and not hand_made(word) and word not in spelled and standard not in spelled:
+            spelled[word] = standard
+    by_phrase = defaultdict(set)
+    for word, ps in phrases.items():
+        for phrase in ps:
+            by_phrase[phrase].add(word)
+    loans = {}
+    for word, ps in sources.items():
+        if word in noise or word in spelled or word in LOANS_KEPT:
+            continue
+        for phrase in ps:
+            if any(len(e) >= 3 and zipf.get(e, 0) >= ENGLISH_ZIPF and sounds_like(word, e) for e in phrase.split()):
+                loans[word] = phrase
+                break
+    for word, phrase in loans.items():
+        native = [w for w in by_phrase[phrase] if w != word and w not in loans and w not in noise and w in kinds]
+        if any(counts.get(w, 0) >= LOAN_SYNONYM * counts.get(word, 0) for w in native):
+            noise[word] = "loan"
+    # The spelled word as its own spelling folds it (a chain: ব্লাক of ব্ল্যাক, an English word); the form of a word the pack
+    # lacks (লজ্জায় of লজ্জা, which the corpus shows) is no word of the pack, and goes where its spelling takes it.
+    out = {}
+    for variant, word in spelled.items():
+        seen = {variant}
+        while word in spelled and word not in seen:
+            seen.add(word)
+            word = spelled[word]
+        word = SPELLINGS.get(word, word)
+        if word in noise:
+            noise[variant] = noise[word]
+        elif word in kinds and word != variant and word not in spelled:
+            out[variant] = word
+        elif word not in kinds:
+            noise[variant] = "form"
+            out[variant] = word
+    return out, noise
+
+
+def written_solid(word, counts):
+    """Whether [word] is two words written as one (মনেহয়, শেষপর্যন্ত): each SOLID_TIMES as common as it, one very common."""
+    n = counts.get(word, 0)
+    return any(min(counts.get(word[:i], 0), counts.get(word[i:], 0)) >= max(SOLID_SHARE, SOLID_TIMES * n)
+               and max(counts.get(word[:i], 0), counts.get(word[i:], 0)) >= SOLID_TOP
+               for i in range(2, len(word) - 1) if word[i:] not in SUFFIX_WORDS)
+
+
+def spelled_alike(word, ks):
+    """[word]'s other spellings that are the pack's words too: ি for ী, a verb's raised vowel, -া for -ো, ওয়া for য়া, ং for ঙ."""
+    out = {other_i(word)} if other_i(word) else set()
+    at = first_vowel(word) if "verb" in ks else None
+    if at is not None and word[at] in "োেওএ":
+        out.add(raised(word))
+    if word.endswith("া"):
+        out.add(word[:-1] + "ো")
+    out |= {word.replace(a, b) for a, b in (("ওয়া", "য়া"), ("ং", "ঙ")) if a in word}
+    return out - {word}
+
+
+def counted_solid(word, kinds):
+    """Whether [word] is a number and a counted word written solid (পাঁচবার, তিনদিন), not one (একবার "once")."""
+    return any(word.endswith(unit) and word[:-len(unit)] != "এক" and "num" in kinds.get(word[:-len(unit)], ())
+               for unit in COUNTED)
+
+
+def induced_noise(unexplained, kinds, counts):
+    """
+    The corpus's words the pack lacks that are no words ([unexplained]: form -> count): English (ইয়াং, লুক), English letters,
+    phrases written solid (মনেহয়, তারমানে), and pieces of longer words (মূলক, কারী).
+    """
+    zipf = english_zipf()
+    keys = defaultdict(float)
+    for english, z in zipf.items():
+        if len(english) >= 3:
+            for key in english_keys(english):
+                keys[key] = max(keys[key], z)
+    out = {}
+    endings, starts = defaultdict(float), defaultdict(float)
+    for form, n in counts.items():
+        for i in range(2, len(form) - 1):
+            if form[i:] in unexplained and form[:i] in kinds and i >= 3:
+                endings[form[i:]] += n
+            if form[:i] in unexplained and form[i:] in kinds and len(form) - i >= 3:
+                starts[form[:i]] += n
+    for form, n in unexplained.items():
+        if len(form) < INDUCED_LENGTH:
+            continue
+        key = sound_key(form)
+        if len(key) >= 2 and keys.get(key, 0) >= INDUCED_ENGLISH_ZIPF and ENGLISH_LOOK.search(form):
+            out[form] = "english"
+        elif letter_names(form):
+            out[form] = "letters"
+        elif written_solid(form, counts):
+            out[form] = "solid"
+        elif max(endings[form], starts[form]) >= PIECE_TIMES * n:
+            out[form] = "piece"
+    return out
+
+
 def lexicon(dictionaries):
     """The pack's words by kind, its forms tables (form -> words), and the words that are only names."""
+    kinds, table, names, _ = pack_words(dictionaries)
+    return kinds, table, names
+
+
+def pack_words(dictionaries, counts=None):
+    """
+    lexicon's words, tables and names, and the spellings folded into words (variant -> word). With the corpus's [counts],
+    the pack's noise (pack_noise) is left out with the names, and the spellings it glosses as variants are folded too.
+    """
     db = sqlite3.connect(os.path.join(dictionaries, "bn-en.sqlite"))
     kinds = defaultdict(set)
     names = set()
-    for word, pos, senses in db.execute("SELECT word_lc, pos, senses FROM entries"):
+    entries = defaultdict(list)
+    for word, pos, senses in db.execute("SELECT word_lc, pos, senses FROM entries ORDER BY id"):
         if " " in word or "-" in word:
             continue
+        entries[word].append((pos, json.loads(senses)))
         # A language's name is an everyday word (বাংলা), and so is a month's or a festival's (বৈশাখ, ঈদ, বড়দিন "Christmas");
         # other names are left out.
         if pos == "name" and any("language" in g or OCCASION.search(g) for s in json.loads(senses) for g in s.get("glosses", [])):
@@ -313,8 +635,18 @@ def lexicon(dictionaries):
             kinds[word].add(pos)
     for word, kind in BENGALI_WORDS.items():
         kinds[word].add(kind)
+    spellings = dict(SPELLINGS)
+    if counts is not None:
+        spelled, noise = pack_noise(kinds, entries, counts)
+        spellings = {**spelled, **SPELLINGS}
+        for word, why in noise.items():
+            kinds.pop(word, None)
+            if why != "form":
+                names.add(word)
+        for word in LATE_FORMS:
+            kinds.pop(word, None)
     # A spelling the pack has as a word of its own is folded into the word it spells (ভাল into ভালো), its table too.
-    folded = {variant: word for variant, word in SPELLINGS.items() if variant in kinds and word in kinds}
+    folded = {variant: word for variant, word in spellings.items() if variant in kinds and word in kinds}
     for variant in folded:
         del kinds[variant]
     table = defaultdict(set)
@@ -325,7 +657,7 @@ def lexicon(dictionaries):
                 or lemma in PRONOUNS or form in BENGALI_FORMS):
             continue
         table[form].add(lemma)
-    return kinds, table, names - set(kinds)
+    return kinds, table, names - set(kinds), spellings
 
 
 NOMINAL_KINDS = {"noun", "adj", "num", "classifier", "det"}
@@ -359,7 +691,7 @@ def unclitic(form):
     return {form[:-1]} if len(form) > 2 and (form[-1] in "ইও" or form[-1] == "ো" and not vowel_final(form[:-1])) else set()
 
 
-def variants(kinds, made):
+def variants(kinds, made, spellings=SPELLINGS):
     """
     Other spellings of the pack's words that texts write: variant -> word. Each word written with ি or ী in the other
     letter (শ্রেণি of শ্রেণী, দাদি of দাদী, বাড়ী of বাড়ি), as the spelling reform and older texts write it, and a verb
@@ -374,7 +706,7 @@ def variants(kinds, made):
         if at is not None and word[at] in "োেওএ":
             spelled.add(raised(word))
         for variant in spelled:
-            if (variant not in kinds and variant not in SPELLINGS and variant not in BENGALI_FORMS
+            if (variant not in kinds and variant not in spellings and variant not in BENGALI_FORMS
                     and not made.get(variant, set()) - {word}):
                 out[variant].add(word)
     return {variant: next(iter(words)) for variant, words in out.items() if len(words) == 1}
@@ -420,6 +752,16 @@ INDUCED_LONE = 4e-6
 INDUCED_FORMS = 3
 INDUCED_VERB = 2e-6
 INDUCED_LENGTH = 3
+# A noun the corpus shows is rarer than INDUCED_PLAIN only when made of the pack's words (built_of): the rare ones that are
+# not are names, places and English, mostly.
+INDUCED_PLAIN = 6e-6
+PREFIXES = set("অ অন অনা অপ অভি অব উপ পরি প্র প্রতি বি সু দুঃ দুর দুস নি নির নিঃ পুনঃ পুনর সহ স্ব সম সর্ব মহা অতি "
+               "অন্তঃ অন্তর বহিঃ উৎ উদ আন্তঃ".split())
+SUFFIXES = set("তা ত্ব ী ি ক কারী কারক মূলক ভাবে গত জনক পূর্ণ শীল হীন ময় বান মান প্রাপ্ত ধারী বাদ বাদী বিদ কর্মী জীবী দার "
+               "ওয়ালা খানা গিরি পনা মি ামি তে ের কে রা দের িক ীয় কৃত".split())
+CASE_ENDINGS = ("ে", "য়", "র", "ের", "তে", "কে", "ও", "ই")
+PLACE_ENDINGS = ("পুর", "গঞ্জ", "নগর", "বাড়ী", "বাড়ি", "হাট", "তলী", "গাছা", "ছড়ি", "খালী", "খালি", "দিয়া", "কান্দি", "ঘাট",
+                 "গাঁও", "পাড়া", "নদী", "চর", "দহ", "ডাঙা", "ডাঙ্গা")
 # The tails that make a verb's telling forms, on a consonant stem (জমছে, জমতে, জমবে) and a causative's (পাল্টিয়ে, পাল্টাচ্ছে).
 STEM_TELLING = ("ছে", "ছেন", "ছিল", "ছিলেন", "ছিলাম", "তে", "বে", "বেন", "লো", "লেন", "লাম", "তাম", "তেন", "েছে", "েছেন", "েছিল")
 CAUSATIVE_TELLING = ("িয়ে", "িয়েছে", "িয়েছেন", "িয়েছিল", "াচ্ছে", "াচ্ছেন", "াচ্ছিল", "াতে", "াবে", "াবেন", "ালো", "ালেন",
@@ -528,7 +870,25 @@ INDUCED_NOT_WORDS = set("""
 """.split())
 
 
-def induce(unexplained, claimers):
+def built_of(word, kinds):
+    """
+    Whether [word] is made of the pack's words: two of them (গবেষণাপত্র, ভোটদান, সর্বক্ষেত্রে with a case on the second), or
+    one with a prefix or suffix of BUILDING (অনাকাঙ্ক্ষিত, নির্ভরশীলতা); not a place (লালপুর, মুক্তাগাছা).
+    """
+    if word.endswith(PLACE_ENDINGS):
+        return False
+
+    def known(part):
+        return len(part) >= 2 and (part in kinds or any(part.endswith(t) and part[:-len(t)] in kinds for t in CASE_ENDINGS))
+
+    for i in range(1, len(word) - 1):
+        head, tail = word[:i], word[i:]
+        if (known(head) or head in PREFIXES) and known(tail) or known(head) and tail in SUFFIXES:
+            return True
+    return False
+
+
+def induce(unexplained, claimers, kinds=()):
     """
     The words the corpus's forms no word of the pack explains ([unexplained]: form -> count) are of: word -> its forms. A
     name's forms ([claimers]: the pack's names and the words that are none) are its, and no word's. Each form goes to one
@@ -589,7 +949,8 @@ def induce(unexplained, claimers):
         if word in verbs:
             if len(forms) < INDUCED_FORMS or mass < INDUCED_VERB:
                 continue
-        elif word in claimed or left.get(word, 0) < INDUCED_BARE or forms <= {word} and left[word] < INDUCED_LONE:
+        elif (word in claimed or left.get(word, 0) < INDUCED_BARE or forms <= {word} and left[word] < INDUCED_LONE
+              or mass < INDUCED_PLAIN and not built_of(word, kinds)):
             continue
         chosen[word] = forms
         claimed |= forms | {word}
@@ -599,7 +960,6 @@ def induce(unexplained, claimers):
 def build(found, size, label):
     """The list: the pack's words and those the corpus shows (induce), by their forms' counts in [found]."""
     dictionaries = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "dictionaries")
-    kinds, table, names = lexicon(dictionaries)
     counts = defaultdict(float)
     for _, source, _ in found:
         total = sum(source.values())
@@ -607,6 +967,7 @@ def build(found, size, label):
             form = unicodedata.normalize("NFC", form)
             if BENGALI_LETTERS.fullmatch(form) and not STRAY_JOINER.search(form):
                 counts[form] += n / total / len(found)
+    kinds, table, names, spellings = pack_words(dictionaries, counts)
 
     table_of = defaultdict(set)
     for form, lemmas in table.items():
@@ -634,11 +995,11 @@ def build(found, size, label):
 
     for word, ks in kinds.items():
         add(word, word, ks)
-    for variant, word in SPELLINGS.items():
+    for variant, word in spellings.items():
         if word in kinds:
             add(variant, word, kinds[word])
     made = {form: verbal.get(form, set()) | nominal.get(form, set()) for form in set(verbal) | set(nominal)}
-    for variant, word in variants(kinds, made).items():
+    for variant, word in variants(kinds, made, spellings).items():
         add(variant, word, kinds[word], loose=True)
 
     def candidates(form):
@@ -692,6 +1053,14 @@ def build(found, size, label):
     found_heads = {}
     for form in counts:
         found_heads[form] = candidates(form)
+    # A word of the pack that is the form of a word it lacks (লজ্জায় of লজ্জা) goes where that word goes, or nowhere.
+    lost = set()
+    for form, word in spellings.items():
+        if form in counts and word not in kinds and form not in kinds and form not in SPELLINGS:
+            own, others = found_heads.get(word, (None, set()))
+            found_heads[form] = (None, set(others) or ({own} if own else set()))
+            if not found_heads[form][1]:
+                lost.add(form)
     # A form no word explains is a slip (SLIPS) of the form spelled right that is written at least as often, and goes where
     # that goes (আক্রমন as আক্রমণ, অামার as আমার; not আই "I" as আঁই).
     slips = defaultdict(list)
@@ -734,7 +1103,8 @@ def build(found, size, label):
             scores[head] += share * part
             forms[head][form] = forms[head].get(form, 0.0) + share * part
 
-    for word, made in induce(unexplained, names | NOT_WORDS | INDUCED_NOT_WORDS).items():
+    claimers = names | NOT_WORDS | INDUCED_NOT_WORDS | lost | set(induced_noise(unexplained, kinds, counts))
+    for word, made in induce(unexplained, claimers, kinds).items():
         for form in sorted(made, key=lambda f: (-counts[f], f)):
             scores[word] += counts[form]
             forms[word][form] = forms[word].get(form, 0.0) + counts[form]
