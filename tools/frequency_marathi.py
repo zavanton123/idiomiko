@@ -772,9 +772,8 @@ def corpus_names(corpora, wanted):
     return out
 
 
-def name_forms(name):
-    """A name's forms: its stems (itself, its oblique: पुण्यात of पुणे, and its honorific plural: रामभाऊंनी, रावांच्या) with
-    the cases, postpositions and clitics."""
+def name_stems(name):
+    """A name's stems: itself, its oblique (पुण्या- of पुणे) and its honorific plural (रामभाऊं-, रावां-)."""
     stems = {name, name + ("ं" if vowel_final(name) else "ां")}
     if name[-1] == "ा":
         stems |= {name[:-1] + "े", name[:-1] + "्या"}
@@ -782,6 +781,12 @@ def name_forms(name):
         stems.add(name[:-1] + "्या")
     elif not vowel_final(name):
         stems.add(name + "ा")
+    return stems
+
+
+def name_forms(name):
+    """A name's forms: its stems (name_stems) with the cases, postpositions and clitics."""
+    stems = name_stems(name)
     return with_clitics(stems | {stem + t for stem in stems for t in OBLIQUE_TAILS})
 
 
@@ -916,6 +921,7 @@ JOINED_TAILS = ["देखील", "वेळी", "प्रसंगी", "च
                 "स्तरावर", "पातळीवर"]
 # The genitives of a locative in -ी (वर्षीचे, कमालीचे), and the adjective in -ील of a place (समोरील, शेजारील).
 LOCATIVE_GENITIVES = ["ीचा", "ीची", "ीचे", "ीच्या", "ीचं", "ीही", "ीच", "ील"]
+NAME_FORM_TAILS = sorted({t for t in with_clitics(OBLIQUE_TAILS) if len(t) >= 2}, key=lambda t: (-len(t), t))
 # An English plural on a loan (हॉटेल्स, पोस्टर्स).
 FOLD_TAILS = sorted(set(with_clitics(OBLIQUE_TAILS)) | set(JOINED_TAILS) | set(LOCATIVE_GENITIVES) | {"्स"},
                     key=lambda t: (-len(t), t))
@@ -942,7 +948,7 @@ HAND_FOLDS = {"संबध": "संबंध", "सबंध": "संबं�
               "पाहाणे": "पाहणे", "राहाणे": "राहणे", "यावषी": "वर्ष", "सदृश्य": "सदृश", "वगैरेंचे": "वगैरे",
               "बऱ्याचवेळा": "वेळ", "दहावीचे": "दहावी"}
 # Words of their own that fold_into_higher would take for others' forms.
-INDUCED_OWN = {"उसने", "सत्याग्रह", "एकाएकी", "एके", "मार्गे", "रोखे", "म्हणी", "अज्ञात"}
+INDUCED_OWN = {"उसने", "सत्याग्रह", "एकाएकी", "एके", "मार्गे", "रोखे", "म्हणी", "अज्ञात", "करोना"}
 # A word in -ी is another's locative (क्षणी, निवासस्थानी, बालपणी) when the sentences have it after a genitive or a
 # demonstrative LOCATIVE_AFTER of the times (त्या क्षणी, यांच्या निवासस्थानी); an adjective in -ी is not (लोखंडी पूल).
 LOCATIVE_AFTER = 0.3
@@ -1196,9 +1202,21 @@ def drop_noise(scores, forms, induced, context, english, names, glossed=None):
             for form in eyelash(name_forms(name)):
                 key = slipped(form)
                 spelled_names[key] = max(spelled_names[key], written[slipped(name)])
+    # And a name's case or postposition of two letters or more however common (स्पेनच्या, सर्बियाचा, शिवरायांचा), also on its
+    # honorific in -जी (गांधीजींनी).
+    stem_names = {}
+    for name in names:
+        if len(name) >= 3 and name not in KINDS and name not in NOT_WORDS:
+            for stem in name_stems(name) | {name + "जीं"}:
+                stem_names.setdefault(slipped(stem), name)
     for word in sorted(induced & set(scores)):
-        if word not in INDUCED_OWN and COUNTS.get(word, 0.0) <= spelled_names.get(slipped(word), -1.0):
+        if word in INDUCED_OWN:
+            continue
+        if COUNTS.get(word, 0.0) <= spelled_names.get(slipped(word), -1.0):
             DROPPED_WORDS.append((word, "a name's form"))
+            del scores[word], forms[word]
+        elif any(word.endswith(tail) and slipped(word[:-len(tail)]) in stem_names for tail in NAME_FORM_TAILS):
+            DROPPED_WORDS.append((word, "a name's case"))
             del scores[word], forms[word]
 
 
