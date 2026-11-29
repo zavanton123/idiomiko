@@ -25,9 +25,16 @@ written in lower case mid-sentence, not English, not a piece of hyphenated words
 (pilihanraya, diatas) or a misspelling of a commoner word (kebanyakkan); its verb forms go to it, and its ter- forms to
 their root. A word the pack has only as a classifier or a name (helai, keping, peratus, matahari) is the Indonesian
 packs' word where Malaysian text uses it.
+
+A word of the list is no word of a course (noise, by the corpus's sentences and the pack's senses) when it is mostly a
+name or a piece of one (Lau, Banting, Sungai Lembing, Bagan Serai, Abdul Karim), English (sound, cup), Indonesian
+(kantor, canda), colloquial or slang, a piece of hyphenated words, or in NOISE_BY_HAND; a spelling the pack calls
+another's (gi of pergi, ulu of hulu, episode of episod) and a ter- voice form glossed as its verb's participle
+(terancam of ancam, terjamin of jamin) are that word's.
 """
 import collections
 import io
+import json
 import os
 import re
 import sqlite3
@@ -96,12 +103,28 @@ CORPUS_RARE = 1e-6
 CORPUS_LOWER = 0.2
 # A word is English when English text has it at least this share of its count here (your, popular, single).
 CORPUS_ENGLISH = 0.5
+# A word of the pack is English when English text has it this many times as often and it is written in lower case less
+# than this share of its uses (sound, along, start, personal, level; not festival, studio, ideal, genius).
+PACK_ENGLISH, PACK_ENGLISH_LOWER = 3, 0.6
+# A word is Indonesian when Indonesian text has it this many times as often as Malaysian web text, or than this count
+# where that has none (kantor, sepeda, butuh, gratis, toko, persen; not selalu, peduli, entah, bingung).
+INDONESIAN_TIMES, INDONESIAN_FLOOR = 60, 0.05e-6
 # A misspelling (kebanyakkan, eletrik) has a word a consonant away at least this many times commoner, a vowel more or
 # less or two letters swapped this many (sebgai, unutk), or another vowel this many (definasi; not pencirian, lampai).
 MISSPELT, MISSPELT_VOWEL, MISSPELT_OTHER = 10, 20, 50
 # Two words written solid lost their space when both are this many times commoner (penduduktenang, biliksatu).
 SOLID = 100
-# The words before a place's or a person's name (Sungai Lembing, Bagan Serai, Abdul Karim).
+# A word of the list is a name when fewer than this share of its uses mid-sentence are in lower case (Lau, Banting,
+# Karim, Kangsar), and it has at least USAGE_LEAST of them...
+NAME_LOWER = 0.08
+USAGE_LEAST = 10
+# ...unless it is a title or the head of names, followed by a capitalised word this often and by this many different
+# ones (Tanjung, Wisma, Leftenan, Datin).
+TITLE_NEXT, TITLE_FOLLOWERS = 0.9, 15
+# A piece of a place's or a person's name: written in lower case less than this share, and written after a capitalised
+# place word or name word (PLACE_HEADS, NAME_HEADS) in at least PIECE_SHARE of its uses (Sungai Lembing, Bagan Serai,
+# Kuala Pilah, Abdul Karim, Allahu Akbar).
+PIECE_LOWER, PIECE_SHARE = 0.4, 0.4
 PLACE_HEADS = {
     "sungai", "sg", "bandar", "bagan", "kampung", "kg", "padang", "kuala", "pulau", "bukit", "batu", "teluk", "telok",
     "tanjung", "tg", "taman", "jalan", "jln", "kota", "pekan", "pasir", "air", "ayer", "alor", "gua", "lubuk", "parit",
@@ -116,6 +139,25 @@ NAME_HEADS = {
 }
 # An abbreviation is written in capitals at least this share of its uses (IPTA, KLIA, USIM, ISO).
 ABBREVIATION = 0.5
+# Days and months are written with a capital.
+CALENDAR = {
+    "isnin", "selasa", "rabu", "khamis", "jumaat", "sabtu", "ahad", "januari", "februari", "mac", "april", "mei", "jun",
+    "julai", "ogos", "september", "oktober", "november", "disember",
+}
+# The pack's tags of a sense no course teaches: words of speech, slang and chat (not a dated word: dakwat).
+COLLOQUIAL = {"colloquial", "slang", "Internet", "informal", "vulgar"}
+# And the tags of a word of another region's or a dialect's speech (gawak, abab), unless Malaysia's too or Malaysian web
+# text uses it as much as the other sources (lokasi, ilmuwan, cabai).
+REGIONAL = {"dialectal", "Singapore", "Indonesia", "Brunei", "Riau", "Pahang", "Javanese", "Jakarta", "Sabah", "Medan", "Penang",
+            "North", "Eastern", "Southern", "Thailand", "Johore", "Sarawak-Malay"}
+# A gloss that makes a word another's spelling or shortening (gi of pergi, ulu of hulu, tau of tahu).
+SPELLING_OF = re.compile(
+    r"^(?:\([^)]*\)\s*)?(?:apheretic|syncopic|paragogic|alternative|dated|obsolete|archaic|nonstandard|informal|"
+    r"colloquial|indonesian|eye dialect|pronunciation|variant|schwa-variety|/[a-z]/-variety)(?: form| spelling)? of ([a-z][a-z-]*)", re.I)
+VARIANT_IN = re.compile(r"^\((?:variant|indonesian spelling|dated spelling|alternative spelling) of ([a-z-]+)\)", re.I)
+INDONESIAN = re.compile(r"^\(Indonesian\)|^Indonesian (?:spelling|form) of", re.I)
+# Words of the list no rule catches (list fix 1).
+NOISE_BY_HAND = set()
 
 
 def vowels(word):
@@ -251,6 +293,19 @@ def read_usage(path, pairs):
     return usage, followers, apart
 
 
+def pack_senses(path):
+    """The ms-en pack's senses per word: (glosses, tags) of each."""
+    out = collections.defaultdict(list)
+    if not os.path.exists(path):
+        return out
+    db = sqlite3.connect(path)
+    for word_lc, senses in db.execute("SELECT word_lc, senses FROM entries ORDER BY id"):
+        for sense in json.loads(senses):
+            out[word_lc].append((sense.get("glosses", []), set(sense.get("tags", []))))
+    db.close()
+    return out
+
+
 def english(word):
     """How common [word] is in English, or 0 without wordfreq."""
     try:
@@ -258,6 +313,15 @@ def english(word):
     except ImportError:
         return 0.0
     return wordfreq.word_frequency(word, "en")
+
+
+def indonesian(word):
+    """How common [word] is in Indonesian, or 0 without wordfreq."""
+    try:
+        import wordfreq
+    except ImportError:
+        return 0.0
+    return wordfreq.word_frequency(word, "id")
 
 
 def one_away(word):
@@ -331,6 +395,134 @@ def splits(word):
 
 
 
+def element(word, senses):
+    """Whether the pack glosses [word] as a chemical element (aktinium)."""
+    return any("chemical element" in g for glosses, _ in senses.get(word, ()) for g in glosses)
+
+
+def gloss_words(glosses):
+    """The words of [glosses], lower-cased."""
+    return [w for g in glosses for w in re.findall(r"[a-z]+", g.lower())]
+
+
+def participle(ter, root, senses):
+    """
+    Whether the pack glosses a ter- word as its root's participle, a voice form (terancam "threatened" of ancam "to
+    threaten", tersusun "arranged" of susun "to arrange").
+    """
+    verbs = {m.group(1) for glosses, _ in senses.get(root, ()) for g in glosses for m in re.finditer(r"\bto ([a-z]+)", g.lower())}
+    words = gloss_words(g for glosses, _ in senses.get(ter, ()) for g in glosses)
+    for verb in verbs:
+        stem = verb[:-1] if verb.endswith("e") else verb
+        if len(stem) >= 4 and any(w.startswith(stem) and w.endswith(("ed", "en", "t")) and w != verb for w in words):
+            return True
+    return False
+
+
+def respelt(one, other):
+    """
+    Whether two words are spellings of one, by their ends: alike but for their last one or two letters (romantis,
+    romantik) or a last vowel (episode, episod); not a word and its -an noun (rantai, rantaian).
+    """
+    if min(len(one), len(other)) < 5:
+        return False
+    if len(one) == len(other):
+        return one[:-2] == other[:-2]
+    short, long = sorted((one, other), key=len)
+    return len(long) == len(short) + 1 and long.startswith(short) and long[-1] in "aeiou"
+
+
+def first_gloss(word, senses):
+    """The pack's first gloss of [word], cut before its explanation (episode: an incident... is episode)."""
+    for glosses, _ in senses.get(word, ()):
+        for g in glosses:
+            return re.split(r"[:;(,.]", g.lower())[0].strip()
+    return ""
+
+
+# Why each word was left out of the list (noise_reason), for review.
+LEFT_OUT = {}
+
+
+def noise_reason(word, freq, pos, usage, followers, senses, share):
+    """Why no course teaches [word] (noise), or None: [share] is its share of Malaysian web text (MALAYSIAN_SHARE's)."""
+    low, capital, _, before_capital, marked, alone, one, piece, upper = usage[word]
+    seen = low + capital
+    glosses = [g for gs, _ in senses.get(word, ()) for g in gs]
+    tags = [t for _, t in senses.get(word, ())]
+    title = capital and before_capital >= TITLE_NEXT * capital and len(followers.get(word, ())) >= TITLE_FOLLOWERS
+    if word in NOISE_BY_HAND:
+        return "by hand"
+    if seen >= USAGE_LEAST and not title:
+        if low < NAME_LOWER * seen and word not in CALENDAR and "intj" not in pos.get(word, set()):
+            return "name"
+    if seen >= USAGE_LEAST and low < PIECE_LOWER * seen and marked >= PIECE_SHARE * seen:
+        return "piece of a name"
+    if piece >= USAGE_LEAST and piece > alone + one:
+        return "piece of hyphenated words"
+    if alone >= USAGE_LEAST and upper >= ABBREVIATION * alone:
+        return "abbreviation"
+    counted = freq.get(word, 0)
+    if counted and (english(word) >= PACK_ENGLISH * counted and low < PACK_ENGLISH_LOWER * seen
+                    or not senses.get(word) and english(word) >= CORPUS_ENGLISH * counted):
+        return "English"
+    if glosses and all(INDONESIAN.match(g) for g in glosses) or tags and all("Indonesia" in t for t in tags) and share < 1 \
+            or counted and indonesian(word) >= INDONESIAN_TIMES * max(share * counted, INDONESIAN_FLOOR):
+        return "Indonesian"
+    if tags and all(t & COLLOQUIAL for t in tags) and not any("dated" in t for t in tags):
+        return "colloquial"
+    if tags and all(t & REGIONAL for t in tags) and not any("Malaysia" in t for t in tags) and share < 1:
+        return "regional"
+    if "-" in word:
+        return "hyphenated: the reader reads its halves"
+    if glosses and all(g.startswith("The name of the Latin script letter") for g in glosses):
+        return "letter"
+    return None
+
+
+def noise(freq, pos, words, result, overrides, malaysian, usage, followers, senses):
+    """
+    The overrides of the list's words that no course teaches: [] for a name or a piece of one, English, Indonesian,
+    colloquial, a piece of hyphenated words or NOISE_BY_HAND, and the word it is for a spelling the pack calls another's
+    (SPELLING_OF), a ter- voice form (participle) and a spelling with the gloss of a word spelled alike (respelt) that
+    Malaysian text uses at least twice as much (episode of episod, romantis of romantik).
+    """
+    out = {}
+    words = sorted(w for w in words if w not in result and w not in overrides and w not in OWN)
+    listed = set(words)
+
+    def share(word):
+        return malaysian.get(word, 0) / freq[word] if freq.get(word) else 0
+
+    by_gloss = collections.defaultdict(list)
+    for word in words:
+        gloss = first_gloss(word, senses)
+        if gloss:
+            by_gloss[gloss].append(word)
+
+    for word in words:
+        glosses = [g for gs, _ in senses.get(word, ()) for g in gs]
+        targets = {(SPELLING_OF.match(g) or VARIANT_IN.match(g) or [None, None])[1] for g in glosses}
+        if glosses and len(targets) == 1 and None not in targets and targets != {word} and next(iter(targets)).lower() in listed:
+            out[word] = [next(iter(targets)).lower()]
+            continue
+        if word.startswith("ter"):
+            root = next((r for r in (word[3:], "r" + word[3:]) if r in listed and "verb" in pos.get(r, set())), None)
+            if root and participle(word, root, senses):
+                out[word] = [root]
+                continue
+        others = [w for w in by_gloss.get(first_gloss(word, senses), ()) if w != word and respelt(w, word)]
+        other = max(others, key=lambda w: (share(w), w), default=None)
+        if other and share(word) * 2 <= share(other):
+            out[word] = [other]
+            continue
+        reason = noise_reason(word, freq, pos, usage, followers, senses, share(word))
+        if reason:
+            LEFT_OUT[word] = reason
+            out[word] = []
+    return out
+
+
 def relink(freq, pos, lemmas, is_word, overrides, excluded, dictionaries, common, found, word_pos):
     """
     Adds the Indonesian packs' Malay words to [pos] and [common], files the roots' verb forms the pack lacks in [lemmas],
@@ -347,6 +539,12 @@ def relink(freq, pos, lemmas, is_word, overrides, excluded, dictionaries, common
 
     def free(form):
         return form not in pos and not lemmas.get(form) and form not in overrides and form not in excluded
+
+    senses = pack_senses(os.path.join(dictionaries, "ms-en.sqlite"))
+    # A chemical element's symbol is no form of its name (ac of aktinium).
+    for form, of in sorted(lemmas.items()):
+        if len(form) <= 2 and any(element(l, senses) for l in of):
+            lemmas[form] = [l for l in of if not element(l, senses)]
 
     def unnamed(word):
         """A word the pack has only as a name or the like (matahari), which the Indonesian packs may have as a word."""
@@ -526,6 +724,15 @@ def relink(freq, pos, lemmas, is_word, overrides, excluded, dictionaries, common
     for word, root in sorted(ter_forms.items()):
         if root in roots and free(word):
             lemmas[word] = [root]
+    left_out = noise(freq, pos, roots | own, result, overrides, malaysian, usage, followers, senses)
+    result.update(left_out)
+    # And the forms of a word left out go with it (izzati of izzat), but to their other words.
+    gone = {w for w, of in left_out.items() if not of}
+    for form, of in sorted(lemmas.items()):
+        if set(of) & gone:
+            lemmas[form] = [l for l in of if l not in gone]
+            if not lemmas[form] and form not in pos and form not in result and form not in overrides:
+                result[form] = []
 
     def head(word):
         """The word [word] is counted for: itself, or the root it was sent to."""
@@ -546,6 +753,10 @@ def relink(freq, pos, lemmas, is_word, overrides, excluded, dictionaries, common
             if of:
                 lemmas[form] = of
                 break
+    # A word left out takes its forms with a clitic along (sepedanya, sepedaku).
+    for form in list(freq):
+        if free(form) and form not in result and any(b in gone for b in bare(form)):
+            result[form] = []
     # And an adverb in -nya is its word's (biasanya, akhirnya).
     for word in sorted(own):
         if word.endswith("nya") and word[:-3] in roots and pos[word] & word_pos <= {"adv", "adj"} and word not in overrides \
