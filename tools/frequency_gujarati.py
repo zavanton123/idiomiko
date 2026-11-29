@@ -737,9 +737,18 @@ SOLID_PART = 20
 # Each spelling key's words written SOLID_PART times or more, as the last build found them (for solid_apart).
 SOLID_SPELLINGS = {}
 # A word written apart from the next one, which the sentences also write solid with it (આદાન પ્રદાન, આદાનપ્રદાન; સેમિ
-# ફાઇનલ, સુપ્રીમ કોર્ટ), PIECE_JOINED of its times and cased less than PIECE_CASES of them, is a piece of compounds.
+# ફાઇનલ, સુપ્રીમ કોર્ટ), PIECE_JOINED of its times and cased less than PIECE_CASES of them, is a piece of compounds. A
+# word of the pack TITLE_SEEN times written or more before a name TITLE_BEFORE of its times is a title (મુખ્યમંત્રી,
+# બાબા); a word found in the corpus before a surname NAME_BEFORE of its times, cased CASES_FIRST of them (રાકેશે; an
+# adjective is not: અખૂટ), never plural and seldom after a determiner or genitive (PROPER_MODIFIED_FIRST), is a first
+# name (રાકેશ before પટેલ, a surname: the pack's, or found in the corpus after a name).
 PIECE_JOINED = 0.5
 PIECE_CASES = 0.1
+TITLE_SEEN = 30
+TITLE_BEFORE = 0.3
+NAME_BEFORE = 0.2
+PROPER_MODIFIED_FIRST = 0.15
+CASES_FIRST = 0.05
 # The kinds of words that are words of their own after a word of no case (સુપ્રીમ કોર્ટ is none): verbs, pronouns, postpositions.
 GRAMMAR_KINDS = {"verb", "postp", "conj", "particle", "pron", "adv", "det", "prep", "num"}
 # And the particles written after a word (ભાગ્યે જ, આ તો, એક પણ).
@@ -764,15 +773,17 @@ def splits(word):
     return [(word[:i], word[i:]) for i in range(1, len(word)) if word[i] not in SIGNS and i >= 1 and len(word) - i >= 2]
 
 
-def corpus_context(download, spelling, wanted, names, pairs, grammar=frozenset(), raw=None, twins=frozenset()):
+def corpus_context(download, spelling, wanted, names, pairs, titles=frozenset(), grammar=frozenset(), raw=None,
+                   twins=frozenset(), surnames=frozenset()):
     """
-    For each word [wanted], how often the sentences have it: in all; after a title (TITLES), after or before one of [names],
-    before a word of place (PLACE_AFTER), in a Hindi sentence, before a word of [grammar] or at the end; and how often they
-    have each of [pairs] (first -> seconds) apart, each word of [wanted] before a word it is also written solid with (by the
-    counts [raw]: આદાન પ્રદાન, આદાનપ્રદાન), and what is before and after [twins].
+    For each word [wanted], how often the sentences have it: in all; after a title (TITLES, and the [titles] the sentences
+    show), after or before one of [names] (and before one of [surnames]), before a word of place (PLACE_AFTER), in a Hindi
+    sentence, before a word of [grammar] or at the end; and how often they have each of [pairs] (first -> seconds) apart,
+    each word of [wanted] before a word it is also written solid with (by the counts [raw]: આદાન પ્રદાન, આદાનપ્રદાન), and
+    what is before and after [twins].
     """
     keys = ("seen", "after_title", "after_name", "before_name", "before_place", "before_place_near", "hindi", "after_modifier",
-            "before_grammar")
+            "after_learned", "before_grammar", "before_surname")
     out = {key: defaultdict(int) for key in keys}
     apart, joined = defaultdict(int), defaultdict(int)
     around = defaultdict(lambda: defaultdict(int))
@@ -789,8 +800,10 @@ def corpus_context(download, spelling, wanted, names, pairs, grammar=frozenset()
             before, after = words[i - 1] if i else "", words[i + 1] if i < last else ""
             out["seen"][word] += 1
             out["after_title"][word] += before in TITLES
+            out["after_learned"][word] += before in titles
             out["after_name"][word] += before in names
             out["before_name"][word] += after in names
+            out["before_surname"][word] += after in surnames
             out["before_place"][word] += after in PLACE_AFTER
             out["before_place_near"][word] += after in PLACE_NEAR
             out["hindi"][word] += hindi
@@ -817,15 +830,16 @@ def name_bases(word):
     return [word]
 
 
-def proper(word, raw, context):
-    """Whether [word] is written as a name: with cases (CASES_SEEN), seldom after a determiner or genitive, seldom plural."""
+def proper(word, raw, context, modified=None, cased=CASES_SEEN):
+    """Whether [word] is written as a name: with cases ([cased] of its times: CASES_SEEN), seldom after a determiner or
+    genitive ([modified] of its times at most: PROPER_MODIFIED), seldom plural."""
     cases = sum(raw.get(f, 0) for f in name_forms(word) if f != word)
     plural = word + ("ો" if consonant_final(word) else "ઓ")
     plurals = sum(raw.get(f, 0) for f in {plural, plural + "એ"} | {plural + t for t in CASE_TAILS})
     whole = raw.get(word, 0) + cases
     seen = context["seen"].get(word, 0)
-    return (whole and cases >= CASES_SEEN * whole and plurals < PROPER_PLURAL * whole and seen
-            and context["after_modifier"].get(word, 0) < PROPER_MODIFIED * seen)
+    return (whole and cases >= cased * whole and plurals < PROPER_PLURAL * whole and seen
+            and context["after_modifier"].get(word, 0) < (modified or PROPER_MODIFIED) * seen)
 
 
 def corpus_noise(word, context, honoured, raw, induced=False, named=False):
@@ -841,7 +855,7 @@ def corpus_noise(word, context, honoured, raw, induced=False, named=False):
         hon = sum(honoured.get(b, 0) for b in bases) / seen
         if hon >= (NAME_HONOURED if induced else NAME_HONOURED_WORD):
             return "name with an honorific"
-        if share("after_title") >= NAME_AFTER_TITLE:
+        if share("after_title") >= NAME_AFTER_TITLE or induced and share("after_learned") >= NAME_AFTER_TITLE:
             return "name after a title"
         if share("after_name") >= NAME_AFTER and share("before_name") < NAME_BETWEEN:
             return "name after a name"
@@ -855,6 +869,9 @@ def corpus_noise(word, context, honoured, raw, induced=False, named=False):
         if (induced and not word.endswith("વું") and seen >= PROPER_SEEN and named_by >= PROPER_NAMED
                 and proper(word, raw, context)):
             return "name"
+        if (induced and not word.endswith("વું") and seen >= PROPER_SEEN and share("before_surname") >= NAME_BEFORE
+                and proper(word, raw, context, PROPER_MODIFIED_FIRST, CASES_FIRST)):
+            return "first name"
     n = raw.get(word, 0)
     if n and any(solid_apart(cut, context) >= SOLID_APART * n for cut in splits(word)):
         return "written solid"
@@ -1585,10 +1602,24 @@ def build(size, download, licence, dictionaries=DICTIONARIES):
                 out[w] = why
         return out
 
-    # The names found so (and the pack's words it has names of) tell more names: those after and before them.
+    # The names found so (and the pack's words it has names of) tell more names: those after and before them, and after
+    # the words of the pack the names are after most (મુખ્યમંત્રી, ગૃહમંત્રી, બાબા: titles).
     seen_noise = judged(heads, context)
     name_words |= set(named) | {b for w, why in seen_noise.items() if why.startswith("name") for b in name_bases(w)}
-    context = corpus_context(download, spelling, wanted, name_words, pairs, grammar=grammar, raw=raw, twins=twins)
+    titles = {w for w in words if context["seen"].get(w, 0) >= TITLE_SEEN and w not in named and w not in seen_noise
+              and context["before_name"].get(w, 0) >= TITLE_BEFORE * context["seen"][w]}
+    # Surnames: those the pack glosses so, the names found in the corpus after a name or with an honorific, and the other
+    # names but places and countries, those that are words too (પ્રેમ, સુદ) and the abbreviations (રૂ).
+    surnames = {w for w, rows in entries.items() for _, senses in rows for sense in senses[:1]
+                if any("surname" in g for g in sense.get("glosses", ()))}
+    surnames |= {b for w, why in seen_noise.items() if w not in words and why in ("name after a name", "name with an honorific")
+                 for b in name_bases(w)}
+    places = {w for w in names for pos, senses in entries.get(w, ()) if pos == "name" for sense in senses[:1]
+              for g in sense.get("glosses", ()) if PLACE.match(g) or "country" in g}
+    places |= {w for w, why in list(noise.items()) + list(seen_noise.items()) if why == "place"}
+    surnames |= name_words - set(words) - set(named) - NOT_WORDS - places
+    context = corpus_context(download, spelling, wanted, name_words, pairs, titles=titles, grammar=grammar, raw=raw,
+                             twins=twins, surnames=surnames)
     seen_noise = judged(heads, context)
     CONTEXT.clear()
     CONTEXT.update({k: v for k, v in context.items() if k != "around"}, honoured=honoured, named=named)
