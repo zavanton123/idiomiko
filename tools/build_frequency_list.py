@@ -8154,6 +8154,10 @@ def build_list(language, found, size, required=frozenset(), verbal_nouns=None, c
         # A Belarusian word's count is only its uses as that word, and the words the courses take for its forms, partners
         # or spellings go to it (frequency_belarusian.fold).
         frequency_belarusian.fold(scores, forms, pos, lemmas, DICTIONARIES, FALLBACKS["be"]["leipzig"])
+    if language == "uz":
+        # An Uzbek word's count is only its uses as that word: not as half of a pair or a name; its plural-subject verbs go to
+        # their base (frequency_uzbek.fold).
+        frequency_uzbek.fold(scores, forms, pos, SOURCE_WEIGHTS["uz"])
     if language == "mt":
         # A Maltese word of the counts that is a listed word's participle, verb form, passive, plural or other spelling is that
         # word's; names and compounds' first pieces are no words (frequency_maltese.fold).

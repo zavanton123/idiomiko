@@ -6,6 +6,7 @@ texts type either as ' ` ´ ‘ or ’ as often as not. normalise writes each su
 reader does (UzbekParser.normalized): after o or g and before a letter, the turned comma; after a g ending a word, but for the
 ng of keling, the turned comma too (bogʻ); between two other letters, the tutuq belgisi. Any other mark is a quotation mark.
 """
+import json
 import re
 
 TURNED_COMMA = "ʻ"
@@ -519,6 +520,10 @@ def load(db, pos, lemmas, common, lexicon_path):
     """Adds the lexicon's words and the regular forms above to the English pack's [pos], [lemmas] and [common], as
     load_dictionary has them. [SEEN], the counts, picks the generated forms kept and settles which words are folded."""
     seen = SEEN
+    for word_lc, senses in db.execute("SELECT word_lc, senses FROM entries ORDER BY id"):
+        word = normalise(word_lc)
+        PACK.add(word)
+        GLOSSES.setdefault(word, []).extend(g for sense in json.loads(senses) for g in sense.get("glosses", []))
     for word in VERBS_ALSO:
         if word in pos:
             pos[word].add("verb")
@@ -926,3 +931,162 @@ def app_list(lines, seen, used):
         keep = APP_EVERY | APP_CELLS if rank <= APP_RANK else APP_EVERY
         out.append(word + "\t" + " ".join(f for f in forms.split() if f in seen or f in used or cells.get(f) in keep))
     return out
+
+
+# After the counting (fold): a word's count is only its uses as that word. USAGE has how the corpora write each word, by source
+# (count_lines fills it; a build from cached counts that leaves it empty keeps the halves of pairs and the names); GLOSSES and
+# PACK are the English pack's (load fills them).
+USAGE = {}
+GLOSSES = {}
+PACK = set()
+# The words fold reads, the commonest of the counts: the list's 10,000 and those it may bring in.
+CANDIDATES = 20_000
+# A word written mostly as half of a hyphenated pair or doubled word (shovqin-suron, toat-ibodat, koʻm-koʻk, duv-duv) counts only
+# its uses alone; so does one written mostly with a capital inside a sentence (Sarvar, Makka, Xoja, Lord), which is a name.
+PIECE_SHARE = 0.5
+NAMED_SHARE = 0.5
+
+
+def _shares(weights):
+    """How often each form is written joined by a hyphen, and capitalised inside a sentence, of its uses, over the sources."""
+    totals = {s: sum(u["all"].values()) for s, u in USAGE.items() if u.get("all")}
+
+    def mean(form, part, whole):
+        top = sum(weights.get(s, 0) * sum(USAGE[s][p].get(form, 0) for p in part) / n for s, n in totals.items())
+        bottom = sum(weights.get(s, 0) * sum(USAGE[s][p].get(form, 0) for p in whole) / n for s, n in totals.items())
+        return top / bottom if bottom else 0.0
+    return (lambda form: mean(form, ("joined",), ("all",))), (lambda form: mean(form, ("inside",), ("inside", "plain")))
+
+
+def _scale_uses(scores, forms, words, share, least):
+    """A word whose forms are mostly ([least]) the uses [share] tells counts only its others; the words it scaled."""
+    scaled = set()
+    for word in words:
+        counted = forms[word]
+        total = sum(counted.values())
+        if total and sum(c * share(f) for f, c in counted.items()) >= least * total:
+            for form in counted:
+                counted[form] *= 1 - share(form)
+            scaled.add(word)
+    return scaled
+
+
+def _nominal(word, pos):
+    return bool(pos.get(word, set()) & _NOMINAL) or word in NOMINAL_ALSO
+
+
+def _plurals_of_nouns(scores, forms, pos, words):
+    """
+    The forms of a verb made of a noun in -la (tuzlamoq, of tuz) or spelled as one (butamoq, of buta) that are spelled as the
+    noun's plural and its forms (tuzlar, tuzlarni; butalar: the aorist of tuzla-, of butal-) are the noun's, where the noun is
+    commoner. The words they went to.
+    """
+    seen = SEEN if isinstance(SEEN, dict) else {}
+    moved = set()
+    for verb in words:
+        if not verb.endswith("moq") or "verb" not in pos.get(verb, ()):
+            continue
+        stem = verb[:-3]
+        for end in range(len(stem), 1, -1):
+            noun = stem[:end]
+            listed = noun in scores and _nominal(noun, pos)
+            # A noun no source has (mashaqqat "hardship", of mashaqqatlamoq) takes them from the verb too, if texts have it as
+            # often as the verb.
+            if (scores[noun] if listed else seen.get(noun, 0)) < scores[verb]:
+                continue
+            # The noun's forms only (tuzlarni, tuzlari), not the verb's habitual past (amallardi of amallamoq).
+            of_noun = noun_forms(noun)
+            of_noun |= {c for f in of_noun for c in with_clitics(f)}
+            for form in [f for f in forms[verb] if f.startswith(noun + "lar") and f in of_noun]:
+                share = forms[verb].pop(form)
+                if listed:
+                    forms[noun][form] = forms[noun].get(form, 0) + share
+                    moved.add(noun)
+                moved.add(verb)
+    return moved
+
+
+def reciprocal_base(verb, scores, pos):
+    """
+    The verb [verb] is the reciprocal of (tarqatishmoq of tarqatmoq, belgilashmoq of belgilamoq), if that is a commoner verb of
+    the counts: its forms are mostly those of the base verb with a plural subject (ular tarqatishdi), and its stem the base's
+    verbal noun (tarqatish). One the pack glosses as a verb of its own (qizishmoq "to get heated", chatishmoq "to interbreed"),
+    not "(of several people) to ..." or "... each other" nor first as the base verb is (tasdiqlashmoq "to confirm"), is a word.
+    """
+    glosses = GLOSSES.get(verb)
+    own = glosses and not _PLURAL_SUBJECT.search(glosses[0])
+    first = {re.sub(r"^(?:to|a|an|the) ", "", g.strip().lower()) for g in re.split(r"[,;]", re.sub(r"\([^)]*\)", "", glosses[0]))
+             if g.strip()} if own else set()
+    s = verb[:-3]
+    for ending, after_vowel in (("ish", False), ("sh", True)):
+        base = s[:-len(ending)]
+        if not s.endswith(ending) or len(base) < 2 or ends_in_vowel(base) != after_vowel:
+            continue
+        target = base + "moq"
+        if target in scores and "verb" in pos.get(target, ()) and scores[target] > scores[verb] and (
+                not own or first & _gloss_keys(target)):
+            return target
+    return None
+
+
+_PLURAL_SUBJECT = re.compile(r"of several people|each other|one another|together")
+
+
+def _gloss_keys(word):
+    keys = set()
+    for gloss in GLOSSES.get(word, ()):
+        gloss = re.sub(r"\([^)]*\)", "", gloss)
+        for part in re.split(r"[,;]", gloss):
+            part = re.sub(r"^(?:to|a|an|the) ", "", part.strip().lower())
+            if part and not part.startswith(("synonym of", "variant of")):
+                keys.add(part)
+    return keys
+
+
+
+def fold(scores, forms, pos, weights):
+    """
+    After the counting: a word's count is only its uses as that word. Halves of pairs (PIECE_SHARE) and names (NAMED_SHARE) count
+    their other uses; a -la verb's forms spelled as its noun's plural are the noun's; and a reciprocal verb goes to its base.
+    """
+    words = sorted(scores, key=lambda w: (-scores[w], w))[:CANDIDATES]
+    touched = set()
+    if USAGE:
+        joined, named = _shares(weights)
+        touched |= _scale_uses(scores, forms, words, joined, PIECE_SHARE)
+        touched |= _scale_uses(scores, forms, words, named, NAMED_SHARE)
+        for word in touched:
+            scores[word] = sum(forms[word].values())
+    moved = _plurals_of_nouns(scores, forms, pos, words)
+    for word in moved:
+        scores[word] = sum(forms[word].values())
+    touched |= moved
+    into, dropped = {}, {}
+    for word in words:
+        target = None
+        if word.endswith("moq") and "verb" in pos.get(word, ()):
+            target = reciprocal_base(word, scores, pos)
+        if target and target in scores:
+            into[word] = target
+    FOLDED.clear()
+    for word in sorted(into):
+        target, seen = into[word], {word}
+        while target in into and target not in seen:
+            seen.add(target)
+            target = into[target]
+        for form, share in forms[word].items():
+            forms[target][form] = forms[target].get(form, 0) + share
+        FOLDED[word] = target
+        touched.add(target)
+    for word in set(into) | set(dropped):
+        scores.pop(word, None)
+        touched.discard(word)
+    DROPPED.clear()
+    DROPPED.update(dropped)
+    for word in touched:
+        scores[word] = sum(forms[word].values())
+
+
+# What fold did: the words it sent to another, and those it left out, with why.
+FOLDED = {}
+DROPPED = {}
