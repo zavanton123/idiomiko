@@ -1,0 +1,215 @@
+{
+  "id": "br-mini-6500",
+  "rankUpTo": 6500,
+  "level": "C1",
+  "title": "Ijinerezh",
+  "description": "Portraits, essays, reviews, a letter and a column about engineering in Brittany and beyond: a Breton spellchecker, an old nuclear reactor, a nineteenth-century inventor, a church tower after a storm, a cod factory, a machine that watches cabbages, the sound of a bagad, a prosthetic foot, an observatory in Chile and a town square under works.",
+  "topic": "Engineering",
+  "names": [
+    "Konwal",
+    "Sizun",
+    "Lannuon",
+    "Brennilis",
+    "Bro-C'hall",
+    "Iltud",
+    "Kergoat",
+    "Montroulez",
+    "Pariz",
+    "Gwengamp",
+    "Aourell",
+    "Jaouen",
+    "Tifenn",
+    "Cozic",
+    "Konk-Kerne",
+    "Kerne",
+    "Norvegia",
+    "Island",
+    "Europa",
+    "Kastell-Paol",
+    "Goustan",
+    "Guézennec",
+    "Lizig",
+    "Mewen",
+    "Lozac'h",
+    "Kemper",
+    "Goulc'hen",
+    "Jenovefa",
+    "Riou",
+    "Herle",
+    "Nédélec",
+    "Brest",
+    "Chile",
+    "Aela",
+    "Kerneis",
+    "Ignacio",
+    "Valparaíso",
+    "Breizh"
+  ],
+  "lessons": [
+    {
+      "title": "Treol ar barrennig-stagañ",
+      "summary": "A portrait of Konwal Sizun, a software engineer in Lannion whose obsession is a Breton spellchecker: a long list of words and their forms, the algorithm that judges them, days of arguing about the hyphen, a trick that leaves the choice to the writer, a program that works on old hardware without a connection, and tests in two Diwan schools.",
+      "newWords": [
+        "sorc'henn",
+        "deraouiñ",
+        "regennad",
+        "treol",
+        "barrennig-stagañ",
+        "arguziñ",
+        "tun",
+        "bizskrivañ",
+        "periant",
+        "kevreañ"
+      ],
+      "text": "Konwal Sizun a zo ijinour e Lannuon, en un embregerezh bihan a sav meziantoù evit an ospitalioù. Gant al labour-se e c'hounez e vara, met ur sorc'henn all en deus abaoe pemp bloaz: ur meziant a gavfe ar fazioù en ur skrid brezhonek. \"Ur sorc'henn eo, ne nac'han ket,\" emezañ en ur c'hoarzhin. \"Pa welan ur fazi war ur panell e kêr, ne gouskan ket mat.\"\n\nDeraouet en deus e labour gant ur roll gerioù. Ur regennad hir a c'herioù, pep hini gant e stummoù, a zo bet lakaet en e urzhiataer: al liester, ar c'hemmadurioù, stummoù ar verboù. Met ur regennad gerioù ne dalv ket kalz hep un treol mat. An treol eo an hentenn, paz ha paz, a heuilh an urzhiataer evit barn hag-eñ eo mat ur ger pe get. \"Un treol a zo evel ur rekipe,\" a zispleg Konwal. \"Ma vez ankounac'haet ur paz, e vez fall ar gwastell.\"\n\nAr gudenn vrasañ eo ar varrennig-stagañ. E brezhoneg ez eus kalz gerioù savet gant ur varrennig-stagañ, ha n'eo ket an holl dud a-du war ar reolennoù. Gant e skipailh en deus arguzet Konwal e-pad devezhioù a-bezh evit gouzout hag-eñ e oa ret skrivañ ur ger gant ur varrennig-stagañ pe hep. \"Arguziñ a raemp evel menec'h gwechall,\" emezañ, \"met ur meziant ne c'hall ket chom hep dibab.\"\n\nUn tun en deus kavet en diwezh. E-lec'h lavaret \"fazi\" e kinnig ar meziant div stumm d'an hini a vizskriv, ha d'an den da zibab. Plijet eo bet ar yezhoniourien gant an tun-se, rak ne lavar ket ar meziant e vefe gwelloc'h ur stumm eget egile. Bizskrivañ a ra an implijer evel boaz, hag ul linenn ruz a ziskouez ar gerioù douetus.\n\nN'eo ket ret kevreañ an urzhiataer ouzh ar rouedad, avat: pep tra a chom er periant e-unan. \"Ne fell ket din kas skridoù an dud d'ur servijer en tu all d'ar bed,\" a lavar Konwal. Setu perak eo bet savet ar meziant evit treiñ war ur periant kozh zoken, hep ezhomm da gevreañ anezhañ ouzh netra.\n\nEr bloaz-mañ e vo deraouet an arnodennoù e div skol Diwan. Ar skolidi a vizskrivo o skridoù hag a lavaro pelec'h e fazi ar meziant. \"Ar vugale eo ar varnerien wellañ,\" emezañ. \"N'eus den evel ur bugel evit kavout ar fazioù!\"\n\nGoulennoù:\nPetra eo sorc'henn Konwal Sizun?\nUr meziant a gavfe ar fazioù en ur skrid brezhonek eo e sorc'henn.\nGant petra en deus deraouet e labour?\nGant ur roll gerioù, ur regennad hir a c'herioù gant o stummoù.\nPetra eo un treol, hervez Konwal?\nUn hentenn, paz ha paz, a heuilh an urzhiataer, evel ur rekipe.\nPerak en deus arguzet ar skipailh e-pad devezhioù a-bezh?\nAbalamour ma n'eo ket an holl dud a-du war reolennoù ar varrennig-stagañ.\nPetra eo an tun en deus kavet Konwal?\nKinnig a ra ar meziant div stumm d'an hini a vizskriv, ha d'an den da zibab.\nPerak n'eo ket ret kevreañ an urzhiataer ouzh ar rouedad?\nAbalamour ma chom pep tra er periant e-unan: ne fell ket da Gonwal kas skridoù an dud d'ur servijer en tu all d'ar bed."
+    },
+    {
+      "title": "Ar reaktor kozh e kreiz Breizh",
+      "summary": "An essay on the old nuclear power station at Brennilis: a small reactor closed in 1985, dismantling postponed again and again, costs estimated twenty times higher, the means to carry away what stays radioactive, the case for finishing quickly and the case for waiting, the pacifist roots of the old anti-nuclear campaign, a grouping of associations that follows the works, and the mixed reaction of the people who live there.",
+      "newWords": [
+        "reaktor",
+        "ampellañ",
+        "araez",
+        "brasjediñ",
+        "arboellañ",
+        "stourmad",
+        "peoc'hgar",
+        "tolpadur",
+        "ersav"
+      ],
+      "text": "E Brennilis, e-kreiz Breizh, ez eus ur greizenn nukleel serret abaoe 1985. Bihan e oa he reaktor, hag unan eus ar re gentañ e Bro-C'hall. Ne badas ket ugent vloaz. Abaoe daou-ugent vloaz ez eur o klask e ziskar, ha n'eo ket echu al labour c'hoazh. Meur a wech eo bet ampellet al labourioù, ha gant pep ampellañ e kresk ar c'houst.\n\nPerak e vez ampellet kement? Abalamour ma n'eo ket aes diskar ur reaktor. An danvezioù a zo bet e-kreiz ar reaktor a chom skinoberiant e-pad pell, ha ret eo kavout an araezioù da zougen anezho kuit ha da virout anezho e surentez. An araezioù-se a goust ker, ha n'eus ket bet kavet c'hoazh al lec'h ma vo lakaet an holl zanvezioù-se da viken. Brasjediñ ar c'houst a zo diaes ivez. E deroù ar bloavezhioù 1980 e oa bet kinniget ur priz bihan a-walc'h; hiziv e vrasjed ar Stad e vo war-dro ugent gwech muioc'h. Brasjediñ ar c'houst gwirion a vo posupl pa vo echu al labour hepken.\n\nDaou soñj a zo, hag an daou a c'hell bezañ difennet. Lod a lavar e ranker echuiñ buan: ur greizenn hanter-diskaret a zo un dañjer e-kreiz ul lec'h naturel ken kaer, ha ne zle ket ar remziadoù da zont paeañ evidomp. Lod all a lavar e vefe gwelloc'h gortoz. Bep bloaz e koll an danvezioù un tamm eus o nerzh; ma vez gortozet hanter-kantved, e vo nebeutoc'h a zañjer evit al labourerien, hag e vo arboellet arc'hant. Arboellañ arc'hant, ya, met arboellañ yec'hed ar re a labour ivez.\n\nE Breizh ne c'haller ket komz eus an nukleel hep komz eus ar stourmad. E fin ar bloavezhioù 1970 e oa bet ur stourmad bras a-enep ur greizenn nevez war aod Kerne, ha gounezet e voe ar stourmad-se. Kalz eus ar stourmerien a oa tud peoc'hgar, a enebe ouzh an armoù nukleel kenkoulz hag ouzh ar c'hreizennoù. Ul luskad peoc'hgar e oa, a nac'he ar feulster. Hiziv ez eus un tolpadur kevredigezhioù a heuilh al labourioù e Brennilis. An tolpadur-se a c'houlenn ma vo diskouezet d'an holl ar jedadennoù hag ar muzulioù.\n\nErsav annezidi ar vro a zo liesseurt. Lod a zo skuizh o klevet komz eus ar reaktor. Lod all a soñj dezho ez eo ar greizenn un tamm eus istor ar vro, ha ma vo diskaret penn-da-benn ez aio ar soñj anezhi da get. N'eo diboell hini ebet eus an daou ersav. Ar pezh a zo sur eo ne vo ket kavet an hent gwellañ hep selaou ouzh an dud a vev e-kichen ar reaktor.\n\nGoulennoù:\nPenaos eo ersav annezidi ar vro?\nLiesseurt eo o ersav: lod a zo skuizh, ha lod all a soñj dezho ez eo ar greizenn un tamm eus istor ar vro.\nPerak e vez ampellet al labourioù diskar?\nAbalamour ma chom skinoberiant an danvezioù e-pad pell, ha ret eo kavout an araezioù d'o zougen kuit ha d'o mirout.\nPetra a vrasjed ar Stad hiziv evit ar c'houst?\nBrasjediñ a ra e vo war-dro ugent gwech muioc'h eget e deroù ar bloavezhioù 1980.\nPerak e lavar lod e vefe gwelloc'h gortoz?\nAbalamour ma koll an danvezioù un tamm eus o nerzh bep bloaz: nebeutoc'h a zañjer a vo evit al labourerien, hag arboellet e vo arc'hant.\nPetra a c'hoarvezas gant ar stourmad bras e fin ar bloavezhioù 1970?\nGounezet e voe ar stourmad, ha kalz eus ar stourmerien a oa tud peoc'hgar.\nPetra a c'houlenn an tolpadur kevredigezhioù?\nGoulenn a ra ma vo diskouezet d'an holl ar jedadennoù hag ar muzulioù."
+    },
+    {
+      "title": "Breou Iltud Kergoat",
+      "summary": "A local history column on Iltud Kergoat, a hatter's son from Morlaix born in 1868: his father's long black frock coat and his grandfather's cudgel, a wind pump he patented in Paris, the prejudice of the city's makers, a cabal that tried to take his patent, his despair and his vow never to go back, the hope brought by a farmers' cooperative, and the printings of his notebooks.",
+      "newWords": [
+        "toger",
+        "rokedenn",
+        "penn-bazh",
+        "breou",
+        "rakvarn",
+        "kavailh",
+        "dispi",
+        "birviken",
+        "goanag",
+        "moulladur"
+      ],
+      "text": "E 1868 e voe ganet Iltud Kergoat e Montroulez, e ti un toger. E dad a rae togoù evit tud pinvidik kêr: togoù uhel ha du, a veze gwisket gant ar varnerien hag ar varc'hadourien. An toger a wiske ivez ur rokedenn hir, du, a-hed an deiz, ha ne lamme ket anezhi zoken er stal. Ne fellas ket da Iltud dont da vezañ toger. Ar mekanikoù a blije dezhañ, hag an dour.\n\nEr c'houlz-se e veze sachet an dour eus ar puñsoù gant an dorn war ar maez. Iltud a ijinas ur pomp a dro gant an avel, simpl ha nebeut ker, a c'hallfe pep atant prenañ. E 1893 e kemeras an tren da Bariz, gant rokedenn gozh e dad war e chouk ha penn-bazh e dad-kozh en e zorn. Ur penn-bazh a zo ur vazh gant ur penn tev, evel ma veze douget gant tud ar maez e Breizh.\n\nE Pariz e c'hoarzhas ar re all outañ. Gant e rokedenn gozh hag e benn-bazh e oa evit tud kêr ur paotr diwar ar maez, ha ne ouie ket mat ar galleg. Kavout a reas ar rakvarn-se en holl lec'hioù: er burevioù, er stalioù, e-touez an ijinourien. Ur rakvarn kozh e oa, hag a bad c'hoazh a-wechoù: ne c'hallfe ket ur paotr diwar ar maez ijinañ un dra nevez. Koulskoude e voe roet dezhañ ur breou evit e bomp e 1895. Gant ar breou-se, den ne c'helle ober ur pomp heñvel hep e aotre.\n\nMet ur c'havailh a oa e-touez oberourien bras Pariz. Lavaret e voe gant ar c'havailh-se ne oa ket nevez ar mennozh, ha klasket e voe lakaat ar breou da vezañ nullet. E-pad tri bloaz e padas ar prosez. Iltud a gollas e arc'hant hag e nerzh, hag e skrivas d'e vamm: \"Birviken ne zistroin da Bariz.\" En dispi e voe e-pad pell. Lennet e vez an dispi-se en e gaieroù: \"N'em eus fiziañs en den ebet ken.\"\n\nGounezet e voe ar prosez er fin, hag ar goanag a zeuas en-dro eus Breizh. Ur gevelouri labourerien-douar e bro Leon a brenas daou c'hant pomp digantañ. Ar goanag-se a roas lañs nevez dezhañ: savet e voe gantañ ur stal e Montroulez, ha kant den a labouras enni. Ha birviken, evel m'en doa prometet, ne zistroas da Bariz.\n\nAr c'haieroù-se a voe embannet e 1930. Ar moulladur kentañ a oa a dri c'hant skouerenn hepken, hag ar re-se a voe gwerzhet e Montroulez. E 1990 e voe graet un eil moulladur gant e vugale-vihan, gant luc'hskeudenn ar pomp kozh hag hini an toger e rokedenn.\n\nGoulennoù:\nPetra a rae tad Iltud Kergoat?\nToger e oa, hag e rae togoù uhel ha du evit tud pinvidik Montroulez.\nPetra en doa Iltud gantañ pa yeas da Bariz?\nRokedenn gozh e dad war e chouk ha penn-bazh e dad-kozh en e zorn.\nPetra a reas ar c'havailh e-touez oberourien Pariz?\nLavaret e voe gantañ ne oa ket nevez ar mennozh, ha klasket e voe lakaat ar breou da vezañ nullet.\nPetra a skrivas Iltud d'e vamm?\n\"Birviken ne zistroin da Bariz.\"\nPenaos e teuas ar goanag en-dro?\nUr gevelouri labourerien-douar e bro Leon a brenas daou c'hant pomp digantañ.\nPetra eo ar rakvarn a gavas Iltud e Pariz?\nUr rakvarn kozh: ne c'hallfe ket ur paotr diwar ar maez ijinañ un dra nevez."
+    },
+    {
+      "title": "Ar gurun war an tour-iliz",
+      "summary": "A portrait of Aourell Jaouen, an engineer who repairs the church tower of a small parish near Guingamp after a lightning strike: the frame of the scaffolding, the cracked plaster scraped down to the stone, the rotten louvres of the belfry, the old watchtower opposite where she watches the tower move, and the bishop blessing the bells before a crowd.",
+      "newWords": [
+        "tour-iliz",
+        "sternañ",
+        "a-zioc'h",
+        "plastr",
+        "skrabañ",
+        "stalaf",
+        "tour-ged",
+        "bennigañ",
+        "morad",
+        "garm"
+      ],
+      "text": "D'an 3 a viz Genver, e-kreiz an noz, e skoas ar gurun war tour-iliz ur barrez vihan e-kichen Gwengamp. Ne gouezhas ket an tour-iliz, met frailhoù a voe er mogerioù, ha kouezhet e oa mein bras er vered. Aourell Jaouen, ijinour e Gwengamp, a voe galvet an deiz war-lerc'h.\n\nDa gentañ e voe ret sternañ skeulioù houarn tro-dro d'an tour-iliz. Sternañ skeulioù evel-se a c'houlenn amzer: pep tamm a rank bezañ stag mat ouzh egile, rak a-zioc'h an douar ez a ar skeulioù betek hanter-kant metrad. A-zioc'h ar skeulioù e voe lakaet ur golo, evit ma chomfe sec'h ar mein. \"Ur wech sternet ar skeulioù e c'hallemp labourat dizañjer,\" a lavar Aourell.\n\nE diabarzh an tour-iliz e oa frailhoù er plastr eus al lein betek an traoñ. Ret e voe skrabañ ar plastr kozh betek ar maen, evit gwelet pegen don e oa ar frailhoù. Skrabañ ar plastr a reas al labourerien gant o daouarn, a-dammoù, e-pad tri sizhun. Dindan ar plastr e voe kavet livadurioù kozh, ha ret e voe gervel arbennigourien da ziwall anezho.\n\nEr c'hloc'hdi, tro-dro d'ar c'hleier, e oa brein ar stalafioù koad a lez ar son da dremen. Ar stalafioù-se a ziwall ar c'hleier ouzh ar glav, met a laosk o son da vont pell war ar maez. Ur c'halvez eus ar vro a reas stalafioù nevez gant derv, evel ar re gozh.\n\nDirak an iliz ez eus un tour-ged savet war-dro ar bloaz 1550. Gwechall e veze diwallet an hent bras eus lein an tour-ged-se, evit gwelet ar soudarded o tont. Aourell a lakaas ur benveg-muzuliañ e lein an tour-ged, hag ac'hano e welle, bep mintin, hag-eñ e fiñve an tour-iliz. \"Ur wech e voe ret din chom eno e-pad un nozvezh a-bezh, rak avel greñv a oa,\" emezi.\n\nDaouzek miz goude ar gurun e oa echu al labour. An eskob a zeuas da vennigañ ar c'hleier, rak ret e oa bet o diskenn hag o adlakaat en o flas. Bennigañ ur c'hloc'h a zo ul lid kozh-tre, ha ne vez ket gwelet alies. Ur morad a dud a oa er vered hag war an hent: ur morad ken bras ne oa ket bet gwelet eno abaoe pell. Pa grogas ar c'hleier da seniñ, ur garm a levenez a savas eus ar morad, ha klevet e voe ar c'hleier a-zioc'h ar vro a-bezh. \"Ar garm-se,\" a lavar Aourell, \"a dalv kement ha pemp bloaz a c'hopr.\"\n\nGoulennoù:\nPetra a c'hoarvezas d'an tour-iliz d'an 3 a viz Genver?\nSkoet e voe gant ar gurun, ha frailhoù a voe en e vogerioù.\nPetra a voe ret ober da gentañ?\nRet e voe sternañ skeulioù houarn tro-dro d'an tour-iliz.\nPerak e voe ret skrabañ ar plastr betek ar maen?\nEvit gwelet pegen don e oa ar frailhoù.\nPerak e teuas an eskob?\nDont a reas da vennigañ ar c'hleier, rak ret e oa bet o diskenn hag o adlakaat en o flas.\nPetra a rae Aourell e lein an tour-ged?\nGwelet a rae, bep mintin, hag-eñ e fiñve an tour-iliz.\nPetra a savas eus ar morad a dud pa grogas ar c'hleier da seniñ?\nUr garm a levenez a savas eus ar morad."
+    },
+    {
+      "title": "Ar moru e Konk-Kerne",
+      "summary": "A portrait of Tifenn Cozic, an engineer in a fish factory at Concarneau: cod caught by Breton sailors since the age of caravels, fish gutted on board, steel containers and thermometers, jets of water, a European directive on cleanliness, the long supply chain, paper towels for the workers, and a new soup made from limpets.",
+      "newWords": [
+        "moru",
+        "karavell",
+        "toullgofet",
+        "besel",
+        "termometr",
+        "strinkadenn",
+        "kemennadur",
+        "serviedenn",
+        "pourvezadur",
+        "brennig"
+      ],
+      "text": "Tifenn Cozic a zo ijinour en ul labourva pesked e Konk-Kerne. Moru dreist-holl a vez aozet eno: pesked bras ha gwenn o c'hig, a vez pesketaet en hanternoz, er morioù yen. Gant ar moru, avat, ez eo kozh istor Breizh. Adalek ar bloaz 1500 e veze kaset listri eus porzhioù Breizh betek an Douar-Nevez, en tu all d'ar meurvor. Ul lestr anvet karavell a veze kaset da gentañ: ar garavell a oa ul lestr bihan ha skañv, mat evit ar beajoù hir. Pesketaerien Breizh a chome eno e-pad an hañv a-bezh, hag e lakaent ar moru en holen evit e zegas d'ar gêr.\n\nHiziv ne zeu ket ar moru gant ur garavell, met gant listri-skorn eus Norvegia hag Island. Toullgofet e vez ar pesked war al lestr, kerkent ha ma vezont tapet: ar moru toullgofet a vir gwelloc'h. El labourva e vez lakaet ar pesked toullgofet en ur besel bras a zir. Pep besel a vez naetaet goude pep implij. E pep besel e vez lakaet un termometr bihan, rak ret eo d'ar c'hig chom yen. Ma sav an termometr dreist daou zerez, e vez taolet ar pesked kuit.\n\nEr sal vras e vez naetaet ar pesked gant strinkadennoù dour yen. Pep strinkadenn a zo bet jedet gant Tifenn: re greñv, e vefe flastret ar c'hig; re wan, ne vefe ket naet. Kement-se a zo merket en ur c'hemennadur eus Europa, a ziskriv penaos e rank bezañ naetaet ar pesked hag al labourerien. Hervez ar c'hemennadur-se e rank pep labourer gwalc'hiñ e zaouarn bep eurvezh, ha sec'hañ anezho gant ur serviedenn baper, ha n'eo ket gant ur serviedenn lien a dremenfe eus an eil labourer d'egile.\n\nTifenn he deus da evezhiañ ivez ar pourvezadur. Ret eo kaout pesked bep mintin, met ivez holen, boestoù, dour ha tredan. Ma vank un dra hepken, e chom ar mekanikoù a-sav. \"Ar pourvezadur eo kalon al labourva,\" emezi. \"Ur bag a zegouezh diwezhat, hag an devezh a-bezh a zo kollet.\"\n\nEr bloaz-mañ he deus Tifenn klasket un dra nevez: ur soubenn brennig. Ar brennig a vez kavet war ar reier e-pad ar mare izel, hag he mamm-gozh a zastume anezho war aod Kerne. \"Ne vez ket debret brennig kalz ken,\" emezi, \"met mat-tre int, ha ne goustont netra.\" Tud kêr a vo ar re gentañ da dañva ar soubenn-se, a-benn nebeut.\n\nGoulennoù:\nPetra a vez aozet dreist-holl el labourva?\nMoru, pesked bras ha gwenn o c'hig, a vez aozet eno.\nGant petra e vez naetaet ar pesked er sal vras?\nGant strinkadennoù dour yen, ha pep strinkadenn a zo bet jedet gant Tifenn.\nPerak e vez toullgofet ar moru war al lestr?\nAbalamour ma vir gwelloc'h ar moru toullgofet.\nDa betra e talvez an termometr e pep besel?\nEvit gouzout hag-eñ e chom yen ar c'hig.\nPetra a lavar ar c'hemennadur eus Europa?\nDiskrivañ a ra penaos e rank bezañ naetaet ar pesked hag al labourerien.\nPetra he deus klasket Tifenn er bloaz-mañ?\nUr soubenn brennig he deus klasket."
+    },
+    {
+      "title": "Ar c'haol hag ar mekanik",
+      "summary": "A portrait of Goustan Guézennec, an engineer near Saint-Pol-de-Léon who builds a machine that watches cabbage fields for grubs: grubs that devour the buds, larvae that moult, a branch of the animal kingdom shared with spiders, his assistant Lizig, an old grower who remembers ploughing with cattle and scattering seaweed, and parsnips in the next field.",
+      "newWords": [
+        "kaol",
+        "broñs",
+        "plaouiañ",
+        "muzañ",
+        "skourrad",
+        "darbarer",
+        "planter",
+        "bu",
+        "stlabezañ",
+        "panez"
+      ],
+      "text": "E-kichen Kastell-Paol e vez gounezet kaol abaoe kantvedoù. Douaroù mat ha glebor ar mor a ra eus bro Leon ul lec'h dispar evit ar c'haol. Met er parkeier kaol ez eus enebourien vihan: ar preñved, a zeu diwar ar balafenned gwenn. Goustan Guézennec, ijinour, a labour war ur mekanik a evezh ar parkeier evit ar blanterien.\n\nPlaouiañ a ra ar preñved delioù ar c'haol, ha dreist-holl ar broñs. Ar broñs eo kalon ar plant, al lec'h ma kresk an delioù nevez. Ma vez plaouiet ar broñs, ne gresk ket ar c'haol ken. \"En ur sizhunvezh e c'hall ur bagad preñved plaouiañ ur park a-bezh,\" a zispleg Goustan.\n\nAr preñv a rank muzañ meur a wech a-raok dont da vezañ ur valafenn. Bep tro ma vez muzet gantañ e laosk e groc'hen kozh hag e teu brasoc'h. Goustan en deus desket d'e vekanik anaout pep tamm amzer: ur preñv o paouez muzañ a zo dic'houest, ha n'eo ket ret ober netra c'hoazh; ur preñv en deus muzet teir gwech a zo un dañjer. Ar preñved hag ar balafenned a zo eus ar memes skourrad loened hag ar c'hevnid. \"E pep skourrad ez eus tud vat ha tud fall,\" a lavar Goustan en ur c'hoarzhin. \"Ar c'hevnid a zebr ar preñved, setu ma mignoned.\"\n\nE zarbarer, Lizig, a vale bemdez etre ar renkoù kaol gant ar mekanik. Ar mekanik a ya goustadik, a lenn an delioù gant e gamera, hag a gas ur gemennadenn d'ar planter pa wel re a breñved. Lizig a zo bet darbarer gant Goustan abaoe daou vloaz. \"Ar mekanik a wel,\" emezi, \"met me a anavez ar parkeier.\"\n\nUr planter kozh, a zo bet o labourat ar parkeier-se e-pad hanter-kant vloaz, a zeu alies da sellet. En e yaouankiz e veze labouret an douar gant ar bioù. \"Bu, a lavare ma zad-kozh evit ur vuoc'h,\" emezañ. \"Ar bioù a oa kreñv ha goustadik, evel ho mekanik.\" War-lerc'h ar c'horventennoù e veze stlabezet bezhin war ar parkeier ivez, evit ma vefe druz an douar. Stlabezañ bezhin a reer c'hoazh, met gant ur mekanik bremañ.\n\nEr park a-dal ez eus panez. Ar panez a vez gounezet gant ar memes planter, ha ne blij ket d'ar preñved. \"Ar panez a zo ar plant sioulañ er bed,\" a lavar Goustan. \"Ne c'houlenn netra.\"\n\nGoulennoù:\nPetra a vez gounezet e-kichen Kastell-Paol abaoe kantvedoù?\nKaol a vez gounezet eno abaoe kantvedoù.\nPerak eo un dañjer bras pa vez plaouiet ar broñs?\nAbalamour ma ne gresk ket ar c'haol ken pa vez plaouiet ar broñs.\nPetra a c'hoarvez pa vez muzet gant ar preñv?\nLaoskel a ra e groc'hen kozh hag e teu brasoc'h.\nPetra a ra Lizig, darbarer Goustan?\nBale a ra bemdez etre ar renkoù kaol gant ar mekanik.\nPetra a lavare tad-kozh ar planter kozh evit ur vuoc'h?\nBu a lavare evit ur vuoc'h.\nPerak e veze stlabezet bezhin war ar parkeier?\nEvit ma vefe druz an douar."
+    },
+    {
+      "title": "Son ar bagad",
+      "summary": "A portrait of Mewen Lozac'h, a sound engineer who works with a bagad: loudspeakers set out in a long hall, the bandleader who wants the bombardes heard, a young pop idol who sings with them, a glance between the two men, the enchanting result, a joke in the café, and the young musicians going out partying afterwards.",
+      "newWords": [
+        "pennsoner",
+        "uhelgomzer",
+        "boemus",
+        "idol",
+        "selladenn",
+        "kafedi",
+        "bourdal",
+        "sortial",
+        "riboulat"
+      ],
+      "text": "Mewen Lozac'h a zo ijinour ar son. Labourat a ra gant strolladoù sonerezh a bep seurt, met ar bagadoù a blij dezhañ dreist-holl. Ur bagad a zo diaes da lakaat war ur leurenn: tregont soner, ar binioù hag ar bombardoù a-us, an taboulinoù dindan, ha son ar re-mañ a ya pell hep ezhomm a netra.\n\nEr Sadorn-mañ e c'hoari ur bagad eus ar vro en ur sal vras e Kemper. Mewen en deus lakaet daouzek uhelgomzer a-hed ar sal. An uhelgomzerioù a-raok a zo evit ar re a zo tost d'al leurenn; ar re a-dreñv, evit ma vo klevet ar memes sonerezh, war ar memes tizh, gant ar re a zo pell. Ma vez lakaet fall un uhelgomzer, e klever ar sonerezh div wech, ha ne glot ket ken an traoù.\n\nPennsoner ar bagad, Goulc'hen, a zo ur paotr strizh. \"Ar bombardoù a rank bezañ klevet,\" a lavar ar pennsoner. \"N'on ket deuet amañ evit taboulinoù hepken.\" Met er bloaz-mañ e kan gant ar bagad ur plac'h yaouank, un idol evit ar re yaouank, a werzh he c'hanaouennoù dre ar bed a-bezh. Ar re yaouank a zo deuet evit an idol; ar re gozh evit ar bagad. Mewen a rank kavout ar c'hempouez etre an daou.\n\nE-kerzh ar pleustradeg e taol ar pennsoner ur selladenn ouzh Mewen: ur selladenn verr, hep ur ger. Mewen a gompren, hag e lak ar bombardoù da sevel un tamm. Un eil selladenn, ha setu ar pennsoner o c'hoarzhin.\n\nEn noz e oa boemus ar sonerezh. Mouezh an idol a nije a-us d'ar bombardoù, hag ar sal a-bezh a chome mut. \"Boemus,\" a lavaras ur vaouez kozh er-maez, \"evel pa vefe ar bagad o kanañ e-unan.\"\n\nGoude an abadenn ez eas ar sonerien d'ar c'hafedi e-kichen ar sal. Ar pennsoner a vourdas gant Mewen: \"Ar wech a zeu e c'hoario ar bombardoù hepken, ha te a ganno!\" Bourdal a ra ar pennsoner alies, met ne vez ket gwelet anezhañ o c'hoarzhin war al leurenn. Er c'hafedi e oa ivez an idol, a sinas paperioù d'ar vugale.\n\nAr sonerien yaouank, avat, ne chomjont ket pell er c'hafedi. Sortial a rejont da riboulat e kêr betek ar mintin. \"Riboulat a raen ivez d'o oad,\" a lavar Goulc'hen, \"met ne sortian ket ken goude hanternoz.\"\n\nGoulennoù:\nPenaos e oa ar sonerezh en noz?\nBoemus e oa ar sonerezh, ha mouezh an idol a nije a-us d'ar bombardoù.\nPetra a fell d'ar pennsoner?\nFellout a ra dezhañ e vefe klevet ar bombardoù.\nPiv a gan gant ar bagad er bloaz-mañ?\nUr plac'h yaouank, un idol evit ar re yaouank, a gan gant ar bagad.\nPetra a ra Mewen pa daol ar pennsoner ur selladenn outañ?\nLakaat a ra ar bombardoù da sevel un tamm.\nPelec'h ez eas ar sonerien goude an abadenn?\nD'ar c'hafedi e-kichen ar sal ez ejont.\nPetra a reas ar sonerien yaouank?\nSortial a rejont da riboulat e kêr betek ar mintin."
+    },
+    {
+      "title": "Troad Jenovefa",
+      "summary": "An interview with Herle Nédélec, who designs artificial feet in Brest, and Jenovefa Riou, a keen walker who lost her foot: a braided carbon blade, a small battery cell and a larger battery, the speed and direction of each step, slipping on wet rocks, the toes that give balance, the sensation she has found again, and a raised eyebrow.",
+      "newWords": [
+        "pourmenerez",
+        "biz-troad",
+        "riklañ",
+        "plezhenn",
+        "pil",
+        "batiri",
+        "buanded",
+        "durc'hadur",
+        "santadur",
+        "abrant"
+      ],
+      "text": "Jenovefa Riou a zo ur bourmenerez a-feson. Bep Sul e vale war hentoù an aod, e-tro Brest, gant pourmenerien all eus he c'hlub. Seizh vloaz zo, goude ur gwallzarvoud karr, he deus kollet he zroad dehou. Hiziv e vale adarre gant un troad graet gant Herle Nédélec, ijinour e Brest.\n\n\"Ar bourmenerien a soñj dezho e vez kerzhet gant an divhar,\" a lavar Herle, \"met gant ar bizied-treid e vez kerzhet kement all.\" Ar biz-troad bras a ro ar c'hempouez: pa lakaer an troad war an douar, ez a ar pouez eus a-dreñv an troad betek ar biz-troad. Hep biz-troad e c'hall an den kouezhañ, dreist-holl war ar reier glebiet.\n\nTroad Jenovefa a zo graet gant ur blezhenn garbon. Ar blezhenn a zo graet gant neudennoù karbon, evel ur blezhenn vlev ur plac'h. Kreñv ha skañv eo ar blezhenn, hag e pleg evel ur skourr gwez. E-barzh an troad ez eus ur pil bihan, a ro nerzh d'ar binvioù-muzuliañ. Ar pil-se a bad ur sizhun; ur batiri, brasoc'h, a zo er glin, ha Jenovefa a gas ar batiri d'ar gêr bep noz evit e gargañ.\n\nAr binvioù-muzuliañ a vuzul buanded pep paz ha durc'hadur an troad. Ma kresk ar vuanded, e teu an troad da vezañ kaletoc'h; ma cheñch an durc'hadur, evel pa droer en ur c'horn, e pleg an troad diouzh an tu mat. \"Pa vezan o tiskenn war ar reier,\" a lavar Jenovefa, \"e sant an troad a-raok din pa vez dañjer da riklañ.\" Riklañ war ar reier a oa he aon brasañ. Riklañ a ra c'hoazh, a-wechoù, met nebeutoc'h eget gant he zroad kentañ.\n\nAr pezh a blij ar muiañ da Jenovefa eo ar santadur. Ur benveg bihan, e kein he gar, a gren un tamm pa stok an troad ouzh an douar. Santout a ra an douar en-dro, pe da nebeutañ ur santadur heñvel. \"N'eo ket ar santadur a oa ganin gwechall,\" emezi, \"met ur santadur eo, ha setu.\"\n\nPa lavar Herle e vo gwelloc'h c'hoazh e droad a zeu, e sav Jenovefa un abrant. \"Lavaret ec'h eus an dra-se ivez ar bloaz tremenet,\" emezi. Herle a c'hoarzh. \"Gwir eo. Met tro-dro d'ar biz-troad e oa ar gudenn, ha bremañ eo bet kavet an diskoulm.\" Hag an abrant a ziskenn adarre.\n\nGoulennoù:\nPetra a ra Jenovefa Riou bep Sul?\nBale a ra war hentoù an aod e-tro Brest gant pourmenerien all eus he c'hlub.\nDa betra e talvez ar biz-troad bras, hervez Herle?\nReiñ a ra ar c'hempouez pa vez lakaet an troad war an douar.\nGant petra eo graet troad Jenovefa?\nGant ur blezhenn garbon, graet gant neudennoù karbon evel ur blezhenn vlev.\nPelec'h emañ ar pil hag ar batiri?\nAr pil a zo e-barzh an troad, hag ar batiri er glin.\nPetra a vuzul ar binvioù-muzuliañ?\nMuzuliañ a reont buanded pep paz ha durc'hadur an troad.\nPetra a ra Jenovefa pa lavar Herle e vo gwelloc'h c'hoazh e droad a zeu?\nSevel a ra un abrant."
+    },
+    {
+      "title": "Lizher eus Chile",
+      "summary": "A letter from Aela Kerneis, a Breton engineer at a science station in the Chilean desert, to her brother in Quimper: the passport stamp at the airport, her Chilean colleague Ignacio, the cutting-edge instruments that measure the Earth's magnetic field, a horse ride on an old saddle, a bottle of a good vintage, the refinement of Chilean manners, and the nights spent watching for a solar storm.",
+      "newWords": [
+        "paseporzh",
+        "chilean",
+        "blein",
+        "gwarellvaez",
+        "gedal",
+        "dibr",
+        "bloaziad",
+        "blizidigezh"
+      ],
+      "text": "Ma breur ker,\n\nSetu me e Chile abaoe ur miz. Pa erruis er gêr-veur, e voe sellet pell ouzh ma faseporzh. \"Ijinour?\" a c'houlennas ar paotr. \"Deuet oc'h evit ar greizenn skiant, neuze?\" Hag eñ da lakaat ur merk ruz war ma faseporzh, en ur c'hoarzhin. Ar paseporzh-se a zo leun a verkoù bremañ, evel ur c'haier beajoù.\n\nAr greizenn a zo e-kreiz an dezerzh, uhel war ar menez, pell diouzh gouloù ar c'hêrioù. Ma c'henlabourer pennañ eo Ignacio, un ijinour chilean. Ganet eo e Valparaíso, ha komz a ra galleg a-walc'h evit kompren pep tra a lavaran. Ar skipailh chilean a zo yaouank, ha laouen eo al labour gante.\n\nNe vezomp ket o sellet ouzh ar stered, avat. Muzuliañ a reomp gwarellvaez an Douar. Ar gwarellvaez a zo tro-dro d'an Douar evel ur skoed, hag a ziwall ac'hanomp ouzh an avel a zeu eus an Heol. Ar binvioù hon eus amañ a zo blein: n'eus netra muioc'h blein er bed, hervez Ignacio. Ne lavaran ket ar c'hontrol: gant ar binvioù blein-se e welomp ar gwarellvaez o fiñval eus an eil munut d'egile.\n\nE-pad an nozvezhioù e vezomp o c'hedal ur barrad-amzer eus an Heol. Ar skiantourien o deus diouganet e teuio unan a-benn nebeut. Gedal a reomp, gant kafe hag ur pakad gwiad. Pa zegouezho, e vo gwelet gouloù ar c'hreisteiz pelloc'h war-zu an hanternoz eget boaz, hag ar skinwel a vo kollet e lec'hioù zo.\n\nD'ar Sul e oan aet da vale war varc'h gant tud Ignacio. Un dibr kozh a oa war ma marc'h, un dibr koad ha kroc'hen evel ma vez graet gant tud ar maez e Chile. N'em boa ket azezet war un dibr abaoe ma oan bugel. Ne c'hallen ket mui azezañ en noz!\n\nGoude e voe kinniget din ur voutailhad gwin eus ur bloaziad mat: 2015, emezo, ar bloaziad gwellañ abaoe pell. Me ne ouien ket penaos barn ur bloaziad, met mat-tre e oa. Blizidigezh an dud a ra plijadur din amañ. Bep tro e vez goulennet ganin ha mat eo ma fred, ha skuizh on, ha kollet em eus ma hent. Ur seurt blizidigezh kozh ha simpl a zo e-touez tud Chile.\n\nPokoù d'ar vugale,\n\nAela\n\nGoulennoù:\nPetra a reas ar paotr war paseporzh Aela?\nLakaat a reas ur merk ruz war he faseporzh, en ur c'hoarzhin.\nPiv eo Ignacio?\nUn ijinour chilean eo, ha kenlabourer pennañ Aela.\nPetra a vuzul Aela hag he skipailh?\nMuzuliañ a reont gwarellvaez an Douar.\nPetra a vez gedet gant ar skipailh e-pad an nozvezhioù?\nUr barrad-amzer eus an Heol a vez gedet gante.\nPetra a oa war varc'h Aela d'ar Sul?\nUn dibr kozh, graet gant koad ha kroc'hen, a oa war he marc'h.\nPetra a blij da Aela e-touez tud Chile?\nBlizidigezh an dud, kozh ha simpl, a blij dezhi."
+    },
+    {
+      "title": "Ar blasenn dindan al labourioù",
+      "summary": "A columnist in Quimper writes about the works on the market square: a town engineer who explains her plan with a model made of little sticks, streets widened for walkers, old urinals replaced, traffic thrown into disorder, a mayor's long monologue that cows nobody, the criticism that should never be muzzled, and the trend of towns that slow down.",
+      "newWords": [
+        "bazhig",
+        "frankaat",
+        "staotlec'h",
+        "dizurzhiañ",
+        "unangomz",
+        "abafiñ",
+        "burutellerezh",
+        "minellañ",
+        "redenn"
+      ],
+      "text": "Abaoe miz Mae ez eus labourioù war blasenn ar marc'had e Kemper, ha n'eus den e kêr na gomz anezho. D'ar Merc'her tremenet e oan aet d'an emvod a oa bet aozet evit an annezidi en ti-kêr.\n\nIjinour kêr, ur vaouez yaouank sioul, he doa degaset ur patrom bihan eus ar blasenn. Graet e oa bet gant bazhigoù koad ha paper: ur vazhig evit pep gwezenn, ur vazhig ruz evit pep lamp. Gant ur vazhig hir e tiskoueze an hentoù nevez. Frankaat a ray kêr ar straedoù en-dro d'ar blasenn, evit ma vo muioc'h a blas evit ar re a gerzh war droad hag ar re a ya war varc'h-houarn. Ar straed vras a vo frankaet a bevar metrad.\n\nAr staotlec'h kozh a zo e korn ar blasenn a vo lamet ivez. Ar staotlec'h-se, savet e 1950, a implije kement a zour ha ma vez implijet en un ti a-bezh. En e lec'h e vo savet privezioù nevez, evit an holl, gant staotlec'hioù hep dour.\n\nEvit ar mare, avat, ez eo bet dizurzhiet buhez kêr. Dizurzhiet eo bet an hentoù gant ar c'hirri, dizurzhiet ar marc'had zoken: ar varc'hadourien a zo bet kaset d'ur straed all. Kalz annezidi a oa e droug.\n\nNeuze e kemeras ar maer ar gerioù, evit ur brezegenn a badas ugent munut. Un unangomz e oa, ha n'eo ket ur c'hendiviz. E-pad an unangomz-se e klaske ar maer abafiñ ar re a oa a-enep. Met ne voe abafet den: kerkent ha ma tavas e savas an dorn ugent den.\n\nAr burutellerezh a zo yac'h. Ne blij ket da zen klevet burutellerezh, na d'ar maer, na d'an ijinourien, na din pa vez lennet va fennadoù. Met ma vez minellet an dud pa vez savet labourioù en o c'hêr, ne vo ket gwelloc'h al labourioù. Ne c'haller ket minellañ an annezidi evel ma vez minellet ur c'hi drouk.\n\nEn diwezh e komzas an ijinour adarre, didrouz. Displegañ a reas ez eus ur redenn nevez e kêrioù Europa: lakaat ar c'hirri da vont goustadikoc'h, ha reiñ ar straedoù d'an dud. \"Ur redenn eo, ya,\" emezi, \"met ur redenn a zo deuet da chom.\" Hi eo a gendrec'has an dud, ha n'eo ket ar maer.\n\nGoulennoù:\nGant petra e oa graet patrom ar blasenn?\nGant bazhigoù koad ha paper, ur vazhig evit pep gwezenn.\nPerak e vo frankaet ar straedoù?\nEvit ma vo muioc'h a blas evit ar re a gerzh war droad hag ar re a ya war varc'h-houarn.\nPerak e vo lamet ar staotlec'h kozh?\nAbalamour ma implije kement a zour ha ma vez implijet en un ti a-bezh.\nPetra e oa prezegenn ar maer?\nUn unangomz e oa, ha n'eo ket ur c'hendiviz.\nHa deuet eo ar maer a-benn da abafiñ ar re a oa a-enep?\nN'eo ket: kerkent ha ma tavas e savas an dorn ugent den.\nPetra eo ar redenn nevez e kêrioù Europa, hervez an ijinour?\nLakaat ar c'hirri da vont goustadikoc'h, ha reiñ ar straedoù d'an dud."
+    }
+  ]
+}
