@@ -595,9 +595,11 @@ ALIKE = str.maketrans({"ઊ": "ઉ", "ઈ": "ઇ", "ી": "િ", "ૂ": "ુ", "
 DOUBLED = re.compile(f"([ક-હ]){VIRAMA}(?=\\1)")
 SPELLED_ALIKE = str.maketrans({"ઊ": "ઉ", "ઈ": "ઇ", "ી": "િ", "ૂ": "ુ"})
 AFTER_VOWEL_I = re.compile("(?<=[ાેોૈૌઆએઓ])[ઈઇ]")
-# And the open o of English loans (ડૉક્ટર, કૉલેજ), ધ્ધ for દ્ધ (પધ્ધતિ, યુધ્ધ), સ્ત્ર for સ્ર (સ્ત્રોત) and ઢ for ડ after ચ
+# And the open o and e of English loans (ડૉક્ટર, કૉલેજ, ચૅક), ધ્ધ for દ્ધ (પધ્ધતિ, યુધ્ધ), સ્ત્ર for સ્ર (સ્ત્રોત) and ઢ for ડ after ચ
 # (ચઢાવવું, ચડાવવું).
-SPELLED_AS = [("ૉ", "ો"), ("ઑ", "ઓ"), ("ધ્ધ", "દ્ધ"), ("સ્ત્રો", "સ્રો"), ("ચઢ", "ચડ")]
+SPELLED_AS = [("ૉ", "ો"), ("ઑ", "ઓ"), ("ૅ", "ે"), ("ઍ", "એ"), ("ધ્ધ", "દ્ધ"), ("સ્ત્રો", "સ્રો"), ("ચઢ", "ચડ")]
+# And a nasal consonant before a stop for ં (સિદ્ધાન્ત, સિદ્ધાંત).
+NASAL_BEFORE_STOP = re.compile(f"[નમણઙઞ]{VIRAMA}(?=[કખગઘચછજઝટઠડઢતથદધપફબભ])")
 
 
 def spelling_key(word, nasals=True):
@@ -608,6 +610,7 @@ def spelling_key(word, nasals=True):
     word = AFTER_VOWEL_I.sub("ય", word.replace("ક્ષ", "ક્સ"))
     for written, alike in SPELLED_AS:
         word = word.replace(written, alike)
+    word = NASAL_BEFORE_STOP.sub("ં", word)
     word = DOUBLED.sub("", word.translate(SPELLED_ALIKE)).replace(VIRAMA, "")
     return word.replace("ં", "") if nasals else word.rstrip("ં")
 
@@ -994,6 +997,9 @@ def induce(unexplained, raw, claimed):
     left = {f: n for f, n in unexplained.items() if f not in claimed}
     paradigms, verbs, obliques = {}, set(), {}
     for form in sorted(left):
+        # A word begins with a letter: a sign first is a broken page's (ાૃથવું).
+        if form[0] in SIGNS:
+            continue
         if (raw.get(form, 0) >= INDUCED_BARE and not form.endswith(NOT_NOUN) and not form.endswith(NAME_ENDINGS)
                 and syllables(form) >= 2 and (len(form) >= INDUCED_LENGTH or len(form) == 2 and raw[form] >= INDUCED_PLAIN
                                               and consonant_final(form) and form not in LETTER_NAMES and declined(form, raw))):
@@ -1286,7 +1292,8 @@ FOLD_TAILS = sorted(set(CASE_TAILS) | {"એ", "ે", "ઓ", "ો", "ઓએ", "�
 LOCATIVE_TAILS = {"માં", "માંથી", "થી", "નાથી", "નામાં", "માંનો", "માંની", "માંનું", "માંના"}
 
 
-# A spelling differing by a nasal is another word's when it is less than NASAL_SPELLING as common.
+# A spelling differing by a nasal is another word's when it is less than NASAL_SPELLING as common, unless it writes the nasal
+# as a letter (પેન્ટ is no પેટ).
 NASAL_SPELLING = 0.1
 NASAL_AROUND = 0.3
 # A name's spelling is a name unless the name is written less than NAME_SPELLING as often (ડૉલર, a name; ડોલર "dollar").
@@ -1301,6 +1308,26 @@ def misspelt_as(word):
     for pattern, rights in SAMACHAR_REPAIRS:
         out |= {pattern.sub(right, c) for c in out for right in rights if pattern.search(c)}
     return sorted(out)
+
+
+# A word found in the corpus a word MISSPELT_COMMONER times as common is written as, but for letters often mistaken for each
+# other (CONFUSED: ઘ્યાન, ધ્યાન; સંસોધન, સંશોધન) or a sign swapped with the letter beside it (ચેહરો, ચહેરો), is its
+# misspelling, when of MISSPELT_LENGTH letters and signs.
+MISSPELT_COMMONER = 30
+MISSPELT_LENGTH = 5
+CONFUSED = str.maketrans({"ઘ": "ધ", "શ": "સ", "ૈ": "ે", "ઔ": "ઐ", "ઁ": "ં", "ૃ": VIRAMA})
+
+
+def one_off(word, own=False):
+    """The keys a misspelling of [word] shares with it: [word] with the CONFUSED letters alike, or with a sign swapped with
+    the letter beside it (and with [own], [word] itself)."""
+    if len(word) < MISSPELT_LENGTH:
+        return []
+    keys = ["~" + word.translate(CONFUSED)]
+    if own:
+        return keys + ["=" + word]
+    return keys + ["=" + word[:i] + word[i + 1] + word[i] + word[i + 2:] for i in range(len(word) - 1)
+                   if word[i] in SIGNS or word[i + 1] in SIGNS]
 
 
 def alike_around(a, b, around):
@@ -1325,18 +1352,28 @@ def fold_found(induced, scores, totals, forms, noise, names, raw, around=None):
     named = defaultdict(int)
     for name in sorted(names):
         if len(name) >= 3:
-            named[spelling_key(name)] = max(named[spelling_key(name)], raw.get(name, 0))
+            key = spelling_key(name, nasals=False)
+            named[key] = max(named[key], raw.get(name, 0))
     holder, spelled_holder = {}, {}
     for word in sorted(scores, key=lambda w: (-scores[w], w)):
         for form in forms[word]:
             holder.setdefault(form, word)
             spelled_holder.setdefault(spelling_key(form, nasals=False), word)
-    # A passive written as a verb of its own (યોજાવું, રમાવું, લેવાવું) is the verb's.
+    # A rare word spelled as a commoner one but for letters often mistaken or two swapped is its misspelling (one_off).
+    off_by_one = defaultdict(set)
+    for w in sorted(scores):
+        for k in one_off(w, own=True):
+            off_by_one[k].add(w)
+    # A passive written as a verb of its own (યોજાવું, રમાવું, લેવાવું, ખવાવું) is the verb's.
     passive_of = {}
     for verb in sorted(scores):
         if verb.endswith("વું") and len(verb) >= 4:
             stem = verb[:-3]
-            for passive in ({stem + "ાવું", shortened(stem) + "ાવું"} if consonant_final(stem) else {stem + "વાવું"}):
+            if consonant_final(stem):
+                passives = {stem + "ાવું", shortened(stem) + "ાવું"}
+            else:
+                passives = {stem + "વાવું", stem[:-1] + SHORTER.get(stem[-1], stem[-1]) + "વાવું"}
+            for passive in passives:
                 passive_of.setdefault(passive, verb)
     for word in sorted(induced, key=lambda w: (scores.get(w, 0.0), w)):
         if word not in scores:
@@ -1346,7 +1383,8 @@ def fold_found(induced, scores, totals, forms, noise, names, raw, around=None):
         key = spelling_key(word)
         own = spelling_key(word, nasals=False)
         alike = [w for w in by_key[key] if w != word and w in scores and (w not in induced or scores[w] > scores[word])
-                 and (spelling_key(w, nasals=False) == own or scores[word] < NASAL_SPELLING * scores[w]
+                 and (spelling_key(w, nasals=False) == own
+                      or scores[word] < NASAL_SPELLING * scores[w] and not NASAL_BEFORE_STOP.search(word)
                       or around is not None and alike_around(word, w, around) >= NASAL_AROUND)]
         target = INDUCED_SPELLINGS.get(word) if INDUCED_SPELLINGS.get(word) in scores else None
         target = target or max(alike, key=lambda w: (w not in induced, scores[w], w), default=None)
@@ -1360,10 +1398,13 @@ def fold_found(induced, scores, totals, forms, noise, names, raw, around=None):
                          key=lambda w: (scores[w], w), default=None)
         if target is None and passive_of.get(word, word) != word:
             target = passive_of[word]
+        if target is None:
+            target = max((w for k in one_off(word) for w in off_by_one.get(k, ()) if w != word and w in scores
+                          and scores[w] >= MISSPELT_COMMONER * scores[word]), key=lambda w: (scores[w], w), default=None)
         # A participle's stem (લીધેલ of લેવું's લીધેલા) is the verb's.
         if target is None and word.endswith("ેલ"):
             target = next((holder[word + t] for t in ("ા", "ો", "ું", "ી") if holder.get(word + t) not in (None, word)), None)
-        if target is None and spelling_key(word) in named and named[spelling_key(word)] >= NAME_SPELLING * raw.get(word, 0):
+        if target is None and own in named and named[own] >= NAME_SPELLING * raw.get(word, 0):
             noise[word] = "a name's spelling"
             continue
         if target is None:
