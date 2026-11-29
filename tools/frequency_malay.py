@@ -156,8 +156,18 @@ SPELLING_OF = re.compile(
     r"colloquial|indonesian|eye dialect|pronunciation|variant|schwa-variety|/[a-z]/-variety)(?: form| spelling)? of ([a-z][a-z-]*)", re.I)
 VARIANT_IN = re.compile(r"^\((?:variant|indonesian spelling|dated spelling|alternative spelling) of ([a-z-]+)\)", re.I)
 INDONESIAN = re.compile(r"^\(Indonesian\)|^Indonesian (?:spelling|form) of", re.I)
-# Words of the list no rule catches (list fix 1).
-NOISE_BY_HAND = set()
+# Words of the list no rule catches: names, English, abbreviations, colloquial words and pieces (list fix 1).
+NOISE_BY_HAND = {
+    "murai", "opera", "suria", "kesatria", "akbar", "banting", "kubang", "hilir", "au", "tata", "demo", "melepak", "lepak",
+    "muslim", "exco", "maha", "persatu", "favorites", "spambots", "drupal", "dihantarmesej", "perlaksanaan", "secukup",
+    "gangster", "saleh", "mal", "anu", "zadah", "sinetron", "lokal", "laba", "nek", "stail", "bek", "pixel", "gadget",
+    "intro", "hatrik", "puma", "barua", "keusahawan", "kecermelangan", "nego", "awning", "hardcopy", "explorace", "zhulian",
+    "colostrum", "topup", "ngok", "acapella", "chalok", "syafiqah", "khairun", "robik", "ef", "siyasi", "webmaster",
+    "megapixel", "navigationattorney", "maafpenyelia", "wasallam", "warahmatullahi", "wabarakatuh", "sallallahu",
+    "shallallahu", "ekslusif", "sessi", "namum", "perihatin", "keperihatinan", "mengistiharkan", "memberansangkan", "utuk",
+    "deman", "ngada", "eperolehan", "emailkan", "netbook", "hypermarket", "maggi", "kelisa", "wego", "tonto", "poco",
+    "pundek", "bencong", "walaun", "laksmi",
+}
 
 
 def vowels(word):
