@@ -359,6 +359,8 @@ TWO_SIGNS = re.compile("[ા-ૌ](?=[ા-ૌ])")
 # outside Gujarat Samachar's pages (સાૃથે).
 SIGN_BEFORE_VIRAMA = re.compile(f"િ{VIRAMA}([ક-હ])")
 TWO_SIGNS_OUTSIDE = re.compile("([ા-ૌ])[ા-ૌ]+")
+# And ં written before the vowel sign it follows (નર્સંિગ for નર્સિંગ).
+NASAL_BEFORE_SIGN = re.compile("ં([ા-ૌ])")
 
 
 def repaired(word, clean):
@@ -405,10 +407,12 @@ def tokens(text):
 
 
 def broken(word, outside):
-    """[word] with the pages' broken signs put right (SIGN_BEFORE_VIRAMA; [outside] Gujarat Samachar's, of two vowel signs
-    in a row the first)."""
+    """[word] with the pages' broken signs put right (SIGN_BEFORE_VIRAMA, NASAL_BEFORE_SIGN; [outside] Gujarat Samachar's,
+    of two vowel signs in a row the first)."""
     if "િ" + VIRAMA in word:
         word = SIGN_BEFORE_VIRAMA.sub(VIRAMA + r"\1િ", word)
+    if "ં" in word:
+        word = NASAL_BEFORE_SIGN.sub(r"\1ં", word)
     return TWO_SIGNS_OUTSIDE.sub(r"\1", word) if outside and TWO_SIGNS.search(word) else word
 
 
