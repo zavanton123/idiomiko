@@ -602,6 +602,8 @@ AFTER_VOWEL_I = re.compile("(?<=[ાેોૈૌઆએઓ])[ઈઇ]")
 # And the open o and e of English loans (ડૉક્ટર, કૉલેજ, ચૅક), ધ્ધ for દ્ધ (પધ્ધતિ, યુધ્ધ), સ્ત્ર for સ્ર (સ્ત્રોત) and ઢ for ડ after ચ
 # (ચઢાવવું, ચડાવવું).
 SPELLED_AS = [("ૉ", "ો"), ("ઑ", "ઓ"), ("ૅ", "ે"), ("ઍ", "એ"), ("ધ્ધ", "દ્ધ"), ("સ્ત્રો", "સ્રો"), ("ચઢ", "ચડ")]
+# The open vowels Gujarati writes English loans with.
+OPEN_VOWELS = re.compile("[ૉઑૅઍ]")
 # And a nasal consonant before a stop for ં (સિદ્ધાન્ત, સિદ્ધાંત).
 NASAL_BEFORE_STOP = re.compile(f"[નમણઙઞ]{VIRAMA}(?=[કખગઘચછજઝટઠડઢતથદધપફબભ])")
 
@@ -1364,13 +1366,14 @@ def alike_around(a, b, around):
     return dot / norm if norm else 0.0
 
 
-def fold_found(induced, scores, totals, forms, noise, names, raw, around=None):
+def fold_found(induced, scores, totals, forms, noise, names, raw, around=None, same_loan=None):
     """
     A word found in the corpus that is a pack word's spelling, or a commoner word's or its form's (spelling_key: ઉંઘ of ઊંઘ,
     હોસ્પીટલ of હોસ્પિટલ, કરવામા of કરવું's કરવામાં; INDUCED_SPELLINGS), or a word's (or its form's) case form (પગમાં of
     પગ, વાગ્યાની of વાગવું's વાગ્યા) goes to that word, its forms with it; a name's spelling or case form (of [names]) is left
     out. A spelling that differs by a nasal is the word's only when rare (NASAL_SPELLING) or written where the word is
-    (NASAL_AROUND, by the words [around] them).
+    (NASAL_AROUND, by the words [around] them); a loan's open vowel (ૉ, ૅ) only when [same_loan] says the word is the loan
+    (કૉલેજ, કોલેજ; but લૉક is no લોક "people").
     """
     by_key = defaultdict(list)
     for word in sorted(scores):
@@ -1409,18 +1412,21 @@ def fold_found(induced, scores, totals, forms, noise, names, raw, around=None):
         key = spelling_key(word)
         own = spelling_key(word, nasals=False)
         alike = [w for w in by_key[key] if w != word and w in scores and (w not in induced or scores[w] > scores[word])
+                 and (same_loan is None or same_loan(word, w))
                  and (spelling_key(w, nasals=False) == own
                       or scores[word] < NASAL_SPELLING * scores[w] and not NASAL_BEFORE_STOP.search(word)
                       or around is not None and alike_around(word, w, around) >= NASAL_AROUND)]
         target = INDUCED_SPELLINGS.get(word) if INDUCED_SPELLINGS.get(word) in scores else None
         target = target or max(alike, key=lambda w: (w not in induced, scores[w], w), default=None)
         other = spelled_holder.get(own)
-        if target is None and other and other != word and other in scores and scores[other] > scores[word]:
+        if (target is None and other and other != word and other in scores and scores[other] > scores[word]
+                and (same_loan is None or same_loan(word, other))):
             target = other
         # A Gujarat Samachar misspelling the other pages write too (વ્યકિત, શકિત) is the word it stands for.
         if target is None:
             target = max((w for c in misspelt_as(word) if c != word for w in by_key[spelling_key(c)] + [c]
-                          if w != word and w in scores and scores[w] > scores[word]),
+                          if w != word and w in scores and scores[w] > scores[word]
+                          and spelling_key(w, nasals=False) == spelling_key(c, nasals=False)),
                          key=lambda w: (scores[w], w), default=None)
         if target is None and passive_of.get(word, word) != word:
             target = passive_of[word]
@@ -1721,7 +1727,22 @@ def build(size, download, licence, dictionaries=DICTIONARIES):
             scores[word] += counts[form]
             totals[word] += raw[form]
             forms[word][form] = forms[word].get(form, 0.0) + counts[form]
-    fold_found(induced, scores, totals, forms, noise, left_out, raw, context["around"])
+    glosses = defaultdict(set)
+    for w in words:
+        for pos, senses in entries.get(w, ()):
+            for sense in senses:
+                for g in sense.get("glosses", ()):
+                    glosses[w].update(gloss_phrases(g))
+
+    def same_loan(word, target):
+        """Whether [word], with a loan's open vowel, may be [target], without: a word the pack glosses as the loan, or as
+        the English word it sounds as itself."""
+        if not OPEN_VOWELS.search(word) or OPEN_VOWELS.search(target) or target not in words:
+            return True
+        english = english_words(word, english_common) | english_loose(word, english_common)
+        return bool((english | english_words(target, english_common)) & glosses[target])
+
+    fold_found(induced, scores, totals, forms, noise, left_out, raw, context["around"], same_loan)
     fold_loans(induced, scores, totals, forms, noise, english_common)
     drop_loans(words, induced, scores, entries, noise, english_common, context, raw)
     for word in noise:
