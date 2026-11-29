@@ -471,8 +471,10 @@ OVERRIDES.update({form: ["bormoq"] for form in "boraman borasan boramiz borasiz 
 OVERRIDES.update({"toʻladi": ["toʻlmoq", "toʻlamoq"], "boʻyi": ["boʻy"], "boʻyida": ["boʻy"], "boʻyidagi": ["boʻy"]})
 # The pack's table for chaqmoq has two of chaqirmoq's passive forms.
 OVERRIDES.update({form: ["chaqirmoq"] for form in ("chaqirilmaganiga", "chaqirilishimdan")})
-# Verbs the pack has as another kind only (toʻlamoq "to pay", as a noun).
+# Verbs the pack has as another kind only (toʻlamoq "to pay", as a noun), and those neither source has (minmoq "to ride",
+# egmoq "to bend", ezmoq "to crush", choʻkmoq "to sink").
 VERBS_ALSO = {"toʻlamoq"}
+VERBS_MISSING = {"minmoq", "egmoq", "ezmoq", "choʻkmoq"}
 # Words only the lexicon has that are words of their own, though spelled as another's form: quti "box" (qut "luck"), ini
 # "younger brother" (in "nest").
 OWN_WORDS = {"quti", "ini"}
@@ -547,6 +549,9 @@ def load(db, pos, lemmas, common, lexicon_path):
                 continue
         LEXICON_ONLY.add(word)
         pos[word].update(kinds)
+        common.setdefault(word, word)
+    for word in sorted(VERBS_MISSING):
+        pos[word].add("verb")
         common.setdefault(word, word)
     # A passive or reflexive verb only the lexicon has (etilmoq, berilmoq, sotilmoq, deyilmoq) is its verb's (etmoq), as the
     # pack's Kazakh ones are: its forms are counted for that verb, and it is no word of the list. One commoner than its verb
@@ -1265,8 +1270,20 @@ def native_for(word, scores, natives, pos):
     return best if best and scores[best] >= LOAN_SHARE * scores[word] else None
 
 
-# The words the rules miss.
-NOISE = set()
+# The words past rank 7600 of the courses' list the rules miss (2026-11-29): forms filed as words (yaxshiyam, uzunasiga, zahri),
+# misspellings and variants (uhlamoq, jarroxlik, muomila, shahr, ogʻil), loans Uzbek has a commoner word for (tekst, reforma,
+# apteka, zakaz, kurtka), names, titles and religious figures (navoiy, raisa, mufti, anbiyo), halves of pairs and ideophones
+# (xas, hang, mang, yalt, yarq, tuf), pieces (gʻayri, nim, gidro) and noise of the counts (esh, sila, zip, tir).
+NOISE = set("""
+shundayligicha yaxshiyam odatdagidan gʻayri aʼlam uhlamoq jarroxlik qayoqdan dub mashinka miq manavi esh xas vilka ayn nim
+vedomost qayga soyuz zahri sila qur korzinka barlos tekst reforma plug volost simvol garmoniya observatoriya kush tema batalon
+polka yashik maska qushbegi shayxulislom mashoyix gidro burungi yalt apteka sekret gudok anbiyo him rama irmok naridan navoiy
+muomila evolutsiya gimn dog birvarakayiga uzunasiga axiyri hechqisi qayerdalik oshamoq raisa shahr tuf ogzi bron fara
+zagotovka zir zakaz zam yuqorigi sad sar oʻshal xay picha part mufti yarq doklad sort pechenye tugdirmoq gum hang territoriya
+shir lip ogʻ salmok maʼsuma oʻqmoq koyka siyo mang gujum sostav kart pechene latish xurram kurt roja mayya churq hov ogʻil
+rabb sanatkor cherepitsa okop yanmoq zip soray fas tir gʻul etap fonar kurtka ministrlik muazzin yepiskop kohin iya ogʻoch
+umaro uzatishmoq pero kolonka podval hijolamoq sharxlamoq tualet temp arka redaksiya
+""".split())
 
 
 def fold(scores, forms, pos, weights):
