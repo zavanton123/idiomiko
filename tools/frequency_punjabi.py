@@ -28,7 +28,9 @@ nor its uses as a piece of a name or of a word a space split (read_usage); a nou
 with those left out by hand (NOT_LISTED). A verb's forms that tell no verb count for it only beside its telling ones
 (_unpieced). And a word that is another's form or spelling is filed under it (_refile): by its glosses ("(variant of
 ਉਹਨਾਂ)", "(plural of ਕਿਰਿਆ)"), by hand (VARIANTS), as a spelling (variant_key, glossed_key), a plural, oblique or
-feminine (FORM_BASE) or a conjunctive participle written as one word (ਬਣਕੇ).
+feminine (FORM_BASE) or a conjunctive participle written as one word (ਬਣਕੇ). Last (_tidy), the spellings and forms these
+miss go to their words (ਘਿਉ, ਮਹਾਦੀਪ, ਟੈਕਨੋਲੋਜੀ; ਰੋਣ, ਕੁਆਰਾ, ਸ਼ੇਰਨੀ), and words written as two (ਰੇਲਗੱਡੀ), English of
+titles (ਪਿਕਚਰ) and names the sentences write with ਸਿੰਘ, ਜੀ or after a title (ਦਿਆਲ) are left out.
 """
 import heapq
 import io
@@ -818,6 +820,16 @@ TIDIED = []
 # Two listed words that sound as one English word of ENGLISH_SPELLING letters or more, neither glossed otherwise by the pack, are
 # one loan spelled two ways (ਓਪਰੇਸ਼ਨ, ਆਪ੍ਰੇਸ਼ਨ; ਟੈਕਨੋਲੋਜੀ, ਟੈਕਨਾਲੋਜੀ; ਫੋਟੋਨ, ਫੋਟੌਨ).
 ENGLISH_SPELLING = 5
+# An English word written in Gurmukhi that the sentences have mostly in English names, titles and phrases (ਦਿ ਕਲਰ ਪਰਪਲ,
+# ਮੋਸ਼ਨ ਪਿਕਚਰ): one that sounds as a word of the English list, written ENGLISH_BESIDE of the times beside a word that sounds
+# English and is no word of the pack nor of the list, at least ENGLISH_SEEN times in all.
+ENGLISH_BESIDE = 0.3
+ENGLISH_SEEN = 20
+# A word the sentences write before a Sikh name's second part or an honorific (ਦਿਆਲ ਸਿੰਘ, ਪਾਤਸ਼ਾਹ ਜੀ) or after a title
+# HONOURED_SHARE of the times, at least HONOURED_SEEN times in all, is a name or a title.
+HONOURED = {"ਸਿੰਘ", "ਕੌਰ", "ਜੀ", "ਸਾਹਿਬ", "ਸਾਹਬ"}
+HONOURED_SHARE = 0.33
+HONOURED_SEEN = 15
 # Spellings texts write a word in (variant_key, and): a nasal sign inside the word, a long or short i or u, ੜ, ਢ for ਡ, ਯ for ਜ,
 # ਣ for ਨ, a first ਆ for ਅ, ੋ, ੇ before ਹ for ੁ, ਿ, a ਹ after a vowel before a consonant (ਸਾਹਮਣਾ, ਸਾਮ੍ਹਣਾ), ਉ for ਓ after a
 # vowel (ਘਿਉ, ਘਿਓ; ਦਿਉਰ, ਦਿਓਰ).
@@ -862,7 +874,8 @@ def _tidy(scores, forms, pos, dictionaries, sentences, seen, known):
     The last of the folding, in place: a misspelling or a form the pack glosses so (FORM_OF), a loan's other spelling
     (ENGLISH_SPELLING), a word's other spelling glossed alike (spelling_key), a verb's oblique infinitive, perfective or
     stem (ਰੋਣ, ਸੜਿਆ, ਭਿੱਜ) and a noun's feminine or other gender (FEMININE_TAILS) go to the commoner word; letters' names
-    (LETTER_GLOSS) and words written as two (COMPOUND_PART) are left out. TIDIED tells what went where.
+    (LETTER_GLOSS), words written as two (COMPOUND_PART), English of names and titles (ENGLISH_BESIDE) and names and
+    titles (HONOURED_SHARE) are left out. TIDIED tells what went where.
     """
     TIDIED.clear()
     glossed, _ = gloss_words(dictionaries)
@@ -986,6 +999,29 @@ def _tidy(scores, forms, pos, dictionaries, sentences, seen, known):
                     ("ਨਾ", "ਣਾ")) and a in scores and b in scores:
                 drop(word, f"compound {a}+{b}")
                 break
+    # English of names and titles, and names and titles: by how the sentences use them.
+    listed = set(scores) | {f for w in scores for f in forms[w]}
+    english = {w for w, n in seen.items() if n >= 3 and w not in known | listed | TITLES and english_of(w)}
+    wanted = {f: w for w in sorted(scores) for f in sorted(forms[w])}
+    uses, beside, honoured = Counter(), Counter(), Counter()
+    for _, words in sentences:
+        last = len(words) - 1
+        for i, form in enumerate(words):
+            word = wanted.get(form)
+            if word is None:
+                continue
+            before, after = words[i - 1] if i else "", words[i + 1] if i < last else ""
+            uses[word] += 1
+            beside[word] += before in english or after in english
+            honoured[word] += after in HONOURED or before in TITLES
+    for word in order():
+        n = uses[word]
+        if "verb" in pos.get(word, ()):
+            continue
+        if n >= ENGLISH_SEEN and beside[word] >= ENGLISH_BESIDE * n and any(len(e) >= 4 for e in english_of(word)):
+            drop(word, "English")
+        elif n >= HONOURED_SEEN and honoured[word] >= HONOURED_SHARE * n:
+            drop(word, "name")
 
 
 def fold(scores, forms, pos, lemmas, dictionaries, corpora):
