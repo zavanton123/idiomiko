@@ -40,6 +40,12 @@ dictionary form in the `gu-en` pack, and its forms are listed after it. So:
   rebuilt without most names, places, castes, English loans with a Gujarati word, Hindi, pieces and
   other spellings; the words it ranks within 3600 that the old list lacked come first (ફેલાવું 3607,
   ઘેરવું 3697; ચમકવું is 4304).
+- **Ranks 1–4500 keep their rows** (list fix 2); past 4500 the list was rebuilt again, also without
+  the English words of English phrases (નેશનલ, સુપ્રીમ, ડેપ્યુટી), pieces of compounds written apart
+  (સેમિ, આદાન), first names, passives filed as verbs (યોજાવું), misspellings and other spellings of a
+  word (વ્યકિત, પધ્ધતિ, ડૉક્ટર/ડોક્ટર); the words it ranks within 4500 that the old list lacked come
+  first (દળ 4501, હદ 4502). Kept rows keep their forms, so બંદર, ગાડું, વારસો and છેડતી are still
+  listed under બદર, ગાંડું, વારસ and છેડવું: teach them there.
 - **List noise**: a few names rank as words (કુમાર, અશોક, પૂનમ, મમતા are also names; ભારત,
   ગુજરાત and the city names are not in the list), and some short words collect stray forms (ના, ને,
   પણ). Skip them.
