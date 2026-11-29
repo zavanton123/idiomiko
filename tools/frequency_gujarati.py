@@ -6,16 +6,25 @@ Gujarati writes a noun with its case postposition joined on (ઘરમાં, �
 has tables for some words, many of them wrong for irregular verbs (જવું's જ, જય), and simplemma knows no Gujarati. So each word
 of the pack (and GUJARATI_WORDS, everyday words it lacks) is declined or conjugated here by its ending, and a corpus form is
 counted for the words it is a form of: by hand (GUJARATI_FORMS, IRREGULAR), by the pack's tables, or by these rules. A form
-that is a word of the pack itself keeps its count (જો "if", not જોવું's "look!"), unless the word it is also a form of is more
-common than the form. A form of several words is shared between them by how common each is by its forms of no other word.
+that is a word of the pack itself keeps its count (જો "if", not જોવું's "look!"), unless the word it is also a form of is
+OWN_YIELD times as common by its forms of no other word (કાનો of કાન). A form of several words is shared between them by how
+common each is by its forms of no other word.
+
+The pack has some 6,500 words, so a form no word of it explains is the form of a word it lacks, which the corpus shows
+(induce): a verb by its telling forms (ચમકવું, ફેલાવું; a causative is a verb of its own: વગાડવું, બેસાડવું), a noun or
+adjective by its bare form and cases (ધુમાડો, બાજરી, હલકું). The pack's noise and the corpus's are left out (pack_noise,
+corpus_noise, plainly_word, fold_found, drop_loans, NOISE_BY_HAND): names, places, castes, English, Hindi, dialect, pieces,
+words written solid, other spellings and forms of words.
 
 The words are counted from Leipzig's Gujarati news and Wikipedia sentences, as the reader cuts them (GUJARATI_WORD). Most of
 the 2011 news crawl is Gujarat Samachar's pages, whose legacy-font conversion wrote some letters wrongly: રૂ as રૃ (શરૃ,
 જરૃર), ધ before a vowel sign or virama as ઘ (વઘુ, ઘ્યાન), a doubled ા (વિજ્ઞાાન), ુ before ્ર (ગુ્રપ), and a consonant + ્ય as
-consonant + ય (ઘટયા). A word of those pages is counted as its repaired spelling (repaired) when the other sources write that
-spelling more often than the one the page has.
+consonant + ય (ઘટયા), ક્તિ as કિત (વ્યકિત, શકિત), and two vowel signs in a row (સાૃથે). A word of those pages is counted as
+its repaired spelling (repaired) when the other sources write that spelling more often than the one the page has.
 """
+import heapq
 import io
+import itertools
 import json
 import os
 import re
@@ -333,7 +342,10 @@ def word_forms(word, ks, table_of):
 # what is wrong where the other sources write the repaired spelling more often.
 ALWAYS = [("ાા", "ા"), ("ુ્ર", "્રુ"), ("ૂ્ર", "્રૂ")]
 SAMACHAR_REPAIRS = [(re.compile("રૃ"), ("રૂ", "રુ")), (re.compile(f"ઘ(?=[ુૂ{VIRAMA}])"), ("ધ",)),
-                    (re.compile(f"(?<=[ક-હ])ય(?=[ાુેો])"), (VIRAMA + "ય",))]
+                    (re.compile(f"(?<=[ક-હ])ય(?=[ાુેો])"), (VIRAMA + "ય",)), (re.compile("(?<=[કશ])િત"), (VIRAMA + "તિ",))]
+
+
+TWO_SIGNS = re.compile("[ા-ૌ](?=[ા-ૌ])")
 
 
 def repaired(word, clean):
@@ -344,6 +356,10 @@ def repaired(word, clean):
     candidates = {word}
     for pattern, rights in SAMACHAR_REPAIRS:
         candidates |= {pattern.sub(right, c) for c in candidates for right in rights if pattern.search(c)}
+    # Two vowel signs in a row (સાૃથે, તોે) are one too many: either may be the stray one.
+    for c in list(candidates):
+        for m in TWO_SIGNS.finditer(c):
+            candidates |= {c[:m.start()] + c[m.start() + 1:], c[:m.start() + 1] + c[m.end():]}
     for c in sorted(candidates):
         if clean.get(c, 0) > best_count:
             best, best_count = c, clean[c]
@@ -375,16 +391,15 @@ def tokens(text):
     return GUJARATI_WORD.findall(unicodedata.normalize("NFC", text).translate(JOINERS))
 
 
-def corpus_counts(download):
-    """Each kind of text's word counts (Gujarat Samachar's repaired), and the corpora counted."""
-    counts = {kind: defaultdict(int) for kind in WEIGHTS}
-    used = []
+def _sentences(download, used=None):
+    """Each sentence's words, with the kind of text it is of (WEIGHTS); the corpora read are added to [used]."""
     for kind, corpora in (("news", LEIPZIG_NEWS), ("wikipedia", LEIPZIG_WIKIPEDIA)):
         for corpus in corpora:
             path = download(f"https://downloads.wortschatz-leipzig.de/corpora/{corpus}.tar.gz", f"leipzig-{corpus}.tar.gz")
             if path is None:
                 continue
-            used.append(corpus)
+            if used is not None:
+                used.append(corpus)
             seen = set()
             for sentence, host in _leipzig_sentences(path):
                 # Wikipedia's village and town pages repeat their sentences with other numbers.
@@ -393,50 +408,565 @@ def corpus_counts(download):
                     if key in seen:
                         continue
                     seen.add(key)
-                into = counts["samachar" if host.endswith("gujaratsamachar.com") else kind]
-                for word in tokens(sentence):
-                    into[word] += 1
+                yield "samachar" if host.endswith("gujaratsamachar.com") else kind, tokens(sentence)
+
+
+def corpus_counts(download):
+    """Each kind of text's word counts (Gujarat Samachar's repaired), the corpora counted, and the repairs made."""
+    counts = {kind: defaultdict(int) for kind in WEIGHTS}
+    used = []
+    for kind, words in _sentences(download, used):
+        into = counts[kind]
+        for word in words:
+            into[word] += 1
     clean = defaultdict(int)
     for kind in ("news", "wikipedia"):
         for word, n in counts[kind].items():
             clean[word] += n
     samachar = defaultdict(int)
+    spelling = {}
     for word, n in counts["samachar"].items():
-        samachar[repaired(word, clean)] += n
+        right = repaired(word, clean)
+        samachar[right] += n
+        if right != word:
+            spelling[word] = right
     counts["samachar"] = samachar
-    return counts, used
+    return counts, used, spelling
 
 
-def build(size, download, licence, dictionaries=DICTIONARIES):
-    """The list: the lexicon's words by their forms' counts, each kind of text weighted by WEIGHTS."""
-    kinds, table, names = lexicon(dictionaries)
-    by_kind, used = corpus_counts(download)
-    label = f"Leipzig Corpora Collection {', '.join(used)} ({licence})"
-    counts = defaultdict(float)
-    raw = defaultdict(int)
-    for kind, kind_counts in by_kind.items():
-        total = sum(kind_counts.values())
-        for form, n in kind_counts.items():
-            counts[form] += WEIGHTS[kind] * n / total
-            raw[form] += n
+# Past the courses written (list fix 1) the pack's and the corpus's noise is left out by rule: the pack's words it glosses as
+# another's form or spelling (VARIANT_OF: ઈંડા, ચકલું) or as letters, pieces, dialect, names, places and castes; the loans
+# Gujarati has a commoner word for (ફેમીલી, not પરિવાર); two spellings of one word (ઊપર of ઉપર, પરદો of પડદો); and the names,
+# places, Hindi, English letters, pieces and phrases written solid the sentences show (corpus_context).
+VARIANT_OF = re.compile(r"^(?:an? )?(?:[઀-૿]+ \([^)]*\) form|neuter equivalent|truncated form|Parsi form|nuqta form|"
+                        r"dated spelling|variant(?: spelling)?|misspelling|alternative (?:form|spelling)|"
+                        r"(?:(?:masculine|feminine|neuter) )?(?:(?:singular|plural) )?"
+                        r"(?:vocative/oblique|oblique/vocative|oblique)|"
+                        r"instrumental/locative singular) of ([઀-૿]+)")
+PLACE = re.compile(r"^[A-Z][^(]*\((?:an? |the )?(?:[\w-]+ )*?(?:city|town|village|district|state|province|region|capital|"
+                   r"taluka|river|suburb|neighbou?rhood|princely state|union territory|island|port|area)\b")
+PERSON = re.compile(r"\b(?:given name|surname|patronymic)\b")
+COMMUNITY = re.compile(r"^(?:[A-Z][\w-]*|a member of)\b.*\b(?:caste|tribe|community|clan|sect)\b")
+LETTER = re.compile(r"\b(?:consonant|vowel|matra|ligature|alphasyllabic|diacritic)\b")
+PIECE = re.compile(r"\b(?:in compounds|suffix|prefix|combining form)\b", re.I)
+DIALECT_TAGS = {"dialectal", "archaic", "obsolete", "Lisan-ud-Dawat", "rare", "uncommon"}
+# A loan is left out when a word of the pack glossed alike, not a loan itself, is at least LOAN_SYNONYM times as common.
+LOAN_SYNONYM = 3.0
+# Letters Gujarati writes no English with: the aspirates English has not, the dental ત, દ, ધ (English t and d are ટ, ડ), and
+# the Sanskrit ણ, ષ, ૃ, ક્ષ, જ્ઞ, ળ and visarga.
+NATIVE_LETTERS = re.compile("[ઘઢણષૃઃળભખછઠતદ]|ક્ષ|જ્ઞ")
+# A loan of three sounds has a letter of English loans (ટ, ડ, ફ, ઝ, ઑ, ૉ, ઍ, ૅ): માન, પાન, કાપ are no "man", "pan", "cup".
+ENGLISH_LETTERS = re.compile("[ટડફઝઑૉઍૅ]")
+# Loans that are the everyday word, though the pack has a word glossed alike.
+LOANS_KEPT = set()
+# Names of the pack that are words first.
+NAMES_KEPT = set()
+# How Gujarati letters sound, as frequency_marathi.ipa_sounds has English: t, d as ટ, ડ; θ as થ, ð as દ or ધ (મધર, ફાધર).
+GUJARATI_SOUNDS = {ch: sound for letters, sound in [
+    ("ક", "k"), ("ખ", "kh"), ("ગ", "g"), ("ઘ", "gh"), ("ચ", "c"), ("છ", "ch"), ("જ", "j"), ("ઝ", "z"), ("ટ", "T"), ("ઠ", "Th"),
+    ("ડ", "D"), ("ઢ", "Dh"), ("ત", "t"), ("થ", "θ"), ("દધ", "ð"), ("નણઞઙ", "n"), ("પ", "p"), ("ફ", "f"), ("બ", "b"),
+    ("ભ", "bh"), ("મ", "m"), ("ય", "y"), ("ર", "r"), ("લળ", "l"), ("વ", "v"), ("શષસ", "s"), ("હ", "h")] for ch in letters}
+GUJARATI_SIGN_SOUNDS = {"ા": "a", "િ": "i", "ી": "i", "ુ": "u", "ૂ": "u", "ે": "e", "ૈ": "ay", "ો": "o", "ૌ": "au", "ૅ": "a",
+                        "ૉ": "o", "ૃ": "ru"}
+GUJARATI_VOWEL_SOUNDS = {"અ": "a", "આ": "a", "ઇ": "i", "ઈ": "i", "ઉ": "u", "ઊ": "u", "એ": "e", "ઐ": "ay", "ઓ": "o", "ઔ": "au",
+                         "ઑ": "o", "ઍ": "a", "ં": "N", "ઁ": "N"}
+# An English plural or gerund as Gujarati writes it on the word (પ્લેયર્સ, ટ્રેનિંગ).
+ENGLISH_ENDINGS = {"્સ": ("s", "z"), "્ઝ": ("z",), "િંગ": ("ing",), "ીંગ": ("ing",)}
 
+
+def gujarati_sounds(word):
+    """How [word] sounds, as ipa_sounds has English (વ્હ as w, જ્હ as j; each inherent a between consonants also left out:
+    ફિલ્મ, ડિઝાઇનર; ઇ and ઈ after a vowel as y: ઓઇલ; see english_spellings)."""
+    from frequency_marathi import squashed
+    word = word.replace(NUKTA, "").replace("વ્હ", "વ").replace("જ્હ", "જ")
+    spots = [i for i in range(1, len(word) - 1) if word[i] in GUJARATI_SOUNDS and word[i + 1] in GUJARATI_SOUNDS]
+    out = set()
+    for drop in itertools.product((False, True), repeat=min(len(spots), 4)):
+        letters = list(word)
+        for i, d in zip(spots, drop):
+            if d:
+                letters[i] += VIRAMA
+        spelled, sounds, i = "".join(letters), "", 0
+        while i < len(spelled):
+            ch, after = spelled[i], spelled[i + 1] if i + 1 < len(spelled) else ""
+            if ch in GUJARATI_SOUNDS:
+                sounds += GUJARATI_SOUNDS[ch]
+                if after == VIRAMA:
+                    i += 1
+                elif after and after in GUJARATI_SIGN_SOUNDS:
+                    sounds += GUJARATI_SIGN_SOUNDS[after]
+                    i += 1
+                elif after:
+                    sounds += "a"
+            elif ch in GUJARATI_VOWEL_SOUNDS:
+                sounds += "y" if ch in "ઇઈ" and sounds[-1:] in ("a", "e", "o", "u") else GUJARATI_VOWEL_SOUNDS[ch]
+            i += 1
+        out.add(squashed(re.sub("N(?=[pbm])", "m", sounds).replace("N", "n")))
+    return {v for sounds in out for v in english_spellings(sounds)}
+
+
+# The English sounds Gujarati writes alike: the a of cat as ે (ફેમિલી, મેરેજ), z as સ (પ્રેસિડેન્ટ), and the y of "tune"
+# not at all (સ્ટુડન્ટ).
+SPELLED_FOR = [("e", ("e", "a")), ("s", ("s", "z")), ("Tu", ("Tu", "Tyu")), ("Du", ("Du", "Dyu")), ("nu", ("nu", "nyu"))]
+
+
+def english_spellings(sounds):
+    """[sounds] (gujarati_sounds) as English may have them (SPELLED_FOR), at the first three places each may differ."""
+    parts = [sounds]
+    for written, said in SPELLED_FOR:
+        out = []
+        for part in parts:
+            pieces = part.split(written)
+            if len(pieces) > 4:
+                out.append(part)
+                continue
+            for choice in itertools.product(said, repeat=len(pieces) - 1):
+                out.append(pieces[0] + "".join(c + p for c, p in zip(choice, pieces[1:])))
+        parts = out
+    return set(parts)
+
+
+def english_sounds(dictionaries):
+    """The words of the English list and their forms (best, of good) by their sounds, as the English dictionary pronounces
+    them (frequency_marathi.ipa_sounds)."""
+    from frequency_marathi import EN_LIST, ipa_sounds
+    common = set()
+    with open(EN_LIST, encoding="utf-8") as f:
+        for line in f:
+            if not line.startswith("#"):
+                common.update(w for w in line.split() if re.fullmatch("[a-z]+", w))
+    out = defaultdict(set)
+    db = sqlite3.connect(os.path.join(dictionaries, "en-en.sqlite"))
+    for word, ipa in db.execute("SELECT word_lc, ipa FROM entries WHERE ipa != '' ORDER BY id"):
+        if word in common:
+            for sound in ipa_sounds(ipa):
+                out[sound].add(word)
+    return out
+
+
+def english_words(word, by_sound):
+    """The words of the English list [word] sounds as ([by_sound]: frequency_marathi.english_sounds), or their plural or
+    gerund."""
+    out = set()
+    tails = next((t for end, t in ENGLISH_ENDINGS.items() if word.endswith(end)), ())
+    for sounds in gujarati_sounds(word):
+        out |= by_sound.get(sounds, set())
+        for tail in tails:
+            if sounds.endswith(tail) and len(sounds) - len(tail) >= 3:
+                out |= by_sound.get(sounds[:-len(tail)], set())
+    return out
+
+
+def gloss_phrases(gloss):
+    """A gloss's meanings, one per comma, semicolon or slash, without notes in brackets or a leading article or "to"."""
+    out = []
+    for phrase in re.split(r"[;,/]", re.sub(r"\([^)]*\)", "", gloss)):
+        phrase = re.sub(r"^(?:a|an|the|to)\s+", "", phrase.strip().lower())
+        if phrase:
+            out.append(phrase)
+    return out
+
+
+# Spellings of one word: a long vowel for a short one, a doubled consonant for one, ર for ડ (પરદો, પડદો), a nasal or none,
+# a vowel between two consonants or none (તસ્વીર, તસવીર), ક્ષ for ક્સ (ટેક્ષ, ટેક્સ), ઈ after a vowel for ય (વાઈરસ, વાયરસ).
+ALIKE = str.maketrans({"ઊ": "ઉ", "ઈ": "ઇ", "ી": "િ", "ૂ": "ુ", "ડ": "ર"})
+DOUBLED = re.compile(f"([ક-હ]){VIRAMA}(?=\\1)")
+SPELLED_ALIKE = str.maketrans({"ઊ": "ઉ", "ઈ": "ઇ", "ી": "િ", "ૂ": "ુ"})
+AFTER_VOWEL_I = re.compile("(?<=[ાેોૈૌઆએઓ])[ઈઇ]")
+
+
+def spelling_key(word, nasals=True):
+    """
+    [word] as alike_key has it but for ર and ડ: a found word's other spellings (પહોચાડવું of પહોંચાડવું); without [nasals],
+    a nasal only at the end left out (કરવામા of કરવામાં).
+    """
+    word = AFTER_VOWEL_I.sub("ય", word.replace("ક્ષ", "ક્સ"))
+    word = DOUBLED.sub("", word.translate(SPELLED_ALIKE)).replace(VIRAMA, "")
+    return word.replace("ં", "") if nasals else word.rstrip("ં")
+
+
+def alike_key(word):
+    word = AFTER_VOWEL_I.sub("ય", word.replace("ક્ષ", "ક્સ"))
+    return DOUBLED.sub("", word.translate(ALIKE)).replace("ં", "").replace(VIRAMA, "")
+
+
+def pack_entries(dictionaries=DICTIONARIES):
+    """The pack's entries: word -> [(kind, senses)], names too."""
+    db = sqlite3.connect(os.path.join(dictionaries, "gu-en.sqlite"))
+    out = defaultdict(list)
+    for word, pos, senses in db.execute("SELECT word_lc, pos, senses FROM entries ORDER BY id"):
+        out[word].append((pos, json.loads(senses)))
+    return out
+
+
+def hand_made(word):
+    return word in GUJARATI_WORDS or word in GUJARATI_FORMS or word in IRREGULAR or word in SPELLINGS or word in SPELLINGS.values()
+
+
+def pack_noise(kinds, entries, raw):
+    """
+    The pack's words that are no words to teach by their glosses ([entries]: word -> its entries; [raw]: the corpus's counts):
+    (variant -> word, the spellings and forms the pack glosses as another word's or spells alike; word -> why it is left out;
+    the words a 'name' entry says are names too, for corpus_noise to weigh).
+    """
+    spelled, noise, named = {}, {}, set()
+    phrases = defaultdict(list)
+    for word in sorted(kinds):
+        rows = entries.get(word, [])
+        senses = [s for pos, ss in rows if pos != "name" for s in ss]
+        for s in senses:
+            for g in s.get("glosses", ()):
+                phrases[word] += gloss_phrases(g)
+        if hand_made(word) or not senses:
+            continue
+        first = " ".join(senses[0].get("glosses", []))
+        variant = VARIANT_OF.search(first)
+        name_glosses = [g for pos, ss in rows if pos == "name" for s in ss for g in s.get("glosses", ())]
+        if variant:
+            spelled[word] = variant.group(1)
+        elif all(DIALECT_TAGS & set(s.get("tags", ())) for s in senses):
+            noise[word] = "dialect"
+        elif LETTER.search(first):
+            noise[word] = "letter"
+        elif PIECE.search(first):
+            noise[word] = "piece"
+        elif PERSON.search(first):
+            noise[word] = "name"
+        elif PLACE.match(first) or any(PLACE.match(g) for g in name_glosses[:1]):
+            noise[word] = "place"
+        elif COMMUNITY.match(first):
+            noise[word] = "caste"
+        elif name_glosses and word not in NAMES_KEPT:
+            named.add(word)
+    # Two spellings of one word the pack has as two, glossed alike: the rarer is the commoner's.
+    by_key = defaultdict(list)
+    for word in sorted(kinds):
+        if word not in noise and word not in spelled:
+            by_key[alike_key(word)].append(word)
+    for key, words in by_key.items():
+        for word in words:
+            others = [o for o in words if o != word and set(phrases[word]) & set(phrases[o])
+                      and (raw.get(o, 0), o) > (raw.get(word, 0), word)]
+            if others and not hand_made(word):
+                spelled[word] = max(others, key=lambda o: (raw.get(o, 0), o))
+    # A chain of spellings ends at its last; one that ends at a word left out is left out too.
+    out = {}
+    for variant, word in spelled.items():
+        seen = {variant}
+        while word in spelled and word not in seen:
+            seen.add(word)
+            word = spelled[word]
+        word = SPELLINGS.get(word, word)
+        if word in noise:
+            noise[variant] = noise[word]
+        elif word in kinds and word != variant:
+            out[variant] = word
+    return out, noise, named
+
+
+# The sentences tell names (corpus_context): a word NAME_SEEN times written or more is a name when it is written with a
+# personal honorific on it (ઉષાબેન, રમેશભાઈ) NAME_HONOURED of its times (a word of the pack, which may be a word and a name
+# alike, NAME_HONOURED_WORD of them), after a title (શ્રી, ડૉ.) NAME_AFTER_TITLE of them, after a name NAME_AFTER of them and
+# before one less than NAME_BETWEEN (a surname: પટેલ after વિજય); one the pack has a name of (પ્રીતિ, મનીષા) at NAME_NAMED of
+# its times in all. A word before a word of place (PLACE_AFTER: હજીરા ગામ, ડાંગ જિલ્લામાં) NAME_PLACE of its times is a place.
+NAME_SEEN = 8
+NAME_HONOURED = 0.15
+NAME_HONOURED_WORD = 0.3
+NAME_AFTER_TITLE = 0.2
+NAME_AFTER = 0.25
+NAME_BETWEEN = 0.15
+NAME_NAMED = 0.25
+NAME_PLACE = 0.12
+HONORIFICS = ("ભાઈ", "ભાઇ", "બેન", "બહેન")
+HONORIFIC_TAILS = ("", "ને", "ના", "ની", "નો", "નું", "એ")
+TITLES = {"શ્રી", "શ્રીમતી", "ડૉ", "ડો", "સ્વ", "કુ", "પ્રો", "મિસ", "મિસ્ટર", "શેઠ", "મહંત", "સંત"}
+PLACE_AFTER = {w + t for w in ("જિલ્લા", "તાલુકા", "ગામ", "શહેર") for t in ("", "ના", "ની", "નું", "નો", "માં", "થી", "ે")}
+# And the words a place is before, as an office or a building may be too (ગોંડલ ખાતે, બારડોલી પંથક): telling a name (proper).
+PLACE_NEAR = PLACE_AFTER | {w + t for w in ("ખાતે", "પંથક", "નગરપાલિકા", "નગર", "વિસ્તાર")
+                             for t in ("", "ના", "ની", "નું", "નો", "માં", "થી", "ે")}
+# Words of Hindi that Gujarati has not: a sentence with two of them is Hindi (a song, a quote), and a word the sentences have in
+# Hindi ones HINDI_SHARE of its times is Hindi.
+HINDI_MARKS = {"હૈ", "હૈં", "ઔર", "યહ", "થા", "મૈં", "ભી", "લિએ", "હુઆ", "કિયા", "અપને", "ઉન્હોંને", "ઇસ", "ઉસ", "વહ", "હમ",
+               "કુછ", "બહુત", "મેરા", "મેરી", "તુમ", "ક્યા", "કહા", "કરતે", "રહે", "જાતા", "હોતા", "દિયા", "ગઈ", "તેરા", "તેરી",
+               "હોગા", "હોગી", "બનેગા", "જાયેગા", "દેગા", "લેગા", "મુઝે", "મુજે", "તુઝે", "હમારા", "હમારી", "ઉનકા", "ઉનકી"}
+HINDI_SHARE = 0.4
+# A word found in the corpus written as a noun (with a case CASES_SEEN of its times) but after a determiner or another's genitive
+# (આ, એક, તેની: PROPER_AFTER) less than PROPER_MODIFIED of its times, and in the plural less than PROPER_PLURAL of them, is a
+# name (પદુકોણ, કાર્લ, ગોંડલ) when names or words of place (PLACE_NEAR) are beside it, or it has a title or honorific,
+# PROPER_NAMED of its times in all.
+PROPER_SEEN = 15
+CASES_SEEN = 0.15
+PROPER_MODIFIED = 0.05
+PROPER_PLURAL = 0.02
+PROPER_NAMED = 0.08
+PROPER_AFTER = set("""
+આ એ તે એક કોઈ કોઇ દરેક આવી આવો આવું આવા તેવી તેવો તેવું તેવા જે કયો કઈ કયું કયા કેટલાક કેટલીક અનેક ઘણા ઘણી ઘણો ઘણું બધા બધી
+સારી સારો સારું સારા મોટી મોટો મોટું મોટા નાની નાનો નાનું નાના નવી નવો નવું નવા પોતાની પોતાના પોતાનો પોતાનું
+""".split())
+GENITIVE_TAILS = ("નો", "ની", "નું", "ના", "નાં")
+# A word written solid is two (આતો, મોડીરાત્રે) when the sentences write its two words apart SOLID_APART times as often.
+SOLID_APART = 3.0
+SOLID_PART = 20
+SIGNS = {chr(c) for c in range(0x0ABC, 0x0AD0)} | {"ં", "ઁ", "ઃ"}
+
+
+def honorific_counts(raw):
+    """How often each word is written with an honorific on it (ઉષાબેન, ઉષાબેનને, માણેકલાલ): word -> times."""
+    ends = {h + t for h in HONORIFICS for t in HONORIFIC_TAILS}
+    lengths = sorted({len(e) for e in ends})
+    out = defaultdict(int)
+    for form, n in raw.items():
+        for length in lengths:
+            if len(form) > length + 1 and form[-length:] in ends:
+                out[form[:-length]] += n
+    return out
+
+
+def splits(word):
+    """[word]'s cuts into two words, each of two letters and signs at least, between letters."""
+    return [(word[:i], word[i:]) for i in range(1, len(word)) if word[i] not in SIGNS and i >= 1 and len(word) - i >= 2]
+
+
+def corpus_context(download, spelling, wanted, names, pairs):
+    """
+    For each word [wanted], how often the sentences have it: in all; after a title (TITLES), after or before one of [names],
+    before a word of place (PLACE_AFTER), in a Hindi sentence; and how often they have each of [pairs] (first -> seconds) apart.
+    """
+    keys = ("seen", "after_title", "after_name", "before_name", "before_place", "before_place_near", "hindi", "after_modifier")
+    out = {key: defaultdict(int) for key in keys}
+    apart = defaultdict(int)
+    for kind, words in _sentences(download):
+        if kind == "samachar":
+            words = [spelling.get(w, w) for w in words]
+        hindi = len(HINDI_MARKS.intersection(words)) >= 2
+        last = len(words) - 1
+        for i, word in enumerate(words):
+            if i and words[i - 1] in pairs and word in pairs[words[i - 1]]:
+                apart[(words[i - 1], word)] += 1
+            if word not in wanted:
+                continue
+            before, after = words[i - 1] if i else "", words[i + 1] if i < last else ""
+            out["seen"][word] += 1
+            out["after_title"][word] += before in TITLES
+            out["after_name"][word] += before in names
+            out["before_name"][word] += after in names
+            out["before_place"][word] += after in PLACE_AFTER
+            out["before_place_near"][word] += after in PLACE_NEAR
+            out["hindi"][word] += hindi
+            out["after_modifier"][word] += before in PROPER_AFTER or before.endswith(GENITIVE_TAILS)
+    out["apart"] = apart
+    return out
+
+
+def name_bases(word):
+    """The forms of [word] a name is written in bare: itself and its oblique (ચંપા of ચંપો, વાડિયા of વાડિયો)."""
+    if word.endswith("ો") and len(word) > 2:
+        return [word, word[:-1] + "ા"]
+    if word.endswith("ું") and len(word) > 2:
+        return [word, word[:-2] + "ા"]
+    return [word]
+
+
+def proper(word, raw, context):
+    """Whether [word] is written as a name: with cases (CASES_SEEN), seldom after a determiner or genitive, seldom plural."""
+    cases = sum(raw.get(f, 0) for f in name_forms(word) if f != word)
+    plural = word + ("ો" if consonant_final(word) else "ઓ")
+    plurals = sum(raw.get(f, 0) for f in {plural, plural + "એ"} | {plural + t for t in CASE_TAILS})
+    whole = raw.get(word, 0) + cases
+    seen = context["seen"].get(word, 0)
+    return (whole and cases >= CASES_SEEN * whole and plurals < PROPER_PLURAL * whole and seen
+            and context["after_modifier"].get(word, 0) < PROPER_MODIFIED * seen)
+
+
+def corpus_noise(word, context, honoured, raw, induced=False, named=False):
+    """
+    Why the sentences show [word] (found in the corpus, or the pack has a name of) is no word to teach (a name, a place, Hindi,
+    written solid), or None.
+    """
+    bases = name_bases(word)
+    seen = sum(context["seen"].get(b, 0) for b in bases)
+    if seen >= NAME_SEEN:
+        def share(key):
+            return sum(context[key].get(b, 0) for b in bases) / seen
+        hon = sum(honoured.get(b, 0) for b in bases) / seen
+        if hon >= (NAME_HONOURED if induced else NAME_HONOURED_WORD):
+            return "name with an honorific"
+        if share("after_title") >= NAME_AFTER_TITLE:
+            return "name after a title"
+        if share("after_name") >= NAME_AFTER and share("before_name") < NAME_BETWEEN:
+            return "name after a name"
+        if named and hon + share("after_title") + share("after_name") + share("before_name") >= NAME_NAMED:
+            return "name"
+        if share("before_place") >= NAME_PLACE:
+            return "place"
+        if share("hindi") >= HINDI_SHARE:
+            return "Hindi"
+        named_by = hon + share("after_title") + share("after_name") + share("before_name") + share("before_place_near")
+        if (induced and not word.endswith("વું") and seen >= PROPER_SEEN and named_by >= PROPER_NAMED
+                and proper(word, raw, context)):
+            return "name"
+    n = raw.get(word, 0)
+    if n and any(context["apart"].get(cut, 0) >= SOLID_APART * n for cut in splits(word)):
+        return "written solid"
+    return None
+
+
+# A word the corpus has and the pack lacks (induce): a verb when INDUCED_FORMS of its telling forms by rule (VERB_TELLING:
+# its infinitive's, past's, participles', conjunctive's and future's, which no noun has), one of them its infinitive's, are
+# written INDUCED_VERB times in all; a noun (or an adjective, when its -ો and -ી forms are written too) when written bare
+# INDUCED_BARE times. A causative (ફેલાવવું, વગાડવું, બેસાડવું) is a verb of its own.
+INDUCED_FORMS = 3
+INDUCED_VERB = 8
+INDUCED_BARE = 5
+INDUCED_LENGTH = 3
+INFINITIVE_TELLING = ("વું", "વા", "વાનું", "વાની", "વાનો", "વાના", "વાનાં", "વામાં", "વાથી", "વાને", "વાય", "વાયું", "વાશે")
+CONSONANT_TELLING = INFINITIVE_TELLING + ("ીને", "્યું", "્યો", "્યા", "્યાં", "્યુ", "શે", "ીશ", "ીશું", "ેલું", "ેલા", "ેલી",
+                                          "ેલો", "ેલાં", "તાં", "તો", "તી", "તું", "તા", "નાર", "નારા")
+VOWEL_TELLING = INFINITIVE_TELLING + ("ઈને", "ઇને", "યું", "યો", "યા", "યાં", "યુ", "શે", "યેલું", "યેલા", "યેલી", "યેલો", "તાં",
+                                      "તો", "તી", "તું", "તા", "નાર", "નારા")
+NOT_NOUN = tuple(t for t in CONSONANT_TELLING + VOWEL_TELLING if len(t) >= 3 and t not in ("વાય", "તાં"))
+# The honorifics a name is written with as one word (ઉષાબેન, માણેકલાલ, ગાંધીજી): a word the corpus shows so is a name.
+NAME_ENDINGS = ("ભાઈ", "ભાઇ", "બેન", "બહેન", "કુમાર", "કુમારી", "લાલ", "ચંદ", "સિંહ", "રાય", "દાસ", "જી", "ભાઈએ", "ભાઇએ",
+                "બેને", "બહેને")
+# English letters as Gujarati spells them (બીજેપી, એસટી): a word of two or more of them is an abbreviation.
+LETTER_NAMES = ("એ બી સી ડી ઈ ઇ એફ જી એચ આઈ આઇ જે કે એલ એમ એન ઓ પી ક્યુ ક્યૂ આર એસ ટી યુ યૂ વી ડબલ્યુ ડબ્લ્યુ એક્સ વાય "
+                "ઝેડ").split()
+
+
+def letter_names(word):
+    """Whether [word] is two or more English letters as Gujarati spells them (બીજેપી, એસટી)."""
+    ends = {0: 0}
+    for i in range(len(word)):
+        if i in ends:
+            for name in LETTER_NAMES:
+                if word.startswith(name, i):
+                    ends[i + len(name)] = max(ends.get(i + len(name), 0), ends[i] + 1)
+    return ends.get(len(word), 0) >= 2
+
+
+# Nor is one telling form most of a verb's (VERB_ONE_FORM: વાઘેલા, a surname, is no વાઘવું's).
+VERB_ONE_FORM = 0.75
+
+
+def verb_shown(stem, telling, raw):
+    """Whether the telling forms [telling] of [stem] (found in the corpus) show a verb (see INDUCED_FORMS)."""
+    mass = sum(raw.get(f, 0) for f in telling)
+    return (len(telling) >= INDUCED_FORMS and any(f[len(stem):] in INFINITIVE_TELLING for f in telling)
+            and mass >= INDUCED_VERB and max(raw.get(f, 0) for f in telling) <= VERB_ONE_FORM * mass)
+
+
+def induced_verb_forms(word):
+    return with_short_i(verb_forms(word, ()))
+
+
+def induced_nominal_forms(word, left):
+    """A word the corpus shows's forms: an adjective's when its -ો and -ી forms are written too, else a noun's."""
+    if word.endswith("ું") and len(word) > 2 and word[:-2] + "ો" in left and word[:-2] + "ી" in left:
+        return with_short_i(adjective_forms(word) | {word})
+    return with_short_i(nominal_forms(word) | {word})
+
+
+def induce(unexplained, raw, claimed):
+    """
+    The words the corpus's forms no word of the pack explains ([unexplained]: form -> share; [raw]: their counts) are of:
+    word -> its forms. The forms in [claimed] (names') are no word's. Each form goes to one word, the one with the most forms'
+    count of those left.
+    """
+    left = {f: n for f, n in unexplained.items() if f not in claimed}
+    paradigms, verbs = {}, set()
+    for form in sorted(left):
+        if (raw.get(form, 0) >= INDUCED_BARE and len(form) >= INDUCED_LENGTH and not form.endswith(NOT_NOUN)
+                and not form.endswith(NAME_ENDINGS)):
+            paradigms[form] = {f for f in induced_nominal_forms(form, left) if f in left}
+        for tails, vowel in ((CONSONANT_TELLING, False), (VOWEL_TELLING, True)):
+            for tail in tails:
+                stem = form[:-len(tail)]
+                if not form.endswith(tail) or len(stem) < 2 or stem[-1] == VIRAMA:
+                    continue
+                if vowel != (stem[-1] == "ા") or not vowel and not consonant_final(stem):
+                    continue
+                word = stem + "વું"
+                if word in paradigms:
+                    continue
+                forms = {f for f in induced_verb_forms(word) if f in left}
+                telling = {f for f in forms if f.startswith(stem) and f[len(stem):] in tails}
+                if verb_shown(stem, telling, raw):
+                    paradigms[word] = forms
+                    verbs.add(word)
+    # Lazy greedy: a word's count only falls as others take its forms, so one popped with its count unchanged is the best left.
+    chosen = {}
+    taken = set()
+    heap = [(-sum(left[f] for f in forms), word) for word, forms in paradigms.items()]
+    heapq.heapify(heap)
+    while heap:
+        negative, word = heapq.heappop(heap)
+        forms = paradigms[word] - taken
+        mass = sum(left[f] for f in sorted(forms))
+        if mass < -negative:
+            paradigms[word] = forms
+            if mass > 0:
+                heapq.heappush(heap, (-mass, word))
+            continue
+        if word in verbs:
+            stem = word[:-3]
+            tails = VOWEL_TELLING if stem.endswith("ા") else CONSONANT_TELLING
+            telling = {f for f in forms if f.startswith(stem) and f[len(stem):] in tails}
+            if not verb_shown(stem, telling, raw):
+                continue
+        elif word in taken or raw.get(word, 0) < INDUCED_BARE:
+            continue
+        chosen[word] = forms
+        taken |= forms | {word}
+    return chosen
+
+
+GENDER_EVIDENCE = 0.1
+# A verb of the pack is a word when its telling forms (its infinitive's, past's and conjunctive's: PACK_TELLING, of no other
+# word) are VERB_EVIDENCE of its count: else its count is other words' forms (કવવું, ગીરવવું, લખોટવું). A modal's or a stative's
+# present outnumbers them by far (શકે, ગમે), so the share is small.
+VERB_EVIDENCE = 0.01
+PACK_TELLING = set(INFINITIVE_TELLING) | {"ીને", "્યું", "્યો", "્યા", "્યાં", "્યુ", "શે", "યું", "યો", "યા", "યાં", "ઈને", "ઇને"}
+# A word of the pack that is a commoner word's form (કાનો of કાન, બતાવું of બતાવવું) is that word's when the word is
+# OWN_YIELD times as common by its forms of no other word.
+OWN_YIELD = 3.0
+# The rest by hand: names, places, English, Hindi, dialect, pieces and forms the rules miss.
+NOISE_BY_HAND = set()
+# Spellings of the pack's words the pack has as words of their own (ઊપર of ઉપર), by hand.
+SPELLED_BY_HAND = {}
+
+
+def assign(kinds, table, names, counts, raw, spellings):
+    """
+    The words' counts: (word -> score, word -> times, word -> form -> share, the forms no word explains -> share). [spellings]:
+    variant -> word, each declined as the word it is a spelling of and its forms counted for it.
+    """
     table_of = defaultdict(set)
     for form, lemmas in table.items():
         for lemma in lemmas:
-            table_of[lemma].add(form)
+            if lemma in kinds:
+                table_of[lemma].add(form)
     # A verb's forms (its table's and the rules') and a noun's, adjective's or pronoun's, apart: form -> words.
     verbal, nominal = defaultdict(set), defaultdict(set)
 
     def add(word, as_word, ks):
         made = with_short_i(word_forms(word, ks, table_of) | {word})
+        # An -ું word the corpus has in -ું and -ો GENDER_EVIDENCE as often as in -ી at most has no -ી forms: they are
+        # another word's (ભારું's ભારી, સવારું's સવારી, ચકલું's ચકલી).
+        if word.endswith("ું") and len(word) > 2 and ks & NOMINAL_KINDS and "verb" not in ks:
+            stem = word[:-2]
+            if raw.get(word, 0) + raw.get(stem + "ો", 0) < GENDER_EVIDENCE * raw.get(stem + "ી", 0):
+                made -= with_short_i(nominal_forms(stem + "ી"))
         verb_made = with_short_i(verb_forms(word, table_of.get(word, ()))) if "verb" in ks else set()
+        # A verb's bare stem (શણગાર of શણગારવું), its imperative, is written as a noun mostly.
+        if verb_made and word.endswith("વું") and len(word) >= 6 and word[:-3] not in kinds:
+            made -= with_short_i({word[:-3]})
         for form in made:
             if form in counts and form != as_word:
                 (verbal if form in verb_made else nominal)[form].add(as_word)
 
     for word, ks in kinds.items():
         add(word, word, ks)
-    for variant, word in SPELLINGS.items():
+    for variant, word in spellings.items():
         if word in kinds and variant != word:
             add(variant, word, kinds[word])
     for form, word in GUJARATI_FORMS.items():
@@ -452,8 +982,6 @@ def build(size, download, licence, dictionaries=DICTIONARIES):
         if form in NOT_WORDS or form in names and not table.get(form):
             return None, set()
         own = form if form in kinds else long_i(form) if long_i(form) in kinds else None
-        if own and own not in FORM_FIRST:
-            return own, set()
         verbs = verbal.get(form, set()) - {form}
         nouns = nominal.get(form, set()) - {form}
         # A verb's form is no one-syllable word with an ending (છે is હોવું's, not છ "six" + ે).
@@ -464,6 +992,8 @@ def build(size, download, licence, dictionaries=DICTIONARIES):
         if nouns:
             longest = max(len(w) for w in nouns)
             nouns = {w for w in nouns if len(w) >= longest - 1}
+        if own and own not in FORM_FIRST:
+            return own, (verbs | nouns) - {own}
         return None, verbs | nouns
 
     found_heads = {form: candidates(form) for form in counts}
@@ -475,13 +1005,16 @@ def build(size, download, licence, dictionaries=DICTIONARIES):
     scores = defaultdict(float)
     totals = defaultdict(int)
     forms = defaultdict(dict)
+    unexplained = {}
     for form, share in counts.items():
         own, others = found_heads[form]
-        if own and others and max(alone.get(o, 0.0) for o in others) <= share:
+        yield_to = OWN_YIELD if own and own not in FORM_FIRST else 1.0
+        if own and others and max(alone.get(o, 0.0) for o in others) <= yield_to * share:
             heads = {own}
         else:
             heads = others or ({own} if own else set())
         if not heads:
+            unexplained[form] = share
             continue
         weights = {h: alone.get(h, 0.0) for h in sorted(heads)}
         whole = sum(weights.values())
@@ -492,6 +1025,304 @@ def build(size, download, licence, dictionaries=DICTIONARIES):
             scores[head] += share * part
             totals[head] += raw[form]
             forms[head][form] = forms[head].get(form, 0.0) + share * part
+    telling = defaultdict(float)
+    for form, (own, others) in found_heads.items():
+        if not own and len(others) == 1 and form in verbal and form not in nominal:
+            verb = next(iter(others))
+            stem = verb[:-3]
+            if form.startswith(stem) and form[len(stem):] in PACK_TELLING:
+                telling[verb] += counts[form]
+    return scores, totals, forms, unexplained, telling
+
+
+def gujarati_letters(devanagari):
+    """[devanagari] in Gujarati letters (the blocks are laid out alike), its nukta left out; None for a letter Gujarati lacks."""
+    out = []
+    for ch in devanagari.replace("\u093c", ""):
+        if "\u0900" <= ch <= "\u097f":
+            ch = chr(ord(ch) + 0x180)
+            if unicodedata.category(ch) == "Cn":
+                return None
+        out.append(ch)
+    word = unicodedata.normalize("NFC", "".join(out))
+    return word if GUJARATI_WORD.fullmatch(word) else None
+
+
+def foreign_names(dictionaries):
+    """
+    The names the Hindi and Marathi packs have, in Gujarati letters (જયલલિતા, સ્મિતા, મહાબળેશ્વર), and the English pack's
+    names by their sounds (frequency_marathi.ipa_sounds: Stanford, Wimbledon, Queensland).
+    """
+    from frequency_marathi import ipa_sounds
+    indian = set()
+    for code in ("hi", "mr"):
+        path = os.path.join(dictionaries, f"{code}-en.sqlite")
+        if os.path.exists(path):
+            for (word,) in sqlite3.connect(path).execute("SELECT word_lc FROM entries WHERE pos = 'name' ORDER BY id"):
+                word = gujarati_letters(word)
+                if word:
+                    indian.add(word)
+    by_sound = defaultdict(set)
+    path = os.path.join(dictionaries, "en-en.sqlite")
+    if os.path.exists(path):
+        query = "SELECT word, ipa FROM entries WHERE pos = 'name' AND ipa != '' ORDER BY id"
+        for word, ipa in sqlite3.connect(path).execute(query):
+            if re.fullmatch("[A-Z][a-z]+", word):
+                for sound in ipa_sounds(ipa):
+                    by_sound[sound].add(word)
+    return indian, by_sound
+
+
+# A noun or adjective found in the corpus counted less than INDUCED_PLAIN times is listed only when the corpus shows it is a word
+# and no name: in the plural COMMON_PLURAL of its times, after a determiner or genitive COMMON_MODIFIED of them, in an
+# adjective's gender forms, or made of the pack's words (built_of: નજરઅંદાજ, ફરજિયાતપણે, ગતિશીલતા). The rare ones that are not
+# are names and places mostly (વિલાસરાવ, કુમાઉ, મેરજા); so are short ones however common (પ્રિ, વાય).
+INDUCED_PLAIN = 100
+COMMON_PLURAL = 0.03
+COMMON_MODIFIED = 0.12
+PREFIXES = set("અ અન અણ અપ અભિ અવ ઉપ પરિ પ્ર પ્રતિ વિ સુ દુ દુર દુષ્ નિ નિર નિઃ પુનઃ પુનર સહ સ્વ સમ સર્વ મહા અતિ બિન ના બે ગેર "
+               "કુ ઉત્ ઉદ્ આંતર".split())
+SUFFIXES = set("તા ત્વ પણ પણું પણે ી ીય િક કાર દાર વાળું વાળો વાળી વાળા મય હીન પૂર્ણ જનક કારક કારી ભર્યું ભેર પૂર્વક રૂપ લક્ષી ગત "
+               "શીલ ાઈ ઈ ાત્મક વાદ વાદી ગીરી ગીરી ખોર બાજ નામું દાન ગૃહ કેન્દ્ર".split())
+
+
+def built_of(word, known):
+    """Whether [word] is made of words of [known]: two of them (નજરઅંદાજ), or one with a prefix or suffix (અસમર્થ, ગતિશીલતા)."""
+    for i in range(1, len(word)):
+        if word[i] in SIGNS:
+            continue
+        head, tail = word[:i], word[i:]
+        head_known = len(head) >= 2 and head in known
+        tail_known = len(tail) >= 2 and tail in known
+        if head_known and (tail_known or tail in SUFFIXES) or tail_known and head in PREFIXES:
+            return True
+    return False
+
+
+def plainly_word(word, raw, context, known):
+    """Whether the corpus shows [word], a noun or adjective found in it, is a word (see INDUCED_PLAIN)."""
+    cases = sum(raw.get(f, 0) for f in name_forms(word) if f != word)
+    whole = raw.get(word, 0) + cases
+    plural = word + ("ો" if consonant_final(word) else "ઓ")
+    plurals = sum(raw.get(f, 0) for f in {plural, plural + "એ"} | {plural + t for t in CASE_TAILS})
+    seen = context["seen"].get(word, 0)
+    stem = word[:-2] if word.endswith("ું") else word[:-1] if word.endswith("ો") else None
+    modified = context["after_modifier"].get(word, 0)
+    return (plurals >= COMMON_PLURAL * max(whole, 1) or seen and modified >= COMMON_MODIFIED * seen
+            or stem and raw.get(stem + "ી", 0) and raw.get(stem + "ા", 0) or built_of(word, known))
+
+
+# Spellings of the pack's words the corpus shows as words of their own, which spelling_key does not tell.
+INDUCED_SPELLINGS = {}
+# The tails a word found in the corpus may be another's form with (fold_found), longest first; those of place and from.
+FOLD_TAILS = sorted(set(CASE_TAILS) | {"એ", "ે", "ઓ", "ો", "ઓએ", "ોએ", "ઓને", "ોને"}, key=lambda t: (-len(t), t))
+LOCATIVE_TAILS = {"માં", "માંથી", "થી", "નાથી", "નામાં", "માંનો", "માંની", "માંનું", "માંના"}
+
+
+def fold_found(induced, scores, totals, forms, noise, names, raw):
+    """
+    A word found in the corpus that is a pack word's spelling, or a commoner word's or its form's (spelling_key: ઉંઘ of ઊંઘ,
+    હોસ્પીટલ of હોસ્પિટલ, કરવામા of કરવું's કરવામાં; INDUCED_SPELLINGS), or a word's (or its form's) case form (પગમાં of
+    પગ, વાગ્યાની of વાગવું's વાગ્યા) goes to that word, its forms with it; a name's spelling or case form (of [names]) is left
+    out.
+    """
+    by_key = defaultdict(list)
+    for word in sorted(scores):
+        by_key[spelling_key(word)].append(word)
+    named = {spelling_key(name) for name in names if len(name) >= 3}
+    holder, spelled_holder = {}, {}
+    for word in sorted(scores, key=lambda w: (-scores[w], w)):
+        for form in forms[word]:
+            holder.setdefault(form, word)
+            spelled_holder.setdefault(spelling_key(form, nasals=False), word)
+    for word in sorted(induced, key=lambda w: (scores.get(w, 0.0), w)):
+        if word not in scores:
+            continue
+        # A word of the pack spelled alike is the word, however rare its spelling; else a commoner word found, or its form.
+        key = spelling_key(word)
+        alike = [w for w in by_key[key] if w != word and w in scores and (w not in induced or scores[w] > scores[word])]
+        target = INDUCED_SPELLINGS.get(word) if INDUCED_SPELLINGS.get(word) in scores else None
+        target = target or max(alike, key=lambda w: (w not in induced, scores[w], w), default=None)
+        other = spelled_holder.get(spelling_key(word, nasals=False))
+        if target is None and other and other != word and other in scores and scores[other] > scores[word]:
+            target = other
+        # A participle's stem (લીધેલ of લેવું's લીધેલા) is the verb's.
+        if target is None and word.endswith("ેલ"):
+            target = next((holder[word + t] for t in ("ા", "ો", "ું", "ી") if holder.get(word + t) not in (None, word)), None)
+        if target is None and spelling_key(word) in named:
+            noise[word] = "a name's spelling"
+            continue
+        if target is None:
+            for tail in FOLD_TAILS:
+                stem = word[:-len(tail)]
+                if not word.endswith(tail) or len(stem) < 2:
+                    continue
+                if stem in names or stem.endswith(NAME_ENDINGS) and len(stem) > 4:
+                    noise[word] = "a name's form"
+                    break
+                other = stem if stem in scores else holder.get(stem)
+                if other and other != word and other in scores:
+                    target = other
+                    break
+                # A locative or ablative (ભારતભરમાં, ધામધૂમથી) is a form, of a word the list has or not; a genitive or
+                # dative (શિવજીનું) is when the corpus has the word without it as often.
+                if tail in LOCATIVE_TAILS or raw.get(stem, 0) >= raw.get(word, 0) or len(forms[word]) <= 1:
+                    noise[word] = "a form"
+                    break
+        if target is None or word in noise:
+            continue
+        scores[target] += scores.pop(word)
+        totals[target] += totals.pop(word)
+        for form, share in forms.pop(word).items():
+            forms[target][form] = forms[target].get(form, 0.0) + share
+            holder[form] = target
+
+
+def drop_loans(words, induced, scores, entries, noise, by_sound):
+    """
+    Leaves out the loans Gujarati has a commoner word for: a word of the pack glossed as the English word it sounds as, or one
+    found in the corpus that sounds as an English word, when a word of the pack glossed so in its first two senses (not a loan
+    itself) is LOAN_SYNONYM times as common (ફેમીલી: પરિવાર, ડ્યુટી: ફરજ, રીસર્ચ: સંશોધન).
+    """
+    glossed = defaultdict(set)
+    for word in words:
+        for pos, senses in entries.get(word, ()):
+            if pos == "name":
+                continue
+            for s in senses[:2]:
+                for g in s.get("glosses", ()):
+                    for phrase in gloss_phrases(g):
+                        if re.fullmatch("[a-z]+", phrase):
+                            glossed[phrase].add(word)
+    loans = {}
+    for word in sorted(set(words) | set(induced)):
+        if word not in scores or word in LOANS_KEPT or hand_made(word) or NATIVE_LETTERS.search(word):
+            continue
+        if max(map(len, gujarati_sounds(word))) <= 3 and not ENGLISH_LETTERS.search(word):
+            continue
+        sounded = english_words(word, by_sound)
+        if word in words:
+            sounded = {e for e in sounded if word in glossed.get(e, ())}
+        if sounded:
+            loans[word] = sounded
+    for word, english in sorted(loans.items()):
+        native = [w for e in english for w in glossed.get(e, ()) if w != word and w not in loans and w in scores]
+        best = max(native, key=lambda w: (scores[w], w), default=None)
+        if best and scores[best] >= LOAN_SYNONYM * scores[word]:
+            noise[word] = f"loan ({'/'.join(sorted(english))}: {best})"
+
+
+def build(size, download, licence, dictionaries=DICTIONARIES):
+    """The list: the lexicon's words and those the corpus shows (induce) by their forms' counts, each kind of text weighted by
+    WEIGHTS, the noise left out (pack_noise, corpus_noise)."""
+    kinds, table, names = lexicon(dictionaries)
+    entries = pack_entries(dictionaries)
+    by_kind, used, spelling = corpus_counts(download)
+    label = f"Leipzig Corpora Collection {', '.join(used)} ({licence})"
+    counts = defaultdict(float)
+    raw = defaultdict(int)
+    for kind, kind_counts in by_kind.items():
+        total = sum(kind_counts.values())
+        for form, n in kind_counts.items():
+            counts[form] += WEIGHTS[kind] * n / total
+            raw[form] += n
+
+    spelled, noise, named = pack_noise(kinds, entries, raw)
+    spelled.update({v: w for v, w in SPELLED_BY_HAND.items() if v in kinds and w in kinds})
+    noise.update({w: "by hand" for w in NOISE_BY_HAND if w in kinds})
+    spellings = dict(SPELLINGS)
+    for variant, word in spelled.items():
+        if variant not in noise and word in kinds:
+            spellings[variant] = word
+    words = {w: ks for w, ks in kinds.items() if w not in noise and w not in spellings or w in SPELLINGS.values()}
+    # The pack's verbs whose count is others' forms are left out, and the counts assigned again.
+    scores, _, _, _, telling = assign(words, table, names, counts, raw, spellings)
+    weak = {w for w, ks in words.items() if ks == {"verb"} and w not in IRREGULAR and not hand_made(w)
+            and scores.get(w, 0) > 0 and telling.get(w, 0) < VERB_EVIDENCE * scores[w]}
+    noise.update({w: "others' forms" for w in weak})
+    words = {w: ks for w, ks in words.items() if w not in weak}
+    scores, totals, forms, unexplained, _ = assign(words, table, names, counts, raw, spellings)
+
+    # The names' forms (the pack's names', and the words left out as names') are no word's.
+    left_out = names | NOT_WORDS | NOISE_BY_HAND | {w for w, why in noise.items() if why in ("name", "place", "caste")}
+    claimed = {f for name in left_out for f in name_forms(name) | {name}}
+    induced = induce(unexplained, raw, claimed)
+    # What the sentences show of the words and of those the corpus may show (any form it has bare often enough): names,
+    # places, Hindi, phrases written solid.
+    honoured = honorific_counts(raw)
+    name_words = set(names) | NOT_WORDS | {w for w, n in honoured.items() if raw.get(w, 0) >= 3 and n >= NAME_HONOURED * raw[w]}
+    name_words |= {w for w in raw if w.endswith(NAME_ENDINGS) and len(w) > 4 and w not in words}
+    heads = set(words) | set(induced)
+    maybe = {f for f in unexplained if raw.get(f, 0) >= INDUCED_BARE}
+    wanted = {b for w in heads | maybe for b in name_bases(w)}
+    pairs = defaultdict(set)
+    for w in sorted(heads | maybe):
+        if "verb" not in words.get(w, ()) and not w.endswith("વું"):
+            for a, b in splits(w):
+                if raw.get(a, 0) >= SOLID_PART and raw.get(b, 0) >= SOLID_PART:
+                    pairs[a].add(b)
+    context = corpus_context(download, spelling, wanted, name_words, pairs)
+    english_common = english_sounds(dictionaries)
+    indian, english_names = foreign_names(dictionaries)
+    indian_keys = {spelling_key(w) for w in indian if len(w) >= 3}
+
+    def judged(candidates, context):
+        """Why each of [candidates] is no word, of those that are none: word -> why."""
+        out = {}
+        for w in sorted(candidates):
+            if hand_made(w):
+                continue
+            found = w not in words
+            why = corpus_noise(w, context, honoured, raw, induced=found, named=w in named)
+            if found and not why and letter_names(w):
+                why = "letters"
+            if found and not why and (w in indian or spelling_key(w) in indian_keys):
+                why = "name (Hindi, Marathi)"
+            if (found and not why and not w.endswith("વું") and not NATIVE_LETTERS.search(w)
+                    and (max(map(len, gujarati_sounds(w))) > 3 or ENGLISH_LETTERS.search(w))
+                    and english_words(w, english_names) and not english_words(w, english_common)):
+                why = "name (English)"
+            if found and not why and w.endswith(NAME_ENDINGS) and len(w) > 4:
+                why = "name with an honorific"
+            if why:
+                out[w] = why
+        return out
+
+    # The names found so (and the pack's words it has names of) tell more names: those after and before them.
+    seen_noise = judged(heads, context)
+    name_words |= set(named) | {b for w, why in seen_noise.items() if why.startswith("name") for b in name_bases(w)}
+    context = corpus_context(download, spelling, wanted, name_words, pairs)
+    seen_noise = judged(heads, context)
+    CONTEXT.clear()
+    CONTEXT.update(context, honoured=honoured, named=named)
+    noise.update(seen_noise)
+    if seen_noise.keys() & words.keys():
+        words = {w: ks for w, ks in words.items() if w not in seen_noise}
+        scores, totals, forms, unexplained, _ = assign(words, table, names, counts, raw, spellings)
+    left_out |= {w for w, why in seen_noise.items() if why.startswith(("name", "place"))}
+    claimed = {f for name in left_out for f in name_forms(name) | set(name_bases(name))}
+    induced = induce(unexplained, raw, claimed)
+    noise.update(judged(set(induced) - heads, context))
+    induced = {w: made for w, made in induced.items() if w not in noise and w not in NOISE_BY_HAND}
+    known = set(words) | set(induced)
+    for word, made in sorted(induced.items()):
+        if (not word.endswith("વું") and (sum(raw.get(f, 0) for f in made) < INDUCED_PLAIN or len(word) <= 3)
+                and not plainly_word(word, raw, context, known)):
+            noise[word] = "rare, no sign of a word"
+            del induced[word]
+    for word, made in induced.items():
+        for form in sorted(made, key=lambda f: (-counts[f], f)):
+            scores[word] += counts[form]
+            totals[word] += raw[form]
+            forms[word][form] = forms[word].get(form, 0.0) + counts[form]
+    fold_found(induced, scores, totals, forms, noise, left_out, raw)
+    drop_loans(words, induced, scores, entries, noise, english_common)
+    for word in noise:
+        scores.pop(word, None)
+    NOISE.clear()
+    NOISE.update(noise)
+    INDUCED.clear()
+    INDUCED.update(w for w in induced if w in scores)
 
     ranked = sorted((w for w in scores if totals[w] >= LEAST_COUNT), key=lambda w: (-scores[w], w))[:size]
     lines = [f"# source: {label}", f"# words: {len(ranked)}"]
@@ -501,6 +1332,13 @@ def build(size, download, licence, dictionaries=DICTIONARIES):
             listed = [word] + listed[:FORMS_LISTED - 1]
         lines.append(word + "\t" + " ".join(listed))
     return "\n".join(lines) + "\n", label
+
+
+# The last build's words left out (word -> why), found in the corpus, and what the sentences showed, for looking into a build.
+NOISE = {}
+INDUCED = set()
+CONTEXT = {}
+
 
 
 # The checker's reading of a word the list lacks: the rules' forms of the list's words, built once per list.
@@ -531,7 +1369,9 @@ def checker_word(token, words, ranks, names=frozenset()):
         kinds = _kinds()
         index = {}
         for key, (rank, _, _) in words.items():
-            for form in with_short_i(word_forms(key, kinds.get(key, {"noun"}), {}) | {key}):
+            # A word the corpus showed (induce), which the pack lacks, by its ending: a verb's -વું, else a noun's.
+            ks = kinds.get(key) or ({"verb"} if key.endswith("વું") and len(key) >= 4 else {"noun"})
+            for form in with_short_i(word_forms(key, ks, {}) | {key}):
                 if form not in index or rank < index[form][0]:
                     index[form] = (rank, key)
         _CHECKER.clear()
