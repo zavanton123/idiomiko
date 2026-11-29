@@ -939,6 +939,8 @@ NOT_NOUN = tuple(t for t in CONSONANT_TELLING + VOWEL_TELLING if len(t) >= 3 and
 # The honorifics a name is written with as one word (ઉષાબેન, માણેકલાલ, ગાંધીજી): a word the corpus shows so is a name.
 NAME_ENDINGS = ("ભાઈ", "ભાઇ", "બેન", "બહેન", "કુમાર", "કુમારી", "લાલ", "ચંદ", "સિંહ", "રાય", "દાસ", "જી", "ભાઈએ", "ભાઇએ",
                 "બેને", "બહેને")
+# The endings of a place's name (ભરતનગર, માધવપુર, જુહાપુરા, મુવાડા): a word found in the corpus so is a place.
+PLACE_ENDINGS = ("નગર", "પુર", "પુરા", "વાડા")
 # English letters as Gujarati spells them (બીજેપી, એસટી): a word of two or more of them is an abbreviation.
 LETTER_NAMES = ("એ બી સી ડી ઈ ઇ એફ જી એચ આઈ આઇ જે કે એલ એમ એન ઓ પી ક્યુ ક્યૂ આર એસ ટી યુ યૂ વી ડબલ્યુ ડબ્લ્યુ એક્સ વાય "
                 "ઝેડ").split()
@@ -1647,6 +1649,8 @@ def build(size, download, licence, dictionaries=DICTIONARIES):
                 why = "name (English)"
             if found and not why and w.endswith(NAME_ENDINGS) and len(w) > 4:
                 why = "name with an honorific"
+            if found and not why and any(w.endswith(e) and syllables(w[:-len(e)]) >= 2 for e in PLACE_ENDINGS):
+                why = "place"
             if why:
                 out[w] = why
         return out
