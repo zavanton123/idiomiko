@@ -55,16 +55,22 @@ _CYRILLIC = re.compile("[Ѐ-ӿ]")
 NAME_SHARE = 9
 
 
-def count_lines(lines):
+def count_lines(lines, usage=None):
     """
     The words of [lines] as the reader reads them, lowercased, with their counts. A line written in Cyrillic (Uzbek's other
-    alphabet) is left out; so is a word written mostly with a capital inside a line (NAME_SHARE), which is a name.
+    alphabet) is left out; so is a word written mostly with a capital inside a line (NAME_SHARE), which is a name. [usage], if
+    given, gets how each word is written (fold reads it): all its uses ("all"), those in lowercase ("plain"), those with a
+    capital after a word of the same sentence ("inside"), and those joined to another word by a hyphen ("joined": shovqin-suron).
     """
     words, capital, plain = {}, {}, {}
+    inside, joined = {}, {}
     for line in lines:
         if _CYRILLIC.search(line):
             continue
-        for i, word in enumerate(WORD.findall(normalise(line))):
+        text = normalise(line)
+        end, last, linked = 0, None, False
+        for i, match in enumerate(WORD.finditer(text)):
+            word = match.group(0)
             key = word.lower()
             words[key] = words.get(key, 0) + 1
             if word[0] != key[0]:
@@ -72,7 +78,25 @@ def count_lines(lines):
                     capital[key] = capital.get(key, 0) + 1
             else:
                 plain[key] = plain.get(key, 0) + 1
+            if usage is not None:
+                gap = text[end:match.start()]
+                if i and word[0] != key[0] and _IN_SENTENCE.fullmatch(gap):
+                    inside[key] = inside.get(key, 0) + 1
+                if i and gap == "-":
+                    if not linked:
+                        joined[last] = joined.get(last, 0) + 1
+                    joined[key] = joined.get(key, 0) + 1
+                    linked = True
+                else:
+                    linked = False
+                end, last = match.end(), key
+    if usage is not None:
+        usage.update({"all": words, "plain": plain, "inside": inside, "joined": joined})
     return {w: n for w, n in words.items() if capital.get(w, 0) <= NAME_SHARE * plain.get(w, 0) or not capital.get(w, 0)}
+
+
+# The space, after a comma or not, between two words of one sentence.
+_IN_SENTENCE = re.compile(r",?\s+")
 
 
 def leipzig_sentences(path):

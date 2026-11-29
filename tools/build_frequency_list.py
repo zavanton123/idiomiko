@@ -4011,7 +4011,8 @@ def uzbek_counts(language, limit, source):
         path = download(frequency_uzbek.CC100, "cc100-uz.txt.xz")
         if path is None:
             return None
-        counts, label = frequency_uzbek.count_lines(frequency_uzbek.cc100_lines(path)), "CC-100 uz"
+        counts = frequency_uzbek.count_lines(frequency_uzbek.cc100_lines(path), frequency_uzbek.USAGE.setdefault(source, {}))
+        label = "CC-100 uz"
     else:
         used, lines = [], []
         for corpus in frequency_uzbek.LEIPZIG_NEWS if source == "uzbek_news" else frequency_uzbek.LEIPZIG_WIKIPEDIA:
@@ -4021,7 +4022,8 @@ def uzbek_counts(language, limit, source):
                 lines.append(frequency_uzbek.leipzig_sentences(path))
         if not used:
             return None
-        counts, label = frequency_uzbek.count_lines(line for corpus in lines for line in corpus), f"Leipzig Corpora Collection {', '.join(used)}"
+        counts = frequency_uzbek.count_lines((line for corpus in lines for line in corpus), frequency_uzbek.USAGE.setdefault(source, {}))
+        label = f"Leipzig Corpora Collection {', '.join(used)}"
     top = sorted(counts.items(), key=lambda kv: -kv[1])[:limit]
     return dict(top), label
 
