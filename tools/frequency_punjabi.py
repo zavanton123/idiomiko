@@ -32,6 +32,7 @@ feminine (FORM_BASE) or a conjunctive participle written as one word (ਬਣਕ�
 """
 import heapq
 import io
+import itertools
 import json
 import os
 import re
@@ -39,6 +40,8 @@ import sqlite3
 import tarfile
 import unicodedata
 from collections import Counter
+
+import frequency_marathi
 
 NUKTA = "਼"
 ADDAK = "ੱ"
@@ -755,6 +758,174 @@ def _unpieced(scores, forms, pos):
         scores[verb] = sum(counted.values())
 
 
+# How Punjabi writes English sounds, as frequency_marathi.ipa_sounds has them (t, d as ਟ, ਡ; θ, ð as ਥ, ਦ; æ as ੈ); ਣ and ੜ
+# write none.
+ENGLISH_CONSONANTS = {
+    "ਕ": "k", "ਖ": "kh", "ਗ": "g", "ਘ": "gh", "ਙ": "n", "ਚ": "c", "ਛ": "ch", "ਜ": "j", "ਝ": "jh", "ਞ": "n", "ਟ": "T",
+    "ਠ": "Th", "ਡ": "D", "ਢ": "Dh", "ਣ": "N", "ਤ": "t", "ਥ": "θ", "ਦ": "ð", "ਧ": "dh", "ਨ": "n", "ਪ": "p", "ਫ": "f", "ਬ": "b",
+    "ਭ": "bh", "ਮ": "m", "ਯ": "y", "ਰ": "r", "ਲ": "l", "ਵ": "v", "ੜ": "R", "ਸ": "s", "ਹ": "h"}
+ENGLISH_NUKTA_CONSONANTS = {"ਸ": "s", "ਖ": "k", "ਗ": "g", "ਜ": "z", "ਫ": "f", "ਲ": "l"}
+ENGLISH_VOWELS = {"ਾ": ("a",), "ਿ": ("i",), "ੀ": ("i",), "ੁ": ("u",), "ੂ": ("u",), "ੇ": ("e",), "ੈ": ("a", "e", "ay"),
+                  "ੋ": ("o",), "ੌ": ("o", "au"), "ਅ": ("a",), "ਆ": ("a",), "ਇ": ("i",), "ਈ": ("i",), "ਉ": ("u",),
+                  "ਊ": ("u",), "ਏ": ("e",), "ਐ": ("a", "e", "ay"), "ਓ": ("o",), "ਔ": ("o", "au"), BINDI: ("n",),
+                  TIPPI: ("n",)}
+
+
+def english_sounds(word):
+    """How [word] sounds, as frequency_marathi.ipa_sounds has English: each inherent a between consonants also left out
+    (ਸਟਰਿੰਗ as sTring), at most four of them."""
+    parts, units, i = [], [], 0
+    word = unicodedata.normalize("NFD", word).replace(ADDAK, "")
+    while i < len(word):
+        ch = word[i]
+        if ch in ENGLISH_CONSONANTS:
+            nukta = word[i + 1:i + 2] == NUKTA
+            units.append(("c", ENGLISH_NUKTA_CONSONANTS.get(ch, ENGLISH_CONSONANTS[ch]) if nukta else ENGLISH_CONSONANTS[ch]))
+            i += nukta
+            if word[i + 1:i + 2] == "੍":
+                units.append(("virama", ""))
+                i += 1
+        elif ch in ENGLISH_VOWELS:
+            units.append(("v", ENGLISH_VOWELS[ch]))
+        i += 1
+    dropped = 0
+    for j, (kind, sound) in enumerate(units):
+        if kind == "c":
+            parts.append((sound,))
+            if j + 1 < len(units) and units[j + 1][0] == "c":
+                parts.append(("a", "") if dropped < 4 else ("a",))
+                dropped += 1
+        elif kind == "v":
+            parts.append(sound)
+    return {re.sub(r"(.)\1+", r"\1", "".join(p)).replace("iy", "y") for p in itertools.islice(itertools.product(*parts), 256)}
+
+
+def english_index(dictionaries):
+    """Each sound of the words of the English list (en.tsv), as the English dictionary pronounces them: sound -> words."""
+    with open(frequency_marathi.EN_LIST, encoding="utf-8") as f:
+        common = {line.split("\t")[0] for line in f if not line.startswith("#")}
+    index = {}
+    with sqlite3.connect(os.path.join(dictionaries, "en-en.sqlite")) as db:
+        for word, ipa in db.execute("SELECT word_lc, ipa FROM entries WHERE ipa != '' ORDER BY word_lc"):
+            if word in common and re.fullmatch("[a-z]+", word):
+                for sound in frequency_marathi.ipa_sounds(ipa):
+                    index.setdefault(sound, set()).add(word)
+    return index
+
+
+# What _tidy left out or filed under another word, and why: (word, why, the word it went to or None).
+TIDIED = []
+# Two listed words that sound as one English word of ENGLISH_SPELLING letters or more, neither glossed otherwise by the pack, are
+# one loan spelled two ways (ਓਪਰੇਸ਼ਨ, ਆਪ੍ਰੇਸ਼ਨ; ਟੈਕਨੋਲੋਜੀ, ਟੈਕਨਾਲੋਜੀ; ਫੋਟੋਨ, ਫੋਟੌਨ).
+ENGLISH_SPELLING = 5
+# Spellings texts write a word in (variant_key, and): a nasal sign inside the word, a long or short i or u, ੜ, ਢ for ਡ, ਯ for ਜ,
+# ਣ for ਨ, a first ਆ for ਅ, ੋ, ੇ before ਹ for ੁ, ਿ, a ਹ after a vowel before a consonant (ਸਾਹਮਣਾ, ਸਾਮ੍ਹਣਾ), ਉ for ਓ after a
+# vowel (ਘਿਉ, ਘਿਓ; ਦਿਉਰ, ਦਿਓਰ).
+SPELLING_SIGNS = str.maketrans({"ਣ": "ਨ", "ੀ": "ਿ", "ੂ": "ੁ", "ੜ": "ਡ", "ਢ": "ਡ", "ਯ": "ਜ"})
+# A gloss that calls the word another's form.
+FORM_OF = re.compile(r"^(?!nuqtaless)(?:[a-z/ ,-]+ )?(?:stem|plural|oblique|form|infinitive|participle|adjective|inflection)"
+                     r"[a-z/ ,-]* of (\S+)")
+# Words that are no others' though _tidy's rules would file or leave them out.
+TIDY_OWN = {"ਪੈਨਸਿਲ", "ਰੁਖ਼ਸਾਰ", "ਸੁਰਮਈ", "ਪਿੰਨੀ", "ਪਿੰਨਾ", "ਮਿਹਰਬਾਨੀ", "ਅਗਰਬੱਤੀ", "ਸ਼ੱਕਰਪਾਰਾ", "ਮੱਛਰਦਾਨੀ", "ਪਾਰਦਰਸ਼ਕ",
+            "ਸੂਰਜਮੁਖੀ", "ਅਚਾਰ", "ਪੰਖ", "ਠੱਠਾ"}
+
+
+def spelling_key(word, verb, nasal):
+    """[variant_key] with the spellings of SPELLING_SIGNS alike, and a nasal sign left out, or as ਨ before a consonant
+    ([nasal]: ਮਿੰਟ, ਮਿਨਟ)."""
+    key = variant_key(word, verb).translate(SPELLING_SIGNS)
+    key = "ਅ" + key[1:] if key.startswith("ਆ") else key
+    if nasal:
+        key = re.sub(f"{BINDI}(?=[\u0a15-\u0a39])", "ਨ", key)
+    key = key.replace(BINDI, "").replace("ੋਹ", "ੁਹ").replace("ੇਹ", "ਿਹ")
+    key = re.sub("(?<=[ਾਿੁੇੈੋੌ])ਹ(?=[ਕ-ਹ])", "", key)
+    return re.sub("(?<=[ਾਿੁੇੈੋੌ])ਉ", "ਓ", key)
+
+
+def _glossed_alike(a, b):
+    """Whether two sets of gloss words share a word, or one's beginning (rot, rotten; bride, bridegroom) or five letters
+    (tremble, trembling)."""
+    return any(x[:5] == y[:5] or x.startswith(y) or y.startswith(x) for x in a for y in b if len(x) >= 3 and len(y) >= 3)
+
+
+def _tidy(scores, forms, pos, dictionaries, sentences, seen, known):
+    """
+    The last of the folding, in place: a misspelling or a form the pack glosses so (FORM_OF), a loan's other spelling
+    (ENGLISH_SPELLING) and a word's other spelling glossed alike (spelling_key) go to the commoner word. TIDIED tells what
+    went where.
+    """
+    TIDIED.clear()
+    glossed, _ = gloss_words(dictionaries)
+    firsts, _ = _pack(dictionaries)
+    index = english_index(dictionaries)
+
+    def into(word, head, why):
+        if word in scores and head in scores and word != head and word not in TIDY_OWN:
+            _merge(word, head, scores, forms)
+            TIDIED.append((word, why, head))
+
+    def drop(word, why):
+        if word in scores and word not in TIDY_OWN:
+            del scores[word], forms[word]
+            TIDIED.append((word, why, None))
+
+    def order():
+        return sorted(scores, key=lambda w: (-scores[w], w))
+
+    def english_of(word):
+        return {e for s in english_sounds(word) for e in index.get(s, ())}
+
+    # A word written with an addak after a long vowel (ਘਾੱਟਾ, ਖਾੱਜਾ), or glossed as another's form ("stem of ਬਣਾਉਣਾ",
+    # "direct/oblique plural of ਵੰਗ"), is the listed word that spelling or that word is, or is a form of.
+    holder = {}
+    for word in order():
+        for form in [word] + sorted(forms[word]):
+            holder.setdefault(form, word)
+    for word in order():
+        of = re.sub(f"(?<=[ਾੀੂੇੈੋੌ]){ADDAK}", "", word)
+        if of != word and holder.get(of) in scores:
+            into(word, holder[of], "misspelling")
+            continue
+        gloss = next((m.group(1) for m in map(FORM_OF.match, firsts.get(word, [])[:1]) if m), None)
+        if gloss:
+            # The word it is a form of, or its singular (ਵੰਗਾਂ, whose gloss names ਵੰਗ in Shahmukhi); else a form of no
+            # listed word.
+            singular = [word[:-len(t)] for t in ("ਵਾਂ", "ਆਂ", "ਾਂ") if word.endswith(t)]
+            target = next((holder[t] for t in [gloss] + singular if holder.get(t) in scores and holder[t] != word), None)
+            if target:
+                into(word, target, "form")
+            else:
+                drop(word, "form")
+    # A loan's spellings: the later ones go to the first.
+    first_of = {}
+    for word in order():
+        words = {e for e in english_of(word) if len(e) >= ENGLISH_SPELLING}
+        # Not a word of the pack glossed as no such English word.
+        words = {e for e in words if not glossed.get(word) or _glossed_alike({e}, glossed[word])}
+        head = next((first_of[e] for e in sorted(words) if e in first_of), None)
+        if head:
+            into(word, head, "loan spelling")
+        else:
+            for e in words:
+                first_of.setdefault(e, word)
+    # Spellings glossed alike (a verb's only a verb's), or of one kind and alike but for a nasal sign where one has no gloss.
+    for nasal in (False, True):
+        groups = {}
+        for word in order():
+            groups.setdefault(spelling_key(word, "verb" in pos.get(word, ()), nasal), []).append(word)
+        for words in groups.values():
+            for i, word in enumerate(words[1:], 1):
+                for head in words[:i]:
+                    kinds = pos.get(head, set()), pos.get(word, set())
+                    if head not in scores or word not in scores or ("verb" in kinds[0]) != ("verb" in kinds[1]):
+                        continue
+                    both = glossed.get(word) and glossed.get(head)
+                    if both and _glossed_alike(glossed[word], glossed[head]) or not both and kinds[0] & kinds[1] and (
+                            loose(word).replace(BINDI, "") == loose(head).replace(BINDI, "")):
+                        into(word, head, "spelling")
+                        break
+
+
 def fold(scores, forms, pos, lemmas, dictionaries, corpora):
     """
     After the counting: a form counts only its uses as a word, spread over the pages (read_usage); a verb's forms that tell
@@ -779,3 +950,4 @@ def fold(scores, forms, pos, lemmas, dictionaries, corpora):
         if scores[word] <= 0 or uses and not pos.get(word, set()) - {"noun", "name"} and sum(
                 lost.get(f, 0) for f in forms[word]) >= NAMED_SHARE * uses:
             del scores[word]
+    _tidy(scores, forms, pos, dictionaries, sentences, seen, known)
