@@ -534,12 +534,11 @@ def _sentences(corpora):
                 yield name + "/" + page_of.get(number, ""), LETTERS.findall(unicodedata.normalize("NFC", text))
 
 
-def read_usage(corpora, known):
+def read_usage(sentences, known):
     """
-    How often the sentences have each word (seen), counting each page PAGE_MOST times at most (spread), and how often as a
-    name's piece or as a piece of a word a space split (lost; see PAGE_MOST).
+    How often the [sentences] (_sentences, by page) have each word (seen), counting each page PAGE_MOST times at most
+    (spread), and how often as a name's piece or as a piece of a word a space split (lost; see PAGE_MOST).
     """
-    sentences = sorted(_sentences(corpora), key=lambda s: s[0])
     seen = Counter()
     for _, words in sentences:
         seen.update(words)
@@ -765,7 +764,8 @@ def fold(scores, forms, pos, lemmas, dictionaries, corpora):
     for word in sorted(NOT_LISTED & set(scores)):
         del scores[word]
     known = set(pos) | {f for f, of in lemmas.items() if of}
-    seen, spread, lost = read_usage(corpora, known)
+    sentences = sorted(_sentences(corpora), key=lambda s: s[0])
+    seen, spread, lost = read_usage(sentences, known)
     for word in sorted(scores):
         counted = forms[word]
         for form in sorted(counted):
