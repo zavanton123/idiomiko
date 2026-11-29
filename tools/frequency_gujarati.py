@@ -28,6 +28,7 @@ import heapq
 import io
 import itertools
 import json
+import math
 import os
 import re
 import sqlite3
@@ -126,7 +127,7 @@ PASSIVE_TAILS = ["ાય", "ાયો", "ાયું", "ાયા", "ાયા�
 
 # The verbs whose forms no rule makes, written out; their infinitive's forms (જવામાં, લેવાનું) are added by rule.
 IRREGULAR = {
-    "હોવું": "છે છું છો છીએ હતો હતી હતું હતા હતાં હતુ હશે હોઈશ હોઈશું હશો હોય હોઉં હોઈએ હો હોત હોઈ હોઈને નથી નહોતો નહોતી "
+    "હોવું": "છે છું છો છીએ હતો હતી હતું હતા હતાં હતુ હશે હોઈશ હોઈશું હશો હોય હોઉં હોઈએ હો હોવ હોત હોઈ હોઈને નથી નહોતો નહોતી "
              "નહોતું નહોતા નહોતાં હોતો હોતી હોતું હોતા હોતાં",
     "જવું": "જાઉં જાય જઈએ જાઓ જાવ જા જજે જજો જઈશ જશે જઈશું જશો ગયો ગઈ ગયું ગયા ગયાં ગયેલો ગયેલી ગયેલું ગયેલા ગયેલાં ગયેલ જતો "
             "જતી જતું જતા જતાં જઈ જઈને જનાર જનારા",
@@ -180,6 +181,8 @@ GUJARATI_FORMS.update({
     "બધા": "બધું", "બધાને": "બધું", "બધાએ": "બધું", "બધાની": "બધું", "બધાના": "બધું", "બધાનો": "બધું", "બધાનું": "બધું",
     "લોકો": "લોક", "લોકોને": "લોક", "લોકોનો": "લોક", "લોકોની": "લોક", "લોકોનું": "લોક", "લોકોના": "લોક", "લોકોએ": "લોક",
     "લોકોમાં": "લોક", "લોકોથી": "લોક",
+    # કહેવું's past as speech has it (કીધું for કહ્યું).
+    "કીધું": "કહેવું", "કીધો": "કહેવું", "કીધી": "કહેવું", "કીધા": "કહેવું", "કીધેલું": "કહેવું",
 })
 # Spellings the pack has the other way, or lacks: each is declined as the word it is a spelling of, and its forms counted
 # for it.
@@ -304,6 +307,10 @@ def lexicon(dictionaries=DICTIONARIES):
         # A language's name is an everyday word (ગુજરાતી); other names are left out.
         if pos == "name" and any("language" in g for s in json.loads(senses) for g in s.get("glosses", [])):
             pos = "noun"
+        # An infinitive glossed "to ..." is a verb, whatever the entry calls it (ફોડવું).
+        if word.endswith("વું") and pos in NOMINAL_KINDS and all(
+                g.startswith("to ") for s in json.loads(senses) for g in s.get("glosses", [])[:1]):
+            pos = "verb"
         if pos == "name":
             names.add(word)
         elif pos in WORD_KINDS and word not in NOT_WORDS:
@@ -588,6 +595,9 @@ ALIKE = str.maketrans({"ઊ": "ઉ", "ઈ": "ઇ", "ી": "િ", "ૂ": "ુ", "
 DOUBLED = re.compile(f"([ક-હ]){VIRAMA}(?=\\1)")
 SPELLED_ALIKE = str.maketrans({"ઊ": "ઉ", "ઈ": "ઇ", "ી": "િ", "ૂ": "ુ"})
 AFTER_VOWEL_I = re.compile("(?<=[ાેોૈૌઆએઓ])[ઈઇ]")
+# And the open o of English loans (ડૉક્ટર, કૉલેજ), ધ્ધ for દ્ધ (પધ્ધતિ, યુધ્ધ), સ્ત્ર for સ્ર (સ્ત્રોત) and ઢ for ડ after ચ
+# (ચઢાવવું, ચડાવવું).
+SPELLED_AS = [("ૉ", "ો"), ("ઑ", "ઓ"), ("ધ્ધ", "દ્ધ"), ("સ્ત્રો", "સ્રો"), ("ચઢ", "ચડ")]
 
 
 def spelling_key(word, nasals=True):
@@ -596,6 +606,8 @@ def spelling_key(word, nasals=True):
     a nasal only at the end left out (કરવામા of કરવામાં).
     """
     word = AFTER_VOWEL_I.sub("ય", word.replace("ક્ષ", "ક્સ"))
+    for written, alike in SPELLED_AS:
+        word = word.replace(written, alike)
     word = DOUBLED.sub("", word.translate(SPELLED_ALIKE)).replace(VIRAMA, "")
     return word.replace("ં", "") if nasals else word.rstrip("ં")
 
@@ -742,14 +754,16 @@ def splits(word):
     return [(word[:i], word[i:]) for i in range(1, len(word)) if word[i] not in SIGNS and i >= 1 and len(word) - i >= 2]
 
 
-def corpus_context(download, spelling, wanted, names, pairs):
+def corpus_context(download, spelling, wanted, names, pairs, twins=frozenset()):
     """
     For each word [wanted], how often the sentences have it: in all; after a title (TITLES), after or before one of [names],
-    before a word of place (PLACE_AFTER), in a Hindi sentence; and how often they have each of [pairs] (first -> seconds) apart.
+    before a word of place (PLACE_AFTER), in a Hindi sentence; and how often they have each of [pairs] (first -> seconds) apart,
+    and what is before and after [twins].
     """
     keys = ("seen", "after_title", "after_name", "before_name", "before_place", "before_place_near", "hindi", "after_modifier")
     out = {key: defaultdict(int) for key in keys}
     apart = defaultdict(int)
+    around = defaultdict(lambda: defaultdict(int))
     for kind, words in _sentences(download):
         if kind == "samachar":
             words = [spelling.get(w, w) for w in words]
@@ -769,7 +783,11 @@ def corpus_context(download, spelling, wanted, names, pairs):
             out["before_place_near"][word] += after in PLACE_NEAR
             out["hindi"][word] += hindi
             out["after_modifier"][word] += before in PROPER_AFTER or before.endswith(GENITIVE_TAILS)
+            if word in twins:
+                around[word]["<" + before] += 1
+                around[word][">" + after] += 1
     out["apart"] = apart
+    out["around"] = around
     return out
 
 
@@ -829,11 +847,17 @@ def corpus_noise(word, context, honoured, raw, induced=False, named=False):
 # A word the corpus has and the pack lacks (induce): a verb when INDUCED_FORMS of its telling forms by rule (VERB_TELLING:
 # its infinitive's, past's, participles', conjunctive's and future's, which no noun has), one of them its infinitive's, are
 # written INDUCED_VERB times in all; a noun (or an adjective, when its -ો and -ી forms are written too) when written bare
-# INDUCED_BARE times. A causative (ફેલાવવું, વગાડવું, બેસાડવું) is a verb of its own.
+# INDUCED_BARE times, of two syllables and INDUCED_LENGTH letters and signs at least (or of two consonants when common and
+# declined: દળ, હદ).
+# A causative (ફેલાવવું, વગાડવું, બેસાડવું) is a verb of its own.
 INDUCED_FORMS = 3
 INDUCED_VERB = 8
 INDUCED_BARE = 5
 INDUCED_LENGTH = 3
+# An -ો or -ું word the corpus writes OBLIQUE_HEAD as often as its oblique in -ા at least is the oblique's word; a noun whose
+# cases are NOUN_CASES of its bare count is a noun, though a verb may have its bare form (છેડતી of છેડવું).
+OBLIQUE_HEAD = 0.1
+NOUN_CASES = 0.2
 INFINITIVE_TELLING = ("વું", "વા", "વાનું", "વાની", "વાનો", "વાના", "વાનાં", "વામાં", "વાથી", "વાને", "વાય", "વાયું", "વાશે")
 CONSONANT_TELLING = INFINITIVE_TELLING + ("ીને", "્યું", "્યો", "્યા", "્યાં", "્યુ", "શે", "ીશ", "ીશું", "ેલું", "ેલા", "ેલી",
                                           "ેલો", "ેલાં", "તાં", "તો", "તી", "તું", "તા", "નાર", "નારા")
@@ -870,6 +894,17 @@ def verb_shown(stem, telling, raw):
             and mass >= INDUCED_VERB and max(raw.get(f, 0) for f in telling) <= VERB_ONE_FORM * mass)
 
 
+def syllables(word):
+    """How many syllables [word] has: its letters but those before a virama (સ્ટ has one)."""
+    return sum(1 for i, c in enumerate(word) if (c in CONSONANTS or c in VOWEL_LETTERS) and word[i + 1:i + 2] != VIRAMA)
+
+
+def declined(word, raw):
+    """Whether the corpus declines [word] as a noun (દળના, દળમાં): its genitive, locative and ablative NOUN_CASES as often."""
+    cases = sum(raw.get(word + t, 0) for t in ("નો", "ની", "નું", "ના", "નાં", "માં", "થી", "માંથી"))
+    return cases >= INDUCED_BARE and cases >= NOUN_CASES * raw.get(word, 0)
+
+
 def induced_verb_forms(word):
     return with_short_i(verb_forms(word, ()))
 
@@ -888,11 +923,20 @@ def induce(unexplained, raw, claimed):
     count of those left.
     """
     left = {f: n for f, n in unexplained.items() if f not in claimed}
-    paradigms, verbs = {}, set()
+    paradigms, verbs, obliques = {}, set(), {}
     for form in sorted(left):
-        if (raw.get(form, 0) >= INDUCED_BARE and len(form) >= INDUCED_LENGTH and not form.endswith(NOT_NOUN)
-                and not form.endswith(NAME_ENDINGS)):
+        if (raw.get(form, 0) >= INDUCED_BARE and not form.endswith(NOT_NOUN) and not form.endswith(NAME_ENDINGS)
+                and syllables(form) >= 2 and (len(form) >= INDUCED_LENGTH or len(form) == 2 and raw[form] >= INDUCED_PLAIN
+                                              and consonant_final(form) and form not in LETTER_NAMES and declined(form, raw))):
             paradigms[form] = {f for f in induced_nominal_forms(form, left) if f in left}
+            # An oblique in -ા (વારસા, કોથળા, કુમળા) is the -ો or -ું word's, when the corpus writes that too.
+            stem = form[:-1]
+            heads = [w for w in (stem + "ો", stem + "ું") if raw.get(w, 0) >= max(2, OBLIQUE_HEAD * raw[form])]
+            genitive = form.endswith("ના") and raw.get(form[:-2], 0) >= INDUCED_BARE
+            if form.endswith("ા") and not form.endswith("વા") and not genitive and len(stem) >= 2 and heads:
+                head = max(heads, key=lambda w: (raw[w], w))
+                paradigms[head] = {f for f in induced_nominal_forms(head, left) | {head} if f in left}
+                obliques[head] = form
         for tails, vowel in ((CONSONANT_TELLING, False), (VOWEL_TELLING, True)):
             for tail in tails:
                 stem = form[:-len(tail)]
@@ -905,9 +949,25 @@ def induce(unexplained, raw, claimed):
                     continue
                 forms = {f for f in induced_verb_forms(word) if f in left}
                 telling = {f for f in forms if f.startswith(stem) and f[len(stem):] in tails}
+                # A stem the corpus writes bare is a noun (દળ, not દળવું's "grind!"): its forms that may be the noun's
+                # (દળો, દળે) are the noun's, and the verb has only its telling ones.
+                if raw.get(stem, 0) >= INDUCED_BARE and stem in left and declined(stem, raw):
+                    forms = telling
                 if verb_shown(stem, telling, raw):
                     paradigms[word] = forms
                     verbs.add(word)
+    # A verb's form the corpus also declines as a noun (છેડતી, છેડતીની, છેડતીમાં) is the noun.
+    verbs_of = defaultdict(set)
+    for verb in verbs:
+        for form in paradigms[verb]:
+            verbs_of[form].add(verb)
+    for word in sorted(verbs_of):
+        if word not in paradigms or word in verbs or word in obliques:
+            continue
+        cases = sum(raw.get(f, 0) for f in paradigms[word] if f != word and f not in verbs_of)
+        if cases >= INDUCED_BARE and cases >= NOUN_CASES * raw.get(word, 0):
+            for verb in verbs_of[word]:
+                paradigms[verb].discard(word)
     # Lazy greedy: a word's count only falls as others take its forms, so one popped with its count unchanged is the best left.
     chosen = {}
     taken = set()
@@ -927,6 +987,9 @@ def induce(unexplained, raw, claimed):
             tails = VOWEL_TELLING if stem.endswith("ા") else CONSONANT_TELLING
             telling = {f for f in forms if f.startswith(stem) and f[len(stem):] in tails}
             if not verb_shown(stem, telling, raw):
+                continue
+        elif word in obliques:
+            if raw.get(obliques[word], 0) < INDUCED_BARE or obliques[word] in taken:
                 continue
         elif word in taken or raw.get(word, 0) < INDUCED_BARE:
             continue
@@ -1146,37 +1209,84 @@ FOLD_TAILS = sorted(set(CASE_TAILS) | {"એ", "ે", "ઓ", "ો", "ઓએ", "�
 LOCATIVE_TAILS = {"માં", "માંથી", "થી", "નાથી", "નામાં", "માંનો", "માંની", "માંનું", "માંના"}
 
 
-def fold_found(induced, scores, totals, forms, noise, names, raw):
+# A spelling differing by a nasal is another word's when it is less than NASAL_SPELLING as common.
+NASAL_SPELLING = 0.1
+NASAL_AROUND = 0.3
+# A name's spelling is a name unless the name is written less than NAME_SPELLING as often (ડૉલર, a name; ડોલર "dollar").
+NAME_SPELLING = 0.25
+
+
+def misspelt_as(word):
+    """The spellings a Gujarat Samachar misspelling [word] may stand for (repaired's candidates)."""
+    for wrong, right in ALWAYS:
+        word = word.replace(wrong, right)
+    out = {word}
+    for pattern, rights in SAMACHAR_REPAIRS:
+        out |= {pattern.sub(right, c) for c in out for right in rights if pattern.search(c)}
+    return sorted(out)
+
+
+def alike_around(a, b, around):
+    """How alike the words before and after [a] and [b] are ([around]: corpus_context's), as a cosine."""
+    x, y = around.get(a, {}), around.get(b, {})
+    dot = sum(n * y[k] for k, n in x.items() if k in y)
+    norm = math.sqrt(sum(n * n for n in x.values()) * sum(n * n for n in y.values()))
+    return dot / norm if norm else 0.0
+
+
+def fold_found(induced, scores, totals, forms, noise, names, raw, around=None):
     """
     A word found in the corpus that is a pack word's spelling, or a commoner word's or its form's (spelling_key: ઉંઘ of ઊંઘ,
     હોસ્પીટલ of હોસ્પિટલ, કરવામા of કરવું's કરવામાં; INDUCED_SPELLINGS), or a word's (or its form's) case form (પગમાં of
     પગ, વાગ્યાની of વાગવું's વાગ્યા) goes to that word, its forms with it; a name's spelling or case form (of [names]) is left
-    out.
+    out. A spelling that differs by a nasal is the word's only when rare (NASAL_SPELLING) or written where the word is
+    (NASAL_AROUND, by the words [around] them).
     """
     by_key = defaultdict(list)
     for word in sorted(scores):
         by_key[spelling_key(word)].append(word)
-    named = {spelling_key(name) for name in names if len(name) >= 3}
+    named = defaultdict(int)
+    for name in sorted(names):
+        if len(name) >= 3:
+            named[spelling_key(name)] = max(named[spelling_key(name)], raw.get(name, 0))
     holder, spelled_holder = {}, {}
     for word in sorted(scores, key=lambda w: (-scores[w], w)):
         for form in forms[word]:
             holder.setdefault(form, word)
             spelled_holder.setdefault(spelling_key(form, nasals=False), word)
+    # A passive written as a verb of its own (યોજાવું, રમાવું, લેવાવું) is the verb's.
+    passive_of = {}
+    for verb in sorted(scores):
+        if verb.endswith("વું") and len(verb) >= 4:
+            stem = verb[:-3]
+            for passive in ({stem + "ાવું", shortened(stem) + "ાવું"} if consonant_final(stem) else {stem + "વાવું"}):
+                passive_of.setdefault(passive, verb)
     for word in sorted(induced, key=lambda w: (scores.get(w, 0.0), w)):
         if word not in scores:
             continue
-        # A word of the pack spelled alike is the word, however rare its spelling; else a commoner word found, or its form.
+        # A word of the pack spelled alike is the word, however rare its spelling (but a nasal, which tells words apart:
+        # ગાડું, ગાંડું; બંદર, બદર, unless the spelling is rare); else a commoner word found, or its form.
         key = spelling_key(word)
-        alike = [w for w in by_key[key] if w != word and w in scores and (w not in induced or scores[w] > scores[word])]
+        own = spelling_key(word, nasals=False)
+        alike = [w for w in by_key[key] if w != word and w in scores and (w not in induced or scores[w] > scores[word])
+                 and (spelling_key(w, nasals=False) == own or scores[word] < NASAL_SPELLING * scores[w]
+                      or around is not None and alike_around(word, w, around) >= NASAL_AROUND)]
         target = INDUCED_SPELLINGS.get(word) if INDUCED_SPELLINGS.get(word) in scores else None
         target = target or max(alike, key=lambda w: (w not in induced, scores[w], w), default=None)
-        other = spelled_holder.get(spelling_key(word, nasals=False))
+        other = spelled_holder.get(own)
         if target is None and other and other != word and other in scores and scores[other] > scores[word]:
             target = other
+        # A Gujarat Samachar misspelling the other pages write too (વ્યકિત, શકિત) is the word it stands for.
+        if target is None:
+            target = max((w for c in misspelt_as(word) if c != word for w in by_key[spelling_key(c)] + [c]
+                          if w != word and w in scores and scores[w] > scores[word]),
+                         key=lambda w: (scores[w], w), default=None)
+        if target is None and passive_of.get(word, word) != word:
+            target = passive_of[word]
         # A participle's stem (લીધેલ of લેવું's લીધેલા) is the verb's.
         if target is None and word.endswith("ેલ"):
             target = next((holder[word + t] for t in ("ા", "ો", "ું", "ી") if holder.get(word + t) not in (None, word)), None)
-        if target is None and spelling_key(word) in named:
+        if target is None and spelling_key(word) in named and named[spelling_key(word)] >= NAME_SPELLING * raw.get(word, 0):
             noise[word] = "a name's spelling"
             continue
         if target is None:
@@ -1288,7 +1398,12 @@ def build(size, download, licence, dictionaries=DICTIONARIES):
             for a, b in splits(w):
                 if raw.get(a, 0) >= SOLID_PART and raw.get(b, 0) >= SOLID_PART:
                     pairs[a].add(b)
-    context = corpus_context(download, spelling, wanted, name_words, pairs)
+    # Words a nasal tells apart from another, or not (ગાડું, ગાંડું; નિમણૂંક, નિમણૂક): what is around them tells.
+    by_nasal = defaultdict(set)
+    for w in sorted(heads | maybe):
+        by_nasal[spelling_key(w)].add(w)
+    twins = {w for group in by_nasal.values() if len({spelling_key(v, nasals=False) for v in group}) > 1 for w in group}
+    context = corpus_context(download, spelling, wanted, name_words, pairs, twins=twins)
     english_common = english_sounds(dictionaries)
     indian, english_names = foreign_names(dictionaries)
     indian_keys = {spelling_key(w) for w in indian if len(w) >= 3}
@@ -1318,10 +1433,10 @@ def build(size, download, licence, dictionaries=DICTIONARIES):
     # The names found so (and the pack's words it has names of) tell more names: those after and before them.
     seen_noise = judged(heads, context)
     name_words |= set(named) | {b for w, why in seen_noise.items() if why.startswith("name") for b in name_bases(w)}
-    context = corpus_context(download, spelling, wanted, name_words, pairs)
+    context = corpus_context(download, spelling, wanted, name_words, pairs, twins=twins)
     seen_noise = judged(heads, context)
     CONTEXT.clear()
-    CONTEXT.update(context, honoured=honoured, named=named)
+    CONTEXT.update({k: v for k, v in context.items() if k != "around"}, honoured=honoured, named=named)
     noise.update(seen_noise)
     if seen_noise.keys() & words.keys():
         words = {w: ks for w, ks in words.items() if w not in seen_noise}
@@ -1342,7 +1457,7 @@ def build(size, download, licence, dictionaries=DICTIONARIES):
             scores[word] += counts[form]
             totals[word] += raw[form]
             forms[word][form] = forms[word].get(form, 0.0) + counts[form]
-    fold_found(induced, scores, totals, forms, noise, left_out, raw)
+    fold_found(induced, scores, totals, forms, noise, left_out, raw, context["around"])
     drop_loans(words, induced, scores, entries, noise, english_common)
     for word in noise:
         scores.pop(word, None)
