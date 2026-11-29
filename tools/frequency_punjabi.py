@@ -822,6 +822,9 @@ ENGLISH_SPELLING = 5
 # ਣ for ਨ, a first ਆ for ਅ, ੋ, ੇ before ਹ for ੁ, ਿ, a ਹ after a vowel before a consonant (ਸਾਹਮਣਾ, ਸਾਮ੍ਹਣਾ), ਉ for ਓ after a
 # vowel (ਘਿਉ, ਘਿਓ; ਦਿਉਰ, ਦਿਓਰ).
 SPELLING_SIGNS = str.maketrans({"ਣ": "ਨ", "ੀ": "ਿ", "ੂ": "ੁ", "ੜ": "ਡ", "ਢ": "ਡ", "ਯ": "ਜ"})
+# A noun's feminine (ਸ਼ੇਰਨੀ, ਨੌਕਰਾਣੀ, ਸਾਥਣ), or another in -ਾ or -ੀ (ਕੁਆਰਾ, ਕੁਆਰੀ; ਮੰਜਾ, ਮੰਜੀ; ਥੈਲਾ, ਥੈਲੀ), glossed alike.
+FEMININE_TAILS = ("ਣੀ", "ਨੀ", "ਾਣੀ", "ਆਣੀ", "ਣ")
+FEMININE_GLOSS = re.compile(r"\b(female|feminine|woman|women|wife|girl|daughter|lioness|tigress|hen|maid\w*|mare|she)\b")
 # A gloss that calls the word another's form.
 FORM_OF = re.compile(r"^(?!nuqtaless)(?:[a-z/ ,-]+ )?(?:stem|plural|oblique|form|infinitive|participle|adjective|inflection)"
                      r"[a-z/ ,-]* of (\S+)")
@@ -851,13 +854,17 @@ def _glossed_alike(a, b):
 def _tidy(scores, forms, pos, dictionaries, sentences, seen, known):
     """
     The last of the folding, in place: a misspelling or a form the pack glosses so (FORM_OF), a loan's other spelling
-    (ENGLISH_SPELLING) and a word's other spelling glossed alike (spelling_key) go to the commoner word. TIDIED tells what
-    went where.
+    (ENGLISH_SPELLING), a word's other spelling glossed alike (spelling_key), a verb's oblique infinitive, perfective or
+    stem (ਰੋਣ, ਸੜਿਆ, ਭਿੱਜ) and a noun's feminine or other gender (FEMININE_TAILS) go to the commoner word. TIDIED tells
+    what went where.
     """
     TIDIED.clear()
     glossed, _ = gloss_words(dictionaries)
     firsts, _ = _pack(dictionaries)
     index = english_index(dictionaries)
+
+    def first_stems(word):
+        return set(GLOSS_WORD.findall(" ".join(firsts.get(word, ())[:1]).lower())) - GLOSS_STOP
 
     def into(word, head, why):
         if word in scores and head in scores and word != head and word not in TIDY_OWN:
@@ -924,6 +931,36 @@ def _tidy(scores, forms, pos, dictionaries, sentences, seen, known):
                             loose(word).replace(BINDI, "") == loose(head).replace(BINDI, "")):
                         into(word, head, "spelling")
                         break
+    # A verb's oblique infinitive, perfective, stem or -ੀ, rarer than it and glossed alike or not at all.
+    verb_of = {}
+    for verb in order():
+        if "verb" in pos.get(verb, ()) and verb_stem(verb):
+            stem, letters = verb_stem(verb)
+            for form in [stem + n for n in letters] + [stem + "ਿਆ"] + [stem, stem + "ੀ"]:
+                verb_of.setdefault(form.replace(NUKTA, ""), verb)
+    for word in order():
+        verb = verb_of.get(word.replace(NUKTA, ""))
+        if verb and "verb" not in pos.get(word, ()) and scores.get(verb, 0) > scores[word] and (
+                not glossed.get(word) or _glossed_alike(glossed[word], glossed.get(verb, ()))):
+            into(word, verb, "verb form")
+    # A noun's other gender: in -ਾ or -ੀ glossed alike, not a people and its language (ਡੋਗਰਾ, ਡੋਗਰੀ); or its feminine.
+    def gendered(word, other):
+        return other in scores and scores[other] > scores[word] and "noun" in pos.get(other, ())
+
+    for word in reversed(order()):
+        if word not in scores or "noun" not in pos.get(word, ()):
+            continue
+        swapped = word[:-1] + ("ੀ" if word.endswith("ਾ") else "ਾ") if word.endswith(("ਾ", "ੀ")) else None
+        gloss = " ".join(firsts.get(word, []) + firsts.get(swapped or word, [])).lower()
+        if swapped and gendered(word, swapped) and _glossed_alike(first_stems(word), first_stems(swapped)) and (
+                "language" not in gloss):
+            into(word, swapped, "gender")
+            continue
+        for other in sorted({word + t for t in FEMININE_TAILS} | {word[:-len(t)] for t in FEMININE_TAILS if word.endswith(t)}):
+            gloss = " ".join(firsts.get(word, []) + firsts.get(other, [])).lower()
+            if gendered(word, other) and (_glossed_alike(first_stems(word), first_stems(other)) or FEMININE_GLOSS.search(gloss)):
+                into(word, other, "gender")
+                break
 
 
 def fold(scores, forms, pos, lemmas, dictionaries, corpora):
