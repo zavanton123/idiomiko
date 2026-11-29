@@ -31,8 +31,9 @@ the pack lacks are found in the corpus itself, with their case and classifier fo
   ভালো, ঘণ্টা, তৈরি, দাবি, শ্রেণি, দাদি, কোনো, এখনও, আরও; teach the headword the band gives.
 - **Ranks 1–1000 keep the order they were written with**; the words the rebuilt list added come
   after them (শেয়ার 1002, বিশ্বকাপ 1003, ঈদ 1020, পূজা 1221, চারপাশ 1489, ভিড় 1779, ছোটবেলা
-  2329, বৈশাখ 2654, দাদী 3968, বেলুন 4250, বড়দিন 4614, নানী 5958). Months and festivals are words
-  (বৈশাখ, ঈদ, বড়দিন).
+  2329, বৈশাখ 2654, দাদী 3910, বেলুন 4139, বড়দিন 4433, নানী 5477). Months and festivals are words
+  (বৈশাখ, ঈদ, বড়দিন). Past 3600 the list was rebuilt without most English loans that have a
+  Bengali word (রিসার্চ, সাইজ), the variants, names, places, letters and pieces (list fix 1).
 - **কি and কী are two words**: কি (rank 29) asks a yes/no question (*তুমি কি আসবে?*); কী (228) is
   "what" (*এটা কী?*). Never write কি for "what". কোন "which" (32) and কোনো "any" (142) are also two.
 - **List noise**: a few names and their spellings rank as words (ঢাকা also "to cover", শেখ, রহমান,
