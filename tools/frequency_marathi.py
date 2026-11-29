@@ -947,6 +947,13 @@ HAND_FOLDS = {"संबध": "संबंध", "सबंध": "संबं�
               "आंतराष्ट्रीय": "आंतरराष्ट्रीय", "प्रकिया": "प्रक्रिया", "उद्दिष्ट्य": "उद्दिष्ट", "आत्महत्त्या": "आत्महत्या",
               "पाहाणे": "पाहणे", "राहाणे": "राहणे", "यावषी": "वर्ष", "सदृश्य": "सदृश", "वगैरेंचे": "वगैरे",
               "बऱ्याचवेळा": "वेळ", "दहावीचे": "दहावी"}
+# The words of count, time and manner written on the word before them as one (fold_into_higher: तीनवेळा, एकप्रकारचे).
+JOINED_REST = ["प्रकारच्या", "प्रकारचे", "प्रकारची", "प्रकारचा", "प्रकारे", "वेळा", "वेळी", "वेळेस", "वेळ", "जण", "जणांनी", "जणांना",
+               "काळ", "तास", "वर्षे"]
+# The counts and quantities a time or count is written on (but the manner, प्रकारे, on any word): काहीवेळा, not कार्यकाळ.
+COUNT_FIRST = {"एक", "एका", "एकाच", "दोन", "तीन", "चार", "पाच", "सहा", "सात", "आठ", "नऊ", "दहा", "काही", "कित्येक", "बऱ्याच",
+               "अनेक", "प्रत्येक", "सर्व", "कमी", "जास्त", "थोडा", "थोडे", "खूप", "बहुतेक", "दर", "किती", "अधिक", "दोघे", "तिघे",
+               "चौघे", "पुष्कळ", "बहुतांश"}
 # Words of their own that fold_into_higher would take for others' forms.
 INDUCED_OWN = {"उसने", "सत्याग्रह", "एकाएकी", "एके", "मार्गे", "रोखे", "म्हणी", "अज्ञात", "करोना"}
 # A word in -ी is another's locative (क्षणी, निवासस्थानी, बालपणी) when the sentences have it after a genitive or a
@@ -1278,16 +1285,33 @@ def fold_into_higher(scores, forms, induced, context):
                     stem_of.setdefault(slipped(word[:-2] + word[-1] + end), (word, True))
             stem_of.setdefault(slipped(word), (word, False))
     FOLDED.clear()
+    # The words folded so far, to the word each went to: a word written on one of them goes where it went (ज्याप्रकारे with
+    # प्रकारे to प्रकार).
+    moved = {}
+
+    def resolved(other):
+        while other in moved:
+            other = moved[other]
+        return other
+
     for word in order:
         if word not in induced or word not in scores or word in INDUCED_OWN:
             continue
 
         def higher(other):
+            other = resolved(other)
             return other is not None and other != word and other in scores and position[other] < position[word]
 
         target, why = holder.get(slipped(word)), "spelling"
-        if word in HAND_FOLDS and HAND_FOLDS[word] in scores:
+        if word in HAND_FOLDS and resolved(HAND_FOLDS[word]) in scores:
             target, why = HAND_FOLDS[word], "by hand"
+        elif word in HAND_FOLDS:
+            # A form of a word the list lacks (फटकावला of फटकावणे) is listed as the word.
+            base = HAND_FOLDS[word]
+            scores[base], forms[base] = scores.pop(word), forms.pop(word)
+            position[base], moved[word] = position[word], base
+            FOLDED.append((word, base, "renamed by hand"))
+            continue
         elif not higher(target):
             # The longest stem of a commoner word it is that word's ending on (वृद्धी-चे, not वृद्ध-ीचे).
             target, best = None, 0
@@ -1319,6 +1343,21 @@ def fold_into_higher(scores, forms, induced, context):
                     if higher(other) and len(rest) >= 3:
                         target, why = other, "joined " + first
                         break
+        # A count or manner written on the word before it (तीनवेळा, काहीकाळ, प्रत्येकजण; योग्यप्रकारे), a word written twice
+        # with -त- (जास्तीतजास्त, कमीतकमी) and देखील written on a form (असतानादेखील): the word after it, the word, the form's.
+        if not target:
+            for rest in JOINED_REST:
+                first = word[:-len(rest)]
+                if (word.endswith(rest) and len(first) >= 2 and higher(holder.get(slipped(first)))
+                        and (first in COUNT_FIRST or rest.startswith("प्रकार")) and higher(holder.get(slipped(rest)))):
+                    target, why = holder[slipped(rest)], "joined after " + first
+                    break
+        if not target:
+            half = next((word[:i] for i in range(2, len(word) // 2) if word == word[:i] + "त" + word[:i]), None)
+            if half and higher(holder.get(slipped(half))):
+                target, why = holder[slipped(half)], "twice"
+        if not target and word.endswith("देखील") and higher(holder.get(slipped(word[:-5]))):
+            target, why = holder[slipped(word[:-5])], "देखील"
         # Or it is a word the corpus has mostly in one case named by it (घटनास्थळाचा): named by its stem.
         if not target:
             for tail in ("ाचा", "ाची", "ाचे", "ाच्या", "ाला", "ाने", "ातील", "ावर", "ाकडे", "ासाठी"):
@@ -1329,10 +1368,12 @@ def fold_into_higher(scores, forms, induced, context):
                         target, why = base, "named"
                     elif COUNTS.get(base, 0.0) > 0 and base not in scores:
                         scores[base], forms[base] = scores.pop(word), forms.pop(word)
-                        position[base] = position[word]
+                        position[base], moved[word] = position[word], base
                         FOLDED.append((word, base, "renamed"))
                     break
         if target:
+            target = resolved(target)
+            moved[word] = target
             FOLDED.append((word, target, why))
             scores[target] += scores.pop(word)
             for form, n in forms.pop(word).items():
