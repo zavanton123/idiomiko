@@ -20,7 +20,9 @@ The words are counted from Leipzig's Gujarati news and Wikipedia sentences, as t
 the 2011 news crawl is Gujarat Samachar's pages, whose legacy-font conversion wrote some letters wrongly: રૂ as રૃ (શરૃ,
 જરૃર), ધ before a vowel sign or virama as ઘ (વઘુ, ઘ્યાન), a doubled ા (વિજ્ઞાાન), ુ before ્ર (ગુ્રપ), and a consonant + ્ય as
 consonant + ય (ઘટયા), ક્તિ as કિત (વ્યકિત, શકિત), and two vowel signs in a row (સાૃથે). A word of those pages is counted as
-its repaired spelling (repaired) when the other sources write that spelling more often than the one the page has.
+its repaired spelling (repaired) when the other sources write that spelling more often than the one the page has. The
+pages' િ before a conjunct (ટિ્વટ, which other news pages have too) is put after it, and two vowel signs in a row elsewhere
+are the first (broken).
 """
 import heapq
 import io
@@ -346,6 +348,10 @@ SAMACHAR_REPAIRS = [(re.compile("રૃ"), ("રૂ", "રુ")), (re.compile(f"
 
 
 TWO_SIGNS = re.compile("[ા-ૌ](?=[ા-ૌ])")
+# And િ written before a conjunct's virama (ટિ્વટ for ટ્વિટ), as the news pages often have it too, and two vowel signs
+# outside Gujarat Samachar's pages (સાૃથે).
+SIGN_BEFORE_VIRAMA = re.compile(f"િ{VIRAMA}([ક-હ])")
+TWO_SIGNS_OUTSIDE = re.compile("([ા-ૌ])[ા-ૌ]+")
 
 
 def repaired(word, clean):
@@ -359,7 +365,7 @@ def repaired(word, clean):
     # Two vowel signs in a row (સાૃથે, તોે) are one too many: either may be the stray one.
     for c in list(candidates):
         for m in TWO_SIGNS.finditer(c):
-            candidates |= {c[:m.start()] + c[m.start() + 1:], c[:m.start() + 1] + c[m.end():]}
+            candidates |= {c[:m.start()] + c[m.start() + 1:], c[:m.start() + 1] + c[m.start() + 2:]}
     for c in sorted(candidates):
         if clean.get(c, 0) > best_count:
             best, best_count = c, clean[c]
@@ -391,6 +397,14 @@ def tokens(text):
     return GUJARATI_WORD.findall(unicodedata.normalize("NFC", text).translate(JOINERS))
 
 
+def broken(word, outside):
+    """[word] with the pages' broken signs put right (SIGN_BEFORE_VIRAMA; [outside] Gujarat Samachar's, of two vowel signs
+    in a row the first)."""
+    if "િ" + VIRAMA in word:
+        word = SIGN_BEFORE_VIRAMA.sub(VIRAMA + r"\1િ", word)
+    return TWO_SIGNS_OUTSIDE.sub(r"\1", word) if outside and TWO_SIGNS.search(word) else word
+
+
 def _sentences(download, used=None):
     """Each sentence's words, with the kind of text it is of (WEIGHTS); the corpora read are added to [used]."""
     for kind, corpora in (("news", LEIPZIG_NEWS), ("wikipedia", LEIPZIG_WIKIPEDIA)):
@@ -408,7 +422,8 @@ def _sentences(download, used=None):
                     if key in seen:
                         continue
                     seen.add(key)
-                yield "samachar" if host.endswith("gujaratsamachar.com") else kind, tokens(sentence)
+                kind_of = "samachar" if host.endswith("gujaratsamachar.com") else kind
+                yield kind_of, [broken(w, kind_of != "samachar") for w in tokens(sentence)]
 
 
 def corpus_counts(download):
@@ -934,7 +949,7 @@ NOISE_BY_HAND = set("""
 અક્ષરધામ અખો અત્રિ અમરનાથ અલ્સ્ટર આતો આદિત્યનાથ આપો આર્યન આશાપુરા ઇન્ડ ઇસરો ઉર્ફ ઉષા એક્ટિવા એડોબ એનસીડેક્સ એન્ટી ઓવલ
 ઓહિયો કડિયો કરાચી કવોટ્રોચ્ચી કાદુ કાનો કાલાવડ કું કેગ કોગ્રેસ કોરેગાંવ કૌસરબી ક્રિસ ક્વીન્સલેન્ડ ખડો ખોજો ગાંધીધામ
 ગારિયાધાર ગીર ગોંડલ ગોતવું ગોત્રી ગોસ્વામી ગ્રીષ્મા ગ્રેમી ચંપો ચકલું ચક્રવર્તી જમિયત જયલલિતા જલવું જામિયા જીવરાજ જૂતા
-જ્હોન ટિ્વટર ઠાકુર તબુ દાણ દાર દૂરદર્શન નરહરિ નવાનગર નાથ નારણપુરા નાલાસોપારા નાશિક નિજવું નીટ નીલું નેક નેચરલ નેમ
+જ્હોન ટ્વિટર ઠાકુર તબુ દાણ દાર દૂરદર્શન નરહરિ નવાનગર નાથ નારણપુરા નાલાસોપારા નાશિક નિજવું નીટ નીલું નેક નેચરલ નેમ
 નેમિનાથ પણું પદુકોણ પાટીદાર પાણીગેટ પિયુષ પૂરાવું પૂર્વક પ્રિ પ્રીતિ ફેડએક્સ ફેમીલી બતાવું બનેગા બાબર બારડોલી બિડેને બિન
 બેસ્ટ બોઈંગ બ્રા ભવનાથ ભાજપા ભારું ભૂ ભૈયો ભોજ મધર મનીષા મહા મહાબળેશ્વર મહાર માણેક માતું માધુરી માલા માવું મિલર મિસ્ત્રી
 મિહીર મું મુગ્ધા મુજ મુનશી મુરલીધરન મેઈન મેક મેકમોહન મેઘાણી મેટાડોર મેર મેરજા મેવાડો મોડીરાત્રે મ્યુનિ રામગોપાલ રાયપુર
