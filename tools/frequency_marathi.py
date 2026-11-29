@@ -16,7 +16,8 @@ other i or u than an explained one (करुन, सुरु) is a slip of it.
 honorific यांनी or a word of place (corpus_names), and by hand (INDUCED_NOT_WORDS), with pieces of words cut at a number and
 abbreviations (FRAGMENTS). A found word that is a commoner word's form, spelling or case written as one goes to that word
 (fold_into_higher: पुराचे, नेतृत्वाखालील, त्याठिकाणी), and abbreviations, Hindi, English in Devanagari and the names the
-sentences show after titles and names are left out, with the names' forms (drop_noise: जीएसटी, में, ओपन, साताऱ्यात).
+sentences show after titles and names are left out, with the names' forms (drop_noise: जीएसटी, में, ओपन, साताऱ्यात), and so
+are English loans Marathi has a word as common for or uses among English words (स्पीड, आयडिया, गॅलरी: ENGLISH_EQUIVALENT).
 
 The news corpus of 2016 was converted from an old font: it writes the eyelash ra as ऱ with no virama (दुसऱया) and the
 conjunct -्य as य़ (मोठय़ा); such spellings are read as the ones texts and the reader have (marathi_fold).
@@ -978,32 +979,53 @@ ENGLISH_BARE = 0.8
 ENGLISH_BESIDE = 0.5
 ENGLISH_SEEN = 3e-8
 ENGLISH_LETTERS = re.compile("[ॅॉऑॲऍटडफ]|व्ह")
+# Nor is Marathi to use one (स्पीड, आयडिया, टार्गेट, कमेंट, फेस्टिव्हल) that a word of the pack glossed so in its first two
+# senses is at least as common as (ENGLISH_EQUIVALENT: वेग, कल्पना, लक्ष्य, प्रतिक्रिया, उत्सव), nor one the sentences have
+# beside another English word the pack lacks ENGLISH_AMONG of the times (गॅलरी after आर्ट, सिस्टम after ऑपरेटिंग, डिस्टन्सिंग
+# after सोशल). The loans it has no word as common for are its words (ट्रॅक्टर, बल्ब, सिगारेट, फर्निचर, पासवर्ड, टेलिफोन). Not a
+# word with a letter English is not written with (NATIVE_LETTERS: खाण, शिक्षा), nor the Marathi words that sound as English
+# ones (LOOKALIKES: अटक as attack, सेवन as seven, वाली as valley), nor the loans the writers teach though Marathi has a word as
+# common (ENGLISH_OWN).
+ENGLISH_EQUIVALENT = 1.0
+ENGLISH_AMONG = 0.4
+NATIVE_LETTERS = re.compile("[ळणषृऋञङखघछठढधभः]|क्ष|ज्ञ")
+ENGLISH_OWN = {"केबल", "ड्रेस", "रेस्टॉरंट", "कंटेनर", "कॉन्स्टेबल", "टूर", "प्रमोशन"}
+LOOKALIKES = set("""
+अटक अग्नी आगरी आटा उकार कंस कमान कोलाम चट्टा टांग टाच टेक डाक नवल पट पाट पेट फुली फेड फेरी फोल बंड मानक मानी माड मारक
+रोट वंश वरी वर्दी वाली सदन सफर सांग सेवन सोड
+""".split())
 EN_LIST = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "feature", "frequency", "src", "commonMain",
                        "composeResources", "files", "frequency", "en.tsv")
 # English sounds as Marathi writes them (t, d as ट, ड; θ, ð as थ, द): R an r a non-rhotic transcription leaves out (ɑː), F a
-# final schwa (-a or -er), S another schwa (any vowel or none), A ɑ (आ or ऑ).
+# final schwa (-a or -er), S another schwa (any vowel or none), A ɑ or ɒ (आ or ऑ: कमेंट), I ɪ (इ or ए: टार्गेट, पॅसेंजर), Y
+# ɪə (-िया: आयडिया), E eə (-ेअर: केअर), Z z (ज or झ: युजर).
 IPA_SOUNDS = sorted([
-    ("tʃ", "c"), ("dʒ", "j"), ("eɪ", "e"), ("aɪ", "ay"), ("aʊ", "au"), ("ɔɪ", "oy"), ("oʊ", "o"), ("əʊ", "o"), ("ɪə", "iy"),
-    ("eə", "e"), ("ɛə", "e"), ("ʊə", "u"), ("ɑː", "aR"), ("ɔː", "oR"), ("ɜː", "aR"), ("ŋɡ", "ng"), ("ŋk", "nk"), ("ŋ", "ng"),
-    ("ə", "F"), ("ʌ", "a"), ("ɐ", "a"), ("ɑ", "A"), ("æ", "a"), ("ɜ", "a"), ("ɚ", "ar"), ("ɝ", "ar"), ("a", "a"), ("ɒ", "o"),
-    ("ɔ", "o"), ("o", "o"), ("e", "e"), ("ɛ", "e"), ("ɪ", "i"), ("i", "i"), ("ɨ", "i"), ("ʊ", "u"), ("u", "u"), ("ɵ", "o"),
+    ("tʃ", "c"), ("dʒ", "j"), ("eɪ", "e"), ("aɪ", "ay"), ("aʊ", "au"), ("ɔɪ", "oy"), ("oʊ", "o"), ("əʊ", "o"), ("ɪə", "Y"),
+    ("eə", "E"), ("ɛə", "E"), ("ʊə", "u"), ("ɑː", "aR"), ("ɔː", "oR"), ("ɜː", "aR"), ("ŋɡ", "ng"), ("ŋk", "nk"), ("ŋ", "ng"),
+    ("ə", "F"), ("ʌ", "a"), ("ɐ", "a"), ("ɑ", "A"), ("æ", "a"), ("ɜ", "a"), ("ɚ", "ar"), ("ɝ", "ar"), ("a", "a"), ("ɒ", "A"),
+    ("ɔ", "o"), ("o", "o"), ("e", "e"), ("ɛ", "e"), ("ɪ", "I"), ("i", "i"), ("ɨ", "i"), ("ʊ", "u"), ("u", "u"), ("ɵ", "o"),
     ("θ", "θ"), ("ð", "ð"), ("ʃ", "s"), ("ʒ", "j"), ("ɡ", "g"), ("g", "g"), ("k", "k"), ("x", "k"), ("t", "T"), ("ɾ", "T"),
     ("d", "D"), ("n", "n"), ("m", "m"), ("p", "p"), ("b", "b"), ("f", "f"), ("v", "v"), ("w", "v"), ("j", "y"), ("s", "s"),
-    ("z", "z"), ("l", "l"), ("ɫ", "l"), ("ɹ", "r"), ("r", "r"), ("ɻ", "r"), ("h", "h"), ("ç", "s")], key=lambda p: -len(p[0]))
-SOUND_CHOICES = {"R": ("", "r"), "F": ("a", "ar"), "A": ("a", "o"), "S": ("a", "i", "e", "o", "u", "")}
+    ("z", "Z"), ("l", "l"), ("ɫ", "l"), ("ɹ", "r"), ("r", "r"), ("ɻ", "r"), ("h", "h"), ("ç", "s")], key=lambda p: -len(p[0]))
+SOUND_CHOICES = {"R": ("", "r"), "F": ("a", "ar"), "A": ("a", "o"), "S": ("a", "i", "e", "o", "u", ""), "I": ("i", "e"),
+                 "Y": ("iy", "iya"), "E": ("e", "ea", "ear", "er"), "Z": ("z", "j")}
 MARATHI_SOUNDS = {ch: sound for letters, sound in [
     ("क", "k"), ("ख", "kh"), ("ग", "g"), ("घ", "gh"), ("च", "c"), ("छ", "ch"), ("ज", "j"), ("झ", "z"), ("ट", "T"), ("ठ", "Th"),
     ("ड", "D"), ("ढ", "Dh"), ("त", "t"), ("थ", "θ"), ("द", "ð"), ("ध", "dh"), ("नणञङ", "n"), ("प", "p"), ("फ", "f"), ("ब", "b"),
     ("भ", "bh"), ("म", "m"), ("य", "y"), ("रऱ", "r"), ("लळ", "l"), ("व", "v"), ("शषस", "s"), ("ह", "h")] for ch in letters}
 MARATHI_SIGN_SOUNDS = {"ा": "a", "ि": "i", "ी": "i", "ु": "u", "ू": "u", "े": "e", "ै": "ay", "ो": "o", "ौ": "au", "ॅ": "a", "ॉ": "o",
                        "ृ": "ru"}
+# The anusvara is m before p, b and m (चेंबर, चॅम्पियन), n elsewhere (N).
 MARATHI_VOWEL_SOUNDS = {"अ": "a", "आ": "a", "इ": "i", "ई": "i", "उ": "u", "ऊ": "u", "ए": "e", "ऐ": "ay", "ओ": "o", "औ": "au",
-                        "ऑ": "o", "ॲ": "a", "ऍ": "a", "ं": "n", "ँ": "n"}
+                        "ऑ": "o", "ॲ": "a", "ऍ": "a", "ं": "N", "ँ": "N"}
 DROPPED_WORDS = []
 
 
 def squashed(sounds):
-    return re.sub(r"(.)\1+", r"\1", sounds).replace("iy", "y")
+    """[sounds] with doubled ones single, i before a vowel as y (पियन, piən) and y after c and j left out (म्युच्युअल)."""
+    sounds = re.sub(r"(.)\1+", r"\1", sounds).replace("iy", "y")
+    sounds = re.sub("i(?=[aeou])", "y", sounds).replace("cy", "c").replace("jy", "j")
+    return re.sub(r"(.)\1+", r"\1", sounds)
 
 
 def ipa_sounds(ipa):
@@ -1024,7 +1046,7 @@ def ipa_sounds(ipa):
                 else:
                     i += 1
             sounds = sounds[:-1].replace("F", "S") + sounds[-1:]
-            parts = [p for p in re.split("([RFAS])", sounds) if p]
+            parts = [p for p in re.split("([RFASIYEZ])", sounds) if p]
             if len(parts) > 12:
                 continue
             for combo in itertools.islice(itertools.product(*[SOUND_CHOICES.get(p, (p,)) for p in parts]), 256):
@@ -1033,7 +1055,8 @@ def ipa_sounds(ipa):
 
 
 def marathi_sounds(word):
-    """How [word] sounds, as ipa_sounds has English (व्ह as v; each inherent a between consonants also left out: हिटलर)."""
+    """How [word] sounds, as ipa_sounds has English (व्ह as v; each inherent a between consonants also left out: हिटलर; इ
+    and ई after a vowel as y: लाईव्ह, ऑईल)."""
     word = unicodedata.normalize("NFC", word.replace("़", "")).replace("व्ह", "व")
     spots = [i for i in range(1, len(word) - 1) if word[i] in MARATHI_SOUNDS and word[i + 1] in MARATHI_SOUNDS]
     out = set()
@@ -1055,22 +1078,53 @@ def marathi_sounds(word):
                 elif after:
                     sounds += "a"
             elif ch in MARATHI_VOWEL_SOUNDS:
-                sounds += MARATHI_VOWEL_SOUNDS[ch]
+                sounds += "y" if ch in "इई" and sounds[-1:] in ("a", "e", "o", "u") else MARATHI_VOWEL_SOUNDS[ch]
             i += 1
-        out.add(squashed(sounds))
+        out.add(squashed(re.sub("N(?=[pbm])", "m", sounds).replace("N", "n")))
     return out
 
 
 def english_sounds(dictionaries):
-    """The sounds (ipa_sounds) of the words of the English list, as the English dictionary pronounces them."""
+    """The words of the English list by their sounds (ipa_sounds), as the English dictionary pronounces them."""
     with open(EN_LIST, encoding="utf-8") as f:
         common = {line.split("\t")[0] for line in f if not line.startswith("#")}
     common = {w for w in common if re.fullmatch("[a-z]+", w)}
     db = sqlite3.connect(os.path.join(dictionaries, "en-en.sqlite"))
-    out = set()
+    out = defaultdict(set)
     for word, ipa in db.execute("SELECT word_lc, ipa FROM entries WHERE ipa != ''"):
         if word in common:
-            out |= ipa_sounds(ipa)
+            for sound in ipa_sounds(ipa):
+                out[sound].add(word)
+    return out
+
+
+# An English plural or gerund as Marathi writes it on the word (युजर्स, चॅम्पियन्स, ड्रग्ज; नेटवर्किंग).
+ENGLISH_ENDINGS = {"्स": ("s", "z"), "्ज": ("j",), "िंग": ("ing",), "ींग": ("ing",)}
+
+
+def english_words(word, by_sound):
+    """The words of the English list [word] sounds as ([by_sound]: english_sounds), or as their plural or gerund."""
+    out = set()
+    tails = next((t for end, t in ENGLISH_ENDINGS.items() if word.endswith(end)), ())
+    for sounds in marathi_sounds(word):
+        out |= by_sound.get(sounds, set())
+        for tail in tails:
+            if sounds.endswith(tail) and len(sounds) - len(tail) >= 3:
+                out |= by_sound.get(sounds[:-len(tail)], set())
+    return out
+
+
+def pack_glosses(dictionaries):
+    """The pack's words by the English words their first two senses are glossed with (वेग: speed; कल्पना: idea)."""
+    db = sqlite3.connect(os.path.join(dictionaries, "mr-en.sqlite"))
+    out = defaultdict(set)
+    for word, senses in db.execute("SELECT word_lc, senses FROM entries WHERE pos != 'name'"):
+        for sense in json.loads(senses)[:2]:
+            for gloss in sense.get("glosses", []):
+                for item in re.split("[,;]", re.sub(r"\([^)]*\)", "", gloss)):
+                    item = re.sub("^(to|a|an|the) ", "", item.strip().lower())
+                    if re.fullmatch("[a-z]+", item):
+                        out[item].add(word)
     return out
 
 
@@ -1090,11 +1144,13 @@ def abbreviation(word):
     return False
 
 
-def drop_noise(scores, forms, induced, context, english, names):
+def drop_noise(scores, forms, induced, context, english, names, glossed=None):
     """
     Leaves out the words found in the corpus ([induced]) that are no Marathi words: abbreviations, Hindi, English (see
-    ENGLISH_BARE), names the sentences show after titles and names, and the forms of names (साताऱ्यात, कोल्हापुरात).
+    ENGLISH_BARE and ENGLISH_EQUIVALENT: [english] has the English words each sounds as, [glossed] the pack's words by their
+    English glosses), names the sentences show after titles and names, and the forms of names (साताऱ्यात, कोल्हापुरात).
     """
+    glossed = glossed or {}
     seen = context["seen"]
     for word in sorted(induced & set(scores)):
         n = seen.get(word, 0) or 1
@@ -1103,6 +1159,15 @@ def drop_noise(scores, forms, induced, context, english, names):
         why = None
         if word in INDUCED_OWN:
             continue
+        loan = None
+        if (word in english and word not in ENGLISH_OWN and word not in LOOKALIKES and not NATIVE_LETTERS.search(word)
+                and (max(map(len, sounds)) > 3 or ENGLISH_LETTERS.search(word))):
+            native = max((w for e in english[word] for w in glossed.get(e, ()) if w != word and w in scores),
+                         key=lambda w: (scores[w], w), default=None)
+            if native and scores[native] >= ENGLISH_EQUIVALENT * scores[word]:
+                loan = "English, Marathi has " + native
+            elif context["beside_foreign"].get(word, 0) >= ENGLISH_AMONG * n:
+                loan = "English among English"
         if abbreviation(word):
             why = "abbreviation"
         elif word in HINDI_MARKS or context["hindi"].get(word, 0) >= HINDI_SHARE * n:
@@ -1110,6 +1175,8 @@ def drop_noise(scores, forms, induced, context, english, names):
         elif (word in english and bare >= ENGLISH_BARE and context["beside_english"].get(word, 0) >= ENGLISH_BESIDE * n
               and (max(map(len, sounds)) > 3 or ENGLISH_LETTERS.search(word))):
             why = "English"
+        elif loan:
+            why = loan
         elif context["after_title"].get(word, 0) >= NAME_AFTER_TITLE * n:
             why = "name after a title"
         elif context["after_name"].get(word, 0) >= NAME_AFTER * n and context["before_name"].get(word, 0) < NAME_BETWEEN * n:
@@ -1135,12 +1202,13 @@ def drop_noise(scores, forms, induced, context, english, names):
             del scores[word], forms[word]
 
 
-def corpus_context(corpora, wanted, names, english):
+def corpus_context(corpora, wanted, names, english, foreign=frozenset()):
     """
     For each word [wanted], how often the sentences have it: in all; after a genitive or demonstrative (LOCATIVE_BEFORE);
-    after a title (TITLES), after or before one of [names]; beside one of [english]; and in a Hindi sentence (HINDI_MARKS).
+    after a title (TITLES), after or before one of [names]; beside one of [english], and of those of them the pack lacks
+    ([foreign]); and in a Hindi sentence (HINDI_MARKS).
     """
-    keys = ("seen", "after_genitive", "after_title", "after_name", "before_name", "beside_english", "hindi")
+    keys = ("seen", "after_genitive", "after_title", "after_name", "before_name", "beside_english", "beside_foreign", "hindi")
     out = {key: Counter() for key in keys}
     for words in sentences(corpora):
         hindi = len(HINDI_MARKS.intersection(words)) >= 2
@@ -1154,6 +1222,7 @@ def corpus_context(corpora, wanted, names, english):
             out["after_name"][word] += before in names
             out["before_name"][word] += after in names
             out["beside_english"][word] += before in english or after in english
+            out["beside_foreign"][word] += before in foreign or after in foreign
             out["hindi"][word] += hindi
     return out
 
@@ -1408,13 +1477,15 @@ def build(found, size, label, corpora=()):
             scores[word] += counts[form]
             forms[word][form] = forms[word].get(form, 0.0) + counts[form]
     found_words = set(induced) - set(kinds)
-    sounds = english_sounds(dictionaries)
-    english = {form for form, n in counts.items() if n >= ENGLISH_SEEN and marathi_sounds(form) & sounds}
-    context = corpus_context(corpora, found_words, claimers, english)
+    by_sound = english_sounds(dictionaries)
+    english = {form: words for form, n in counts.items() if n >= ENGLISH_SEEN for words in [english_words(form, by_sound)] if words}
+    held = {form for word in kinds if word in forms for form in forms[word]}
+    foreign = {form for form in english if form not in kinds and form not in held}
+    context = corpus_context(corpora, found_words, claimers, english, foreign)
     CONTEXT.clear()
     CONTEXT.update(context)
     DROPPED_WORDS.clear()
-    drop_noise(scores, forms, found_words, context, english, claimers)
+    drop_noise(scores, forms, found_words, context, english, claimers, pack_glosses(dictionaries))
     fold_into_higher(scores, forms, found_words, context)
 
     ranked = sorted(scores, key=lambda w: (-scores[w], w))[:size]
