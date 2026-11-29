@@ -4,8 +4,8 @@ Each course teaches one band of 100 words from the Gujarati word frequency list
 (`bands/<rankUpTo>.txt`: index, rank, word, its common forms). Course `gu-mini-0300` teaches ranks
 201–300 and may use every word ranked 1–300. Ten lessons, each introducing about ten of the band's
 words, so the course covers the band; a learner who finishes it knows the 300 most common words.
-`themes.tsv` gives each course its theme. The list has 4,859 words: the last course is `gu-mini-4900`
-(59 words).
+`themes.tsv` gives each course its theme. The list has 10,000 words: the last course is
+`gu-mini-10000`.
 
 ## The list
 
@@ -33,8 +33,13 @@ dictionary form in the `gu-en` pack, and its forms are listed after it. So:
   skip માં, નું and થી.
 - **Words without a dictionary entry**: the gu-en pack is small (about 6,000 words), so about 600
   everyday words it lacks were added to the list by hand (સાથે, દ્વારા, ઉપયોગ, ઘટના, યોજના, સમસ્યા,
-  સંખ્યા, મુખ્ય, વગેરે). `rank.py` shows them; check their meaning in a general dictionary before you
-  teach them, and teach the main sense.
+  સંખ્યા, મુખ્ય, વગેરે), and past rank 3600 the words the corpus shows are listed too (ચમકવું,
+  ફેલાવું, ધુમાડો, બાજરી; a causative is a word of its own: વગાડવું, બેસાડવું). `rank.py` shows them;
+  check their meaning in a general dictionary before you teach them, and teach the main sense.
+- **Ranks 1–3600 keep the order they were written with** (list fix 1); past 3600 the list was
+  rebuilt without most names, places, castes, English loans with a Gujarati word, Hindi, pieces and
+  other spellings; the words it ranks within 3600 that the old list lacked come first (ફેલાવું 3607,
+  ઘેરવું 3697; ચમકવું is 4304).
 - **List noise**: a few names rank as words (કુમાર, અશોક, પૂનમ, મમતા are also names; ભારત,
   ગુજરાત and the city names are not in the list), and some short words collect stray forms (ના, ને,
   પણ). Skip them.
@@ -86,7 +91,7 @@ lesson never needs another lesson to make sense.
     બતાવવું, સમજાવવું*);
   - ranks 2001–3000: longer joined sentences (*કારણ કે, પરંતુ, છતાં, તેમજ, તથા*); the written
     passive (*કામ શરૂ કરવામાં આવ્યું*); reported speech with કે (*તેણે કહ્યું કે …*);
-  - ranks 3001–4900 (C1 from 4100): a richer written register: the Sanskrit-derived (તત્સમ) words of
+  - ranks 3001–10000 (C1 from 4100): a richer written register: the Sanskrit-derived (તત્સમ) words of
     newspapers and books beside their everyday ones, made plain by context; a column, a letter, an
     interview, a short essay that weighs two sides; long sentences that stay easy to parse.
   After rank 1000 sentences get longer and dialogue can carry more of the story; a story may be told
