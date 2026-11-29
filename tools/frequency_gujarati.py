@@ -732,8 +732,18 @@ PROPER_AFTER = set("""
 """.split())
 GENITIVE_TAILS = ("નો", "ની", "નું", "ના", "નાં")
 # A word written solid is two (આતો, મોડીરાત્રે) when the sentences write its two words apart SOLID_APART times as often.
-SOLID_APART = 3.0
+SOLID_APART = 2.5
 SOLID_PART = 20
+# Each spelling key's words written SOLID_PART times or more, as the last build found them (for solid_apart).
+SOLID_SPELLINGS = {}
+# A word written apart from the next one, which the sentences also write solid with it (આદાન પ્રદાન, આદાનપ્રદાન; સેમિ
+# ફાઇનલ, સુપ્રીમ કોર્ટ), PIECE_JOINED of its times and cased less than PIECE_CASES of them, is a piece of compounds.
+PIECE_JOINED = 0.5
+PIECE_CASES = 0.1
+# The kinds of words that are words of their own after a word of no case (સુપ્રીમ કોર્ટ is none): verbs, pronouns, postpositions.
+GRAMMAR_KINDS = {"verb", "postp", "conj", "particle", "pron", "adv", "det", "prep", "num"}
+# And the particles written after a word (ભાગ્યે જ, આ તો, એક પણ).
+CLITICS = {"જ", "તો", "પણ", "ય", "યે"}
 SIGNS = {chr(c) for c in range(0x0ABC, 0x0AD0)} | {"ં", "ઁ", "ઃ"}
 
 
@@ -754,15 +764,17 @@ def splits(word):
     return [(word[:i], word[i:]) for i in range(1, len(word)) if word[i] not in SIGNS and i >= 1 and len(word) - i >= 2]
 
 
-def corpus_context(download, spelling, wanted, names, pairs, twins=frozenset()):
+def corpus_context(download, spelling, wanted, names, pairs, grammar=frozenset(), raw=None, twins=frozenset()):
     """
     For each word [wanted], how often the sentences have it: in all; after a title (TITLES), after or before one of [names],
-    before a word of place (PLACE_AFTER), in a Hindi sentence; and how often they have each of [pairs] (first -> seconds) apart,
-    and what is before and after [twins].
+    before a word of place (PLACE_AFTER), in a Hindi sentence, before a word of [grammar] or at the end; and how often they
+    have each of [pairs] (first -> seconds) apart, each word of [wanted] before a word it is also written solid with (by the
+    counts [raw]: આદાન પ્રદાન, આદાનપ્રદાન), and what is before and after [twins].
     """
-    keys = ("seen", "after_title", "after_name", "before_name", "before_place", "before_place_near", "hindi", "after_modifier")
+    keys = ("seen", "after_title", "after_name", "before_name", "before_place", "before_place_near", "hindi", "after_modifier",
+            "before_grammar")
     out = {key: defaultdict(int) for key in keys}
-    apart = defaultdict(int)
+    apart, joined = defaultdict(int), defaultdict(int)
     around = defaultdict(lambda: defaultdict(int))
     for kind, words in _sentences(download):
         if kind == "samachar":
@@ -783,10 +795,15 @@ def corpus_context(download, spelling, wanted, names, pairs, twins=frozenset()):
             out["before_place_near"][word] += after in PLACE_NEAR
             out["hindi"][word] += hindi
             out["after_modifier"][word] += before in PROPER_AFTER or before.endswith(GENITIVE_TAILS)
+            out["before_grammar"][word] += not after or after in grammar
+            if (raw is not None and after and after != word and after not in CASE_TAILS and after not in grammar
+                    and raw.get(word + after, 0) >= 2):
+                joined[(word, after)] += 1
             if word in twins:
                 around[word]["<" + before] += 1
                 around[word][">" + after] += 1
     out["apart"] = apart
+    out["joined"] = joined
     out["around"] = around
     return out
 
@@ -839,9 +856,44 @@ def corpus_noise(word, context, honoured, raw, induced=False, named=False):
                 and proper(word, raw, context)):
             return "name"
     n = raw.get(word, 0)
-    if n and any(context["apart"].get(cut, 0) >= SOLID_APART * n for cut in splits(word)):
+    if n and any(solid_apart(cut, context) >= SOLID_APART * n for cut in splits(word)):
         return "written solid"
     return None
+
+
+def solid_apart(cut, context):
+    """How often the sentences write the two words [cut] apart, in any of their spellings (SOLID_SPELLINGS) when of two
+    syllables (ખુબજ: ખૂબ જ, ખુબ જ)."""
+    first, second = cut
+    firsts = SOLID_SPELLINGS.get(spelling_key(first, nasals=False), ()) if syllables(first) >= 2 else ()
+    seconds = SOLID_SPELLINGS.get(spelling_key(second, nasals=False), ()) if syllables(second) >= 2 else ()
+    return sum(context["apart"].get((a, b), 0) for a in sorted(set(firsts) | {first}) for b in sorted(set(seconds) | {second}))
+
+
+def piece(word, context, raw):
+    """Whether [word] is a piece of compounds the sentences write apart (PIECE_JOINED)."""
+    seen = context["seen"].get(word, 0)
+    cases = sum(raw.get(f, 0) for f in name_forms(word) if f != word)
+    if seen < NAME_SEEN or cases >= PIECE_CASES * (cases + raw.get(word, 0)):
+        return False
+    joined = context["joined"]
+    apart = sum(n for (w, after), n in joined_after(word, joined) if raw.get(word + after, 0) >= max(2, 0.05 * n))
+    return apart >= PIECE_JOINED * seen
+
+
+def joined_after(word, joined):
+    """The (word, next word) counts of [joined] (corpus_context) for [word]."""
+    index = JOINED_INDEX.get(id(joined))
+    if index is None:
+        index = defaultdict(list)
+        for (w, after), n in sorted(joined.items()):
+            index[w].append(((w, after), n))
+        JOINED_INDEX.clear()
+        JOINED_INDEX[id(joined)] = index
+    return index.get(word, ())
+
+
+JOINED_INDEX = {}
 
 
 # A word the corpus has and the pack lacks (induce): a verb when INDUCED_FORMS of its telling forms by rule (VERB_TELLING:
@@ -1315,11 +1367,96 @@ def fold_found(induced, scores, totals, forms, noise, names, raw, around=None):
             holder[form] = target
 
 
-def drop_loans(words, induced, scores, entries, noise, by_sound):
+# English sounds as loose_key has them: Gujarati writes ʃ as શ્ય or શિય (સોશિયલ) and e and a alike (ડેવલપમેન્ટ). Only a
+# word with a letter of English loans (ENGLISH_LETTERS) or શ્ય, શિય, and none of no English loan, ધ or થ, sounds so.
+LOOSE_CONSONANTS = 3
+NOT_LOOSE = re.compile("[ઘઢણષૃઃળભખછઠતદધથ]|ક્ષ|જ્ઞ")
+LOOSE_LETTERS = re.compile("[ટડફઝઑૉઍૅ]|શિય|શ્ય")
+
+
+def loose_key(sounds):
+    """[sounds] (gujarati_sounds, ipa_sounds) with e as a, y after s, j, c and doubled letters left out."""
+    sounds = re.sub(r"(?<=[sjc])y(?=[aeiou])", "", sounds)
+    sounds = re.sub(r"y(?![aeiou])", "i", sounds).replace("e", "a")
+    return re.sub(r"(.)\1", r"\1", sounds)
+
+
+LOOSE_INDEX = {}
+
+
+def english_loose(word, by_sound, consonants=LOOSE_CONSONANTS):
+    """The words of the English list [word] sounds as by loose_key, when the key has [consonants] consonants at least."""
+    index = LOOSE_INDEX.get(id(by_sound))
+    if index is None:
+        index = defaultdict(set)
+        for sounds, english in by_sound.items():
+            index[loose_key(sounds)] |= english
+        LOOSE_INDEX.clear()
+        LOOSE_INDEX[id(by_sound)] = index
+    out = set()
+    if NOT_LOOSE.search(word) or not LOOSE_LETTERS.search(word) or word.endswith("વું"):
+        return out
+    for sounds in gujarati_sounds(word):
+        key = loose_key(sounds)
+        if len(re.sub("[aeiou]", "", key)) >= consonants:
+            out |= index.get(key, set())
+    return out
+
+
+# Two loans that sound as one English word (ડાયરેક્ટર, ડિરેક્ટર; પાઈલોટ, પાયલટ), each with a letter of English loans, are
+# one word, when each one's sound has LOAN_SPELLING_SOUNDS letters at least (કપ and કેપ, કટાર and કટ્ટર are not) or its
+# loose_key four consonants.
+LOAN_SPELLING_SOUNDS = 6
+
+
+def fold_loans(induced, scores, totals, forms, noise, by_sound):
+    """A loan found in the corpus that sounds as a commoner loan's English word is that loan's spelling: its forms go there."""
+    def sounded(word):
+        if (NATIVE_LETTERS.search(word) or not ENGLISH_LETTERS.search(word) or word.endswith("ું") or word in noise
+                or hand_made(word)):
+            return set()
+        out = {e for s in gujarati_sounds(word) if len(s) >= LOAN_SPELLING_SOUNDS for e in by_sound.get(s, ())}
+        return out | english_loose(word, by_sound, 4)
+    by_english = defaultdict(set)
+    for word in sorted(scores):
+        for e in sounded(word):
+            by_english[e].add(word)
+    for word in sorted(induced, key=lambda w: (scores.get(w, 0.0), w)):
+        if word not in scores:
+            continue
+        others = {o for e in sounded(word) for o in by_english[e] if o != word and o in scores and scores[o] > scores[word]}
+        if not others:
+            continue
+        target = max(others, key=lambda o: (scores[o], o))
+        scores[target] += scores.pop(word)
+        totals[target] += totals.pop(word)
+        for form, share in forms.pop(word).items():
+            forms[target][form] = forms[target].get(form, 0.0) + share
+
+
+# A loan the sentences write mostly before another word, uncased (LOAN_BOUND_HEAD of its times or less it is a word of its own:
+# cased, or before a verb, postposition or the end), is a word of English phrases (નેશનલ હાઈવે, સેન્ટ્રલ બેંક, ડેપ્યુટી
+# મેયર): left out when a word of the pack glossed so is LOAN_SYNONYM_BOUND times as common.
+LOAN_BOUND_HEAD = 0.3
+LOAN_SYNONYM_BOUND = 1.6
+
+
+def head_share(word, context, raw):
+    """How much of [word] the corpus writes as a word of its own: cased, or bare before a word of grammar or at the end."""
+    cases = sum(raw.get(f, 0) for f in name_forms(word) if f != word)
+    bare = raw.get(word, 0)
+    seen = context["seen"].get(word, 0)
+    if not bare + cases or not seen:
+        return 1.0
+    return (cases + bare * context["before_grammar"].get(word, 0) / seen) / (bare + cases)
+
+
+def drop_loans(words, induced, scores, entries, noise, by_sound, context=None, raw=None):
     """
     Leaves out the loans Gujarati has a commoner word for: a word of the pack glossed as the English word it sounds as, or one
     found in the corpus that sounds as an English word, when a word of the pack glossed so in its first two senses (not a loan
-    itself) is LOAN_SYNONYM times as common (ફેમીલી: પરિવાર, ડ્યુટી: ફરજ, રીસર્ચ: સંશોધન).
+    itself) is LOAN_SYNONYM times as common (ફેમીલી: પરિવાર, ડ્યુટી: ફરજ, રીસર્ચ: સંશોધન), or LOAN_SYNONYM_BOUND times when
+    the loan is a word of English phrases (LOAN_BOUND_HEAD: નેશનલ, રાષ્ટ્રીય; વર્લ્ડ, વિશ્વ).
     """
     glossed = defaultdict(set)
     for word in words:
@@ -1333,11 +1470,14 @@ def drop_loans(words, induced, scores, entries, noise, by_sound):
                             glossed[phrase].add(word)
     loans = {}
     for word in sorted(set(words) | set(induced)):
-        if word not in scores or word in LOANS_KEPT or hand_made(word) or NATIVE_LETTERS.search(word):
+        # A neuter in -ું is Gujarati's (ગાડું is no "garden").
+        if (word not in scores or word in LOANS_KEPT or hand_made(word) or NATIVE_LETTERS.search(word)
+                or word.endswith("ું")):
             continue
         if max(map(len, gujarati_sounds(word))) <= 3 and not ENGLISH_LETTERS.search(word):
             continue
-        sounded = english_words(word, by_sound)
+        bound = context is not None and head_share(word, context, raw) <= LOAN_BOUND_HEAD
+        sounded = english_words(word, by_sound) or (english_loose(word, by_sound) if bound else set())
         if word in words:
             sounded = {e for e in sounded if word in glossed.get(e, ())}
         if sounded:
@@ -1345,8 +1485,9 @@ def drop_loans(words, induced, scores, entries, noise, by_sound):
     for word, english in sorted(loans.items()):
         native = [w for e in english for w in glossed.get(e, ()) if w != word and w not in loans and w in scores]
         best = max(native, key=lambda w: (scores[w], w), default=None)
-        if best and scores[best] >= LOAN_SYNONYM * scores[word]:
-            noise[word] = f"loan ({'/'.join(sorted(english))}: {best})"
+        bound = context is not None and head_share(word, context, raw) <= LOAN_BOUND_HEAD
+        if best and scores[best] >= (LOAN_SYNONYM_BOUND if bound else LOAN_SYNONYM) * scores[word]:
+            noise[word] = f"loan{' in phrases' if bound else ''} ({'/'.join(sorted(english))}: {best})"
 
 
 def build(size, download, licence, dictionaries=DICTIONARIES):
@@ -1392,18 +1533,30 @@ def build(size, download, licence, dictionaries=DICTIONARIES):
     heads = set(words) | set(induced)
     maybe = {f for f in unexplained if raw.get(f, 0) >= INDUCED_BARE}
     wanted = {b for w in heads | maybe for b in name_bases(w)}
+    # The two words a word may be written solid of, in any of their spellings (ખુબજ: ખૂબ જ, ખુબ જ).
+    spelled_as = defaultdict(list)
+    for w in sorted(raw):
+        if raw[w] >= SOLID_PART:
+            spelled_as[spelling_key(w, nasals=False)].append(w)
     pairs = defaultdict(set)
     for w in sorted(heads | maybe):
         if "verb" not in words.get(w, ()) and not w.endswith("વું"):
             for a, b in splits(w):
-                if raw.get(a, 0) >= SOLID_PART and raw.get(b, 0) >= SOLID_PART:
-                    pairs[a].add(b)
+                for a2 in spelled_as.get(spelling_key(a, nasals=False), ()):
+                    for b2 in spelled_as.get(spelling_key(b, nasals=False), ()):
+                        pairs[a2].add(b2)
+    SOLID_SPELLINGS.clear()
+    SOLID_SPELLINGS.update(spelled_as)
+    # The words a word of no case is before when it is a word of its own: the verbs', pronouns', postpositions' and
+    # conjunctions' forms.
+    grammar = {f for w, ks in words.items() if ks & GRAMMAR_KINDS and not ks & {"noun", "adj"} for f in forms.get(w, ())}
+    grammar |= {w for w, ks in words.items() if ks & GRAMMAR_KINDS and not ks & {"noun", "adj"}} | CLITICS
     # Words a nasal tells apart from another, or not (ગાડું, ગાંડું; નિમણૂંક, નિમણૂક): what is around them tells.
     by_nasal = defaultdict(set)
     for w in sorted(heads | maybe):
         by_nasal[spelling_key(w)].add(w)
     twins = {w for group in by_nasal.values() if len({spelling_key(v, nasals=False) for v in group}) > 1 for w in group}
-    context = corpus_context(download, spelling, wanted, name_words, pairs, twins=twins)
+    context = corpus_context(download, spelling, wanted, name_words, pairs, grammar=grammar, raw=raw, twins=twins)
     english_common = english_sounds(dictionaries)
     indian, english_names = foreign_names(dictionaries)
     indian_keys = {spelling_key(w) for w in indian if len(w) >= 3}
@@ -1416,6 +1569,8 @@ def build(size, download, licence, dictionaries=DICTIONARIES):
                 continue
             found = w not in words
             why = corpus_noise(w, context, honoured, raw, induced=found, named=w in named)
+            if not why and "verb" not in words.get(w, ()) and not w.endswith("વું") and piece(w, context, raw):
+                why = "piece of a compound"
             if found and not why and letter_names(w):
                 why = "letters"
             if found and not why and (w in indian or spelling_key(w) in indian_keys):
@@ -1433,7 +1588,7 @@ def build(size, download, licence, dictionaries=DICTIONARIES):
     # The names found so (and the pack's words it has names of) tell more names: those after and before them.
     seen_noise = judged(heads, context)
     name_words |= set(named) | {b for w, why in seen_noise.items() if why.startswith("name") for b in name_bases(w)}
-    context = corpus_context(download, spelling, wanted, name_words, pairs, twins=twins)
+    context = corpus_context(download, spelling, wanted, name_words, pairs, grammar=grammar, raw=raw, twins=twins)
     seen_noise = judged(heads, context)
     CONTEXT.clear()
     CONTEXT.update({k: v for k, v in context.items() if k != "around"}, honoured=honoured, named=named)
@@ -1458,7 +1613,8 @@ def build(size, download, licence, dictionaries=DICTIONARIES):
             totals[word] += raw[form]
             forms[word][form] = forms[word].get(form, 0.0) + counts[form]
     fold_found(induced, scores, totals, forms, noise, left_out, raw, context["around"])
-    drop_loans(words, induced, scores, entries, noise, english_common)
+    fold_loans(induced, scores, totals, forms, noise, english_common)
+    drop_loans(words, induced, scores, entries, noise, english_common, context, raw)
     for word in noise:
         scores.pop(word, None)
     NOISE.clear()
