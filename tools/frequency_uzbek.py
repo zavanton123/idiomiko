@@ -408,6 +408,9 @@ def apertium_words(path):
             if kind is None or lemma != lemma.lower() or not WORD.fullmatch(lemma) or len(lemma) < 2:
                 continue
             words.setdefault(lemma + "moq" if kind == "verb" else lemma, set()).add(kind)
+            gloss = _GLOSS.search(line)
+            if gloss:
+                LEXICON_GLOSSES.setdefault(lemma + "moq" if kind == "verb" else lemma, []).append(gloss.group(1))
             if kind == "verb":
                 (guessed_verbs if _GUESSED.search(line) else hand_verbs).add(lemma)
             else:
@@ -441,6 +444,9 @@ def finite_forms(verb):
     return {s + "di", dative(s, "gan"), s + ("ydi" if vowel else "adi"), s + ("b" if vowel else "ib"), s + "moqda", s + "yapti"}
 
 
+# The English gloss the comment of an entry glossed by hand gives ("to pour"), and those glosses by word.
+_GLOSS = re.compile(r'!\s*(?:!\s*)?"([^"]+)"')
+LEXICON_GLOSSES = {}
 # A classifier's confidence, as the comment of the entries it filed gives it.
 _GUESSED = re.compile(r";\s*!\s*[01]\.\d+\s*$")
 
@@ -1032,6 +1038,198 @@ def reciprocal_base(verb, scores, pos):
 _PLURAL_SUBJECT = re.compile(r"of several people|each other|one another|together")
 
 
+# The letters texts type for another, mostly for want of the turned comma (koz, kumir, urug for koʻz, koʻmir, urugʻ) or as the
+# Cyrillic у for ў (obru for obroʻ), and k for q and x for h or h for x (yakin, jixat, uhlamoq).
+_RESPELT = {"o": ("o" + TURNED_COMMA,), "u": ("o" + TURNED_COMMA,), "g": ("g" + TURNED_COMMA,), "k": ("q",), "h": ("x",),
+            "x": ("h",)}
+
+
+def respellings(word, most=2):
+    """[word] as it would be spelled with up to [most] of the letters above set right, or a tutuq belgisi put in (talim)."""
+    out = set()
+
+    def walk(i, done, edits):
+        if i == len(word):
+            if edits:
+                out.add(done)
+            return
+        letter, after = word[i], word[i + 1:i + 2]
+        walk(i + 1, done + letter, edits)
+        if edits == most:
+            return
+        for fixed in _RESPELT.get(letter, ()):
+            if after != TURNED_COMMA:
+                walk(i + 1, done + fixed, edits + 1)
+        if 0 < i < len(word) - 1 and letter.isalpha() and after.isalpha() and TUTUQ not in done:
+            walk(i + 1, done + letter + TUTUQ, edits + 1)
+    walk(0, "", 0)
+    out.discard(word)
+    return out
+
+
+# How much commoner a word's right spelling must be than the word for it to be a misspelling of it.
+MISSPELT_SHARE = 25
+MISSPELT_GLOSSED = 3
+# The pack's glosses naming the word another spelling of (oʻltirmoq: "(variant of oʻtirmoq) to sit"), or one Uzbek has a
+# commoner word for (kofe: "synonym of qahva").
+_VARIANT = re.compile(r"^\((?:[a-z]+ )?variant of ([^\s)]+)\)|^(?:earlier|[A-Z][a-z]+(?: and [A-Z][a-z]+)?) form of ([^\s(“]+)")
+_SYNONYM = re.compile(r"^synonym of ([^\s(“:]+)")
+
+
+def _owners(scores, forms, words):
+    """Each form of [words] with the word it is counted for most."""
+    owner = {}
+    for word in words:
+        for form, share in forms[word].items():
+            if form not in owner or share > forms[owner[form]].get(form, 0) or (
+                    share == forms[owner[form]].get(form, 0) and word < owner[form]):
+                owner[form] = word
+    for word in words:
+        owner[word] = word
+    return owner
+
+
+def senses(word):
+    """[word]'s English senses, the pack's and the lexicon's (to pour, health)."""
+    keys = _gloss_keys(word)
+    for gloss in LEXICON_GLOSSES.get(word, ()):
+        keys.update(re.sub(r"^(?:to|a|an|the) ", "", g.strip().lower()) for g in re.split(r"[,;]", gloss) if g.strip())
+    return keys
+
+
+def misspelt_as(word, scores, forms, owner):
+    """
+    The word [word], one the pack lacks, is a misspelling of (soglik of sogʻliq, karash of qaramoq's qarash), or None: its right
+    spelling is MISSPELT_SHARE times as common, or MISSPELT_GLOSSED times where the lexicon glosses both alike (kocha "street",
+    koʻcha "street"). One glossed otherwise is a word (quymoq "to pour", not qoʻymoq "to put"; kul "to laugh", not qoʻl
+    "hand").
+    """
+    if word in PACK or word in OWN_WORDS:
+        return None
+    own_senses = senses(word)
+    best = None
+    for spelling in sorted(respellings(word)):
+        target = owner.get(spelling)
+        if not target or target == word:
+            continue
+        their = senses(target)
+        if own_senses and their and not own_senses & their:
+            continue
+        least = MISSPELT_GLOSSED if own_senses & their else MISSPELT_SHARE
+        # Against the word, or, if the right spelling is another word's form (qarash of qaramoq), against its own spelling.
+        mass, own = (scores[target], scores[word]) if spelling == target else (forms[target].get(spelling, 0), forms[word].get(word, 0))
+        if mass >= least * own and (best is None or mass > best[0]):
+            best = (mass, target)
+    return best and best[1]
+
+
+def pack_variant_of(word, owner):
+    """The word the pack's gloss says [word] is another spelling of (moshina of mashina, ximiya of kimyo), if one of the counts."""
+    for gloss in GLOSSES.get(word, ()):
+        match = _VARIANT.match(gloss)
+        if match:
+            target = owner.get(normalise(match.group(1) or match.group(2)).lower())
+            if target and target != word:
+                return target
+    return None
+
+
+def pack_synonym_of(word, owner):
+    """The word the pack's gloss says [word] is a synonym of (kofe of qahva, muzika of musiqa), if one of the counts."""
+    for gloss in GLOSSES.get(word, ()):
+        match = _SYNONYM.match(gloss)
+        if match:
+            target = owner.get(normalise(match.group(1)).lower())
+            if target and target != word:
+                return target
+    return None
+
+
+_INFLECTED = _NOMINAL | {"verb", "adv"}
+
+
+def inflections(word, kinds):
+    """
+    [word]'s inflected forms, with the particles: its cases, possessives, a verb's tenses, participles with their cases and
+    converbs in -ib (ichkaridan, bori, aytganday, toʻgʻrilab, endigi), but not the words made of it (yaxshilik, suvli,
+    oʻzbekcha, boruvchi, bormas) nor a verb's stem (yoz "summer", bosma "print").
+    """
+    made = {word + e for e in ("lik", "li", "siz", "cha", "chilik", "roq")} | noun_forms(word + "lik")
+    if "verb" in kinds and word.endswith("moq"):
+        s = word[:-3]
+        agent = s[:-1] + "uvchi" if s.endswith("i") else s[:-1] + "ovchi" if s.endswith("a") else s + ("vchi" if ends_in_vowel(s) else "uvchi")
+        # And its stem, present stem and aorist, often words of their own (bosma "print", qarata "towards", koʻtara "wholesale").
+        made |= {s, s + "ma", s + "a", s + "y", s + "ar", s + "r", s + "mas", agent} | noun_forms(agent)
+    plain = regular_forms(word, kinds) - made - {word}
+    # A word in -chi is a doer (yordamchi, qissachi), no form with the particle -chi.
+    return {c for f in plain | {word} for c in with_clitics(f) | {f} if not c.endswith("chi")} - made - {word}
+
+
+_STOP = set("to of a an the from as in on at by with for and or someone something be is it its all out".split())
+
+
+def _stems(word):
+    """The stems of the words of [word]'s glosses in the pack (from inside: inside; hearing: hear)."""
+    out = set()
+    for gloss in GLOSSES.get(word, ()):
+        for token in re.findall(r"[a-z]+", gloss.lower()):
+            if token in _STOP:
+                continue
+            for end in ("ly", "ing", "ed", "es", "s"):
+                if token.endswith(end) and len(token) - len(end) >= 3:
+                    token = token[:-len(end)]
+                    break
+            out.add(token)
+    return out
+
+
+def form_of(word, scores, pos, cache):
+    """
+    The commoner word of the counts [word] is an inflected form of (ichkaridan of ichkari, toʻgʻrilab of toʻgʻrilamoq, bori of
+    bor), the longest if several, or None. A word the pack glosses is that word's form only if a gloss shares a word with that
+    word's (ichkaridan "from inside", ichkari "inside"; not ertaga "tomorrow" of erta "morning", oqim "current" of oq "white");
+    and a noun or adjective of the pack spelled as a verb's form (tesha "adze", as tesh-'s converb) is a word.
+    """
+    if word.endswith("moq") or word in OWN_WORDS:
+        return None
+    nominal = word in PACK and bool(pos.get(word, set()) & {"noun", "adj"})
+    glossed = _stems(word)
+    for end in range(len(word) - 1, 1, -1):
+        stem = word[:end]
+        bases = [stem, stem + "moq"]
+        if stem.endswith("g"):
+            bases.append(stem[:-1] + "k")
+        if stem.endswith("g" + TURNED_COMMA):
+            bases.append(stem[:-2] + "q")
+        if stem.endswith("ma"):
+            bases.append(stem[:-2] + "moq")
+        for base in bases:
+            if base not in scores or base == word or scores[base] <= scores[word] or nominal and base.endswith("moq") or not (
+                    pos.get(base, set()) & _INFLECTED or base in NOMINAL_ALSO) or glossed and not glossed & _stems(base):
+                continue
+            if base not in cache:
+                cache[base] = inflections(base, pos.get(base, set()))
+            if word in cache[base]:
+                return base
+    return None
+
+
+# How much commoner than a loan a native word of one of its senses must be for the loan to be left out (sfera beside soha,
+# ministr beside vazir).
+LOAN_SHARE = 5
+# A borrowing from Russian, as its spelling tells: two consonants to begin it (planeta, sfera, krizis, zveno), ts for ц
+# (oppozitsiya, not muddatsiz), a hard sign (sʼezd, not sanʼat), ye, yu or yo after a consonant but n (schyot, not saryogʻ,
+# dunyo), or an ending in -lka, -tka, -chka, -shka, -ika, -nt, -kt, -str, -nik, -izm or -iya (butilka, pechka, ekonomika,
+# remont, konflikt, ministr, xolodilnik, kollegiya; but ont "oath", miya "brain", and the Arabic soniya, saviya, qariya).
+_RUSSIAN = re.compile(r"^(?![sc]h|ng)[bcdfghjklmnpqrstvxz]{2}|ts(?:iy|io|e|$)|[bcdfgjklmnpqrstvxz]ʼ(?:e|y[aou])"
+                      r"|[bcdfgjklmpqrstvxz]y(?:[eu]|o(?![" + TURNED_COMMA + "gq]))|[lt]ka$|[cs]hka$|ika$|..nt$|kt$|str$|nik$|izm$"
+                      r"|..[bcfgjklmpstxz]iya$|[bcdfgjklmnprstvxz][nvrd]iya$")
+
+
+def looks_russian(word):
+    return bool(_RUSSIAN.search(word))
+
+
 def _gloss_keys(word):
     keys = set()
     for gloss in GLOSSES.get(word, ()):
@@ -1043,11 +1241,40 @@ def _gloss_keys(word):
     return keys
 
 
+def _natives(words):
+    """The native words of the pack among [words] (in their order) by each sense."""
+    index = {}
+    for word in words:
+        if word in PACK and not looks_russian(word):
+            for key in _gloss_keys(word):
+                index.setdefault(key, []).append(word)
+    return index
+
+
+def native_for(word, scores, natives, pos):
+    """
+    The commoner native word of the pack of the kind and with a sense of the Russian loan [word] (soha for sfera, vazir for
+    ministr), or None.
+    """
+    if word not in PACK or not looks_russian(word):
+        return None
+    kinds = pos.get(word, set()) & _OWN_KINDS
+    found = [w for key in sorted(_gloss_keys(word)) for w in natives.get(key, ()) if w != word and w in scores
+             and kinds & pos.get(w, set())]
+    best = max(found, key=lambda w: (scores[w], w), default=None)
+    return best if best and scores[best] >= LOAN_SHARE * scores[word] else None
+
+
+# The words the rules miss.
+NOISE = set()
+
 
 def fold(scores, forms, pos, weights):
     """
     After the counting: a word's count is only its uses as that word. Halves of pairs (PIECE_SHARE) and names (NAMED_SHARE) count
-    their other uses; a -la verb's forms spelled as its noun's plural are the noun's; and a reciprocal verb goes to its base.
+    their other uses; a -la verb's forms spelled as its noun's plural are the noun's; a reciprocal verb, a variant the pack
+    names and an inflected form of a commoner word go to that word; a misspelling, a Russian loan with a commoner native word of
+    its sense, a synonym the pack names of a commoner word and NOISE are no words of the list.
     """
     words = sorted(scores, key=lambda w: (-scores[w], w))[:CANDIDATES]
     touched = set()
@@ -1061,20 +1288,47 @@ def fold(scores, forms, pos, weights):
     for word in moved:
         scores[word] = sum(forms[word].values())
     touched |= moved
-    into, dropped = {}, {}
+    owner = _owners(scores, forms, words)
+    natives = _natives(words)
+    cache = {}
+    into, dropped, inflected = {}, {}, set()
     for word in words:
+        if word in NOISE:
+            dropped[word] = "noise"
+            continue
         target = None
         if word.endswith("moq") and "verb" in pos.get(word, ()):
             target = reciprocal_base(word, scores, pos)
+        target = target or pack_variant_of(word, owner)
+        if target is None:
+            target = form_of(word, scores, pos, cache)
+            if target:
+                inflected.add(word)
         if target and target in scores:
             into[word] = target
+            continue
+        why = None
+        for rule, test in (("misspelt", lambda: misspelt_as(word, scores, forms, owner)),
+                           ("loan", lambda: native_for(word, scores, natives, pos)), ("synonym", lambda: pack_synonym_of(word, owner))):
+            if why:
+                break
+            other = test()
+            why = other and f"{rule} {other}"
+        if why:
+            dropped[word] = why
     FOLDED.clear()
     for word in sorted(into):
         target, seen = into[word], {word}
         while target in into and target not in seen:
             seen.add(target)
             target = into[target]
-        for form, share in forms[word].items():
+        if target in dropped:
+            dropped[word] = "of " + target
+            continue
+        # An inflected form brings itself and its particles (ichkaridanmi), not the forms made of it as of a word (uzasidan).
+        carried = forms[word] if word not in inflected else {
+            f: c for f, c in forms[word].items() if f == word or f in with_clitics(word)}
+        for form, share in carried.items():
             forms[target][form] = forms[target].get(form, 0) + share
         FOLDED[word] = target
         touched.add(target)
