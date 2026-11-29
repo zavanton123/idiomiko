@@ -1448,7 +1448,8 @@ def fold_found(induced, scores, totals, forms, noise, names, raw, around=None, s
                     noise[word] = "a name's form"
                     break
                 other = stem if stem in scores else holder.get(stem)
-                if other and other != word and other in scores:
+                # A pronoun's forms are its own (PRONOUNS): શોમાં "in the show" is no શું's.
+                if other and other != word and other in scores and other not in PRONOUNS:
                     target = other
                     break
                 # A locative or ablative (ભારતભરમાં, ધામધૂમથી) is a form, of a word the list has or not; a genitive or
