@@ -825,6 +825,12 @@ SPELLING_SIGNS = str.maketrans({"ਣ": "ਨ", "ੀ": "ਿ", "ੂ": "ੁ", "ੜ":
 # A noun's feminine (ਸ਼ੇਰਨੀ, ਨੌਕਰਾਣੀ, ਸਾਥਣ), or another in -ਾ or -ੀ (ਕੁਆਰਾ, ਕੁਆਰੀ; ਮੰਜਾ, ਮੰਜੀ; ਥੈਲਾ, ਥੈਲੀ), glossed alike.
 FEMININE_TAILS = ("ਣੀ", "ਨੀ", "ਾਣੀ", "ਆਣੀ", "ਣ")
 FEMININE_GLOSS = re.compile(r"\b(female|feminine|woman|women|wife|girl|daughter|lioness|tigress|hen|maid\w*|mare|she)\b")
+# A word written as two listed words joined (ਦੇਸ਼ਭਗਤ, ਰੇਲਗੱਡੀ, ਮਾਨਵਵਾਦੀ, ਨਾਪਸੰਦ), each COMPOUND_PART letters or more (or one of
+# SHORT_PARTS), is no word of its own.
+COMPOUND_PART = 3
+SHORT_PARTS = {"ਨਾ", "ਜਨ", "ਮਨ"}
+# A gloss that names a letter or sign of the script (ਕੱਕਾ, ਖੱਖਾ, ਕੰਨਾ): a word with no other sense is no word for the courses.
+LETTER_GLOSS = re.compile(r"(?i)\bthe [a-z-]+ (letter|diacritic)\b|\bdiacritics? (of|used)\b")
 # A gloss that calls the word another's form.
 FORM_OF = re.compile(r"^(?!nuqtaless)(?:[a-z/ ,-]+ )?(?:stem|plural|oblique|form|infinitive|participle|adjective|inflection)"
                      r"[a-z/ ,-]* of (\S+)")
@@ -855,8 +861,8 @@ def _tidy(scores, forms, pos, dictionaries, sentences, seen, known):
     """
     The last of the folding, in place: a misspelling or a form the pack glosses so (FORM_OF), a loan's other spelling
     (ENGLISH_SPELLING), a word's other spelling glossed alike (spelling_key), a verb's oblique infinitive, perfective or
-    stem (ਰੋਣ, ਸੜਿਆ, ਭਿੱਜ) and a noun's feminine or other gender (FEMININE_TAILS) go to the commoner word. TIDIED tells
-    what went where.
+    stem (ਰੋਣ, ਸੜਿਆ, ਭਿੱਜ) and a noun's feminine or other gender (FEMININE_TAILS) go to the commoner word; letters' names
+    (LETTER_GLOSS) and words written as two (COMPOUND_PART) are left out. TIDIED tells what went where.
     """
     TIDIED.clear()
     glossed, _ = gloss_words(dictionaries)
@@ -960,6 +966,25 @@ def _tidy(scores, forms, pos, dictionaries, sentences, seen, known):
             gloss = " ".join(firsts.get(word, []) + firsts.get(other, [])).lower()
             if gendered(word, other) and (_glossed_alike(first_stems(word), first_stems(other)) or FEMININE_GLOSS.search(gloss)):
                 into(word, other, "gender")
+                break
+    # Letters' names.
+    with sqlite3.connect(os.path.join(dictionaries, "pa-en.sqlite")) as db:
+        senses = {}
+        for word, entry in db.execute("SELECT word_lc, senses FROM entries ORDER BY id"):
+            senses.setdefault(word, []).extend(g for s in json.loads(entry) for g in s.get("glosses", [])[:1])
+    for word in order():
+        if senses.get(word) and all(LETTER_GLOSS.search(g) for g in senses[word]):
+            drop(word, "letter")
+    # Words written as two.
+    for word in order():
+        if "verb" in pos.get(word, ()):
+            continue
+        for i in range(2, len(word) - 1):
+            a, b = word[:i], word[i:]
+            whole = not a.endswith("੍") and b[0] not in VOWEL_SIGNS + BINDI + TIPPI + ADDAK + NUKTA + "੍"
+            if whole and (len(a) >= COMPOUND_PART or a in SHORT_PARTS) and len(b) >= COMPOUND_PART and not b.endswith(
+                    ("ਨਾ", "ਣਾ")) and a in scores and b in scores:
+                drop(word, f"compound {a}+{b}")
                 break
 
 
