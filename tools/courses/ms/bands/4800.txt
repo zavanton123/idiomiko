@@ -1,100 +1,100 @@
-1	4701	ara	arai arakan aranya
-2	4702	kekangan	
-3	4703	sepatu	bersepatu sepatuku sepatumu sepatunya
-4	4704	ekspres	mengekspreskan
-5	4705	amali	
-6	4706	leka	lekai melekakan
-7	4707	pribumi	mempribumikan
-8	4708	radioaktif	beradioaktif
-9	4709	talk	
-10	4710	penapis	penapisnya
-11	4711	kelar	berkelar dikelar kelarlah mengelar mengelarkan mengelarku mengelarnya
-12	4712	naskhah	naskhahnya senaskhah
-13	4713	surai	bersurai disuraikan menyurai menyuraikan suraikan
-14	4714	pungutan	pungutannya
-15	4715	lintang	melintang melintangi
-16	4716	kiriman	berkiriman kirimanmu kirimannya
-17	4717	buas	buasnya
-18	4718	ustazah	asatizah
-19	4719	tel	teli
-20	4720	bonda	bondanya
-21	4721	antik	antikmu antiknya
-22	4722	motel	motelnya
-23	4723	kesucian	kesucianmu kesuciannya
-24	4724	er	
-25	4725	saban	
-26	4726	ekspresi	berekspresi ekspresikan ekspresikanlah ekspresinya mengekspresikan
-27	4727	kudus	dikuduskan dikuduskanlah menguduskan menguduskannya
-28	4728	sembur	disembur disemburkan menyembur menyemburkan menyemburnya semburkan semburkannya
-29	4729	kacukan	mengacukankan
-30	4730	genap	digenapi digenapkan genapi genapkan genaplah genapnya menggenapkan
-31	4731	bangang	
-32	4732	kabul	dikabulkan kabuli kabulkan kabulkanlah mengabulkan mengabulkannya mengkabulkan
-33	4733	iri	
-34	4734	intai	diintai mengintai mengintaiku mengintaimu mengintainya
-35	4735	pemadam	
-36	4736	saksama	
-37	4737	dahan	berdahan dahannya
-38	4738	pembetulan	
-39	4739	gerabak	gerabaknya
-40	4740	mintak	
-41	4741	takwa	bertakwa bertakwalah takwanya
-42	4742	kecap	dikecap dikecapi dikecapinya kecapi kecapinya kecaplah
-43	4743	ihsan	
-44	4744	pengesanan	
-45	4745	terbaring	
-46	4746	nekad	bernekad nekadnya
-47	4747	penawaran	penawaranmu penawarannya
-48	4748	aktor	aktornya
-49	4749	kubah	berkubah kubahnya
-50	4750	semi	bersemi
-51	4751	robek	dirobek merobek merobekkan merobekmu merobeknya robekkan robeklah
-52	4752	kurun	berkurun kurunnya
-53	4753	antena	antenanya
-54	4754	susut	disusutkan menyusut menyusutkan susutnya
-55	4755	ilusi	berilusi ilusinya
-56	4756	peronda	
-57	4757	dayang	dayangku dayangnya
-58	4758	penghantar	penghantarnya
-59	4759	bazar	
-60	4760	kondisi	kondisiku kondisimu kondisinya
-61	4761	kolesterol	berkolesterol kolesterolku kolesterolnya
-62	4762	bidadari	bidadariku bidadarinya
-63	4763	lembaran	lembarannya
-64	4764	gelung	bergelung
-65	4765	titisan	titisannya
-66	4766	lambai	dilambaikan lambaikan lambailah melambai melambaikan melambaikannya
-67	4767	bilal	bilalnya
-68	4768	pergolakan	
-69	4769	tersirat	tersiratnya
-70	4770	delima	
-71	4771	aib	aibkan aibnya diaibkan mengaib mengaibkan mengaibkannya
-72	4772	janggal	janggalkan janggalnya menjanggalkan
-73	4773	kerat	berkerat dikerat keratkah keratlah keratnya sekerat
-74	4774	perilaku	berperilaku berperilakulah perilakunya
-75	4775	ketetapan	ketetapannya
-76	4776	tesis	tesisku tesismu tesisnya
-77	4777	kepenggunaan	kepenggunaannya
-78	4778	deras	berderas derasnya
-79	4779	pengimbas	pengimbasmu
-80	4780	has	hasi hasilah haslah
-81	4781	perbatasan	perbatasannya perbatasanpun
-82	4782	pelita	pelitanya
-83	4783	penyapu	penyapukah penyapumu penyapunya
-84	4784	sosej	sosejnya
-85	4785	simen	bersimen disimen simennya
-86	4786	busana	berbusana
-87	4787	momentum	momentumnya
-88	4788	takrif	ditakrif ditakrifkan menakrif menakrifkan menakrifkannya mentakrif mentakrifkan takrifkan
-89	4789	tapis	bertapis ditapis menapis menapiskan menapiskannya menapisnya tapiskan tapiskannya
-90	4790	sembarangan	
-91	4791	sat	mengesat sati
-92	4792	sandiwara	bersandiwara sandiwaramu sandiwaranya
-93	4793	halia	
-94	4794	desakan	desakannya
-95	4795	kalsium	berkalsium kalsiumnya
-96	4796	silver	
-97	4797	fly	
-98	4798	penguat	
-99	4799	lokap	dilokap
-100	4800	tahir	
+1	4701	jerebu	jerebu berjerebu
+2	4702	sandaran	sandaran sandarannya bersandaran sandaranku
+3	4703	julang	julang menjulang dijulang menjulangnya
+4	4704	madrasah	madrasah madrasahnya
+5	4705	seret	seret diseret menyeret menyeretnya menyeretku menyeretmu diseretkan seretlah
+6	4706	sek	sek seki
+7	4707	kompaun	kompaun dikompaun mengkompaun
+8	4708	aluan	aluan aluannya
+9	4709	berontak	berontak memberontak berontaklah berontaknya memberontakkah
+10	4710	rebah	rebah rebahkan merebahkan rebahlah merebahkannya
+11	4711	kursi	kursi kursimu kursinya dikursi
+12	4712	kor	kor kori berkor
+13	4713	hentian	hentian menghentian
+14	4714	komprehensif	komprehensif
+15	4715	danau	danau danaunya
+16	4716	bestari	bestari membestarikan
+17	4717	bioteknologi	bioteknologi bioteknologinya
+18	4718	kontena	kontena
+19	4719	sakura	sakura sakurai
+20	4720	angsa	angsa
+21	4721	kol	kol
+22	4722	toleransi	toleransi bertoleransi mentoleransi ditoleransi toleransinya menoleransi
+23	4723	balak	balak dibalak membalak
+24	4724	dayung	dayung mendayung berdayung dayungnya dayunglah
+25	4725	akrab	akrab mengakrabkan akrabnya
+26	4726	gagak	gagak gagaknya
+27	4727	tunggakan	tunggakan tunggakannya
+28	4728	cetek	cetek ceteknya
+29	4729	yuk	yuk
+30	4730	selendang	selendang selendangmu berselendang
+31	4731	jerat	jerat menjerat terjerat menjeratku menjeratnya jeratnya dijerat menjeratmu
+32	4732	piagam	piagam piagamnya berpiagam dipiagamkan
+33	4733	kelamin	kelamin kelaminnya berkelamin kelaminmu
+34	4734	majistret	majistret
+35	4735	defendan	defendan
+36	4736	pembaziran	pembaziran
+37	4737	cabul	cabul mencabul mencabuli dicabul dicabuli mencabulnya
+38	4738	buntu	buntu buntunya membuntukan
+39	4739	pangkal	pangkal pangkalnya dipangkal
+40	4740	kesempurnaan	kesempurnaan kesempurnaannya
+41	4741	setem	setem setemku bersetem
+42	4742	adakala	adakala adakalanya
+43	4743	gemuruh	gemuruh bergemuruh
+44	4744	insaf	insaf menginsafi menginsafkan insafi insaflah diinsafi insafilah menginsafinya
+45	4745	sarat	sarat saratkan
+46	4746	ghairah	ghairah mengghairahkan ghairahnya berghairah
+47	4747	batalion	batalion berbatalion
+48	4748	kaunselor	kaunselor
+49	4749	tren	tren bertren
+50	4750	gencatan	gencatan
+51	4751	produktif	produktif
+52	4752	tampal	tampal ditampal menampal tampalkan menampalkan menampalkannya menampalnya ditampalkan bertampal tampalkannya tampalnya
+53	4753	rangsangan	rangsangan
+54	4754	dobi	dobi mendobi dobinya
+55	4755	pesisir	pesisir
+56	4756	acu	acu mengacu mengacukan acukan diacukan diacu acukannya mengacukankan
+57	4757	dusun	dusun
+58	4758	klasifikasi	klasifikasi diklasifikasikan mengklasifikasikan diklasifikasi klasifikasikan mengklasifikasikannya mengklasifikasi diklasifikasikannya
+59	4759	penyair	penyair penyairnya
+60	4760	penganalisis	penganalisis penganalisisku
+61	4761	tubi	tubi bertubi
+62	4762	senat	senat
+63	4763	sekala	sekala sekalai bersekala
+64	4764	abstrak	abstrak diabstrak mengabstrak
+65	4765	kemurungan	kemurungan
+66	4766	stres	stres stresnya
+67	4767	cenderamata	cenderamata
+68	4768	kicap	kicap
+69	4769	obor	obor obornya
+70	4770	pelaut	pelaut pelautku
+71	4771	karun	karun karunnya karunkah karunku
+72	4772	kepulauan	kepulauan
+73	4773	agihan	agihan agihannya
+74	4774	melancong	melancong melancongkah
+75	4775	patriotik	patriotik patriotiknya
+76	4776	kerani	kerani
+77	4777	gugup	gugup gugupnya
+78	4778	penternak	penternak penternakkan
+79	4779	tuisyen	tuisyen
+80	4780	pungut	pungut memungut dipungut memungutnya pungutnya dipungutnya
+81	4781	berpuluh	berpuluh
+82	4782	bingkai	bingkai berbingkai dibingkaikan bingkainya dibingkai membingkai membingkaikan
+83	4783	pelacuran	pelacuran
+84	4784	seumpamanya	seumpamanya
+85	4785	konvensional	konvensional
+86	4786	dibelasah	dibelasah
+87	4787	perkiraan	perkiraan perkiraannya perkiraanku perkiraanmu
+88	4788	tergelincir	tergelincir tergelincirnya tergelincirlah
+89	4789	terkutuk	terkutuk terkutuklah terkutuknya
+90	4790	kabul	kabul mengabulkan dikabulkan kabulkan terkabul kabulkanlah mengabulkannya mengkabulkan kabuli
+91	4791	kaliber	kaliber berkaliber
+92	4792	publisiti	publisiti dipublisitikan
+93	4793	patik	patik
+94	4794	ekuiti	ekuiti ekuitinya
+95	4795	terperdaya	terperdaya terpedaya
+96	4796	transit	transit
+97	4797	subahat	subahat bersubahat subahatnya menyubahati disubahati bersubahatnya subahatmu
+98	4798	bakul	bakul bakulnya dibakul bakulmu
+99	4799	sambilan	sambilan sambilannya
+100	4800	lulusan	lulusan lulusannya

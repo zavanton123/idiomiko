@@ -1,41 +1,100 @@
-1	9301	akang	
-2	9302	ciu	
-3	9303	kecanggungan	
-4	9304	biul	
-5	9305	baui	membauimu
-6	9306	kenyaringan	
-7	9307	latak	
-8	9308	koyote	
-9	9309	borjuis	borjuismu
-10	9310	gerobok	
-11	9311	rungutnya	merungutnya
-12	9312	gawak	
-13	9313	asuk	
-14	9314	abilah	
-15	9315	abras	
-16	9316	acang	
-17	9317	adenium	
-18	9318	akhdar	
-19	9319	asta	
-20	9320	babur	
-21	9321	banji	
-22	9322	bawat	
-23	9323	beka	
-24	9324	benuang	
-25	9325	bodok	
-26	9326	boga	
-27	9327	daksina	
-28	9328	danta	
-29	9329	egosentrik	
-30	9330	erbium	
-31	9331	ewah	
-32	9332	ha3	
-33	9333	hartal	
-34	9334	ibun	
-35	9335	jelu	
-36	9336	layang-layang	kelayang
-37	9337	keterancaman	
-38	9338	konven	
-39	9339	kuap	
-40	9340	bigami	
-41	9341	diskriminasikan	didiskriminasikan
+1	9301	hurung	hurung dihurung menghurung dihurungi
+2	9302	susila	susila bersusila
+3	9303	informal	informal
+4	9304	kepah	kepah
+5	9305	sentakan	sentakan
+6	9306	mawas	mawas mawasnya
+7	9307	kepul	kepul berkepul mengepul
+8	9308	kelalang	kelalang
+9	9309	nirmala	nirmala
+10	9310	menyahaktifkan	menyahaktifkan
+11	9311	tir	tir
+12	9312	abrar	abrar
+13	9313	gubra	gubra
+14	9314	kolonialisme	kolonialisme
+15	9315	penyajian	penyajian
+16	9316	morbiditi	morbiditi
+17	9317	hipotermia	hipotermia
+18	9318	inang	inang
+19	9319	hidroksida	hidroksida
+20	9320	ultrabunyi	ultrabunyi
+21	9321	abalone	abalone abalon
+22	9322	raksa	raksa
+23	9323	rasisme	rasisme
+24	9324	restorasi	restorasi direstorasi
+25	9325	kelimpahan	kelimpahan
+26	9326	prisma	prisma
+27	9327	sesium	sesium
+28	9328	sesaran	sesaran bersesaran
+29	9329	bakawali	bakawali
+30	9330	ruyung	ruyung
+31	9331	diversiti	diversiti
+32	9332	farmakologi	farmakologi
+33	9333	tukil	tukil menukilkan menukil
+34	9334	jengkal	jengkal menjengkal
+35	9335	misalan	misalan misalannya
+36	9336	kastard	kastard
+37	9337	pelipat	pelipat
+38	9338	halkum	halkum
+39	9339	kanyon	kanyon
+40	9340	ungka	ungka mengungkai ungkai
+41	9341	tahil	tahil
+42	9342	kedok	kedok kedoknya
+43	9343	pencair	pencair
+44	9344	olak	olak berolak
+45	9345	implementasikan	implementasikan diimplementasikan
+46	9346	pungguk	pungguk
+47	9347	karburetor	karburetor karburetornya
+48	9348	penganggaran	penganggaran
+49	9349	boron	boron
+50	9350	interviu	interviu diinterviu
+51	9351	kaviti	kaviti
+52	9352	keabnormalan	keabnormalan
+53	9353	ultraungu	ultraungu
+54	9354	gesek	gesek menggesek gesekku
+55	9355	ganu	ganu
+56	9356	amang	amang
+57	9357	lamina	lamina berlamina
+58	9358	salir	salir disalirkan menyalirkan disalir
+59	9359	nyiru	nyiru
+60	9360	tamban	tamban
+61	9361	abstraksi	abstraksi
+62	9362	petola	petola
+63	9363	aikido	aikido
+64	9364	poliester	poliester
+65	9365	kepiting	kepiting
+66	9366	kompartmen	kompartmen
+67	9367	pemalar	pemalar pemalarnya
+68	9368	kemunafikan	kemunafikan kemunafikannya
+69	9369	katod	katod
+70	9370	lanca	lanca
+71	9371	langau	langau
+72	9372	tepus	tepus
+73	9373	jata	jata
+74	9374	tayamum	tayamum bertayamum tayamumnya
+75	9375	pemasaan	pemasaan pemasaannya
+76	9376	fotograf	fotograf difotograf
+77	9377	pandemik	pandemik
+78	9378	tray	tray
+79	9379	daing	daing
+80	9380	besan	besan berbesan besanku
+81	9381	sakar	sakar sagar
+82	9382	kerehatan	kerehatan
+83	9383	filologi	filologi
+84	9384	upih	upih
+85	9385	puspa	puspa
+86	9386	riyal	riyal
+87	9387	lokan	lokan
+88	9388	jerayawara	jerayawara
+89	9389	lamin	lamin melamin
+90	9390	colek	colek mencolek
+91	9391	diarea	diarea
+92	9392	tatal	tatal menatal
+93	9393	penghitung	penghitung
+94	9394	gedang	gedang
+95	9395	karsinogen	karsinogen
+96	9396	autokratik	autokratik
+97	9397	horizontal	horizontal
+98	9398	serombong	serombong
+99	9399	sibernetik	sibernetik
+100	9400	lembayung	lembayung

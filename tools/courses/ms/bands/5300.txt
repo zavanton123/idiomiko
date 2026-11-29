@@ -1,100 +1,100 @@
-1	5201	penyusunan	penyusunannya
-2	5202	mercu	
-3	5203	tercipta	terciptalah terciptanya
-4	5204	pelopor	dipelopori dipeloporinya memelopori mempelopori mempeloporinya pelopornya
-5	5205	pendiam	pendiamku pendiamnya
-6	5206	slip	slipnya
-7	5207	karma	karmaku karmanya
-8	5208	kemerosotan	kemerosotannya
-9	5209	ion	berion mengion
-10	5210	eden	
-11	5211	julat	berjulat julatnya
-12	5212	lumrah	lumrahnya
-13	5213	hikayat	
-14	5214	saka	
-15	5215	perangkaan	perangkaannya
-16	5216	keampunan	keampunanmu keampunannya
-17	5217	kapur	berkapur mengapur
-18	5218	woi	
-19	5219	kelola	dikelola dikelolakan kelolakan mengelola mengelolakan mengelolanya
-20	5220	piatu	piatunya
-21	5221	obesiti	
-22	5222	navigasi	dinavigasi menavigasi menavigasikan
-23	5223	viva	
-24	5224	belaka	
-25	5225	lembik	lembiklah melembikkan
-26	5226	habitat	berhabitat habitatnya
-27	5227	gempak	menggempakkan
-28	5228	zed	
-29	5229	radang	meradang
-30	5230	luruh	meluruh
-31	5231	faks	difaks difakskan faksi fakskan fakskannya
-32	5232	dermawan	dermawani dermawannya
-33	5233	galah	bergalah
-34	5234	perokok	
-35	5235	duniawi	
-36	5236	cerewet	
-37	5237	indra	
-38	5238	keruntuhan	keruntuhannya
-39	5239	percikan	berpercikan percikannya
-40	5240	emosional	emosionalnya
-41	5241	besbol	besbolnya
-42	5242	cela	celaku celanya dicela mencela mencelakan mencelaku mencelamu
-43	5243	melati	
-44	5244	bakau	bakaunya
-45	5245	penyamun	
-46	5246	jisim	berjisim jisimnya
-47	5247	mikrofon	bermikrofon
-48	5248	lebur	dilebur dileburkan leburkan leburnya melebur meleburkan meleburku
-49	5249	terjawab	terjawabnya
-50	5250	abah	aba abahku abahnya abakan abaku diabai mengabai
-51	5251	zaitun	
-52	5252	donat	donatnya
-53	5253	setimpal	setimpalnya
-54	5254	terpesona	
-55	5255	lumus	
-56	5256	sauna	bersauna saunanya
-57	5257	pemabuk	
-58	5258	kadet	
-59	5259	zink	seng zinki
-60	5260	cangkuk	bercangkuk cangkukkan cangkuknya dicangkuk mencangkuk
-61	5261	potret	dipotretkan memotret memotretkan memotretku memotretnya potretkan potretnya
-62	5262	paranormal	
-63	5263	tetas	ditetas ditetaskan menetas menetaskan
-64	5264	pendam	dipendam dipendamkan dipendamkannya memendam memendamkan memendamnya pendamkan pendamkannya
-65	5265	keringat	berkeringat keringatku keringatnya
-66	5266	lotus	
-67	5267	lipatan	lipatannya
-68	5268	sedari	sedarilah sedarinya
-69	5269	syirik	bersyirik mensyirikkan
-70	5270	hop	
-71	5271	galian	kelian
-72	5272	penuaan	
-73	5273	deskriptif	
-74	5274	karung	berkarung karungnya mengarungi mengarungkan
-75	5275	dengkur	berdengkur mendengkur
-76	5276	pemakan	pemakannya
-77	5277	ketuhar	
-78	5278	bankrap	bangkrap bankrapkan membangkrapkan membankrapkan
-79	5279	bridge	
-80	5280	geram	geramnya menggeram
-81	5281	dagu	berdagu daguku dagumu dagunya didagu
-82	5282	pondan	pondani pondanlah
-83	5283	legasi	legasinya
-84	5284	perebutan	
-85	5285	pembungkusan	pembungkusannya
-86	5286	pengusiran	
-87	5287	pembela	pembelanya
-88	5288	lusa	
-89	5289	ungkit	diungkit diungkitkan mengungkit mengungkitkan mengungkitkannya mengungkitnya ungkitkan
-90	5290	mina	
-91	5291	aktres	
-92	5292	maskot	maskotnya
-93	5293	penilai	penilainya
-94	5294	banci	dibanci membanci
-95	5295	ternama	
-96	5296	ketiak	tiak
-97	5297	kelenjar	berkelenjar kelenjarnya
-98	5298	parameter	berparameter parameternya
-99	5299	celana	bercelana celanaku celanamu celananya
-100	5300	kondom	
+1	5201	susup	susup menyusup menyusupkan menyusupi susupkan susupi
+2	5202	genggam	genggam menggenggam digenggam digenggamnya genggamlah genggamkan menggenggamnya genggami menggenggamkan genggamnya menggenggamku
+3	5203	relatif	relatif relatifnya relatifi
+4	5204	tukul	tukul tukulnya menukul tukulkan
+5	5205	adunan	adunan adunannya
+6	5206	penyusuan	penyusuan
+7	5207	lantang	lantang lantangnya lantangkan
+8	5208	skru	skru diskrukan diskru skrunya skrukan
+9	5209	imbuhan	imbuhan imbuhannya berimbuhan
+10	5210	perikatan	perikatan
+11	5211	tadah	tadah menadah ditadah tadahkan
+12	5212	bomoh	bomoh bomohnya
+13	5213	auditorium	auditorium
+14	5214	oral	oral mengoral
+15	5215	langsir	langsir langsirnya berlangsir
+16	5216	variasi	variasi bervariasi variasinya variasikan divariasikan
+17	5217	cela	cela mencela tercela celanya dicela mencelamu mencelakan celaku mencelaku
+18	5218	hirup	hirup menghirup hiruplah dihirup menghirupnya
+19	5219	bilikbilik	bilikbilik
+20	5220	koloni	koloni koloninya berkoloni
+21	5221	terpuji	terpuji terpujilah
+22	5222	jem	jem jemilah jemi
+23	5223	simbolik	simbolik simboliknya disimbolikkan
+24	5224	pemisah	pemisah
+25	5225	apalagi	apalagi apalagilah
+26	5226	respons	respons responsku responsnya merespons
+27	5227	hakis	hakis menghakis terhakis dihakis terhakisnya menghakiskan
+28	5228	anime	anime
+29	5229	kuantum	kuantum
+30	5230	selawat	selawat berselawat berselawatlah selawatnya
+31	5231	kutukan	kutukan kutukannya kutukanmu kutukanku
+32	5232	penggodam	penggodam penggodamnya
+33	5233	masukan	masukan dimasukan masukanmu masukannya
+34	5234	kendiri	kendiri
+35	5235	ekosistem	ekosistem ekosistemnya
+36	5236	kekunci	kekunci kekuncinya
+37	5237	ilmuwan	ilmuwan
+38	5238	teduh	teduh berteduh berteduhlah diteduhi meneduhi teduhkan
+39	5239	kerohanian	kerohanian kerohaniannya
+40	5240	puding	puding
+41	5241	kerepek	kerepek
+42	5242	ikhtiar	ikhtiar berikhtiar diikhtiarkan mengikhtiarkan ikhtiarkanlah ikhtiarkannya ikhtiarkan ikhtiarnya berikhtiarlah ikhtiarlah
+43	5243	pecahan	pecahan pecahannya
+44	5244	administrator	administrator
+45	5245	geologi	geologi geologinya
+46	5246	pendaki	pendaki
+47	5247	resah	resah meresahkan resahkan meresahkannya
+48	5248	jenguk	jenguk menjenguk jenguklah menjengukmu menjengukku jengukkan menjenguknya dijenguk
+49	5249	terdampar	terdampar
+50	5250	dukacita	dukacita mendukacitakan berdukacita dukacitanya mendukacita
+51	5251	lelong	lelong dilelong melelong lelongnya lelongkan
+52	5252	siram	siram menyiram disiram menyirami disirami bersiram siramilah siramkan menyiramnya menyiramiku sirami menyiramkan bersiramkan menyiraminya menyirammu
+53	5253	kayak	kayak kayaknya berkayak
+54	5254	skema	skema skemanya skemamu
+55	5255	penetapan	penetapan penetapannya
+56	5256	nutrien	nutrien nutriennya bernutrien
+57	5257	ponteng	ponteng memonteng
+58	5258	persis	persis persisnya
+59	5259	rel	rel
+60	5260	pengangguran	pengangguran
+61	5261	junjung	junjung menjunjung dijunjung
+62	5262	kesibukan	kesibukan kesibukannya
+63	5263	pertumpahan	pertumpahan
+64	5264	pensijilan	pensijilan pensijilannya
+65	5265	liku	liku berliku
+66	5266	ela	ela mengelakan elai elakan dielakan
+67	5267	hon	hon honnya honi dihon
+68	5268	pengiklanan	pengiklanan pengiklanannya
+69	5269	warung	warung warungnya
+70	5270	terbuang	terbuang
+71	5271	karam	karam
+72	5272	membelasah	membelasah membelasahnya
+73	5273	kulat	kulat berkulat
+74	5274	jangkauan	jangkauan jangkauannya jangkauanku jangkauanmu
+75	5275	pertalian	pertalian
+76	5276	belit	belit berbelit belitkan membelit dibelit membelitkan dibelitkan belitkannya membelitku
+77	5277	bini	bini biniku berbini bininya
+78	5278	munafik	munafik
+79	5279	pembatalan	pembatalan pembatalannya
+80	5280	flora	flora
+81	5281	syarie	syarie syarienya
+82	5282	bangsal	bangsal bangsalnya
+83	5283	rambutan	rambutan
+84	5284	rim	rim berim rimnya
+85	5285	ronda	ronda meronda
+86	5286	pembakar	pembakar pembakarmu
+87	5287	kilauan	kilauan berkilauan kilauannya kilauanmu
+88	5288	kesembilan	kesembilan
+89	5289	inflasi	inflasi
+90	5290	tugu	tugu tugukah tugunya
+91	5291	dialek	dialek berdialek
+92	5292	entri	entri entrinya
+93	5293	strawberi	strawberi
+94	5294	lantikan	lantikan lantikannya
+95	5295	taring	taring taringnya bertaring taringmu taringku
+96	5296	anjal	anjal anjali menganjalkan menganjal anjaliku
+97	5297	bahtera	bahtera bahteranya
+98	5298	pertikaian	pertikaian
+99	5299	kesederhanaan	kesederhanaan kesederhanaannya
+100	5300	uzur	uzur

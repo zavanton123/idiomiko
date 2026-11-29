@@ -1,100 +1,100 @@
-1	8201	napa	napai
-2	8202	manikam	
-3	8203	bingkas	bingkaslah membingkaskan
-4	8204	federasi	
-5	8205	betung	
-6	8206	udi	berudi
-7	8207	penggawa	
-8	8208	komunisme	
-9	8209	bengap	bengapnya
-10	8210	halilintar	
-11	8211	lahu	melahu
-12	8212	dikit	berdikit
-13	8213	awat	
-14	8214	songlap	disonglap
-15	8215	tukun	
-16	8216	toman	tomani
-17	8217	gambus	gambusnya
-18	8218	pegoh	
-19	8219	nirwana	
-20	8220	pembandaran	
-21	8221	hanyir	
-22	8222	tenggek	bertenggek
-23	8223	kelupas	mengelupas mengelupaskan
-24	8224	jargon	
-25	8225	payang	
-26	8226	ijmak	
-27	8227	kemelayuan	kemelayuannya
-28	8228	kundur	
-29	8229	asimilasi	berasimilasi diasimilasi diasimilasikan mengasimilasi mengasimilasikan
-30	8230	pencar	berpencar dipencar pencarkan
-31	8231	terduduk	
-32	8232	uma	umai
-33	8233	perantis	
-34	8234	moluska	
-35	8235	remang	meremang meremangkan
-36	8236	karikatur	
-37	8237	kula	
-38	8238	boi	
-39	8239	penyaringan	
-40	8240	menaungi	
-41	8241	depoh	
-42	8242	islamkan	diislamkan mengislamkan mengislamkannya
-43	8243	semangka	
-44	8244	garau	menggaraukan
-45	8245	buncis	buncisnya
-46	8246	ladam	
-47	8247	biang	
-48	8248	runut	
-49	8249	kumbar	
-50	8250	pempetisyen	
-51	8251	kependudukan	
-52	8252	tubir	
-53	8253	hingar	
-54	8254	lebak	
-55	8255	ketuat	berketuat
-56	8256	ketimbang	
-57	8257	persenyawaan	
-58	8258	pencil	dipencilkan memencil memencilkan pencilkan
-59	8259	kobalt	
-60	8260	seantero	
-61	8261	kekili	
-62	8262	kemampanan	
-63	8263	tomyam	
-64	8264	tumpeng	
-65	8265	senduk	sendukkan senduknya
-66	8266	landai	landainya
-67	8267	transfusi	transfusinya
-68	8268	kadaran	berkadaran
-69	8269	beluncas	
-70	8270	abon	
-71	8271	vertikal	
-72	8272	iritasi	
-73	8273	batok	
-74	8274	peluit	peluitmu peluitnya
-75	8275	abal	
-76	8276	bergas	
-77	8277	lawang	
-78	8278	gegendang	
-79	8279	tawas	
-80	8280	laknatullah	
-81	8281	gajus	bergajus
-82	8282	purdah	berpurdah
-83	8283	ateis	
-84	8284	terpa	diterpa menerpa terpatah
-85	8285	dedap	
-86	8286	tatah	bertatah bertatahkan ditatah
-87	8287	aprikot	
-88	8288	tenuk	
-89	8289	pokai	
-90	8290	sodok	disodok menyodok
-91	8291	keting	
-92	8292	mamah	dimamah
-93	8293	ulit	berulit diulit
-94	8294	mahakarya	
-95	8295	pengiklan	
-96	8296	oftalmologi	
-97	8297	pemunya	pemunyanya
-98	8298	rimbunan	
-99	8299	saderi	
-100	8300	lolong	melolong
+1	8201	hela	hela menghela dihela
+2	8202	elektrod	elektrod
+3	8203	satar	satar
+4	8204	nadir	nadir nadirnya
+5	8205	conteng	conteng menconteng diconteng contenglah
+6	8206	pemasa	pemasa pemasakan
+7	8207	masturbasi	masturbasi bermasturbasi
+8	8208	seksualiti	seksualiti
+9	8209	dadih	dadih
+10	8210	baikan	baikan berbaikan
+11	8211	persilangan	persilangan
+12	8212	lambaian	lambaian
+13	8213	dayah	dayah
+14	8214	kolah	kolah
+15	8215	varieti	varieti
+16	8216	rasionalisasi	rasionalisasi merasionalisasikan merasionalisasi dirasionalisasikan
+17	8217	sengkang	sengkang bersengkang
+18	8218	cakerawala	cakerawala
+19	8219	apam	apam
+20	8220	gagang	gagang gagangnya
+21	8221	luluh	luluh diluluhkan meluluhkan luluhnya luluhkan
+22	8222	trem	trem
+23	8223	eter	eter dieter
+24	8224	dibaham	dibaham
+25	8225	pendua	pendua
+26	8226	solihin	solihin
+27	8227	karnivor	karnivor
+28	8228	tegal	tegal
+29	8229	leluhur	leluhur leluhurnya leluhurku leluhurmu
+30	8230	semantik	semantik semantiknya
+31	8231	mempopularkan	mempopularkan mempopularkannya
+32	8232	pemastautin	pemastautin
+33	8233	kemenyan	kemenyan
+34	8234	disket	disket
+35	8235	afirmatif	afirmatif
+36	8236	lontong	lontong dilontong
+37	8237	tamar	tamar
+38	8238	maqasid	maqasid
+39	8239	rupiah	rupiah
+40	8240	amik	amik
+41	8241	berongga	berongga
+42	8242	perekonomian	perekonomian
+43	8243	melampirkan	melampirkan
+44	8244	syafaat	syafaat syafaatku syafaatnya
+45	8245	pir	pir piri
+46	8246	prasyarat	prasyarat prasyaratnya
+47	8247	fosfat	fosfat
+48	8248	pertukangan	pertukangan
+49	8249	bemban	bemban
+50	8250	digilis	digilis
+51	8251	jemari	jemari jemariku jemarinya
+52	8252	sumsum	sumsum
+53	8253	mobiliti	mobiliti
+54	8254	aerobik	aerobik
+55	8255	selasih	selasih selasihnya
+56	8256	kelumpuhan	kelumpuhan kelumpuhannya
+57	8257	ratapan	ratapan
+58	8258	penyembah	penyembah
+59	8259	penghasut	penghasut
+60	8260	terkata	terkata terkatakan terkatanya
+61	8261	fidyah	fidyah
+62	8262	kepahlawanan	kepahlawanan kepahlawanannya
+63	8263	redup	redup meredupkan meredup
+64	8264	fotostat	fotostat difotostat
+65	8265	hasta	hasta
+66	8266	radiator	radiator
+67	8267	penyuntingan	penyuntingan penyuntingannya
+68	8268	kuncup	kuncup menguncup kuncupkan
+69	8269	bertebaran	bertebaran bertebaranlah
+70	8270	cerminan	cerminan cerminanku
+71	8271	keegoan	keegoan keegoannya keegoanmu
+72	8272	syarah	syarah bersyarah mensyarahkan disyarahkan syarahnya
+73	8273	penstabil	penstabil
+74	8274	keriangan	keriangan
+75	8275	menghebahkan	menghebahkan menghebahkannya
+76	8276	satah	satah
+77	8277	gini	gini ginilah berginilah
+78	8278	sponsor	sponsor sponsormu sponsornya disponsori
+79	8279	marhaban	marhaban
+80	8280	eksesais	eksesais
+81	8281	sayembara	sayembara
+82	8282	kepolisan	kepolisan
+83	8283	muluk	muluk
+84	8284	kawi	kawi
+85	8285	perhotelan	perhotelan
+86	8286	hidro	hidro
+87	8287	qasidah	qasidah kasidah
+88	8288	keaiban	keaiban keaibannya
+89	8289	monogami	monogami bermonogami
+90	8290	sinus	sinus
+91	8291	kudung	kudung kudungnya
+92	8292	perdarahan	perdarahan
+93	8293	kalut	kalut kalutkan
+94	8294	hafalan	hafalan hafalannya
+95	8295	leptospirosis	leptospirosis
+96	8296	pemerasan	pemerasan
+97	8297	basa	basa berbasa
+98	8298	jauhar	jauhar jauhari
+99	8299	kejurulatihan	kejurulatihan kejurulatihannya
+100	8300	teko	teko

@@ -1,100 +1,100 @@
-1	8601	aikido	
-2	8602	poliester	
-3	8603	hayang	
-4	8604	kepiting	
-5	8605	kompartmen	
-6	8606	maniak	
-7	8607	pukimak	
-8	8608	pemalar	pemalarnya
-9	8609	kemunafikan	kemunafikannya
-10	8610	ardi	
-11	8611	tunjung	
-12	8612	katod	
-13	8613	lanca	
-14	8614	langau	
-15	8615	tepus	
-16	8616	jata	
-17	8617	tayamum	bertayamum tayamumnya
-18	8618	pemasaan	pemasaannya
-19	8619	fotograf	difotograf
-20	8620	pandemik	
-21	8621	tray	
-22	8622	daing	
-23	8623	besan	berbesan besanku
-24	8624	sakar	sagar
-25	8625	kerehatan	
-26	8626	bakong	
-27	8627	filologi	
-28	8628	upih	
-29	8629	puspa	
-30	8630	riyal	
-31	8631	lokan	
-32	8632	jerayawara	
-33	8633	lamin	melamin
-34	8634	colek	mencolek
-35	8635	diarea	
-36	8636	tatal	menatal
-37	8637	penghitung	
-38	8638	gedang	
-39	8639	karsinogen	
-40	8640	autokratik	
-41	8641	horizontal	
-42	8642	serombong	
-43	8643	sibernetik	
-44	8644	lembayung	
-45	8645	caya	bercaya cayalah
-46	8646	pangan	
-47	8647	kerajang	
-48	8648	pemeluwapan	
-49	8649	pembukuan	pembukuannya
-50	8650	tempik	bertempik
-51	8651	cincai	
-52	8652	kuetiau	
-53	8653	sepunya	
-54	8654	ceritera	
-55	8655	imejan	
-56	8656	woksyop	
-57	8657	videografi	
-58	8658	lurut	dilurut melurut melurutkan
-59	8659	dekah	berdekah
-60	8660	rial	
-61	8661	hering	
-62	8662	sais	bersais
-63	8663	empulur	
-64	8664	litigasi	
-65	8665	amenda	amende
-66	8666	kilas	
-67	8667	jajan	
-68	8668	nganga	menganga
-69	8669	periklanan	
-70	8670	autoritarian	
-71	8671	pancaroba	
-72	8672	polistirena	
-73	8673	simbahan	
-74	8674	longan	
-75	8675	ujrah	
-76	8676	biduanita	
-77	8677	feminisme	
-78	8678	kima	
-79	8679	kamiran	
-80	8680	pinak	
-81	8681	tampi	ditampi menampi
-82	8682	kesatu	
-83	8683	kerelatifan	
-84	8684	gomen	
-85	8685	jelak	
-86	8686	sewajibnya	
-87	8687	bebenang	
-88	8688	serpih	
-89	8689	ngilu	
-90	8690	tomboi	
-91	8691	sukun	
-92	8692	buset	
-93	8693	rabuk	berabuk
-94	8694	parap	parapnya
-95	8695	burit	buritlah buritmu
-96	8696	kromium	
-97	8697	fosfor	
-98	8698	ufti	
-99	8699	juvenil	
-100	8700	kelentit	kelentitnya
+1	8601	agropolitan	agropolitan
+2	8602	enrolmen	enrolmen
+3	8603	pengurniaan	pengurniaan
+4	8604	peluasan	peluasan
+5	8605	fuqaha	fuqaha
+6	8606	tahaluf	tahaluf bertahaluf
+7	8607	rajawali	rajawali
+8	8608	gerigi	gerigi bergerigi geriginya
+9	8609	diunjurkan	diunjurkan
+10	8610	sedimen	sedimen
+11	8611	pemarkahan	pemarkahan pemarkahannya
+12	8612	pengimbang	pengimbang
+13	8613	kempis	kempis kempiskan mengempiskan dikempiskan mengempis
+14	8614	basil	basil
+15	8615	menyanggah	menyanggah menyanggahi menyanggahnya
+16	8616	popi	popi
+17	8617	leceh	leceh melecehkan dilecehkan diperlecehkan lecehkan memperlecehkan melecehkannya melecehkanmu
+18	8618	jelawat	jelawat
+19	8619	temuan	temuan temuanku
+20	8620	penjudi	penjudi
+21	8621	goji	goji
+22	8622	ginekologi	ginekologi
+23	8623	relung	relung
+24	8624	pengayaan	pengayaan
+25	8625	tarbiyyah	tarbiyyah mentarbiyyah
+26	8626	sori	sori
+27	8627	peleburan	peleburan peleburannya
+28	8628	maslahah	maslahah
+29	8629	meritokrasi	meritokrasi
+30	8630	kopitiam	kopitiam
+31	8631	fasakh	fasakh memfasakhkan
+32	8632	keanjalan	keanjalan keanjalannya
+33	8633	talkin	talkin mentalkinkan
+34	8634	lobang	lobang berlobang lobangnya
+35	8635	kokol	kokol
+36	8636	lutsinar	lutsinar lutsinarkan
+37	8637	koronari	koronari
+38	8638	kebatilan	kebatilan
+39	8639	balung	balung
+40	8640	yoyo	yoyo
+41	8641	berdampingan	berdampingan
+42	8642	engsel	engsel engselnya berengsel
+43	8643	weh	weh
+44	8644	malaka	malaka
+45	8645	bingkisan	bingkisan
+46	8646	monolog	monolog bermonolog
+47	8647	pepatung	pepatung
+48	8648	sistemik	sistemik
+49	8649	lahar	lahar laharnya
+50	8650	pagoda	pagoda
+51	8651	melodrama	melodrama
+52	8652	autoriti	autoriti berautoriti
+53	8653	pelesit	pelesit
+54	8654	juling	juling
+55	8655	juruukur	juruukur
+56	8656	kebertanggungjawaban	kebertanggungjawaban kebertanggungjawabannya
+57	8657	bistari	bistari
+58	8658	penyembahan	penyembahan penyembahannya
+59	8659	feromon	feromon
+60	8660	bapuk	bapuk bapok
+61	8661	natang	natang menatang menatangnya
+62	8662	jagat	jagat
+63	8663	kewafatan	kewafatan kewafatannya kewafatanku
+64	8664	gramatis	gramatis gramatisnya
+65	8665	pengelasan	pengelasan
+66	8666	kocak	kocak berkocak mengocak
+67	8667	colok	colok mencolok
+68	8668	karton	karton
+69	8669	menjawap	menjawap menjawapnya menjawapku
+70	8670	jerangkap	jerangkap
+71	8671	penyusupan	penyusupan
+72	8672	urin	urin
+73	8673	selektif	selektif
+74	8674	mengenengahkan	mengenengahkan
+75	8675	pelangsingan	pelangsingan
+76	8676	jumhur	jumhur
+77	8677	ulul	ulul
+78	8678	imsak	imsak berimsak
+79	8679	dingo	dingo
+80	8680	makaroni	makaroni
+81	8681	prospektus	prospektus
+82	8682	kaleng	kaleng kalengnya berkaleng
+83	8683	pengawetan	pengawetan
+84	8684	pengenaan	pengenaan
+85	8685	beting	beting
+86	8686	cengal	cengal
+87	8687	daulah	daulah
+88	8688	pembancuh	pembancuh
+89	8689	ultraviolet	ultraviolet
+90	8690	keirin	keirin
+91	8691	rebana	rebana
+92	8692	mitologi	mitologi
+93	8693	jenjang	jenjang
+94	8694	herpes	herpes
+95	8695	lentang	lentang lentangkan
+96	8696	rali	rali
+97	8697	tergambar	tergambar tergambarkan
+98	8698	sendeng	sendeng menyendengkan
+99	8699	cendera	cendera
+100	8700	kas	kas

@@ -1,100 +1,100 @@
-1	8001	pepatung	
-2	8002	sistemik	
-3	8003	lahar	laharnya
-4	8004	pagoda	
-5	8005	diem	
-6	8006	melodrama	
-7	8007	autoriti	berautoriti
-8	8008	pelesit	
-9	8009	juling	
-10	8010	juruukur	
-11	8011	penyembahan	penyembahannya
-12	8012	feromon	
-13	8013	mong	
-14	8014	bapuk	bapok
-15	8015	natang	menatang menatangnya
-16	8016	jagat	
-17	8017	gramatis	gramatisnya
-18	8018	pengelasan	
-19	8019	kocak	berkocak mengocak
-20	8020	colok	mencolok
-21	8021	terdidik	
-22	8022	karton	
-23	8023	asuransi	asuransiku asuransinya
-24	8024	penyusupan	
-25	8025	urin	
-26	8026	independen	
-27	8027	selektif	
-28	8028	jumhur	
-29	8029	imsak	berimsak
-30	8030	gelam	gelami
-31	8031	dingo	
-32	8032	makaroni	
-33	8033	kirana	
-34	8034	prospektus	
-35	8035	kaleng	berkaleng kalengnya
-36	8036	kabupaten	
-37	8037	barak	
-38	8038	pengawetan	
-39	8039	terinspirasi	
-40	8040	pengenaan	
-41	8041	beting	
-42	8042	cengal	
-43	8043	ultraviolet	
-44	8044	nimbus	menimbus menimbusi menimbuskan
-45	8045	lines	
-46	8046	mitologi	
-47	8047	jenjang	
-48	8048	herpes	
-49	8049	lentang	lentangkan
-50	8050	tergambar	tergambarkan
-51	8051	sendeng	menyendengkan
-52	8052	cendera	
-53	8053	kas	
-54	8054	drebar	
-55	8055	pengislaman	pengislamannya
-56	8056	kronisme	
-57	8057	astana	
-58	8058	keguruan	
-59	8059	selingan	
-60	8060	isian	
-61	8061	rahayu	
-62	8062	gelita	
-63	8063	bui	
-64	8064	jamban	
-65	8065	bonsai	
-66	8066	keuskupan	
-67	8067	bolong	
-68	8068	keseriusan	keseriusanmu keseriusannya
-69	8069	supir	menyupir menyupiri menyupiriku supirku supirmu
-70	8070	stereotaip	
-71	8071	madani	
-72	8072	takleh	
-73	8073	tiba-tiba	tetiba
-74	8074	pembayang	
-75	8075	keasidan	
-76	8076	pengimportan	
-77	8077	haruan	
-78	8078	hidrologi	
-79	8079	cengkerik	
-80	8080	berai	
-81	8081	sumpit	menyumpit sumpitan sumpitmu
-82	8082	probiotik	
-83	8083	takoyaki	
-84	8084	terpercik	
-85	8085	belek	dibelek membelek
-86	8086	lengang	lengangkan
-87	8087	previu	
-88	8088	lelangit	
-89	8089	hampas	dihampas
-90	8090	lenga	lengai
-91	8091	dura	durai
-92	8092	farisi	
-93	8093	proksi	proksinya
-94	8094	dedak	berdedak
-95	8095	abnormal	abnormalnya
-96	8096	baghal	
-97	8097	aksen	aksenmu
-98	8098	serak	menyerakkan
-99	8099	makwe	makwemu
-100	8100	arsenik	
+1	8001	simetri	simetri bersimetri
+2	8002	berkomitmen	berkomitmen
+3	8003	berempah	berempah
+4	8004	polos	polos
+5	8005	tuntas	tuntas tuntasnya tuntaskan dituntaskan
+6	8006	spageti	spageti
+7	8007	kecurangan	kecurangan kecuranganku
+8	8008	putu	putu
+9	8009	herbal	herbal herbalnya
+10	8010	kopiah	kopiah berkopiah
+11	8011	editorial	editorial
+12	8012	segolongan	segolongan
+13	8013	kalungan	kalungan
+14	8014	ubur	ubur uburku
+15	8015	pelabelan	pelabelan
+16	8016	bena	bena dibena benakah
+17	8017	pesisiran	pesisiran
+18	8018	karbonat	karbonat berkarbonat
+19	8019	ketidakhadiran	ketidakhadiran ketidakhadirannya ketidakhadiranmu
+20	8020	tawakal	tawakal bertawakal bertawakallah
+21	8021	sebaran	sebaran sebarannya
+22	8022	miring	miring miringkan memiringkan dimiringkan
+23	8023	tolok	tolok
+24	8024	penggoda	penggoda
+25	8025	kartunis	kartunis
+26	8026	barzakh	barzakh
+27	8027	keheningan	keheningan keheninganmu
+28	8028	lilitan	lilitan lilitannya
+29	8029	secocok	secocok secocokkan secocoknya
+30	8030	tepian	tepian tepiannya
+31	8031	dihimpit	dihimpit
+32	8032	penguraian	penguraian penguraiannya
+33	8033	pragmatik	pragmatik pragmatis pragmatiknya
+34	8034	kebutaan	kebutaan
+35	8035	gelojoh	gelojoh
+36	8036	glob	glob
+37	8037	mengkuang	mengkuang
+38	8038	qiraat	qiraat qiraati
+39	8039	lenguh	lenguh melenguh melenguhkan lenguhlah
+40	8040	nasionalis	nasionalis
+41	8041	keterujaan	keterujaan keterujaannya
+42	8042	pengekalan	pengekalan
+43	8043	antioksida	antioksida antioksidanya
+44	8044	kelingking	kelingking
+45	8045	suspensi	suspensi suspensinya
+46	8046	genom	genom genomnya
+47	8047	jambangan	jambangan
+48	8048	siulan	siulan
+49	8049	fasik	fasik
+50	8050	fertigasi	fertigasi
+51	8051	tasawuf	tasawuf
+52	8052	tuntun	tuntun menuntun menuntunnya menuntunmu dituntun menuntunku
+53	8053	anarki	anarki
+54	8054	apresiasi	apresiasi mengapresiasi
+55	8055	kelikatan	kelikatan kelikatannya
+56	8056	musyrik	musyrik
+57	8057	setiakawan	setiakawan
+58	8058	asparagus	asparagus
+59	8059	kewanitaan	kewanitaan kewanitaannya
+60	8060	dendangan	dendangan dendangannya
+61	8061	cerca	cerca mencerca dicerca mencercanya
+62	8062	girang	girang menggirangkan girangnya
+63	8063	bonggol	bonggol berbonggol
+64	8064	percambahan	percambahan
+65	8065	kesukarelaan	kesukarelaan
+66	8066	perlesenan	perlesenan
+67	8067	zeolit	zeolit
+68	8068	akikah	akikah akikahnya
+69	8069	batil	batil batilnya
+70	8070	bakhil	bakhil bakhilkan bakhilnya
+71	8071	sesen	sesen sesenpun
+72	8072	celupar	celupar celuparnya
+73	8073	keran	keran
+74	8074	berpasir	berpasir
+75	8075	birokrat	birokrat
+76	8076	petah	petah
+77	8077	syal	syal syalmu
+78	8078	madah	madah bermadah
+79	8079	menswastakan	menswastakan diswastakan
+80	8080	ortopedik	ortopedik
+81	8081	bandaran	bandaran
+82	8082	shisha	shisha
+83	8083	peluntur	peluntur
+84	8084	proklamasi	proklamasi
+85	8085	gumpal	gumpal segumpal bergumpal digumpal gumpalkan gumpalnya menggumpal
+86	8086	fosforus	fosforus
+87	8087	ketumbar	ketumbar
+88	8088	cerapan	cerapan
+89	8089	dhuha	dhuha
+90	8090	mencarum	mencarum
+91	8091	tebatan	tebatan
+92	8092	kesembuhan	kesembuhan kesembuhannya kesembuhanmu
+93	8093	hasanah	hasanah
+94	8094	terselindung	terselindung
+95	8095	lenggang	lenggang melenggang berlenggang dilenggang
+96	8096	kemaslahatan	kemaslahatan kemaslahatannya
+97	8097	tonik	tonik
+98	8098	pengidap	pengidap pengidapnya
+99	8099	predikat	predikat
+100	8100	cagar	cagar bercagar dicagarkan mencagarkan cagarkan dicagar mencagar

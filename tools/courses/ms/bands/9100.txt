@@ -1,100 +1,100 @@
-1	9001	taasub	
-2	9002	teritip	
-3	9003	pawana	
-4	9004	barung	
-5	9005	empu	
-6	9006	fulus	
-7	9007	kanin	
-8	9008	leksikografi	
-9	9009	pulun	
-10	9010	akik	
-11	9011	birah	
-12	9012	cintan	
-13	9013	langgam	
-14	9014	suji	
-15	9015	konifer	
-16	9016	takah	
-17	9017	riam	
-18	9018	absah	diabsahkan mengabsahkan
-19	9019	sima	simai
-20	9020	jangak	dijangak
-21	9021	poros	
-22	9022	radium	
-23	9023	tulat	
-24	9024	penebuk	
-25	9025	berkicap	
-26	9026	pirana	
-27	9027	keelokan	
-28	9028	siring	
-29	9029	kematu	
-30	9030	bakung	bakungku
-31	9031	ciput	
-32	9032	perkotaan	
-33	9033	tengadah	menengadahkan
-34	9034	berma	biram
-35	9035	apan	
-36	9036	gelenggang	
-37	9037	pekerma	
-38	9038	bengkong	
-39	9039	berian	
-40	9040	digraf	
-41	9041	justifikasikan	dijustifikasikan
-42	9042	gemulah	
-43	9043	germa	
-44	9044	karsinogenik	
-45	9045	lema	
-46	9046	oktagon	
-47	9047	pengaratan	
-48	9048	penyederhanaan	
-49	9049	plagiarisme	
-50	9050	pragmatisme	
-51	9051	telerang	
-52	9052	penara	
-53	9053	perghhh	
-54	9054	pucung	
-55	9055	anod	
-56	9056	dekoratif	
-57	9057	kebagusan	
-58	9058	keterlarutan	
-59	9059	musahaqah	
-60	9060	brakilogi	
-61	9061	geroda	
-62	9062	peniskalaan	
-63	9063	piut	
-64	9064	liman	diliman
-65	9065	penderas	
-66	9066	gegak	
-67	9067	royat	beroyat
-68	9068	cerakin	dicerakinkan mencerakinkan
-69	9069	jerkah	menjerkah
-70	9070	capah	mencapah mencapahkan
-71	9071	tinggung	bertinggung
-72	9072	bentangan	
-73	9073	tingkal	
-74	9074	sesiku	
-75	9075	antimoni	
-76	9076	ketot	
-77	9077	asfalt	
-78	9078	skandium	
-79	9079	antikristus	
-80	9080	bebat	dibebat membebat
-81	9081	aurum	
-82	9082	tapau	
-83	9083	logamaya	
-84	9084	sosialit	
-85	9085	pemogokan	
-86	9086	penanggalan	
-87	9087	hempedal	
-88	9088	tungau	
-89	9089	togel	
-90	9090	tul	
-91	9091	neptunium	
-92	9092	kespesifikan	
-93	9093	karcis	
-94	9094	maun	
-95	9095	wahah	
-96	9096	takyah	
-97	9097	sebilion	
-98	9098	kamul	
-99	9099	marmut	
-100	9100	apitoksin	
+1	9001	pengwujudan	pengwujudan
+2	9002	bergas	bergas
+3	9003	pelembab	pelembab
+4	9004	pengaplikasian	pengaplikasian pengaplikasiannya
+5	9005	lawang	lawang
+6	9006	gegendang	gegendang
+7	9007	persilatan	persilatan
+8	9008	penzina	penzina
+9	9009	percantuman	percantuman
+10	9010	laknatullah	laknatullah
+11	9011	gajus	gajus bergajus
+12	9012	purdah	purdah berpurdah
+13	9013	penggredan	penggredan
+14	9014	kesantunan	kesantunan
+15	9015	penetasan	penetasan
+16	9016	ateis	ateis
+17	9017	terpa	terpa menerpa terpatah diterpa
+18	9018	tatah	tatah bertatahkan bertatah ditatah
+19	9019	aprikot	aprikot
+20	9020	tenuk	tenuk
+21	9021	sodok	sodok menyodok disodok
+22	9022	keting	keting
+23	9023	mamah	mamah dimamah
+24	9024	pembengkakan	pembengkakan pembengkakannya
+25	9025	cacian	cacian
+26	9026	senasib	senasib
+27	9027	ulit	ulit diulit berulit
+28	9028	mahakarya	mahakarya
+29	9029	pembonceng	pembonceng pemboncengnya
+30	9030	pengiklan	pengiklan
+31	9031	oftalmologi	oftalmologi
+32	9032	endak	endak terendak
+33	9033	usikan	usikan
+34	9034	pemunya	pemunya pemunyanya
+35	9035	rimbunan	rimbunan
+36	9036	pengutipan	pengutipan
+37	9037	pencirian	pencirian
+38	9038	saderi	saderi
+39	9039	lolong	lolong melolong
+40	9040	tebas	tebas menebas ditebas
+41	9041	petala	petala
+42	9042	perbagai	perbagai
+43	9043	cawat	cawat
+44	9044	penapaian	penapaian
+45	9045	fonologi	fonologi
+46	9046	sesalinan	sesalinan
+47	9047	pengupayaan	pengupayaan
+48	9048	kesetiausahaan	kesetiausahaan
+49	9049	penyaksian	penyaksian penyaksiannya
+50	9050	penderhaka	penderhaka
+51	9051	sesentuh	sesentuh
+52	9052	serapat	serapat
+53	9053	gonggong	gonggong menggonggong digonggong
+54	9054	rencong	rencong
+55	9055	kripton	kripton
+56	9056	penyedap	penyedap
+57	9057	matan	matan matannya
+58	9058	kulur	kulur mengulur mengulurkan mengulurmu
+59	9059	cicip	cicip mencicipi cicipi mencicipinya dicicipi
+60	9060	menpunyai	menpunyai
+61	9061	biduan	biduan
+62	9062	pukang	pukang
+63	9063	pewarisan	pewarisan
+64	9064	ulun	ulun
+65	9065	ketar	ketar ketari
+66	9066	dokongan	dokongan
+67	9067	kesukarelawanan	kesukarelawanan
+68	9068	auditan	auditan
+69	9069	penerusan	penerusan
+70	9070	pencerapan	pencerapan
+71	9071	mobilisasi	mobilisasi memobilisasi dimobilisasikan
+72	9072	kerengsaan	kerengsaan
+73	9073	keesaan	keesaan
+74	9074	konsensus	konsensus
+75	9075	tekap	tekap menekap tekapkan ditekap
+76	9076	disorokkan	disorokkan
+77	9077	kuprum	kuprum
+78	9078	penukul	penukul
+79	9079	bulus	bulus
+80	9080	sebumbung	sebumbung
+81	9081	ayak	ayak diayak mengayak ayakkan
+82	9082	pemberitaan	pemberitaan pemberitaannya
+83	9083	pangku	pangku dipangku berpangku dipangkunya
+84	9084	terangkum	terangkum
+85	9085	penaksiran	penaksiran
+86	9086	murabahah	murabahah
+87	9087	salutan	salutan
+88	9088	cauvinis	cauvinis
+89	9089	graha	graha
+90	9090	poskod	poskod
+91	9091	celahan	celahan
+92	9092	kelui	kelui
+93	9093	atletik	atletik
+94	9094	konek	konek
+95	9095	sakat	sakat menyakat menyakatnya
+96	9096	sawat	sawat sawatnya
+97	9097	kemandulan	kemandulan kemandulannya kemandulanmu
+98	9098	jaluran	jaluran
+99	9099	kardiologi	kardiologi
+100	9100	cef	cef

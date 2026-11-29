@@ -1,100 +1,100 @@
-1	6301	balah	balahkan berbalah
-2	6302	hakam	hakami
-3	6303	sinopsis	sinopsisnya
-4	6304	titanium	titaniumnya
-5	6305	kanvas	
-6	6306	bambu	
-7	6307	resepsi	resepsinya
-8	6308	milimeter	
-9	6309	khalwat	berkhalwat
-10	6310	watt	
-11	6311	alkali	beralkali
-12	6312	gap	gapi menggap
-13	6313	ecer	
-14	6314	mengorat	dimengorat mengoratku
-15	6315	deklarasi	deklarasikan mendeklarasi mendeklarasikan
-16	6316	belukar	
-17	6317	infinit	infiniti
-18	6318	kelembutan	kelembutanmu kelembutannya
-19	6319	fisiologi	fisiologinya
-20	6320	nuri	
-21	6321	samak	bersamak disamak menyamak
-22	6322	gelen	
-23	6323	lala	
-24	6324	bumiputra	
-25	6325	mancis	mancisnya
-26	6326	ibukota	ibukotaku
-27	6327	deputi	
-28	6328	turbin	berturbin
-29	6329	mencakup	mencakupi
-30	6330	taksi	taksiku taksimu taksinya
-31	6331	kemegahan	kemegahanmu
-32	6332	pudina	
-33	6333	silau	bersilau menyilau menyilaukan silaukan silaunya
-34	6334	gagap	
-35	6335	tempayan	
-36	6336	elektromagnet	
-37	6337	hitungan	hitunganku hitungannya
-38	6338	sutradara	sutradaranya
-39	6339	metode	metodemu metodenya
-40	6340	sumbu	sumbunya
-41	6341	penarikan	
-42	6342	dukun	
-43	6343	salai	disalai salainya
-44	6344	nikotin	
-45	6345	tenung	bertenung ditenung tenungkan
-46	6346	persenjataan	persenjataannya
-47	6347	nun	menun
-48	6348	tajwid	bertajwid tajwidnya
-49	6349	kendur	dikendurkan kendurkan mengendur mengendurkan
-50	6350	nato	menato
-51	6351	gul	
-52	6352	riuh	meriuhkan riuhlah
-53	6353	remuk	diremukkan meremukkan meremukkanmu meremukkannya remukkan
-54	6354	kesempitan	
-55	6355	balapan	
-56	6356	ranjang	diranjang ranjangku ranjangmu ranjangnya
-57	6357	kir	dikir
-58	6358	kusta	berkusta
-59	6359	ketuanan	
-60	6360	troli	trolinya
-61	6361	marmar	
-62	6362	kuis	kuisi menguis
-63	6363	silih	bersilih
-64	6364	jaguar	
-65	6365	mentua	mentuanya
-66	6366	pepijat	pepijatnya
-67	6367	lunak	lunaknya melunak melunakkan
-68	6368	nyalaan	nyalaannya
-69	6369	teropong	meneropong teropongku
-70	6370	buncit	buncitkan membuncit membuncitkan
-71	6371	hibernasi	berhibernasi
-72	6372	seraya	
-73	6373	mudarat	memudarat mudaratkan mudaratnya
-74	6374	terbentang	
-75	6375	margin	bermargin
-76	6376	wisata	berwisata wisatamu
-77	6377	acuh	acuhkan mengacuhkan mengacuhkanku
-78	6378	pemanggil	pemanggilnya
-79	6379	jag	jagi
-80	6380	kekuningan	
-81	6381	timang	ditimang menimang menimangmu menimangnya
-82	6382	amer	ameri
-83	6383	penaklukan	penaklukannya
-84	6384	konfigurasi	dikonfigurasi dikonfigurasikan mengkonfigurasi mengkonfigurasikan
-85	6385	bawaan	bawaanku bawaanmu bawaannya
-86	6386	libur	berlibur berliburlah liburku liburmu liburnya meliburkan
-87	6387	cucian	cucianku cuciannya
-88	6388	taun	
-89	6389	andal	andalkan berandal diandalkan mengandalkan mengandalkanku mengandalkanmu mengandalkannya
-90	6390	sok	
-91	6391	landak	
-92	6392	pengucapan	pengucapannya
-93	6393	ekologi	
-94	6394	kepompong	berkepompong kepompongnya
-95	6395	garing	
-96	6396	eco	
-97	6397	trio	
-98	6398	dak	mendak
-99	6399	patologi	
-100	6400	globe	
+1	6301	lesap	lesap melesapkan lesapkan melesap
+2	6302	cagaran	cagaran
+3	6303	halaju	halaju halajunya berhalaju
+4	6304	mekap	mekap bermekap mekapnya
+5	6305	selak	selak menyelak diselak selaknya selaklah
+6	6306	mujarab	mujarab
+7	6307	teruna	teruna terunanya
+8	6308	kemusykilan	kemusykilan kemusykilannya
+9	6309	pengambaran	pengambaran pengambarannya
+10	6310	subjektif	subjektif
+11	6311	pengukur	pengukur
+12	6312	sembelit	sembelit
+13	6313	pengulas	pengulas
+14	6314	agam	agam agamnya
+15	6315	briged	briged
+16	6316	tuding	tuding menuding dituding
+17	6317	merungkai	merungkai merungkaikan merungkainya
+18	6318	sekular	sekular sekularnya
+19	6319	perogol	perogol perogolnya
+20	6320	muram	muram bermuram bermuramlah
+21	6321	umpat	umpat mengumpat diumpat
+22	6322	ceri	ceri mencerikan
+23	6323	penghawa	penghawa
+24	6324	terbaca	terbaca terbacanya
+25	6325	murka	murka dimurkai murkai murkanya memurkai dimurkakan
+26	6326	kolektif	kolektif kolektifnya kolektifku
+27	6327	peluncur	peluncur peluncurnya
+28	6328	tampuk	tampuk menampuk
+29	6329	ilmuan	ilmuan
+30	6330	profesionalisme	profesionalisme profesionalismenya
+31	6331	spektrum	spektrum berspektrum
+32	6332	sayu	sayu sayunya
+33	6333	lingkup	lingkup lingkupkan melingkupi lingkupnya lingkuplah melingkupkan melingkup dilingkupkan
+34	6334	tandang	tandang bertandang
+35	6335	bergolak	bergolak
+36	6336	ketabahan	ketabahan ketabahannya
+37	6337	pemusnahan	pemusnahan pemusnahannya
+38	6338	rahmatullah	rahmatullah
+39	6339	tergendala	tergendala tergendalanya
+40	6340	sangkaan	sangkaan sangkaannya sangkaanmu
+41	6341	nahu	nahu nahunya
+42	6342	kemudaratan	kemudaratan kemudaratannya
+43	6343	abjad	abjad berabjad
+44	6344	congkak	congkak
+45	6345	preskripsi	preskripsi dipreskripsikan mempreskripsikan berpreskripsi mempreskripsi preskripsinya dipreskripsi
+46	6346	embun	embun berembun
+47	6347	setiba	setiba setibanya
+48	6348	guam	guam guamnya
+49	6349	pendekar	pendekar
+50	6350	cucur	cucur dicucuri mencucuri cucuri cucurilah cucurkan mencucurkan
+51	6351	kecelaruan	kecelaruan
+52	6352	sentimental	sentimental
+53	6353	puyuh	puyuh
+54	6354	belalang	belalang
+55	6355	kecundang	kecundang
+56	6356	syampu	syampu bersyampu
+57	6357	tumpul	tumpul menumpulkan
+58	6358	lendir	lendir berlendir lendirnya
+59	6359	tribunal	tribunal
+60	6360	majmuk	majmuk
+61	6361	glosari	glosari
+62	6362	mentol	mentol mentolnya
+63	6363	terik	terik teriknya menerikkan
+64	6364	lusuh	lusuh dilusuh
+65	6365	penaung	penaung penaungnya
+66	6366	mungkar	mungkar
+67	6367	percanggahan	percanggahan percanggahannya
+68	6368	testimoni	testimoni testimoninya
+69	6369	pukal	pukal dipukalkan berpukal
+70	6370	selar	selar menyelar diselar
+71	6371	pembikin	pembikin pembikinnya
+72	6372	musafir	musafir bermusafir
+73	6373	belian	belian beliannya
+74	6374	fius	fius fiusnya
+75	6375	ruam	ruam beruam
+76	6376	debaran	debaran debarannya
+77	6377	pengiriman	pengiriman pengirimannya
+78	6378	felo	felo
+79	6379	persempadanan	persempadanan dipersempadanan
+80	6380	penjamin	penjamin penjaminnya
+81	6381	lintasan	lintasan lintasannya
+82	6382	ranjau	ranjau beranjau ranjaunya
+83	6383	penajaan	penajaan
+84	6384	traktor	traktor traktornya
+85	6385	kalam	kalam kalamnya kalampun
+86	6386	famili	famili familiku familinya
+87	6387	proposal	proposal proposalmu proposalnya
+88	6388	uap	uap menguap beruap menguapkan
+89	6389	kejahilan	kejahilan kejahilannya
+90	6390	perap	perap terperap diperap perapi perapkan memerap diperapkan memerapkan
+91	6391	kufur	kufur mengkufuri mengkufurkan
+92	6392	seunit	seunit
+93	6393	ketidak	ketidak
+94	6394	penggantian	penggantian penggantiannya
+95	6395	gapai	gapai menggapai digapai menggapaimu menggapainya gapailah
+96	6396	betis	betis betisnya betismu
+97	6397	pemancing	pemancing
+98	6398	berperikemanusiaan	berperikemanusiaan
+99	6399	kerahsiaan	kerahsiaan
+100	6400	belerang	belerang

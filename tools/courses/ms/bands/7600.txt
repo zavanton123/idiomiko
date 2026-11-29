@@ -1,100 +1,100 @@
-1	7501	musyrik	
-2	7502	barua	
-3	7503	asparagus	
-4	7504	kewanitaan	kewanitaannya
-5	7505	cerca	dicerca mencerca mencercanya
-6	7506	remis	remisi
-7	7507	girang	girangnya menggirangkan
-8	7508	bonggol	berbonggol
-9	7509	zeolit	
-10	7510	akikah	akikahnya
-11	7511	batil	batilnya
-12	7512	bakhil	bakhilkan bakhilnya
-13	7513	keran	
-14	7514	berpasir	
-15	7515	birokrat	
-16	7516	syal	syalmu
-17	7517	madah	bermadah
-18	7518	menswastakan	diswastakan
-19	7519	bandaran	
-20	7520	peluntur	
-21	7521	proklamasi	
-22	7522	gumpal	bergumpal digumpal gumpalkan gumpalnya menggumpal segumpal
-23	7523	teruji	
-24	7524	fosforus	
-25	7525	ketumbar	
-26	7526	soe	
-27	7527	kesembuhan	kesembuhanmu kesembuhannya
-28	7528	lenggang	berlenggang dilenggang melenggang
-29	7529	predikat	
-30	7530	cagar	bercagar cagarkan dicagar dicagarkan mencagar mencagarkan
-31	7531	desain	desainnya didesain mendesain mendesainnya
-32	7532	serviks	
-33	7533	cuping	bercuping
-34	7534	limfoma	
-35	7535	adan	adani
-36	7536	rima	berima merima rimaku
-37	7537	bertutup	
-38	7538	koya	koyakan
-39	7539	penanam	penanamnya
-40	7540	kurap	berkurap
-41	7541	pelek	
-42	7542	pelanduk	
-43	7543	ginseng	
-44	7544	perempat	
-45	7545	testosteron	
-46	7546	otai	
-47	7547	pengisi	berpengisi pengisinya
-48	7548	ramping	merampingkan
-49	7549	pencairan	
-50	7550	kejelasan	
-51	7551	polar	dipolar
-52	7552	steril	disteril disterilkan sterilkan
-53	7553	mahar	dimaharkan maharkan maharnya memahari
-54	7554	singgahsana	singgahsanaku singgahsanamu singgahsananya singgasana
-55	7555	ananda	anandanya
-56	7556	kapitalisme	
-57	7557	jubin	berjubin
-58	7558	kolon	
-59	7559	negri	
-60	7560	artileri	
-61	7561	camni	
-62	7562	akasia	
-63	7563	ama	amalah
-64	7564	syekh	
-65	7565	elastik	
-66	7566	simfoni	
-67	7567	tersiksa	
-68	7568	lastik	melastik
-69	7569	anarkis	
-70	7570	nila	bernila
-71	7571	durjana	
-72	7572	kontingen	
-73	7573	pembatasan	
-74	7574	qasar	diqasar diqasarkan
-75	7575	partisipasi	berpartisipasi
-76	7576	korpus	
-77	7577	garapan	garapannya
-78	7578	neon	neonnya
-79	7579	panti	
-80	7580	paduan	
-81	7581	pembalikan	
-82	7582	peminum	peminumnya
-83	7583	guli	
-84	7584	geleng	gelengkan menggeleng menggelengkan
-85	7585	watan	watani watannya
-86	7586	novelis	
-87	7587	vespa	
-88	7588	pawang	pawangmu pawangnya
-89	7589	wet	
-90	7590	kada	kadai
-91	7591	kelu	kelunya mengelu mengelui mengeluinya
-92	7592	luap	meluap meluapkan meluapkannya
-93	7593	oriental	
-94	7594	analog	
-95	7595	seteru	berseteru seteruku seterunya
-96	7596	pel	mengepel
-97	7597	deret	berderet sederet
-98	7598	nyak	
-99	7599	hambatan	
-100	7600	ester	
+1	7501	kurator	kurator kuratornya
+2	7502	melur	melur
+3	7503	ambilan	ambilan mengambilan ambilannya
+4	7504	hamun	hamun menghamun
+5	7505	pemerkasaan	pemerkasaan
+6	7506	puitis	puitis berpuitis
+7	7507	muhibbah	muhibbah
+8	7508	ketakwaan	ketakwaan ketakwaannya
+9	7509	qarinah	qarinah qarinahnya
+10	7510	apron	apron
+11	7511	nikel	nikel
+12	7512	rombakan	rombakan
+13	7513	atribut	atribut
+14	7514	kandar	kandar berkandar
+15	7515	dilupuskan	dilupuskan
+16	7516	zamrud	zamrud zamrudnya
+17	7517	berahi	berahi memberahikan
+18	7518	tampang	tampang tampangnya tampangmu bertampang tampangku
+19	7519	ozon	ozon
+20	7520	harfiah	harfiah harfiahnya
+21	7521	cekup	cekup dicekup
+22	7522	tunggak	tunggak tunggakkan bertunggak
+23	7523	cendol	cendol
+24	7524	jariah	jariah
+25	7525	anatomi	anatomi anatominya
+26	7526	mangkat	mangkat mangkatnya
+27	7527	kekesalan	kekesalan kekesalannya
+28	7528	berkhatan	berkhatan
+29	7529	muhibah	muhibah
+30	7530	kromosom	kromosom kromosomnya
+31	7531	aeroangkasa	aeroangkasa
+32	7532	keanehan	keanehan keanehanku
+33	7533	berjoging	berjoging
+34	7534	magnesium	magnesium
+35	7535	penyiksaan	penyiksaan
+36	7536	biskop	biskop
+37	7537	pincang	pincang pincanglah pincangnya
+38	7538	koroner	koroner
+39	7539	pujukan	pujukan memujukan
+40	7540	penagihan	penagihan
+41	7541	sosialisme	sosialisme
+42	7542	wahana	wahana wahanaku
+43	7543	penyamaan	penyamaan
+44	7544	kompilasi	kompilasi dikompilasikan
+45	7545	perisytiharan	perisytiharan
+46	7546	buak	buak membuak berbuak
+47	7547	autograf	autograf autografnya
+48	7548	ketul	ketul berketul
+49	7549	nilaian	nilaian nilaiannya
+50	7550	terpelajar	terpelajar
+51	7551	kebuntuan	kebuntuan
+52	7552	plutonium	plutonium plutoniumnya
+53	7553	klausa	klausa
+54	7554	memerang	memerang
+55	7555	ketidakupayaan	ketidakupayaan ketidakupayaannya
+56	7556	cimpanzi	cimpanzi
+57	7557	persampelan	persampelan
+58	7558	hinggap	hinggap dihinggapi menghinggapi dihinggap menghinggapiku menghinggap hinggapnya
+59	7559	terabai	terabai terabaikan terabainya
+60	7560	tolakan	tolakan bertolakan
+61	7561	bergenre	bergenre bergenrekan
+62	7562	piranha	piranha
+63	7563	kalbu	kalbu kalbuku kalbunya
+64	7564	penataan	penataan penataannya
+65	7565	kerut	kerut berkerut mengerutkan mengerut
+66	7566	tinta	tinta tintanya
+67	7567	pemerolehan	pemerolehan
+68	7568	fotokopi	fotokopi difotokopi memfotokopi
+69	7569	kincir	kincir kincirnya
+70	7570	peruncitan	peruncitan
+71	7571	sekalung	sekalung
+72	7572	takwim	takwim
+73	7573	bercambah	bercambah bercambahlah bercambahnya
+74	7574	flu	flu
+75	7575	belahan	belahan dibelahan
+76	7576	sanad	sanad sanadnya bersanad
+77	7577	kerakusan	kerakusan kerakusannya
+78	7578	mencengkam	mencengkam mencengkamnya
+79	7579	lambak	lambak berlambak dilambakkan melambakkan melambak
+80	7580	kabilah	kabilah kabilahmu
+81	7581	komet	komet kometnya
+82	7582	mendambakan	mendambakan
+83	7583	meringkuk	meringkuk meringkuklah
+84	7584	hadang	hadang menghadang dihadang menghadangnya
+85	7585	makruh	makruh dimakruhkan memakruhkan
+86	7586	tilapia	tilapia
+87	7587	kejelitaan	kejelitaan kejelitaannya kejelitaanmu
+88	7588	perbekalan	perbekalan
+89	7589	telemovie	telemovie
+90	7590	perayu	perayu
+91	7591	serahan	serahan
+92	7592	kolestrol	kolestrol berkolestrol
+93	7593	agregat	agregat
+94	7594	inklusif	inklusif
+95	7595	dehidrasi	dehidrasi
+96	7596	sutra	sutra sutramu
+97	7597	membida	membida
+98	7598	terpandang	terpandang terpandangkan
+99	7599	pluralisme	pluralisme
+100	7600	bandingan	bandingan bandingannya dibandingan

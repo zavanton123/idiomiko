@@ -1,100 +1,100 @@
-1	5101	luput	diluputkan luputnya meluputkan terluput
-2	5102	mamalia	
-3	5103	kronologi	kronologinya
-4	5104	sindir	disindir menyindir menyindirku menyindirnya sindirnya
-5	5105	mahaguru	mahagurunya
-6	5106	vegetarian	
-7	5107	pelaksana	pelaksanakan pelaksananya
-8	5108	asuh	asuhkan asuhku asuhnya diasuh mengasuh mengasuhku mengasuhnya
-9	5109	persalinan	persalinannya
-10	5110	penerapan	penerapannya
-11	5111	pancaran	pancarannya
-12	5112	gawang	gawangnya
-13	5113	defisit	defisitnya
-14	5114	pergaulan	pergaulanmu pergaulannya
-15	5115	cantum	bercantum cantumkan cantumkannya dicantum dicantumkan mencantum mencantumkan mencantumkannya mencantumnya
-16	5116	perawan	perawannya
-17	5117	nazak	nazaki
-18	5118	tular	ditularkan menular menularkan menularnya tularkan
-19	5119	ani	
-20	5120	tiram	
-21	5121	sate	satelah
-22	5122	salut	bersalut disalut disaluti disalutkan menyalut menyaluti saluti salutkan
-23	5123	sundal	sundalnya
-24	5124	denyut	berdenyut denyutnya
-25	5125	konco	konconya
-26	5126	pasif	dipasifkan
-27	5127	pulai	
-28	5128	kalender	kalenderku
-29	5129	riang	beriang meriang meriangkan riangnya
-30	5130	datar	datarkan mendatar mendatarkan
-31	5131	bajak	bajaknya dibajak membajak membajaknya
-32	5132	draf	mendraf mendrafkan
-33	5133	optimis	optimiskan optimislah
-34	5134	fiksyen	fiksyennya
-35	5135	purnama	
-36	5136	liwat	diliwat liwatnya meliwat
-37	5137	fatihah	fatihahnya
-38	5138	gempur	digempur menggempur
-39	5139	cis	
-40	5140	pencetus	pencetusnya
-41	5141	idam	diidam diidamkan diidamkannya idamkan idamkannya mengidam mengidamkan mengidamkannya
-42	5142	tembikai	
-43	5143	gel	gelnya menggeli
-44	5144	ragbi	
-45	5145	beca	
-46	5146	komisioner	
-47	5147	tabir	ditabir
-48	5148	sampan	bersampan sampannya
-49	5149	paksi	berpaksi berpaksikan paksinya
-50	5150	sorak	disorak menyorak sorakkan soraklah
-51	5151	rani	
-52	5152	progresif	
-53	5153	kulai	
-54	5154	angkara	angkaranya
-55	5155	liberal	liberalnya meliberalkan
-56	5156	percetakan	
-57	5157	demokratik	demokratikkah demokratiknya mendemokratikkan
-58	5158	pemeliharaan	pemeliharaanmu pemeliharaannya
-59	5159	bermusuhan	
-60	5160	jempol	jempolmu jempolnya
-61	5161	tunas	bertunas menunaskan
-62	5162	keabadian	keabadiannya
-63	5163	curam	
-64	5164	penyedia	penyediakan penyedianya
-65	5165	produser	produsernya
-66	5166	lipas	
-67	5167	bermoral	
-68	5168	pol	poli poliku
-69	5169	duli	diperdulikan memperdulikan memperdulikanku memperdulikanmu memperdulikannya perdulikan
-70	5170	tersohor	
-71	5171	pendorong	pendorongku pendorongmu pendorongnya
-72	5172	injap	injapnya
-73	5173	kepak	berkepak kepakkan kepaknya mengepak mengepakkan
-74	5174	fasilitator	fasi
-75	5175	taksiran	taksirannya
-76	5176	masyhur	dimasyhurkan masyhurnya memasyhurkan
-77	5177	rektor	direktor rektornya
-78	5178	penapisan	dipenapisan
-79	5179	pengumpul	
-80	5180	diagnosis	diagnosismu diagnosisnya didiagnosis mendiagnosis
-81	5181	jambul	
-82	5182	penindasan	
-83	5183	pes	berpes
-84	5184	presint	
-85	5185	penculik	penculiknya
-86	5186	sangkut	bersangkut disangkut disangkutkan menyangkut menyangkutkan sangkutkan sangkutkannya sangkutnya
-87	5187	serong	menyerong
-88	5188	hidrogen	hidrogennya
-89	5189	pejam	dipejam dipejamkan memejam memejamkan pejamkan pejamkanlah
-90	5190	berak	
-91	5191	kabung	berkabung berkabungmu kabungku mengabungkan
-92	5192	permaidani	
-93	5193	dokumentasi	didokumentasi didokumentasikan mendokumentasi mendokumentasikan
-94	5194	liur	berliur liurnya meliurkan
-95	5195	arteri	arterinya
-96	5196	dwi	
-97	5197	parade	
-98	5198	rungutan	rungutanmu
-99	5199	penolakan	penolakannya
-100	5200	hensem	hensemnya
+1	5101	alaf	alaf
+2	5102	efisien	efisien
+3	5103	penjimatan	penjimatan
+4	5104	solar	solar solarnya
+5	5105	prima	prima
+6	5106	koi	koi
+7	5107	tutorial	tutorial
+8	5108	snek	snek
+9	5109	jalinan	jalinan
+10	5110	motorsikal	motorsikal bermotorsikal motorsikalnya
+11	5111	kompetitif	kompetitif
+12	5112	petikan	petikan petikannya petikanku
+13	5113	letusan	letusan letusannya
+14	5114	penyingkiran	penyingkiran penyingkirannya
+15	5115	tar	tar bertar ditar mengetarkan
+16	5116	pembacaan	pembacaan pembacaannya
+17	5117	syarahan	syarahan syarahannya bersyarahan syarahankah
+18	5118	bunian	bunian
+19	5119	serabut	serabut berserabut menyerabut menyerabutkan serabutnya
+20	5120	poligami	poligami berpoligami
+21	5121	pinggul	pinggul pinggulmu pinggulnya pinggulku
+22	5122	gim	gim gimnya
+23	5123	skirt	skirt berskirt skirtnya
+24	5124	padah	padah padahnya padahlah
+25	5125	perincian	perincian perinciannya berperincian
+26	5126	rakit	rakit berakit merakit merakitnya rakitnya dirakit rakitku
+27	5127	jemu	jemu menjemukan jemukan
+28	5128	berkebolehan	berkebolehan
+29	5129	ibunda	ibunda ibundanya
+30	5130	akad	akad berakad diakad akadlah mengakad
+31	5131	tatabahasa	tatabahasa tatabahasanya
+32	5132	kaset	kaset kasetnya kasetmu
+33	5133	perawatan	perawatan perawatannya
+34	5134	lapuk	lapuk lapuknya
+35	5135	alas	alas mengalas beralaskan dialas beralas dialaskan alasnya alasi alaskan
+36	5136	tempa	tempa menempa ditempa ditempakan
+37	5137	mah	mah mahi mahpun mahku
+38	5138	jerawat	jerawat berjerawat jerawatnya
+39	5139	laga	laga berlaga lagakan melaga melagakan dilagakan lagakannya
+40	5140	pujaan	pujaan pujaannya pujaanku
+41	5141	sewaan	sewaan sewaannya
+42	5142	perhutanan	perhutanan
+43	5143	lintah	lintah
+44	5144	porno	porno pornonya pornomu
+45	5145	eksploitasi	eksploitasi mengeksploitasi dieksploitasi dieksploitasikan mengeksploitasikan mengeksploitasinya
+46	5146	riak	riak riaknya beriak
+47	5147	kening	kening keningnya dikening keningmu keningku berkening
+48	5148	prosiding	prosiding prosidingnya
+49	5149	habuk	habuk berhabuk berhabuklah habuknya
+50	5150	reformasi	reformasi mereformasi mereformasikan direformasi reformasimu
+51	5151	karib	karib karibnya karibku karibmu
+52	5152	suluh	suluh bersuluh menyuluh suluhkan disuluh menyuluhkan suluhmu
+53	5153	santun	santun menyantuni disantuni santunmu santunku
+54	5154	dian	dian diani
+55	5155	propaganda	propaganda mempropagandakan dipropagandakan berpropaganda
+56	5156	soda	soda
+57	5157	cerun	cerun bercerun
+58	5158	profesion	profesion profesionnya
+59	5159	fleksibel	fleksibel
+60	5160	mapan	mapan
+61	5161	asuhan	asuhan
+62	5162	tamparan	tamparan tamparannya
+63	5163	pasta	pasta
+64	5164	rasis	rasis
+65	5165	larat	larat melarat berlarat
+66	5166	logistik	logistik logistiknya
+67	5167	gigil	gigil menggigil
+68	5168	tonggak	tonggak tonggaknya
+69	5169	naungan	naungan naungannya naunganku
+70	5170	perbarisan	perbarisan
+71	5171	kritis	kritis
+72	5172	fabrik	fabrik fabriknya
+73	5173	buletin	buletin
+74	5174	ketentuan	ketentuan ketentuannya berketentuan
+75	5175	tenteram	tenteram mententeramkan menenteramkan tenteramkan ditenteramkan tenteramlah
+76	5176	bertepatan	bertepatan
+77	5177	perigi	perigi perigimu diperigi perigiku
+78	5178	lumut	lumut berlumut melumuti
+79	5179	anggun	anggun anggunnya
+80	5180	penangguhan	penangguhan penangguhannya
+81	5181	kelapan	kelapan kelapannya
+82	5182	karate	karate berkarate karateku
+83	5183	komersil	komersil dikomersilkan mengkomersilkan komersilnya
+84	5184	wuduk	wuduk berwuduk wuduknya
+85	5185	kayuh	kayuh mengayuh berkayuh kayuhlah dikayuhnya kayuhkan
+86	5186	penganugerahan	penganugerahan
+87	5187	pena	pena penanya penaku penamu
+88	5188	sahur	sahur bersahur bersahurlah sahurnya
+89	5189	divisyen	divisyen divisyennya
+90	5190	ralat	ralat ralatkan
+91	5191	penafian	penafian penafiannya
+92	5192	kelembapan	kelembapan kelembapannya berkelembapan
+93	5193	peroleh	peroleh
+94	5194	nangka	nangka nangkanya
+95	5195	tauhid	tauhid mentauhidkan bertauhid
+96	5196	meletus	meletus meletusnya meletuskan
+97	5197	ragam	ragam meragam ragamnya meragamlah
+98	5198	realistik	realistik realistiknya realistiklah
+99	5199	santan	santan bersantan santannya
+100	5200	formulasi	formulasi diformulasi diformulasikan formulasikan memformulasikan formulasinya

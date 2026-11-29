@@ -1,100 +1,100 @@
-1	6201	literasi	
-2	6202	internal	
-3	6203	fobia	fobianya
-4	6204	budu	
-5	6205	uni	
-6	6206	didera	
-7	6207	paradigma	
-8	6208	tunggul	menungguli
-9	6209	kesopanan	kesopananku kesopananmu
-10	6210	terpikat	
-11	6211	gampang	
-12	6212	kijang	
-13	6213	singkap	disingkap disingkapkan menyingkap menyingkapkan singkapkan
-14	6214	perumpamaan	perumpamaannya
-15	6215	penebusan	penebusannya
-16	6216	kidal	
-17	6217	personel	
-18	6218	bucu	berbucu
-19	6219	cempedak	
-20	6220	pure	
-21	6221	tambak	bertambak ditambak menambak tambaklah
-22	6222	ulung	
-23	6223	kancah	
-24	6224	jera	jerai
-25	6225	seingat	seingatku seingatnya
-26	6226	monumen	
-27	6227	gambang	
-28	6228	pemberhentian	pemberhentianku
-29	6229	keterbukaan	keterbukaannya
-30	6230	pencurian	pencuriannya
-31	6231	rawan	merawan rawannya
-32	6232	konservatif	
-33	6233	keresahan	
-34	6234	perkaitan	perkaitannya
-35	6235	bendang	
-36	6236	luntur	dilunturkan lunturnya meluntur melunturkan
-37	6237	senai	
-38	6238	akuarium	
-39	6239	anasir	
-40	6240	lereng	berlereng dilereng lerengnya
-41	6241	ketegasan	ketegasannya
-42	6242	tergugat	tergugatlah
-43	6243	paruh	berparuh paruhnya
-44	6244	person	
-45	6245	penularan	penularannya
-46	6246	langganan	berlangganan langganannya
-47	6247	diragukan	
-48	6248	relawan	
-49	6249	kismis	kismisnya
-50	6250	keinsafan	
-51	6251	pengalihan	
-52	6252	kekebalan	
-53	6253	tengkuk	tengkukku tengkuknya
-54	6254	serban	berserban serbannya
-55	6255	gertak	digertak menggertak menggertakkan menggertakku menggertaknya
-56	6256	garap	digarap digarapkan digarapnya menggarap menggarapkan menggarapnya
-57	6257	lebai	
-58	6258	penyepit	
-59	6259	literal	literalnya
-60	6260	lata	melata
-61	6261	beranda	berandanya
-62	6262	penswastaan	
-63	6263	corong	
-64	6264	gajet	
-65	6265	metodologi	metodologinya
-66	6266	syifa	
-67	6267	kerjaan	kerjaanku kerjaanmu kerjaannya
-68	6268	partner	berpartner partnerku
-69	6269	cereka	
-70	6270	boros	borosnya diboroskan memboroskan
-71	6271	kebolehpercayaan	kebolehpercayaannya
-72	6272	joran	jorannya joranpun
-73	6273	geletar	bergeletar menggeletar menggeletarkan menggeletarnya
-74	6274	caci	dicaci mencaci
-75	6275	adrenalin	adrenalinnya
-76	6276	kasim	
-77	6277	keangkuhan	keangkuhanmu keangkuhannya
-78	6278	fiber	berfiber
-79	6279	kuburan	dikuburan kuburanmu kuburannya
-80	6280	hentak	dihentak hentakkan menghentak menghentakkan
-81	6281	bra	branya dibra
-82	6282	pajakan	pajakanmu pajakannya
-83	6283	pelaporan	pelaporannya
-84	6284	diktator	
-85	6285	perlanggaran	
-86	6286	tik	bertik mengetik meniki tiki
-87	6287	konsol	
-88	6288	hidraulik	hidrauliknya
-89	6289	daif	daifnya
-90	6290	pembina	pembinanya
-91	6291	hologram	hologramkan
-92	6292	kedinginan	kedinginannya
-93	6293	serambi	berserambi
-94	6294	front	
-95	6295	sorong	disorong disorongkan menyorong menyorongkan sorongkan
-96	6296	polo	
-97	6297	tembikar	
-98	6298	jip	jipnya
-99	6299	kegelisahan	kegelisahanmu
-100	6300	pemecatan	pemecatannya
+1	6201	pedal	pedal pedalnya mempedal
+2	6202	termuda	termuda
+3	6203	terung	terung
+4	6204	biawak	biawak
+5	6205	lancap	lancap melancap melancaplah
+6	6206	mual	mual memualkan mualnya muali
+7	6207	inikan	inikan
+8	6208	teratai	teratai teratailah
+9	6209	temurun	temurun
+10	6210	koir	koir
+11	6211	sekunder	sekunder
+12	6212	ekstrem	ekstrem
+13	6213	epik	epik
+14	6214	santapan	santapan santapannya santapanku
+15	6215	peranakan	peranakan peranakannya
+16	6216	tri	tri mentri menri
+17	6217	laungan	laungan
+18	6218	mengepam	mengepam
+19	6219	tindih	tindih bertindih menindih ditindih menindihku menindihkan
+20	6220	tauke	tauke taukenya
+21	6221	mohor	mohor
+22	6222	terperanjat	terperanjat terperanjatnya terperanjatkan
+23	6223	yak	yak yaki
+24	6224	kroni	kroni kroninya
+25	6225	longgokan	longgokan
+26	6226	penantian	penantian penantiannya penantianku penantianmu
+27	6227	sentul	sentul
+28	6228	tempurung	tempurung
+29	6229	empuk	empuk mengempukkan empuknya empukmu
+30	6230	penjenamaan	penjenamaan
+31	6231	birokrasi	birokrasi
+32	6232	ambo	ambo
+33	6233	hipotesis	hipotesis hipotesisnya dihipotesis
+34	6234	implan	implan diimplan mengimplan implannya
+35	6235	haruman	haruman harumannya
+36	6236	teriakan	teriakan teriakannya teriakanku teriakanmu meneriakan diteriakannya
+37	6237	kecik	kecik
+38	6238	merak	merak
+39	6239	stoking	stoking stokingnya
+40	6240	penentangan	penentangan penentangannya
+41	6241	tekstur	tekstur teksturnya bertekstur
+42	6242	mala	mala
+43	6243	kepincangan	kepincangan kepincangannya
+44	6244	penghadang	penghadang
+45	6245	berkecimpung	berkecimpung
+46	6246	sekilogram	sekilogram
+47	6247	palam	palam palamkan palamkannya palamnya
+48	6248	pergelutan	pergelutan pergelutannya
+49	6249	berhala	berhala berhalanya
+50	6250	sangsi	sangsi sangsikan menyangsikan disangsikan
+51	6251	berantakan	berantakan
+52	6252	pustakawan	pustakawan
+53	6253	mujahid	mujahid
+54	6254	juruaudit	juruaudit
+55	6255	leleh	leleh meleleh melelehkan lelehkan
+56	6256	perajurit	perajurit perajuritku perajuritmu
+57	6257	pengisytiharan	pengisytiharan
+58	6258	menitikberatkan	menitikberatkan
+59	6259	hemat	hemat berhemat menghemat hematnya dihemat
+60	6260	migrasi	migrasi bermigrasi dimigrasikan migrasinya
+61	6261	sauh	sauh bersauh sauhkan sauhnya
+62	6262	pengarahan	pengarahan pengarahannya
+63	6263	influenza	influenza
+64	6264	tekstil	tekstil
+65	6265	tandu	tandu tandukan tandukannya tandunya ditandu tanduku
+66	6266	holistik	holistik
+67	6267	radius	radius beradius radiusnya
+68	6268	bolos	bolos membolosi dibolosi memboloskan membolos dibolos
+69	6269	gusar	gusar menggusarkan digusarkan digusari menggusar
+70	6270	kemurkaan	kemurkaan kemurkaannya kemurkaanku
+71	6271	gilap	gilap digilap menggilap bergilap menggilapkan menggilapnya
+72	6272	kehijauan	kehijauan
+73	6273	bufet	bufet
+74	6274	lonjakan	lonjakan
+75	6275	istiqamah	istiqamah beristiqamah istiqamahnya beristiqamahlah istiqamahlah
+76	6276	pemantapan	pemantapan
+77	6277	rahib	rahib
+78	6278	kikis	kikis mengikis dikikis kikiskan kikisnya
+79	6279	tangkal	tangkal menangkal
+80	6280	keanggotaan	keanggotaan keanggotaannya
+81	6281	handphone	handphone handphonenya
+82	6282	betik	betik betiknya betikku
+83	6283	seramik	seramik
+84	6284	suapan	suapan suapanmu
+85	6285	tungku	tungku bertungku
+86	6286	manifestasi	manifestasi dimanifestasikan memanifestasikan manifestasinya
+87	6287	pembalakan	pembalakan
+88	6288	pencahayaan	pencahayaan pencahayaannya
+89	6289	perlekehkan	perlekehkan memperlekehkan diperlekehkan memperlekehkannya
+90	6290	koordinasi	koordinasi mengkoordinasi mengkoordinasikan koordinasikan dikoordinasi dikoordinasikan berkoordinasi
+91	6291	kompang	kompang berkompang
+92	6292	keterampilan	keterampilan berketerampilan keterampilanmu keterampilannya
+93	6293	imunisasi	imunisasi diimunisasi imunisasinya
+94	6294	hinggakan	hinggakan
+95	6295	rambang	rambang rambangnya
+96	6296	cangkir	cangkir secangkir cangkirmu cangkirnya
+97	6297	diceburi	diceburi diceburinya
+98	6298	kuningan	kuningan
+99	6299	dekorasi	dekorasi mendekorasi mendekorasikan
+100	6300	cendekiawan	cendekiawan

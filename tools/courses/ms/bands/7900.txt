@@ -1,100 +1,100 @@
-1	7801	kumuh	dikumuhkan mengkumuh
-2	7802	analogi	analoginya
-3	7803	regresi	
-4	7804	kerapu	
-5	7805	notifikasi	bernotifikasi dinotifikasi
-6	7806	albino	
-7	7807	kantan	
-8	7808	obligasi	obligasinya
-9	7809	kakaktua	
-10	7810	penghapus	penghapusnya
-11	7811	ajuk	mengajuk
-12	7812	pascasiswazah	
-13	7813	telatah	telatahnya
-14	7814	bendi	
-15	7815	terkam	diterkam menerkam menerkammu menerkamnya
-16	7816	kesangsian	
-17	7817	amai	
-18	7818	vegan	
-19	7819	balok	
-20	7820	terpukul	
-21	7821	kendong	dikendong kendongnya mengendong
-22	7822	dekri	
-23	7823	obes	
-24	7824	pengobatan	pengobatanku pengobatanmu pengobatannya
-25	7825	figura	
-26	7826	nian	
-27	7827	tatasusila	bertatasusila
-28	7828	penegasan	penegasannya
-29	7829	loyang	
-30	7830	keluang	
-31	7831	perompakan	perompakanmu perompakannya
-32	7832	paprika	
-33	7833	ajakan	ajakanmu
-34	7834	pocong	
-35	7835	seteguk	
-36	7836	kultur	dikultur dikulturkan mengkultur
-37	7837	gitaris	
-38	7838	pose	berpose
-39	7839	taiko	
-40	7840	lurah	
-41	7841	ijab	diijab
-42	7842	tah	tahlah
-43	7843	nenda	
-44	7844	pemaaf	
-45	7845	barter	dibarter
-46	7846	aqua	
-47	7847	bergigi	
-48	7848	perampasan	
-49	7849	neng	
-50	7850	apo	
-51	7851	ortodoks	
-52	7852	terurai	
-53	7853	sepat	
-54	7854	pedagogi	
-55	7855	kekitaan	
-56	7856	sosialisasi	bersosialisasi
-57	7857	galang	menggalang
-58	7858	klac	klacnya
-59	7859	reserve	
-60	7860	bidara	
-61	7861	jerangau	
-62	7862	nominal	nominalnya
-63	7863	buntal	
-64	7864	kerengga	
-65	7865	intensiti	berintensiti intensitinya
-66	7866	demensia	
-67	7867	swap	
-68	7868	psikosis	psikosisnya
-69	7869	jelai	
-70	7870	makro	
-71	7871	hadas	berhadas
-72	7872	kesampingkan	dikesampingkan mengesampingkan mengesampingkannya mengkesampingkan
-73	7873	keriting	keritingkan mengeritingkan
-74	7874	pemanggang	pemanggangku pemanggangnya
-75	7875	puyu	
-76	7876	hambur	dihambur dihamburkan dihamburkannya hamburkan hamburkanlah menghambur menghamburkan menghamburkannya
-77	7877	damar	
-78	7878	oval	ovalnya
-79	7879	aral	
-80	7880	garuda	
-81	7881	ave	
-82	7882	musyawarah	bermusyawarah
-83	7883	verbal	
-84	7884	lipstik	lipstikmu
-85	7885	lenggok	lenggokkan
-86	7886	madi	
-87	7887	rawi	
-88	7888	gopoh	
-89	7889	pelarut	
-90	7890	luak	meluak
-91	7891	belaian	
-92	7892	guk	
-93	7893	aum	
-94	7894	pasteur	dipasteur
-95	7895	sawo	
-96	7896	cumbu	bercumbu cumbui mencumbu mencumbuku mencumbumu
-97	7897	lokomotif	
-98	7898	rafah	
-99	7899	petrokimia	
-100	7900	omel	diomeli mengomel
+1	7801	perjelas	perjelas diperjelas
+2	7802	katarak	katarak
+3	7803	kacip	kacip
+4	7804	kecerdikan	kecerdikan kecerdikannya kecerdikanku
+5	7805	optima	optima mengoptimakan dioptimakan optimanya
+6	7806	prasejarah	prasejarah
+7	7807	jejantas	jejantas
+8	7808	stereo	stereo stereonya
+9	7809	penyiar	penyiar
+10	7810	kafan	kafan dikafankan dikafan mengkafankan mengkafan
+11	7811	suda	suda sudalah
+12	7812	metana	metana
+13	7813	bihun	bihun
+14	7814	bersolek	bersolek
+15	7815	kerikil	kerikil berkerikil
+16	7816	nisab	nisab nisabnya
+17	7817	parfum	parfum parfumnya parfummu
+18	7818	korona	korona
+19	7819	penguji	penguji
+20	7820	lidi	lidi
+21	7821	ekstradisi	ekstradisi diekstradisi mengekstradisi mengekstradisinya
+22	7822	tongkang	tongkang
+23	7823	seladang	seladang
+24	7824	autopsi	autopsi autopsinya
+25	7825	doktrin	doktrin didoktrinkan
+26	7826	belalai	belalai belalainya belalaimu
+27	7827	sanggul	sanggul bersanggul disanggul
+28	7828	masker	masker maskerku maskernya maskermu
+29	7829	cendana	cendana
+30	7830	kolonial	kolonial
+31	7831	bantai	bantai membantai dibantai
+32	7832	sabung	sabung menyabung bersabung menyabungkan
+33	7833	tibi	tibi
+34	7834	habbatus	habbatus
+35	7835	alun	alun beralun
+36	7836	modifikasi	modifikasi memodifikasi dimodifikasi modifikasinya dimodifikasikan
+37	7837	kalium	kalium
+38	7838	awalan	awalan
+39	7839	taekwondo	taekwondo
+40	7840	takuk	takuk ditakuk bertakuk
+41	7841	pendermaan	pendermaan
+42	7842	kikir	kikir berkikir
+43	7843	tabii	tabii tabiinya
+44	7844	tektonik	tektonik
+45	7845	keciciran	keciciran
+46	7846	pereputan	pereputan
+47	7847	rangkai	rangkai berangkai dirangkaikan merangkaikan rangkaikan
+48	7848	wada	wada
+49	7849	acap	acap
+50	7850	tiadalah	tiadalah
+51	7851	bilas	bilas dibilas membilas membilasnya
+52	7852	rembulan	rembulan
+53	7853	mikroorganisma	mikroorganisma
+54	7854	lembar	lembar
+55	7855	khatib	khatib
+56	7856	resdung	resdung
+57	7857	eksais	eksais
+58	7858	carik	carik mencarik carikkan dicarik mencarikkan bercarik
+59	7859	subseksyen	subseksyen
+60	7860	lajur	lajur
+61	7861	imbalan	imbalan imbalannya
+62	7862	gian	gian
+63	7863	gerangan	gerangan gerangannya
+64	7864	keakraban	keakraban keakrabannya
+65	7865	keluhuran	keluhuran
+66	7866	khilaf	khilaf berkhilaf
+67	7867	kokok	kokok berkokok berkokoklah
+68	7868	kasa	kasa kasai
+69	7869	astaka	astaka astakanya
+70	7870	naratif	naratif naratifnya menaratifkan
+71	7871	abis	abis
+72	7872	percampuran	percampuran
+73	7873	nasuha	nasuha
+74	7874	seloroh	seloroh berseloroh selorohnya
+75	7875	kenyal	kenyal
+76	7876	celcius	celcius
+77	7877	profit	profit
+78	7878	optimistik	optimistik
+79	7879	hemodialisis	hemodialisis
+80	7880	kelat	kelat mengelat kelati
+81	7881	zum	zum zumkan mengezum dizum zumkannya
+82	7882	fasis	fasis
+83	7883	origami	origami
+84	7884	antagonis	antagonis
+85	7885	syara	syara
+86	7886	makruf	makruf
+87	7887	penyerap	penyerap penyerapnya
+88	7888	senget	senget sengetkan menyenget
+89	7889	seagama	seagama seagamanya
+90	7890	pengaktifan	pengaktifan pengaktifannya
+91	7891	katedral	katedral
+92	7892	terbelenggu	terbelenggu
+93	7893	ramas	ramas meramas diramas ramaslah ramaskan
+94	7894	satin	satin
+95	7895	granit	granit
+96	7896	baton	baton
+97	7897	bakso	bakso
+98	7898	toksikologi	toksikologi
+99	7899	siasah	siasah
+100	7900	iftar	iftar

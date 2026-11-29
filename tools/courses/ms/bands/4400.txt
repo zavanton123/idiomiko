@@ -1,100 +1,100 @@
-1	4301	maki	dimaki makilah memaki memakimu memakinya
-2	4302	bayu	bayunya berbayu membayu
-3	4303	sengsara	sengsarakan sengsaralah sengsaranya
-4	4304	ludah	berludah diludah diludahkan ludahi ludahkan ludahkannya ludahnya meludah meludahi meludahkan meludahmu
-5	4305	tersingkir	tersingkirkah tersingkirnya
-6	4306	pengeboman	pengebomannya
-7	4307	parang	berparang parangnya
-8	4308	tembung	bertembung
-9	4309	pidato	berpidato pidatoku pidatomu pidatonya
-10	4310	map	
-11	4311	tas	tasi tasku tasmu tasnya
-12	4312	kebesaran	kebesaranku kebesaranmu kebesarannya
-13	4313	kesusasteraan	kesusasteraanmu
-14	4314	bam	
-15	4315	peraduan	
-16	4316	kaku	berkaku kakukan kakunya
-17	4317	perintis	perintisku perintisnya
-18	4318	permusuhan	permusuhanmu permusuhannya
-19	4319	kapsul	dikapsul kapsulnya
-20	4320	perkim	
-21	4321	karyawan	karyawanku karyawanmu karyawannya
-22	4322	cuai	cuailah cuainya mencuaikan
-23	4323	akauntan	akauntanku akauntanmu akauntannya
-24	4324	keburukan	keburukanku keburukannya
-25	4325	kera	kerai keramu
-26	4326	firdaus	firdausi
-27	4327	lambung	dilambung dilambungkan lambungkan lambungkannya lambungku melambung melambungkan melambungku
-28	4328	butik	butiknya
-29	4329	mekar	bermekar mekarkan mekarnya memekar memekarkan
-30	4330	lunas	berlunaskan dilunasi dilunaskan dilunaskannya lunaskan lunaskannya melunas melunasi melunasinya melunaskan melunaskannya
-31	4331	bait	baiti baitnya
-32	4332	penderma	pendermaku pendermamu pendermanya
-33	4333	suap	bersuap disuap disuapkan menyuap menyuapkan menyuapku menyuapmu menyuapnya suapi suapkan suaplah suapnya
-34	4334	imaginasi	berimaginasi diimaginasikan imaginasikan imaginasiku imaginasimu imaginasinya
-35	4335	padanan	berpadanan padanannya
-36	4336	utus	berutus diutus diutuskan diutusnya mengutus mengutuskan mengutuskanku mengutuskanmu mengutusku mengutusmu mengutusnya utuskan
-37	4337	juru	menjuru
-38	4338	timba	ditimba ditimbanya menimba timbalah
-39	4339	kebuluran	
-40	4340	banglo	
-41	4341	tekun	bertekun ditekuni menekuni
-42	4342	dalil	berdalil berdalilkan dalilnya
-43	4343	tatkala	
-44	4344	suruhan	suruhanku suruhanmu suruhannya
-45	4345	berang	memberangkan
-46	4346	pemanah	pemanahnya
-47	4347	kompas	kompasku kompasmu kompasnya
-48	4348	peredaran	peredarannya
-49	4349	rangkul	dirangkul dirangkulnya merangkul merangkulku merangkulmu merangkulnya rangkullah
-50	4350	getar	bergetar digetarkan getarkan getarkannya menggetar menggetarkan
-51	4351	usang	usangnya
-52	4352	penggerak	penggeraknya
-53	4353	tilam	bertilam bertilamkan tilammu
-54	4354	usik	berusik diusik mengusik mengusikmu mengusiknya
-55	4355	ukiran	berukiran ukirannya
-56	4356	yen	yeni
-57	4357	tembakau	tembakaunya
-58	4358	muak	muaklah
-59	4359	garang	garangnya
-60	4360	jeruk	berjeruk dijeruk jeruknya menjeruk
-61	4361	teramat	teramatlah
-62	4362	dividen	dividennya
-63	4363	implikasi	berimplikasi implikasinya
-64	4364	tertua	tertuanya
-65	4365	terbongkar	terbongkarlah terbongkarnya
-66	4366	optimum	dioptimumkan mengoptimum mengoptimumkan optimumkan optimumnya
-67	4367	geli	gelikan gelilah gelinya menggelikan menggelikannya
-68	4368	hasut	dihasut menghasut menghasutnya
-69	4369	kuiz	
-70	4370	keletihan	
-71	4371	parasit	
-72	4372	orientasi	berorientasi berorientasikan diorientasikan mengorientasikan orientasinya
-73	4373	keluli	kelulinya
-74	4374	maghrib	
-75	4375	jangkau	dijangkau menjangkau menjangkaui
-76	4376	sahut	bersahut disahut menyahut menyahutnya sahutlah sahutnya
-77	4377	penghakiman	penghakimanku penghakimannya
-78	4378	pera	perai perakan peraku peramu
-79	4379	liang	berliang
-80	4380	lestari	melestari melestarikan
-81	4381	melodi	bermelodi melodinya
-82	4382	kebarangkalian	kebarangkaliannya
-83	4383	eja	dieja ejakan mengeja mengejakan mengejanya
-84	4384	cicak	
-85	4385	dermaga	dermaganya
-86	4386	ayun	ayuni ayunkan ayunkannya berayun berhayun diayun dihayun dihayunkan hayun hayunkan hayunkannya mengayun mengayunkan mengayunkannya mengayunnya menghayun menghayunkan menghayunkannya
-87	4387	setubuh	bersetubuh bersetubuhlah disetubuhi menyetubuhi menyetubuhiku menyetubuhimu setubuhi
-88	4388	kabut	berkabut kabutnya
-89	4389	sindrom	
-90	4390	koboi	koboiku
-91	4391	rimba	dirimba rimbaku
-92	4392	break	
-93	4393	takat	
-94	4394	pelantar	
-95	4395	budiman	budimanlah
-96	4396	sakti	saktiku saktinya
-97	4397	baka	bakai bakanya
-98	4398	jelma	dijelmakan jelmakan jelmakanlah jelmakannya jelmalah menjelma menjelmakan menjelmakannya menjelmalah menjelmanya
-99	4399	feri	
-100	4400	idaman	idamanku idamannya
+1	4301	pemergian	pemergian pemergiannya pemergianmu
+2	4302	penguatkuasa	penguatkuasa penguatkuasanya
+3	4303	pembahagian	pembahagian pembahagiannya
+4	4304	bernas	bernas
+5	4305	pesalah	pesalah pesalahnya
+6	4306	pesara	pesara
+7	4307	tusuk	tusuk menusuk ditusuk tertusuk menusuknya tusukkan menusukkan menusukku tusuknya menusukkannya
+8	4308	keledar	keledar keledarnya keledarmu
+9	4309	calar	calar tercalar mencalarkan calarkan mencalar bercalar calarkannya dicalar dicalarkan mencalarnya
+10	4310	kitaran	kitaran kitarannya
+11	4311	sejagat	sejagat
+12	4312	reput	reput mereput mereputkan reputlah
+13	4313	jurugambar	jurugambar jurugambarnya
+14	4314	gantian	gantian bergantian gantiannya
+15	4315	perfileman	perfileman
+16	4316	kezaliman	kezaliman kezalimannya
+17	4317	pengagihan	pengagihan pengagihannya
+18	4318	kekecohan	kekecohan
+19	4319	langkau	langkau melangkaui melangkau dilangkau melangkauinya langkaui dilangkaui
+20	4320	setanding	setanding
+21	4321	lasak	lasak lasaknya
+22	4322	pelupusan	pelupusan
+23	4323	enakmen	enakmen enakmennya
+24	4324	sebilangan	sebilangan sebilangannya
+25	4325	pembaikan	pembaikan pembaikannya
+26	4326	tersasar	tersasar tersasarnya
+27	4327	gari	gari digari garinya menggari bergari garikan menggarinya menggarimu
+28	4328	entiti	entiti
+29	4329	rumpai	rumpai merumpai
+30	4330	amanat	amanat amanatnya diamanatkan mengamanatkan
+31	4331	gempar	gempar tergempar menggemparkan digemparkan gemparkan
+32	4332	pekat	pekat memekatkan pekatkan pekatnya dipekatkan
+33	4333	pacu	pacu memacu dipacu memacukan berpacu berpacukan dipacukan memacumu memacunya
+34	4334	ideal	ideal idealnya idealku
+35	4335	perbahasan	perbahasan perbahasannya
+36	4336	kenduri	kenduri berkenduri
+37	4337	serantau	serantau serantaunya
+38	4338	cop	cop dicop mengecop dicopkan mengecopnya
+39	4339	spontan	spontan spontannya
+40	4340	pemanduan	pemanduan pemanduannya pemanduanku
+41	4341	pucat	pucat memucat
+42	4342	kuarantin	kuarantin dikuarantin dikuarantinkan kuarantinkan mengkuarantin
+43	4343	simpul	simpul menyimpulkan disimpulkan simpulkan menyimpul menyimpulkannya disimpul bersimpul simpulnya simpulkannya
+44	4344	lap	lap mengelap lapkan dilap laplah dilapkan mengelapkan melapi lapmu melap mengelapnya melapnya
+45	4345	rajin	rajin rajinlah rajinnya
+46	4346	teladan	teladan diteladani meneladani teladani meneladaninya teladannya
+47	4347	norma	norma
+48	4348	bermutu	bermutu
+49	4349	bisik	bisik berbisik bisikkan membisikkan dibisikkannya dibisikkan membisik bisiknya berbisiklah bisikkanlah
+50	4350	handal	handal terhandal handalnya
+51	4351	spesifikasi	spesifikasi spesifikasinya berspesifikasi
+52	4352	akur	akur akurlah
+53	4353	kehamilan	kehamilan kehamilannya
+54	4354	gegaran	gegaran gegarannya
+55	4355	kalori	kalori berkalori kalorinya
+56	4356	radikal	radikal radikalnya
+57	4357	serasi	serasi diserasikan serasikan menyerasikan
+58	4358	sandang	sandang disandang menyandang disandangnya sandangnya sandanglah
+59	4359	massa	massa massaku massai massanya
+60	4360	sedaya	sedaya sedayaku
+61	4361	kemahuan	kemahuan kemahuannya kemahuanmu berkemahuan kemahuanku
+62	4362	ekstrak	ekstrak mengekstrak diekstrak ekstraknya
+63	4363	belang	belang berbelang belangnya belangmu
+64	4364	peminjam	peminjam peminjamnya
+65	4365	drum	drum drumnya
+66	4366	kesyukuran	kesyukuran kesyukurannya
+67	4367	pertaruhan	pertaruhan pertaruhannya pertaruhanku
+68	4368	haus	haus hauskan hausnya hausmu menghauskan hausku
+69	4369	mengantuk	mengantuk ngantuk mengantuklah
+70	4370	paku	paku dipaku memaku memakukan pakunya pakukan dipakukan
+71	4371	cenderahati	cenderahati
+72	4372	usik	usik mengusik terusik diusik mengusiknya berusik mengusikmu
+73	4373	rajah	rajah dirajah
+74	4374	gosip	gosip bergosip digosipkan gosipnya digosip
+75	4375	molekul	molekul molekulnya bermolekul
+76	4376	lubuk	lubuk dilubuk lubuknya
+77	4377	serendah	serendah
+78	4378	reaktor	reaktor reaktornya reaktormu
+79	4379	perkhemahan	perkhemahan perkhemahannya
+80	4380	susur	susur menyusuri menyusur susuri disusuri disusur menyusurinya
+81	4381	sebaya	sebaya sebayanya sebayamu
+82	4382	praktik	praktik dipraktikkan mempraktikkan mempraktikkannya praktikkan praktiknya dipraktik mempraktik
+83	4383	ketepatan	ketepatan ketepatannya berketepatan
+84	4384	peket	peket paket
+85	4385	taqwa	taqwa bertaqwa bertaqwalah taqwanya
+86	4386	mangga	mangga mangganya
+87	4387	kalis	kalis berkalis
+88	4388	denggi	denggi
+89	4389	kompromi	kompromi berkompromi dikompromi dikompromikan mengkompromikan berkompromilah
+90	4390	populariti	populariti popularitinya popularitimu
+91	4391	kehancuran	kehancuran kehancurannya kehancuranmu
+92	4392	belenggu	belenggu dibelenggu membelenggu membelenggui dibelenggukan
+93	4393	nyenyak	nyenyak nyenyaknya
+94	4394	ideologi	ideologi ideologinya berideologi
+95	4395	tabik	tabik tabiklah
+96	4396	pendidik	pendidik pendidikkan
+97	4397	petisyen	petisyen dipetisyenkan petisyennya
+98	4398	sesudah	sesudah sesudahnya
+99	4399	kemasyarakatan	kemasyarakatan kemasyarakatannya
+100	4400	bercanggah	bercanggah

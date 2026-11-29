@@ -1,100 +1,100 @@
-1	8401	teta	tetakan
-2	8402	rengit	
-3	8403	sitrus	
-4	8404	syot	
-5	8405	sepoi	
-6	8406	antigen	
-7	8407	keta	ketai kete
-8	8408	balad	
-9	8409	kelebaran	kelebarannya
-10	8410	manusiawi	manusiawimu
-11	8411	ganggang	
-12	8412	fros	
-13	8413	pusar	berpusar
-14	8414	taji	bertaji
-15	8415	hiatus	
-16	8416	cenderawasih	
-17	8417	menora	
-18	8418	penganalisisan	
-19	8419	kelucuan	
-20	8420	deodoran	
-21	8421	bungkam	dibungkam membungkam membungkammu
-22	8422	panca	
-23	8423	normatif	
-24	8424	gerutu	menggerutu
-25	8425	tarah	bertarah ditarah menarah
-26	8426	informatif	berinformatif
-27	8427	pengeksportan	
-28	8428	angpau	
-29	8429	wazir	
-30	8430	pernama	
-31	8431	iktikaf	beriktikaf
-32	8432	taksonomi	
-33	8433	sengkuang	
-34	8434	kepit	berkepit dikepit kepitkan
-35	8435	riki	
-36	8436	kempunan	berkempunan
-37	8437	fotosintesis	
-38	8438	sedu	seduku
-39	8439	kalong	
-40	8440	porselin	
-41	8441	cincau	
-42	8442	malai	malaikan
-43	8443	sesalan	
-44	8444	lateral	
-45	8445	feminis	
-46	8446	obrol	mengobrol
-47	8447	lurang	
-48	8448	natif	
-49	8449	teknokrat	
-50	8450	ovum	
-51	8451	acah	diacah mengacah
-52	8452	kapilari	
-53	8453	jerang	dijerang jerangkan menjerang
-54	8454	penjawab	
-55	8455	kekek	
-56	8456	selan	
-57	8457	kepalang	
-58	8458	gewang	
-59	8459	playar	
-60	8460	sulur	
-61	8461	fardukan	difardukan
-62	8462	cupak	
-63	8463	moreh	
-64	8464	belangkas	
-65	8465	punai	mempunai
-66	8466	otomobil	
-67	8467	regata	
-68	8468	perbaharu	diperbaharu
-69	8469	kemalasan	
-70	8470	cuak	
-71	8471	hangit	
-72	8472	sangkakala	
-73	8473	belatuk	
-74	8474	kuarza	
-75	8475	biojisim	
-76	8476	ferum	
-77	8477	gem	gemi
-78	8478	kelelawar	
-79	8479	prasasti	
-80	8480	kerling	dikerling mengerling
-81	8481	flamingo	
-82	8482	balam	berbalam
-83	8483	zan	zani
-84	8484	syubhah	
-85	8485	lentera	lenteramu
-86	8486	pesimis	
-87	8487	tuak	
-88	8488	reformis	
-89	8489	losen	
-90	8490	armadillo	
-91	8491	baruh	
-92	8492	sohor	
-93	8493	mangan	mangani
-94	8494	wantan	
-95	8495	tapir	
-96	8496	trigonometri	
-97	8497	kefasihan	
-98	8498	melukut	
-99	8499	transliterasi	
-100	8500	balar	
+1	8401	koreografi	koreografi
+2	8402	perkenal	perkenal
+3	8403	laktosa	laktosa
+4	8404	cemeti	cemeti cemetinya
+5	8405	menunding	menunding menundingkan
+6	8406	kumuh	kumuh dikumuhkan mengkumuh
+7	8407	analogi	analogi analoginya
+8	8408	regresi	regresi
+9	8409	kerapu	kerapu
+10	8410	penghias	penghias penghiasnya
+11	8411	notifikasi	notifikasi bernotifikasi dinotifikasi
+12	8412	albino	albino
+13	8413	kantan	kantan
+14	8414	obligasi	obligasi obligasinya
+15	8415	kakaktua	kakaktua
+16	8416	penghapus	penghapus penghapusnya
+17	8417	ajuk	ajuk mengajuk
+18	8418	pascasiswazah	pascasiswazah
+19	8419	telatah	telatah telatahnya
+20	8420	pentauliahan	pentauliahan
+21	8421	penggubal	penggubal
+22	8422	bendi	bendi
+23	8423	celak	celak bercelak
+24	8424	terkam	terkam menerkam diterkam menerkamnya menerkammu
+25	8425	kesangsian	kesangsian
+26	8426	mendap	mendap dimendapkan mendapkan
+27	8427	amai	amai
+28	8428	vegan	vegan
+29	8429	segenggam	segenggam
+30	8430	jahiliyah	jahiliyah
+31	8431	terpukul	terpukul
+32	8432	pekedai	pekedai
+33	8433	dekri	dekri
+34	8434	penuaian	penuaian penuaiannya
+35	8435	serenti	serenti
+36	8436	obes	obes
+37	8437	hasilan	hasilan
+38	8438	takrifan	takrifan
+39	8439	pengkomersialan	pengkomersialan
+40	8440	figura	figura
+41	8441	nian	nian
+42	8442	tatasusila	tatasusila bertatasusila
+43	8443	penegasan	penegasan penegasannya
+44	8444	penganalisaan	penganalisaan
+45	8445	loyang	loyang
+46	8446	lembapan	lembapan
+47	8447	perompakan	perompakan perompakanmu perompakannya
+48	8448	paprika	paprika
+49	8449	ajakan	ajakan ajakanmu
+50	8450	pocong	pocong
+51	8451	seteguk	seteguk
+52	8452	kultur	kultur dikultur dikulturkan mengkultur
+53	8453	gitaris	gitaris
+54	8454	pose	pose berpose
+55	8455	taiko	taiko
+56	8456	lurah	lurah
+57	8457	ijab	ijab diijab
+58	8458	nenda	nenda
+59	8459	ampaian	ampaian
+60	8460	pemaaf	pemaaf
+61	8461	barter	barter dibarter
+62	8462	palet	palet
+63	8463	bergigi	bergigi
+64	8464	perampasan	perampasan
+65	8465	apo	apo
+66	8466	ortodoks	ortodoks
+67	8467	terurai	terurai
+68	8468	diijabkabulkan	diijabkabulkan
+69	8469	pedagogi	pedagogi
+70	8470	stokis	stokis
+71	8471	mustajab	mustajab dimustajabkan mustajabnya
+72	8472	kekitaan	kekitaan
+73	8473	sosialisasi	sosialisasi bersosialisasi
+74	8474	mubaligh	mubaligh
+75	8475	galang	galang menggalang
+76	8476	klac	klac klacnya
+77	8477	perindu	perindu perindukan
+78	8478	jerangau	jerangau
+79	8479	nominal	nominal nominalnya
+80	8480	kelicikan	kelicikan kelicikannya kelicikanku kelicikanmu
+81	8481	sekitaran	sekitaran sekitarannya
+82	8482	kerengga	kerengga
+83	8483	intensiti	intensiti berintensiti intensitinya
+84	8484	demensia	demensia
+85	8485	psikosis	psikosis psikosisnya
+86	8486	cantuman	cantuman
+87	8487	emolumen	emolumen
+88	8488	musyrikin	musyrikin
+89	8489	makro	makro
+90	8490	hadas	hadas berhadas
+91	8491	kesampingkan	kesampingkan dikesampingkan mengesampingkan mengesampingkannya mengkesampingkan
+92	8492	keriting	keriting keritingkan mengeritingkan
+93	8493	pemanggang	pemanggang pemanggangnya pemanggangku
+94	8494	puyu	puyu
+95	8495	hambur	hambur menghamburkan dihamburkan menghambur hamburkan dihambur dihamburkannya menghamburkannya hamburkanlah
+96	8496	damar	damar
+97	8497	aral	aral
+98	8498	garuda	garuda
+99	8499	musyawarah	musyawarah bermusyawarah
+100	8500	verbal	verbal

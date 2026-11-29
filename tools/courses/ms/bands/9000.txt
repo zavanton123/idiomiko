@@ -1,100 +1,100 @@
-1	8901	layaran	
-2	8902	mencit	
-3	8903	penontonan	
-4	8904	kekonduksian	
-5	8905	kelim	
-6	8906	komputerisasi	
-7	8907	likur	
-8	8908	pelembapan	
-9	8909	urbanisme	
-10	8910	pacal	
-11	8911	palingan	
-12	8912	pembaharu	
-13	8913	muthu	
-14	8914	gegat	
-15	8915	debak	
-16	8916	sondol	disondol menyondol
-17	8917	pirit	
-18	8918	labuhan	
-19	8919	abakus	
-20	8920	pengkategorian	
-21	8921	hampeh	
-22	8922	erang	dierang
-23	8923	stetoskop	
-24	8924	isy	
-25	8925	antelop	
-26	8926	tengar	bertengar
-27	8927	konduksi	mengkonduksikan
-28	8928	capa	
-29	8929	sinisisme	sinisme
-30	8930	pampang	dipampangkan memampangkan
-31	8931	fiil	fiilnya
-32	8932	kelumpang	
-33	8933	kayau	mengayau
-34	8934	merinyu	
-35	8935	pergam	
-36	8936	teberau	
-37	8937	adverba	
-38	8938	cauvinisme	
-39	8939	kesalingan	
-40	8940	parasetamol	
-41	8941	beladau	
-42	8942	puput	
-43	8943	melayukan	memelayukan
-44	8944	adenovirus	
-45	8945	amoi	
-46	8946	antan	
-47	8947	cakoi	
-48	8948	takar	
-49	8949	bacang	
-50	8950	kelarutan	
-51	8951	kukur	
-52	8952	kelek	
-53	8953	ifrit	
-54	8954	pelam	
-55	8955	sengkenit	
-56	8956	genosid	
-57	8957	olimpiad	
-58	8958	jidar	
-59	8959	kitak	
-60	8960	gerek	
-61	8961	obituari	obituarinya
-62	8962	belanak	
-63	8963	perat	memperatkan
-64	8964	sempoa	
-65	8965	apotek	
-66	8966	pengecat	
-67	8967	keagresifan	
-68	8968	kenaifan	
-69	8969	niskala	
-70	8970	kelicap	
-71	8971	ekstensi	
-72	8972	kedelai	
-73	8973	kendala	
-74	8974	bahal	
-75	8975	syahmat	
-76	8976	ortografi	
-77	8977	penyaliban	
-78	8978	pengoksigenan	
-79	8979	posyen	
-80	8980	parau	
-81	8981	brekmok	
-82	8982	serebelum	
-83	8983	petis	petisi
-84	8984	penidur	
-85	8985	pepaya	pepayaku
-86	8986	kijing	
-87	8987	manira	
-88	8988	autokrasi	
-89	8989	bengik	
-90	8990	bohjan	
-91	8991	enau	
-92	8992	gonorea	
-93	8993	lukah	
-94	8994	mendakan	
-95	8995	mengaduh	
-96	8996	mengufuk	
-97	8997	penghutanan	
-98	8998	pengimpalan	
-99	8999	pesimistik	
-100	9000	renik	
+1	8901	deruan	deruan
+2	8902	udi	udi berudi
+3	8903	penggawa	penggawa
+4	8904	komunisme	komunisme
+5	8905	bengap	bengap bengapnya
+6	8906	halilintar	halilintar
+7	8907	sebolehnya	sebolehnya
+8	8908	lahu	lahu melahu
+9	8909	dikit	dikit berdikit
+10	8910	penyuntik	penyuntik
+11	8911	anutan	anutan
+12	8912	pengkelasan	pengkelasan
+13	8913	tukun	tukun
+14	8914	toman	toman tomani
+15	8915	dihumban	dihumban dihumbankan
+16	8916	penyudah	penyudah penyudahnya
+17	8917	gambus	gambus gambusnya
+18	8918	tompokan	tompokan
+19	8919	pelanjutan	pelanjutan
+20	8920	pengindahan	pengindahan
+21	8921	kemaksiatan	kemaksiatan kemaksiatannya
+22	8922	perkomputeran	perkomputeran
+23	8923	pembandaran	pembandaran
+24	8924	hanyir	hanyir
+25	8925	semeja	semeja semejanya
+26	8926	keduniaan	keduniaan
+27	8927	tenggek	tenggek bertenggek
+28	8928	kelupas	kelupas mengelupas mengelupaskan
+29	8929	pemerah	pemerah
+30	8930	jargon	jargon
+31	8931	payang	payang
+32	8932	ijmak	ijmak
+33	8933	kemelayuan	kemelayuan kemelayuannya
+34	8934	kerapuhan	kerapuhan
+35	8935	bedilan	bedilan
+36	8936	kundur	kundur
+37	8937	asimilasi	asimilasi berasimilasi diasimilasikan mengasimilasi diasimilasi mengasimilasikan
+38	8938	pencar	pencar berpencar dipencar pencarkan
+39	8939	sesuap	sesuap
+40	8940	terduduk	terduduk
+41	8941	uma	uma umai
+42	8942	perantis	perantis
+43	8943	moluska	moluska
+44	8944	remang	remang meremang meremangkan
+45	8945	karikatur	karikatur
+46	8946	penyaringan	penyaringan
+47	8947	selembut	selembut
+48	8948	menaungi	menaungi
+49	8949	olahragawati	olahragawati
+50	8950	kebombaan	kebombaan
+51	8951	penggalakan	penggalakan
+52	8952	depoh	depoh
+53	8953	islamkan	islamkan mengislamkan diislamkan mengislamkannya
+54	8954	garau	garau menggaraukan
+55	8955	pentafsiran	pentafsiran pentafsirannya
+56	8956	penghujahan	penghujahan penghujahannya
+57	8957	seloka	seloka
+58	8958	pengantaraan	pengantaraan
+59	8959	penjadualan	penjadualan
+60	8960	pengoksidaan	pengoksidaan
+61	8961	buncis	buncis buncisnya
+62	8962	ladam	ladam
+63	8963	seinci	seinci
+64	8964	biang	biang
+65	8965	senak	senak
+66	8966	runut	runut
+67	8967	pempetisyen	pempetisyen
+68	8968	pemendapan	pemendapan
+69	8969	kependudukan	kependudukan
+70	8970	kenabian	kenabian kenabiannya
+71	8971	tubir	tubir
+72	8972	besen	besen
+73	8973	hingar	hingar
+74	8974	lebak	lebak
+75	8975	bertatu	bertatu
+76	8976	ketuat	ketuat berketuat
+77	8977	penyelesai	penyelesai penyelesaikan penyelesainya
+78	8978	persenyawaan	persenyawaan
+79	8979	perlanjutan	perlanjutan
+80	8980	kobalt	kobalt
+81	8981	peragawati	peragawati
+82	8982	seantero	seantero
+83	8983	kekili	kekili
+84	8984	kemampanan	kemampanan
+85	8985	tomyam	tomyam
+86	8986	pencawang	pencawang
+87	8987	senduk	senduk sendukkan senduknya
+88	8988	landai	landai landainya
+89	8989	transfusi	transfusi transfusinya
+90	8990	kadaran	kadaran berkadaran
+91	8991	telahan	telahan
+92	8992	bancuhan	bancuhan
+93	8993	beluncas	beluncas
+94	8994	pengibaran	pengibaran
+95	8995	vertikal	vertikal
+96	8996	iritasi	iritasi
+97	8997	mendail	mendail mendailnya
+98	8998	pendikit	pendikit pendikitnya
+99	8999	batok	batok
+100	9000	peluit	peluit peluitnya peluitmu

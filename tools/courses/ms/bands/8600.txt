@@ -1,100 +1,100 @@
-1	8501	punat	
-2	8502	kimpal	dikimpal mengimpal
-3	8503	giur	menggiurkan
-4	8504	busut	berbusut
-5	8505	capati	
-6	8506	brigedier	
-7	8507	autistik	
-8	8508	kadmium	
-9	8509	sungut	bersungut
-10	8510	jiwang	
-11	8511	redaksi	
-12	8512	jenuh	jenuhlah
-13	8513	terjajah	
-14	8514	dacing	
-15	8515	abaka	
-16	8516	inersia	
-17	8517	pemandulan	
-18	8518	pemodal	
-19	8519	tonsil	
-20	8520	pelestarian	
-21	8521	cerutu	cerutunya
-22	8522	pelir	pelirku pelirmu pelirnya
-23	8523	abar	mengabari mengabarimu mengabarkan mengabarkannya
-24	8524	kendi	kendiku kendinya
-25	8525	pengelap	
-26	8526	bengawan	
-27	8527	lebu	
-28	8528	bengkarung	mengkarung
-29	8529	perancah	
-30	8530	santap	bersantap disantap menyantap
-31	8531	gaban	
-32	8532	tokek	
-33	8533	perkamusan	
-34	8534	keabsahan	keabsahannya
-35	8535	alkimia	
-36	8536	hurung	dihurung dihurungi menghurung
-37	8537	susila	bersusila
-38	8538	informal	
-39	8539	kepah	
-40	8540	sentakan	
-41	8541	mawas	mawasnya
-42	8542	kepul	berkepul mengepul
-43	8543	kelalang	
-44	8544	nirmala	
-45	8545	menyahaktifkan	
-46	8546	tir	
-47	8547	abrar	
-48	8548	gubra	
-49	8549	kolonialisme	
-50	8550	penyajian	
-51	8551	morbiditi	
-52	8552	auta	diauta
-53	8553	hipotermia	
-54	8554	inang	
-55	8555	hidroksida	
-56	8556	ultrabunyi	
-57	8557	abalone	abalon
-58	8558	raksa	
-59	8559	rasisme	
-60	8560	restorasi	direstorasi
-61	8561	kelimpahan	
-62	8562	prisma	
-63	8563	sesium	
-64	8564	sesaran	bersesaran
-65	8565	bakawali	
-66	8566	ruyung	
-67	8567	diversiti	
-68	8568	farmakologi	
-69	8569	tukil	menukil menukilkan
-70	8570	jengkal	menjengkal
-71	8571	misalan	misalannya
-72	8572	kastard	
-73	8573	pelipat	
-74	8574	halkum	
-75	8575	kanyon	
-76	8576	tungsten	
-77	8577	ungka	mengungkai ungkai
-78	8578	tahil	
-79	8579	kedok	kedoknya
-80	8580	pencair	
-81	8581	olak	berolak
-82	8582	implementasikan	diimplementasikan
-83	8583	pungguk	
-84	8584	karburetor	karburetornya
-85	8585	penganggaran	
-86	8586	boron	
-87	8587	interviu	diinterviu
-88	8588	kaviti	
-89	8589	keabnormalan	
-90	8590	ultraungu	
-91	8591	tiris	tiriskan
-92	8592	gesek	gesekku menggesek
-93	8593	ganu	
-94	8594	amang	
-95	8595	lamina	berlamina
-96	8596	salir	disalir disalirkan menyalirkan
-97	8597	nyiru	
-98	8598	tamban	
-99	8599	abstraksi	
-100	8600	petola	
+1	8501	lipstik	lipstik lipstikmu
+2	8502	lenggok	lenggok lenggokkan
+3	8503	rawi	rawi
+4	8504	gopoh	gopoh
+5	8505	pelarut	pelarut
+6	8506	kebankrapan	kebankrapan kebankrapannya
+7	8507	luak	luak meluak
+8	8508	kemangkatan	kemangkatan
+9	8509	belaian	belaian
+10	8510	aum	aum
+11	8511	pasteur	pasteur dipasteur
+12	8512	pendusta	pendusta
+13	8513	sawo	sawo
+14	8514	cumbu	cumbu bercumbu mencumbuku mencumbu mencumbumu cumbui
+15	8515	skuba	skuba
+16	8516	komsas	komsas
+17	8517	lokomotif	lokomotif
+18	8518	pramatang	pramatang
+19	8519	mahabbah	mahabbah
+20	8520	petrokimia	petrokimia
+21	8521	talasemia	talasemia
+22	8522	poslaju	poslaju
+23	8523	solah	solah bersolah
+24	8524	omel	omel mengomel diomeli
+25	8525	menghempap	menghempap menghempapnya
+26	8526	pembasmi	pembasmi
+27	8527	ruh	ruh ruhi ruhnya
+28	8528	pengangkat	pengangkat pengangkatnya
+29	8529	diagnosa	diagnosa didiagnosa mendiagnosa
+30	8530	amukan	amukan
+31	8531	depresi	depresi
+32	8532	wana	wana berwana
+33	8533	keibuan	keibuan keibuannya
+34	8534	sirat	sirat menyiratkan disiratkan siratkan
+35	8535	penisilin	penisilin
+36	8536	penghilang	penghilang
+37	8537	sukat	sukat menyukat disukat bersukat
+38	8538	rias	rias merias riasnya
+39	8539	pelet	pelet
+40	8540	onar	onar
+41	8541	impuls	impuls
+42	8542	vaksinasi	vaksinasi
+43	8543	penerang	penerang
+44	8544	gandaan	gandaan
+45	8545	intonasi	intonasi intonasinya
+46	8546	pengosongan	pengosongan
+47	8547	toleran	toleran
+48	8548	inferensi	inferensi
+49	8549	kecairan	kecairan
+50	8550	mabrur	mabrur
+51	8551	hipertensi	hipertensi
+52	8552	munsyi	munsyi
+53	8553	pengkarya	pengkarya pengkaryanya
+54	8554	gempal	gempal
+55	8555	adjektif	adjektif
+56	8556	menopaus	menopaus
+57	8557	mikrob	mikrob
+58	8558	maksum	maksum
+59	8559	perabut	perabut
+60	8560	keremajaan	keremajaan keremajaannya keremajaanmu
+61	8561	koc	koc koci
+62	8562	pensampelan	pensampelan
+63	8563	lateks	lateks
+64	8564	kelazatan	kelazatan kelazatannya
+65	8565	automasi	automasi mengautomasikan berautomasi diautomasikan
+66	8566	kafilah	kafilah kafilahmu
+67	8567	kerendahan	kerendahan kerendahannya
+68	8568	mengguris	mengguris mengguriskan
+69	8569	dihebahkan	dihebahkan
+70	8570	verifikasi	verifikasi diverifikasi memverifikasi
+71	8571	antah	antah berantah
+72	8572	curian	curian curiannya
+73	8573	penggembala	penggembala
+74	8574	merencatkan	merencatkan
+75	8575	francaisor	francaisor
+76	8576	instruksional	instruksional
+77	8577	roselle	roselle
+78	8578	manhaj	manhaj manhaji
+79	8579	perlepasan	perlepasan
+80	8580	terkedu	terkedu
+81	8581	piket	piket berpiket
+82	8582	autobiografi	autobiografi
+83	8583	tripod	tripod
+84	8584	taksir	taksir ditaksir ditaksirkan mentaksir menaksir
+85	8585	teow	teow
+86	8586	arka	arka
+87	8587	kekaguman	kekaguman kekagumannya
+88	8588	riben	riben beriben
+89	8589	singki	singki
+90	8590	ketelitian	ketelitian ketelitiannya ketelitianmu
+91	8591	kebatinan	kebatinan kebatinannya
+92	8592	kumur	kumur berkumur berkumurlah
+93	8593	penyempurnaan	penyempurnaan penyempurnaannya
+94	8594	igauan	igauan igauannya
+95	8595	kelepasan	kelepasan
+96	8596	gayung	gayung
+97	8597	spiral	spiral
+98	8598	bahana	bahana bahananya membahana
+99	8599	nuansa	nuansa bernuansa
+100	8600	pengkomersilan	pengkomersilan

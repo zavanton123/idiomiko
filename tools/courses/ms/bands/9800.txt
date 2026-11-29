@@ -1,0 +1,100 @@
+1	9701	autokrasi	autokrasi
+2	9702	bengik	bengik
+3	9703	enau	enau
+4	9704	gonorea	gonorea
+5	9705	lukah	lukah
+6	9706	mendakan	mendakan
+7	9707	mengaduh	mengaduh
+8	9708	mengufuk	mengufuk
+9	9709	penghutanan	penghutanan
+10	9710	pengimpalan	pengimpalan
+11	9711	pesimistik	pesimistik
+12	9712	renik	renik
+13	9713	taasub	taasub
+14	9714	teritip	teritip
+15	9715	pawana	pawana
+16	9716	barung	barung
+17	9717	empu	empu
+18	9718	fulus	fulus
+19	9719	kanin	kanin
+20	9720	leksikografi	leksikografi
+21	9721	pulun	pulun
+22	9722	akik	akik
+23	9723	birah	birah
+24	9724	langgam	langgam
+25	9725	suji	suji
+26	9726	konifer	konifer
+27	9727	takah	takah
+28	9728	riam	riam
+29	9729	absah	absah mengabsahkan diabsahkan
+30	9730	jangak	jangak dijangak
+31	9731	radium	radium
+32	9732	tulat	tulat
+33	9733	penebuk	penebuk
+34	9734	berkicap	berkicap
+35	9735	pirana	pirana
+36	9736	keelokan	keelokan
+37	9737	siring	siring
+38	9738	kematu	kematu
+39	9739	bakung	bakung bakungku
+40	9740	ciput	ciput
+41	9741	tengadah	tengadah menengadahkan
+42	9742	berma	berma biram
+43	9743	gelenggang	gelenggang
+44	9744	pekerma	pekerma
+45	9745	bengkong	bengkong
+46	9746	berian	berian
+47	9747	digraf	digraf
+48	9748	justifikasikan	justifikasikan dijustifikasikan
+49	9749	gemulah	gemulah
+50	9750	germa	germa
+51	9751	karsinogenik	karsinogenik
+52	9752	lema	lema
+53	9753	oktagon	oktagon
+54	9754	pengaratan	pengaratan
+55	9755	penyederhanaan	penyederhanaan
+56	9756	plagiarisme	plagiarisme
+57	9757	pragmatisme	pragmatisme
+58	9758	telerang	telerang
+59	9759	penara	penara
+60	9760	pucung	pucung
+61	9761	anod	anod
+62	9762	dekoratif	dekoratif
+63	9763	kebagusan	kebagusan
+64	9764	keterlarutan	keterlarutan
+65	9765	musahaqah	musahaqah
+66	9766	brakilogi	brakilogi
+67	9767	geroda	geroda
+68	9768	peniskalaan	peniskalaan
+69	9769	piut	piut
+70	9770	liman	liman diliman
+71	9771	penderas	penderas
+72	9772	gegak	gegak
+73	9773	royat	royat beroyat
+74	9774	cerakin	cerakin dicerakinkan mencerakinkan
+75	9775	jerkah	jerkah menjerkah
+76	9776	capah	capah mencapah mencapahkan
+77	9777	tinggung	tinggung bertinggung
+78	9778	bentangan	bentangan
+79	9779	tingkal	tingkal
+80	9780	sesiku	sesiku
+81	9781	antimoni	antimoni
+82	9782	ketot	ketot
+83	9783	asfalt	asfalt
+84	9784	skandium	skandium
+85	9785	antikristus	antikristus
+86	9786	bebat	bebat dibebat membebat
+87	9787	aurum	aurum
+88	9788	logamaya	logamaya
+89	9789	sosialit	sosialit
+90	9790	pemogokan	pemogokan
+91	9791	penanggalan	penanggalan
+92	9792	hempedal	hempedal
+93	9793	tungau	tungau
+94	9794	neptunium	neptunium
+95	9795	kespesifikan	kespesifikan
+96	9796	maun	maun
+97	9797	wahah	wahah
+98	9798	sebilion	sebilion
+99	9799	kamul	kamul
+100	9800	marmut	marmut

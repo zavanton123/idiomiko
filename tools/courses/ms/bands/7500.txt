@@ -1,100 +1,100 @@
-1	7401	jali	jalilah
-2	7402	sehati	sehatimu
-3	7403	imarah	diimarahkan mengimarah mengimarahkan mengimarahkannya
-4	7404	kekusutan	
-5	7405	jentik	jentikkan menjentik menjentikkan menjentiknya
-6	7406	pelatuk	pelatuknya
-7	7407	kalang	berkalang
-8	7408	pinta	dipinta pintalah pintanya
-9	7409	buntut	buntuti buntutnya dibuntuti membuntuti membuntutiku membuntutinya
-10	7410	beranang	
-11	7411	kepahitan	kepahitannya
-12	7412	mud	
-13	7413	lemari	dilemari lemarimu
-14	7414	ridwan	
-15	7415	basis	berbasis
-16	7416	mimbar	mimbarnya
-17	7417	perusuh	
-18	7418	lemma	dilemma
-19	7419	lengkungan	lengkungannya
-20	7420	leman	
-21	7421	dandang	
-22	7422	alga	
-23	7423	kenai	
-24	7424	penundaan	penundaannya
-25	7425	kiat	kiatnya mengiatkan
-26	7426	lekuk	berlekuk
-27	7427	elang	elangku
-28	7428	lontarkan	lontarkannya melontarkankan
-29	7429	kiwi	
-30	7430	amboi	
-31	7431	berduaan	
-32	7432	peminjaman	
-33	7433	kepartian	
-34	7434	poliklinik	
-35	7435	pemberat	pemberatnya
-36	7436	hierarki	berhierarki
-37	7437	konferensi	
-38	7438	kugiran	
-39	7439	beragam	
-40	7440	tarekat	
-41	7441	sepit	bersepit disepit menyepit sepitkan
-42	7442	sinematografi	
-43	7443	timbal	bertimbal ditimbal menimbal
-44	7444	pendayung	
-45	7445	kultus	kultusnya
-46	7446	kahak	berkahak
-47	7447	simetri	bersimetri
-48	7448	berkomitmen	
-49	7449	strategis	
-50	7450	berempah	
-51	7451	polos	
-52	7452	tuntas	dituntaskan tuntaskan tuntasnya
-53	7453	spageti	
-54	7454	kecurangan	kecuranganku
-55	7455	pegun	dipegunkan
-56	7456	bongok	
-57	7457	putu	
-58	7458	herbal	herbalnya
-59	7459	kopiah	berkopiah
-60	7460	editorial	
-61	7461	kalungan	
-62	7462	teja	
-63	7463	karbonat	berkarbonat
-64	7464	ketidakhadiran	ketidakhadiranmu ketidakhadirannya
-65	7465	tawakal	bertawakal bertawakallah
-66	7466	salem	
-67	7467	sebaran	sebarannya
-68	7468	pixel	pixelmu
-69	7469	miring	dimiringkan memiringkan miringkan
-70	7470	terhitung	
-71	7471	berkah	diberkahi
-72	7472	tolok	
-73	7473	penggoda	
-74	7474	kartunis	
-75	7475	keheningan	keheninganmu
-76	7476	tepian	tepiannya
-77	7477	intro	
-78	7478	gadget	gadgetmu
-79	7479	mudi	
-80	7480	penguraian	penguraiannya
-81	7481	pragmatik	pragmatiknya pragmatis
-82	7482	kebutaan	
-83	7483	gelojoh	
-84	7484	glob	
-85	7485	mengkuang	
-86	7486	lenguh	lenguhlah melenguh melenguhkan
-87	7487	nasionalis	
-88	7488	kelingking	
-89	7489	suspensi	suspensinya
-90	7490	genom	genomnya
-91	7491	jambangan	
-92	7492	siulan	
-93	7493	fasik	
-94	7494	tasawuf	
-95	7495	tuntun	dituntun menuntun menuntunku menuntunmu menuntunnya
-96	7496	puma	
-97	7497	tante	tanteku
-98	7498	anarki	
-99	7499	aren	
-100	7500	apresiasi	mengapresiasi
+1	7401	tuaian	tuaian
+2	7402	munajat	munajat bermunajat
+3	7403	nakhoda	nakhoda menakhoda nakhodanya
+4	7404	pemecahan	pemecahan pemecahannya
+5	7405	ketamadunan	ketamadunan ketamadunannya
+6	7406	anjak	anjak beranjak menganjak dianjakkan dianjak menganjakkan anjakkan menganjaknya
+7	7407	pesuruh	pesuruh pesuruhmu pesuruhnya
+8	7408	kekang	kekang dikekang kekangnya kekangmu
+9	7409	sepintas	sepintas
+10	7410	zodiak	zodiak berzodiak
+11	7411	paradoks	paradoks paradoksnya
+12	7412	sorotan	sorotan sorotannya
+13	7413	responsif	responsif
+14	7414	dihempap	dihempap
+15	7415	penyimpangan	penyimpangan
+16	7416	nipah	nipah nipahnya
+17	7417	seleksi	seleksi menyeleksi diseleksi
+18	7418	gadaian	gadaian gadaiannya
+19	7419	elektrikal	elektrikal
+20	7420	kemaruk	kemaruk
+21	7421	igau	igau mengigau
+22	7422	sejarawan	sejarawan
+23	7423	mastautin	mastautin bermastautin
+24	7424	mampatan	mampatan
+25	7425	pusara	pusara pusaranya
+26	7426	sehenti	sehenti
+27	7427	faraid	faraid difaraidkan difaraid
+28	7428	gerimis	gerimis
+29	7429	pintal	pintal dipintal memintal berpintal memintalnya memintalkan
+30	7430	beriani	beriani briyani
+31	7431	reban	reban rebani
+32	7432	kecurigaan	kecurigaan kecurigaanmu kecurigaannya
+33	7433	nunjuk	nunjuk nunjukkan
+34	7434	blognya	blognya
+35	7435	tabib	tabib tabibku
+36	7436	pemecut	pemecut
+37	7437	justifikasi	justifikasi menjustifikasikan menjustifikasi dijustifikasi
+38	7438	pengatur	pengatur
+39	7439	modem	modem
+40	7440	penutur	penutur penuturnya
+41	7441	karamel	karamel karamelnya
+42	7442	ceruk	ceruk
+43	7443	sejadah	sejadah
+44	7444	kelambu	kelambu
+45	7445	kompeten	kompeten berkompeten kompetennya
+46	7446	pencemar	pencemar
+47	7447	monorel	monorel
+48	7448	kesanggupan	kesanggupan kesanggupannya
+49	7449	gawat	gawat menggawatkan gawatkan gawatnya
+50	7450	curahan	curahan
+51	7451	wasatiyyah	wasatiyyah
+52	7452	merkuri	merkuri merkurinya
+53	7453	berdasar	berdasar
+54	7454	riya	riya beriya
+55	7455	akustik	akustik
+56	7456	invois	invois diinvois
+57	7457	cerna	cerna dicerna mencerna mencernakan dicernakan mencernanya
+58	7458	bergayut	bergayut
+59	7459	sehaluan	sehaluan
+60	7460	artistik	artistik artistiknya
+61	7461	pemukiman	pemukiman pemukimannya
+62	7462	pornografi	pornografi pornografiku
+63	7463	cerut	cerut cerutku
+64	7464	penyedut	penyedut penyedutnya
+65	7465	menemubual	menemubual menemubualnya menemubualku
+66	7466	kobis	kobis
+67	7467	qada	qada diqadakan
+68	7468	pengharapan	pengharapan pengharapannya
+69	7469	kuak	kuak menguak dikuak
+70	7470	diperakukan	diperakukan
+71	7471	pencakar	pencakar
+72	7472	implementasi	implementasi mengimplementasikan diimplementasi mengimplementasi implementasinya mengimplementasikannya mengimplementasinya
+73	7473	olok	olok memperolok olokkan mengolok diperolokkan mengolokku mengoloknya berolok
+74	7474	terkenang	terkenang terkenangkan terkenangkannya
+75	7475	strata	strata berstrata
+76	7476	bea	bea beaku
+77	7477	minus	minus
+78	7478	ketajaman	ketajaman
+79	7479	tuas	tuas tuasnya
+80	7480	memesongkan	memesongkan memesongkannya
+81	7481	lancang	lancang lancangnya
+82	7482	penggalak	penggalak penggalakkan
+83	7483	diadun	diadun diadunkan
+84	7484	gambut	gambut
+85	7485	mayang	mayang dimayang
+86	7486	hunus	hunus menghunus menghunuskan hunuskan
+87	7487	kurita	kurita
+88	7488	kosa	kosa kosai
+89	7489	kocek	kocek koceknya kocekmu berkocek
+90	7490	rehabilitasi	rehabilitasi direhabilitasi
+91	7491	pembentang	pembentang
+92	7492	terawih	terawih berterawih
+93	7493	kepungan	kepungan
+94	7494	fleksibiliti	fleksibiliti
+95	7495	keibubapaan	keibubapaan
+96	7496	nautika	nautika
+97	7497	autisme	autisme
+98	7498	sadis	sadis sadisnya
+99	7499	zuhud	zuhud zuhudi zuhudlah berzuhud
+100	7500	terkoyak	terkoyak

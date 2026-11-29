@@ -1,100 +1,100 @@
-1	4201	samun	disamun menyamun
-2	4202	monitor	dimonitor memonitor monitorku monitornya
-3	4203	keranda	kerandai kerandamu kerandanya
-4	4204	penahanan	penahananku penahanannya
-5	4205	didih	dididih dididihkan didihkan mendidih mendidihkan mendidihkannya
-6	4206	bibi	bibiku bibimu bibinya
-7	4207	kuota	kuotanya
-8	4208	arkitek	arkiteknya
-9	4209	peralihan	peralihannya
-10	4210	takziah	
-11	4211	kekeluargaan	kekeluargaannya
-12	4212	penakut	
-13	4213	fan	fannya
-14	4214	menoleh	menolehlah toleh
-15	4215	azan	azani diazankan
-16	4216	pendengar	pendengarnya
-17	4217	pemacu	pemacuku pemacunya
-18	4218	biak	biakkan biaklah dibiak dibiakkan membiak membiakkan membiakkannya membiaklah
-19	4219	asteroid	asteroidnya
-20	4220	pergelangan	dipergelangan pergelangannya
-21	4221	abdi	abdikan abdilah diabdikan mengabdi mengabdikan
-22	4222	pertambahan	
-23	4223	rantaian	berantaian rantaiannya
-24	4224	keimanan	keimananku keimanannya
-25	4225	hembus	berhembus dihembus dihembuskan hembuskan hembuskanlah hembuskannya hembusnya menghembus menghembuskan
-26	4226	pasaraya	
-27	4227	rapuh	rapuhkah rapuhkan rapuhnya
-28	4228	vokal	bervokal vokalku vokalnya
-29	4229	keprihatinan	keprihatinanmu keprihatinannya
-30	4230	taufan	
-31	4231	gandum	gandumnya
-32	4232	berangan	berangankah beranganlah
-33	4233	editor	editormu editornya
-34	4234	balut	balutkan balutkannya balutlah balutnya berbalut dibalut dibaluti membalut membaluti membalutinya membalutnya
-35	4235	ketagihan	ketagihanku ketagihannya
-36	4236	las	dilas lasi laskan melas
-37	4237	peninggalan	peninggalanmu peninggalannya
-38	4238	pembesar	pembesarnya
-39	4239	capaian	
-40	4240	kibar	berkibar berkibarlah berkibarnya dikibar dikibarkan kibarkan kibarkanlah kibarlah mengibar mengibarkan mengibarkannya
-41	4241	aura	auranya beraura
-42	4242	aiskrim	
-43	4243	fasiliti	difasiliti fasilitinya
-44	4244	tarif	tarifku tarifmu tarifnya
-45	4245	khayalan	khayalanku khayalanmu khayalannya
-46	4246	abbas	abbasi
-47	4247	garaj	digaraj garajku garajmu garajnya
-48	4248	edit	diedit mengedit mengeditnya
-49	4249	pepejal	dipepejalkan
-50	4250	wacana	berwacana diwacanakan mewacanakan wacananya
-51	4251	dokumentari	dokumentarinya mendokumentari mendokumentarikan
-52	4252	tertera	
-53	4253	meterai	dimeterai dimeteraikan dimeterainya memeterai memeteraikan memeteraikannya meterainya
-54	4254	piring	piringku piringmu piringnya sepiring
-55	4255	psikiatri	psikiatrinya
-56	4256	jabat	berjabat berjabatlah menjabat
-57	4257	nobat	dinobat dinobatkan menobatkan menobatkannya nobatkan
-58	4258	laci	berlaci lacimu lacinya
-59	4259	samurai	samuraiku samurainya
-60	4260	penyatuan	penyatuannya
-61	4261	dusta	berdusta didustakan dustakan dustaku mendustai mendustainya mendustakan mendustakannya
-62	4262	rosot	merosot merosotnya
-63	4263	pensel	pensil
-64	4264	rempah	rempahnya
-65	4265	sabak	
-66	4266	dominasi	didominasi didominasikan dominasinya mendominasi mendominasikan
-67	4267	kentut	berkentut kentutkan kentutmu kentutnya mengentut
-68	4268	sapi	
-69	4269	semai	disemai disemaikan menyemai menyemaikan menyemainya semaikan
-70	4270	pangeran	pangeranku pangeranmu pangerannya
-71	4271	sekretariat	sekretariatnya
-72	4272	telaga	telaganya
-73	4273	kebawah	
-74	4274	sentimen	sentimenmu sentimennya
-75	4275	selubung	berselubung diselubungi menyelubungi menyelubunginya selubungi selubungkan
-76	4276	sensasi	disensasi disensasikan sensasikan sensasikannya sensasimu sensasinya
-77	4277	cekik	cekiklah cekiknya dicekik dicekiknya mencekik mencekikku mencekikmu mencekiknya
-78	4278	pengintip	pengintipnya
-79	4279	aroma	aromaku aromamu aromanya beraroma
-80	4280	cergas	cergasi cergaskan cergasnya mencergaskan
-81	4281	karaoke	berkaraoke
-82	4282	interaktif	berinteraktif
-83	4283	geografi	geografiku geografinya
-84	4284	maritim	
-85	4285	tunjang	bertunjang bertunjangkan ditunjangi menunjang menunjangi tunjangnya
-86	4286	kutu	berkutu kutunya
-87	4287	poin	poinnya
-88	4288	penghubung	penghubungku penghubungnya
-89	4289	kerbau	kerbaunya
-90	4290	muktamar	bermuktamar muktamarnya
-91	4291	bendahari	bendaharinya
-92	4292	syahid	
-93	4293	serat	berserat serati seratnya
-94	4294	kutub	mengutub
-95	4295	penyeludupan	
-96	4296	zarah	zarahnya
-97	4297	orbit	mengorbit mengorbitkan mengorbitnya orbitnya
-98	4298	buih	berbuih buihkan buihlah buihnya dibuihkan membuih
-99	4299	asma	asmanya
-100	4300	kenyang	kenyangkan kenyangkanlah kenyanglah kenyangnya mengenyangkan
+1	4201	pulangan	pulangan pulangannya
+2	4202	keusahawanan	keusahawanan
+3	4203	apung	apung terapung mengapung diapungkan mengapungkan apungkan diapung
+4	4204	ketenteraan	ketenteraan ketenteraannya
+5	4205	kelengkapan	kelengkapan kelengkapannya berkelengkapan
+6	4206	senario	senario senarionya
+7	4207	praktikal	praktikal praktikalnya
+8	4208	sumbat	sumbat tersumbat disumbat menyumbat sumbatkan menyumbatkan disumbatkan sumbatkannya tersumbatnya menyumbatnya disumbatkannya menyumbatmu
+9	4209	kebumikan	kebumikan dikebumikan mengebumikan kebumikannya mengebumikannya mengkebumikan mengkebumikannya
+10	4210	penambahbaikan	penambahbaikan penambahbaikannya
+11	4211	keseronokan	keseronokan keseronokannya
+12	4212	jangkaan	jangkaan jangkaannya
+13	4213	angan	angan berangan beranganlah angannya angankan berangankah anganku mengangankan
+14	4214	penguasaan	penguasaan penguasaannya
+15	4215	benam	benam terbenam membenam membenamkan benamkan dibenamkan dibenam membenamkannya
+16	4216	helai	helai sehelai sehelaipun
+17	4217	penamat	penamat penamatnya
+18	4218	kecekapan	kecekapan kecekapannya berkecekapan
+19	4219	seawal	seawal seawalnya
+20	4220	ketengahkan	ketengahkan diketengahkan mengetengahkan mengketengahkan mengetengahkannya ketengahkannya
+21	4221	riadah	riadah beriadah
+22	4222	perindustrian	perindustrian
+23	4223	berpatutan	berpatutan
+24	4224	hidupan	hidupan hidupannya dihidupan
+25	4225	respon	respon merespon responnya direspon meresponnya responmu
+26	4226	fahaman	fahaman berfahaman fahamannya
+27	4227	binaan	binaan binaannya
+28	4228	rampasan	rampasan rampasanmu rampasannya rampasanku
+29	4229	kubah	kubah berkubah kubahnya
+30	4230	hantaran	hantaran hantarannya menghantaran
+31	4231	temuduga	temuduga ditemuduga menemuduga temuduganya temudugamu menemudugakan
+32	4232	personaliti	personaliti personalitinya berpersonaliti
+33	4233	bakteria	bakteria
+34	4234	munasabah	munasabah munasabahnya munasabahkah bermunasabah
+35	4235	zahir	zahir menzahirkan dizahirkan zahirnya zahirkan zahiri menzahirkannya zahirlah
+36	4236	jagaan	jagaan jagaannya jagaanmu
+37	4237	ubahsuai	ubahsuai diubahsuai mengubahsuai mengubahsuainya mengubahsuaikan diubahsuaikan mengubahsuaikannya
+38	4238	penukaran	penukaran penukarannya
+39	4239	puluhan	puluhan berpuluhan
+40	4240	pekeliling	pekeliling
+41	4241	memujuk	memujuk memujuknya memujukmu memujukku
+42	4242	pertuduhan	pertuduhan pertuduhannya
+43	4243	lebihan	lebihan lebihannya
+44	4244	buli	buli dibuli membuli bulilah membulinya
+45	4245	penyayang	penyayang penyayangnya
+46	4246	spesis	spesis spesisnya
+47	4247	sejurus	sejurus
+48	4248	sorak	sorak bersorak sorakkan bersoraklah menyorak soraklah disorak
+49	4249	sinaran	sinaran sinarannya
+50	4250	sepasukan	sepasukan sepasukannya
+51	4251	persefahaman	persefahaman
+52	4252	cekik	cekik tercekik mencekik dicekik mencekiknya mencekikku mencekikmu cekiknya cekiklah dicekiknya
+53	4253	kemuliaan	kemuliaan kemuliaannya kemuliaanmu
+54	4254	pengundian	pengundian pengundiannya
+55	4255	kegemilangan	kegemilangan kegemilangannya
+56	4256	rempuh	rempuh merempuh dirempuh merempuhnya rempuhi
+57	4257	hudud	hudud
+58	4258	homestay	homestay
+59	4259	taja	taja menaja ditaja menajanya
+60	4260	jurucakap	jurucakap jurucakapnya
+61	4261	jahitan	jahitan jahitannya jahitanmu jahitanku
+62	4262	pemangkin	pemangkin
+63	4263	sehinggakan	sehinggakan
+64	4264	galas	galas menggalas digalas galasnya menggalasnya digalasnya galaslah bergalaskan
+65	4265	menyerlah	menyerlah menyerlahkan
+66	4266	gugat	gugat menggugat tergugat digugat menggugatkan menggugatnya tergugatlah menggugatmu
+67	4267	persaraan	persaraan persaraannya persaraanmu
+68	4268	pemprosesan	pemprosesan pemprosesannya
+69	4269	runtuhan	runtuhan
+70	4270	kecacatan	kecacatan kecacatannya
+71	4271	amnya	amnya
+72	4272	penghalang	penghalang penghalangnya
+73	4273	penceroboh	penceroboh pencerobohnya
+74	4274	keharmonian	keharmonian keharmoniannya keharmonianku
+75	4275	kokurikulum	kokurikulum kokurikulumnya
+76	4276	penaja	penaja penajanya
+77	4277	mensasar	mensasar mensasarkan mensasarkanku mensasarkannya
+78	4278	setaraf	setaraf
+79	4279	mengiktiraf	mengiktiraf mengiktirafkan mengiktirafnya mengiktirafkannya
+80	4280	tajaan	tajaan tajaannya
+81	4281	pereka	pereka perekanya
+82	4282	pergigian	pergigian pergigiannya
+83	4283	pementasan	pementasan pementasannya
+84	4284	julung	julung
+85	4285	gerun	gerun menggerunkan digeruni gerunkan geruni gerunnya menggeruni
+86	4286	ulamak	ulamak
+87	4287	perakaunan	perakaunan perakaunannya
+88	4288	pengamal	pengamal pengamalnya
+89	4289	syarak	syarak
+90	4290	pengiring	pengiring pengiringnya
+91	4291	sekelip	sekelip
+92	4292	gandingan	gandingan bergandingan gandingannya
+93	4293	rondaan	rondaan
+94	4294	tiub	tiub tiubkah
+95	4295	memorandum	memorandum
+96	4296	penyelaras	penyelaras penyelarasnya
+97	4297	piawaian	piawaian piawaiannya berpiawaian
+98	4298	pentadbir	pentadbir pentadbirnya
+99	4299	rendam	rendam berendam direndam merendam terendam rendamkan merendamkan merendamnya merendamkannya berendamlah rendamkannya berendamkan rendamnya
+100	4300	landskap	landskap landskapnya berlandskap melandskap

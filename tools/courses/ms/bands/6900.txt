@@ -1,100 +1,100 @@
-1	6801	zirafah	zirafahnya
-2	6802	zona	
-3	6803	angsana	
-4	6804	maimunah	
-5	6805	usap	diusap diusapi mengusap mengusapi mengusapnya usapkan
-6	6806	deli	delilah
-7	6807	bertih	
-8	6808	pengabaian	
-9	6809	penugasan	penugasannya
-10	6810	momok	dimomok dimomokkan memomokkan momokkan
-11	6811	kelalaian	kelalaiannya
-12	6812	ensiklopedia	ensiklopedianya
-13	6813	konsultasi	berkonsultasi berkonsultasilah dikonsultasikan
-14	6814	morfin	morfinnya
-15	6815	stem	distemkan
-16	6816	jolok	dijolok jolokkan menjolok menjoloknya
-17	6817	leter	berleter berleterlah dileter leteri meleter meleteri
-18	6818	rebung	rebungnya
-19	6819	hisab	dihisab dihisabkan hisablah menghisab menghisabnya
-20	6820	kebab	
-21	6821	rembesan	rembesannya
-22	6822	tragik	
-23	6823	mencuit	
-24	6824	bedil	bedilku dibedil membedil
-25	6825	raket	
-26	6826	minah	
-27	6827	terpaku	
-28	6828	bias	biaskan dibiaskan membias membiaskan
-29	6829	silikon	
-30	6830	suplemen	
-31	6831	brokoli	
-32	6832	pasak	berpasak berpasaklah dipasak pasaknya
-33	6833	cebis	secebis
-34	6834	sorot	disorot disoroti menyorot menyoroti
-35	6835	persetubuhan	
-36	6836	tertunda	
-37	6837	gendong	digendong menggendong menggendongku menggendongmu menggendongnya
-38	6838	hempedu	
-39	6839	perluasan	
-40	6840	antivirus	antivirusnya
-41	6841	huma	berhuma
-42	6842	bupati	
-43	6843	noktah	bernoktah menoktahkan noktahnya
-44	6844	pengirim	memengirimkan pengirimnya
-45	6845	terangkat	
-46	6846	fana	
-47	6847	sandal	sandalku sandalmu sandalnya
-48	6848	clash	
-49	6849	terpanggil	
-50	6850	akuakultur	
-51	6851	pembilang	pembilangnya
-52	6852	deklamasi	dideklamasikan mendeklamasi mendeklamasikan mendeklamasikannya
-53	6853	periang	
-54	6854	tos	ditos ditoskan mentos toskan
-55	6855	zamzam	zamzami
-56	6856	senandung	bersenandung senandungkan
-57	6857	renda	berenda
-58	6858	ovari	
-59	6859	redang	
-60	6860	miang	miangnya
-61	6861	ufuk	
-62	6862	rami	
-63	6863	keruan	
-64	6864	mikroskop	mikroskopi
-65	6865	empati	berempati empatinya
-66	6866	ereksi	berereksi ereksinya
-67	6867	tuil	menuil tuilnya
-68	6868	rilek	rileklah
-69	6869	pelincir	
-70	6870	judo	
-71	6871	tanglung	tanglungnya
-72	6872	sidik	
-73	6873	sembelihan	sembelihankah
-74	6874	suntingan	
-75	6875	kesudian	kesudiannya
-76	6876	divisi	
-77	6877	persuratan	
-78	6878	penyaluran	penyalurannya
-79	6879	cacar	
-80	6880	mandiri	
-81	6881	songkok	bersongkok
-82	6882	materi	materinya memateri
-83	6883	dampak	berdampak dampaknya
-84	6884	lawa	diperlawa lawai lawanya melawa melawanya
-85	6885	pemajuan	
-86	6886	penyunting	
-87	6887	mes	dimes dimesi
-88	6888	laskar	
-89	6889	pendamping	pendampingku pendampingmu pendampingnya
-90	6890	bercukur	
-91	6891	pengaduan	pengaduanmu pengaduannya
-92	6892	elektif	
-93	6893	penyimpan	
-94	6894	keberangkatan	keberangkatanku keberangkatannya
-95	6895	ampuh	
-96	6896	jamah	dijamah jamahlah menjamah menjamahnya
-97	6897	printer	printerku
-98	6898	sekuel	sekuelnya
-99	6899	bendalir	
-100	6900	kebijakan	kebijakanku kebijakanmu kebijakannya
+1	6801	primer	primer
+2	6802	sawa	sawa sawai
+3	6803	bunting	bunting membuntingkan buntingkan
+4	6804	ulangkaji	ulangkaji mengulangkaji
+5	6805	dalih	dalih berdalih dalihnya berdalihlah
+6	6806	ekstrim	ekstrim ekstrimnya
+7	6807	geometri	geometri
+8	6808	sosiologi	sosiologi
+9	6809	aturcara	aturcara mengaturcara diaturcara
+10	6810	khilafah	khilafah
+11	6811	akuatik	akuatik
+12	6812	bancian	bancian
+13	6813	gunaan	gunaan menggunaan gunaannya
+14	6814	picit	picit memicit dipicit picitkan picitkannya
+15	6815	liberalisasi	liberalisasi meliberalisasikan diliberalisasikan meliberalisasi diliberalisasi
+16	6816	regangan	regangan
+17	6817	penganggur	penganggur
+18	6818	pemanis	pemanis
+19	6819	punah	punah punahlah punahkan
+20	6820	ucaptama	ucaptama ucaptamanya
+21	6821	nazir	nazir
+22	6822	sejawat	sejawat sejawatnya sejawatku
+23	6823	syahwat	syahwat syahwatnya bersyahwat syahwatku
+24	6824	korupsi	korupsi
+25	6825	gembala	gembala gembalanya gembalaku bergembala
+26	6826	syabu	syabu
+27	6827	penterjemahan	penterjemahan
+28	6828	hebahan	hebahan
+29	6829	akauntabiliti	akauntabiliti berakauntabiliti
+30	6830	keilmuan	keilmuan keilmuannya
+31	6831	terjunan	terjunan terjunannya
+32	6832	meranti	meranti
+33	6833	perkenan	perkenan perkenannya
+34	6834	menggegarkan	menggegarkan menggegarkannya
+35	6835	penambah	penambah
+36	6836	pantul	pantul memantulkan memantul dipantulkan pantulkan memantulkannya dipantul
+37	6837	pengimport	pengimport
+38	6838	merempat	merempat
+39	6839	pentaksiran	pentaksiran
+40	6840	falak	falak
+41	6841	kenari	kenari kenarinya kenariku
+42	6842	mualaf	mualaf
+43	6843	poskad	poskad
+44	6844	penembusan	penembusan
+45	6845	bualan	bualan bualanku
+46	6846	cekal	cekal cekalkan
+47	6847	gesaan	gesaan gesaannya
+48	6848	identifikasi	identifikasi mengidentifikasi mengidentifikasikan diidentifikasi identifikasimu mengidentifikasiku mengidentifikasimu mengidentifikasinya
+49	6849	vanila	vanila
+50	6850	rampok	rampok merampok dirampok merampokku merampokmu
+51	6851	dialisis	dialisis
+52	6852	kebergantungan	kebergantungan
+53	6853	ketuhanan	ketuhanan
+54	6854	kemelesetan	kemelesetan
+55	6855	pitam	pitam
+56	6856	ulser	ulser
+57	6857	telekung	telekung
+58	6858	refleks	refleks
+59	6859	pengering	pengering
+60	6860	hentakan	hentakan hentakannya
+61	6861	sengketa	sengketa bersengketa disengketakan
+62	6862	mentaliti	mentaliti bermentaliti mentalitinya
+63	6863	penjaring	penjaring
+64	6864	graf	graf grafnya grafi
+65	6865	ketangkasan	ketangkasan ketangkasannya
+66	6866	langka	langka
+67	6867	simbah	simbah disimbah menyimbah bersimbah disimbahi menyimbahnya simbahkan
+68	6868	belot	belot membelot
+69	6869	karipap	karipap
+70	6870	jaja	jaja menjaja dijaja menjajakan berjaja
+71	6871	kail	kail mengail kailnya dikail kaili
+72	6872	mahligai	mahligai
+73	6873	bernaung	bernaung
+74	6874	belasan	belasan
+75	6875	insomnia	insomnia
+76	6876	tilik	tilik menilik
+77	6877	pengabdian	pengabdian pengabdiannya pengabdianmu pengabdianku
+78	6878	gasing	gasing
+79	6879	penerus	penerus penerusnya penerusku
+80	6880	timbangan	timbangan timbangannya
+81	6881	kepayahan	kepayahan kepayahannya
+82	6882	taufiq	taufiq
+83	6883	komentar	komentar berkomentar komentarnya
+84	6884	sepanduk	sepanduk
+85	6885	tunangan	tunangan bertunangan tunangannya tunanganku tunanganmu
+86	6886	sulfur	sulfur sulfurnya
+87	6887	glukosa	glukosa
+88	6888	pengaturcaraan	pengaturcaraan
+89	6889	kedap	kedap mengedap
+90	6890	kesaksamaan	kesaksamaan
+91	6891	penunggu	penunggu berpenunggu penunggunya
+92	6892	anemia	anemia
+93	6893	dakyah	dakyah mendakyah
+94	6894	sketsa	sketsa sketsanya
+95	6895	belati	belati belatinya belatimu
+96	6896	prejudis	prejudis memprejudiskan
+97	6897	tapisan	tapisan
+98	6898	penamatan	penamatan penamatannya
+99	6899	keengganan	keengganan keengganannya
+100	6900	kesamaan	kesamaan kesamaannya

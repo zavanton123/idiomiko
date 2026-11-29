@@ -1,100 +1,100 @@
-1	7301	doktrin	didoktrinkan
-2	7302	belalai	belalaimu belalainya
-3	7303	sanggul	bersanggul disanggul
-4	7304	masker	maskerku maskermu maskernya
-5	7305	satuan	
-6	7306	cendana	
-7	7307	kolonial	
-8	7308	bantai	dibantai membantai
-9	7309	sabung	bersabung menyabung menyabungkan
-10	7310	beralun	
-11	7311	modifikasi	dimodifikasi dimodifikasikan memodifikasi modifikasinya
-12	7312	kalium	
-13	7313	awalan	
-14	7314	mengkudu	
-15	7315	peneliti	penelitinya
-16	7316	pendermaan	
-17	7317	kikir	berkikir
-18	7318	tektonik	
-19	7319	rangkai	berangkai dirangkaikan merangkaikan rangkaikan
-20	7320	acap	
-21	7321	tiadalah	
-22	7322	bilas	dibilas membilas membilasnya
-23	7323	rembulan	
-24	7324	terdorong	
-25	7325	lembar	
-26	7326	resdung	
-27	7327	carik	bercarik carikkan dicarik mencarik mencarikkan
-28	7328	subseksyen	
-29	7329	sida	
-30	7330	lajur	
-31	7331	imbalan	imbalannya
-32	7332	shalat	
-33	7333	gerangan	gerangannya
-34	7334	keakraban	keakrabannya
-35	7335	keluhuran	
-36	7336	khilaf	berkhilaf
-37	7337	kokok	berkokok berkokoklah
-38	7338	kasa	kasai
-39	7339	astaka	astakanya
-40	7340	naratif	menaratifkan naratifnya
-41	7341	kut	
-42	7342	abis	
-43	7343	percampuran	
-44	7344	lingga	
-45	7345	montel	montelnya
-46	7346	seloroh	berseloroh selorohnya
-47	7347	kenyal	
-48	7348	profit	
-49	7349	optimistik	
-50	7350	kelat	kelati mengelat
-51	7351	zum	dizum mengezum zumkan zumkannya
-52	7352	fasis	
-53	7353	origami	
-54	7354	antagonis	
-55	7355	taut	bertaut bertautlah ditautkan mempertautkan menautkan
-56	7356	penyerap	penyerapnya
-57	7357	senget	menyenget sengetkan
-58	7358	pengaktifan	pengaktifannya
-59	7359	katedral	
-60	7360	terbelenggu	
-61	7361	ramas	diramas meramas ramaskan ramaslah
-62	7362	satin	
-63	7363	granit	
-64	7364	baton	
-65	7365	camtu	
-66	7366	bakso	
-67	7367	toksikologi	
-68	7368	salang	menyalang
-69	7369	iftar	
-70	7370	penghidupan	penghidupannya
-71	7371	kelvin	
-72	7372	kesuma	
-73	7373	afa	
-74	7374	golok	bergolok
-75	7375	magang	magangmu
-76	7376	plum	
-77	7377	pancaindera	
-78	7378	terkepung	terkepungnya
-79	7379	jintan	jintannya
-80	7380	nifas	nifasnya
-81	7381	sawi	
-82	7382	lumur	berlumur dilumur dilumuri dilumurkan lumurkan lumurkanlah melumuri melumurkan melumurkannya
-83	7383	ketum	
-84	7384	neurologi	
-85	7385	kemuning	
-86	7386	pemuka	pemukamu
-87	7387	ci	
-88	7388	buruj	
-89	7389	bubuk	bubuknya
-90	7390	defensif	
-91	7391	musykil	memusykilkan
-92	7392	unggas	
-93	7393	ketulusan	
-94	7394	tuba	dituba menuba
-95	7395	babun	babunmu
-96	7396	rembang	berembang
-97	7397	sala	salakan salalah salamu
-98	7398	trisula	
-99	7399	cerek	cereklah
-100	7400	senada	bersenada
+1	7301	intisari	intisari intisarinya intisarimu
+2	7302	ovari	ovari
+3	7303	senamrobik	senamrobik bersenamrobik
+4	7304	miang	miang miangnya
+5	7305	ufuk	ufuk
+6	7306	peruncit	peruncit
+7	7307	rami	rami
+8	7308	kelaziman	kelaziman kelazimannya
+9	7309	keruan	keruan
+10	7310	mikroskop	mikroskop mikroskopi
+11	7311	empati	empati empatinya berempati
+12	7312	ereksi	ereksi ereksinya berereksi
+13	7313	tuil	tuil menuil tuilnya
+14	7314	pesawah	pesawah
+15	7315	pelincir	pelincir
+16	7316	tikaman	tikaman bertikaman
+17	7317	judo	judo
+18	7318	semaian	semaian
+19	7319	banjaran	banjaran banjarannya
+20	7320	tanglung	tanglung tanglungnya
+21	7321	feminin	feminin
+22	7322	sembelihan	sembelihan sembelihankah
+23	7323	suntingan	suntingan
+24	7324	kesudian	kesudian kesudiannya
+25	7325	persuratan	persuratan
+26	7326	penyaluran	penyaluran penyalurannya
+27	7327	cacar	cacar
+28	7328	songkok	songkok bersongkok
+29	7329	bismillah	bismillah bismillahi
+30	7330	dampak	dampak berdampak dampaknya
+31	7331	sfera	sfera
+32	7332	lawa	lawa melawa lawanya melawanya lawai diperlawa
+33	7333	pemajuan	pemajuan
+34	7334	keradangan	keradangan
+35	7335	penyunting	penyunting
+36	7336	laskar	laskar
+37	7337	pendamping	pendamping pendampingmu pendampingku pendampingnya
+38	7338	bercukur	bercukur
+39	7339	pengaduan	pengaduan pengaduanmu pengaduannya
+40	7340	elektif	elektif
+41	7341	penyimpan	penyimpan
+42	7342	ampuh	ampuh
+43	7343	jamah	jamah menjamah dijamah menjamahnya jamahlah
+44	7344	renyai	renyai
+45	7345	letrik	letrik
+46	7346	penerjun	penerjun
+47	7347	berkecuali	berkecuali
+48	7348	hadrat	hadrat hadratnya
+49	7349	hemisfera	hemisfera
+50	7350	sekuel	sekuel sekuelnya
+51	7351	bendalir	bendalir
+52	7352	kifayah	kifayah
+53	7353	jambak	jambak berjambak menjambaki dijambaki
+54	7354	pencucian	pencucian
+55	7355	rentung	rentung
+56	7356	bebal	bebal membebalkan bebalnya
+57	7357	pasrah	pasrah pasrahkan
+58	7358	kapasitor	kapasitor
+59	7359	tampalan	tampalan
+60	7360	kedutan	kedutan kedutannya
+61	7361	helpdesk	helpdesk
+62	7362	sisik	sisik bersisik sisiknya
+63	7363	kobar	kobar berkobar mengobarkan dikobarkan berkobarnya
+64	7364	bengis	bengis
+65	7365	tapai	tapai ditapai ditapaikan menapai
+66	7366	losyen	losyen
+67	7367	nyanyuk	nyanyuk nyanyukkah
+68	7368	kastil	kastil kastilnya kastilku
+69	7369	badam	badam
+70	7370	demografi	demografi demografinya
+71	7371	penggalian	penggalian
+72	7372	regang	regang meregangkan meregang regangkan diregangkan diregang
+73	7373	tadarus	tadarus bertadarus
+74	7374	qariah	qariah
+75	7375	permuafakatan	permuafakatan
+76	7376	sukuk	sukuk
+77	7377	bawal	bawal
+78	7378	klise	klise
+79	7379	kiosk	kiosk
+80	7380	belimbing	belimbing
+81	7381	kesesatan	kesesatan
+82	7382	giler	giler
+83	7383	keenakan	keenakan keenakannya
+84	7384	sanubari	sanubari sanubarinya disanubari
+85	7385	satay	satay
+86	7386	gaharu	gaharu
+87	7387	pengubatan	pengubatan pengubatannya
+88	7388	kene	kene dikenekan
+89	7389	penyemakan	penyemakan
+90	7390	sekelian	sekelian sekeliannya
+91	7391	kelegaan	kelegaan
+92	7392	wasangka	wasangka berwasangka
+93	7393	ekzos	ekzos ekzosnya
+94	7394	penyelenggara	penyelenggara
+95	7395	kekalutan	kekalutan
+96	7396	bubu	bubu
+97	7397	foya	foya berfoya
+98	7398	lumat	lumat dilumatkan dilumat lumatkan
+99	7399	ketrampilan	ketrampilan berketrampilan
+100	7400	kemunduran	kemunduran

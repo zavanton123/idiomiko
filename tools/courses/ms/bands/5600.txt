@@ -1,100 +1,100 @@
-1	5501	pit	mengepit
-2	5502	pet	
-3	5503	baur	berbaur berbaurlah dibauri membaur
-4	5504	taufik	
-5	5505	selerak	berselerak diselerakkan menyelerakkan menyelerakkannya selerakkan selerakkannya
-6	5506	fon	
-7	5507	penghapusan	
-8	5508	hayati	hayatilah hayatinya
-9	5509	kusut	kusutkan mengusutkan
-10	5510	diskusi	berdiskusi didiskusikan diskusikan mendiskusikan mendiskusikannya
-11	5511	baht	
-12	5512	kuari	
-13	5513	sintetik	sintetiknya
-14	5514	saki	
-15	5515	anut	anuti dianuti dianutinya menganut menganuti
-16	5516	aneka	beraneka dianekakan
-17	5517	perkakas	perkakasku perkakasmu perkakasnya
-18	5518	edaran	edarannya
-19	5519	bilah	berbilah bilahnya
-20	5520	tercekik	
-21	5521	sentimeter	
-22	5522	injil	injilnya
-23	5523	bersin	bersinku bersinlah bersinmu bersinnya
-24	5524	ironi	ironinya
-25	5525	keserasian	keserasiannya
-26	5526	jas	berjas jasi jasku jasmu jasnya
-27	5527	pewarna	pewarnanya
-28	5528	belacan	
-29	5529	atlas	
-30	5530	efek	efeknya
-31	5531	tergoda	
-32	5532	lift	liftnya
-33	5533	jala	berjala dijalakan jalai jalakan jalanya menjala menjalakan
-34	5534	som	
-35	5535	segitiga	
-36	5536	siuman	
-37	5537	kantung	kantungmu kantungnya mengantung mengantungkan mengantungkannya
-38	5538	kecam	dikecam
-39	5539	alergi	alergimu alerginya
-40	5540	peramal	
-41	5541	vila	
-42	5542	pemurah	pemurahnya
-43	5543	lensa	berlensa lensanya
-44	5544	iringan	beriringan
-45	5545	cempaka	
-46	5546	merdu	memerdukan merdunya
-47	5547	pengecaman	pengecamannya
-48	5548	menyakinkan	menyakinkanmu menyakinkannya
-49	5549	sekongkol	bersekongkol bersekongkollah
-50	5550	kasturi	
-51	5551	patriot	
-52	5552	penggabungan	
-53	5553	steroid	
-54	5554	momen	momenku momennya
-55	5555	dadu	dadunya
-56	5556	panitia	
-57	5557	pembangun	pembangunkan pembangunnya
-58	5558	tertib	tertibnya
-59	5559	robotik	
-60	5560	spesimen	
-61	5561	naskah	naskahmu naskahnya
-62	5562	tetingkap	tetingkapnya
-63	5563	pencegah	
-64	5564	sunting	bersunting disunting menyunting
-65	5565	anjung	anjungnya
-66	5566	pengantar	pengantarnya
-67	5567	gelora	bergelora menggelora
-68	5568	jemur	berjemur dijemur jemurkan menjemur
-69	5569	laden	meladeni meladenimu
-70	5570	tebu	tebukan
-71	5571	jelata	jelatanya
-72	5572	intim	berintim intimnya
-73	5573	gender	bergender
-74	5574	songsang	disongsangkan menyongsang
-75	5575	rentang	direntang direntangkan merentang merentangi merentangkan rentangkan
-76	5576	gusi	gusinya
-77	5577	kasi	dikasi kasilah kasitah
-78	5578	guruh	berguruh guruhnya
-79	5579	sunah	sunahnya
-80	5580	belut	belutmu belutnya berbelut
-81	5581	nutrisi	bernutrisi menutrisi nutrisimu nutrisinya
-82	5582	penyelam	
-83	5583	metropolitan	
-84	5584	skuter	skuterkah skuternya
-85	5585	perhitungan	perhitunganku perhitunganmu perhitungannya
-86	5586	lombok	
-87	5587	pembubaran	
-88	5588	keberhasilan	keberhasilanku keberhasilanmu keberhasilannya
-89	5589	setahu	setahuku setahunya
-90	5590	pramugari	
-91	5591	sebetulnya	
-92	5592	sagu	sagunya
-93	5593	penarik	penariknya
-94	5594	kia	kiai kiamu mengiakan mengiakannya
-95	5595	kuang	
-96	5596	pembekalan	
-97	5597	saf	bersaf safi
-98	5598	ringkasan	ringkasannya
-99	5599	damping	berdamping dampingi didamping didampingi mendampingi mendampingiku mendampingimu mendampinginya mendampingkan
-100	5600	sindiran	sindiranlah sindiranmu
+1	5501	terpesona	terpesona
+2	5502	lumus	lumus
+3	5503	sauna	sauna bersauna saunanya
+4	5504	janakuasa	janakuasa berjanakuasa janakuasanya
+5	5505	pemabuk	pemabuk
+6	5506	perbalahan	perbalahan
+7	5507	kadet	kadet
+8	5508	mengadap	mengadap mengadapnya mengadapi
+9	5509	zink	zink zinki
+10	5510	sebatian	sebatian
+11	5511	cangkuk	cangkuk cangkuknya mencangkuk dicangkuk bercangkuk cangkukkan
+12	5512	kendalian	kendalian kendaliannya
+13	5513	kecut	kecut mengecut mengecutkan mengecutkannya kecutkan dikecutkan
+14	5514	potret	potret memotret dipotretkan potretnya memotretkan memotretku memotretnya potretkan
+15	5515	mandian	mandian
+16	5516	paranormal	paranormal
+17	5517	tetas	tetas menetas menetaskan ditetas ditetaskan
+18	5518	pendam	pendam memendam dipendam pendamkan memendamnya dipendamkan pendamkannya memendamkan dipendamkannya
+19	5519	keringat	keringat berkeringat keringatnya keringatku
+20	5520	lipatan	lipatan lipatannya
+21	5521	sedari	sedari sedarinya sedarilah
+22	5522	syirik	syirik mensyirikkan bersyirik
+23	5523	penuaan	penuaan
+24	5524	deskriptif	deskriptif
+25	5525	karung	karung mengarungi berkarung karungnya mengarungkan
+26	5526	dengkur	dengkur berdengkur mendengkur
+27	5527	caruman	caruman carumannya
+28	5528	pemakan	pemakan pemakannya
+29	5529	ketuhar	ketuhar
+30	5530	rumusan	rumusan rumusannya
+31	5531	bankrap	bankrap bangkrap membankrapkan membangkrapkan bankrapkan
+32	5532	muzakarah	muzakarah bermuzakarah
+33	5533	geram	geram menggeram geramnya
+34	5534	dagu	dagu dagunya dagumu berdagu didagu daguku
+35	5535	pondan	pondan pondani pondanlah
+36	5536	legasi	legasi legasinya
+37	5537	perebutan	perebutan
+38	5538	pembungkusan	pembungkusan pembungkusannya
+39	5539	pengusiran	pengusiran
+40	5540	pembela	pembela pembelanya
+41	5541	tazkirah	tazkirah bertazkirah tazkirahnya
+42	5542	lusa	lusa
+43	5543	ungkit	ungkit mengungkit diungkit ungkitkan mengungkitnya diungkitkan mengungkitkan mengungkitkannya
+44	5544	aktres	aktres
+45	5545	maskot	maskot maskotnya
+46	5546	penilai	penilai penilainya
+47	5547	banci	banci dibanci membanci
+48	5548	ternama	ternama
+49	5549	rempit	rempit merempit
+50	5550	ketiak	ketiak tiak
+51	5551	kelenjar	kelenjar berkelenjar kelenjarnya
+52	5552	parameter	parameter berparameter parameternya
+53	5553	kondom	kondom
+54	5554	ansuran	ansuran ansurannya
+55	5555	temuramah	temuramah ditemuramah menemuramah menemuramahnya temuramahnya ditemuramahnya
+56	5556	habuan	habuan habuannya berhabuan
+57	5557	balang	balang
+58	5558	goncang	goncang menggoncang bergoncang goncangkan digoncang menggoncangkan goncangkannya digoncangkan menggoncangnya menggoncangkannya menggoncangku
+59	5559	dengki	dengki mendengki berdengki dengkikan didengki
+60	5560	duti	duti
+61	5561	bijih	bijih bijihnya
+62	5562	algoritma	algoritma algoritmanya algoritmaku
+63	5563	tetapan	tetapan bertetapan menetapan
+64	5564	keramaian	keramaian
+65	5565	pengukuran	pengukuran
+66	5566	timbunan	timbunan
+67	5567	pematuhan	pematuhan
+68	5568	linguistik	linguistik
+69	5569	kiblat	kiblat berkiblatkan berkiblat kiblatnya
+70	5570	pengangkut	pengangkut pengangkutmu pengangkutkah
+71	5571	tungkus	tungkus bertungkus
+72	5572	pembersih	pembersih pembersihnya
+73	5573	pemborong	pemborong
+74	5574	pemalas	pemalas
+75	5575	tangkis	tangkis menangkis ditangkis menangkisnya
+76	5576	kesat	kesat dikesat kesatnya
+77	5577	melulu	melulu melulunya
+78	5578	tumis	tumis tumiskan menumis ditumis
+79	5579	sikat	sikat menyikat disikat sikatkan bersikat sikatlah sikatnya
+80	5580	pembesaran	pembesaran pembesarannya
+81	5581	penyerapan	penyerapan penyerapannya
+82	5582	perah	perah perahkan perahkannya perahlah perahnya
+83	5583	amber	amber
+84	5584	metrik	metrik
+85	5585	mengidap	mengidap mengidapi
+86	5586	jitu	jitu
+87	5587	janin	janin janinnya
+88	5588	bius	bius dibius membius membiusnya membiusku biuskan membiusmu biusnya
+89	5589	lelap	lelap terlelap melelapkan lelapkan
+90	5590	trailer	trailer trailernya trailermu
+91	5591	pala	pala palamu
+92	5592	solekan	solekan solekannya
+93	5593	peras	peras memeras diperas memerasku
+94	5594	konduktor	konduktor konduktornya
+95	5595	dinar	dinar dinarikan dinari
+96	5596	minoriti	minoriti
+97	5597	laun	laun melaun
+98	5598	megat	megat
+99	5599	penahan	penahan penahannya
+100	5600	veterinar	veterinar

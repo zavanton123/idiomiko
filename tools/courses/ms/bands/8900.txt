@@ -1,100 +1,100 @@
-1	8801	omnivor	
-2	8802	guntur	
-3	8803	uvula	
-4	8804	berilium	
-5	8805	sepana	
-6	8806	nihil	
-7	8807	tenar	
-8	8808	swalayan	
-9	8809	komplit	
-10	8810	pengumpil	
-11	8811	absen	
-12	8812	perangko	perangkomu
-13	8813	kerongkongan	kerongkonganku kerongkonganmu kerongkongannya
-14	8814	pascabayar	
-15	8815	pengeditan	
-16	8816	yamtuan	
-17	8817	amalgam	
-18	8818	standardisasi	
-19	8819	abet	diabet
-20	8820	kus	
-21	8821	cermai	
-22	8822	firus	
-23	8823	mikropemproses	
-24	8824	nauzubillah	
-25	8825	kasyaf	
-26	8826	siamang	
-27	8827	sawang	bersawang
-28	8828	senggama	bersenggama
-29	8829	joli	berjoli
-30	8830	kedaerahan	
-31	8831	derau	berderau
-32	8832	pegar	
-33	8833	konfeksi	
-34	8834	pergola	
-35	8835	dasa	berdasakan
-36	8836	mamai	
-37	8837	tajak	
-38	8838	penjelas	
-39	8839	skoliosis	
-40	8840	ahi	
-41	8841	imaginatif	
-42	8842	sasau	
-43	8843	katerer	
-44	8844	genealogi	
-45	8845	alfabet	
-46	8846	dupa	
-47	8847	selebih	
-48	8848	tarbus	bertarbus
-49	8849	janggus	
-50	8850	tuban	
-51	8851	abses	
-52	8852	angkup	
-53	8853	lestarikan	dilestarikan
-54	8854	himar	
-55	8855	kapsyen	
-56	8856	nestapa	
-57	8857	preskriptif	
-58	8858	zimmi	
-59	8859	kindergarten	
-60	8860	deflasi	
-61	8861	senteri	disenteri
-62	8862	busung	membusung
-63	8863	golong	
-64	8864	argentum	
-65	8865	tohor	
-66	8866	kemabukan	
-67	8867	birokratik	
-68	8868	keruping	keropeng
-69	8869	paprik	
-70	8870	mencontohkan	dicontohkan
-71	8871	biosfera	
-72	8872	sped	
-73	8873	mahogani	
-74	8874	dekor	didekor mendekor
-75	8875	argon	
-76	8876	agitasi	
-77	8877	engko	
-78	8878	orait	
-79	8879	arkeolog	
-80	8880	taruk	menaruk
-81	8881	mazbah	
-82	8882	regan	
-83	8883	saputangan	
-84	8884	kimak	
-85	8885	rengga	berengga
-86	8886	agnostik	
-87	8887	rajutan	
-88	8888	kome	
-89	8889	jongkok	
-90	8890	inisial	
-91	8891	peristirahatan	
-92	8892	catuk	mencatuk
-93	8893	tempuling	menempuling
-94	8894	gera	bergera
-95	8895	sangai	disangai
-96	8896	terlompat	
-97	8897	abuya	
-98	8898	langkat	
-99	8899	imperatif	
-100	8900	jirat	
+1	8801	anta	anta antai
+2	8802	barium	barium
+3	8803	sesaham	sesaham
+4	8804	ritma	ritma ritmanya beritma
+5	8805	pembidaan	pembidaan
+6	8806	segara	segara
+7	8807	insang	insang isang
+8	8808	perobohan	perobohan
+9	8809	marhaen	marhaen
+10	8810	kulinari	kulinari
+11	8811	pengangkatan	pengangkatan pengangkatanku pengangkatanmu
+12	8812	rumbia	rumbia
+13	8813	nyataan	nyataan
+14	8814	sembahan	sembahan sembahannya
+15	8815	seba	seba menyebakan sebalah sebanya disebakan sebakan
+16	8816	ketuban	ketuban ketubannya
+17	8817	pengisaran	pengisaran
+18	8818	seiringan	seiringan berseiringan
+19	8819	harmonika	harmonika
+20	8820	juruhebah	juruhebah
+21	8821	kehairanan	kehairanan
+22	8822	sekedudukan	sekedudukan bersekedudukan
+23	8823	kehitaman	kehitaman
+24	8824	kepal	kepal kepalkan dikepal kepalnya
+25	8825	penzahiran	penzahiran
+26	8826	pembajaan	pembajaan
+27	8827	tanak	tanak menanak ditanak tanaki bertanak tanaklah
+28	8828	mentadak	mentadak
+29	8829	lapah	lapah melapah dilapah melapahnya
+30	8830	seutas	seutas
+31	8831	rege	rege reggae
+32	8832	kerancakan	kerancakan
+33	8833	dirgahayu	dirgahayu
+34	8834	ciku	ciku
+35	8835	kakanda	kakanda
+36	8836	dwibahasa	dwibahasa
+37	8837	obstetrik	obstetrik
+38	8838	tangguk	tangguk menangguk
+39	8839	kaba	kaba
+40	8840	kornea	kornea
+41	8841	juz	juz juzi
+42	8842	misal	misal misali misalkan
+43	8843	cakra	cakra
+44	8844	penampan	penampan
+45	8845	dongak	dongak mendongak dongakkan mendongakkan
+46	8846	permodenan	permodenan
+47	8847	jakun	jakun
+48	8848	secubit	secubit
+49	8849	bahlul	bahlul
+50	8850	turus	turus menurus
+51	8851	pedati	pedati
+52	8852	penjurian	penjurian penjuriannya
+53	8853	sepinggang	sepinggang
+54	8854	cenuram	cenuram
+55	8855	torehan	torehan
+56	8856	herbivor	herbivor
+57	8857	dubuk	dubuk
+58	8858	terong	terong
+59	8859	lamunan	lamunan lamunannya lamunanmu
+60	8860	konsonan	konsonan konsonannya
+61	8861	keperangan	keperangan
+62	8862	keharuman	keharuman keharumannya
+63	8863	golong	golong digolongkan menggolongkan
+64	8864	rian	rian dirian merian
+65	8865	gering	gering
+66	8866	samur	samur samuri
+67	8867	pencadang	pencadang
+68	8868	kesukarelawan	kesukarelawan
+69	8869	perpatih	perpatih
+70	8870	percik	percik memercik memercikkan memerciki
+71	8871	relativiti	relativiti
+72	8872	insolvensi	insolvensi
+73	8873	ketaksuban	ketaksuban ketaksubannya
+74	8874	pulasan	pulasan
+75	8875	litium	litium
+76	8876	segulung	segulung
+77	8877	penyebar	penyebar penyebarnya
+78	8878	sakan	sakan
+79	8879	kekwa	kekwa
+80	8880	pembentungan	pembentungan
+81	8881	uterus	uterus
+82	8882	kelantangan	kelantangan kelantangannya
+83	8883	awat	awat awatnya
+84	8884	keuzuran	keuzuran
+85	8885	tesaurus	tesaurus
+86	8886	kesarjanaan	kesarjanaan
+87	8887	pendebat	pendebat
+88	8888	tenggiri	tenggiri
+89	8889	tanih	tanih
+90	8890	penenun	penenun penenunnya
+91	8891	mensabitkan	mensabitkan
+92	8892	genang	genang bergenang digenangi menggenangi genangi
+93	8893	terburai	terburai
+94	8894	manikam	manikam
+95	8895	pengorek	pengorek
+96	8896	bingkas	bingkas bingkaslah membingkaskan
+97	8897	federasi	federasi
+98	8898	grafiti	grafiti
+99	8899	dedahan	dedahan mendedahan
+100	8900	betung	betung

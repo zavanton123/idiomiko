@@ -1,0 +1,100 @@
+1	9601	engko	engko
+2	9602	orait	orait
+3	9603	arkeolog	arkeolog
+4	9604	taruk	taruk menaruk
+5	9605	mazbah	mazbah
+6	9606	regan	regan
+7	9607	saputangan	saputangan
+8	9608	rengga	rengga berengga
+9	9609	agnostik	agnostik
+10	9610	rajutan	rajutan
+11	9611	kome	kome
+12	9612	catuk	catuk mencatuk
+13	9613	tempuling	tempuling menempuling
+14	9614	gera	gera bergera
+15	9615	sangai	sangai disangai
+16	9616	terlompat	terlompat
+17	9617	abuya	abuya
+18	9618	langkat	langkat
+19	9619	imperatif	imperatif
+20	9620	jirat	jirat
+21	9621	layaran	layaran
+22	9622	mencit	mencit
+23	9623	penontonan	penontonan
+24	9624	kekonduksian	kekonduksian
+25	9625	kelim	kelim
+26	9626	komputerisasi	komputerisasi
+27	9627	likur	likur
+28	9628	pelembapan	pelembapan
+29	9629	urbanisme	urbanisme
+30	9630	pacal	pacal
+31	9631	palingan	palingan
+32	9632	pembaharu	pembaharu
+33	9633	muthu	muthu
+34	9634	gegat	gegat
+35	9635	debak	debak
+36	9636	sondol	sondol menyondol disondol
+37	9637	pirit	pirit
+38	9638	labuhan	labuhan
+39	9639	abakus	abakus
+40	9640	pengkategorian	pengkategorian
+41	9641	erang	erang dierang
+42	9642	stetoskop	stetoskop
+43	9643	isy	isy
+44	9644	antelop	antelop
+45	9645	tengar	tengar bertengar
+46	9646	konduksi	konduksi mengkonduksikan
+47	9647	sinisisme	sinisisme sinisme
+48	9648	fiil	fiil fiilnya
+49	9649	kelumpang	kelumpang
+50	9650	kayau	kayau mengayau
+51	9651	merinyu	merinyu
+52	9652	pergam	pergam
+53	9653	teberau	teberau
+54	9654	adverba	adverba
+55	9655	cauvinisme	cauvinisme
+56	9656	kesalingan	kesalingan
+57	9657	parasetamol	parasetamol
+58	9658	beladau	beladau
+59	9659	puput	puput
+60	9660	melayukan	melayukan memelayukan
+61	9661	adenovirus	adenovirus
+62	9662	amoi	amoi
+63	9663	antan	antan
+64	9664	cakoi	cakoi
+65	9665	takar	takar
+66	9666	bacang	bacang
+67	9667	kelarutan	kelarutan
+68	9668	kukur	kukur
+69	9669	kelek	kelek
+70	9670	ifrit	ifrit
+71	9671	pelam	pelam
+72	9672	sengkenit	sengkenit
+73	9673	genosid	genosid
+74	9674	olimpiad	olimpiad
+75	9675	jidar	jidar
+76	9676	kitak	kitak
+77	9677	gerek	gerek
+78	9678	obituari	obituari obituarinya
+79	9679	belanak	belanak
+80	9680	perat	perat memperatkan
+81	9681	sempoa	sempoa
+82	9682	apotek	apotek
+83	9683	pengecat	pengecat
+84	9684	keagresifan	keagresifan
+85	9685	kenaifan	kenaifan
+86	9686	niskala	niskala
+87	9687	kelicap	kelicap
+88	9688	ekstensi	ekstensi
+89	9689	syahmat	syahmat
+90	9690	ortografi	ortografi
+91	9691	penyaliban	penyaliban
+92	9692	pengoksigenan	pengoksigenan
+93	9693	posyen	posyen
+94	9694	parau	parau
+95	9695	serebelum	serebelum
+96	9696	petis	petis petisi
+97	9697	penidur	penidur
+98	9698	pengungkil	pengungkil pengungkit pengungkitnya
+99	9699	kijing	kijing
+100	9700	manira	manira

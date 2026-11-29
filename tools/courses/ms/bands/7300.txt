@@ -1,100 +1,100 @@
-1	7201	rilis	dirilis diriliskan merilis
-2	7202	tedung	
-3	7203	bertulang	
-4	7204	lamun	dilamun melamun
-5	7205	soket	soketnya
-6	7206	pergeseran	
-7	7207	larva	
-8	7208	onani	beronani beronanilah mengonani
-9	7209	sinergi	bersinergi disinergikan sinerginya
-10	7210	astrologi	
-11	7211	dealer	dealernya
-12	7212	sendawa	bersendawa sendawakan sendawalah
-13	7213	seli	selikan
-14	7214	termenung	
-15	7215	intervensi	intervensimu
-16	7216	kanopi	
-17	7217	nok	
-18	7218	gondol	digondol menggondol menggondolkan
-19	7219	purut	
-20	7220	dangkal	dangkalnya
-21	7221	duku	
-22	7222	gelek	bergelek digelek gelekkan
-23	7223	komposit	dikompositkan
-24	7224	halwa	
-25	7225	spora	sporanya
-26	7226	klimaks	klimaksnya
-27	7227	bisul	bisulnya
-28	7228	puing	
-29	7229	imigran	
-30	7230	amah	
-31	7231	politikus	
-32	7232	antropologi	
-33	7233	konservasi	konservasiku
-34	7234	bros	
-35	7235	limit	limitku limitmu
-36	7236	kompos	dikompos dikomposkan
-37	7237	pratonton	
-38	7238	tiroid	
-39	7239	mempelam	
-40	7240	migran	
-41	7241	terpecah	terpecahkan
-42	7242	hartawan	
-43	7243	komisi	komisimu
-44	7244	keterlibatan	keterlibatanku keterlibatanmu keterlibatannya
-45	7245	selamba	selambanya
-46	7246	neural	
-47	7247	badi	
-48	7248	mukasurat	mukasuratnya
-49	7249	lis	
-50	7250	provinsi	
-51	7251	lenting	melenting
-52	7252	perkumpulan	perkumpulanmu
-53	7253	rintih	merintih merintihi
-54	7254	tube	
-55	7255	ruas	beruas
-56	7256	guar	
-57	7257	pemutihan	
-58	7258	spi	
-59	7259	kapita	berkapita
-60	7260	banjar	banjari
-61	7261	sensori	
-62	7262	pertentangan	
-63	7263	temenggung	
-64	7264	hambat	dihambat menghambat menghambatmu menghambatnya
-65	7265	canggung	
-66	7266	karet	karetmu
-67	7267	postur	posturnya
-68	7268	kancing	berkancing kancingnya mengancing
-69	7269	neutron	
-70	7270	pancang	dipancang memancang
-71	7271	harmonis	berharmonis
-72	7272	terjah	diterjah menerjah terjahlah
-73	7273	jengah	menjengah
-74	7274	gawai	gawainya
-75	7275	serampang	
-76	7276	pengecutan	
-77	7277	kanda	kandaku menganda mengandakan
-78	7278	belanga	
-79	7279	anyaman	
-80	7280	gambir	
-81	7281	geisha	
-82	7282	perjelas	diperjelas
-83	7283	katarak	
-84	7284	prasejarah	
-85	7285	stereo	stereonya
-86	7286	penyiar	
-87	7287	kafan	dikafan dikafankan mengkafan mengkafankan
-88	7288	suda	sudalah
-89	7289	metana	
-90	7290	bihun	
-91	7291	bersolek	
-92	7292	kerikil	berkerikil
-93	7293	parfum	parfummu parfumnya
-94	7294	cham	bercham chami
-95	7295	korona	
-96	7296	penguji	
-97	7297	lidi	
-98	7298	ekstradisi	diekstradisi mengekstradisi mengekstradisinya
-99	7299	tongkang	
-100	7300	autopsi	autopsinya
+1	7201	permodalan	permodalan
+2	7202	ijtihad	ijtihad berijtihad ijtihadnya ijtihadi
+3	7203	safar	safar
+4	7204	melupuskan	melupuskan melupuskannya
+5	7205	vektor	vektor
+6	7206	terarah	terarah
+7	7207	pemutus	pemutus pemutusnya
+8	7208	perkelahian	perkelahian perkelahianmu perkelahiannya
+9	7209	migrain	migrain
+10	7210	kerumun	kerumun dikerumuni mengerumuni berkerumun mengerumuninya dikerumun
+11	7211	pengisar	pengisar
+12	7212	kuli	kuli menguli mengulinya kulinya
+13	7213	surcaj	surcaj disurcaj
+14	7214	tengkujuh	tengkujuh
+15	7215	tersergam	tersergam tersergamnya
+16	7216	pendalaman	pendalaman dipendalaman
+17	7217	jongkong	jongkong
+18	7218	kecanggihan	kecanggihan kecanggihannya
+19	7219	bersemayam	bersemayam
+20	7220	benak	benak benakku benaknya dibenak dibenakmu benakmu
+21	7221	eka	eka
+22	7222	makmum	makmum makmumnya
+23	7223	rekacipta	rekacipta merekacipta direkacipta rekaciptanya rekaciptalah
+24	7224	kekanda	kekanda kekandanya kekandalah
+25	7225	pengecas	pengecas
+26	7226	junjungan	junjungan
+27	7227	kepekaan	kepekaan
+28	7228	pengembalian	pengembalian pengembaliannya
+29	7229	acar	acar
+30	7230	kenakalan	kenakalan kenakalanmu kenakalannya
+31	7231	estetika	estetika estetikanya
+32	7232	zirafah	zirafah zirafahnya
+33	7233	usap	usap mengusap diusap usapkan mengusapnya mengusapi diusapi
+34	7234	persandingan	persandingan persandingannya
+35	7235	bertih	bertih
+36	7236	pengabaian	pengabaian
+37	7237	penugasan	penugasan penugasannya
+38	7238	momok	momok dimomokkan memomokkan momokkan dimomok
+39	7239	kelalaian	kelalaian kelalaiannya
+40	7240	ensiklopedia	ensiklopedia ensiklopedianya
+41	7241	percukaian	percukaian
+42	7242	konsultasi	konsultasi berkonsultasi dikonsultasikan berkonsultasilah
+43	7243	karektor	karektor karektornya berkarektor
+44	7244	morfin	morfin morfinnya
+45	7245	jolok	jolok menjolok jolokkan menjoloknya dijolok
+46	7246	keredaan	keredaan keredaannya
+47	7247	leter	leter berleter meleteri meleter berleterlah dileter leteri
+48	7248	subsidiari	subsidiari subsidiarinya
+49	7249	penggulungan	penggulungan penggulungannya
+50	7250	komisyen	komisyen komisyennya
+51	7251	ditemubual	ditemubual
+52	7252	rebung	rebung rebungnya
+53	7253	hisab	hisab dihisab menghisab dihisabkan menghisabnya hisablah
+54	7254	kebab	kebab
+55	7255	rembesan	rembesan rembesannya
+56	7256	loncatan	loncatan
+57	7257	mencuit	mencuit
+58	7258	bedil	bedil membedil dibedil bedilku
+59	7259	raket	raket
+60	7260	kudu	kudu mengkudu
+61	7261	terpaku	terpaku
+62	7262	persengketaan	persengketaan
+63	7263	bias	bias membiaskan dibiaskan membias biaskan
+64	7264	silikon	silikon
+65	7265	suplemen	suplemen
+66	7266	pemboleh	pemboleh
+67	7267	penumpuan	penumpuan
+68	7268	perparitan	perparitan
+69	7269	brokoli	brokoli
+70	7270	pasak	pasak berpasak pasaknya dipasak berpasaklah
+71	7271	cebis	cebis secebis
+72	7272	autonomi	autonomi berautonomi
+73	7273	sorot	sorot menyorot menyoroti disorot disoroti
+74	7274	persetubuhan	persetubuhan
+75	7275	syuhada	syuhada
+76	7276	dipancarkan	dipancarkan
+77	7277	hempedu	hempedu
+78	7278	kimpalan	kimpalan
+79	7279	perluasan	perluasan
+80	7280	antivirus	antivirus antivirusnya
+81	7281	huma	huma berhuma
+82	7282	meneutralkan	meneutralkan meneutralkannya
+83	7283	noktah	noktah noktahnya menoktahkan bernoktah
+84	7284	pengirim	pengirim pengirimnya memengirimkan
+85	7285	bergelumang	bergelumang
+86	7286	palit	palit terpalit dipalit dipalitkan memalitkan mempalitkan memalitkannya
+87	7287	pengulangan	pengulangan pengulangannya
+88	7288	gimnastik	gimnastik bergimnastik
+89	7289	montok	montok montel memontokkan montoknya montelnya
+90	7290	salaf	salaf salafi
+91	7291	fana	fana
+92	7292	sandal	sandal sandalku sandalmu sandalnya
+93	7293	akuakultur	akuakultur
+94	7294	pembilang	pembilang pembilangnya
+95	7295	deklamasi	deklamasi mendeklamasikan mendeklamasi dideklamasikan mendeklamasikannya
+96	7296	periang	periang
+97	7297	pampang	pampang terpampang dipampangkan memampangkan
+98	7298	jengking	jengking
+99	7299	zamzam	zamzam zamzami
+100	7300	renda	renda berenda

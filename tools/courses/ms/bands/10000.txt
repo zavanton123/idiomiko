@@ -1,0 +1,100 @@
+1	9901	litigan	litigan
+2	9902	mengelek	mengelek
+3	9903	nasionalisasi	nasionalisasi
+4	9904	pakal	pakal
+5	9905	pendukungan	pendukungan
+6	9906	pengarkiban	pengarkiban
+7	9907	pentarikhan	pentarikhan
+8	9908	relativisme	relativisme
+9	9909	rerama	rerama
+10	9910	sejarawi	sejarawi
+11	9911	strim	strim strimnya
+12	9912	substandard	substandard
+13	9913	tempeleng	tempeleng
+14	9914	terabadi	terabadi
+15	9915	tersaji	tersaji
+16	9916	wizurai	wizurai
+17	9917	zigot	zigot
+18	9918	arboris	arboris
+19	9919	bura	bura
+20	9920	cekam	cekam
+21	9921	geruh	geruh
+22	9922	kamfor	kamfor
+23	9923	katib	katib
+24	9924	macang	macang
+25	9925	lungsur	lungsur melungsur
+26	9926	pembincang	pembincang
+27	9927	pemfrancaisan	pemfrancaisan
+28	9928	radon	radon
+29	9929	randuk	randuk
+30	9930	sentara	sentara
+31	9931	subbudaya	subbudaya
+32	9932	tiung	tiung
+33	9933	tribahasa	tribahasa
+34	9934	vanadium	vanadium
+35	9935	syamsi	syamsi
+36	9936	teknetium	teknetium
+37	9937	gebar	gebar
+38	9938	misan	misan
+39	9939	misoa	misoa
+40	9940	memvideokan	memvideokan divideokan
+41	9941	kesesalan	kesesalan
+42	9942	kewiraan	kewiraan
+43	9943	telu	telu telukan
+44	9944	cecunguk	cecunguk
+45	9945	menakali	menakali dinakali
+46	9946	bromin	bromin
+47	9947	dialektik	dialektik
+48	9948	penyetempatan	penyetempatan
+49	9949	dampar	dampar didampar
+50	9950	animasikan	animasikan dianimasikan
+51	9951	adi	adi beradi
+52	9952	sadisme	sadisme
+53	9953	pendepat	pendepat
+54	9954	sembahkan	sembahkan
+55	9955	serdadu	serdadu
+56	9956	acak	acak mengacak
+57	9957	protaktinium	protaktinium
+58	9958	kersik	kersik
+59	9959	belebas	belebas
+60	9960	pembayangan	pembayangan
+61	9961	kurium	kurium
+62	9962	butung	butung
+63	9963	kapis	kapis
+64	9964	zamindar	zamindar
+65	9965	mesosfera	mesosfera
+66	9966	wul	wul
+67	9967	geming	geming bergeming
+68	9968	laburan	laburan berlaburan
+69	9969	jakal	jakal
+70	9970	hafnium	hafnium
+71	9971	dubnium	dubnium
+72	9972	akang	akang
+73	9973	ciu	ciu
+74	9974	kecanggungan	kecanggungan
+75	9975	baui	baui membauimu
+76	9976	kenyaringan	kenyaringan
+77	9977	latak	latak
+78	9978	koyote	koyote
+79	9979	borjuis	borjuis borjuismu
+80	9980	rungutnya	rungutnya merungutnya
+81	9981	asuk	asuk
+82	9982	abilah	abilah
+83	9983	abras	abras
+84	9984	acang	acang
+85	9985	adenium	adenium
+86	9986	akhdar	akhdar
+87	9987	banji	banji
+88	9988	bawat	bawat
+89	9989	benuang	benuang
+90	9990	bodok	bodok
+91	9991	daksina	daksina
+92	9992	danta	danta
+93	9993	egosentrik	egosentrik
+94	9994	ewah	ewah
+95	9995	hartal	hartal
+96	9996	ibun	ibun
+97	9997	jelu	jelu
+98	9998	keterancaman	keterancaman
+99	9999	konven	konven
+100	10000	kuap	kuap

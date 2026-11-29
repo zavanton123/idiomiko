@@ -1,100 +1,100 @@
-1	5801	tertunggak	
-2	5802	perenang	
-3	5803	pendahulu	pendahuluku pendahulumu pendahulunya
-4	5804	telunjuk	telunjukku telunjukmu telunjuknya
-5	5805	teri	berteri beteri meneri terikan
-6	5806	argus	arkus
-7	5807	telapak	telapakku
-8	5808	meleset	
-9	5809	kemasan	kemasannya
-10	5810	diagnostik	berdiagnostik
-11	5811	tangkas	tangkasnya
-12	5812	cuka	mencuka
-13	5813	pelosok	dipelosok
-14	5814	horizon	horizonnya
-15	5815	varian	variannya
-16	5816	bidik	bidikkan bidiklah dibidik membidik membidikkan membidikmu membidiknya
-17	5817	stim	distim
-18	5818	psiko	psikomu
-19	5819	perantara	perantaranya
-20	5820	mami	
-21	5821	biarawan	biarawati
-22	5822	dajal	dajalkan dajjal mendajalkan
-23	5823	karisma	berkarisma karismaku karismanya
-24	5824	tetak	ditetak menetak menetakkan
-25	5825	komplot	berkomplot dikomplot
-26	5826	pundi	
-27	5827	isyak	isyaknya
-28	5828	nitrogen	nitrogennya
-29	5829	aki	akilah akinya
-30	5830	dot	
-31	5831	kecintaan	kecintaanku kecintaannya
-32	5832	pemarah	
-33	5833	mamak	mamakku
-34	5834	wanda	
-35	5835	lincah	lincahnya
-36	5836	susuk	menyusuk susukmu
-37	5837	register	
-38	5838	penyembelihan	penyembelihannya
-39	5839	kembung	mengembung
-40	5840	pemikir	
-41	5841	fosil	berfosil
-42	5842	opsyen	beropsyen
-43	5843	jannah	
-44	5844	condong	condongkan condongnya dicondongkan
-45	5845	minang	minangnya
-46	5846	metafora	
-47	5847	pencerahan	pencerahannya
-48	5848	antioksidan	antioksidannya
-49	5849	lesu	lesunya melesukan
-50	5850	gentian	bergentian
-51	5851	industrial	
-52	5852	maupun	
-53	5853	korup	korupnya
-54	5854	lengkung	lengkungkan melengkung melengkungkan
-55	5855	gamat	digamatkan gamatkan gamatnya menggamatkan
-56	5856	uranium	uraniumnya
-57	5857	piawai	dipiawaikan piawainya
-58	5858	candi	
-59	5859	basi	berbasi
-60	5860	sirap	menyirap sirapnya
-61	5861	platun	platunnya
-62	5862	biografi	biografimu biografinya
-63	5863	lindungan	melindungan
-64	5864	sepeda	bersepeda sepedaku sepedamu sepedanya
-65	5865	kompeni	
-66	5866	kerisauan	kerisauannya
-67	5867	wai	
-68	5868	pemisahan	
-69	5869	marak	marakkan maraklah memarakkan memarakkannya
-70	5870	nisan	nisanmu nisannya nisanpun
-71	5871	komposer	
-72	5872	tuk	tuki tukku
-73	5873	kecaman	
-74	5874	umi	
-75	5875	oasis	
-76	5876	bergilir	
-77	5877	makalah	makalahnya
-78	5878	spirit	
-79	5879	raba	diraba meraba merabanya rabai rabanya
-80	5880	imbau	berimbau diimbau mengimbau
-81	5881	terbayang	terbayangkan terbayangkannya
-82	5882	tandingan	bertandingan tandinganmu tandingannya
-83	5883	loteng	lotengku
-84	5884	mungkir	dimungkiri memungkiri memungkirinya memungkirkan mungkiri mungkirinya
-85	5885	finalis	
-86	5886	kluster	
-87	5887	kadi	
-88	5888	tunggangan	tunggangannya
-89	5889	gratis	
-90	5890	rintihan	rintihannya
-91	5891	gamelan	
-92	5892	pengelola	pengelolamu pengelolanya
-93	5893	joget	berjoget
-94	5894	perangsang	memerangsangkan perangsangnya
-95	5895	kawat	berkawat berkawatnya kawatnya
-96	5896	coli	colinya
-97	5897	kuar	kuarkan menguar
-98	5898	resume	resumeku
-99	5899	ramen	ramennya
-100	5900	bikini	berbikini bikininya
+1	5801	merdu	merdu merdunya memerdukan
+2	5802	pengecaman	pengecaman pengecamannya
+3	5803	menyakinkan	menyakinkan menyakinkannya menyakinkanmu
+4	5804	sekongkol	sekongkol bersekongkol bersekongkollah
+5	5805	kasturi	kasturi
+6	5806	patriot	patriot
+7	5807	penggabungan	penggabungan
+8	5808	tohmahan	tohmahan
+9	5809	steroid	steroid
+10	5810	momen	momen momennya momenku
+11	5811	dadu	dadu dadunya
+12	5812	panitia	panitia
+13	5813	pembangun	pembangun pembangunnya pembangunkan
+14	5814	renjer	renjer
+15	5815	tertib	tertib tertibnya
+16	5816	robotik	robotik
+17	5817	histeria	histeria
+18	5818	penyampai	penyampai penyampainya penyampaikan
+19	5819	spesimen	spesimen
+20	5820	naskah	naskah naskahnya naskahmu
+21	5821	tetingkap	tetingkap tetingkapnya
+22	5822	pencegah	pencegah
+23	5823	sunting	sunting disunting menyunting bersunting
+24	5824	anjung	anjung anjungnya
+25	5825	pengantar	pengantar pengantarnya
+26	5826	gelora	gelora bergelora menggelora
+27	5827	jemur	jemur berjemur dijemur menjemur jemurkan
+28	5828	tebu	tebu tebukan
+29	5829	jelata	jelata jelatanya
+30	5830	intim	intim intimnya berintim
+31	5831	penerokaan	penerokaan penerokaannya
+32	5832	dilampirkan	dilampirkan
+33	5833	persijilan	persijilan
+34	5834	gender	gender bergender
+35	5835	songsang	songsang menyongsang disongsangkan
+36	5836	keli	keli mengelikan kelinya
+37	5837	sekecil	sekecil
+38	5838	rentang	rentang merentangi merentang merentangkan rentangkan direntang direntangkan
+39	5839	gusi	gusi gusinya
+40	5840	kasi	kasi kasitah dikasi kasilah
+41	5841	guruh	guruh berguruh guruhnya
+42	5842	sunah	sunah sunahnya
+43	5843	belut	belut berbelut belutmu belutnya
+44	5844	nutrisi	nutrisi bernutrisi nutrisimu nutrisinya menutrisi
+45	5845	penyelam	penyelam
+46	5846	dikuatkuasakan	dikuatkuasakan
+47	5847	bidaan	bidaan bidaannya
+48	5848	skuter	skuter skuternya skuterkah
+49	5849	perhitungan	perhitungan perhitunganmu perhitunganku perhitungannya
+50	5850	pembubaran	pembubaran
+51	5851	keberhasilan	keberhasilan keberhasilannya keberhasilanmu keberhasilanku
+52	5852	setahu	setahu setahuku setahunya
+53	5853	kurniaan	kurniaan
+54	5854	pramugari	pramugari
+55	5855	sebetulnya	sebetulnya
+56	5856	sagu	sagu sagunya
+57	5857	penarik	penarik penariknya
+58	5858	homoseksual	homoseksual homoseksualmu
+59	5859	kuang	kuang
+60	5860	kekacang	kekacang
+61	5861	pembekalan	pembekalan
+62	5862	saf	saf safi bersaf
+63	5863	plaintif	plaintif
+64	5864	ringkasan	ringkasan ringkasannya
+65	5865	sindiran	sindiran sindiranlah sindiranmu
+66	5866	dawai	dawai
+67	5867	tutor	tutor
+68	5868	digubal	digubal digubalkan
+69	5869	kewibawaan	kewibawaan kewibawaannya kewibawaanmu
+70	5870	golek	golek bergolek menggolek golekkan menggolekkan
+71	5871	detail	detail detailnya detailkan mendetail
+72	5872	rana	rana merana merananya
+73	5873	terbilang	terbilang
+74	5874	tempo	tempo temponya bertempo
+75	5875	kewarganegaraan	kewarganegaraan kewarganegaraannya
+76	5876	silaturrahim	silaturrahim
+77	5877	lipur	lipur
+78	5878	kelonggaran	kelonggaran
+79	5879	kesebelasan	kesebelasan
+80	5880	angguk	angguk mengangguk anggukkan menganggukkan
+81	5881	turutan	turutan berturutan turutannya
+82	5882	pembicaraan	pembicaraan pembicaraannya pembicaraanku pembicaraanmu
+83	5883	susyi	susyi sushi
+84	5884	menyalahgunakan	menyalahgunakan menyalahgunakannya
+85	5885	paten	paten dipatenkan mempatenkan berpaten patenkan dipaten mempatenkannya
+86	5886	helium	helium
+87	5887	tikar	tikar
+88	5888	patriotisme	patriotisme patriotismenya
+89	5889	komisen	komisen komisennya komisenku
+90	5890	pemakai	pemakai pemakainya
+91	5891	gelagat	gelagat gelagatnya
+92	5892	vakum	vakum divakum memvakum
+93	5893	pacuan	pacuan
+94	5894	boikot	boikot memboikot diboikot
+95	5895	pengaliran	pengaliran pengalirannya
+96	5896	sanak	sanak
+97	5897	sorakan	sorakan bersorakan
+98	5898	terkilan	terkilan terkilannya
+99	5899	diplomasi	diplomasi berdiplomasi
+100	5900	runcing	runcing meruncing meruncingkan

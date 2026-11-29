@@ -1,100 +1,100 @@
-1	4101	tersasar	tersasarnya
-2	4102	gari	bergari digari garikan garinya menggari menggarimu menggarinya
-3	4103	entiti	
-4	4104	amanat	amanatnya diamanatkan mengamanatkan
-5	4105	pekat	dipekatkan memekatkan pekatkan pekatnya
-6	4106	pacu	berpacu berpacukan dipacu dipacukan memacu memacukan memacumu memacunya
-7	4107	ideal	idealku idealnya
-8	4108	kenduri	berkenduri
-9	4109	serantau	serantaunya
-10	4110	cop	dicop dicopkan mengecop mengecopnya
-11	4111	along	dialong
-12	4112	spontan	spontannya
-13	4113	pucat	memucat
-14	4114	daulat	berdaulat berdaulatnya daulatkan didaulatkan mendaulatkan mendaulatkannya
-15	4115	kuarantin	dikuarantin dikuarantinkan kuarantinkan mengkuarantin
-16	4116	simpul	bersimpul disimpul disimpulkan menyimpul menyimpulkan menyimpulkannya simpulkan simpulkannya simpulnya
-17	4117	lap	dilap dilapkan lapkan laplah lapmu melap melapi melapnya mengelap mengelapkan mengelapnya
-18	4118	rajin	rajinlah rajinnya
-19	4119	kantor	dikantor dikantorku dikantormu kantorku kantormu kantornya
-20	4120	teladan	diteladani meneladani meneladaninya teladani teladannya
-21	4121	norma	
-22	4122	paduka	
-23	4123	bermutu	
-24	4124	dol	doli dollah
-25	4125	bisik	berbisik berbisiklah bisikkan bisikkanlah bisiknya dibisikkan dibisikkannya membisik membisikkan
-26	4126	spesifikasi	berspesifikasi spesifikasinya
-27	4127	akur	akurlah
-28	4128	kehamilan	kehamilannya
-29	4129	anu	anuku anunya
-30	4130	kalori	berkalori kalorinya
-31	4131	radikal	radikalnya
-32	4132	tusuk	ditusuk menusuk menusukkan menusukkannya menusukku menusuknya tusukkan tusuknya
-33	4133	serasi	diserasikan menyerasikan serasikan
-34	4134	rendam	berendam berendamkan berendamlah direndam merendam merendamkan merendamkannya merendamnya rendamkan rendamkannya rendamnya
-35	4135	helm	helmi helmku helmnya
-36	4136	sandang	disandang disandangnya menyandang sandanglah sandangnya
-37	4137	massa	massai massaku massanya
-38	4138	mal	mali maliku memali
-39	4139	ekstrak	diekstrak ekstraknya mengekstrak
-40	4140	belang	belangmu belangnya berbelang
-41	4141	peminjam	peminjamnya
-42	4142	drum	drumnya
-43	4143	sumbat	disumbat disumbatkan disumbatkannya menyumbat menyumbatkan menyumbatmu menyumbatnya sumbatkan sumbatkannya
-44	4144	kesyukuran	kesyukurannya
-45	4145	haus	hauskan hausku hausmu hausnya menghauskan
-46	4146	mengantuk	mengantuklah ngantuk
-47	4147	paku	dipaku dipakukan memaku memakukan pakukan pakunya
-48	4148	rajah	dirajah
-49	4149	gugat	digugat menggugat menggugatkan menggugatmu menggugatnya
-50	4150	gosip	bergosip digosip digosipkan gosipnya
-51	4151	molekul	bermolekul molekulnya
-52	4152	lubuk	dilubuk lubuknya
-53	4153	kelamaan	
-54	4154	kangsar	
-55	4155	serendah	
-56	4156	reaktor	reaktormu reaktornya
-57	4157	susur	disusur disusuri menyusur menyusuri menyusurinya susuri
-58	4158	pilah	dipilah
-59	4159	sebaya	sebayamu sebayanya
-60	4160	wat	diwati mewati wati watikah
-61	4161	resep	resepi resepinya resepku resepnya
-62	4162	praktik	dipraktik dipraktikkan mempraktik mempraktikkan mempraktikkannya praktikkan praktiknya
-63	4163	ketepatan	berketepatan ketepatannya
-64	4164	peket	paket
-65	4165	mangga	mangganya
-66	4166	kalis	berkalis
-67	4167	denggi	
-68	4168	kompromi	berkompromi berkompromilah dikompromi dikompromikan mengkompromikan
-69	4169	es	
-70	4170	kehancuran	kehancuranmu kehancurannya
-71	4171	belenggu	dibelenggu dibelenggukan membelenggu membelenggui
-72	4172	nyenyak	nyenyaknya
-73	4173	ideologi	berideologi ideologinya
-74	4174	tabik	tabiklah
-75	4175	pendidik	pendidikkan
-76	4176	petisyen	dipetisyenkan petisyennya
-77	4177	sesudah	sesudahnya
-78	4178	kemasyarakatan	kemasyarakatannya
-79	4179	sound	soundnya
-80	4180	perisa	berperisa memperisa perisakan perisanya
-81	4181	aksesori	aksesorinya
-82	4182	diari	diariku diarimu diarinya
-83	4183	kebodohan	kebodohanmu kebodohannya
-84	4184	bongsu	bongsuku bongsunya bungsu
-85	4185	teguran	berteguran tegurannya
-86	4186	korek	dikorek korekku koreklah koreknya mengorek mengoreknya
-87	4187	madya	
-88	4188	pengasingan	pengasinganmu
-89	4189	sperma	spermanya
-90	4190	curang	curangi dicurangi mencurangi mencuranginya
-91	4191	grid	
-92	4192	surut	menyurut menyurutkan surutkan surutnya
-93	4193	bikin	berbikin dibikin membikin membikinkan
-94	4194	lucut	dilucut dilucuti dilucutkan lucuti lucutkan lucutkannya melucut melucuti melucutkan melucutkannya
-95	4195	penentu	penentukan penentunya
-96	4196	zina	berzina zinanya
-97	4197	endah	diendah diendahkan endahkan endahkannya endahlah mengendah mengendahkan mengendahkannya mengendahnya perendahkan
-98	4198	kepastian	kepastiannya
-99	4199	wibawa	berwibawa mewibawakan wibawanya
-100	4200	almarhum	
+1	4101	ianya	ianya ianyanya
+2	4102	peratus	peratus peratuskah peratusnya
+3	4103	tempatan	tempatan tempatannya tempatani tempatankah
+4	4104	matahari	matahari mataharinya matahariku mataharimu
+5	4105	kolej	kolej kolejnya dikolej berkolej kolejmu
+6	4106	barangan	barangan barangannya baranganku
+7	4107	selesa	selesa selesakan selesanya menyelesakan selesakah diselesakan berselesalah berselesa
+8	4108	siasatan	siasatan siasatannya siasatanku
+9	4109	justeru	justeru
+10	4110	peperiksaan	peperiksaan peperiksaannya
+11	4111	jualan	jualan jualannya berjualan jualanmu
+12	4112	lakonan	lakonan lakonannya lakonanku
+13	4113	perancangan	perancangan perancangannya perancanganlah berperancangan perancanganmu
+14	4114	kemaskini	kemaskini dikemaskini mengemaskini mengemaskinikan dikemaskinikan kemaskinikan
+15	4115	pertubuhan	pertubuhan pertubuhannya
+16	4116	sabtu	sabtu sabtunya sabtumu
+17	4117	pelancaran	pelancaran pelancarannya
+18	4118	syariah	syariah syariahnya
+19	4119	teknikal	teknikal teknikalnya
+20	4120	perlumbaan	perlumbaan perlumbaannya
+21	4121	peniaga	peniaga peniaganya
+22	4122	sesama	sesama bersesama sesamanya sesamamu
+23	4123	penghantaran	penghantaran penghantarannya
+24	4124	rabu	rabu
+25	4125	penubuhan	penubuhan penubuhannya
+26	4126	sebegini	sebegini sebeginilah
+27	4127	bimbit	bimbit bimbitnya bimbitmu membimbit bimbitku
+28	4128	percubaan	percubaan percubaannya percubaanmu
+29	4129	sesebuah	sesebuah
+30	4130	saman	saman disaman samannya samanlah samani
+31	4131	jana	jana menjana dijana menjanakan dijanakan menjananya dijananya janakan
+32	4132	kewujudan	kewujudan kewujudannya kewujudanmu
+33	4133	maruah	maruah bermaruah maruahnya maruahku maruahmu
+34	4134	penyampaian	penyampaian penyampaiannya
+35	4135	perasmian	perasmian perasmiannya
+36	4136	peruntukkan	peruntukkan diperuntukkan memperuntukkan
+37	4137	pendedahan	pendedahan pendedahannya
+38	4138	konsert	konsert konsertnya berkonsert
+39	4139	tugasan	tugasan tugasannya tugasanku tugasanmu
+40	4140	keping	keping sekeping
+41	4141	penternakan	penternakan penternakannya
+42	4142	jemputan	jemputan jemputannya jemputanku
+43	4143	ehwal	ehwal ehwalnya
+44	4144	ketara	ketara ketaranya
+45	4145	perkongsian	perkongsian perkongsiannya
+46	4146	menyeluruh	menyeluruh menyeluruhnya
+47	4147	kebelakangan	kebelakangan
+48	4148	cecah	cecah mencecah dicecah
+49	4149	bandaraya	bandaraya bandarayanya
+50	4150	tayangan	tayangan tayangannya menayangan ditayangan
+51	4151	penglibatan	penglibatan penglibatannya penglibatanku penglibatanmu
+52	4152	kecemerlangan	kecemerlangan kecemerlangannya
+53	4153	sampingan	sampingan sampingannya bersampingan sampinganmu disampingan
+54	4154	makluman	makluman maklumannya memakluman dimakluman
+55	4155	impak	impak impaknya berimpak
+56	4156	trafik	trafik trafiknya
+57	4157	semakan	semakan semakannya
+58	4158	litar	litar litarnya berlitar dilitar litarmu
+59	4159	perbicaraan	perbicaraan perbicaraannya
+60	4160	ekoran	ekoran ekorannya
+61	4161	penguatkuasaan	penguatkuasaan penguatkuasaannya
+62	4162	ternakan	ternakan ternakannya ternakanku
+63	4163	multimedia	multimedia multimedianya
+64	4164	penjawat	penjawat
+65	4165	sunnah	sunnah sunnahku sunnahnya disunnahkan
+66	4166	peneroka	peneroka penerokanya
+67	4167	pengiktirafan	pengiktirafan pengiktirafannya
+68	4168	pelawat	pelawat pelawatnya
+69	4169	jutaan	jutaan
+70	4170	hektar	hektar
+71	4171	kegembiraan	kegembiraan kegembiraannya kegembiraanku
+72	4172	persendirian	persendirian persendiriannya
+73	4173	ansur	ansur beransur ansurlah
+74	4174	kefahaman	kefahaman kefahamannya
+75	4175	diiktiraf	diiktiraf diiktirafkan
+76	4176	runcit	runcit runcitnya
+77	4177	perundangan	perundangan perundangannya
+78	4178	pergaduhan	pergaduhan pergaduhankah
+79	4179	ketepikan	ketepikan mengetepikan diketepikan ketepikannya mengetepikannya
+80	4180	pindaan	pindaan pindaannya
+81	4181	pengeluar	pengeluar pengeluarnya pengeluarkan
+82	4182	marin	marin marini marinnya
+83	4183	seakan	seakan
+84	4184	berasingan	berasingan
+85	4185	segelintir	segelintir segelintirnya
+86	4186	penyiasatan	penyiasatan penyiasatannya
+87	4187	penganjuran	penganjuran penganjurannya
+88	4188	logik	logik logiknya logikkah logiklah
+89	4189	percutian	percutian percutiannya percutianmu percutianku
+90	4190	keberkesanan	keberkesanan keberkesanannya
+91	4191	ekar	ekar
+92	4192	pencipta	pencipta penciptanya penciptamu penciptaku
+93	4193	ghazal	ghazal ghazali
+94	4194	pernafasan	pernafasan pernafasannya
+95	4195	permasalahan	permasalahan permasalahannya permasalahanku
+96	4196	elaun	elaun
+97	4197	bersepadu	bersepadu
+98	4198	kastam	kastam
+99	4199	kejiranan	kejiranan kejiranannya dikejiranan
+100	4200	senaman	senaman

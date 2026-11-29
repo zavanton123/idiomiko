@@ -1,100 +1,100 @@
-1	8101	terhimpit	
-2	8102	prasiswazah	
-3	8103	kanker	kankernya
-4	8104	pinga	
-5	8105	panau	berpanau
-6	8106	insinyur	
-7	8107	khadam	khadamnya menghadam menghadamkan menghadamnya
-8	8108	popia	
-9	8109	sak	mengesak sakku
-10	8110	bundar	bundarkan
-11	8111	cedok	cedoknya dicedok mencedok
-12	8112	prakata	
-13	8113	kati	
-14	8114	baldu	
-15	8115	pankreas	
-16	8116	referendum	
-17	8117	warak	
-18	8118	baterai	baterainya berbaterai
-19	8119	teratak	
-20	8120	pantauan	
-21	8121	pembaris	
-22	8122	kerusuhan	
-23	8123	jeling	menjeling menjelingnya
-24	8124	ekstremis	
-25	8125	haah	
-26	8126	lukut	
-27	8127	wasap	
-28	8128	inga	ingakan mengingakan
-29	8129	anta	antai
-30	8130	pending	dipending
-31	8131	barium	
-32	8132	ritma	beritma ritmanya
-33	8133	segara	
-34	8134	insang	isang
-35	8135	marhaen	
-36	8136	kulinari	
-37	8137	pengangkatan	pengangkatanku pengangkatanmu
-38	8138	rumbia	
-39	8139	maung	
-40	8140	sembahan	sembahannya
-41	8141	seba	disebakan menyebakan sebakan sebalah sebanya
-42	8142	ayatollah	
-43	8143	ketuban	ketubannya
-44	8144	galon	
-45	8145	harmonika	
-46	8146	juruhebah	
-47	8147	sekedudukan	bersekedudukan
-48	8148	jahe	jahenya jahi
-49	8149	shar	shari
-50	8150	agas	agasi beragas
-51	8151	bodo	
-52	8152	kepal	dikepal kepalkan kepalnya
-53	8153	tanak	bertanak ditanak menanak tanaki tanaklah
-54	8154	mentadak	
-55	8155	lapah	dilapah melapah melapahnya
-56	8156	rege	reggae
-57	8157	dirgahayu	
-58	8158	ciku	
-59	8159	kakanda	
-60	8160	dwibahasa	
-61	8161	obstetrik	
-62	8162	tangguk	menangguk
-63	8163	kaba	
-64	8164	kornea	
-65	8165	juz	juzi
-66	8166	misal	misali misalkan
-67	8167	cakra	
-68	8168	penampan	
-69	8169	dongak	dongakkan mendongak mendongakkan
-70	8170	jakun	
-71	8171	bahlul	
-72	8172	turus	menurus
-73	8173	pedati	
-74	8174	cabai	cabainya
-75	8175	cenuram	
-76	8176	herbivor	
-77	8177	dubuk	
-78	8178	hampar	dihamparkan hamparkan menghamparkan
-79	8179	terong	
-80	8180	lamunan	lamunanmu lamunannya
-81	8181	konsonan	konsonannya
-82	8182	kaldu	kaldunya
-83	8183	andak	
-84	8184	rian	dirian merian
-85	8185	gering	
-86	8186	kehutanan	
-87	8187	kasmaran	
-88	8188	samur	samuri
-89	8189	percik	memercik memerciki memercikkan
-90	8190	relativiti	
-91	8191	insolvensi	
-92	8192	pulasan	
-93	8193	litium	
-94	8194	kekwa	
-95	8195	uterus	
-96	8196	acak	mengacak
-97	8197	tesaurus	
-98	8198	tenggiri	
-99	8199	tanih	
-100	8200	genang	bergenang digenangi genangi menggenangi
+1	8101	setingkat	setingkat
+2	8102	serviks	serviks
+3	8103	cuping	cuping bercuping
+4	8104	limfoma	limfoma
+5	8105	adan	adan adani
+6	8106	rima	rima berima merima rimaku
+7	8107	pengubat	pengubat
+8	8108	koya	koya koyakan
+9	8109	mendabik	mendabik
+10	8110	penanam	penanam penanamnya
+11	8111	iqra	iqra
+12	8112	kurap	kurap berkurap
+13	8113	pelanduk	pelanduk
+14	8114	silibus	silibus
+15	8115	pengklonan	pengklonan
+16	8116	ginseng	ginseng
+17	8117	perempat	perempat
+18	8118	testosteron	testosteron
+19	8119	pengisi	pengisi berpengisi pengisinya
+20	8120	ramping	ramping merampingkan
+21	8121	pencairan	pencairan
+22	8122	maskulin	maskulin
+23	8123	serunding	serunding
+24	8124	kejelasan	kejelasan
+25	8125	steril	steril sterilkan disterilkan disteril
+26	8126	mahar	mahar dimaharkan maharkan maharnya memahari
+27	8127	singgahsana	singgahsana singgasana singgahsananya singgahsanamu singgahsanaku
+28	8128	ananda	ananda anandanya
+29	8129	opah	opah
+30	8130	kapitalisme	kapitalisme
+31	8131	jubin	jubin berjubin
+32	8132	kolon	kolon
+33	8133	memecahbelahkan	memecahbelahkan
+34	8134	negri	negri
+35	8135	artileri	artileri
+36	8136	sisihan	sisihan
+37	8137	elastik	elastik
+38	8138	simfoni	simfoni
+39	8139	pendokong	pendokong pendokongnya
+40	8140	kolum	kolum kolumnya
+41	8141	tulin	tulin
+42	8142	lastik	lastik melastik
+43	8143	anarkis	anarkis
+44	8144	nila	nila bernila
+45	8145	durjana	durjana
+46	8146	kontingen	kontingen
+47	8147	pembatasan	pembatasan
+48	8148	qasar	qasar diqasarkan diqasar
+49	8149	partisipasi	partisipasi berpartisipasi
+50	8150	pencarum	pencarum pencarumnya
+51	8151	korpus	korpus
+52	8152	garapan	garapan garapannya
+53	8153	neon	neon neonnya
+54	8154	paduan	paduan
+55	8155	pesilat	pesilat
+56	8156	pembalikan	pembalikan
+57	8157	peminum	peminum peminumnya
+58	8158	janaan	janaan
+59	8159	guli	guli
+60	8160	korset	korset
+61	8161	berdolak	berdolak
+62	8162	geleng	geleng menggelengkan menggeleng gelengkan
+63	8163	perkelahan	perkelahan
+64	8164	watan	watan watani watannya
+65	8165	jurufoto	jurufoto
+66	8166	novelis	novelis
+67	8167	vespa	vespa
+68	8168	pawang	pawang pawangnya pawangmu
+69	8169	kelu	kelu mengeluinya mengelui mengelu kelunya
+70	8170	luap	luap meluap meluapkan meluapkannya
+71	8171	jamrah	jamrah
+72	8172	dihoskan	dihoskan
+73	8173	analog	analog
+74	8174	seteru	seteru seterunya berseteru seteruku
+75	8175	pel	pel mengepel
+76	8176	deret	deret berderet sederet
+77	8177	bertakung	bertakung
+78	8178	nyak	nyak
+79	8179	keputeraan	keputeraan
+80	8180	hambatan	hambatan
+81	8181	ester	ester
+82	8182	akronim	akronim
+83	8183	metabolisma	metabolisma
+84	8184	ibis	ibis
+85	8185	patogen	patogen
+86	8186	khatulistiwa	khatulistiwa
+87	8187	kepalsuan	kepalsuan kepalsuannya
+88	8188	menelusuri	menelusuri
+89	8189	eksplorasi	eksplorasi mengeksplorasi bereksplorasi
+90	8190	testis	testis testisnya ditestis
+91	8191	ampu	ampu mengampu diampu mengampunya mengampumu ampunya
+92	8192	jerih	jerih
+93	8193	sarana	sarana
+94	8194	penghabisan	penghabisan penghabisannya
+95	8195	peragaan	peragaan
+96	8196	olahan	olahan olahannya
+97	8197	manga	manga mangaku
+98	8198	sumo	sumo sumolah
+99	8199	kombo	kombo
+100	8200	kicauan	kicauan berkicauan

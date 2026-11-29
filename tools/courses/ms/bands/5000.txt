@@ -1,100 +1,100 @@
-1	4901	gempar	digemparkan gemparkan menggemparkan
-2	4902	start	
-3	4903	prosiding	prosidingnya
-4	4904	habuk	berhabuk berhabuklah habuknya
-5	4905	reformasi	direformasi mereformasi mereformasikan reformasimu
-6	4906	karib	karibku karibmu karibnya
-7	4907	suluh	bersuluh disuluh menyuluh menyuluhkan suluhkan suluhmu
-8	4908	santun	disantuni menyantuni santunku santunmu
-9	4909	dian	diani
-10	4910	propaganda	berpropaganda dipropagandakan mempropagandakan
-11	4911	soda	
-12	4912	fleksibel	
-13	4913	mapan	
-14	4914	adakalanya	
-15	4915	asuhan	
-16	4916	tamparan	tamparannya
-17	4917	pasta	
-18	4918	rasis	
-19	4919	fitri	
-20	4920	larat	berlarat melarat
-21	4921	logistik	logistiknya
-22	4922	gigil	menggigil
-23	4923	tonggak	tonggaknya
-24	4924	naungan	naunganku naungannya
-25	4925	tercatat	tercatatlah
-26	4926	perbarisan	
-27	4927	kritis	
-28	4928	fabrik	fabriknya
-29	4929	buletin	
-30	4930	ketentuan	berketentuan ketentuannya
-31	4931	tenteram	ditenteramkan menenteramkan mententeramkan tenteramkan tenteramlah
-32	4932	bertepatan	
-33	4933	perigi	diperigi perigiku perigimu
-34	4934	lumut	berlumut melumuti
-35	4935	anggun	anggunnya
-36	4936	penangguhan	penangguhannya
-37	4937	kelapan	kelapannya
-38	4938	karate	berkarate karateku
-39	4939	kayuh	berkayuh dikayuhnya kayuhkan kayuhlah mengayuh
-40	4940	pena	penaku penamu penanya
-41	4941	sahur	bersahur bersahurlah sahurnya
-42	4942	divisyen	divisyennya
-43	4943	ralat	ralatkan
-44	4944	kelembapan	berkelembapan kelembapannya
-45	4945	peroleh	
-46	4946	nangka	nangkanya
-47	4947	tauhid	bertauhid mentauhidkan
-48	4948	meletus	meletuskan meletusnya
-49	4949	personal	personalnya
-50	4950	ragam	meragam meragamlah ragamnya
-51	4951	spot	
-52	4952	santan	bersantan santannya
-53	4953	formulasi	diformulasi diformulasikan formulasikan formulasinya memformulasikan
-54	4954	susup	menyusup menyusupi menyusupkan susupi susupkan
-55	4955	genggam	digenggam digenggamnya genggami genggamkan genggamlah genggamnya menggenggam menggenggamkan menggenggamku menggenggamnya
-56	4956	relatif	relatifi relatifnya
-57	4957	tukul	menukul tukulkan tukulnya
-58	4958	adunan	adunannya
-59	4959	lantang	lantangkan lantangnya
-60	4960	skru	diskru diskrukan skrukan skrunya
-61	4961	imbuhan	berimbuhan imbuhannya
-62	4962	perikatan	
-63	4963	tadah	ditadah menadah tadahkan
-64	4964	bomoh	bomohnya
-65	4965	ace	
-66	4966	auditorium	
-67	4967	jajah	dijajah dijajahi dijajahnya jajahlah menjajah menjajahi menjajahkan menjajahku
-68	4968	oral	mengoral
-69	4969	langsir	berlangsir langsirnya
-70	4970	variasi	bervariasi divariasikan variasikan variasinya
-71	4971	hirup	dihirup hiruplah menghirup menghirupnya
-72	4972	koloni	berkoloni koloninya
-73	4973	terpuji	terpujilah
-74	4974	jem	jemi jemilah
-75	4975	pemisah	
-76	4976	apalagi	apalagilah
-77	4977	terlarang	
-78	4978	respons	merespons responsku responsnya
-79	4979	anime	
-80	4980	kuantum	
-81	4981	selawat	berselawat berselawatlah selawatnya
-82	4982	kutukan	kutukanku kutukanmu kutukannya
-83	4983	penggodam	penggodamnya
-84	4984	ekosistem	ekosistemnya
-85	4985	kekunci	kekuncinya
-86	4986	imperial	
-87	4987	ilmuwan	
-88	4988	teduh	berteduh berteduhlah diteduhi meneduhi teduhkan
-89	4989	puding	
-90	4990	kerepek	
-91	4991	ikhtiar	berikhtiar berikhtiarlah diikhtiarkan ikhtiarkan ikhtiarkanlah ikhtiarkannya ikhtiarlah ikhtiarnya mengikhtiarkan
-92	4992	pecahan	pecahannya
-93	4993	toko	ditoko ditokoku tokokan tokoku tokomu tokonya
-94	4994	emis	emisi mengemis
-95	4995	administrator	
-96	4996	modern	
-97	4997	geologi	geologinya
-98	4998	resah	meresahkan meresahkannya resahkan
-99	4999	jenguk	dijenguk jengukkan jenguklah menjenguk menjengukku menjengukmu menjenguknya
-100	5000	terdampar	
+1	4901	petroleum	petroleum
+2	4902	jaguh	jaguh
+3	4903	pelekat	pelekat pelekatnya berpelekat
+4	4904	semburan	semburan semburannya bersemburan
+5	4905	tragis	tragis tragik tragisnya
+6	4906	fakir	fakir
+7	4907	selipar	selipar seliparnya berselipar seliparku
+8	4908	tanggungan	tanggungan tanggungannya bertanggungan tanggunganku tanggunganmu
+9	4909	toksin	toksin toksinnya bertoksin
+10	4910	sepah	sepah bersepah sepahkan bersepahnya sepahkannya menyepahkan sepahnya
+11	4911	kanta	kanta kantanya
+12	4912	yoga	yoga yoganya
+13	4913	muzikal	muzikal muzikalnya
+14	4914	pembuka	pembuka pembukanya
+15	4915	tatacara	tatacara tatacaranya
+16	4916	manisan	manisan manisanmu
+17	4917	tropika	tropika tropikanya
+18	4918	kunyit	kunyit
+19	4919	batuan	batuan batuannya batuanmu
+20	4920	pertiga	pertiga
+21	4921	bandung	bandung
+22	4922	taksub	taksub taksubnya taksubkan taksublah
+23	4923	tolol	tolol tololmu
+24	4924	baldi	baldi baldinya baldimu berbaldi
+25	4925	berjauhan	berjauhan
+26	4926	provokasi	provokasi memprovokasi diprovokasi provokasinya
+27	4927	komplikasi	komplikasi komplikasinya
+28	4928	kelangsungan	kelangsungan kelangsungannya
+29	4929	pemeriksa	pemeriksa pemeriksanya
+30	4930	jelita	jelita jelitanya jelitaku jelitamu
+31	4931	alim	alim alimi
+32	4932	berlawanan	berlawanan berlawanannya
+33	4933	manuskrip	manuskrip manuskripnya
+34	4934	pembabitan	pembabitan pembabitannya
+35	4935	balkoni	balkoni
+36	4936	geledah	geledah menggeledah digeledah menggeledahnya menggeledahku geledahlah menggeledahmu
+37	4937	cungkil	cungkil mencungkil dicungkil mencungkilnya cungkilnya cungkillah
+38	4938	sambal	sambal
+39	4939	royalti	royalti
+40	4940	tilawah	tilawah tilawahnya bertilawah
+41	4941	kekangan	kekangan
+42	4942	ekspres	ekspres mengekspreskan
+43	4943	amali	amali
+44	4944	leka	leka melekakan lekai
+45	4945	pribumi	pribumi mempribumikan
+46	4946	rakaat	rakaat rakaatnya
+47	4947	terbabas	terbabas
+48	4948	radioaktif	radioaktif beradioaktif
+49	4949	penapis	penapis penapisnya
+50	4950	kelar	kelar mengelar dikelar mengelarnya mengelarkan berkelar kelarlah mengelarku
+51	4951	separa	separa
+52	4952	gilir	gilir bergilir digilirkan menggilirkan gilirkan
+53	4953	naskhah	naskhah senaskhah naskhahnya
+54	4954	surai	surai bersurai menyuraikan disuraikan menyurai suraikan
+55	4955	bijirin	bijirin berbijirin
+56	4956	pungutan	pungutan pungutannya
+57	4957	lintang	lintang melintang melintangi
+58	4958	kiriman	kiriman kirimanmu berkiriman kirimannya
+59	4959	buas	buas buasnya
+60	4960	kematangan	kematangan kematangannya
+61	4961	ustazah	ustazah
+62	4962	bonda	bonda bondanya
+63	4963	antik	antik antikmu antiknya
+64	4964	motel	motel motelnya
+65	4965	kesucian	kesucian kesuciannya kesucianmu
+66	4966	minima	minima meminimakan diminimakan minimakan
+67	4967	saban	saban
+68	4968	ekspresi	ekspresi mengekspresikan berekspresi ekspresikan ekspresikanlah ekspresinya
+69	4969	kudus	kudus menguduskan dikuduskanlah dikuduskan menguduskannya
+70	4970	sahsiah	sahsiah bersahsiah sahsiahnya
+71	4971	sembur	sembur menyembur menyemburkan disembur semburkan disemburkan menyemburnya semburkannya
+72	4972	genap	genap genaplah digenapi genapi menggenapkan digenapkan genapnya genapkan
+73	4973	bangang	bangang
+74	4974	selitkan	selitkan diselitkan menyelitkan
+75	4975	iri	iri
+76	4976	intai	intai mengintai diintai mengintainya mengintaiku mengintaimu
+77	4977	pemadam	pemadam
+78	4978	saksama	saksama
+79	4979	dahan	dahan dahannya berdahan
+80	4980	pembetulan	pembetulan
+81	4981	gerabak	gerabak gerabaknya
+82	4982	keberkatan	keberkatan keberkatannya
+83	4983	takwa	takwa bertakwa bertakwalah takwanya
+84	4984	kacukan	kacukan
+85	4985	penghayatan	penghayatan penghayatannya
+86	4986	ihsan	ihsan
+87	4987	pengesanan	pengesanan
+88	4988	terbaring	terbaring
+89	4989	nekad	nekad bernekad nekadnya
+90	4990	penawaran	penawaran penawaranmu penawarannya
+91	4991	aktor	aktor aktornya
+92	4992	semi	semi bersemi
+93	4993	robek	robek merobek dirobek merobeknya merobekkan robekkan robeklah merobekmu
+94	4994	kurun	kurun berkurun kurunnya
+95	4995	antena	antena antenanya
+96	4996	susut	susut menyusut menyusutkan disusutkan susutnya
+97	4997	tatatertib	tatatertib
+98	4998	ilusi	ilusi ilusinya berilusi
+99	4999	peronda	peronda
+100	5000	kraftangan	kraftangan

@@ -1,100 +1,100 @@
-1	6401	kontra	kontranya
-2	6402	keaslian	keasliannya
-3	6403	keong	
-4	6404	anyam	beranyam dianyam menganyam
-5	6405	maestro	
-6	6406	amil	mengamil
-7	6407	syah	disyahkan
-8	6408	mutakhir	memutakhirkan
-9	6409	perantau	
-10	6410	bendahara	bendaharai
-11	6411	karak	mengkarak
-12	6412	arca	arcanya
-13	6413	saudagar	
-14	6414	kegigihan	kegigihanmu kegigihannya
-15	6415	jajaran	berjajaran dijajaran jajarannya
-16	6416	lelap	lelapkan melelapkan
-17	6417	semat	disemat disematkan menyemat menyematkan semati sematkan
-18	6418	keislaman	keislamannya
-19	6419	atan	beratan
-20	6420	canai	canaikan dicanai mencanai
-21	6421	brutal	
-22	6422	pekarangan	pekaranganku
-23	6423	pengawet	
-24	6424	wagon	
-25	6425	kompak	
-26	6426	seterika	diseterika menyeterika seterikakan seterikanya
-27	6427	bancuh	bancuhkan dibancuh membancuh
-28	6428	viral	viralkan
-29	6429	sebak	sebaknya
-30	6430	penyambungan	
-31	6431	primer	
-32	6432	bunting	buntingkan membuntingkan
-33	6433	dalih	berdalih berdalihlah dalihnya
-34	6434	nara	dinara narai
-35	6435	geometri	
-36	6436	term	termi
-37	6437	sosiologi	
-38	6438	khilafah	
-39	6439	picit	dipicit memicit picitkan picitkannya
-40	6440	liberalisasi	diliberalisasi diliberalisasikan meliberalisasi meliberalisasikan
-41	6441	penganggur	
-42	6442	pemanis	
-43	6443	punah	punahkan punahlah
-44	6444	nazir	
-45	6445	deng	
-46	6446	sejawat	sejawatku sejawatnya
-47	6447	syahwat	bersyahwat syahwatku syahwatnya
-48	6448	korupsi	
-49	6449	gembala	bergembala gembalaku gembalanya
-50	6450	akauntabiliti	berakauntabiliti
-51	6451	keilmuan	keilmuannya
-52	6452	meranti	
-53	6453	perkenan	perkenannya
-54	6454	penambah	
-55	6455	pantul	dipantul dipantulkan memantul memantulkan memantulkannya pantulkan
-56	6456	pengimport	
-57	6457	terhakis	terhakisnya
-58	6458	falak	
-59	6459	lingkar	berlingkar dilingkari lingkari melingkar melingkari melingkarinya selingkar
-60	6460	kenari	kenariku kenarinya
-61	6461	mualaf	
-62	6462	poskad	
-63	6463	penembusan	
-64	6464	bualan	bualanku
-65	6465	cekal	cekalkan
-66	6466	identifikasi	diidentifikasi identifikasimu mengidentifikasi mengidentifikasikan mengidentifikasiku mengidentifikasimu mengidentifikasinya
-67	6467	vanila	
-68	6468	rampok	dirampok merampok merampokku merampokmu
-69	6469	dialisis	
-70	6470	konsultan	
-71	6471	badar	badari
-72	6472	ketuhanan	
-73	6473	pitam	
-74	6474	sogo	sogokan
-75	6475	refleks	
-76	6476	sengketa	bersengketa disengketakan
-77	6477	mentaliti	bermentaliti mentalitinya
-78	6478	izzat	izzati
-79	6479	graf	grafi grafnya
-80	6480	ketangkasan	ketangkasannya
-81	6481	langka	
-82	6482	simbah	bersimbah disimbah disimbahi menyimbah menyimbahnya simbahkan
-83	6483	belot	membelot
-84	6484	karipap	
-85	6485	jaja	berjaja dijaja menjaja menjajakan
-86	6486	kail	dikail kaili kailnya mengail
-87	6487	mahligai	
-88	6488	bernaung	
-89	6489	bug	bugi bugnya
-90	6490	insomnia	
-91	6491	tilik	menilik
-92	6492	pengabdian	pengabdianku pengabdianmu pengabdiannya
-93	6493	gasing	
-94	6494	penerus	penerusku penerusnya
-95	6495	timbangan	timbangannya
-96	6496	kepayahan	kepayahannya
-97	6497	komentar	berkomentar komentarnya
-98	6498	sepanduk	
-99	6499	tunangan	bertunangan tunanganku tunanganmu tunangannya
-100	6500	sulfur	sulfurnya
+1	6401	pelawaan	pelawaan pelawaannya
+2	6402	wau	wau
+3	6403	penghadaman	penghadaman penghadamannya
+4	6404	pusaran	pusaran pusarannya
+5	6405	voltan	voltan bervoltan
+6	6406	hakiki	hakiki hakikinya
+7	6407	kendara	kendara mengendarai berkendara mengendarainya dikendarai kendarai
+8	6408	berlumuran	berlumuran
+9	6409	kayuhan	kayuhan kayuhannya
+10	6410	pencernaan	pencernaan pencernaannya
+11	6411	kepenatan	kepenatan
+12	6412	samudera	samudera
+13	6413	trilion	trilion
+14	6414	penganiayaan	penganiayaan penganiayaannya
+15	6415	toreh	toreh menoreh ditoreh bertoreh
+16	6416	cadar	cadar
+17	6417	senantiasa	senantiasa
+18	6418	pendingin	pendingin dipendingin pendinginnya
+19	6419	modus	modus
+20	6420	pelamin	pelamin
+21	6421	induksi	induksi
+22	6422	selaput	selaput diselaputi menyelaputi berselaput selaputi
+23	6423	sirah	sirah
+24	6424	jubli	jubli
+25	6425	penyeludup	penyeludup penyeludupmu
+26	6426	handalan	handalan
+27	6427	aduk	aduk adukkan diaduk adukkannya
+28	6428	kehausan	kehausan kehausanku kehausanmu
+29	6429	pengamatan	pengamatan pengamatannya pengamatanku
+30	6430	metabolisme	metabolisme metabolismenya memetabolismekan bermetabolisme
+31	6431	lecur	lecur melecur melecurkan
+32	6432	akuan	akuan akuannya
+33	6433	palau	palau
+34	6434	inai	inai berinai
+35	6435	pengambilalihan	pengambilalihan
+36	6436	rebutan	rebutan berebutan merebutan
+37	6437	percaturan	percaturan percaturannya
+38	6438	kariah	kariah kariahnya
+39	6439	konsulat	konsulat
+40	6440	tempe	tempe tempeh
+41	6441	khat	khat khatnya
+42	6442	pengantara	pengantara pengantaranya
+43	6443	kebingungan	kebingungan
+44	6444	nasionalisme	nasionalisme nasionalismenya
+45	6445	cogan	cogan
+46	6446	buasir	buasir
+47	6447	seruling	seruling serulingnya
+48	6448	kubis	kubis
+49	6449	pengasih	pengasih
+50	6450	debit	debit didebitkan didebit mendebitkan debitkan
+51	6451	rojak	rojak
+52	6452	transkrip	transkrip ditranskrip transkripnya
+53	6453	cetusan	cetusan
+54	6454	raung	raung meraung meraunglah raunglah
+55	6455	konstabel	konstabel
+56	6456	ejekan	ejekan ejekannya ejekanmu
+57	6457	korelasi	korelasi berkorelasi
+58	6458	hambar	hambar hambari
+59	6459	gincu	gincu bergincu gincunya
+60	6460	kesegaran	kesegaran kesegarannya
+61	6461	pancutan	pancutan berpancutan pancutanmu
+62	6462	saba	saba sabai
+63	6463	rebat	rebat direbat
+64	6464	pengaman	pengaman pengamannya pengamanmu pengamanku
+65	6465	dandan	dandan berdandan andam mendandan didandan didandani dandani mendandannya mengandam berandam mendandani dandanlah
+66	6466	jurujual	jurujual
+67	6467	turap	turap berturap diturap menurap
+68	6468	huraian	huraian huraiannya
+69	6469	gulungan	gulungan gulungannya
+70	6470	projektor	projektor
+71	6471	gerombolan	gerombolan
+72	6472	pemulangan	pemulangan pemulangannya
+73	6473	makbulkan	makbulkan dimakbulkan memakbulkan memakbulkannya makbulkanlah
+74	6474	mandatori	mandatori
+75	6475	sehala	sehala sehalanya
+76	6476	raut	raut meraut diraut
+77	6477	tenun	tenun menenun ditenun bertenun menenunnya
+78	6478	repot	repot merepotkan merepotkanmu direpotkan merepotkannya repotnya direpot
+79	6479	pintasan	pintasan
+80	6480	kafein	kafein berkafein
+81	6481	terbelah	terbelah terbelahnya
+82	6482	pengekstrakan	pengekstrakan
+83	6483	pembahagi	pembahagi
+84	6484	pekerti	pekerti pekertinya berpekerti
+85	6485	perbuat	perbuat perbuatlah
+86	6486	menaiktaraf	menaiktaraf menaiktarafkan
+87	6487	kap	kap kapi kapnya mengkap
+88	6488	ras	ras rasku berras rasnya raskan
+89	6489	uban	uban beruban
+90	6490	rengek	rengek merengek rengekkan
+91	6491	pendukung	pendukung pendukungnya
+92	6492	rawa	rawa berawa rawai merawai
+93	6493	stamina	stamina berstamina staminanya staminamu
+94	6494	terjerumus	terjerumus
+95	6495	akak	akak
+96	6496	kemerahan	kemerahan
+97	6497	dioksida	dioksida
+98	6498	duda	duda menduda dudanya
+99	6499	sivik	sivik
+100	6500	bukaan	bukaan bukaannya

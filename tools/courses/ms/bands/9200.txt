@@ -1,100 +1,100 @@
-1	9101	talium	
-2	9102	siuh	syuh
-3	9103	radiometer	
-4	9104	rakap	berakap
-5	9105	keburu	
-6	9106	xenofobia	
-7	9107	geta	
-8	9108	puki	
-9	9109	serdak	serdaknya
-10	9110	kunca	kuncai
-11	9111	lawrensium	
-12	9112	kemujuran	
-13	9113	ketidakmungkinan	
-14	9114	pelarangan	
-15	9115	nya	menya nyakan
-16	9116	pengungkit	pengungkitnya
-17	9117	mengistirahatkan	diistirahatkan istirahatkan
-18	9118	dilah	didilah
-19	9119	bandong	
-20	9120	daiman	
-21	9121	jelutung	
-22	9122	kuau	
-23	9123	nyatuh	
-24	9124	perangkawan	
-25	9125	altruistik	
-26	9126	ambliopia	
-27	9127	babad	
-28	9128	belacak	
-29	9129	forsep	
-30	9130	individualisme	
-31	9131	isim	
-32	9132	kemih	
-33	9133	kirai	
-34	9134	lungsin	
-35	9135	niobium	
-36	9136	percontohan	
-37	9137	sebai	
-38	9138	sekularisasi	
-39	9139	sengkek	
-40	9140	tatakelola	
-41	9141	tembuni	
-42	9142	tenggala	
-43	9143	torium	
-44	9144	ablasi	
-45	9145	apertur	
-46	9146	betara	
-47	9147	buyut	
-48	9148	ibus	
-49	9149	lamai	
-50	9150	malaun	
-51	9151	sekak	
-52	9152	wanara	
-53	9153	amben	
-54	9154	cagu	
-55	9155	cembul	
-56	9156	depu	
-57	9157	keselanjaran	
-58	9158	pemalam	
-59	9159	penglima	
-60	9160	sedaerah	
-61	9161	uswah	
-62	9162	fluorin	
-63	9163	bajing	
-64	9164	fasisme	
-65	9165	kuki	
-66	9166	ambat	
-67	9167	bayur	
-68	9168	emban	beremban
-69	9169	bismut	
-70	9170	bokor	
-71	9171	bongak	
-72	9172	buni	
-73	9173	cenerai	
-74	9174	debab	
-75	9175	fidah	
-76	9176	kebaharuan	
-77	9177	lepu	
-78	9178	loka	
-79	9179	nawa	
-80	9180	panggau	
-81	9181	sadin	
-82	9182	tulai	
-83	9183	ambin	
-84	9184	artropod	
-85	9185	autokrat	
-86	9186	banar	
-87	9187	bendalu	
-88	9188	biku	berbiku
-89	9189	cengkerama	bercengkerama
-90	9190	ceongsam	
-91	9191	dekolonisasi	
-92	9192	mantau	dimantau
-93	9193	masamkan	dimasamkan
-94	9194	menyuratkan	disuratkan
-95	9195	ekabahasa	
-96	9196	farsakh	
-97	9197	gamer	
-98	9198	juring	
-99	9199	kantuk	
-100	9200	karapas	karapasnya
+1	9101	kedangkalan	kedangkalan kedangkalannya
+2	9102	kemban	kemban berkemban
+3	9103	warkah	warkah
+4	9104	perlambangan	perlambangan
+5	9105	baung	baung
+6	9106	penjodoh	penjodoh
+7	9107	penyegar	penyegar
+8	9108	agamawan	agamawan
+9	9109	martabak	martabak
+10	9110	penguncupan	penguncupan
+11	9111	lengkuas	lengkuas
+12	9112	kudapan	kudapan
+13	9113	keasyikan	keasyikan keasyikannya
+14	9114	seka	seka menyeka sekamu sekalah sekai
+15	9115	pemuisi	pemuisi
+16	9116	seirama	seirama
+17	9117	desis	desis mendesis
+18	9118	pewakaf	pewakaf
+19	9119	kefungsian	kefungsian
+20	9120	kemajmukan	kemajmukan
+21	9121	ligat	ligat
+22	9122	pelantun	pelantun
+23	9123	pembentukkan	pembentukkan
+24	9124	pembestarian	pembestarian
+25	9125	lempung	lempung berlempung
+26	9126	genta	genta
+27	9127	tengkolok	tengkolok
+28	9128	berudu	berudu
+29	9129	pemasar	pemasar
+30	9130	jembalang	jembalang
+31	9131	kulup	kulup
+32	9132	pepohon	pepohon
+33	9133	kuping	kuping menguping berkuping kupingnya
+34	9134	iodin	iodin
+35	9135	hulubalang	hulubalang
+36	9136	tanjak	tanjak menanjak bertanjak tanjakkan
+37	9137	busa	busa berbusa busai busanya
+38	9138	sebum	sebum
+39	9139	kejituan	kejituan
+40	9140	pijar	pijar berpijar memijarkan
+41	9141	meneran	meneran
+42	9142	pengaturcara	pengaturcara
+43	9143	tujah	tujah menujah
+44	9144	kapuk	kapuk
+45	9145	asu	asu
+46	9146	tenggiling	tenggiling
+47	9147	perkata	perkata
+48	9148	merusuh	merusuh
+49	9149	pendamai	pendamai
+50	9150	cendikiawan	cendikiawan
+51	9151	pempamer	pempamer
+52	9152	kerisik	kerisik
+53	9153	morfem	morfem
+54	9154	plasenta	plasenta
+55	9155	penonjolan	penonjolan
+56	9156	sendat	sendat
+57	9157	ekstremisme	ekstremisme
+58	9158	kekabu	kekabu
+59	9159	kubus	kubus kubusnya
+60	9160	perasuah	perasuah
+61	9161	kependekan	kependekan
+62	9162	keamatan	keamatan
+63	9163	rimbun	rimbun merimbun
+64	9164	penyemak	penyemak
+65	9165	slanga	slanga
+66	9166	semaksimum	semaksimum
+67	9167	sahaya	sahaya sahayanya
+68	9168	selenium	selenium
+69	9169	kelemumur	kelemumur berkelemumur
+70	9170	pupil	pupil
+71	9171	empang	empang
+72	9172	koku	koku
+73	9173	semberono	semberono
+74	9174	perencah	perencah
+75	9175	kekuda	kekuda
+76	9176	ubin	ubin
+77	9177	pengampu	pengampu
+78	9178	manipulatif	manipulatif
+79	9179	teta	teta tetakan
+80	9180	sitrus	sitrus
+81	9181	syot	syot
+82	9182	sepoi	sepoi
+83	9183	antigen	antigen
+84	9184	balad	balad
+85	9185	kelebaran	kelebaran kelebarannya
+86	9186	manusiawi	manusiawi manusiawimu
+87	9187	ganggang	ganggang
+88	9188	fros	fros
+89	9189	taji	taji bertaji
+90	9190	hiatus	hiatus
+91	9191	cenderawasih	cenderawasih
+92	9192	menora	menora
+93	9193	penganalisisan	penganalisisan
+94	9194	kelucuan	kelucuan
+95	9195	deodoran	deodoran
+96	9196	bungkam	bungkam membungkam dibungkam membungkammu
+97	9197	panca	panca
+98	9198	normatif	normatif
+99	9199	gerutu	gerutu menggerutu
+100	9200	tarah	tarah ditarah menarah bertarah

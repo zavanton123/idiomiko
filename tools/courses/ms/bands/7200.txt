@@ -1,100 +1,100 @@
-1	7101	perbekalan	
-2	7102	mangku	memangku memangkunya
-3	7103	nol	noli
-4	7104	serahan	
-5	7105	agregat	
-6	7106	inklusif	
-7	7107	dehidrasi	
-8	7108	sutra	sutramu
-9	7109	terpandang	terpandangkan
-10	7110	pluralisme	
-11	7111	bandingan	bandingannya dibandingan
-12	7112	kelongsong	kelongsongnya
-13	7113	cubit	dicubit mencubit mencubiti mencubitku mencubitmu
-14	7114	kudis	berkudis
-15	7115	sekam	sekamnya
-16	7116	kardiovaskular	
-17	7117	konglomerat	
-18	7118	keledek	
-19	7119	terorisme	
-20	7120	bubuh	bubuhkan dibubuh dibubuhi dibubuhkan membubuh membubuhku
-21	7121	kedip	berkedip berkediplah kedipkan mengedipkan
-22	7122	keroncong	berkeroncong
-23	7123	terawat	
-24	7124	minor	minornya
-25	7125	testing	
-26	7126	emeritus	
-27	7127	klorin	berklorin klorinnya
-28	7128	filter	
-29	7129	jejari	berjejari
-30	7130	kedegilan	kedegilanmu kedegilannya
-31	7131	patuk	dipatuk mematuk mematuknya patuklah
-32	7132	komrad	komradnya
-33	7133	estrogen	estrogennya
-34	7134	gegelung	
-35	7135	latah	latahnya melatah
-36	7136	properti	propertinya
-37	7137	kodok	kodoknya
-38	7138	lavender	
-39	7139	balistik	
-40	7140	pabrik	pabriknya
-41	7141	survei	
-42	7142	kepesatan	
-43	7143	suratan	
-44	7144	kaktus	
-45	7145	suaka	
-46	7146	lanang	
-47	7147	uskup	
-48	7148	lipan	
-49	7149	lentur	dilentur dilenturkan lenturkan melentur melenturkan
-50	7150	serakah	serakahnya
-51	7151	hamparan	hamparannya
-52	7152	kusyen	
-53	7153	nukleus	bernukleus
-54	7154	sisir	disisir menyisir menyisiri
-55	7155	hingus	berhingus hingusnya
-56	7156	teraniaya	
-57	7157	lahanat	anati lahanatlah
-58	7158	keramahan	keramahanku keramahanmu keramahannya
-59	7159	koki	
-60	7160	prabayar	
-61	7161	terajang	diterajang menerajang terajanglah
-62	7162	dentuman	
-63	7163	salasilah	silsilah
-64	7164	pijat	dipijat dipijatkan memijat pijatnya
-65	7165	bohsia	
-66	7166	zebra	
-67	7167	luhur	meluhurkan
-68	7168	bersangkutan	
-69	7169	interpretasi	diinterpretasi diinterpretasikan interpretasikan interpretasinya menginterpretasi menginterpretasikan
-70	7170	ketekunan	ketekunannya
-71	7171	jambang	berjambang jambangnya
-72	7172	seroja	
-73	7173	sanding	bersanding disandingkan
-74	7174	rombak	dirombak merombak
-75	7175	camna	camne
-76	7176	hostel	hostelmu
-77	7177	usung	diusung mengusung mengusungnya usunglah
-78	7178	minimal	meminimalkan
-79	7179	bidak	bidakmu bidaknya
-80	7180	aloi	aloinya
-81	7181	tauladan	ditauladani
-82	7182	ngarai	
-83	7183	tum	
-84	7184	lor	melor
-85	7185	luk	perlukkan
-86	7186	tertindas	
-87	7187	pujangga	
-88	7188	kekeringan	
-89	7189	sosok	
-90	7190	pelana	berpelana memelanai pelananya
-91	7191	trap	
-92	7192	kerajinan	kerajinannya
-93	7193	semboyan	semboyanku
-94	7194	linen	
-95	7195	penyabar	
-96	7196	kerabu	
-97	7197	tercari	
-98	7198	pikap	
-99	7199	santau	disantau
-100	7200	cangkul	mencangkul
+1	7101	biodata	biodata biodatanya biodatamu
+2	7102	simposium	simposium
+3	7103	kewajaran	kewajaran kewajarannya
+4	7104	teguk	teguk meneguk meneguknya teguklah
+5	7105	rebusan	rebusan rebusannya
+6	7106	dengung	dengung berdengung mendengung mendengungkan
+7	7107	digandingkan	digandingkan
+8	7108	multinasional	multinasional
+9	7109	pergantungan	pergantungan pergantungannya
+10	7110	pastri	pastri
+11	7111	catuan	catuan catuanku catuannya
+12	7112	prostat	prostat prostatku
+13	7113	tekong	tekong
+14	7114	berbukit	berbukit
+15	7115	leukemia	leukemia
+16	7116	ketidakpuasan	ketidakpuasan
+17	7117	biometrik	biometrik biometriknya
+18	7118	petualang	petualang berpetualang
+19	7119	empunya	empunya empunyanya empunyai
+20	7120	tersandung	tersandung
+21	7121	bercelaru	bercelaru bercelarunya
+22	7122	sediakala	sediakala
+23	7123	cokmar	cokmar
+24	7124	tepis	tepis menepis ditepis menepisnya tepiskan
+25	7125	meluat	meluat
+26	7126	selongkar	selongkar menyelongkar diselongkar selongkarlah
+27	7127	juzuk	juzuk
+28	7128	pembetungan	pembetungan
+29	7129	puaka	puaka berpuaka
+30	7130	kelolaan	kelolaan kelolaannya
+31	7131	pipit	pipit pipitmu
+32	7132	perantauan	perantauan
+33	7133	kalkulator	kalkulator
+34	7134	kamikaze	kamikaze
+35	7135	mandul	mandul dimandulkan memandulkan mandulkan
+36	7136	koordinator	koordinator koordinatornya
+37	7137	denai	denai denainya
+38	7138	nitrat	nitrat
+39	7139	berdebu	berdebu
+40	7140	usrah	usrah usrahmu berusrah
+41	7141	rezab	rezab
+42	7142	pembudayaan	pembudayaan
+43	7143	operandi	operandi operandinya operandimu
+44	7144	mop	mop mengemop
+45	7145	penyambung	penyambung
+46	7146	kicau	kicau berkicau
+47	7147	libas	libas melibas dilibas melibaskan libaskan melibasnya
+48	7148	bongkak	bongkak bongkaknya
+49	7149	pengacau	pengacau pengacauku
+50	7150	sosialis	sosialis
+51	7151	ummat	ummat ummatnya ummati ummatku
+52	7152	kelasi	kelasi kelasinya
+53	7153	kemoterapi	kemoterapi kemoterapinya
+54	7154	perawat	perawat perawatmu
+55	7155	pemedih	pemedih
+56	7156	bongkah	bongkah
+57	7157	jirim	jirim
+58	7158	pengimejan	pengimejan
+59	7159	imuniti	imuniti
+60	7160	tempias	tempias tempiasnya menempias
+61	7161	hiliran	hiliran hilirannya
+62	7162	pengharaman	pengharaman pengharamannya
+63	7163	syif	syif
+64	7164	daeng	daeng
+65	7165	meru	meru memerukan
+66	7166	sanjungan	sanjungan sanjungannya sanjunganmu
+67	7167	bujur	bujur membujur
+68	7168	nyaring	nyaring dinyaringkan nyaringkan
+69	7169	lambuk	lambuk
+70	7170	terimaan	terimaan
+71	7171	tanggap	tanggap menanggapi ditanggapi ditanggap menanggap menanggapinya tanggapi tanggapinya menanggapiku
+72	7172	lapik	lapik berlapik dilapik berlapikkan melapik lapikkan melapiknya
+73	7173	penyucian	penyucian penyuciannya
+74	7174	lantun	lantun melantun melantunkan dilantunkan lantunkan
+75	7175	ketukan	ketukan mengetukan
+76	7176	akil	akil
+77	7177	srikandi	srikandi
+78	7178	nanah	nanah bernanah
+79	7179	ketamakan	ketamakan ketamakannya
+80	7180	pancit	pancit pancitkan memancitkan pancitlah
+81	7181	merekabentuk	merekabentuk merekabentuknya
+82	7182	ketulenan	ketulenan ketulenannya berketulenan
+83	7183	tahyul	tahyul
+84	7184	kualitatif	kualitatif
+85	7185	kumandang	kumandang berkumandang dikumandangkan mengumandangkan
+86	7186	pelampau	pelampau
+87	7187	tempoyak	tempoyak
+88	7188	gelongsor	gelongsor menggelongsor gelongsorkan gelongsorkannya
+89	7189	ekstra	ekstra ekstrakan
+90	7190	kafeteria	kafeteria dikafeteria
+91	7191	pancaragam	pancaragam
+92	7192	kebanyakkannya	kebanyakkannya
+93	7193	merudum	merudum
+94	7194	kedoktoran	kedoktoran kedoktorannya
+95	7195	bilamana	bilamana
+96	7196	bole	bole bolelah bolekah
+97	7197	kepedihan	kepedihan kepedihannya
+98	7198	rejam	rejam direjam merejam
+99	7199	pembida	pembida
+100	7200	depa	depa

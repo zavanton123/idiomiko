@@ -1,100 +1,100 @@
-1	6701	catuan	catuanku catuannya
-2	6702	prostat	prostatku
-3	6703	tekong	
-4	6704	berbukit	
-5	6705	leukemia	
-6	6706	ketidakpuasan	
-7	6707	petualang	berpetualang
-8	6708	empunya	empunyai empunyanya
-9	6709	tersandung	
-10	6710	perap	diperap diperapkan memerap memerapkan perapi perapkan
-11	6711	sediakala	
-12	6712	ako	
-13	6713	tempel	ditempel ditempelkan menempel menempelkan menempelkannya menempelku menempelnya tempelkan
-14	6714	cokmar	
-15	6715	tepis	ditepis menepis menepisnya tepiskan
-16	6716	superior	
-17	6717	tabal	ditabal ditabalkan menabalkan mentabalkan tabalkan
-18	6718	juzuk	
-19	6719	puaka	berpuaka
-20	6720	kelolaan	kelolaannya
-21	6721	bajau	
-22	6722	pipit	pipitmu
-23	6723	perantauan	
-24	6724	kalkulator	
-25	6725	kamikaze	
-26	6726	sumur	sumurnya
-27	6727	mandul	dimandulkan mandulkan memandulkan
-28	6728	koordinator	koordinatornya
-29	6729	denai	denainya
-30	6730	nitrat	
-31	6731	berdebu	
-32	6732	mop	mengemop
-33	6733	dahlia	
-34	6734	penyambung	
-35	6735	kicau	berkicau
-36	6736	pengacau	pengacauku
-37	6737	sosialis	
-38	6738	gemas	menggemaskan
-39	6739	rayap	merayap
-40	6740	kelasi	kelasinya
-41	6741	kemoterapi	kemoterapinya
-42	6742	perawat	perawatmu
-43	6743	bongkah	
-44	6744	jirim	
-45	6745	tempias	menempias tempiasnya
-46	6746	hiliran	hilirannya
-47	6747	syif	
-48	6748	daeng	
-49	6749	gurita	guritanya
-50	6750	meru	memerukan
-51	6751	sakai	
-52	6752	sanjungan	sanjunganmu sanjungannya
-53	6753	bujur	membujur
-54	6754	cawang	
-55	6755	nyaring	dinyaringkan nyaringkan
-56	6756	tanggap	ditanggap ditanggapi menanggap menanggapi menanggapiku menanggapinya tanggapi tanggapinya
-57	6757	penyucian	penyuciannya
-58	6758	lantun	dilantunkan lantunkan melantun melantunkan
-59	6759	ketukan	mengetukan
-60	6760	akil	
-61	6761	srikandi	
-62	6762	nanah	bernanah
-63	6763	ketamakan	ketamakannya
-64	6764	pancit	memancitkan pancitkan pancitlah
-65	6765	kualitatif	
-66	6766	kumandang	berkumandang dikumandangkan mengumandangkan
-67	6767	bis	bisku
-68	6768	aswad	aswadi
-69	6769	pelampau	
-70	6770	ekstra	ekstrakan
-71	6771	kedoktoran	kedoktorannya
-72	6772	bilamana	
-73	6773	estate	
-74	6774	kepedihan	kepedihannya
-75	6775	rejam	direjam merejam
-76	6776	depa	
-77	6777	ijtihad	berijtihad ijtihadi ijtihadnya
-78	6778	vektor	
-79	6779	terarah	
-80	6780	pemutus	pemutusnya
-81	6781	pipa	pipaku pipamu pipanya
-82	6782	perkelahian	perkelahianmu perkelahiannya
-83	6783	migrain	
-84	6784	kerumun	berkerumun dikerumun dikerumuni mengerumuni mengerumuninya
-85	6785	kuli	kulinya menguli mengulinya
-86	6786	tengkujuh	
-87	6787	pendalaman	dipendalaman
-88	6788	bersemayam	
-89	6789	benak	benakku benakmu benaknya dibenak dibenakmu
-90	6790	menyelitkan	
-91	6791	eka	
-92	6792	makmum	makmumnya
-93	6793	kekanda	kekandalah kekandanya
-94	6794	pengecas	
-95	6795	junjungan	
-96	6796	kepekaan	
-97	6797	pengembalian	pengembaliannya
-98	6798	acar	
-99	6799	kenakalan	kenakalanmu kenakalannya
-100	6800	estetika	estetikanya
+1	6701	hitungan	hitungan hitungannya hitunganku
+2	6702	gugusan	gugusan
+3	6703	pewangi	pewangi
+4	6704	menyayat	menyayat menyayatkan
+5	6705	sumbu	sumbu sumbunya
+6	6706	imbangan	imbangan
+7	6707	penarikan	penarikan
+8	6708	dukun	dukun
+9	6709	salai	salai disalai salainya
+10	6710	rangup	rangup
+11	6711	nikotin	nikotin
+12	6712	tenung	tenung ditenung bertenung tenungkan
+13	6713	persenjataan	persenjataan persenjataannya
+14	6714	nun	nun menun
+15	6715	tajwid	tajwid bertajwid tajwidnya
+16	6716	hirisan	hirisan
+17	6717	aedes	aedes
+18	6718	glamor	glamor glamornya
+19	6719	kendur	kendur mengendurkan kendurkan mengendur dikendurkan
+20	6720	siddiq	siddiq
+21	6721	riuh	riuh riuhlah meriuhkan
+22	6722	efisyen	efisyen
+23	6723	remuk	remuk meremukkan remukkan meremukkanmu diremukkan meremukkannya
+24	6724	kesempitan	kesempitan
+25	6725	balapan	balapan
+26	6726	storan	storan storannya
+27	6727	ranjang	ranjang ranjangnya diranjang ranjangmu ranjangku
+28	6728	kusta	kusta berkusta
+29	6729	ketuanan	ketuanan
+30	6730	troli	troli trolinya
+31	6731	marmar	marmar
+32	6732	serumah	serumah serumahnya serumahmu serumahku
+33	6733	silih	silih bersilih
+34	6734	jaguar	jaguar
+35	6735	mentua	mentua mentuanya
+36	6736	pepijat	pepijat pepijatnya
+37	6737	lunak	lunak melunakkan melunak lunaknya
+38	6738	nyalaan	nyalaan nyalaannya
+39	6739	teropong	teropong meneropong teropongku
+40	6740	buncit	buncit membuncit membuncitkan buncitkan
+41	6741	hibernasi	hibernasi berhibernasi
+42	6742	seraya	seraya
+43	6743	mudarat	mudarat mudaratnya mudaratkan memudarat
+44	6744	terbentang	terbentang
+45	6745	margin	margin bermargin
+46	6746	acuh	acuh acuhkan mengacuhkan mengacuhkanku
+47	6747	pemanggil	pemanggil pemanggilnya
+48	6748	jag	jag jagi
+49	6749	ketumpatan	ketumpatan berketumpatan ketumpatannya
+50	6750	lencongan	lencongan
+51	6751	kekuningan	kekuningan
+52	6752	timang	timang menimang ditimang menimangnya menimangmu
+53	6753	penaklukan	penaklukan penaklukannya
+54	6754	konfigurasi	konfigurasi dikonfigurasi dikonfigurasikan mengkonfigurasikan mengkonfigurasi
+55	6755	bawaan	bawaan bawaanmu bawaanku bawaannya
+56	6756	cucian	cucian cuciannya cucianku
+57	6757	taun	taun
+58	6758	kasual	kasual kasualnya
+59	6759	andal	andal mengandalkan diandalkan andalkan mengandalkanmu mengandalkannya berandal mengandalkanku
+60	6760	bendul	bendul
+61	6761	landak	landak
+62	6762	pengucapan	pengucapan pengucapannya
+63	6763	ekologi	ekologi
+64	6764	kepompong	kepompong kepompongnya berkepompong
+65	6765	garing	garing
+66	6766	malap	malap malapkan memalapkan
+67	6767	trio	trio
+68	6768	dak	dak mendak
+69	6769	patologi	patologi
+70	6770	kontra	kontra kontranya
+71	6771	pemansuhan	pemansuhan
+72	6772	keaslian	keaslian keasliannya
+73	6773	slaid	slaid
+74	6774	anyam	anyam menganyam dianyam beranyam
+75	6775	maestro	maestro
+76	6776	amil	amil mengamil
+77	6777	syah	syah disyahkan
+78	6778	gout	gout
+79	6779	pencabulan	pencabulan
+80	6780	mutakhir	mutakhir memutakhirkan
+81	6781	perantau	perantau
+82	6782	arca	arca arcanya
+83	6783	setebal	setebal
+84	6784	saudagar	saudagar
+85	6785	kegigihan	kegigihan kegigihannya kegigihanmu
+86	6786	jajaran	jajaran jajarannya berjajaran dijajaran
+87	6787	keislaman	keislaman keislamannya
+88	6788	canai	canai dicanai mencanai canaikan
+89	6789	pekarangan	pekarangan pekaranganku
+90	6790	walit	walit
+91	6791	pengawet	pengawet
+92	6792	wagon	wagon
+93	6793	kompak	kompak
+94	6794	seterika	seterika menyeterika diseterika seterikanya seterikakan
+95	6795	pemerdagangan	pemerdagangan
+96	6796	bancuh	bancuh dibancuh membancuh bancuhkan
+97	6797	viral	viral viralkan
+98	6798	sebak	sebak sebaknya
+99	6799	qari	qari
+100	6800	penyambungan	penyambungan

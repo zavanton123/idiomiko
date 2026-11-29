@@ -1,100 +1,100 @@
-1	9201	kasau	
-2	9202	kearaban	
-3	9203	kekotaan	
-4	9204	kelengkeng	
-5	9205	kenusantaraan	
-6	9206	kodek	
-7	9207	leraian	
-8	9208	litigan	
-9	9209	mengelek	
-10	9210	nasionalisasi	
-11	9211	pakal	
-12	9212	pendukungan	
-13	9213	pengarkiban	
-14	9214	pentarikhan	
-15	9215	relativisme	
-16	9216	rerama	
-17	9217	sakau	
-18	9218	sejarawi	
-19	9219	sangat-sangat	sesangat
-20	9220	strim	strimnya
-21	9221	substandard	
-22	9222	tempeleng	
-23	9223	terabadi	
-24	9224	tersaji	
-25	9225	wizurai	
-26	9226	zigot	
-27	9227	arboris	
-28	9228	bura	
-29	9229	cekam	
-30	9230	deuterium	
-31	9231	endak	
-32	9232	geruh	
-33	9233	hec	
-34	9234	kamfor	
-35	9235	katib	
-36	9236	macang	
-37	9237	lungsur	melungsur
-38	9238	pembincang	
-39	9239	pemfrancaisan	
-40	9240	radon	
-41	9241	randuk	
-42	9242	sentara	
-43	9243	subbudaya	
-44	9244	tiung	
-45	9245	tribahasa	
-46	9246	vanadium	
-47	9247	walaun	walaunpun
-48	9248	wolfram	
-49	9249	syamsi	
-50	9250	teknetium	
-51	9251	bencong	
-52	9252	gebar	
-53	9253	misan	
-54	9254	misoa	
-55	9255	memvideokan	divideokan
-56	9256	kesesalan	
-57	9257	kewiraan	
-58	9258	abab	
-59	9259	telu	telukan
-60	9260	cecunguk	
-61	9261	menakali	dinakali
-62	9262	boti	
-63	9263	kaula	
-64	9264	bromin	
-65	9265	bobot	
-66	9266	dialektik	
-67	9267	penyetempatan	
-68	9268	laksmi	
-69	9269	dampar	didampar
-70	9270	animasikan	dianimasikan
-71	9271	semisal	
-72	9272	adi	beradi
-73	9273	sadisme	
-74	9274	pendepat	
-75	9275	sembahkan	
-76	9276	pengungkil	
-77	9277	serdadu	
-78	9278	protaktinium	
-79	9279	ketapi	
-80	9280	pundek	pundeklah
-81	9281	palat	
-82	9282	kersik	
-83	9283	siape	
-84	9284	belebas	
-85	9285	pembayangan	
-86	9286	kurium	
-87	9287	nargis	
-88	9288	butung	
-89	9289	kapis	
-90	9290	zamindar	
-91	9291	mesosfera	
-92	9292	wul	
-93	9293	geming	bergeming
-94	9294	laburan	berlaburan
-95	9295	jakal	
-96	9296	hafnium	
-97	9297	siapo	
-98	9298	strontium	
-99	9299	astronom	
-100	9300	dubnium	
+1	9201	informatif	informatif berinformatif
+2	9202	pengeksportan	pengeksportan
+3	9203	angpau	angpau
+4	9204	iktikaf	iktikaf beriktikaf
+5	9205	taksonomi	taksonomi
+6	9206	sengkuang	sengkuang
+7	9207	kepit	kepit berkepit dikepit kepitkan
+8	9208	kempunan	kempunan berkempunan
+9	9209	fotosintesis	fotosintesis
+10	9210	sedu	sedu seduku
+11	9211	porselin	porselin
+12	9212	cincau	cincau
+13	9213	malai	malai malaikan
+14	9214	sesalan	sesalan
+15	9215	lateral	lateral
+16	9216	feminis	feminis
+17	9217	obrol	obrol mengobrol
+18	9218	lurang	lurang
+19	9219	natif	natif
+20	9220	teknokrat	teknokrat
+21	9221	ovum	ovum
+22	9222	kapilari	kapilari
+23	9223	jerang	jerang menjerang jerangkan dijerang
+24	9224	penjawab	penjawab
+25	9225	selan	selan
+26	9226	kepalang	kepalang
+27	9227	gewang	gewang
+28	9228	playar	playar
+29	9229	sulur	sulur
+30	9230	fardukan	fardukan difardukan
+31	9231	cupak	cupak
+32	9232	moreh	moreh
+33	9233	belangkas	belangkas
+34	9234	punai	punai mempunai
+35	9235	otomobil	otomobil
+36	9236	regata	regata
+37	9237	perbaharu	perbaharu diperbaharu
+38	9238	kemalasan	kemalasan
+39	9239	cuak	cuak
+40	9240	hangit	hangit
+41	9241	sangkakala	sangkakala
+42	9242	belatuk	belatuk
+43	9243	kuarza	kuarza
+44	9244	biojisim	biojisim
+45	9245	ferum	ferum
+46	9246	kelelawar	kelelawar
+47	9247	prasasti	prasasti
+48	9248	kerling	kerling mengerling dikerling
+49	9249	flamingo	flamingo
+50	9250	balam	balam berbalam
+51	9251	zan	zan zani
+52	9252	syubhah	syubhah
+53	9253	lentera	lentera lenteramu
+54	9254	pesimis	pesimis
+55	9255	tuak	tuak
+56	9256	reformis	reformis
+57	9257	losen	losen
+58	9258	armadillo	armadillo
+59	9259	pukimak	pukimak kimak
+60	9260	baruh	baruh
+61	9261	sohor	sohor
+62	9262	mangan	mangan mangani
+63	9263	wantan	wantan
+64	9264	tapir	tapir
+65	9265	trigonometri	trigonometri
+66	9266	kefasihan	kefasihan
+67	9267	melukut	melukut
+68	9268	transliterasi	transliterasi
+69	9269	balar	balar
+70	9270	punat	punat
+71	9271	kimpal	kimpal dikimpal mengimpal
+72	9272	giur	giur menggiurkan
+73	9273	busut	busut berbusut
+74	9274	capati	capati
+75	9275	autistik	autistik
+76	9276	kadmium	kadmium
+77	9277	sungut	sungut bersungut
+78	9278	redaksi	redaksi
+79	9279	jenuh	jenuh jenuhlah
+80	9280	dacing	dacing
+81	9281	abaka	abaka
+82	9282	inersia	inersia
+83	9283	pemandulan	pemandulan
+84	9284	pemodal	pemodal
+85	9285	tonsil	tonsil
+86	9286	pelestarian	pelestarian
+87	9287	cerutu	cerutu cerutunya
+88	9288	pelir	pelir pelirku pelirnya pelirmu
+89	9289	abar	abar mengabarkan mengabari mengabarkannya mengabarimu
+90	9290	kendi	kendi kendinya kendiku
+91	9291	pengelap	pengelap
+92	9292	bengawan	bengawan
+93	9293	lebu	lebu
+94	9294	bengkarung	bengkarung mengkarung
+95	9295	perancah	perancah
+96	9296	santap	santap menyantap bersantap disantap
+97	9297	tokek	tokek
+98	9298	perkamusan	perkamusan
+99	9299	keabsahan	keabsahan keabsahannya
+100	9300	alkimia	alkimia

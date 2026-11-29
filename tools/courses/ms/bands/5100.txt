@@ -1,100 +1,100 @@
-1	5001	lelong	dilelong lelongkan lelongnya melelong
-2	5002	jerat	dijerat jeratnya menjerat menjeratku menjeratmu menjeratnya
-3	5003	siram	bersiram bersiramkan disiram disirami menyiram menyirami menyiramiku menyiraminya menyiramkan menyirammu menyiramnya sirami siramilah siramkan
-4	5004	kayak	berkayak kayaknya
-5	5005	skema	skemamu skemanya
-6	5006	penetapan	penetapannya
-7	5007	hana	
-8	5008	nutrien	bernutrien nutriennya
-9	5009	ponteng	memonteng pon
-10	5010	persis	persisnya
-11	5011	rel	
-12	5012	pengangguran	
-13	5013	junjung	dijunjung menjunjung
-14	5014	sal	sali saliku sallah
-15	5015	kesibukan	kesibukannya
-16	5016	liku	berliku
-17	5017	ela	dielakan elai elakan mengelakan
-18	5018	hon	dihon honi honnya
-19	5019	pengiklanan	pengiklanannya
-20	5020	warung	warungnya
-21	5021	terbuang	
-22	5022	karam	
-23	5023	step	
-24	5024	kulat	berkulat
-25	5025	internasional	
-26	5026	jangkauan	jangkauanku jangkauanmu jangkauannya
-27	5027	belit	belitkan belitkannya berbelit dibelit dibelitkan membelit membelitkan membelitku
-28	5028	reti	
-29	5029	bini	berbini biniku bininya
-30	5030	masukan	dimasukan masukanmu masukannya
-31	5031	munafik	
-32	5032	pembatalan	pembatalannya
-33	5033	flora	
-34	5034	bangsal	bangsalnya
-35	5035	rambutan	
-36	5036	rim	berim rimnya
-37	5037	ronda	meronda
-38	5038	pembakar	pembakarmu
-39	5039	kesembilan	
-40	5040	inflasi	
-41	5041	tugu	tugukah tugunya
-42	5042	dialek	berdialek
-43	5043	lang	dilang langkan langlah melang
-44	5044	entri	entrinya
-45	5045	strawberi	
-46	5046	asri	
-47	5047	taring	bertaring taringku taringmu taringnya
-48	5048	anjal	anjali anjaliku menganjal menganjalkan
-49	5049	bahtera	bahteranya
-50	5050	pertikaian	
-51	5051	kesederhanaan	kesederhanaannya
-52	5052	singgung	disinggung menyinggung menyinggungkan menyinggungku menyinggungmu menyinggungnya singgungkan
-53	5053	pelengkap	berpelengkap pelengkapnya
-54	5054	wadah	wadahnya
-55	5055	paut	berpaut berpautlah dipaut dipautkan pautkan pautnya
-56	5056	tontonan	tontonannya
-57	5057	diskriminasi	didiskriminasi didiskriminasikan mendiskriminasi mendiskriminasikan
-58	5058	misa	
-59	5059	taska	taskanya
-60	5060	raga	diragakan meraga meragakan ragaku raganya
-61	5061	pengairan	
-62	5062	soya	
-63	5063	wafat	diwafatkan wafatnya
-64	5064	keluhan	keluhanku keluhanmu keluhannya
-65	5065	prasangka	berprasangka
-66	5066	citra	bercitra citranya
-67	5067	kecai	berkecai kecaikan
-68	5068	syair	bersyair syairi syairnya
-69	5069	pemantau	pemantaunya
-70	5070	balu	balui balunya
-71	5071	vagina	vaginaku vaginamu
-72	5072	organisma	
-73	5073	paksaan	paksaannya
-74	5074	kental	kentalkah kentalnya mengental mengentalkan
-75	5075	tumit	bertumit tumitku tumitmu tumitnya
-76	5076	kesahihan	kesahihannya
-77	5077	anis	
-78	5078	asah	asahi diasah mengasah
-79	5079	tasbih	bertasbih bertasbihlah
-80	5080	alfa	alfanya
-81	5081	terjalin	terjalinnya
-82	5082	genggaman	genggamanku genggamanmu genggamannya
-83	5083	replika	mereplika mereplikanya replikanya
-84	5084	prospek	
-85	5085	kesultanan	kesultanannya
-86	5086	timun	mentimun
-87	5087	pengukuhan	
-88	5088	kolar	berkolar kolarnya
-89	5089	pertengkaran	pertengkarannya
-90	5090	berakhlak	berakhlaklah
-91	5091	rumpun	berumpun serumpun
-92	5092	keunggulan	keunggulannya
-93	5093	peri	berperi diperikan memeri memerikan perinya
-94	5094	apek	
-95	5095	tumor	tumornya
-96	5096	fanatik	fanatiknya
-97	5097	sebelas	
-98	5098	memancar	memancarkan memancarkannya
-99	5099	perdebatan	perdebatannya
-100	5100	urai	diurai diuraikan menguraikan menguraikannya uraikan
+1	5001	penghantar	penghantar penghantarnya
+2	5002	nescaya	nescaya
+3	5003	bazar	bazar
+4	5004	treler	treler trelernya trelerku
+5	5005	kolesterol	kolesterol kolesterolnya kolesterolku berkolesterol
+6	5006	bidadari	bidadari bidadariku bidadarinya
+7	5007	lembaran	lembaran lembarannya
+8	5008	gelung	gelung bergelung
+9	5009	titisan	titisan titisannya
+10	5010	lambai	lambai melambai lambaikan melambaikan melambaikannya lambailah dilambaikan
+11	5011	bilal	bilal bilalnya
+12	5012	pergolakan	pergolakan
+13	5013	tersirat	tersirat tersiratnya
+14	5014	delima	delima
+15	5015	aib	aib mengaibkan diaibkan aibkan aibnya mengaib mengaibkannya
+16	5016	janggal	janggal menjanggalkan janggalnya janggalkan
+17	5017	kerat	kerat dikerat sekerat berkerat keratnya keratkah keratlah
+18	5018	risikan	risikan risikannya
+19	5019	perilaku	perilaku berperilaku perilakunya berperilakulah
+20	5020	ketetapan	ketetapan ketetapannya
+21	5021	tesis	tesis tesisnya tesismu tesisku
+22	5022	kepenggunaan	kepenggunaan kepenggunaannya
+23	5023	deras	deras derasnya berderas
+24	5024	pengimbas	pengimbas pengimbasmu
+25	5025	setinggan	setinggan
+26	5026	perbatasan	perbatasan perbatasanpun perbatasannya
+27	5027	pelita	pelita pelitanya
+28	5028	penyapu	penyapu penyapunya penyapumu penyapukah
+29	5029	sosej	sosej sosejnya
+30	5030	simen	simen disimen bersimen simennya
+31	5031	busana	busana berbusana
+32	5032	momentum	momentum momentumnya
+33	5033	takrif	takrif ditakrifkan mentakrifkan ditakrif mentakrif takrifkan menakrif menakrifkan menakrifkannya
+34	5034	tapis	tapis menapis ditapis bertapis tapiskan menapisnya menapiskan menapiskannya tapiskannya
+35	5035	sembarangan	sembarangan
+36	5036	berganding	berganding
+37	5037	sandiwara	sandiwara bersandiwara sandiwaranya sandiwaramu
+38	5038	halia	halia
+39	5039	kepekatan	kepekatan berkepekatan kepekatannya
+40	5040	desakan	desakan desakannya
+41	5041	kalsium	kalsium berkalsium kalsiumnya
+42	5042	ketelusan	ketelusan ketelusannya
+43	5043	pembikinan	pembikinan pembikinannya
+44	5044	penguat	penguat
+45	5045	lokap	lokap dilokap
+46	5046	estet	estet
+47	5047	ajal	ajal ajalnya ajalku ajalmu
+48	5048	toksik	toksik bertoksik toksiknya
+49	5049	lauk	lauk berlauk berlaukkan lauknya
+50	5050	peneraju	peneraju penerajunya
+51	5051	azimat	azimat azimatnya
+52	5052	tebang	tebang menebang ditebang menebangnya tebangnya menebangkan ditebangkan
+53	5053	prestij	prestij berprestij
+54	5054	iktibar	iktibar iktibarnya beriktibar
+55	5055	kelah	kelah berkelah kelahi
+56	5056	gading	gading bergading gadingnya
+57	5057	penyenggaraan	penyenggaraan
+58	5058	nostalgia	nostalgia bernostalgia nostalgianya
+59	5059	berkhasiat	berkhasiat
+60	5060	nurani	nurani nuraninya nuraniku nuranimu
+61	5061	pemangku	pemangku pemangkunya
+62	5062	insyaallah	insyaallah
+63	5063	selesema	selesema
+64	5064	terserlah	terserlah terserlahlah terserlahnya
+65	5065	sekata	sekata
+66	5066	dilema	dilema dilemanya dilemaku
+67	5067	jilid	jilid dijilidkan dijilid berjilid menjilid
+68	5068	bermata	bermata
+69	5069	berazam	berazam berazamlah
+70	5070	sawan	sawan sawannya
+71	5071	ranting	ranting rantingnya
+72	5072	memudaratkan	memudaratkan memudaratkannya
+73	5073	bedebah	bedebah
+74	5074	dengus	dengus mendengus berdengus
+75	5075	konsesi	konsesi
+76	5076	saku	saku sakunya sakuku sakumu disakumu
+77	5077	kosmetik	kosmetik kosmetikmu
+78	5078	fasih	fasih
+79	5079	dangdut	dangdut
+80	5080	mercun	mercun mercunnya
+81	5081	pangkuan	pangkuan pangkuannya pangkuanku dipangkuanku pangkuanmu dipangkuan dipangkuanmu
+82	5082	perlombongan	perlombongan
+83	5083	kumbahan	kumbahan kumbahanlah
+84	5084	pulut	pulut
+85	5085	karpet	karpet karpetnya karpetmu karpetku dikarpet
+86	5086	vokasional	vokasional
+87	5087	pemotongan	pemotongan pemotongannya
+88	5088	bagasi	bagasi bagasinya bagasiku
+89	5089	pendakian	pendakian
+90	5090	cermat	cermat mencermati bercermat cermatlah
+91	5091	pembayar	pembayar
+92	5092	biola	biola biolanya
+93	5093	automotif	automotif
+94	5094	mynewshub	mynewshub
+95	5095	jajah	jajah dijajah menjajah terjajah jajahlah dijajahi dijajahnya menjajahi menjajahku menjajahkan
+96	5096	paut	paut berpaut terpaut dipaut dipautkan pautkan berpautlah pautnya
+97	5097	laras	laras melaraskan laraskan dilaraskan dilaras larasnya melaras melaraskannya berlaras
+98	5098	sebutharga	sebutharga
+99	5099	pelapis	pelapis pelapisnya
+100	5100	antibiotik	antibiotik

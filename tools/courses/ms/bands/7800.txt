@@ -1,100 +1,100 @@
-1	7701	muluk	
-2	7702	kawi	
-3	7703	perhotelan	
-4	7704	qasidah	kasidah
-5	7705	monogami	bermonogami
-6	7706	sinus	
-7	7707	perdarahan	
-8	7708	kalut	kalutkan
-9	7709	hafalan	hafalannya
-10	7710	pemerasan	
-11	7711	basa	berbasa
-12	7712	jauhar	jauhari
-13	7713	teko	
-14	7714	pengelolaan	
-15	7715	sabitan	
-16	7716	silo	
-17	7717	informan	informanku informanmu
-18	7718	asosiasi	berasosiasi mengasosiasikan
-19	7719	pembuktian	
-20	7720	kinetik	
-21	7721	tergadai	tergadainya
-22	7722	dramatis	
-23	7723	mambang	
-24	7724	kencana	
-25	7725	kios	kiosnya
-26	7726	pelat	
-27	7727	morfologi	
-28	7728	jeda	jedanya menjeda
-29	7729	regimen	
-30	7730	artritis	
-31	7731	pori	
-32	7732	gini	ginilah
-33	7733	pengayuh	
-34	7734	kedekatan	
-35	7735	kehalusan	
-36	7736	ijuk	ijok
-37	7737	francaisi	
-38	7738	pengoperasian	
-39	7739	lipid	
-40	7740	jurubahasa	
-41	7741	kerasukan	
-42	7742	tanjakan	
-43	7743	sengatan	sengatannya
-44	7744	kapitan	
-45	7745	melipatgandakan	melipatgandakannya
-46	7746	regional	
-47	7747	cemara	
-48	7748	perpuluhan	
-49	7749	tabuh	
-50	7750	bidaah	
-51	7751	skizofrenia	
-52	7752	enkripsi	dienkripsi dienkripsikan enkripsinya
-53	7753	pneumonia	
-54	7754	pastel	
-55	7755	kecamatan	
-56	7756	epilepsi	
-57	7757	doping	
-58	7758	lekang	dilekangkan
-59	7759	fuh	
-60	7760	sisipan	
-61	7761	kupasan	kupasannya
-62	7762	coret	coretkan coretlah dicoret dicoretkan mencoret mencoretkan
-63	7763	ligamen	
-64	7764	bening	
-65	7765	akhiran	akhirannya
-66	7766	medali	medaliku
-67	7767	balada	baladanya
-68	7768	kanggaru	
-69	7769	pengacaraan	
-70	7770	astrofizik	
-71	7771	provokatif	
-72	7772	kumis	berkumis kumisku kumisnya
-73	7773	pelepas	
-74	7774	tambatan	
-75	7775	setor	disetor menyetor menyetorkan
-76	7776	duyun	berduyun berduyunlah duyunlah
-77	7777	pemasukan	
-78	7778	bangkang	dibangkang membangkang membangkangnya
-79	7779	makian	
-80	7780	logika	logikaku logikamu logikanya
-81	7781	radin	
-82	7782	lejar	lejarnya
-83	7783	pelebaran	
-84	7784	sabut	sabutnya
-85	7785	natrium	
-86	7786	brosur	brosurnya
-87	7787	sintesis	disintesis disintesiskan sintesisi sintesiskan
-88	7788	kumulatif	
-89	7789	sepenggal	
-90	7790	pemenjaraan	
-91	7791	aerodinamik	aerodinamiknya
-92	7792	meningitis	
-93	7793	kampanye	
-94	7794	jeriji	berjeriji jerijinya
-95	7795	pamah	memamah
-96	7796	disleksia	
-97	7797	primadona	
-98	7798	koreografi	
-99	7799	laktosa	
-100	7800	cemeti	cemetinya
+1	7701	tercari	tercari
+2	7702	pikap	pikap
+3	7703	bijian	bijian
+4	7704	santau	santau disantau
+5	7705	cangkul	cangkul mencangkul
+6	7706	tedung	tedung
+7	7707	bertulang	bertulang
+8	7708	lamun	lamun dilamun melamun
+9	7709	soket	soket soketnya
+10	7710	pergeseran	pergeseran
+11	7711	larva	larva
+12	7712	stevia	stevia
+13	7713	onani	onani beronani beronanilah mengonani
+14	7714	ruah	ruah
+15	7715	sinergi	sinergi disinergikan bersinergi sinerginya
+16	7716	astrologi	astrologi
+17	7717	dealer	dealer dealernya
+18	7718	wala	wala walapun
+19	7719	sendawa	sendawa bersendawa sendawakan sendawalah
+20	7720	ketirisan	ketirisan
+21	7721	termenung	termenung
+22	7722	lendu	lendu
+23	7723	kekasaran	kekasaran kekasarannya
+24	7724	kanopi	kanopi
+25	7725	nok	nok
+26	7726	gondol	gondol menggondol digondol menggondolkan
+27	7727	keteguhan	keteguhan
+28	7728	purut	purut
+29	7729	dangkal	dangkal dangkalnya
+30	7730	duku	duku
+31	7731	rukuk	rukuk rukuknya rukuklah
+32	7732	gelek	gelek bergelek digelek gelekkan
+33	7733	komposit	komposit dikompositkan
+34	7734	halwa	halwa
+35	7735	spora	spora sporanya
+36	7736	klimaks	klimaks klimaksnya
+37	7737	salun	salun
+38	7738	bisul	bisul bisulnya
+39	7739	puing	puing
+40	7740	sepencarian	sepencarian
+41	7741	pengemaskinian	pengemaskinian
+42	7742	ikhtisas	ikhtisas ikhtisasnya
+43	7743	imigran	imigran
+44	7744	rempuhan	rempuhan
+45	7745	amah	amah
+46	7746	politikus	politikus
+47	7747	antropologi	antropologi
+48	7748	konservasi	konservasi konservasiku
+49	7749	milikan	milikan milikannya
+50	7750	limit	limit limitmu limitku
+51	7751	kompos	kompos dikomposkan dikompos
+52	7752	pratonton	pratonton
+53	7753	tiroid	tiroid
+54	7754	direkabentuk	direkabentuk
+55	7755	mempelam	mempelam
+56	7756	migran	migran
+57	7757	terpecah	terpecah terpecahkan
+58	7758	hartawan	hartawan
+59	7759	penyejukan	penyejukan
+60	7760	ketokohan	ketokohan ketokohannya
+61	7761	ahmar	ahmar
+62	7762	keterlibatan	keterlibatan keterlibatannya keterlibatanmu keterlibatanku
+63	7763	matrik	matrik
+64	7764	regim	regim
+65	7765	selamba	selamba selambanya
+66	7766	neural	neural
+67	7767	menokok	menokok
+68	7768	muallaf	muallaf
+69	7769	badi	badi
+70	7770	mukasurat	mukasurat mukasuratnya
+71	7771	lenting	lenting melenting
+72	7772	perkumpulan	perkumpulan perkumpulanmu
+73	7773	rintih	rintih merintih merintihi
+74	7774	ruas	ruas beruas
+75	7775	guar	guar
+76	7776	pemutihan	pemutihan
+77	7777	kapita	kapita berkapita
+78	7778	geseran	geseran
+79	7779	banjar	banjar banjari
+80	7780	sensori	sensori
+81	7781	pertentangan	pertentangan
+82	7782	hambat	hambat menghambat dihambat menghambatnya menghambatmu
+83	7783	canggung	canggung
+84	7784	postur	postur posturnya
+85	7785	kancing	kancing kancingnya berkancing mengancing
+86	7786	neutron	neutron
+87	7787	pancang	pancang dipancang memancang
+88	7788	limbungan	limbungan
+89	7789	harmonis	harmonis berharmonis
+90	7790	terjah	terjah menerjah diterjah terjahlah
+91	7791	subsektor	subsektor
+92	7792	jengah	jengah menjengah
+93	7793	gawai	gawai gawainya
+94	7794	penaik	penaik
+95	7795	serampang	serampang
+96	7796	pengecutan	pengecutan
+97	7797	kanda	kanda menganda mengandakan kandaku
+98	7798	belanga	belanga
+99	7799	anyaman	anyaman
+100	7800	geisha	geisha

@@ -1,100 +1,100 @@
-1	6501	glukosa	
-2	6502	pengaturcaraan	
-3	6503	kedap	mengedap
-4	6504	sahara	
-5	6505	penunggu	berpenunggu penunggunya
-6	6506	hem	hemi
-7	6507	anemia	
-8	6508	sketsa	sketsanya
-9	6509	belati	belatimu belatinya
-10	6510	tapisan	
-11	6511	aga	agai diperagakan memperaga memperagakan memperagakannya peragakan
-12	6512	abas	
-13	6513	keengganan	keengganannya
-14	6514	kesamaan	kesamaannya
-15	6515	penjelmaan	
-16	6516	idealisme	
-17	6517	retina	
-18	6518	limpa	limpaku limpanya
-19	6519	refleksi	merefleksikan refleksiku refleksimu
-20	6520	garu	bergaru digaru digarunya menggaru menggarunya
-21	6521	sedan	menyedankan
-22	6522	fisioterapi	fisioterapimu
-23	6523	ilustrasi	berilustrasi diilustrasikan ilustrasinya mengilustrasikan
-24	6524	tebuan	
-25	6525	punggah	dipunggah memunggah memunggahnya punggahkan punggahnya
-26	6526	diameter	berdiameter diameternya
-27	6527	canang	canangkan dicanang dicanangkan mencanang mencanangkan mencanangkannya
-28	6528	pengambil	pengambilnya
-29	6529	langsat	
-30	6530	polimer	
-31	6531	wiki	
-32	6532	hasad	berhasad
-33	6533	sip	sipi
-34	6534	raptai	
-35	6535	mendung	
-36	6536	serikat	
-37	6537	lanskap	lanskapnya
-38	6538	sogok	disogok disogokkan menyogok menyogokkan menyogokku menyogoknya sogokkan
-39	6539	apung	apungkan diapung diapungkan mengapung mengapungkan
-40	6540	ayan	
-41	6541	bayam	
-42	6542	bengang	
-43	6543	ambar	mengambarkan mengambarkannya
-44	6544	kuantitatif	
-45	6545	mendera	menderalah menderanya
-46	6546	siul	bersiul
-47	6547	kebosanan	kebosananku kebosananmu kebosanannya
-48	6548	coretan	coretanmu
-49	6549	jelapang	
-50	6550	abdomen	abdomennya
-51	6551	token	
-52	6552	kerumitan	kerumitannya
-53	6553	patin	
-54	6554	pejal	
-55	6555	handai	handainya
-56	6556	khusyuk	khusyuklah
-57	6557	konfrontasi	berkonfrontasi
-58	6558	syok	syoknya
-59	6559	eru	ru
-60	6560	kehinaan	
-61	6561	nukilan	nukilannya
-62	6562	loket	
-63	6563	legal	legali legalkan
-64	6564	volume	volumenya
-65	6565	durasi	berdurasi durasinya
-66	6566	benam	benamkan dibenam dibenamkan membenam membenamkan membenamkannya
-67	6567	rangkap	berangkap rangkapnya
-68	6568	sekilas	
-69	6569	persen	
-70	6570	deretan	berderetan
-71	6571	generik	
-72	6572	tabungan	tabunganku tabunganmu
-73	6573	depot	
-74	6574	indikator	
-75	6575	inframerah	
-76	6576	pemula	
-77	6577	renggang	berenggang merenggangkan renggangkan
-78	6578	moderator	dimoderatorkan moderatornya
-79	6579	saring	disaring disaringkan menyaring menyaringkan menyaringmu menyaringnya saringkan
-80	6580	kerakyatan	
-81	6581	sianida	
-82	6582	palma	
-83	6583	pemetik	
-84	6584	penampang	
-85	6585	biokimia	biokimianya
-86	6586	sepet	menyepetkan sepeti
-87	6587	berlemak	berlemakmu
-88	6588	pelepah	berpelepah
-89	6589	sekretaris	duplication sekretarisku sekretarismu sekretarisnya
-90	6590	oven	
-91	6591	situs	situsku situsmu situsnya
-92	6592	heng	
-93	6593	akut	akutkan
-94	6594	jahiliah	
-95	6595	bobo	boboi
-96	6596	vital	vitalmu vitalnya
-97	6597	islah	islahi mengislah
-98	6598	penyembuh	penyembuhku penyembuhnya
-99	6599	sap	disap
-100	6600	monsun	
+1	6501	kejururawatan	kejururawatan
+2	6502	pertanda	pertanda
+3	6503	reptilia	reptilia
+4	6504	kesukanan	kesukanan
+5	6505	kepandaian	kepandaian kepandaiannya kepandaianku kepandaianmu
+6	6506	hipokrit	hipokrit hipokritlah
+7	6507	ina	ina menginai inalah
+8	6508	dalan	dalan dalani
+9	6509	kerelaan	kerelaan kerelaannya kerelaanmu
+10	6510	pindahan	pindahan berpindahan
+11	6511	mesingan	mesingan
+12	6512	peletakan	peletakan peletakannya
+13	6513	terpasang	terpasang terpasangkan
+14	6514	piza	piza
+15	6515	garpu	garpu garpunya
+16	6516	apartemen	apartemen apartemennya apartemenmu apartemenku
+17	6517	kerinduan	kerinduan kerinduanmu kerinduannya kerinduanku
+18	6518	praktis	praktis dipraktiskan mempraktiskan praktiskan praktisnya dipraktis
+19	6519	terbantut	terbantut terbantutlah
+20	6520	jurukamera	jurukamera
+21	6521	petinju	petinju petinjunya
+22	6522	residen	residen residennya
+23	6523	gerila	gerila gerilanya
+24	6524	gimik	gimik gimiknya
+25	6525	langsing	langsing melangsingkan langsingkan melangsing
+26	6526	gebu	gebu gebukan menggebukan menggebu
+27	6527	liberalisme	liberalisme
+28	6528	anai	anai menganai
+29	6529	hafazan	hafazan
+30	6530	apit	apit diapit berapit mengapit mengapitnya
+31	6531	seliaan	seliaan seliaannya
+32	6532	bibit	bibit membibitkan membibit
+33	6533	jamak	jamak dijamakkan menjamakkan jamakkan dijamak menjamak
+34	6534	terpesong	terpesong terpesongnya
+35	6535	pulas	pulas memulas dipulas
+36	6536	bidan	bidan membidankan
+37	6537	tangkai	tangkai tangkainya bertangkai
+38	6538	ketebalan	ketebalan ketebalannya berketebalan
+39	6539	fauna	fauna faunanya
+40	6540	kedut	kedut berkedut
+41	6541	kesaksian	kesaksian kesaksiannya kesaksianmu kesaksianku
+42	6542	sulaman	sulaman
+43	6543	seiras	seiras seirasnya
+44	6544	tulip	tulip
+45	6545	akreditasi	akreditasi diakreditasi diakreditasikan mengakreditasi
+46	6546	bilau	bilau bilaukan
+47	6547	dendang	dendang mendendangkan didendangkan dendangkan
+48	6548	tarbiah	tarbiah mentarbiah ditarbiah mentarbiahkan
+49	6549	pengaturan	pengaturan pengaturannya
+50	6550	aspirin	aspirin
+51	6551	hikmat	hikmat hikmatnya
+52	6552	muamalat	muamalat bermuamalat
+53	6553	literasi	literasi
+54	6554	fobia	fobia fobianya
+55	6555	budu	budu
+56	6556	didera	didera
+57	6557	paradigma	paradigma
+58	6558	tunggul	tunggul menungguli
+59	6559	kesopanan	kesopanan kesopananmu kesopananku
+60	6560	terpikat	terpikat
+61	6561	kijang	kijang
+62	6562	singkap	singkap menyingkap disingkap menyingkapkan singkapkan disingkapkan
+63	6563	sardin	sardin sardinnya
+64	6564	perumpamaan	perumpamaan perumpamaannya
+65	6565	penebusan	penebusan penebusannya
+66	6566	kidal	kidal
+67	6567	personel	personel
+68	6568	bucu	bucu berbucu
+69	6569	cempedak	cempedak
+70	6570	ihram	ihram berihram ihramnya
+71	6571	tambak	tambak menambak ditambak tambaklah bertambak
+72	6572	hilal	hilal hilali
+73	6573	menggubal	menggubal
+74	6574	perantaraan	perantaraan perantaraanmu
+75	6575	kancah	kancah
+76	6576	jera	jera jerai
+77	6577	seingat	seingat seingatku seingatnya
+78	6578	monumen	monumen
+79	6579	skuasy	skuasy
+80	6580	gambang	gambang
+81	6581	dipujuk	dipujuk
+82	6582	pemberhentian	pemberhentian pemberhentianku
+83	6583	keterbukaan	keterbukaan keterbukaannya
+84	6584	calang	calang
+85	6585	pencurian	pencurian pencuriannya
+86	6586	rawan	rawan merawan rawannya
+87	6587	konservatif	konservatif
+88	6588	keresahan	keresahan
+89	6589	perkaitan	perkaitan perkaitannya
+90	6590	lambakan	lambakan
+91	6591	bendang	bendang
+92	6592	luntur	luntur melunturkan meluntur lunturnya dilunturkan
+93	6593	akuarium	akuarium
+94	6594	anasir	anasir
+95	6595	lereng	lereng berlereng dilereng lerengnya
+96	6596	ketegasan	ketegasan ketegasannya
+97	6597	paruh	paruh paruhnya berparuh
+98	6598	penularan	penularan penularannya
+99	6599	langganan	langganan langganannya berlangganan
+100	6600	kebendaan	kebendaan

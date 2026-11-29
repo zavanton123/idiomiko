@@ -1,0 +1,100 @@
+1	9401	kerajang	kerajang
+2	9402	pemeluwapan	pemeluwapan
+3	9403	pembukuan	pembukuan pembukuannya
+4	9404	tempik	tempik bertempik
+5	9405	kuetiau	kuetiau
+6	9406	sepunya	sepunya
+7	9407	ceritera	ceritera
+8	9408	imejan	imejan
+9	9409	videografi	videografi
+10	9410	lurut	lurut melurut dilurut melurutkan
+11	9411	dekah	dekah berdekah
+12	9412	rial	rial
+13	9413	hering	hering
+14	9414	sais	sais bersais
+15	9415	empulur	empulur
+16	9416	litigasi	litigasi
+17	9417	kilas	kilas
+18	9418	nganga	nganga menganga
+19	9419	periklanan	periklanan
+20	9420	autoritarian	autoritarian
+21	9421	pancaroba	pancaroba
+22	9422	polistirena	polistirena
+23	9423	simbahan	simbahan
+24	9424	longan	longan
+25	9425	ujrah	ujrah
+26	9426	biduanita	biduanita
+27	9427	feminisme	feminisme
+28	9428	kima	kima
+29	9429	kamiran	kamiran
+30	9430	pinak	pinak
+31	9431	tampi	tampi menampi ditampi
+32	9432	kesatu	kesatu
+33	9433	kerelatifan	kerelatifan
+34	9434	jelak	jelak
+35	9435	sewajibnya	sewajibnya
+36	9436	serpih	serpih
+37	9437	ngilu	ngilu
+38	9438	tomboi	tomboi
+39	9439	sukun	sukun
+40	9440	buset	buset
+41	9441	rabuk	rabuk berabuk
+42	9442	parap	parap parapnya
+43	9443	kromium	kromium
+44	9444	fosfor	fosfor
+45	9445	ufti	ufti
+46	9446	juvenil	juvenil
+47	9447	kelentit	kelentit kelentitnya
+48	9448	ukulele	ukulele
+49	9449	mua	mua muanya
+50	9450	randik	randik
+51	9451	absurd	absurd
+52	9452	obsesif	obsesif
+53	9453	penunu	penunu
+54	9454	sangap	sangap sangapnya
+55	9455	lincir	lincir melincirkan melincir
+56	9456	menerung	menerung menerong
+57	9457	makrifat	makrifat
+58	9458	farinks	farinks
+59	9459	jizyah	jizyah
+60	9460	penyinaran	penyinaran
+61	9461	belau	belau
+62	9462	limas	limas
+63	9463	acik	acik
+64	9464	andartu	andartu
+65	9465	nyiur	nyiur
+66	9466	putat	putat
+67	9467	koyok	koyok
+68	9468	matra	matra
+69	9469	kucai	kucai
+70	9470	seerti	seerti
+71	9471	laici	laici
+72	9472	camca	camca
+73	9473	waalaikumussalam	waalaikumussalam
+74	9474	patio	patio
+75	9475	triniti	triniti
+76	9476	pion	pion
+77	9477	iridium	iridium
+78	9478	perdu	perdu
+79	9479	tomahan	tomahan
+80	9480	siok	siok
+81	9481	mortaliti	mortaliti
+82	9482	darihal	darihal
+83	9483	dewata	dewata
+84	9484	ekonometrik	ekonometrik
+85	9485	pahar	pahar
+86	9486	bustan	bustan bustani
+87	9487	ringkik	ringkik meringkik
+88	9488	banjo	banjo
+89	9489	plagiat	plagiat memplagiat
+90	9490	kendatipun	kendatipun
+91	9491	kebaratan	kebaratan
+92	9492	pilin	pilin berpilin
+93	9493	hadirat	hadirat
+94	9494	amenda	amenda menda
+95	9495	jelatang	jelatang
+96	9496	giang	giang
+97	9497	tuberkulosis	tuberkulosis
+98	9498	tonggeng	tonggeng menonggeng ditonggengkan
+99	9499	cepu	cepu
+100	9500	serebrum	serebrum

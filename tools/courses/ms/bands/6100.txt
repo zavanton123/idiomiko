@@ -1,100 +1,100 @@
-1	6001	perogol	perogolnya
-2	6002	muram	bermuram bermuramlah
-3	6003	umpat	diumpat mengumpat
-4	6004	ceri	mencerikan
-5	6005	terbaca	terbacanya
-6	6006	murka	dimurkai dimurkakan memurkai murkai murkanya
-7	6007	gaga	gagai
-8	6008	kolektif	kolektifku kolektifnya
-9	6009	peluncur	peluncurnya
-10	6010	tampuk	menampuk
-11	6011	profesionalisme	profesionalismenya
-12	6012	spektrum	berspektrum
-13	6013	sayu	sayunya
-14	6014	lingkup	dilingkupkan lingkupkan lingkuplah lingkupnya melingkup melingkupi melingkupkan
-15	6015	tandang	bertandang
-16	6016	bergolak	
-17	6017	ketabahan	ketabahannya
-18	6018	pemusnahan	pemusnahannya
-19	6019	rahmatullah	
-20	6020	tergendala	tergendalanya
-21	6021	sangkaan	sangkaanmu sangkaannya
-22	6022	nahu	nahunya
-23	6023	abjad	berabjad
-24	6024	congkak	
-25	6025	preskripsi	berpreskripsi dipreskripsi dipreskripsikan mempreskripsi mempreskripsikan preskripsinya
-26	6026	embun	berembun
-27	6027	setiba	setibanya
-28	6028	guam	guamnya
-29	6029	pendekar	
-30	6030	cucur	cucuri cucurilah cucurkan dicucuri mencucuri mencucurkan
-31	6031	hakis	dihakis menghakis menghakiskan
-32	6032	sentimental	
-33	6033	puyuh	
-34	6034	belalang	
-35	6035	kecundang	
-36	6036	syampu	bersyampu
-37	6037	tumpul	menumpulkan
-38	6038	lendir	berlendir lendirnya
-39	6039	tribunal	
-40	6040	mentol	mentolnya
-41	6041	terik	menerikkan teriknya
-42	6042	lusuh	dilusuh
-43	6043	mungkar	
-44	6044	pukal	berpukal dipukalkan
-45	6045	pot	potnya
-46	6046	selar	diselar menyelar
-47	6047	musafir	bermusafir
-48	6048	belian	beliannya
-49	6049	fius	fiusnya
-50	6050	ruam	beruam
-51	6051	kias	berkias dikiaskan kiasnya
-52	6052	pengiriman	pengirimannya
-53	6053	penjamin	penjaminnya
-54	6054	lintasan	lintasannya
-55	6055	ranjau	beranjau ranjaunya
-56	6056	traktor	traktornya
-57	6057	kalam	kalamnya kalampun
-58	6058	famili	familiku familinya
-59	6059	proposal	proposalmu proposalnya
-60	6060	uap	beruap menguap menguapkan
-61	6061	aur	
-62	6062	kejahilan	kejahilannya
-63	6063	kufur	mengkufuri mengkufurkan
-64	6064	penggantian	penggantiannya
-65	6065	gapai	digapai gapailah menggapai menggapaimu menggapainya
-66	6066	betis	betismu betisnya
-67	6067	pemancing	
-68	6068	grup	grupmu
-69	6069	belerang	
-70	6070	wau	
-71	6071	pusaran	pusarannya
-72	6072	voltan	bervoltan
-73	6073	hakiki	hakikinya
-74	6074	kendara	berkendara dikendarai kendarai mengendarai mengendarainya
-75	6075	museum	museumnya
-76	6076	pencernaan	pencernaannya
-77	6077	kepenatan	
-78	6078	samudera	
-79	6079	trilion	
-80	6080	penganiayaan	penganiayaannya
-81	6081	toreh	bertoreh ditoreh menoreh
-82	6082	cadar	
-83	6083	senantiasa	
-84	6084	pendingin	dipendingin pendinginnya
-85	6085	modus	
-86	6086	induksi	
-87	6087	palu	dipalu palukan palulah
-88	6088	selaput	berselaput diselaputi menyelaputi selaputi
-89	6089	sirah	
-90	6090	jubli	
-91	6091	penyeludup	penyeludupmu
-92	6092	aduk	adukkan adukkannya diaduk
-93	6093	kehausan	kehausanku kehausanmu
-94	6094	pengamatan	pengamatanku pengamatannya
-95	6095	metabolisme	bermetabolisme memetabolismekan metabolismenya
-96	6096	lecur	melecur melecurkan
-97	6097	palau	
-98	6098	inai	berinai
-99	6099	pengambilalihan	
-100	6100	percaturan	percaturannya
+1	6001	sua	sua bersua menyuakan disuakan suakan
+2	6002	sebatan	sebatan sebatanlah
+3	6003	keladi	keladi
+4	6004	tegah	tegah menegah ditegah menegahnya
+5	6005	lamaran	lamaran lamaranku lamarannya lamaranmu
+6	6006	keceriaan	keceriaan
+7	6007	bilis	bilis
+8	6008	aqiqah	aqiqah aqiqahkan diaqiqahkan mengaqiqahkan aqiqahnya
+9	6009	hakisan	hakisan
+10	6010	berpengetahuan	berpengetahuan
+11	6011	keguguran	keguguran
+12	6012	selisih	selisih berselisih diperselisihkan perselisihkan selisihnya menyelisihi
+13	6013	pancuran	pancuran
+14	6014	muafakat	muafakat bermuafakat dimuafakat
+15	6015	gulai	gulai
+16	6016	trip	trip
+17	6017	penarafan	penarafan penarafannya
+18	6018	kerak	kerak keraknya berkerak
+19	6019	tuli	tuli menuli
+20	6020	pakat	pakat berpakat
+21	6021	tulus	tulus tulusnya tuluslah
+22	6022	fiskal	fiskal fiskalnya
+23	6023	rona	rona berona merona
+24	6024	takbir	takbir bertakbir
+25	6025	kupon	kupon kuponnya berkupon
+26	6026	maraton	maraton
+27	6027	polemik	polemik berpolemik dipolemikkan mempolemikkan polemikkan
+28	6028	vokalis	vokalis vokalisnya vokalismu
+29	6029	mukjizat	mukjizat mukjizatnya
+30	6030	pegun	pegun terpegun dipegunkan
+31	6031	sulam	sulam disulami menyulam bersulam disulam bersulamkan disulamkan
+32	6032	tapa	tapa bertapa ditapa
+33	6033	kiasan	kiasan kiasannya
+34	6034	penjelajahan	penjelajahan penjelajahannya
+35	6035	talam	talam
+36	6036	resam	resam resamnya
+37	6037	sandwic	sandwic
+38	6038	baucar	baucar
+39	6039	kupang	kupang
+40	6040	katering	katering
+41	6041	rintis	rintis merintis dirintis
+42	6042	sukaneka	sukaneka
+43	6043	halusinasi	halusinasi berhalusinasi berhalusinasikan
+44	6044	seadanya	seadanya
+45	6045	pengudaraan	pengudaraan pengudaraannya
+46	6046	amaun	amaun amaunnya
+47	6047	liabiliti	liabiliti liabilitinya
+48	6048	ketumbuhan	ketumbuhan
+49	6049	sependapat	sependapat bersependapat
+50	6050	podium	podium
+51	6051	kenikmatan	kenikmatan kenikmatannya
+52	6052	manggis	manggis
+53	6053	rongga	rongga rongganya
+54	6054	putik	putik berputik memutikkan memutik
+55	6055	kapitalis	kapitalis
+56	6056	jingga	jingga jinggamu jingganya
+57	6057	loya	loya meloyakan meloya
+58	6058	asar	asar asari asarnya
+59	6059	luru	luru meluru
+60	6060	saguhati	saguhati
+61	6061	keretakan	keretakan keretakannya
+62	6062	ukhuwah	ukhuwah
+63	6063	kuntum	kuntum menguntum menguntumkan kuntumnya
+64	6064	berbudi	berbudi
+65	6065	sosioekonomi	sosioekonomi
+66	6066	antologi	antologi
+67	6067	pembekuan	pembekuan
+68	6068	sasterawan	sasterawan
+69	6069	katalog	katalog mengkatalog katalognya dikatalog mengkatalogkan
+70	6070	pembalut	pembalut pembalutnya pembalutku
+71	6071	sirip	sirip siripnya bersirip siripku siripmu
+72	6072	terkurung	terkurung
+73	6073	gimnasium	gimnasium
+74	6074	kader	kader kadernya
+75	6075	ranap	ranap meranapkan ranapkan meranapkannya
+76	6076	barangsiapa	barangsiapa
+77	6077	komuter	komuter
+78	6078	tokong	tokong
+79	6079	kemesraan	kemesraan
+80	6080	rabun	rabun
+81	6081	takungan	takungan
+82	6082	meteorologi	meteorologi
+83	6083	terpendam	terpendam
+84	6084	kemaafan	kemaafan kemaafannya
+85	6085	pembuluh	pembuluh pembuluhmu
+86	6086	kedekut	kedekut kedekutnya
+87	6087	tertunggak	tertunggak
+88	6088	perenang	perenang
+89	6089	pendahulu	pendahulu pendahulunya pendahuluku pendahulumu
+90	6090	telunjuk	telunjuk telunjuknya telunjukmu telunjukku
+91	6091	tergamak	tergamak tergamaknya tergamakkah
+92	6092	teri	teri terikan beteri meneri berteri
+93	6093	argus	argus arkus
+94	6094	hentak	hentak terhentak menghentak dihentak hentakkan menghentakkan
+95	6095	telapak	telapak telapakku
+96	6096	mengenepikan	mengenepikan mengenepikannya
+97	6097	meleset	meleset
+98	6098	kemasan	kemasan kemasannya
+99	6099	diagnostik	diagnostik berdiagnostik
+100	6100	tangkas	tangkas tangkasnya

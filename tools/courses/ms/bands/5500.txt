@@ -1,100 +1,100 @@
-1	5401	pembimbing	pembimbingku pembimbingnya
-2	5402	gelembung	bergelembung gelembungnya menggelembung
-3	5403	kawad	berkawad mengawadkan
-4	5404	intensif	berintensif berintensifkan
-5	5405	resap	diresapi meresap meresapi meresapkan meresapnya resapi resapkan
-6	5406	bedak	bedakkan berbedak membedak membedaki
-7	5407	bayan	bayani
-8	5408	tombol	tombolnya
-9	5409	lampin	lampinnya
-10	5410	graduasi	bergraduasi
-11	5411	semadi	bersemadi bersemadilah bersemadinya disemadikan
-12	5412	indera	inderaku
-13	5413	pemberitahuan	pemberitahuannya
-14	5414	domba	dombakan
-15	5415	nazar	bernazar dinazarkan nazari nazarku nazarmu nazarnya
-16	5416	ketupat	
-17	5417	bat	bati batkan
-18	5418	lawas	melawas melawaskan
-19	5419	universal	
-20	5420	berek	
-21	5421	muara	bermuara muaranya
-22	5422	kolaborasi	berkolaborasi kolaborasinya
-23	5423	sinis	sinisnya
-24	5424	aya	ayai
-25	5425	tika	dipertikai mempertikai mempertikainya pertikai tikai
-26	5426	monopoli	dimonopoli memonopoli memonopolinya
-27	5427	direktori	
-28	5428	naif	naiflah naifnya
-29	5429	teleskop	teleskopi teleskopku teleskopmu teleskopnya
-30	5430	station	
-31	5431	penderaan	
-32	5432	sirih	
-33	5433	kecepatan	kecepatanku kecepatanmu kecepatannya
-34	5434	faraj	farajnya
-35	5435	zuhur	zohor
-36	5436	tertanam	tertanamnya
-37	5437	sekelompok	
-38	5438	pengkritik	pengkritiknya
-39	5439	daku	
-40	5440	kenegaraan	kenegaraannya
-41	5441	aris	mengariskan
-42	5442	karbohidrat	berkarbohidrat karbohidratnya
-43	5443	dubur	didubur duburnya
-44	5444	kemeriahan	kemeriahannya
-45	5445	kancil	kancilnya
-46	5446	perkenalan	perkenalannya
-47	5447	ketaatan	ketaatannya
-48	5448	statik	
-49	5449	hijab	berhijab dihijab hijabi hijabnya menghijab
-50	5450	stik	stiknya
-51	5451	raka	meraka rakanya
-52	5452	pemanas	pemanasnya
-53	5453	tawa	mempertawakan mentawai tawai tawamu tawanya
-54	5454	salju	saljunya
-55	5455	lek	
-56	5456	molek	
-57	5457	awet	awetkan diawet diawetkan mengawet mengawetnya
-58	5458	ganjak	berganjak
-59	5459	suit	bersuit
-60	5460	kilau	berkilau mengkilau
-61	5461	pemetaan	
-62	5462	kebas	dikebas
-63	5463	setara	disetara disetarakan menyetarakan setaranya
-64	5464	ketidakadilan	
-65	5465	kondusif	
-66	5466	silinder	silindernya
-67	5467	lali	laliku lalinya melalikan
-68	5468	tauhu	tauhunya
-69	5469	bahang	bahangnya berbahang membahang
-70	5470	kemasyhuran	kemasyhurannya
-71	5471	keutuhan	keutuhannya
-72	5472	rentetan	
-73	5473	kejang	mengejang
-74	5474	saujana	
-75	5475	bah	bahi dibah
-76	5476	uja	menguja mengujakan ujakan
-77	5477	mustahak	mustahaknya
-78	5478	senonoh	senonohnya
-79	5479	tian	
-80	5480	hempas	berhempas dihempas dihempaskan hempaskan menghempas menghempaskan menghempasmu menghempasnya
-81	5481	marsyal	
-82	5482	laknat	dilaknat dilaknati laknatnya melaknat melaknati melaknatnya
-83	5483	cilik	
-84	5484	guni	berguni
-85	5485	human	humani
-86	5486	jahil	dijahilkan
-87	5487	gaung	bergaung gaungnya
-88	5488	aluminium	
-89	5489	hamper	
-90	5490	matriks	
-91	5491	meratap	meratapi meratapimu meratapinya merataplah
-92	5492	risik	berisik dirisik merisik
-93	5493	blues	
-94	5494	aud	audi
-95	5495	astronomi	
-96	5496	domain	domainnya
-97	5497	kelinci	kelincimu kelincinya
-98	5498	orkid	orkidnya
-99	5499	gantang	
-100	5500	kebaya	kebayakan
+1	5401	paksi	paksi berpaksikan berpaksi paksinya
+2	5402	progresif	progresif
+3	5403	angkara	angkara angkaranya
+4	5404	liberal	liberal meliberalkan liberalnya
+5	5405	percetakan	percetakan
+6	5406	demokratik	demokratik demokratiknya mendemokratikkan demokratikkah
+7	5407	pemeliharaan	pemeliharaan pemeliharaannya pemeliharaanmu
+8	5408	bermusuhan	bermusuhan
+9	5409	tunas	tunas bertunas menunaskan
+10	5410	keabadian	keabadian keabadiannya
+11	5411	curam	curam
+12	5412	penyedia	penyedia penyediakan penyedianya
+13	5413	produser	produser produsernya
+14	5414	denga	denga denganya dengamu dengakan dengaku
+15	5415	lipas	lipas
+16	5416	bermoral	bermoral
+17	5417	duli	duli perdulikan memperdulikan memperdulikanku memperdulikannya diperdulikan memperdulikanmu
+18	5418	tersohor	tersohor
+19	5419	pendorong	pendorong pendorongnya pendorongmu pendorongku
+20	5420	injap	injap injapnya
+21	5421	kepak	kepak mengepakkan mengepak kepakkan kepaknya berkepak
+22	5422	fasilitator	fasilitator fasi
+23	5423	taksiran	taksiran taksirannya
+24	5424	masyhur	masyhur dimasyhurkan masyhurnya memasyhurkan
+25	5425	lelongan	lelongan
+26	5426	penapisan	penapisan dipenapisan
+27	5427	sabotaj	sabotaj disabotaj
+28	5428	pengumpul	pengumpul
+29	5429	diagnosis	diagnosis didiagnosis mendiagnosis diagnosisnya diagnosismu
+30	5430	jambul	jambul
+31	5431	penindasan	penindasan
+32	5432	pes	pes berpes
+33	5433	presint	presint
+34	5434	penculik	penculik penculiknya
+35	5435	serong	serong menyerong
+36	5436	hidrogen	hidrogen hidrogennya
+37	5437	pejam	pejam pejamkan memejamkan dipejam memejam pejamkanlah dipejamkan
+38	5438	kabung	kabung berkabung mengabungkan kabungku berkabungmu
+39	5439	permaidani	permaidani
+40	5440	dokumentasi	dokumentasi mendokumentasikan didokumentasikan mendokumentasi didokumentasi
+41	5441	liur	liur liurnya meliurkan berliur
+42	5442	arteri	arteri arterinya
+43	5443	kecuaian	kecuaian kecuaiannya
+44	5444	rungutan	rungutan rungutanmu
+45	5445	penolakan	penolakan penolakannya
+46	5446	perenggan	perenggan
+47	5447	penyusunan	penyusunan penyusunannya
+48	5448	mercu	mercu
+49	5449	pelopor	pelopor dipelopori mempelopori dipeloporinya pelopornya mempeloporinya memelopori
+50	5450	penyenaraian	penyenaraian penyenaraiannya
+51	5451	pendiam	pendiam pendiamnya pendiamku
+52	5452	slip	slip slipnya
+53	5453	karma	karma karmanya karmaku
+54	5454	kemerosotan	kemerosotan kemerosotannya
+55	5455	ion	ion mengion berion
+56	5456	peramah	peramah
+57	5457	julat	julat berjulat julatnya
+58	5458	lumrah	lumrah lumrahnya
+59	5459	cengkaman	cengkaman cengkamannya
+60	5460	hikayat	hikayat
+61	5461	saka	saka
+62	5462	perangkaan	perangkaan perangkaannya
+63	5463	keampunan	keampunan keampunannya keampunanmu
+64	5464	kapur	kapur mengapur berkapur
+65	5465	kelola	kelola mengelola dikelolakan mengelolakan dikelola mengelolanya kelolakan
+66	5466	piatu	piatu piatunya
+67	5467	ujikaji	ujikaji diujikaji ujikajinya berujikaji
+68	5468	obesiti	obesiti
+69	5469	navigasi	navigasi dinavigasi menavigasikan menavigasi
+70	5470	viva	viva
+71	5471	belaka	belaka
+72	5472	sedalam	sedalam sedalamnya
+73	5473	lembik	lembik lembiklah melembikkan
+74	5474	habitat	habitat habitatnya berhabitat
+75	5475	radang	radang meradang
+76	5476	noda	noda menodai ternoda dinodai nodai dinoda menodainya menoda bernoda nodanya
+77	5477	luruh	luruh meluruh
+78	5478	tercicir	tercicir tercicirnya
+79	5479	faks	faks faksi difakskan fakskan difaks fakskannya
+80	5480	dermawan	dermawan dermawannya dermawani
+81	5481	galah	galah bergalah
+82	5482	perokok	perokok
+83	5483	duniawi	duniawi
+84	5484	cerewet	cerewet
+85	5485	keruntuhan	keruntuhan keruntuhannya
+86	5486	percikan	percikan percikannya berpercikan
+87	5487	emosional	emosional emosionalnya
+88	5488	besbol	besbol besbolnya
+89	5489	bakau	bakau bakaunya
+90	5490	keghairahan	keghairahan keghairahannya
+91	5491	penyamun	penyamun
+92	5492	jisim	jisim berjisim jisimnya
+93	5493	mikrofon	mikrofon bermikrofon
+94	5494	lebur	lebur meleburkan melebur dileburkan leburkan dilebur meleburku leburnya
+95	5495	lerai	lerai meleraikan terlerai dileraikan leraikan leraikannya meleraikannya dilerai melerai
+96	5496	abah	abah abahnya abahku
+97	5497	zaitun	zaitun
+98	5498	sufi	sufi
+99	5499	donat	donat donatnya
+100	5500	setimpal	setimpal setimpalnya

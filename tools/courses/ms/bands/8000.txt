@@ -1,100 +1,100 @@
-1	7901	pembasmi	
-2	7902	ruh	ruhi ruhnya
-3	7903	satwa	sato
-4	7904	pengangkat	pengangkatnya
-5	7905	diagnosa	didiagnosa mendiagnosa
-6	7906	sib	
-7	7907	depresi	
-8	7908	wana	berwana
-9	7909	keibuan	keibuannya
-10	7910	sirat	disiratkan menyiratkan siratkan
-11	7911	penisilin	
-12	7912	penghilang	
-13	7913	tualang	bertualang
-14	7914	sukat	bersukat disukat menyukat
-15	7915	rias	merias riasnya
-16	7916	pelet	
-17	7917	onar	
-18	7918	impuls	
-19	7919	vaksinasi	
-20	7920	penerang	
-21	7921	intonasi	intonasinya
-22	7922	pengosongan	
-23	7923	terendam	
-24	7924	toleran	
-25	7925	inferensi	
-26	7926	hipertensi	
-27	7927	munsyi	
-28	7928	gempal	
-29	7929	adjektif	
-30	7930	mikrob	
-31	7931	koc	koci
-32	7932	lateks	
-33	7933	automasi	berautomasi diautomasikan mengautomasikan
-34	7934	kafilah	kafilahmu
-35	7935	kerendahan	kerendahannya
-36	7936	verifikasi	diverifikasi memverifikasi
-37	7937	antah	berantah
-38	7938	curian	curiannya
-39	7939	penggembala	
-40	7940	francaisor	
-41	7941	instruksional	
-42	7942	manhaj	manhaji
-43	7943	perlepasan	
-44	7944	piket	berpiket
-45	7945	entrepreneur	
-46	7946	autobiografi	
-47	7947	tripod	
-48	7948	taksir	ditaksir ditaksirkan menaksir mentaksir
-49	7949	bundle	
-50	7950	kekaguman	kekagumannya
-51	7951	riben	beriben
-52	7952	singki	
-53	7953	ketelitian	ketelitianmu ketelitiannya
-54	7954	kebatinan	kebatinannya
-55	7955	kumur	berkumur berkumurlah
-56	7956	penyempurnaan	penyempurnaannya
-57	7957	igauan	igauannya
-58	7958	kelepasan	
-59	7959	gayung	
-60	7960	spiral	
-61	7961	bahana	bahananya membahana
-62	7962	nuansa	bernuansa
-63	7963	terusik	
-64	7964	rajawali	
-65	7965	gerigi	bergerigi geriginya
-66	7966	asai	berasai
-67	7967	sedimen	
-68	7968	pengimbang	
-69	7969	kempis	dikempiskan kempiskan mengempis mengempiskan
-70	7970	basil	
-71	7971	menyanggah	menyanggahi menyanggahnya
-72	7972	andalas	
-73	7973	popi	
-74	7974	bumbu	bumbunya dibumbu dibumbui membumbui
-75	7975	leceh	dilecehkan diperlecehkan lecehkan melecehkan melecehkanmu melecehkannya memperlecehkan
-76	7976	beringin	
-77	7977	mesjid	
-78	7978	temuan	temuanku
-79	7979	penjudi	
-80	7980	ginekologi	
-81	7981	alter	
-82	7982	relung	
-83	7983	pengayaan	
-84	7984	sori	
-85	7985	peleburan	peleburannya
-86	7986	meritokrasi	
-87	7987	kopitiam	
-88	7988	fasakh	memfasakhkan
-89	7989	talkin	mentalkinkan
-90	7990	lobang	berlobang lobangnya
-91	7991	baiduri	
-92	7992	balung	
-93	7993	yoyo	
-94	7994	berdampingan	
-95	7995	engsel	berengsel engselnya
-96	7996	weh	
-97	7997	malaka	
-98	7998	bingkisan	
-99	7999	monolog	bermonolog
-100	8000	sopir	sopirku sopirmu sopirnya
+1	7901	petempatan	petempatan
+2	7902	penghidupan	penghidupan penghidupannya
+3	7903	gantungan	gantungan bergantungan bergantunganlah menggantungan
+4	7904	vandalisme	vandalisme
+5	7905	senegara	senegara senegaranya
+6	7906	lontarkan	lontarkan lontarkannya melontarkankan
+7	7907	jolokan	jolokan
+8	7908	peribumi	peribumi
+9	7909	tertubuhnya	tertubuhnya
+10	7910	plum	plum
+11	7911	pancaindera	pancaindera
+12	7912	sepertiga	sepertiga sepertiganya
+13	7913	jintan	jintan jintannya
+14	7914	nifas	nifas nifasnya
+15	7915	sawi	sawi
+16	7916	lumur	lumur lumurkan dilumuri melumurkan melumuri dilumur berlumur lumurkanlah dilumurkan melumurkannya
+17	7917	ketum	ketum
+18	7918	neurologi	neurologi
+19	7919	pemuka	pemuka pemukamu
+20	7920	buruj	buruj
+21	7921	bubuk	bubuk bubuknya
+22	7922	defensif	defensif
+23	7923	musykil	musykil memusykilkan
+24	7924	unggas	unggas
+25	7925	ketulusan	ketulusan
+26	7926	penebat	penebat
+27	7927	babun	babun babunmu
+28	7928	rembang	rembang berembang
+29	7929	trisula	trisula
+30	7930	cerek	cerek cereklah
+31	7931	sejiwa	sejiwa sejiwanya
+32	7932	senada	senada bersenada
+33	7933	sehati	sehati sehatimu
+34	7934	ukhwah	ukhwah
+35	7935	imarah	imarah mengimarahkan diimarahkan mengimarah mengimarahkannya
+36	7936	degan	degan
+37	7937	sekembalinya	sekembalinya
+38	7938	kekusutan	kekusutan
+39	7939	serangkai	serangkai
+40	7940	jentik	jentik menjentik menjentiknya jentikkan menjentikkan
+41	7941	pelatuk	pelatuk pelatuknya
+42	7942	tempang	tempang
+43	7943	kalang	kalang berkalang
+44	7944	pinta	pinta dipinta pintanya pintalah
+45	7945	peraih	peraih
+46	7946	mensabotaj	mensabotaj mensabotajnya
+47	7947	buntut	buntut membuntuti membuntutiku buntuti dibuntuti buntutnya membuntutinya
+48	7948	sehektar	sehektar
+49	7949	dietetik	dietetik
+50	7950	khairat	khairat
+51	7951	glasier	glasier
+52	7952	beranang	beranang
+53	7953	biodiesel	biodiesel
+54	7954	pendeposit	pendeposit pendepositnya
+55	7955	sauda	sauda
+56	7956	kepahitan	kepahitan kepahitannya
+57	7957	mimbar	mimbar mimbarnya
+58	7958	perusuh	perusuh
+59	7959	lengkungan	lengkungan lengkungannya
+60	7960	bengkung	bengkung berbengkung
+61	7961	dandang	dandang
+62	7962	sedetik	sedetik sedetikpun
+63	7963	alga	alga
+64	7964	kenai	kenai
+65	7965	bongak	bongak bongok
+66	7966	penundaan	penundaan penundaannya
+67	7967	kiat	kiat mengiatkan kiatnya
+68	7968	lekuk	lekuk berlekuk
+69	7969	wataniah	wataniah
+70	7970	kiwi	kiwi
+71	7971	amboi	amboi
+72	7972	perumah	perumah perumahnya
+73	7973	berduaan	berduaan
+74	7974	peminjaman	peminjaman
+75	7975	kepartian	kepartian
+76	7976	poliklinik	poliklinik
+77	7977	pemberat	pemberat pemberatnya
+78	7978	penyataan	penyataan
+79	7979	hierarki	hierarki berhierarki
+80	7980	kugiran	kugiran
+81	7981	beragam	beragam
+82	7982	kesepaduan	kesepaduan
+83	7983	tarekat	tarekat
+84	7984	lenyek	lenyek dilenyek lenyekkan melenyek
+85	7985	sista	sista
+86	7986	sinematografi	sinematografi
+87	7987	menyorokkan	menyorokkan menyorokkannya
+88	7988	timbal	timbal bertimbal ditimbal menimbal
+89	7989	isipadu	isipadu isipadunya berisipadu
+90	7990	kemestian	kemestian
+91	7991	pendayung	pendayung
+92	7992	tergamam	tergamam
+93	7993	kultus	kultus kultusnya
+94	7994	menghafaz	menghafaz menghafaznya
+95	7995	pewujudan	pewujudan
+96	7996	wusyu	wusyu wushu wushuku
+97	7997	jejambat	jejambat
+98	7998	silu	silu
+99	7999	setong	setong
+100	8000	kahak	kahak berkahak

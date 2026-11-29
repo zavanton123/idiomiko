@@ -1,100 +1,100 @@
-1	4501	siksa	disiksa menyiksa menyiksakan menyiksaku menyiksamu menyiksanya siksanya
-2	4502	selendang	berselendang selendangmu
-3	4503	piagam	berpiagam dipiagamkan piagamnya
-4	4504	kelamin	berkelamin kelaminmu kelaminnya
-5	4505	majistret	
-6	4506	tersumbat	tersumbatnya
-7	4507	pembaziran	
-8	4508	cabul	dicabul dicabuli mencabul mencabuli mencabulnya
-9	4509	buntu	buntunya membuntukan
-10	4510	pangkal	dipangkal pangkalnya
-11	4511	kesempurnaan	kesempurnaannya
-12	4512	setem	bersetem setemku
-13	4513	gemuruh	bergemuruh
-14	4514	insaf	diinsafi insafi insafilah insaflah menginsafi menginsafinya menginsafkan
-15	4515	sarat	saratkan
-16	4516	ghairah	berghairah ghairahnya mengghairahkan
-17	4517	batalion	berbatalion
-18	4518	kaunselor	
-19	4519	tren	bertren
-20	4520	gencatan	
-21	4521	produktif	
-22	4522	tampal	bertampal ditampal ditampalkan menampal menampalkan menampalkannya menampalnya tampalkan tampalkannya tampalnya
-23	4523	rangsangan	
-24	4524	asisten	asistenku asistenmu asistennya
-25	4525	dobi	dobinya mendobi
-26	4526	pesisir	
-27	4527	dusun	
-28	4528	klasifikasi	diklasifikasi diklasifikasikan diklasifikasikannya klasifikasikan mengklasifikasi mengklasifikasikan mengklasifikasikannya
-29	4529	penyair	penyairnya
-30	4530	penganalisis	penganalisisku
-31	4531	royal	
-32	4532	senat	
-33	4533	sekala	bersekala sekalai
-34	4534	acu	acukan acukannya diacu diacukan mengacu mengacukan
-35	4535	abstrak	diabstrak mengabstrak
-36	4536	kemurungan	
-37	4537	stres	stresnya
-38	4538	cenderamata	
-39	4539	awek	awekku aweknya
-40	4540	terkumpul	terkumpulnya
-41	4541	kicap	
-42	4542	obor	obornya
-43	4543	pelaut	pelautku
-44	4544	kecilan	
-45	4545	karun	karunkah karunku karunnya
-46	4546	kepulauan	
-47	4547	agihan	agihannya
-48	4548	melancong	melancongkah
-49	4549	patriotik	patriotiknya
-50	4550	kerani	
-51	4551	gugup	gugupnya
-52	4552	tuisyen	
-53	4553	pungut	dipungut dipungutnya memungut memungutnya pungutnya
-54	4554	berpuluh	
-55	4555	bingkai	berbingkai bingkainya dibingkai dibingkaikan membingkai membingkaikan
-56	4556	pelacuran	
-57	4557	konvensional	
-58	4558	perkiraan	perkiraanku perkiraanmu perkiraannya
-59	4559	tergelincir	tergelincirlah tergelincirnya
-60	4560	terkutuk	terkutuklah terkutuknya
-61	4561	kaliber	berkaliber
-62	4562	patik	
-63	4563	terperdaya	terpedaya
-64	4564	transit	
-65	4565	form	
-66	4566	bakul	bakulmu bakulnya dibakul
-67	4567	sambilan	sambilannya
-68	4568	lulusan	lulusannya
-69	4569	pendahuluan	
-70	4570	mutasi	bermutasi dimutasi dimutasikan memutasi memutasikan mutasinya
-71	4571	firaun	
-72	4572	pengkaji	
-73	4573	uda	
-74	4574	kabus	berkabus berkabuslah kabusnya
-75	4575	penyesalan	penyesalanku penyesalannya
-76	4576	muslihat	bermuslihat muslihatnya
-77	4577	utuh	mengutuhkan
-78	4578	penyembuhan	penyembuhannya
-79	4579	partikel	partikelnya
-80	4580	fuad	
-81	4581	degup	berdegup degupnya
-82	4582	siku	menyiku sikuku sikumu sikunya
-83	4583	tindas	ditindas menindas menindasku menindasnya
-84	4584	petua	dipetua petuanya
-85	4585	kelam	kelamnya kelampun mengelami
-86	4586	terkecuali	
-87	4587	semuka	bersemuka bersemukalah menyemukakan
-88	4588	tenis	tenisnya
-89	4589	manik	bermanik
-90	4590	wangian	berwangian wangianku wangianmu wangiannya
-91	4591	acuan	acuannya beracuan beracuankan
-92	4592	kredibiliti	berkredibiliti kredibilitinya
-93	4593	gentar	gentarlah menggentarkan
-94	4594	suram	suramnya
-95	4595	busur	busurnya
-96	4596	terendah	
-97	4597	keemasan	keemasannya
-98	4598	hangus	dihanguskan hanguskan hanguskannya hanguslah menghanguskan menghanguskannya
-99	4599	titi	meniti titikan
-100	4600	arkeologi	
+1	4501	semai	semai menyemai disemai menyemaikan disemaikan semaikan menyemainya
+2	4502	sekretariat	sekretariat sekretariatnya
+3	4503	telaga	telaga telaganya
+4	4504	kebawah	kebawah
+5	4505	sentimen	sentimen sentimennya sentimenmu
+6	4506	selubung	selubung menyelubungi diselubungi berselubung selubungi menyelubunginya selubungkan
+7	4507	sensasi	sensasi disensasikan sensasinya sensasikan sensasimu disensasi sensasikannya
+8	4508	pengintip	pengintip pengintipnya
+9	4509	aroma	aroma aromanya beraroma aromaku aromamu
+10	4510	cergas	cergas mencergaskan cergaskan cergasnya cergasi
+11	4511	karaoke	karaoke berkaraoke
+12	4512	interaktif	interaktif berinteraktif
+13	4513	geografi	geografi geografinya geografiku
+14	4514	maritim	maritim
+15	4515	tunjang	tunjang bertunjangkan ditunjangi menunjangi menunjang bertunjang tunjangnya
+16	4516	kutu	kutu berkutu kutunya
+17	4517	penghubung	penghubung penghubungnya penghubungku
+18	4518	serat	serat berserat seratnya serati menyeratnya
+19	4519	kerbau	kerbau kerbaunya
+20	4520	muktamar	muktamar muktamarnya bermuktamar
+21	4521	bendahari	bendahari bendaharinya
+22	4522	berpanjangan	berpanjangan
+23	4523	syahid	syahid
+24	4524	kutub	kutub mengutub
+25	4525	selekoh	selekoh diselekoh berselekoh selekohnya
+26	4526	penyeludupan	penyeludupan
+27	4527	zarah	zarah zarahnya
+28	4528	orbit	orbit mengorbit orbitnya mengorbitkan mengorbitnya
+29	4529	buih	buih berbuih buihnya buihkan dibuihkan membuih buihlah
+30	4530	asma	asma asmanya
+31	4531	kenyang	kenyang mengenyangkan kenyangnya kenyangkan kenyanglah kenyangkanlah
+32	4532	maki	maki memaki dimaki memakinya makilah memakimu
+33	4533	bayu	bayu membayu bayunya berbayu
+34	4534	sengsara	sengsara sengsaranya sengsaralah sengsarakan
+35	4535	kaku	kaku kakukan kakunya berkaku
+36	4536	ludah	ludah meludah meludahi ludahnya diludah ludahi ludahkannya berludah meludahkan ludahkan diludahkan meludahmu
+37	4537	pengeboman	pengeboman pengebomannya
+38	4538	parang	parang parangnya berparang
+39	4539	tembung	tembung bertembung
+40	4540	pidato	pidato berpidato pidatonya pidatoku pidatomu
+41	4541	perlantikan	perlantikan perlantikannya
+42	4542	tas	tas tasnya tasku tasmu tasi
+43	4543	kebesaran	kebesaran kebesarannya kebesaranku kebesaranmu
+44	4544	kesusasteraan	kesusasteraan kesusasteraanmu
+45	4545	peraduan	peraduan
+46	4546	perintis	perintis perintisnya perintisku
+47	4547	permusuhan	permusuhan permusuhannya permusuhanmu
+48	4548	kapsul	kapsul kapsulnya dikapsul
+49	4549	karyawan	karyawan karyawannya karyawanmu karyawanku
+50	4550	cuai	cuai cuailah mencuaikan cuainya
+51	4551	akauntan	akauntan akauntannya akauntanku akauntanmu
+52	4552	keburukan	keburukan keburukannya keburukanku
+53	4553	kera	kera kerai keramu
+54	4554	berkekalan	berkekalan
+55	4555	lambung	lambung melambung dilambung melambungkan lambungkan dilambungkan lambungkannya melambungku lambungku
+56	4556	butik	butik butiknya
+57	4557	mekar	mekar bermekar memekar mekarnya mekarkan memekarkan
+58	4558	lunas	lunas melunaskan dilunaskan lunaskan melunasi melunaskannya berlunaskan dilunasi melunas dilunaskannya lunaskannya melunasinya
+59	4559	bait	bait baitnya baiti
+60	4560	intelek	intelek inteleknya berintelek
+61	4561	penderma	penderma pendermanya pendermaku pendermamu
+62	4562	suap	suap suapkan menyuap disuap menyuapkan disuapkan menyuapku suapnya bersuap menyuapnya menyuapmu suapi suaplah
+63	4563	imaginasi	imaginasi berimaginasi imaginasinya imaginasiku imaginasikan diimaginasikan imaginasimu
+64	4564	padanan	padanan berpadanan padanannya
+65	4565	pengubahsuaian	pengubahsuaian
+66	4566	utus	utus mengutus diutuskan diutus mengutuskan mengutusmu utuskan mengutusku berutus mengutusnya mengutuskanku diutusnya mengutuskanmu
+67	4567	juru	juru menjuru
+68	4568	aurat	aurat auratnya auratmu
+69	4569	timba	timba menimba ditimba ditimbanya timbalah
+70	4570	kebuluran	kebuluran
+71	4571	banglo	banglo
+72	4572	tekun	tekun menekuni ditekuni bertekun
+73	4573	dalil	dalil dalilnya berdalilkan berdalil
+74	4574	tatkala	tatkala
+75	4575	suruhan	suruhan suruhannya suruhanmu suruhanku
+76	4576	berang	berang memberangkan
+77	4577	pemanah	pemanah pemanahnya
+78	4578	kompas	kompas kompasmu kompasku kompasnya
+79	4579	saringan	saringan saringannya
+80	4580	bebanan	bebanan bebanannya
+81	4581	peredaran	peredaran peredarannya
+82	4582	rangkul	rangkul merangkul dirangkul merangkulnya dirangkulnya merangkulmu rangkullah merangkulku
+83	4583	getar	getar bergetar menggetarkan digetarkan getarkan getarkannya menggetar
+84	4584	usang	usang usangnya
+85	4585	penggerak	penggerak penggeraknya
+86	4586	tilam	tilam bertilam bertilamkan tilammu
+87	4587	ukiran	ukiran ukirannya berukiran
+88	4588	yen	yen yeni
+89	4589	tembakau	tembakau tembakaunya
+90	4590	alahan	alahan
+91	4591	muak	muak muaklah
+92	4592	garang	garang garangnya
+93	4593	jeruk	jeruk menjeruk dijeruk jeruknya berjeruk
+94	4594	teramat	teramat teramatlah
+95	4595	dividen	dividen dividennya
+96	4596	implikasi	implikasi implikasinya berimplikasi
+97	4597	tertua	tertua tertuanya
+98	4598	optimum	optimum mengoptimumkan dioptimumkan mengoptimum optimumkan optimumnya
+99	4599	geli	geli menggelikan gelinya gelilah menggelikannya gelikan
+100	4600	hasut	hasut menghasut dihasut menghasutnya

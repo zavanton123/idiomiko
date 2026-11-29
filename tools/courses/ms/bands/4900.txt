@@ -1,100 +1,100 @@
-1	4801	ajal	ajalku ajalmu ajalnya
-2	4802	toksik	bertoksik toksiknya
-3	4803	lauk	berlauk berlaukkan lauknya
-4	4804	azimat	azimatnya
-5	4805	tebang	ditebang ditebangkan menebang menebangkan menebangnya tebangnya
-6	4806	prestij	berprestij
-7	4807	iktibar	beriktibar iktibarnya
-8	4808	les	lesi
-9	4809	gading	bergading gadingnya
-10	4810	nostalgia	bernostalgia nostalgianya
-11	4811	berkhasiat	
-12	4812	nurani	nuraniku nuranimu nuraninya
-13	4813	pemangku	pemangkunya
-14	4814	sekata	
-15	4815	dilema	dilemaku dilemanya
-16	4816	sena	
-17	4817	sep	persepi
-18	4818	yasmin	
-19	4819	jilid	berjilid dijilid dijilidkan menjilid
-20	4820	bermata	
-21	4821	berazam	berazamlah
-22	4822	sawan	sawannya
-23	4823	ranting	rantingnya
-24	4824	memudaratkan	memudaratkannya
-25	4825	bedebah	
-26	4826	dengus	berdengus mendengus
-27	4827	bahar	bahari
-28	4828	konsesi	
-29	4829	salim	salimi
-30	4830	kosmetik	kosmetikmu
-31	4831	fasih	
-32	4832	dangdut	
-33	4833	mercun	mercunnya
-34	4834	pangkuan	dipangkuan dipangkuanku dipangkuanmu pangkuanku pangkuanmu pangkuannya
-35	4835	kumbahan	kumbahanlah
-36	4836	pap	papi
-37	4837	saku	sakuku sakumu sakunya
-38	4838	pulut	
-39	4839	karpet	dikarpet karpetku karpetmu karpetnya
-40	4840	pemotongan	pemotongannya
-41	4841	kuna	kunai menguna mengunakan mengunakannya
-42	4842	bagasi	bagasiku bagasinya
-43	4843	pendakian	
-44	4844	cermat	bercermat cermatlah mencermati
-45	4845	pembayar	
-46	4846	biola	biolanya
-47	4847	automotif	
-48	4848	laras	berlaras dilaras dilaraskan laraskan larasnya melaras melaraskan melaraskannya
-49	4849	pelapis	pelapisnya
-50	4850	antibiotik	
-51	4851	alaf	
-52	4852	efisien	
-53	4853	solar	solarnya
-54	4854	prima	
-55	4855	koi	
-56	4856	tutorial	
-57	4857	snek	
-58	4858	jalinan	
-59	4859	kompetitif	
-60	4860	petikan	petikanku petikannya
-61	4861	jebat	jebatkah
-62	4862	letusan	letusannya
-63	4863	penyingkiran	penyingkirannya
-64	4864	tar	bertar ditar mengetarkan
-65	4865	pembacaan	pembacaannya
-66	4866	gita	
-67	4867	syarahan	bersyarahan syarahankah syarahannya
-68	4868	bunian	
-69	4869	serabut	berserabut menyerabut menyerabutkan serabutnya
-70	4870	poligami	berpoligami
-71	4871	pinggul	pinggulku pinggulmu pinggulnya
-72	4872	gim	gimnya
-73	4873	skirt	berskirt skirtnya
-74	4874	bit	
-75	4875	perincian	berperincian perinciannya
-76	4876	persona	mempersona mempersonakan mempersonakankah personai
-77	4877	rakit	berakit dirakit merakit merakitnya rakitku rakitnya
-78	4878	jemu	jemukan menjemukan
-79	4879	berkebolehan	
-80	4880	ibunda	ibundanya
-81	4881	akad	akadlah berakad diakad mengakad
-82	4882	tatabahasa	tatabahasanya
-83	4883	survey	
-84	4884	kaset	kasetmu kasetnya
-85	4885	maharani	
-86	4886	perawatan	perawatannya
-87	4887	lapuk	lapuknya
-88	4888	alas	alasi alaskan alasnya beralas beralaskan dialas dialaskan mengalas
-89	4889	tempa	ditempa ditempakan menempa
-90	4890	mah	mahi mahku mahpun
-91	4891	jerawat	berjerawat jerawatnya
-92	4892	laga	berlaga dilagakan lagakan lagakannya melaga melagakan
-93	4893	pujaan	pujaanku pujaannya
-94	4894	perhutanan	
-95	4895	lintah	
-96	4896	porno	pornomu pornonya
-97	4897	eksploitasi	dieksploitasi dieksploitasikan mengeksploitasi mengeksploitasikan mengeksploitasinya
-98	4898	mendatang	
-99	4899	riak	beriak riaknya
-100	4900	kening	berkening dikening keningku keningmu keningnya
+1	4801	pendahuluan	pendahuluan
+2	4802	mutasi	mutasi bermutasi dimutasi dimutasikan memutasikan memutasi mutasinya
+3	4803	firaun	firaun
+4	4804	kecergasan	kecergasan kecergasannya
+5	4805	pengkaji	pengkaji
+6	4806	kabus	kabus berkabus berkabuslah kabusnya
+7	4807	penyesalan	penyesalan penyesalanku penyesalannya
+8	4808	muslihat	muslihat muslihatnya bermuslihat
+9	4809	utuh	utuh mengutuhkan
+10	4810	penyembuhan	penyembuhan penyembuhannya
+11	4811	partikel	partikel partikelnya
+12	4812	degup	degup berdegup degupnya
+13	4813	siku	siku menyiku sikuku sikunya sikumu
+14	4814	membanteras	membanteras membanterasnya membanteraskan
+15	4815	ekspo	ekspo
+16	4816	tindas	tindas menindas ditindas menindasnya menindasku
+17	4817	petua	petua petuanya dipetua
+18	4818	kelam	kelam mengelami kelamnya kelampun
+19	4819	terkecuali	terkecuali
+20	4820	semuka	semuka bersemuka menyemukakan bersemukalah
+21	4821	tenis	tenis tenisnya
+22	4822	perwatakan	perwatakan berperwatakan perwatakannya
+23	4823	manik	manik bermanik
+24	4824	wangian	wangian wangiannya wangianmu berwangian wangianku
+25	4825	acuan	acuan acuannya beracuan beracuankan
+26	4826	lakaran	lakaran lakarannya
+27	4827	kredibiliti	kredibiliti kredibilitinya berkredibiliti
+28	4828	gentar	gentar menggentarkan gentarlah
+29	4829	legar	legar berlegar legarnya
+30	4830	syura	syura
+31	4831	suram	suram suramnya
+32	4832	sepit	sepit tersepit menyepit bersepit disepit sepitkan
+33	4833	pengauditan	pengauditan
+34	4834	busur	busur busurnya
+35	4835	tauliah	tauliah bertauliah ditauliahkan ditauliah mentauliahkan mentauliah
+36	4836	terendah	terendah
+37	4837	kaut	kaut mengaut dikaut
+38	4838	keemasan	keemasan keemasannya
+39	4839	guaman	guaman guamannya
+40	4840	hangus	hangus menghanguskan hanguskan hanguskannya hanguslah dihanguskan menghanguskannya
+41	4841	titi	titi meniti titikan
+42	4842	arkeologi	arkeologi
+43	4843	proaktif	proaktif
+44	4844	sesawang	sesawang sesawangnya
+45	4845	murung	murung bermurung
+46	4846	lebam	lebam lebamnya lebamkan
+47	4847	asnaf	asnaf asnafnya
+48	4848	bintik	bintik berbintik
+49	4849	jasmani	jasmani jasmaninya
+50	4850	gelut	gelut bergelut bergelutlah
+51	4851	huraikan	huraikan menghuraikan dihuraikan menghuraikannya dihuraikannya
+52	4852	kalung	kalung kalungnya dikalungkan kalungkan berkalung kalungku mengalungkan dikalung dikalungnya kalungmu berkalungkan
+53	4853	titis	titis menitiskan menitis titiskan dititiskan menitiskannya
+54	4854	konvokesyen	konvokesyen konvokesyennya
+55	4855	perkakasan	perkakasan perkakasannya
+56	4856	wap	wap mengewap wapnya mengewapkan diwapkan berwap wapkan
+57	4857	kemeja	kemeja berkemeja kemejamu kemejanya kemejaku
+58	4858	berak	berak terberak
+59	4859	pengemis	pengemis
+60	4860	sivil	sivil
+61	4861	pinggiran	pinggiran
+62	4862	persada	persada dipersada mempersada
+63	4863	keikhlasan	keikhlasan keikhlasannya
+64	4864	tangisan	tangisan tangisannya tangisanmu tangisanku
+65	4865	gema	gema bergema menggema gemanya menggemakan bergemalah gemakan
+66	4866	rahang	rahang rahangnya rahangku rahangmu berahang
+67	4867	semalaman	semalaman
+68	4868	peranginan	peranginan
+69	4869	pengawalan	pengawalan pengawalannya berpengawalan
+70	4870	beliung	beliung beliungku
+71	4871	murtad	murtad memurtadkan dimurtadkan
+72	4872	kilo	kilo sekilo berkilo kilonya
+73	4873	kesengsaraan	kesengsaraan kesengsaraannya
+74	4874	kuali	kuali
+75	4875	transmisi	transmisi transmisinya mentransmisi
+76	4876	pelari	pelari pelarikan
+77	4877	penciptaan	penciptaan penciptaannya
+78	4878	derhaka	derhaka menderhaka menderhakai derhakanya
+79	4879	sanjung	sanjung disanjung menyanjung disanjungi menyanjungi sanjungi menyanjunginya
+80	4880	cakar	cakar mencakar dicakar cakarnya cakarmu cakarku mencakarku mencakarmu
+81	4881	ulangan	ulangan berulangan ulangannya
+82	4882	lalai	lalai melalaikan dilalaikan lalainya lalaikan melalai melalaikannya
+83	4883	darjat	darjat darjatnya darjatmu berdarjat
+84	4884	azab	azab azabnya diazab mengazab diazabkan mengazabkan
+85	4885	sengal	sengal seng sengalnya
+86	4886	kepanasan	kepanasan kepanasannya
+87	4887	pembiakan	pembiakan pembiakannya
+88	4888	keropok	keropok keropoknya
+89	4889	meteor	meteor
+90	4890	sinonim	sinonim disinonimkan sinonimnya bersinonim
+91	4891	rendang	rendang merendang
+92	4892	kesediaan	kesediaan kesediaannya
+93	4893	penyewa	penyewa berpenyewa penyewanya
+94	4894	keris	keris kerisnya kerisi
+95	4895	peladang	peladang
+96	4896	celik	celik mencelikkan dicelikkan celikkan
+97	4897	cincang	cincang dicincang mencincang cincangnya mencincangnya cincangkan
+98	4898	sensor	sensor sensornya sensorku
+99	4899	milo	milo
+100	4900	keperibadian	keperibadian keperibadiannya berkeperibadian keperibadianmu keperibadianku

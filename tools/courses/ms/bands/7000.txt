@@ -1,100 +1,100 @@
-1	6901	jambak	berjambak dijambaki menjambaki
-2	6902	pencucian	
-3	6903	bebal	bebalnya membebalkan
-4	6904	pasrah	pasrahkan
-5	6905	kapasitor	
-6	6906	kedutan	kedutannya
-7	6907	macan	macannya
-8	6908	sisik	bersisik sisiknya
-9	6909	kobar	berkobar berkobarnya dikobarkan mengobarkan
-10	6910	bengis	
-11	6911	tapai	ditapai ditapaikan menapai
-12	6912	nyanyuk	nyanyukkah
-13	6913	isap	mengisap mengisapnya
-14	6914	kastil	kastilku kastilnya
-15	6915	badam	
-16	6916	demografi	demografinya
-17	6917	penggalian	
-18	6918	mengebumikan	mengebumikannya
-19	6919	regang	diregang diregangkan meregang meregangkan regangkan
-20	6920	tadarus	bertadarus
-21	6921	sukuk	
-22	6922	bawal	
-23	6923	eks	
-24	6924	klise	
-25	6925	belimbing	
-26	6926	keenakan	keenakannya
-27	6927	sanubari	disanubari sanubarinya
-28	6928	gaharu	
-29	6929	kelegaan	
-30	6930	ekzos	ekzosnya
-31	6931	penyelenggara	
-32	6932	kekalutan	
-33	6933	bubu	
-34	6934	foya	berfoya
-35	6935	lumat	dilumat dilumatkan lumatkan
-36	6936	ketrampilan	berketrampilan
-37	6937	kemunduran	
-38	6938	tuaian	
-39	6939	nakhoda	menakhoda nakhodanya
-40	6940	aria	
-41	6941	pemecahan	pemecahannya
-42	6942	anjak	anjakkan beranjak dianjak dianjakkan menganjak menganjakkan menganjaknya
-43	6943	pesuruh	pesuruhmu pesuruhnya
-44	6944	banda	bandai bandakan
-45	6945	alihan	
-46	6946	zodiak	berzodiak
-47	6947	paradoks	paradoksnya
-48	6948	sorotan	sorotannya
-49	6949	responsif	
-50	6950	penyimpangan	
-51	6951	nipah	nipahnya
-52	6952	seleksi	diseleksi menyeleksi
-53	6953	kemaruk	
-54	6954	igau	mengigau
-55	6955	sejarawan	
-56	6956	retail	
-57	6957	mastautin	bermastautin
-58	6958	pusara	pusaranya
-59	6959	faraid	difaraid difaraidkan
-60	6960	gerimis	
-61	6961	pintal	berpintal dipintal memintal memintalkan memintalnya
-62	6962	beriani	briyani
-63	6963	reban	rebani
-64	6964	kecurigaan	kecurigaanmu kecurigaannya
-65	6965	tabib	tabibku
-66	6966	pemecut	
-67	6967	justifikasi	dijustifikasi menjustifikasi menjustifikasikan
-68	6968	bal	balkan baltah
-69	6969	justru	
-70	6970	pengatur	
-71	6971	modem	
-72	6972	penutur	penuturnya
-73	6973	karamel	karamelnya
-74	6974	ceruk	
-75	6975	kelambu	
-76	6976	kompeten	berkompeten kompetennya
-77	6977	pencemar	
-78	6978	monorel	
-79	6979	kaler	
-80	6980	kesanggupan	kesanggupannya
-81	6981	gawat	gawatkan gawatnya menggawatkan
-82	6982	merkuri	merkurinya
-83	6983	berdasar	
-84	6984	akustik	
-85	6985	invois	diinvois
-86	6986	cerna	dicerna dicernakan mencerna mencernakan mencernanya
-87	6987	bergayut	
-88	6988	artistik	artistiknya
-89	6989	pemukiman	pemukimannya
-90	6990	bota	botai
-91	6991	pornografi	pornografiku
-92	6992	oder	
-93	6993	cerut	cerutku
-94	6994	boring	
-95	6995	penyedut	penyedutnya
-96	6996	qada	diqadakan
-97	6997	mol	moli
-98	6998	kuak	dikuak menguak
-99	6999	pencakar	
-100	7000	implementasi	diimplementasi implementasinya mengimplementasi mengimplementasikan mengimplementasikannya mengimplementasinya
+1	6901	penjelmaan	penjelmaan
+2	6902	idealisme	idealisme
+3	6903	retina	retina
+4	6904	limpa	limpa limpanya limpaku
+5	6905	refleksi	refleksi refleksiku refleksimu merefleksikan
+6	6906	garu	garu menggaru digaru bergaru menggarunya digarunya
+7	6907	sedan	sedan menyedankan
+8	6908	fisioterapi	fisioterapi fisioterapimu
+9	6909	keraian	keraian keraianmu
+10	6910	ilustrasi	ilustrasi ilustrasinya berilustrasi diilustrasikan mengilustrasikan
+11	6911	tebuan	tebuan
+12	6912	punggah	punggah memunggah dipunggah punggahkan memunggahnya punggahnya
+13	6913	diameter	diameter berdiameter diameternya
+14	6914	canang	canang dicanang dicanangkan mencanangkan mencanang canangkan mencanangkannya
+15	6915	pengambil	pengambil pengambilnya
+16	6916	langsat	langsat
+17	6917	polimer	polimer
+18	6918	hasad	hasad berhasad
+19	6919	raptai	raptai
+20	6920	mendung	mendung
+21	6921	lanskap	lanskap lanskapnya
+22	6922	sogok	sogok disogok menyogok disogokkan menyogokkan sogokkan menyogokku menyogoknya
+23	6923	ayan	ayan
+24	6924	bayam	bayam
+25	6925	bengang	bengang
+26	6926	ambar	ambar mengambarkan mengambarkannya
+27	6927	kuantitatif	kuantitatif
+28	6928	tadahan	tadahan tadahannya
+29	6929	mendera	mendera menderanya menderalah
+30	6930	siul	siul bersiul
+31	6931	kebosanan	kebosanan kebosanannya kebosananku kebosananmu
+32	6932	coretan	coretan coretanmu
+33	6933	jelapang	jelapang
+34	6934	zapin	zapin
+35	6935	telefilem	telefilem
+36	6936	abdomen	abdomen abdomennya
+37	6937	token	token
+38	6938	kerumitan	kerumitan kerumitannya
+39	6939	disalahgunakan	disalahgunakan
+40	6940	patin	patin
+41	6941	pejal	pejal
+42	6942	handai	handai handainya
+43	6943	khusyuk	khusyuk khusyuklah
+44	6944	konfrontasi	konfrontasi berkonfrontasi
+45	6945	seusia	seusia seusiamu seusianya seusiaku
+46	6946	eru	eru ru
+47	6947	kehinaan	kehinaan
+48	6948	nukilan	nukilan nukilannya
+49	6949	loket	loket
+50	6950	kemanisan	kemanisan kemanisannya
+51	6951	pendawaian	pendawaian pendawaiannya
+52	6952	durasi	durasi berdurasi durasinya
+53	6953	rangkap	rangkap berangkap rangkapnya
+54	6954	sekilas	sekilas
+55	6955	deretan	deretan berderetan
+56	6956	generik	generik
+57	6957	tabungan	tabungan tabunganku tabunganmu
+58	6958	pediatrik	pediatrik
+59	6959	indikator	indikator
+60	6960	solehah	solehah
+61	6961	inframerah	inframerah
+62	6962	pemula	pemula
+63	6963	renggang	renggang merenggangkan berenggang renggangkan
+64	6964	sentak	sentak tersentak menyentak
+65	6965	moderator	moderator moderatornya dimoderatorkan
+66	6966	saring	saring menyaring disaring menyaringnya disaringkan menyaringkan menyaringmu saringkan
+67	6967	kerakyatan	kerakyatan
+68	6968	sianida	sianida
+69	6969	palma	palma
+70	6970	pemetik	pemetik
+71	6971	biokimia	biokimia biokimianya
+72	6972	sepet	sepet sepeti menyepetkan
+73	6973	menyeleweng	menyeleweng menyelewengkan
+74	6974	berlemak	berlemak berlemakmu
+75	6975	runsing	runsing merunsingkan runsingkan runsingnya
+76	6976	pelepah	pelepah berpelepah
+77	6977	oven	oven
+78	6978	penoreh	penoreh
+79	6979	akut	akut akutkan
+80	6980	jahiliah	jahiliah
+81	6981	nahi	nahi
+82	6982	islah	islah mengislah islahi
+83	6983	penyembuh	penyembuh penyembuhnya penyembuhku
+84	6984	tumbesaran	tumbesaran tumbesarannya
+85	6985	monsun	monsun
+86	6986	juruwang	juruwang juruwangnya
+87	6987	paramedik	paramedik paramediknya
+88	6988	julukan	julukan julukanku julukannya julukanmu
+89	6989	arked	arked
+90	6990	siaga	siaga bersiaga bersiagalah siagakan
+91	6991	pelampung	pelampung pelampungnya
+92	6992	gersang	gersang
+93	6993	hibah	hibah dihibahkan menghibahkan dihibah
+94	6994	perkilangan	perkilangan
+95	6995	panahan	panahan panahanku
+96	6996	usai	usai mengusai usaikan
+97	6997	mikrobiologi	mikrobiologi
+98	6998	isotop	isotop
+99	6999	posting	posting diposting
+100	7000	magnitud	magnitud bermagnitud

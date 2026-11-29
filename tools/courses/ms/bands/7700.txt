@@ -1,100 +1,100 @@
-1	7601	akronim	
-2	7602	kapel	
-3	7603	ibis	
-4	7604	patogen	
-5	7605	khatulistiwa	
-6	7606	kepalsuan	kepalsuannya
-7	7607	seputar	
-8	7608	menelusuri	
-9	7609	kaul	dikaulkan mengaulkan
-10	7610	eksplorasi	bereksplorasi mengeksplorasi
-11	7611	testis	ditestis testisnya
-12	7612	ampu	ampunya diampu mengampu mengampumu mengampunya
-13	7613	jerih	
-14	7614	sarana	
-15	7615	penghabisan	penghabisannya
-16	7616	peragaan	
-17	7617	lum	berlum
-18	7618	emang	emangnya mengemang
-19	7619	hafizah	
-20	7620	manga	mangaku
-21	7621	sumo	sumolah
-22	7622	kicauan	berkicauan
-23	7623	hela	dihela menghela
-24	7624	nadir	nadirnya
-25	7625	conteng	contenglah diconteng menconteng
-26	7626	pemasa	pemasakan
-27	7627	terbau	terbaunya
-28	7628	masturbasi	bermasturbasi
-29	7629	dadih	
-30	7630	baikan	berbaikan
-31	7631	persilangan	
-32	7632	lambaian	
-33	7633	dayah	
-34	7634	senyawa	bersenyawa disenyawakan
-35	7635	merek	merekku mereknya
-36	7636	rasionalisasi	dirasionalisasikan merasionalisasi merasionalisasikan
-37	7637	sengkang	bersengkang
-38	7638	cakerawala	
-39	7639	wushu	wushuku
-40	7640	rouge	
-41	7641	falah	
-42	7642	apam	
-43	7643	gagang	gagangnya
-44	7644	aus	
-45	7645	begawan	
-46	7646	luluh	diluluhkan luluhkan luluhnya meluluhkan
-47	7647	trem	
-48	7648	eter	dieter
-49	7649	pendua	
-50	7650	karnivor	
-51	7651	rampai	
-52	7652	tegal	
-53	7653	leluhur	leluhurku leluhurmu leluhurnya
-54	7654	semantik	semantiknya
-55	7655	bengal	bengali
-56	7656	kemenyan	
-57	7657	disket	
-58	7658	afirmatif	
-59	7659	lontong	dilontong
-60	7660	tamar	
-61	7661	rupiah	
-62	7662	amik	
-63	7663	berongga	
-64	7664	perekonomian	
-65	7665	syafaat	syafaatku syafaatnya
-66	7666	pir	piri
-67	7667	prasyarat	prasyaratnya
-68	7668	fosfat	
-69	7669	pertukangan	
-70	7670	bemban	
-71	7671	dab	
-72	7672	versus	
-73	7673	jemari	jemariku jemarinya
-74	7674	sumsum	
-75	7675	aerobik	
-76	7676	selasih	selasihnya
-77	7677	kelumpuhan	kelumpuhannya
-78	7678	ratapan	
-79	7679	penyembah	
-80	7680	penghasut	
-81	7681	terkata	terkatakan terkatanya
-82	7682	fidyah	
-83	7683	kepahlawanan	kepahlawanannya
-84	7684	redup	meredup meredupkan
-85	7685	fotostat	difotostat
-86	7686	blackout	
-87	7687	hasta	
-88	7688	radiator	
-89	7689	penyuntingan	penyuntingannya
-90	7690	ambing	
-91	7691	kuncup	kuncupkan menguncup
-92	7692	bertebaran	bertebaranlah
-93	7693	cerminan	cerminanku
-94	7694	syarah	bersyarah disyarahkan mensyarahkan syarahnya
-95	7695	poyo	
-96	7696	satah	
-97	7697	sponsor	disponsori sponsormu sponsornya
-98	7698	marhaban	
-99	7699	sayembara	
-100	7700	kepolisan	
+1	7601	kelongsong	kelongsong kelongsongnya
+2	7602	cubit	cubit mencubit dicubit mencubitmu mencubitku mencubiti
+3	7603	kudis	kudis berkudis
+4	7604	sekam	sekam sekamnya
+5	7605	kardiovaskular	kardiovaskular
+6	7606	konglomerat	konglomerat
+7	7607	keledek	keledek
+8	7608	terorisme	terorisme
+9	7609	bubuh	bubuh dibubuh membubuh bubuhkan dibubuhkan membubuhku dibubuhi
+10	7610	istighfar	istighfar beristighfar beristighfarlah
+11	7611	kedip	kedip berkedip kedipkan berkediplah mengedipkan
+12	7612	ketidaktentuan	ketidaktentuan
+13	7613	keroncong	keroncong berkeroncong
+14	7614	terawat	terawat
+15	7615	lewa	lewa melewai
+16	7616	membantutkan	membantutkan
+17	7617	minor	minor minornya
+18	7618	klorin	klorin berklorin klorinnya
+19	7619	filter	filter
+20	7620	jejari	jejari berjejari
+21	7621	kedegilan	kedegilan kedegilannya kedegilanmu
+22	7622	patuk	patuk dipatuk mematuk mematuknya patuklah
+23	7623	komrad	komrad komradnya
+24	7624	estrogen	estrogen estrogennya
+25	7625	gegelung	gegelung
+26	7626	latah	latah melatah latahnya
+27	7627	properti	properti propertinya
+28	7628	kodok	kodok kodoknya
+29	7629	hospitaliti	hospitaliti
+30	7630	serbaneka	serbaneka
+31	7631	lavender	lavender
+32	7632	balistik	balistik
+33	7633	survei	survei
+34	7634	kepesatan	kepesatan
+35	7635	suratan	suratan
+36	7636	tenunan	tenunan
+37	7637	cemuhan	cemuhan
+38	7638	kaktus	kaktus
+39	7639	menggamit	menggamit menggamitkan
+40	7640	kegemukan	kegemukan
+41	7641	suaka	suaka
+42	7642	lipan	lipan
+43	7643	lentur	lentur melentur dilentur lenturkan melenturkan dilenturkan
+44	7644	serakah	serakah serakahnya
+45	7645	dirham	dirham
+46	7646	hamparan	hamparan hamparannya
+47	7647	jentolak	jentolak
+48	7648	kusyen	kusyen
+49	7649	nukleus	nukleus bernukleus
+50	7650	sisir	sisir menyisir disisir menyisiri
+51	7651	hingus	hingus berhingus hingusnya
+52	7652	lembangan	lembangan lembangannya
+53	7653	keramahan	keramahan keramahannya keramahanku keramahanmu
+54	7654	prabayar	prabayar
+55	7655	terajang	terajang diterajang menerajang terajanglah
+56	7656	seketul	seketul
+57	7657	dentuman	dentuman
+58	7658	leper	leper meleperkan leperkan dileperkan meleper
+59	7659	sekampung	sekampung sekampungnya
+60	7660	salasilah	salasilah silsilah
+61	7661	zebra	zebra
+62	7662	luhur	luhur meluhurkan
+63	7663	bersangkutan	bersangkutan
+64	7664	pelembap	pelembap
+65	7665	interpretasi	interpretasi diinterpretasikan interpretasinya menginterpretasi diinterpretasi menginterpretasikan interpretasikan
+66	7666	pemiutang	pemiutang pemiutangnya
+67	7667	ketekunan	ketekunan ketekunannya
+68	7668	sekerap	sekerap
+69	7669	sehabis	sehabis sehabisnya
+70	7670	kusam	kusam
+71	7671	jambang	jambang berjambang jambangnya
+72	7672	pengubahan	pengubahan
+73	7673	sanding	sanding bersanding disandingkan
+74	7674	rombak	rombak merombak dirombak
+75	7675	ibni	ibni
+76	7676	hostel	hostel hostelmu
+77	7677	usung	usung mengusung diusung mengusungnya usunglah
+78	7678	gastrik	gastrik
+79	7679	bidak	bidak bidaknya bidakmu
+80	7680	menyatupadukan	menyatupadukan
+81	7681	pengilangan	pengilangan
+82	7682	intervensi	intervensi intervensimu mengintervensimu
+83	7683	aloi	aloi aloinya
+84	7684	tauladan	tauladan ditauladani
+85	7685	ngarai	ngarai
+86	7686	tum	tum
+87	7687	penama	penama penamanya
+88	7688	luk	luk perlukkan
+89	7689	tertindas	tertindas
+90	7690	pujangga	pujangga
+91	7691	kekeringan	kekeringan
+92	7692	pertindihan	pertindihan
+93	7693	lopak	lopak berlopak lopaki
+94	7694	pelana	pelana pelananya berpelana memelanai
+95	7695	jinjang	jinjang
+96	7696	kerajinan	kerajinan kerajinannya
+97	7697	semboyan	semboyan semboyanku
+98	7698	linen	linen
+99	7699	penyabar	penyabar
+100	7700	kerabu	kerabu

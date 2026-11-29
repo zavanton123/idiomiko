@@ -1,100 +1,100 @@
-1	5301	bocah	
-2	5302	peran	berperan memerankan perani peranku peranmu perannya
-3	5303	kitorang	
-4	5304	komanwel	
-5	5305	habuan	berhabuan habuannya
-6	5306	balang	
-7	5307	goncang	bergoncang digoncang digoncangkan goncangkan goncangkannya menggoncang menggoncangkan menggoncangkannya menggoncangku menggoncangnya
-8	5308	dengki	berdengki dengkikan didengki mendengki
-9	5309	trans	
-10	5310	bijih	bijihnya
-11	5311	algoritma	algoritmaku algoritmanya
-12	5312	tetapan	bertetapan menetapan
-13	5313	keramaian	
-14	5314	pengukuran	
-15	5315	timbunan	
-16	5316	pematuhan	
-17	5317	linguistik	
-18	5318	kiblat	berkiblat berkiblatkan kiblatnya
-19	5319	pengangkut	pengangkutkah pengangkutmu
-20	5320	tungkus	bertungkus
-21	5321	pembersih	pembersihnya
-22	5322	pemborong	
-23	5323	pemalas	
-24	5324	rit	merit meritnya
-25	5325	tangkis	ditangkis menangkis menangkisnya
-26	5326	kesat	dikesat kesatnya
-27	5327	melulu	melulunya
-28	5328	tumis	ditumis menumis tumiskan
-29	5329	sikat	bersikat disikat menyikat sikatkan sikatlah sikatnya
-30	5330	elite	
-31	5331	pembesaran	pembesarannya
-32	5332	zadah	jadah
-33	5333	penyerapan	penyerapannya
-34	5334	perah	diperah perahkan perahkannya perahlah perahnya
-35	5335	amber	
-36	5336	mengidap	mengidapi
-37	5337	jitu	
-38	5338	janin	janinnya
-39	5339	bius	biuskan biusnya dibius membius membiusku membiusmu membiusnya
-40	5340	trailer	trailermu trailernya
-41	5341	pala	palamu
-42	5342	peras	diperas memeras memerasku
-43	5343	konduktor	konduktornya
-44	5344	minoriti	
-45	5345	transfer	ditransfer mentransfer mentransferku mentransfermu mentransfernya
-46	5346	laun	melaun
-47	5347	megat	
-48	5348	injak	diinjak injakkan injaklah menginjak menginjakkan menginjakkannya menginjakku menginjaknya
-49	5349	dinar	dinari
-50	5350	keruh	dikeruhkan keruhkan mengeruh mengeruhkan
-51	5351	adiwira	adiwiranya
-52	5352	kaisar	
-53	5353	bongkok	berbongkok bongkokkan bongkoklah membongkok membongkokkan
-54	5354	kelancaran	kelancarannya
-55	5355	nyah	dinyah dinyahkan mengenyah mengenyahkan mengenyahkanmu nyahkan nyahlah
-56	5356	panji	
-57	5357	penterjemah	penterjemahmu
-58	5358	pencetak	
-59	5359	wisel	wiselnya
-60	5360	penggantungan	penggantungannya
-61	5361	imun	
-62	5362	kawah	
-63	5363	tragis	tragisnya
-64	5364	haru	mengharu mengharukan mengharukannya
-65	5365	serbaguna	
-66	5366	tuna	
-67	5367	kepintaran	kepintaranku kepintaranmu kepintarannya
-68	5368	plasma	
-69	5369	talak	ditalak mentalak
-70	5370	generator	generatornya
-71	5371	penyesuaian	penyesuaiannya
-72	5372	goyah	digoyahkan goyahkan menggoyahkan
-73	5373	dulang	dulangnya mendulang
-74	5374	chalet	chaletnya
-75	5375	godaan	godaannya
-76	5376	getir	getirnya
-77	5377	keagungan	keagunganku keagungannya
-78	5378	spiritual	spiritualnya
-79	5379	bera	bebera
-80	5380	pengujian	pengujiannya
-81	5381	kukus	dikukus kukuskan mengukus mengukusnya
-82	5382	kolagen	berkolagen
-83	5383	biara	biarakan biaranya biarapun
-84	5384	kemarau	
-85	5385	pemotong	pemotongnya
-86	5386	celup	bercelup celupkan celuplah celupnya dicelup dicelupkan mencelup mencelupkan mencelupkannya
-87	5387	belitung	
-88	5388	palang	berpalang dipalang memalang memalangkan palangkan
-89	5389	aksara	
-90	5390	prasekolah	
-91	5391	tatapan	bertatapan tatapanku tatapanmu tatapannya
-92	5392	kesombongan	kesombongannya
-93	5393	nilam	
-94	5394	kerongkong	kerongkongmu kerongkongnya
-95	5395	tafsiran	tafsirannya
-96	5396	kesuburan	kesuburanmu kesuburannya
-97	5397	komposisi	dikomposisikan komposisinya
-98	5398	persiaran	
-99	5399	rajuk	merajuk merajukkan merajuklah
-100	5400	keratan	
+1	5301	singgung	singgung menyinggung menyinggungmu disinggung singgungkan menyinggungkan menyinggungku menyinggungnya
+2	5302	pelengkap	pelengkap berpelengkap pelengkapnya
+3	5303	wadah	wadah wadahnya
+4	5304	tontonan	tontonan tontonannya
+5	5305	diskriminasi	diskriminasi mendiskriminasi mendiskriminasikan didiskriminasikan didiskriminasi
+6	5306	misa	misa
+7	5307	taska	taska taskanya
+8	5308	raga	raga meraga ragaku raganya diragakan meragakan
+9	5309	vagina	vagina vaginaku vaginamu divaginaku
+10	5310	pengairan	pengairan
+11	5311	soya	soya
+12	5312	wafat	wafat wafatnya diwafatkan
+13	5313	insuran	insuran diinsurankan menginsurankan insuranku insuranmu
+14	5314	keluhan	keluhan keluhanmu keluhanku keluhannya
+15	5315	prasangka	prasangka berprasangka
+16	5316	citra	citra bercitra citranya
+17	5317	kecai	kecai berkecai kecaikan
+18	5318	syair	syair bersyair syairnya syairi
+19	5319	pemantau	pemantau pemantaunya
+20	5320	sukatan	sukatan sukatannya
+21	5321	balu	balu balunya balui
+22	5322	organisma	organisma
+23	5323	paksaan	paksaan paksaannya
+24	5324	kental	kental mengental kentalnya mengentalkan kentalkah
+25	5325	tumit	tumit bertumit tumitnya tumitmu tumitku
+26	5326	kesahihan	kesahihan kesahihannya
+27	5327	galian	galian
+28	5328	asah	asah mengasah diasah asahi
+29	5329	tasbih	tasbih bertasbih bertasbihlah
+30	5330	alfa	alfa alfanya
+31	5331	terjalin	terjalin terjalinnya
+32	5332	genggaman	genggaman genggamannya genggamanmu genggamanku
+33	5333	replika	replika replikanya mereplika mereplikanya
+34	5334	prospek	prospek
+35	5335	kesultanan	kesultanan kesultanannya
+36	5336	timun	timun mentimun
+37	5337	pengukuhan	pengukuhan
+38	5338	kolar	kolar berkolar kolarnya
+39	5339	pertengkaran	pertengkaran pertengkarannya
+40	5340	berakhlak	berakhlak berakhlaklah
+41	5341	rumpun	rumpun serumpun berumpun
+42	5342	keunggulan	keunggulan keunggulannya
+43	5343	peri	peri berperi memerikan memeri diperikan perinya
+44	5344	maksima	maksima memaksimakan dimaksimakan maksimanya
+45	5345	tumor	tumor tumornya
+46	5346	fanatik	fanatik fanatiknya
+47	5347	sebelas	sebelas
+48	5348	pencabar	pencabar pencabarnya
+49	5349	memancar	memancar memancarkan memancarkannya
+50	5350	perdebatan	perdebatan perdebatannya
+51	5351	luput	luput luputnya terluput meluputkan diluputkan
+52	5352	mamalia	mamalia
+53	5353	kronologi	kronologi kronologinya
+54	5354	sindir	sindir menyindir sindirnya disindir menyindirnya menyindirku
+55	5355	mahaguru	mahaguru mahagurunya
+56	5356	drastik	drastik drastiknya
+57	5357	vegetarian	vegetarian
+58	5358	ulung	ulung terulung
+59	5359	pelaksana	pelaksana pelaksananya pelaksanakan
+60	5360	asuh	asuh mengasuh diasuh mengasuhnya mengasuhku asuhnya asuhkan asuhku
+61	5361	persalinan	persalinan persalinannya
+62	5362	penerapan	penerapan penerapannya
+63	5363	pancaran	pancaran pancarannya
+64	5364	gawang	gawang gawangnya
+65	5365	defisit	defisit defisitnya
+66	5366	pergaulan	pergaulan pergaulannya pergaulanmu
+67	5367	penjanaan	penjanaan
+68	5368	cantum	cantum bercantum dicantumkan cantumkan dicantum mencantumkan mencantum cantumkannya mencantumnya mencantumkannya
+69	5369	perawan	perawan perawannya
+70	5370	nazak	nazak nazaki
+71	5371	tular	tular menular menularnya menularkan ditularkan tularkan
+72	5372	ani	ani
+73	5373	tiram	tiram
+74	5374	sate	sate satelah
+75	5375	salut	salut bersalut disaluti disalut menyaluti salutkan menyalut saluti disalutkan
+76	5376	denyut	denyut berdenyut denyutnya
+77	5377	konco	konco konconya
+78	5378	pasif	pasif dipasifkan
+79	5379	kepujian	kepujian
+80	5380	kalender	kalender kalenderku
+81	5381	riang	riang meriangkan riangnya meriang beriang
+82	5382	datar	datar mendatar datarkan mendatarkan
+83	5383	bajak	bajak membajak dibajak membajaknya bajaknya
+84	5384	draf	draf mendraf mendrafkan
+85	5385	optimis	optimis optimislah optimiskan
+86	5386	fiksyen	fiksyen fiksyennya
+87	5387	purnama	purnama
+88	5388	liwat	liwat meliwat diliwat liwatnya
+89	5389	gempur	gempur menggempur digempur
+90	5390	pencetus	pencetus pencetusnya
+91	5391	redha	redha diredhai meredhai meredhakan redhalah meredhainya redhai
+92	5392	idam	idam idamkan diidamkan mengidam mengidamkan diidam diidamkannya idamkannya mengidamkannya
+93	5393	tembikai	tembikai
+94	5394	gel	gel menggeli gelnya
+95	5395	ragbi	ragbi
+96	5396	beca	beca
+97	5397	aqidah	aqidah aqidahnya
+98	5398	komisioner	komisioner
+99	5399	tabir	tabir ditabir
+100	5400	sampan	sampan sampannya bersampan

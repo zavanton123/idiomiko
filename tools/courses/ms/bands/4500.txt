@@ -1,100 +1,100 @@
-1	4401	duyung	dugong
-2	4402	basmi	dibasmi dibasmikan membasmi membasmikan membasminya
-3	4403	tembaga	tembagaku
-4	4404	penjajahan	
-5	4405	rumus	dirumus dirumuskan merumus merumuskan merumuskannya merumusnya rumuskan rumusku
-6	4406	lalang	
-7	4407	gendang	bergendang gendangnya
-8	4408	mogok	
-9	4409	federal	
-10	4410	metal	
-11	4411	ketahanan	berketahanan ketahanannya
-12	4412	pajak	dipajak dipajakkan memajak memajakkan pajakkan pajakku pajakmu pajaknya
-13	4413	perjudian	perjudiannya
-14	4414	getaran	bergetaran getarannya
-15	4415	segenap	disegenap
-16	4416	mani	dipermanikan maninya
-17	4417	kumbang	
-18	4418	klinikal	klinikalnya
-19	4419	muflis	memufliskan mufliskan
-20	4420	pelayaran	pelayaranmu pelayarannya
-21	4421	labah	
-22	4422	perakuan	perakuannya
-23	4423	megah	bermegah dimegahkan megahkan megahnya memegahkan
-24	4424	lampiran	dilampiran
-25	4425	plak	
-26	4426	komoditi	
-27	4427	habib	habibi
-28	4428	timah	
-29	4429	gigitan	gigitannya
-30	4430	sop	sopi
-31	4431	sengat	disengat menyengat menyengatku menyengatnya sengatnya
-32	4432	kecurian	kecuriannya
-33	4433	militan	militannya
-34	4434	pesona	mempesona mempesonakan mempesonaku pesonanya
-35	4435	musibah	musibahku musibahnya
-36	4436	angkuh	angkuhkan angkuhmu angkuhnya
-37	4437	kognitif	
-38	4438	pembalasan	pembalasanku pembalasannya
-39	4439	takraw	
-40	4440	globalisasi	diglobalisasikan
-41	4441	bersorak	bersoraklah
-42	4442	perpindahan	perpindahannya
-43	4443	ketenteraman	
-44	4444	perselisihan	
-45	4445	hasutan	hasutannya
-46	4446	takzim	takzimnya
-47	4447	sukma	
-48	4448	penyamaran	penyamaranku penyamaranmu penyamarannya
-49	4449	borak	berborak berboraklah
-50	4450	simptom	bersimptom simptomnya
-51	4451	kelip	berkelip berkeliplah kelipkan mengelip mengelipkan mengeliplah
-52	4452	kelopak	berkelopak kelopaknya
-53	4453	sajian	
-54	4454	lompatan	berlompatan lompatannya
-55	4455	intelektual	intelektualnya
-56	4456	kemewahan	kemewahannya
-57	4457	lembab	lembabkan melembab melembabkan
-58	4458	dinasti	
-59	4459	frasa	
-60	4460	kemelut	kemelutnya
-61	4461	mubarak	
-62	4462	sabu	
-63	4463	wayarles	
-64	4464	ting	diting tingi
-65	4465	demokrat	demokrati
-66	4466	termaktub	termaktublah termaktubnya
-67	4467	handal	handalnya
-68	4468	meski	
-69	4469	jerebu	berjerebu
-70	4470	sandaran	bersandaran sandaranku sandarannya
-71	4471	julang	dijulang menjulang menjulangnya
-72	4472	angan	angankan anganku angannya mengangankan
-73	4473	madrasah	madrasahnya
-74	4474	seret	diseret diseretkan menyeret menyeretku menyeretmu menyeretnya seretlah
-75	4475	sek	seki
-76	4476	member	memberkan memberku
-77	4477	berontak	berontaklah berontaknya memberontak memberontakkah
-78	4478	rebah	merebahkan merebahkannya rebahkan rebahlah
-79	4479	kursi	dikursi kursimu kursinya
-80	4480	kor	berkor kori
-81	4481	lepak	berlepak lepaklah
-82	4482	komprehensif	
-83	4483	danau	danaunya
-84	4484	bestari	membestarikan
-85	4485	bawak	bawakkan bawaklah dibawak
-86	4486	kontena	
-87	4487	sakura	sakurai
-88	4488	angsa	
-89	4489	kol	
-90	4490	toleransi	bertoleransi ditoleransi menoleransi mentoleransi toleransinya
-91	4491	balak	dibalak membalak
-92	4492	yap	
-93	4493	dayung	berdayung dayunglah dayungnya mendayung
-94	4494	akrab	akrabnya mengakrabkan
-95	4495	gagak	gagaknya
-96	4496	calar	bercalar calarkan calarkannya dicalar dicalarkan mencalar mencalarkan mencalarnya
-97	4497	tunggakan	tunggakannya
-98	4498	cetek	ceteknya
-99	4499	mizan	
-100	4500	yuk	
+1	4401	perisa	perisa berperisa perisakan memperisa perisanya
+2	4402	aksesori	aksesori aksesorinya
+3	4403	diari	diari diarinya diarimu diariku
+4	4404	kebodohan	kebodohan kebodohannya kebodohanmu
+5	4405	bongsu	bongsu bongsunya bungsu bongsuku
+6	4406	pengedaran	pengedaran pengedarannya
+7	4407	teguran	teguran berteguran tegurannya
+8	4408	korek	korek mengorek dikorek koreklah korekku mengoreknya koreknya
+9	4409	perpecahan	perpecahan
+10	4410	pengasingan	pengasingan pengasinganmu
+11	4411	siksa	siksa menyiksa disiksa tersiksa menyiksaku menyiksanya menyiksamu menyiksakan siksanya
+12	4412	sperma	sperma spermanya
+13	4413	curang	curang mencurangi curangi mencuranginya dicurangi
+14	4414	grid	grid
+15	4415	urusetia	urusetia diurusetiakan mengurusetia mengurusetiakan urusetianya
+16	4416	surut	surut surutnya surutkan menyurutkan menyurut
+17	4417	bikin	bikin membikin dibikin membikinkan berbikin
+18	4418	lucut	lucut dilucutkan melucutkan lucutkan melucuti dilucut melucutkannya dilucuti lucuti melucut lucutkannya
+19	4419	temasya	temasya
+20	4420	penentu	penentu penentunya penentukan
+21	4421	zina	zina berzina zinanya
+22	4422	endah	endah mengendahkan diendahkan endahkan mengendahkannya endahkannya diendah mengendah endahlah mengendahnya perendahkan
+23	4423	kepastian	kepastian kepastiannya
+24	4424	wibawa	wibawa berwibawa mewibawakan wibawanya
+25	4425	almarhum	almarhum
+26	4426	samun	samun disamun menyamun
+27	4427	monitor	monitor memonitor monitornya monitorku dimonitor
+28	4428	saranan	saranan sarananku saranannya sarananmu
+29	4429	keranda	keranda kerandanya kerandamu kerandai
+30	4430	penahanan	penahanan penahanannya penahananku
+31	4431	didih	didih mendidih didihkan dididihkan mendidihkannya mendidihkan dididih
+32	4432	andaian	andaian berandaian andaiannya
+33	4433	kuota	kuota kuotanya
+34	4434	arkitek	arkitek arkiteknya
+35	4435	peralihan	peralihan peralihannya
+36	4436	takziah	takziah
+37	4437	kekeluargaan	kekeluargaan kekeluargaannya
+38	4438	penakut	penakut
+39	4439	menoleh	menoleh toleh menolehlah
+40	4440	mendiang	mendiang
+41	4441	azan	azan diazankan azani
+42	4442	laris	laris terlaris melariskan lariskan dilariskan
+43	4443	aniaya	aniaya menganiaya dianiaya teraniaya menganiayai dianiayai menganiayanya menganiayamu aniayalah dianiayakan
+44	4444	ugutan	ugutan ugutannya
+45	4445	pendengar	pendengar pendengarnya
+46	4446	pemacu	pemacu pemacunya pemacuku
+47	4447	imbasan	imbasan imbasannya
+48	4448	biak	biak membiak dibiakkan membiakkan dibiak biakkan membiaklah biaklah membiakkannya
+49	4449	asteroid	asteroid asteroidnya
+50	4450	pergelangan	pergelangan pergelangannya dipergelangan
+51	4451	abdi	abdi mengabdikan mengabdi abdikan diabdikan abdilah
+52	4452	pertambahan	pertambahan
+53	4453	rantaian	rantaian rantaiannya berantaian
+54	4454	keimanan	keimanan keimanannya keimananku
+55	4455	hembus	hembus menghembuskan hembuskan menghembus dihembus berhembus dihembuskan hembuskannya hembusnya hembuskanlah
+56	4456	pasaraya	pasaraya
+57	4457	rapuh	rapuh rapuhnya rapuhkan rapuhkah
+58	4458	vokal	vokal vokalnya bervokal vokalku
+59	4459	keprihatinan	keprihatinan keprihatinannya keprihatinanmu
+60	4460	taufan	taufan
+61	4461	gandum	gandum gandumnya
+62	4462	editor	editor editornya editormu
+63	4463	balut	balut dibalut membalut berbalut membaluti dibaluti balutkan balutkannya membalutnya membalutinya balutnya balutlah
+64	4464	ketagihan	ketagihan ketagihannya ketagihanku
+65	4465	peninggalan	peninggalan peninggalannya peninggalanmu
+66	4466	pembesar	pembesar pembesarnya
+67	4467	capaian	capaian
+68	4468	kibar	kibar mengibarkan kibarkan berkibar dikibarkan mengibar kibarkanlah dikibar mengibarkannya berkibarnya berkibarlah kibarlah
+69	4469	aura	aura auranya beraura
+70	4470	aiskrim	aiskrim
+71	4471	fasiliti	fasiliti fasilitinya difasiliti
+72	4472	cabutan	cabutan
+73	4473	tarif	tarif tarifnya tarifku tarifmu
+74	4474	khayalan	khayalan khayalannya khayalanmu khayalanku
+75	4475	garaj	garaj digaraj garajnya garajku garajmu
+76	4476	edit	edit diedit mengedit mengeditnya
+77	4477	pepejal	pepejal dipepejalkan
+78	4478	pemanasan	pemanasan
+79	4479	didi	didi didikan didikannya berdidi
+80	4480	wacana	wacana berwacana diwacanakan mewacanakan wacananya
+81	4481	dokumentari	dokumentari dokumentarinya mendokumentari mendokumentarikan
+82	4482	tera	tera tertera
+83	4483	khutbah	khutbah berkhutbah khutbahnya khutbahkan berkhutbahlah khutbahmu
+84	4484	meterai	meterai dimeterai memeterai dimeteraikan memeteraikan dimeterainya meterainya memeteraikannya
+85	4485	pertembungan	pertembungan pertembungannya
+86	4486	piring	piring piringnya piringmu sepiring piringku
+87	4487	psikiatri	psikiatri psikiatrinya
+88	4488	jabat	jabat berjabat menjabat berjabatlah
+89	4489	nobat	nobat dinobatkan dinobat menobatkan menobatkannya nobatkan
+90	4490	laci	laci lacinya lacimu berlaci
+91	4491	samurai	samurai samurainya samuraiku
+92	4492	penyatuan	penyatuan penyatuannya
+93	4493	dusta	dusta berdusta mendustakan mendustai mendustakannya mendustainya didustakan dustakan dustaku
+94	4494	rosot	rosot merosot merosotnya
+95	4495	pensel	pensel pensil
+96	4496	rempah	rempah rempahnya
+97	4497	sabak	sabak
+98	4498	mekanikal	mekanikal mekanikalnya
+99	4499	dominasi	dominasi mendominasi didominasi mendominasikan didominasikan dominasinya
+100	4500	kentut	kentut berkentut mengentut kentutkan kentutmu kentutnya

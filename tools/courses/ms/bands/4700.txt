@@ -1,100 +1,100 @@
-1	4601	sesawang	sesawangnya
-2	4602	murung	bermurung
-3	4603	lebam	lebamkan lebamnya
-4	4604	lolos	dilolos loloskan meloloskan
-5	4605	bintik	berbintik
-6	4606	ngomong	ngomongnya
-7	4607	jasmani	jasmaninya
-8	4608	gelut	bergelut bergelutlah
-9	4609	huraikan	dihuraikan dihuraikannya menghuraikan menghuraikannya
-10	4610	kalung	berkalung berkalungkan dikalung dikalungkan dikalungnya kalungkan kalungku kalungmu kalungnya mengalungkan
-11	4611	titis	dititiskan menitis menitiskan menitiskannya titiskan
-12	4612	laris	dilariskan lariskan melariskan
-13	4613	konvokesyen	konvokesyennya
-14	4614	perkakasan	perkakasannya
-15	4615	terkesan	terkesannya
-16	4616	wap	berwap diwapkan mengewap mengewapkan wapkan wapnya
-17	4617	kemeja	berkemeja kemejaku kemejamu kemejanya
-18	4618	pengemis	
-19	4619	tersentuh	tersentuhnya
-20	4620	sivil	
-21	4621	sukses	
-22	4622	pinggiran	
-23	4623	persada	dipersada mempersada
-24	4624	keikhlasan	keikhlasannya
-25	4625	toh	
-26	4626	tangisan	tangisanku tangisanmu tangisannya
-27	4627	gema	bergema bergemalah gemakan gemanya menggema menggemakan
-28	4628	rahang	berahang rahangku rahangmu rahangnya
-29	4629	semalaman	
-30	4630	beliung	beliungku
-31	4631	murtad	dimurtadkan memurtadkan
-32	4632	kilo	berkilo kilonya sekilo
-33	4633	kesengsaraan	kesengsaraannya
-34	4634	ring	bering diringi mering
-35	4635	kuali	
-36	4636	transmisi	mentransmisi transmisinya
-37	4637	menerus	
-38	4638	pelari	pelarikan
-39	4639	bisi	bisikan bisikanmu membisikan
-40	4640	derhaka	derhakanya menderhaka menderhakai
-41	4641	aniaya	aniayalah dianiaya dianiayai dianiayakan menganiaya menganiayai menganiayamu menganiayanya
-42	4642	sanjung	disanjung disanjungi menyanjung menyanjungi menyanjunginya sanjungi
-43	4643	cakar	cakarku cakarmu cakarnya dicakar mencakar mencakarku mencakarmu
-44	4644	ulangan	berulangan ulangannya
-45	4645	lalai	dilalaikan lalaikan lalainya melalai melalaikan melalaikannya
-46	4646	darjat	berdarjat darjatmu darjatnya
-47	4647	azab	azabnya diazab diazabkan mengazab mengazabkan
-48	4648	sengal	seng sengalnya
-49	4649	kepanasan	kepanasannya
-50	4650	pembiakan	pembiakannya
-51	4651	keropok	keropoknya
-52	4652	meteor	
-53	4653	sinonim	bersinonim disinonimkan sinonimnya
-54	4654	rendang	merendang
-55	4655	penyewa	berpenyewa penyewanya
-56	4656	keris	kerisi kerisnya
-57	4657	esa	esai esakan mengesa mengesakan
-58	4658	peladang	
-59	4659	celik	celikkan dicelikkan mencelikkan
-60	4660	cincang	cincangkan cincangnya dicincang mencincang mencincangnya
-61	4661	sensor	sensorku sensornya
-62	4662	milo	
-63	4663	petroleum	
-64	4664	jaguh	
-65	4665	mengetepikan	mengetepikannya
-66	4666	semburan	bersemburan semburannya
-67	4667	fakir	
-68	4668	selipar	berselipar seliparku seliparnya
-69	4669	tanggungan	bertanggungan tanggunganku tanggunganmu tanggungannya
-70	4670	toksin	bertoksin toksinnya
-71	4671	sepah	bersepah bersepahnya menyepahkan sepahkan sepahkannya sepahnya
-72	4672	kanta	kantanya
-73	4673	yoga	yoganya
-74	4674	pembuka	pembukanya
-75	4675	tatacara	tatacaranya
-76	4676	manisan	manisanmu
-77	4677	tropika	tropikanya
-78	4678	kunyit	
-79	4679	batuan	batuanmu batuannya
-80	4680	mengetengahkan	mengetengahkannya
-81	4681	bandung	
-82	4682	tolol	tololmu
-83	4683	baldi	baldimu baldinya berbaldi
-84	4684	berjauhan	
-85	4685	provokasi	diprovokasi memprovokasi provokasinya
-86	4686	komplikasi	komplikasinya
-87	4687	kelangsungan	kelangsungannya
-88	4688	pemeriksa	pemeriksanya
-89	4689	mode	
-90	4690	zero	
-91	4691	leksikal	leksikalnya
-92	4692	jelita	jelitaku jelitamu jelitanya
-93	4693	alim	alimi
-94	4694	berlawanan	berlawanannya
-95	4695	manuskrip	manuskripnya
-96	4696	balkoni	
-97	4697	geledah	digeledah geledahlah menggeledah menggeledahku menggeledahmu menggeledahnya
-98	4698	cungkil	cungkillah cungkilnya dicungkil mencungkil mencungkilnya
-99	4699	sambal	
-100	4700	royalti	
+1	4601	kuiz	kuiz
+2	4602	keletihan	keletihan
+3	4603	parasit	parasit
+4	4604	orientasi	orientasi berorientasikan berorientasi diorientasikan mengorientasikan orientasinya
+5	4605	keluli	keluli kelulinya
+6	4606	maghrib	maghrib
+7	4607	juruteknik	juruteknik juruteknikku
+8	4608	jangkau	jangkau menjangkau menjangkaui dijangkau
+9	4609	sahut	sahut menyahut disahut menyahutnya bersahut sahutlah sahutnya
+10	4610	penghakiman	penghakiman penghakimannya penghakimanku
+11	4611	liang	liang berliang
+12	4612	kepulangan	kepulangan kepulangannya kepulanganku kepulanganmu
+13	4613	lestari	lestari melestarikan melestari
+14	4614	reman	reman direman remannya
+15	4615	melodi	melodi melodinya bermelodi
+16	4616	biliksembunyikan	biliksembunyikan
+17	4617	kebarangkalian	kebarangkalian kebarangkaliannya
+18	4618	eja	eja mengeja dieja mengejanya ejakan mengejakan
+19	4619	cicak	cicak
+20	4620	dermaga	dermaga dermaganya
+21	4621	ayun	ayun berayun hayun menghayun mengayunkan ayuni ayunkan mengayun menghayunkan hayunkan berhayun dihayun menghayunkannya hayunkannya diayun ayunkannya dihayunkan mengayunnya mengayunkannya
+22	4622	setubuh	setubuh bersetubuh setubuhi menyetubuhi disetubuhi bersetubuhlah menyetubuhiku menyetubuhimu
+23	4623	kabut	kabut berkabut kabutnya
+24	4624	sindrom	sindrom
+25	4625	koboi	koboi koboiku
+26	4626	rimba	rimba rimbaku dirimba
+27	4627	juadah	juadah juadahnya dijuadahkan
+28	4628	takat	takat
+29	4629	pelantar	pelantar
+30	4630	budiman	budiman budimanlah
+31	4631	sakti	sakti saktinya saktiku
+32	4632	baka	baka bakai bakanya
+33	4633	jelma	jelma menjelma menjelmakan dijelmakan menjelmalah jelmakan menjelmakannya menjelmanya jelmakannya jelmalah jelmakanlah
+34	4634	feri	feri
+35	4635	saliran	saliran bersaliran
+36	4636	idaman	idaman idamannya idamanku
+37	4637	perladangan	perladangan
+38	4638	artifak	artifak artifakku artifaknya artifakmu
+39	4639	berhemah	berhemah berhemahnya
+40	4640	duyung	duyung dugong
+41	4641	basmi	basmi membasmi dibasmi membasmikan membasminya dibasmikan
+42	4642	tembaga	tembaga tembagaku
+43	4643	pemuliharaan	pemuliharaan
+44	4644	penjajahan	penjajahan
+45	4645	rumus	rumus merumuskan dirumus dirumuskan rumuskan merumus rumusku merumuskannya merumusnya
+46	4646	gendang	gendang bergendang gendangnya
+47	4647	mogok	mogok
+48	4648	ketahanan	ketahanan ketahanannya berketahanan
+49	4649	penggiat	penggiat penggiatnya
+50	4650	pajak	pajak dipajak memajak memajakkan pajakku dipajakkan pajaknya pajakmu pajakkan
+51	4651	perjudian	perjudian perjudiannya
+52	4652	getaran	getaran getarannya bergetaran
+53	4653	segenap	segenap disegenap
+54	4654	mani	mani maninya dipermanikan
+55	4655	kumbang	kumbang
+56	4656	klinikal	klinikal klinikalnya
+57	4657	muflis	muflis memufliskan mufliskan
+58	4658	pelayaran	pelayaran pelayarannya pelayaranmu
+59	4659	labah	labah
+60	4660	perakuan	perakuan perakuannya
+61	4661	megah	megah bermegah megahnya dimegahkan megahkan memegahkan
+62	4662	lampiran	lampiran dilampiran
+63	4663	plak	plak
+64	4664	komoditi	komoditi
+65	4665	timah	timah
+66	4666	gigitan	gigitan gigitannya
+67	4667	sengat	sengat menyengat disengat menyengatku sengatnya menyengatnya
+68	4668	kecurian	kecurian kecuriannya
+69	4669	militan	militan militannya
+70	4670	pesona	pesona mempesonakan mempesona pesonanya mempesonaku
+71	4671	musibah	musibah musibahnya musibahku
+72	4672	angkuh	angkuh angkuhnya angkuhkan angkuhmu
+73	4673	kognitif	kognitif
+74	4674	pembalasan	pembalasan pembalasannya pembalasanku
+75	4675	takraw	takraw
+76	4676	globalisasi	globalisasi diglobalisasikan
+77	4677	perpindahan	perpindahan perpindahannya
+78	4678	ketenteraman	ketenteraman
+79	4679	perselisihan	perselisihan
+80	4680	hasutan	hasutan hasutannya
+81	4681	jamaah	jamaah berjamaah jamaahnya berjamaahlah
+82	4682	penyamaran	penyamaran penyamaranku penyamarannya penyamaranmu
+83	4683	simptom	simptom simptomnya bersimptom
+84	4684	kelip	kelip berkelip kelipkan mengelip mengelipkan berkeliplah mengeliplah
+85	4685	kelopak	kelopak kelopaknya berkelopak
+86	4686	sajian	sajian
+87	4687	pemuzik	pemuzik
+88	4688	lompatan	lompatan lompatannya berlompatan
+89	4689	intelektual	intelektual intelektualnya
+90	4690	kemewahan	kemewahan kemewahannya
+91	4691	lembab	lembab melembabkan melembab lembabkan
+92	4692	dinasti	dinasti
+93	4693	frasa	frasa
+94	4694	kemelut	kemelut kemelutnya
+95	4695	pendakwah	pendakwah
+96	4696	wayarles	wayarles
+97	4697	kelibat	kelibat kelibatnya
+98	4698	perkarangan	perkarangan perkarangannya
+99	4699	demokrat	demokrat demokrati
+100	4700	termaktub	termaktub termaktubnya termaktublah

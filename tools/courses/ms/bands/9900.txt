@@ -1,0 +1,100 @@
+1	9801	apitoksin	apitoksin
+2	9802	talium	talium
+3	9803	siuh	siuh syuh
+4	9804	radiometer	radiometer
+5	9805	rakap	rakap berakap
+6	9806	xenofobia	xenofobia
+7	9807	geta	geta
+8	9808	serdak	serdak serdaknya
+9	9809	kunca	kunca kuncai
+10	9810	lawrensium	lawrensium
+11	9811	kemujuran	kemujuran
+12	9812	ketidakmungkinan	ketidakmungkinan
+13	9813	nya	nya nyakan menya
+14	9814	mengistirahatkan	mengistirahatkan diistirahatkan istirahatkan
+15	9815	dilah	dilah didilah
+16	9816	bandong	bandong
+17	9817	daiman	daiman
+18	9818	jelutung	jelutung
+19	9819	kuau	kuau
+20	9820	nyatuh	nyatuh
+21	9821	perangkawan	perangkawan
+22	9822	altruistik	altruistik
+23	9823	ambliopia	ambliopia
+24	9824	babad	babad
+25	9825	belacak	belacak
+26	9826	forsep	forsep
+27	9827	individualisme	individualisme
+28	9828	isim	isim
+29	9829	kemih	kemih
+30	9830	kirai	kirai
+31	9831	lungsin	lungsin
+32	9832	niobium	niobium
+33	9833	percontohan	percontohan
+34	9834	sebai	sebai
+35	9835	sekularisasi	sekularisasi
+36	9836	sengkek	sengkek
+37	9837	tatakelola	tatakelola
+38	9838	tembuni	tembuni
+39	9839	tenggala	tenggala
+40	9840	torium	torium
+41	9841	ablasi	ablasi
+42	9842	apertur	apertur
+43	9843	betara	betara
+44	9844	buyut	buyut
+45	9845	ibus	ibus
+46	9846	lamai	lamai
+47	9847	malaun	malaun
+48	9848	sekak	sekak
+49	9849	wanara	wanara
+50	9850	amben	amben
+51	9851	cagu	cagu
+52	9852	cembul	cembul
+53	9853	depu	depu
+54	9854	keselanjaran	keselanjaran
+55	9855	pemalam	pemalam
+56	9856	penglima	penglima
+57	9857	sedaerah	sedaerah
+58	9858	uswah	uswah
+59	9859	fluorin	fluorin
+60	9860	bajing	bajing
+61	9861	fasisme	fasisme
+62	9862	ambat	ambat
+63	9863	bayur	bayur
+64	9864	emban	emban beremban
+65	9865	bismut	bismut
+66	9866	bokor	bokor
+67	9867	buni	buni
+68	9868	cenerai	cenerai
+69	9869	fidah	fidah
+70	9870	kebaharuan	kebaharuan
+71	9871	lepu	lepu
+72	9872	loka	loka
+73	9873	panggau	panggau
+74	9874	sadin	sadin
+75	9875	tulai	tulai
+76	9876	ambin	ambin
+77	9877	artropod	artropod
+78	9878	autokrat	autokrat
+79	9879	banar	banar
+80	9880	bendalu	bendalu
+81	9881	biku	biku berbiku
+82	9882	cengkerama	cengkerama bercengkerama
+83	9883	ceongsam	ceongsam
+84	9884	dekolonisasi	dekolonisasi
+85	9885	mantau	mantau dimantau
+86	9886	masamkan	masamkan dimasamkan
+87	9887	menyuratkan	menyuratkan disuratkan
+88	9888	ekabahasa	ekabahasa
+89	9889	farsakh	farsakh
+90	9890	gamer	gamer
+91	9891	juring	juring
+92	9892	kantuk	kantuk
+93	9893	karapas	karapas karapasnya
+94	9894	kasau	kasau
+95	9895	kearaban	kearaban
+96	9896	kekotaan	kekotaan
+97	9897	kelengkeng	kelengkeng
+98	9898	kenusantaraan	kenusantaraan
+99	9899	kodek	kodek
+100	9900	leraian	leraian

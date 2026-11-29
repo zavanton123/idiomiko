@@ -1,100 +1,100 @@
-1	5601	dawai	
-2	5602	tutor	
-3	5603	kewibawaan	kewibawaanmu kewibawaannya
-4	5604	detail	detailkan detailnya mendetail
-5	5605	rana	merana merananya
-6	5606	terbilang	
-7	5607	tempo	bertempo temponya
-8	5608	kewarganegaraan	kewarganegaraannya
-9	5609	lipur	
-10	5610	kesebelasan	
-11	5611	angguk	anggukkan mengangguk menganggukkan
-12	5612	pembicaraan	pembicaraanku pembicaraanmu pembicaraannya
-13	5613	susyi	sushi
-14	5614	menyalahgunakan	menyalahgunakannya
-15	5615	paten	berpaten dipaten dipatenkan mempatenkan mempatenkannya patenkan
-16	5616	helium	
-17	5617	tikar	
-18	5618	patriotisme	patriotismenya
-19	5619	sobat	sobatku
-20	5620	komisen	komisenku komisennya
-21	5621	pemakai	pemakainya
-22	5622	gelagat	gelagatnya
-23	5623	vakum	divakum memvakum
-24	5624	pacuan	
-25	5625	boikot	diboikot memboikot
-26	5626	sanak	
-27	5627	diplomasi	berdiplomasi
-28	5628	runcing	meruncing meruncingkan
-29	5629	pecutan	dipecutan pecutannya
-30	5630	langgan	berlanggan dilanggan dilanggani langgani melanggan melanggani melanggannya
-31	5631	amarah	amarahku amarahmu amarahnya
-32	5632	konsentrasi	berkonsentrasi berkonsentrasilah konsentrasikan konsentrasiku konsentrasilah konsentrasinya mengkonsentrasikan
-33	5633	rakus	merakusi rakusnya
-34	5634	diplomat	diplomatnya
-35	5635	renungan	renunganku renungannya
-36	5636	perkosa	diperkosa memperkosa memperkosaku memperkosamu memperkosanya
-37	5637	tagih	ditagih menagih menagihmu menagihnya
-38	5638	zuriat	zuriati zuriatnya
-39	5639	mampan	
-40	5640	kepadatan	berkepadatan kepadatannya
-41	5641	dansa	berdansa berdansalah dansaku dansanya
-42	5642	humor	humormu humornya
-43	5643	kondominium	
-44	5644	plumbum	berplumbum
-45	5645	kewartawanan	
-46	5646	rejimen	rejimennya
-47	5647	optik	optiknya
-48	5648	kontak	kontakku kontakmu kontaknya
-49	5649	sakinah	
-50	5650	khatam	berkhatam khatami mengkhatam mengkhatamkan
-51	5651	koo	kooi
-52	5652	salon	salonnya
-53	5653	tambat	ditambat ditambatkan menambat tambatkan
-54	5654	surya	
-55	5655	candu	canduku candumu candunya mencandu
-56	5656	kanji	berkanji mengkanji
-57	5657	boling	
-58	5658	pedoman	berpedoman
-59	5659	persinggahan	
-60	5660	orak	mengorak
-61	5661	gelandangan	bergelandangan
-62	5662	pancung	dipancung memancung memancungkan pancunglah
-63	5663	orkestra	
-64	5664	kontemporari	dikontemporarikan kontemporarinya
-65	5665	toyu	head
-66	5666	tauyu	head
-67	5667	puri	memurikan
-68	5668	layu	layukan layunya melayui
-69	5669	suratkhabar	suratkhabarku
-70	5670	aaa	
-71	5671	resmi	beresmi meresmikan resmiku resminya
-72	5672	pertuturan	pertuturannya
-73	5673	payu	
-74	5674	konsul	
-75	5675	terumbu	
-76	5676	kemungkaran	
-77	5677	tarawih	bertarawih
-78	5678	pengadu	
-79	5679	asak	berasak diasak mengasak mengasaknya
-80	5680	jalar	menjalar menjalari
-81	5681	setapak	
-82	5682	songket	bersongket
-83	5683	kasta	berkasta kastanya
-84	5684	farmaseutikal	
-85	5685	penyaman	
-86	5686	disko	berdisko
-87	5687	petai	
-88	5688	bangau	
-89	5689	pantulan	pantulanmu pantulannya
-90	5690	baligh	
-91	5691	gergaji	bergergaji digergaji gergajinya menggergaji menggergajinya
-92	5692	insulin	
-93	5693	noda	bernoda dinoda dinodai menoda menodai menodainya nodai nodanya
-94	5694	muhasabah	bermuhasabah dimuhasabah dimuhasabahkan memuhasabah muhasabahlah
-95	5695	heboh	diheboh dihebohkan hebohkan hebohkannya hebohlah mengheboh menghebohkan menghebohkannya
-96	5696	mahram	mahramnya
-97	5697	buaian	berbuaian buaiannya
-98	5698	ulam	berulam berulamkan
-99	5699	loh	lohi
-100	5700	tegap	menegapkan
+1	5601	injak	injak menginjak menginjakkan diinjak menginjaknya menginjakkannya injakkan menginjakku injaklah
+2	5602	kehangatan	kehangatan kehangatannya kehangatanmu
+3	5603	keruh	keruh mengeruhkan keruhkan mengeruh dikeruhkan
+4	5604	adiwira	adiwira adiwiranya
+5	5605	bongkok	bongkok membongkok membongkokkan bongkokkan bongkoklah berbongkok
+6	5606	kelancaran	kelancaran kelancarannya
+7	5607	seperkara	seperkara
+8	5608	penghijrahan	penghijrahan penghijrahannya
+9	5609	nyah	nyah nyahkan dinyahkan dinyah mengenyah nyahlah mengenyahkan mengenyahkanmu
+10	5610	panji	panji
+11	5611	penterjemah	penterjemah penterjemahmu
+12	5612	pencetak	pencetak
+13	5613	wisel	wisel wiselnya
+14	5614	penggantungan	penggantungan penggantungannya
+15	5615	imun	imun
+16	5616	kawah	kawah
+17	5617	penghibur	penghibur penghiburnya
+18	5618	haru	haru mengharukan mengharukannya mengharu
+19	5619	serbaguna	serbaguna
+20	5620	tuna	tuna
+21	5621	kepintaran	kepintaran kepintaranku kepintarannya kepintaranmu
+22	5622	plasma	plasma
+23	5623	sensitiviti	sensitiviti sensitivitinya
+24	5624	talak	talak ditalak mentalak
+25	5625	senda	senda mempersendakan mempersenda persendakan dipersendakan bersenda sendai dipersenda mempersendakannya sendainya
+26	5626	generator	generator generatornya
+27	5627	penyesuaian	penyesuaian penyesuaiannya
+28	5628	goyah	goyah menggoyahkan goyahkan digoyahkan
+29	5629	dulang	dulang mendulang dulangnya
+30	5630	chalet	chalet chaletnya
+31	5631	godaan	godaan godaannya
+32	5632	getir	getir getirnya
+33	5633	keagungan	keagungan keagungannya keagunganku
+34	5634	spiritual	spiritual spiritualnya
+35	5635	pengujian	pengujian pengujiannya
+36	5636	kukus	kukus dikukus mengukus kukuskan mengukusnya
+37	5637	kolagen	kolagen berkolagen
+38	5638	biara	biara biaranya biarakan biarapun
+39	5639	kemarau	kemarau
+40	5640	pemotong	pemotong pemotongnya
+41	5641	celup	celup dicelup celupkan mencelup mencelupkan dicelupkan bercelup mencelupkannya celupnya celuplah
+42	5642	belitung	belitung
+43	5643	palang	palang dipalang berpalang memalang memalangkan palangkan
+44	5644	aksara	aksara
+45	5645	narkotik	narkotik
+46	5646	prasekolah	prasekolah
+47	5647	tatapan	tatapan tatapanmu tatapannya tatapanku bertatapan
+48	5648	kesombongan	kesombongan kesombongannya
+49	5649	nilam	nilam
+50	5650	kerongkong	kerongkong kerongkongnya kerongkongmu
+51	5651	tafsiran	tafsiran tafsirannya
+52	5652	kesuburan	kesuburan kesuburanmu kesuburannya
+53	5653	hibrid	hibrid
+54	5654	komposisi	komposisi komposisinya dikomposisikan
+55	5655	persiaran	persiaran
+56	5656	rajuk	rajuk merajuk merajukkan merajuklah
+57	5657	keratan	keratan
+58	5658	pembimbing	pembimbing pembimbingku pembimbingnya
+59	5659	stereng	stereng sterengnya
+60	5660	gelembung	gelembung menggelembung bergelembung gelembungnya
+61	5661	kawad	kawad berkawad mengawadkan
+62	5662	intensif	intensif berintensifkan berintensif
+63	5663	resap	resap meresap meresapi diresapi meresapkan resapkan meresapnya resapi
+64	5664	bedak	bedak berbedak bedakkan membedak membedaki
+65	5665	bayan	bayan bayani
+66	5666	tombol	tombol tombolnya
+67	5667	lampin	lampin lampinnya
+68	5668	graduasi	graduasi bergraduasi
+69	5669	semadi	semadi disemadikan bersemadi bersemadilah bersemadinya
+70	5670	pemberitahuan	pemberitahuan pemberitahuannya
+71	5671	domba	domba dombakan
+72	5672	nazar	nazar bernazar nazari dinazarkan nazarnya nazarmu nazarku
+73	5673	esei	esei eseinya
+74	5674	ketupat	ketupat
+75	5675	sedutan	sedutan sedutannya
+76	5676	lawas	lawas melawaskan melawas
+77	5677	berek	berek
+78	5678	muara	muara muaranya bermuara
+79	5679	kolaborasi	kolaborasi berkolaborasi kolaborasinya
+80	5680	sinis	sinis sinisnya
+81	5681	aya	aya ayai
+82	5682	tika	tika mempertikai pertikai dipertikai tikai mempertikainya
+83	5683	monopoli	monopoli memonopoli dimonopoli memonopolinya
+84	5684	direktori	direktori
+85	5685	naif	naif naifnya naiflah
+86	5686	teleskop	teleskop teleskopmu teleskopi teleskopku teleskopnya
+87	5687	penderaan	penderaan
+88	5688	sirih	sirih
+89	5689	faraj	faraj farajnya
+90	5690	perasa	perasa perasanya berperasa perasaku
+91	5691	zuhur	zuhur zohor
+92	5692	sekelompok	sekelompok
+93	5693	pengkritik	pengkritik pengkritiknya
+94	5694	daku	daku
+95	5695	kenegaraan	kenegaraan kenegaraannya
+96	5696	karbohidrat	karbohidrat berkarbohidrat karbohidratnya
+97	5697	dubur	dubur duburnya didubur
+98	5698	kemeriahan	kemeriahan kemeriahannya
+99	5699	kancil	kancil kancilnya
+100	5700	perkenalan	perkenalan perkenalannya
