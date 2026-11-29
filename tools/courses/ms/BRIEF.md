@@ -4,9 +4,8 @@ Each course teaches one band of 100 words from the Malay word frequency list
 (`bands/<rankUpTo>.txt`: index, rank, word, its common forms). Course `ms-mini-0300` teaches ranks
 201–300 and may use every word ranked 1–300. Ten lessons, each introducing about ten of the band's
 words, so the course covers the band; a learner who finishes it knows the 300 most common words.
-`themes.tsv` gives each course its theme. The list has 9,341 words (the ms-en dictionary pack
-has about 9,800 headwords; words past it come from the Indonesian packs), so the courses go up to
-`ms-mini-9400`, whose band has 41 words.
+`themes.tsv` gives each course its theme. The list has 10,000 words, so the courses go up to
+`ms-mini-10000`.
 
 ## What the lessons are: mini stories
 
@@ -111,7 +110,7 @@ story; a lesson never needs another lesson to make sense.
   - ranks 5001–8000 (C1): the same, with the more specialised words of professions, sciences and
     the arts, each made clear by its context, figurative language and idioms used more freely, and
     texts that explain a process or compare viewpoints in some depth;
-  - ranks 8001–9400 (C2): the same, with the rarest words of the list, literary and technical,
+  - ranks 8001–10000 (C2): the same, with the rarest words of the list, literary and technical,
     each still made clear by its context.
   From rank 2000 a lesson may also be a short informative or opinion text (a column, a letter to
   a newspaper, a short report), as long as it is everyday, calm and easy to follow.
@@ -198,7 +197,7 @@ Write `tools/courses/ms/<id>.json`:
 }
 ```
 
-Levels: up to rank 300 `A1`, up to 1000 `A2`, up to 2000 `B1`, up to 4000 `B2`, up to 8000 `C1`, up to 9400 `C2`.
+Levels: up to rank 300 `A1`, up to 1000 `A2`, up to 2000 `B1`, up to 4000 `B2`, up to 8000 `C1`, up to 10000 `C2`.
 
 ## The rules, checked by `python3 tools/check_course.py tools/courses/ms/<id>.json`
 
@@ -223,8 +222,10 @@ Things to know about the Malay list and the checker:
 - The courses are pinned to the list they were written against, `tools/courses/ms/wordlist.tsv`
   (a copy of the app's `ms.tsv`); the checker reads it instead of the app's list, so a rebuilt app
   list does not move the bands. The `bands/*.txt` files come from it. The list is counted from
-  wordfreq, film subtitles and Malaysian web pages, and only words with an entry in the ms-en
-  dictionary pack are in it.
+  wordfreq, film subtitles and Malaysian web pages. Up to rank 4100 only words with an entry in
+  the ms-en or an Indonesian dictionary pack are in it; past 4100 (list fix 1) so are the words of
+  Malaysian web text that no pack has (*tempatan*, *selesa*, *jualan*, *percutian*), and names,
+  English, Indonesian and slang words are mostly left out.
 - **The checker reads Malay as it reads Indonesian.** It takes the clitics off a word before it
   looks it up: the particles *-lah*, *-kah*, *-pun*, then the possessives *-nya*, *-ku*, *-mu*,
   and the proclitics *ku-* and *kau-*. *rumahnya*, *rumahku*, *dialah*, *duduklah*, *adakah*
