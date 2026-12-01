@@ -1,5 +1,6 @@
 package com.idiomiko.feature.settings
 
+import com.idiomiko.core.ui.components.ScrollColumn
 import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.gestures.detectTapGestures
 import androidx.compose.foundation.layout.Arrangement
@@ -11,8 +12,6 @@ import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
-import androidx.compose.foundation.rememberScrollState
-import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
@@ -114,7 +113,7 @@ internal fun RetentionHelpDialog(viewModel: RetentionHelpViewModel, onDismiss: (
     var chosen by remember(advice) { mutableIntStateOf(advice?.suggested ?: 0) }
     val colors = MaterialTheme.colorScheme
     AppDialogSurface(onDismissRequest = onDismiss, modifier = Modifier.testTag("retention-help")) {
-        Column(Modifier.verticalScroll(rememberScrollState()).padding(AppSpacing.xxl), verticalArrangement = Arrangement.spacedBy(AppSpacing.l)) {
+        ScrollColumn(contentModifier = Modifier.padding(AppSpacing.xxl), verticalArrangement = Arrangement.spacedBy(AppSpacing.l)) {
             Text(tr("Help choosing desired retention"), style = AppText.screenTitle)
             Text(
                 tr("Your cards and new words are simulated ahead at every retention, answered as you answer them. A higher retention keeps more words but costs more time."),

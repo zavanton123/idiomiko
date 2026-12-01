@@ -36,8 +36,6 @@ import androidx.compose.runtime.getValue
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
-import androidx.compose.foundation.verticalScroll
-import androidx.compose.foundation.rememberScrollState
 import com.idiomiko.core.ui.components.AppBottomSheet
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -170,7 +168,7 @@ private val MIN_PHONE_PLAYER_HEIGHT = 560.dp
 @Composable
 private fun QueueSheet(state: PlayerUiState, viewModel: PlayerViewModel, onNavigate: (Route) -> Unit, onDismiss: () -> Unit) {
     AppBottomSheet(onDismissRequest = onDismiss, skipPartiallyExpanded = false, modifier = Modifier.testTag("queue-sheet")) {
-        Column(Modifier.verticalScroll(rememberScrollState()).padding(bottom = AppSpacing.xl)) {
+        ScrollColumn(contentModifier = Modifier.padding(bottom = AppSpacing.xl)) {
             // A text picked to play closes the sheet, as anything leading away from it does.
             UpNext(state, viewModel, onNavigate = { onDismiss(); onNavigate(it) }, inset = AppSpacing.l, onPicked = onDismiss)
         }

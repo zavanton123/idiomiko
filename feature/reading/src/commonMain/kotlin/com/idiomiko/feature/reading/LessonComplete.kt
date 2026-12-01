@@ -1,5 +1,6 @@
 package com.idiomiko.feature.reading
 
+import com.idiomiko.core.ui.components.ScrollColumn
 import com.idiomiko.core.ui.components.Confetti
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.background
@@ -15,8 +16,6 @@ import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.widthIn
-import androidx.compose.foundation.verticalScroll
-import androidx.compose.foundation.rememberScrollState
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ArrowForward
 import androidx.compose.material.icons.filled.Check
@@ -96,10 +95,11 @@ internal fun LessonCompleteDialog(
         AppScreenDialog(onDismissRequest = onClose, modifier = Modifier.testTag("lesson-complete")) {
             Box(Modifier.fillMaxSize()) {
                 Column(Modifier.fillMaxSize()) {
-                    Column(
-                        Modifier.weight(1f).verticalScroll(rememberScrollState()).padding(AppSpacing.l),
-                        horizontalAlignment = Alignment.CenterHorizontally,
+                    ScrollColumn(
+                        Modifier.weight(1f),
+                        contentModifier = Modifier.padding(AppSpacing.l),
                         verticalArrangement = Arrangement.spacedBy(AppSpacing.l),
+                        horizontalAlignment = Alignment.CenterHorizontally,
                     ) { report() }
                     AppDivider()
                     Column(Modifier.fillMaxWidth().padding(AppSpacing.l), horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(AppSpacing.s)) {
@@ -115,10 +115,10 @@ internal fun LessonCompleteDialog(
     }
     AppDialogSurface(onDismissRequest = onClose, modifier = Modifier.testTag("lesson-complete"), maxWidth = LESSON_COMPLETE_WIDTH) {
         Box {
-            Column(
-                Modifier.verticalScroll(rememberScrollState()).padding(AppSpacing.xxl),
-                horizontalAlignment = Alignment.CenterHorizontally,
+            ScrollColumn(
+                contentModifier = Modifier.padding(AppSpacing.xxl),
                 verticalArrangement = Arrangement.spacedBy(AppSpacing.l),
+                horizontalAlignment = Alignment.CenterHorizontally,
             ) {
                 report()
                 AppDivider()

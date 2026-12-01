@@ -1,15 +1,14 @@
 package com.idiomiko.feature.flashcards
 
+import androidx.compose.foundation.layout.Row
+import com.idiomiko.core.ui.components.ScrollColumn
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
-import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
-import androidx.compose.foundation.rememberScrollState
-import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
@@ -79,7 +78,7 @@ internal fun StudyMoreDialog(counts: StudyMoreCounts, onAddNew: (Int) -> Unit, o
         modifier = Modifier.testTag("study-more-dialog"),
         title = { Text(tr("Study more")) },
         text = {
-            Column(Modifier.verticalScroll(rememberScrollState()), verticalArrangement = Arrangement.spacedBy(AppSpacing.m)) {
+            ScrollColumn(verticalArrangement = Arrangement.spacedBy(AppSpacing.m)) {
                 Option(More.NEW, chosen, tr("More new cards today"), tr("Raise today's limit of new cards."), { chosen = it }) {
                     Amount(tr("Extra new cards"), newCards, 5..100, step = 5) { newCards = it }
                     Count(waiting?.let { trPlural(it, "{0} new card waits beyond today's limit.", "{0} new cards wait beyond today's limit.") })
