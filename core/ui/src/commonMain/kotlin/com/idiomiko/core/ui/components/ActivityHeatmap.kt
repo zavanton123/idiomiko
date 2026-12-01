@@ -1,8 +1,9 @@
 package com.idiomiko.core.ui.components
 
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
-import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.BoxWithConstraints
@@ -16,7 +17,6 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.layout.wrapContentWidth
-import androidx.compose.foundation.rememberScrollState
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.KeyboardArrowLeft
 import androidx.compose.material.icons.automirrored.filled.KeyboardArrowRight
@@ -134,67 +134,70 @@ fun ActivityHeatmapCard(
                         }
                     }
                 }
-                Column(
-                    Modifier.weight(1f, fill = false).then(if (scrolls) Modifier.horizontalScroll(sideways) else Modifier),
-                    verticalArrangement = Arrangement.spacedBy(gap),
-                ) {
-                    Row(Modifier.height(MONTH_ROW_HEIGHT), horizontalArrangement = Arrangement.spacedBy(gap)) {
-                        repeat(weeks) { week ->
-                            Box(Modifier.width(cell)) {
-                                monthOf(week)?.let { month ->
-                                    Text(tr(MONTH_NAMES[month]), Modifier.wrapContentWidth(Alignment.Start, unbounded = true), style = labelStyle, color = labelColor, maxLines = 1, softWrap = false)
+                Box(Modifier.weight(1f, fill = false)) {
+                    Column(
+                        if (scrolls) Modifier.horizontalScroll(sideways).padding(bottom = BottomScrollbarRoom) else Modifier,
+                        verticalArrangement = Arrangement.spacedBy(gap),
+                    ) {
+                        Row(Modifier.height(MONTH_ROW_HEIGHT), horizontalArrangement = Arrangement.spacedBy(gap)) {
+                            repeat(weeks) { week ->
+                                Box(Modifier.width(cell)) {
+                                    monthOf(week)?.let { month ->
+                                        Text(tr(MONTH_NAMES[month]), Modifier.wrapContentWidth(Alignment.Start, unbounded = true), style = labelStyle, color = labelColor, maxLines = 1, softWrap = false)
+                                    }
                                 }
                             }
                         }
-                    }
-                    Box {
-                        Row(
-                            Modifier.testTag("heatmap").then(
-                                if (describe == null) Modifier else Modifier.pointerInput(start, weeks, cell) {
-                                    // The square under the pointer, found from where it is, rather than a listener on every square.
-                                    val step = (cell + gap).toPx()
-                                    awaitPointerEventScope {
-                                        while (true) {
-                                            val event = awaitPointerEvent()
-                                            val at = event.changes.firstOrNull()?.position ?: continue
-                                            pointed = if (event.type == PointerEventType.Exit) null else {
-                                                val week = (at.x / step).toInt()
-                                                val weekday = (at.y / step).toInt()
-                                                if (at.x < 0 || at.y < 0 || week >= weeks || weekday > 6) null
-                                                else start.plus(week * 7 + weekday, DateTimeUnit.DAY).takeIf { it <= today && (range == null || it in range) }
+                        Box {
+                            Row(
+                                Modifier.testTag("heatmap").then(
+                                    if (describe == null) Modifier else Modifier.pointerInput(start, weeks, cell) {
+                                        // The square under the pointer, found from where it is, rather than a listener on every square.
+                                        val step = (cell + gap).toPx()
+                                        awaitPointerEventScope {
+                                            while (true) {
+                                                val event = awaitPointerEvent()
+                                                val at = event.changes.firstOrNull()?.position ?: continue
+                                                pointed = if (event.type == PointerEventType.Exit) null else {
+                                                    val week = (at.x / step).toInt()
+                                                    val weekday = (at.y / step).toInt()
+                                                    if (at.x < 0 || at.y < 0 || week >= weeks || weekday > 6) null
+                                                    else start.plus(week * 7 + weekday, DateTimeUnit.DAY).takeIf { it <= today && (range == null || it in range) }
+                                                }
                                             }
                                         }
-                                    }
-                                },
-                            ),
-                            horizontalArrangement = Arrangement.spacedBy(gap),
-                        ) {
-                            repeat(weeks) { week ->
-                                Column(verticalArrangement = Arrangement.spacedBy(gap)) {
-                                    repeat(7) { weekday ->
-                                        val date = start.plus(week * 7 + weekday, DateTimeUnit.DAY)
-                                        val level = shown[date] ?: 0
-                                        // Days still to come show as blank squares in an outline, so the rest of the year is in view.
-                                        val ahead = date > today && (range == null || date in range)
-                                        val shade = when {
-                                            ahead -> surface
-                                            range != null && date !in range -> Color.Transparent
-                                            date > today -> Color.Transparent
-                                            level == 0 -> empty
-                                            else -> color.copy(alpha = heatShade(level))
+                                    },
+                                ),
+                                horizontalArrangement = Arrangement.spacedBy(gap),
+                            ) {
+                                repeat(weeks) { week ->
+                                    Column(verticalArrangement = Arrangement.spacedBy(gap)) {
+                                        repeat(7) { weekday ->
+                                            val date = start.plus(week * 7 + weekday, DateTimeUnit.DAY)
+                                            val level = shown[date] ?: 0
+                                            // Days still to come show as blank squares in an outline, so the rest of the year is in view.
+                                            val ahead = date > today && (range == null || date in range)
+                                            val shade = when {
+                                                ahead -> surface
+                                                range != null && date !in range -> Color.Transparent
+                                                date > today -> Color.Transparent
+                                                level == 0 -> empty
+                                                else -> color.copy(alpha = heatShade(level))
+                                            }
+                                            Box(Modifier.size(cell).clip(AppShapes.tiny).background(shade).then(if (ahead) Modifier.border(AppBorders.hairline(outline), AppShapes.tiny) else Modifier))
                                         }
-                                        Box(Modifier.size(cell).clip(AppShapes.tiny).background(shade).then(if (ahead) Modifier.border(AppBorders.hairline(outline), AppShapes.tiny) else Modifier))
                                     }
                                 }
                             }
-                        }
-                        val day = pointed
-                        if (describe != null && day != null) {
-                            val offset = start.daysUntil(day)
-                            val step = with(density) { (cell + gap).roundToPx() }
-                            ChartTooltip("${day.shortDate(today)} · ${describe(day)}", IntRect(IntOffset(offset / 7 * step, offset % 7 * step), IntSize(with(density) { cell.roundToPx() }, with(density) { cell.roundToPx() })))
+                            val day = pointed
+                            if (describe != null && day != null) {
+                                val offset = start.daysUntil(day)
+                                val step = with(density) { (cell + gap).roundToPx() }
+                                ChartTooltip("${day.shortDate(today)} · ${describe(day)}", IntRect(IntOffset(offset / 7 * step, offset % 7 * step), IntSize(with(density) { cell.roundToPx() }, with(density) { cell.roundToPx() })))
+                            }
                         }
                     }
+                    if (scrolls) BottomEdgeScrollbar(sideways)
                 }
             }
         }

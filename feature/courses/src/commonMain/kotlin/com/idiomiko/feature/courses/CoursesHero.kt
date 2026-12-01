@@ -1,5 +1,7 @@
 package com.idiomiko.feature.courses
 
+import androidx.compose.foundation.layout.Row
+import com.idiomiko.core.ui.components.ScrollRow
 import com.idiomiko.core.ui.theme.AppAlpha
 import androidx.compose.ui.graphics.Color
 import androidx.compose.runtime.remember
@@ -10,19 +12,16 @@ import androidx.compose.foundation.hoverable
 import androidx.compose.foundation.background
 import androidx.compose.foundation.LocalIndication
 import androidx.compose.foundation.clickable
-import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.IntrinsicSize
-import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
-import androidx.compose.foundation.rememberScrollState
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Check
 import androidx.compose.material3.Icon
@@ -132,8 +131,9 @@ private fun LessonPath(lessons: List<LessonProgress>, current: LessonProgress, o
     val first = (at - PATH_BEFORE).coerceAtMost(lessons.size - PATH_STOPS).coerceAtLeast(0)
     val shown = lessons.subList(first, minOf(lessons.size, first + PATH_STOPS))
     val small = if (compact) STOP_COMPACT else STOP
-    Row(
-        Modifier.horizontalScroll(rememberScrollState()).padding(vertical = AppSpacing.xs).testTag("lesson-path"),
+    ScrollRow(
+        viewportModifier = Modifier.testTag("lesson-path"),
+        contentModifier = Modifier.padding(vertical = AppSpacing.xs),
         verticalAlignment = Alignment.CenterVertically,
         horizontalArrangement = Arrangement.spacedBy(if (compact) AppSpacing.s else AppSpacing.m),
     ) {

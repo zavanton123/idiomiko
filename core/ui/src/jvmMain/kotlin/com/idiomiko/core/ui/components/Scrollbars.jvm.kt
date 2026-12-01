@@ -23,6 +23,7 @@ import androidx.compose.ui.layout.MeasurePolicy
 import androidx.compose.ui.layout.MeasureResult
 import androidx.compose.ui.layout.MeasureScope
 import androidx.compose.ui.unit.Constraints
+import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.IntSize
 import androidx.compose.ui.unit.dp
 import com.idiomiko.core.ui.theme.AppAlpha
@@ -36,9 +37,19 @@ actual fun BoxScope.EdgeScrollbar(state: ScrollState, modifier: Modifier) = Scro
 actual fun BoxScope.EdgeScrollbar(state: LazyListState, modifier: Modifier) = Scrollbar(rememberScrollbarAdapter(state), modifier)
 
 @Composable
-actual fun BoxScope.BottomEdgeScrollbar(state: ScrollState, modifier: Modifier) {
+actual fun BoxScope.BottomEdgeScrollbar(state: ScrollState, modifier: Modifier) = BottomScrollbar(rememberScrollbarAdapter(state), modifier)
+
+@Composable
+actual fun BoxScope.BottomEdgeScrollbar(state: LazyListState, modifier: Modifier) = BottomScrollbar(rememberScrollbarAdapter(state), modifier)
+
+private val THICKNESS = 8.dp
+
+actual val BottomScrollbarRoom: Dp = THICKNESS + AppSpacing.xs
+
+@Composable
+private fun BoxScope.BottomScrollbar(adapter: ScrollbarAdapter, modifier: Modifier) {
     Layout(
-        content = { HorizontalScrollbar(rememberScrollbarAdapter(state), modifier.fillMaxWidth(), style = scrollbarStyle()) },
+        content = { HorizontalScrollbar(adapter, modifier.fillMaxWidth(), style = scrollbarStyle()) },
         modifier = Modifier.matchParentSize(),
         measurePolicy = Overlay(Alignment.BottomCenter),
     )
@@ -79,7 +90,7 @@ private fun scrollbarStyle(): ScrollbarStyle {
     val ink = MaterialTheme.colorScheme.onSurface
     return ScrollbarStyle(
         minimalHeight = 24.dp,
-        thickness = 8.dp,
+        thickness = THICKNESS,
         shape = AppShapes.tiny,
         hoverDurationMillis = 250,
         unhoverColor = ink.copy(alpha = AppAlpha.line),

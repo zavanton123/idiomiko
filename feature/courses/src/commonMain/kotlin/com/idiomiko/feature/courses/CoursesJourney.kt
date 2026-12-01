@@ -1,8 +1,9 @@
 package com.idiomiko.feature.courses
 
+import androidx.compose.foundation.rememberScrollState
+import com.idiomiko.core.ui.components.ScrollRow
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
-import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -13,7 +14,6 @@ import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
-import androidx.compose.foundation.rememberScrollState
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Add
 import androidx.compose.material.icons.filled.Check
@@ -116,7 +116,7 @@ internal fun JourneyStrip(journey: CourseJourney, onLevel: (CourseLevel) -> Unit
             val scroll = rememberScrollState()
             var currentAt by remember { mutableStateOf<Int?>(null) }
             LaunchedEffect(currentAt) { currentAt?.let { scroll.scrollTo(it) } }
-            Row(Modifier.horizontalScroll(scroll), horizontalArrangement = Arrangement.spacedBy(AppSpacing.s)) {
+            ScrollRow(state = scroll, horizontalArrangement = Arrangement.spacedBy(AppSpacing.s)) {
                 journey.levels.forEach { item ->
                     val current = item.level == journey.current
                     LevelChip(item, current, if (current) Modifier.onPlaced { currentAt = it.positionInParent().x.roundToInt() } else Modifier) { onLevel(item.level) }

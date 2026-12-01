@@ -1,9 +1,9 @@
 package com.idiomiko.feature.flashcards
 
+import com.idiomiko.core.ui.components.ScrollRow
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
-import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -18,7 +18,6 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.lazy.rememberLazyListState
-import androidx.compose.foundation.rememberScrollState
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Delete
 import androidx.compose.material3.Icon
@@ -111,7 +110,7 @@ internal fun PhoneBrowseFlashcardsScreen(
             item { BrowseFigures(state, viewModel::setView, compact = true) }
             item {
                 // Unbounded on the right, the chips stay on one line and scroll sideways.
-                Row(Modifier.fillMaxWidth().horizontalScroll(rememberScrollState())) {
+                ScrollRow(Modifier.fillMaxWidth()) {
                     ViewChips(state, viewModel::setView, large = true, short = true)
                 }
             }

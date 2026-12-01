@@ -1,10 +1,12 @@
 package com.idiomiko.feature.terms.form
 
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.horizontalScroll
+import com.idiomiko.core.ui.components.ScrollRow
 import com.idiomiko.core.ui.components.BottomEdgeScrollbar
 import com.idiomiko.core.ui.components.ScrollColumn
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
-import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -19,8 +21,6 @@ import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
-import androidx.compose.foundation.rememberScrollState
-import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.KeyboardArrowRight
 import androidx.compose.material.icons.filled.Close
@@ -302,7 +302,7 @@ private fun GridBody(table: InflectionTable, isClicked: (String) -> Boolean, onS
 private fun UnderlineTabs(labels: List<String>, selected: Int, onSelect: (Int) -> Unit) {
     val colors = MaterialTheme.colorScheme
     Column {
-        Row(Modifier.horizontalScroll(rememberScrollState())) {
+        ScrollRow {
             labels.forEachIndexed { index, label ->
                 val chosen = index == selected
                 Column(Modifier.width(IntrinsicSize.Max).clip(AppShapes.small).clickable { onSelect(index) }.testTag("mood-$index")) {

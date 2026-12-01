@@ -1,12 +1,12 @@
 package com.idiomiko.core.ui.components
 
+import androidx.compose.foundation.rememberScrollState
 import androidx.compose.animation.animateColorAsState
 import androidx.compose.animation.core.animateIntAsState
 import androidx.compose.foundation.ScrollState
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
-import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -25,7 +25,6 @@ import androidx.compose.foundation.layout.offset
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
-import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.text.BasicTextField
 import androidx.compose.foundation.text.KeyboardActions
@@ -354,7 +353,7 @@ fun <T> CountTabs(
     val colors = MaterialTheme.colorScheme
     val solid = style == SegmentStyle.Solid
     val scroll = rememberScrollState()
-    Row(modifier.fadedEdges(scroll).horizontalScroll(scroll), horizontalArrangement = Arrangement.spacedBy(if (solid) AppSpacing.m else AppSpacing.s)) {
+    ScrollRow(modifier, scroll, viewportModifier = Modifier.fadedEdges(scroll), horizontalArrangement = Arrangement.spacedBy(if (solid) AppSpacing.m else AppSpacing.s)) {
         tabs.forEach { tab ->
             val active = tab.value == selected
             val shape = if (solid) AppShapes.panel else AppShapes.control

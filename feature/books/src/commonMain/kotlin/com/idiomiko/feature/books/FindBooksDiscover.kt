@@ -1,12 +1,15 @@
 package com.idiomiko.feature.books
 
+import androidx.compose.foundation.lazy.rememberLazyListState
+import com.idiomiko.core.ui.components.BottomScrollbarRoom
+import com.idiomiko.core.ui.components.BottomEdgeScrollbar
+import com.idiomiko.core.ui.components.ScrollRow
 import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.gestures.detectHorizontalDragGestures
 import androidx.compose.foundation.gestures.detectTapGestures
-import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.BoxWithConstraints
@@ -28,7 +31,6 @@ import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.lazy.LazyRow
 import androidx.compose.foundation.lazy.items
-import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.selection.selectable
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.text.BasicTextField
@@ -228,7 +230,7 @@ private fun Hero(state: FindBooksUiState, actions: FindBooksActions, knownWords:
             if (topics.isNotEmpty()) {
                 val chips: @Composable () -> Unit = { topics.forEach { TopicChip(it, selected = state.topic == it) { actions.onTopic(it) } } }
                 if (compact) {
-                    Row(Modifier.padding(top = AppSpacing.m).horizontalScroll(rememberScrollState()), horizontalArrangement = Arrangement.spacedBy(AppSpacing.s)) { chips() }
+                    ScrollRow(Modifier.padding(top = AppSpacing.m), horizontalArrangement = Arrangement.spacedBy(AppSpacing.s)) { chips() }
                 } else {
                     FlowRow(Modifier.padding(top = AppSpacing.l), horizontalArrangement = Arrangement.spacedBy(AppSpacing.s), verticalArrangement = Arrangement.spacedBy(AppSpacing.s)) { chips() }
                 }
@@ -405,8 +407,16 @@ private fun ShelfRow(shelf: Shelf, books: ShelfBooks<FoundBookItem>, state: Find
         }
         val meta: @Composable (FoundBookItem) -> String = { item -> meta(item, byAuthor = shelf == Shelf.CLASSICS_WITHIN_REACH, hard = books.books.indexOf(item) >= books.hardFrom) }
         if (compact) {
-            LazyRow(horizontalArrangement = Arrangement.spacedBy(AppSpacing.m)) {
-                items(books.books.take(SHELF_MAX), key = { "${it.book.source}-${it.book.id}" }) { item -> CoverTile(item, PHONE_COVER, meta(item), actions, open) }
+            val row = rememberLazyListState()
+            Box {
+                LazyRow(
+                    state = row,
+                    contentPadding = PaddingValues(bottom = if (row.canScrollForward || row.canScrollBackward) BottomScrollbarRoom else 0.dp),
+                    horizontalArrangement = Arrangement.spacedBy(AppSpacing.m),
+                ) {
+                    items(books.books.take(SHELF_MAX), key = { "${it.book.source}-${it.book.id}" }) { item -> CoverTile(item, PHONE_COVER, meta(item), actions, open) }
+                }
+                BottomEdgeScrollbar(row)
             }
         } else {
             BoxWithConstraints(Modifier.fillMaxWidth()) {

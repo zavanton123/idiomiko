@@ -5,8 +5,6 @@ import androidx.compose.foundation.LocalIndication
 import com.idiomiko.core.domain.language.LanguageRegions
 import com.idiomiko.core.domain.language.LanguageRegion
 import androidx.compose.runtime.key
-import androidx.compose.foundation.rememberScrollState
-import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
@@ -473,7 +471,7 @@ private fun shownLanguages(offered: List<LanguageChoice>, chip: LanguageChip, ne
 @Composable
 private fun LanguageChipRow(chips: List<LanguageChip>, selected: LanguageChip?, count: (LanguageChip) -> Int, modifier: Modifier = Modifier, inset: Dp = 0.dp, onSelect: (LanguageChip) -> Unit) {
     // The inset scrolls with the chips, so the row lines up with the search box yet runs to the edge.
-    Row(modifier.fillMaxWidth().horizontalScroll(rememberScrollState()).padding(horizontal = inset), horizontalArrangement = Arrangement.spacedBy(AppSpacing.s)) {
+    ScrollRow(modifier.fillMaxWidth(), contentModifier = Modifier.padding(horizontal = inset), horizontalArrangement = Arrangement.spacedBy(AppSpacing.s)) {
         chips.forEach { chip ->
             SelectableChip(chip.title(), selected = chip == selected, onClick = { onSelect(chip) }, count = count(chip), modifier = Modifier.semantics { this.selected = chip == selected }.testTag("language-chip-${chip.name}"))
         }
