@@ -62,6 +62,14 @@ object BookPacks {
             downloadSize = 1_112_204,
         ),
         BookPack(
+            id = "books-el",
+            languageCode = "el",
+            title = "Greek",
+            summary = "Authentic modern Greek from A1 to C2: children's picture books, Wikipedia reads on Greece, the classic children's books of Papantoniou and Penelope Delta, and the stories and novels of Papadiamantis, Vizyenos, Karkavitsas and Vikelas.",
+            url = "$BASE_URL/books-el.sqlite.gzip",
+            downloadSize = 1_091_393,
+        ),
+        BookPack(
             id = "books-en",
             languageCode = "en",
             title = "English",
