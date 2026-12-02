@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Checksums for what the build downloads from places where a file can be replaced. Everything comes from
+  Maven Central, Google and the Gradle plugin portal, whose published files never change, except
+  sherpa-onnx's Android library, a GitHub release asset its owners could swap: that one is checked here.
+  A new sherpa-onnx version needs its sha256 below (shasum -a 256 of the downloaded .aar).
+-->
+<verification-metadata xmlns="https://schema.gradle.org/dependency-verification"
+                       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                       xsi:schemaLocation="https://schema.gradle.org/dependency-verification https://schema.gradle.org/dependency-verification/dependency-verification-1.3.xsd">
+   <configuration>
+      <verify-metadata>true</verify-metadata>
+      <verify-signatures>false</verify-signatures>
+      <trusted-artifacts>
+         <trust group="^(?!k2-fsa$).*$" regex="true" reason="immutable repositories; see the comment above"/>
+      </trusted-artifacts>
+   </configuration>
+   <components>
+      <component group="k2-fsa" name="sherpa-onnx" version="1.13.8">
+         <artifact name="sherpa-onnx-1.13.8.aar">
+            <sha256 value="633c24321e06b1fe79feafa03ea16cbc0f8a286641e2da3559bac91bdb13bd96" origin="GitHub release v1.13.8, checked 2026-12-02"/>
+         </artifact>
+      </component>
+   </components>
+</verification-metadata>
