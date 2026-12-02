@@ -25,6 +25,7 @@ Then, for every source, in this order:
   "from": regex    the text starts at its first match (a whole Gutenberg book often opens on contents and a preface)
   "to": regex      and stops before its first match after that
   "parts": [{"from": …, "to": …, "title": "…"}, …]   instead of from/to, several pieces of the text joined
+  "variant": "zh-hans"   on wiki sources, the script the wiki converts the page into (zh-hans, sr-ec, kk-cyrl…)
   "unwrap": true   lines broken inside paragraphs joined (Wikisource pages from scans), before the cuts
   "drop": [regex, …]       every match removed (multi-line; such as "\\[Illustration[^\\]]*\\]")
   "replace": [[regex, replacement], …]
@@ -146,8 +147,11 @@ def wiki_api(site, params, tries=6):
     raise RuntimeError(f"{site}: no usable reply after {tries} tries for {params}")
 
 
-def wiki_page_text(site, page, heading=True):
-    reply = wiki_api(site, {"action": "parse", "page": page, "prop": "text|displaytitle", "disabletoc": 1})
+def wiki_page_text(site, page, heading=True, variant=None):
+    params = {"action": "parse", "page": page, "prop": "text|displaytitle", "disabletoc": 1}
+    if variant:
+        params["variant"] = variant
+    reply = wiki_api(site, params)
     if "error" in reply:
         raise RuntimeError(f"{site}: {page}: {reply['error'].get('info')}")
     parser = WikiText()
@@ -166,9 +170,11 @@ def site_of(book, kind):
     return book.get("site") or f"{LANGUAGE}.{kind}.org"
 
 
-def wikipedia_intro(page, site=None, full=False):
+def wikipedia_intro(page, site=None, full=False, variant=None):
     site = site or f"{LANGUAGE}.wikipedia.org"
     params = {"action": "query", "prop": "extracts", "explaintext": 1, "redirects": 1, "titles": page}
+    if variant:
+        params["variant"] = variant
     if not full:
         params["exintro"] = 1
     reply = wiki_api(site, params)
@@ -418,11 +424,11 @@ def text_for(book):
         return "\n\n".join(machado_story(file, story) for file, story in book["stories"])
     if source in ("wikisource", "wikibooks"):
         site = site_of(book, source)
-        parts = [found for found in (attempt(wiki_page_text, site, page, heading=book.get("headings", True)) for page in book["pages"]) if found]
+        parts = [found for found in (attempt(wiki_page_text, site, page, heading=book.get("headings", True), variant=book.get("variant")) for page in book["pages"]) if found]
         return "\n\n".join(parts)
     if source == "wikipedia":
         site = site_of(book, "wikipedia")
-        return "\n\n".join(found for found in (attempt(wikipedia_intro, page, site, book.get("full", False)) for page in book["pages"]) if found)
+        return "\n\n".join(found for found in (attempt(wikipedia_intro, page, site, book.get("full", False), book.get("variant")) for page in book["pages"]) if found)
     if source == "gutenberg":
         return gutenberg(book["gutenberg"], lines=book.get("lines", False))
     if source == "storyweaver":
