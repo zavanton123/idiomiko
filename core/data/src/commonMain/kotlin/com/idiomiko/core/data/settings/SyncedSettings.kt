@@ -10,8 +10,8 @@ import com.idiomiko.core.domain.settings.UserSettings
 data class SyncedValue(val name: String, val value: String, val at: Long)
 
 /**
- * The settings that follow the account: the languages chosen and how learning is set up. The rest,
- * how the app looks, sounds and reaches its services, belongs to each device.
+ * The settings that follow the account: the languages chosen, the interface's among them, and how
+ * learning is set up. The rest, how the app looks, sounds and reaches its services, belongs to each device.
  */
 internal object SyncedSettings {
     class Field(val name: String, val read: (UserSettings) -> String, val write: (UserSettings, String) -> UserSettings)
@@ -28,8 +28,10 @@ internal object SyncedSettings {
     val fields: List<Field> = listOf(
         text("nativeLanguage", { it.nativeLanguage }) { s, v -> s.copy(nativeLanguage = v) },
         text(MY_LANGUAGES, { it.myLanguages }) { s, v -> s.copy(myLanguages = v) },
+        text("uiLanguage", { it.uiLanguage }) { s, v -> s.copy(uiLanguage = v) },
         flag("showLearningLevels", { it.showLearningLevels }) { s, v -> s.copy(showLearningLevels = v) },
         number("dailyGoalMinutes", { it.dailyGoalMinutes }) { s, v -> s.copy(dailyGoalMinutes = v.coerceIn(UserSettings.MIN_DAILY_GOAL, UserSettings.MAX_DAILY_GOAL)) },
+        number("statsSampleSize", { it.statsSampleSize }) { s, v -> s.copy(statsSampleSize = v.coerceIn(UserSettings.MIN_STATS_SAMPLE_SIZE, UserSettings.MAX_STATS_SAMPLE_SIZE)) },
         number("flashcardNewPerDay", { it.flashcardNewPerDay }) { s, v -> s.copy(flashcardNewPerDay = v.coerceIn(0, UserSettings.MAX_FLASHCARDS_PER_DAY)) },
         number("flashcardReviewsPerDay", { it.flashcardReviewsPerDay }) { s, v -> s.copy(flashcardReviewsPerDay = v.coerceIn(0, UserSettings.MAX_FLASHCARDS_PER_DAY)) },
         number("flashcardRetention", { it.flashcardRetention }) { s, v -> s.copy(flashcardRetention = v.coerceIn(UserSettings.MIN_FLASHCARD_RETENTION, UserSettings.MAX_FLASHCARD_RETENTION)) },

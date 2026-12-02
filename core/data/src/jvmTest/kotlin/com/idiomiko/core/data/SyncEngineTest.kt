@@ -262,7 +262,7 @@ class SyncEngineTest {
     @Test
     fun theLanguagesChosenAndTheLearningSetUpFollowTheAccount() = runBlocking<Unit> {
         val pt = phone.portuguese()
-        phone.settings.update { it.copy(myLanguages = "$pt", flashcardNewPerDay = 35, themeId = "dark") }
+        phone.settings.update { it.copy(myLanguages = "$pt", flashcardNewPerDay = 35, themeId = "dark", uiLanguage = "de", statsSampleSize = 20) }
         phone.engine.syncNow()
         Thread.sleep(5)
         // The desktop, set up afterwards with the defaults, takes them; how it looks stays its own.
@@ -270,6 +270,8 @@ class SyncEngineTest {
         val copy = desktop.portuguese()
         assertEquals("$copy", desktop.settings.current.myLanguages, "by this device's own id")
         assertEquals(35, desktop.settings.current.flashcardNewPerDay)
+        assertEquals("de", desktop.settings.current.uiLanguage, "the interface's language follows too")
+        assertEquals(20, desktop.settings.current.statsSampleSize)
         assertEquals(UserSettings.DEFAULT_THEME, desktop.settings.current.themeId)
         assertEquals(0, desktop.engine.syncNow().changed)
 
