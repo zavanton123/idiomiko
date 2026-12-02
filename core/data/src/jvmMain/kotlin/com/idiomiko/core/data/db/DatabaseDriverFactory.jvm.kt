@@ -37,18 +37,11 @@ actual class DatabaseDriverFactory(private val databaseFile: File = defaultDatab
         private val usualDataDirectory: File by lazy {
             val home = System.getProperty("user.home")
             val os = System.getProperty("os.name").lowercase()
-            val (parent, name, formerName) = when {
-                os.contains("mac") -> Triple(File(home, "Library/Application Support"), "Idiomiko", "TayraLanguages")
-                os.contains("win") -> Triple(File(System.getenv("APPDATA") ?: home), "Idiomiko", "TayraLanguages")
-                else -> Triple(File(System.getenv("XDG_DATA_HOME") ?: "$home/.local/share"), "idiomiko", "tayra-languages")
+            when {
+                os.contains("mac") -> File(home, "Library/Application Support/Idiomiko")
+                os.contains("win") -> File(System.getenv("APPDATA") ?: home, "Idiomiko")
+                else -> File(System.getenv("XDG_DATA_HOME") ?: "$home/.local/share", "idiomiko")
             }
-            File(parent, name).also { moveFormerLibrary(File(parent, formerName), it) }
-        }
-
-        /** The library of the app's former name, Tayra Languages, moves to this one's folder on first start. */
-        internal fun moveFormerLibrary(former: File, folder: File) {
-            if (folder.exists() || !former.isDirectory || !former.renameTo(folder)) return
-            for (suffix in listOf("", "-wal", "-shm")) File(folder, "tayra.db$suffix").takeIf { it.isFile }?.renameTo(File(folder, "idiomiko.db$suffix"))
         }
     }
 }
