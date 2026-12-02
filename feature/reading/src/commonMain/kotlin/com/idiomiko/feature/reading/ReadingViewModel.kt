@@ -387,15 +387,15 @@ class ReadingViewModel(
 
     /**
      * Moves to [stage], with the page showing what it works on: the lesson's questions for theirs,
-     * the page's own text for every other. Words picked on the text shown before are let go, and the
-     * audio, translations and readings are got for the text shown now.
+     * the page's own text for every other. Words picked in the stage before are let go, so the new
+     * one opens at the top of the text rather than at them, and the audio, translations and readings
+     * are got for the text shown now.
      */
     private fun showStage(stage: ReadingStage, update: (ReadingUiState) -> ReadingUiState = { it }) {
         val before = _state.value.page
         _state.update { s ->
             val page = if (stage == ReadingStage.QUESTIONS && s.questionsPage != null) s.questionsPage else s.storyPage.takeIf { it !== RenderedPage.EMPTY } ?: s.page
-            val moved = update(s).copy(stage = stage, page = page)
-            if (page === s.page) moved else moved.copy(marked = emptySet(), hovered = null, selection = null, selecting = false, popup = null)
+            update(s).copy(stage = stage, page = page, marked = emptySet(), hovered = null, selection = null, selecting = false, popup = null)
         }
         if (_state.value.page !== before) {
             translateSentences()

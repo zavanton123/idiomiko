@@ -698,6 +698,35 @@ class ReadingHoverTest {
         rule.onNodeWithTag("reader-settings").assertExists()
     }
 
+    /** Another stage opens at the top of the text, also when a word far down it was picked before. */
+    @Test
+    fun aPhoneOpensAnotherStageAtTheTopOfTheText() {
+        val course = Course("pt-mini-0100", "pt", "Em casa e com a família", "", CourseLevel.A1, "", listOf(Lesson("pt-mini-0100-01", "A casa nova", "", "O lobo dorme.")))
+        val long = (1..40).joinToString(" ") { "A frase número $it fala do lobo." } + " O gato chega."
+        val vm = runBlocking { reader(mainIsDefault = false, lesson = LessonReading(course, course.lessons[0]), paragraph = long, wordsPerPage = 1_000, translation = "Перевод.") }
+        startKoin { modules(module { single { LocalSpeech(emptyList()) }; single<SettingsRepository> { settings }; single { sentenceAudio } }, vocabularyList, termPane) }
+        rule.setContent {
+            CompositionLocalProvider(LocalWindowWidth provides WindowWidth.COMPACT) {
+                ReadingScreen(bookId = 1, initialPage = null, onNavigate = {}, onHome = {}, onCourse = {}, viewModel = vm)
+            }
+        }
+        rule.waitUntil(5_000) { rule.onAllNodesWithText("gato chega", substring = true).fetchSemanticsNodes().isNotEmpty() }
+        rule.onNodeWithText("gato chega", substring = true).performScrollTo()
+        rule.runOnIdle { vm.onWordClick(vm.index("gato"), shift = false) }
+        rule.waitForIdle()
+        rule.runOnIdle { vm.closePanel() }
+        rule.waitForIdle()
+        assertTrue(vm.state.value.marked.isNotEmpty())
+        rule.onNodeWithTag("stage-words").performClick()
+        rule.waitUntil(5_000) { rule.onAllNodesWithText("Total terms").fetchSemanticsNodes().isNotEmpty() }
+        rule.onNodeWithTag("stage-reverse").performClick()
+        rule.waitUntil(5_000) { rule.onAllNodesWithText("gato chega", substring = true).fetchSemanticsNodes().isNotEmpty() }
+        rule.waitForIdle()
+        val top = rule.onAllNodesWithText("Reverse translation", substring = true).fetchSemanticsNodes().firstOrNull()?.positionInRoot?.y
+        assertTrue(top != null && top >= 0f && top < 300f, "the stage opens at the top of the text, its note in view: $top")
+        assertTrue(vm.state.value.marked.isEmpty(), "the word picked before is let go")
+    }
+
     /** On a phone the quiz's choices, then the quiz, show in the text's place too, under the lesson's bar and over its stages. */
     @Test
     fun aPhoneShowsALessonsQuizInsideTheLesson() {
