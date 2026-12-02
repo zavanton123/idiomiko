@@ -111,7 +111,6 @@ class NativeHostInstaller(
             try {
                 hosts.mkdirs()
                 File(hosts, "$HOST_NAME.json").writeText(if (name == "Firefox") firefox else chromium)
-                File(hosts, "$FORMER_HOST_NAME.json").delete()
                 done += name
             } catch (e: Exception) {
                 log.w(e) { "could not register the helper with $name" }
@@ -144,8 +143,6 @@ class NativeHostInstaller(
 
     companion object {
         const val HOST_NAME = "app.idiomiko.bridge"
-        /** The helper's name when the app was Tayra Languages. */
-        const val FORMER_HOST_NAME = "app.tayra.bridge"
         const val TOKEN_FILE = "bridge-token"
         private const val TOKEN_LENGTH = 64
 
