@@ -154,7 +154,7 @@ class BookSyncTest {
 
     @Test
     fun aPacksTextCarriesOnlyItsReadingAndWaitsForThePack() = runBlocking<Unit> {
-        val source = "tayra-books://books-pt/pt-lobo"
+        val source = "idiomiko-books://books-pt/pt-lobo"
         val id = phone.text("O lobo", "O lobo dorme. O gato come. A casa é azul.", source = source)
         val third = phone.books.getPage(id, 3)!!
         phone.books.setPageStartDate(third.id, Instant.fromEpochMilliseconds(5_000))
@@ -207,7 +207,7 @@ class BookSyncTest {
 
     @Test
     fun aPlaylistKeepsTheTextsADeviceDoesNotHave() = runBlocking<Unit> {
-        val source = "tayra-books://books-pt/pt-lobo"
+        val source = "idiomiko-books://books-pt/pt-lobo"
         val pt = phone.portuguese()
         val own = phone.text("Notas", "O lobo dorme. O gato come.")
         val pack = phone.text("O lobo", "O lobo dorme. O gato come.", source = source)

@@ -139,7 +139,7 @@ DELETE FROM vocabulary_levels WHERE language_id = :languageId AND updated_at < :
 -- Its own texts, not those of courses or packs, which each device keeps for itself.
 removeBooksBefore:
 DELETE FROM books WHERE language_id = :languageId AND updated_at < :before
-    AND coalesce(source_uri, '') NOT LIKE 'tayra-books:%' AND id NOT IN (SELECT book_id FROM course_lessons);
+    AND coalesce(source_uri, '') NOT LIKE 'idiomiko-books:%' AND id NOT IN (SELECT book_id FROM course_lessons);
 
 languageNames:
 SELECT id, name FROM languages;

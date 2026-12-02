@@ -592,7 +592,7 @@ leads) into `tools/books/.cache/` (ignored by git) and writes the cleaned texts 
 (checked in), each ending in its attribution line; `tools/build_books.py --language <code>` then writes
 `book-packs/books-<code>.sqlite.gzip` (ignored by git) and prints the `downloadSize` for `BookPacks`.
 Installing a pack adds its books to the library with the level and the manifest's tags, and a source URI
-starting with `tayra-books://`, by which removing the pack finds them again; books of the pack that are
+starting with `idiomiko-books://`, by which removing the pack finds them again; books of the pack that are
 already in the library are left alone, so a user's edits survive a reinstall.
 
 Installing a pack stores it like a dictionary pack and writes its courses into the database as

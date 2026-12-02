@@ -1,0 +1,25 @@
+-- A pack book's address starts "idiomiko-books:" now, in place of "tayra-books:": its books, the sync records waiting
+-- for one and the deletions of its bookmarks take the new address. Applying is set meanwhile so the books do not count
+-- as edited, and the next sync sends everything again, as the account knows these books by their former address.
+UPDATE sync_state SET applying = 1 WHERE id = 1;
+
+UPDATE books SET source_uri = 'idiomiko-books:' || substr(source_uri, 13) WHERE source_uri LIKE 'tayra-books:%';
+
+UPDATE OR REPLACE sync_tombstones SET scope = 'uri:idiomiko-books:' || substr(scope, 17) WHERE scope LIKE 'uri:tayra-books:%';
+UPDATE OR REPLACE sync_tombstones SET key = 'uri:idiomiko-books:' || substr(key, 17) WHERE key LIKE 'uri:tayra-books:%';
+
+UPDATE OR REPLACE sync_pending SET key = 'uri:idiomiko-books:' || substr(key, 17) WHERE key LIKE 'uri:tayra-books:%';
+UPDATE sync_pending SET record = replace(record, 'tayra-books:', 'idiomiko-books:') WHERE record LIKE '%tayra-books:%';
+
+UPDATE sync_state SET applying = 0, full_push = 1 WHERE id = 1;
+
+DROP TRIGGER IF EXISTS sync_page_bookmarks_delete;
+CREATE TRIGGER sync_page_bookmarks_delete
+AFTER DELETE ON page_bookmarks
+WHEN (SELECT applying FROM sync_state WHERE id = 1) IS NOT 1 AND EXISTS (SELECT 1 FROM pages WHERE id = old.page_id)
+BEGIN
+    INSERT OR REPLACE INTO sync_tombstones(kind, scope, key, deleted_at) VALUES ('bookmark',
+        (SELECT CASE WHEN cl.lesson_id IS NOT NULL THEN 'lesson:' || cl.lesson_id WHEN b.source_uri LIKE 'idiomiko-books:%' THEN 'uri:' || b.source_uri ELSE 'id:' || b.sync_id END
+         FROM pages p JOIN books b ON b.id = p.book_id LEFT JOIN course_lessons cl ON cl.book_id = b.id WHERE p.id = old.page_id),
+        (SELECT page_order FROM pages WHERE id = old.page_id) || char(10) || coalesce(old.created_at, old.title), CAST((julianday('now') - 2440587.5) * 86400000 AS INTEGER));
+END;

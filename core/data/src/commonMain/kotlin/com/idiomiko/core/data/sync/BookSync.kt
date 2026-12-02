@@ -63,7 +63,7 @@ internal suspend fun findBook(q: SyncBooksQueries, key: String, languageId: (Str
     else -> null
 }
 
-internal const val PACK_SOURCE = "tayra-books:"
+internal const val PACK_SOURCE = "idiomiko-books:"
 
 /** Texts larger than this stay on the device they were made on. */
 internal const val MAX_BOOK_TEXT = 2_000_000L

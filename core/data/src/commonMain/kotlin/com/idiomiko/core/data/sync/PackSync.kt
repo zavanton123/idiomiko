@@ -100,7 +100,7 @@ class ServicePacks(private val courses: CoursePackService, private val books: Bo
 /**
  * The pack a lesson's or pack book's text comes from, for records sent by versions that do not send
  * their packs: a pack lesson's id starts with its language's code ("pt-mini-0100-01"), and a pack
- * book's address names its pack ("tayra-books://books-pt/…").
+ * book's address names its pack ("idiomiko-books://books-pt/…").
  */
 internal fun packOfText(key: String, language: String?): String? = when {
     key.startsWith("lesson:") -> {
