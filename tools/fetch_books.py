@@ -33,7 +33,6 @@ Usage: python3 tools/fetch_books.py --language pt [--only id,id...]
 """
 import argparse
 import hashlib
-import html
 import io
 import json
 import os
@@ -97,8 +96,7 @@ class WikiText(HTMLParser):
         a = dict(attrs)
         classes = (a.get("class") or "").split()
         ids = a.get("id") or ""
-        hidden = "display:none" in (a.get("style") or "").replace(" ", "").lower()
-        skipped = hidden or tag in self.SKIP_TAGS or any(c.startswith(self.SKIP_CLASSES) for c in classes) or ids in ("toc", "navigationHeader")
+        skipped = tag in self.SKIP_TAGS or any(c.startswith(self.SKIP_CLASSES) for c in classes) or ids in ("toc", "navigationHeader")
         if tag in ("br", "img"):
             if tag == "br" and not self.skipping():
                 self.out.append("\n")
@@ -156,7 +154,7 @@ def wiki_page_text(site, page, heading=True):
     text = parser.text()
     if not heading:
         return text
-    title = html.unescape(re.sub(r"<[^>]+>", "", reply["parse"].get("displaytitle") or page)).split("/")[-1].strip()
+    title = re.sub(r"<[^>]+>", "", reply["parse"].get("displaytitle") or page).split("/")[-1].strip()
     if text.split("\n", 1)[0].strip().casefold() == title.casefold():
         return text
     return f"{title}\n\n{text}"
