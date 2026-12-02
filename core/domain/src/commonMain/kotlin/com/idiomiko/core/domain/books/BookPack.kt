@@ -222,6 +222,14 @@ object BookPacks {
             downloadSize = 946_034,
         ),
         BookPack(
+            id = "books-sr",
+            languageCode = "sr",
+            title = "Serbian",
+            summary = "Authentic texts in Cyrillic from A2 to C2: Zmaj's children's poems, Vuk Karadžić's folk tales, Wikipedia reads on Serbia, and the stories, satires, comedies and novels of Lazarević, Glišić, Domanović, Nušić, Kočić, Sremac and Stanković.",
+            url = "$BASE_URL/books-sr.sqlite.gzip",
+            downloadSize = 1_365_952,
+        ),
+        BookPack(
             id = "books-sv",
             languageCode = "sv",
             title = "Swedish",
