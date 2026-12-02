@@ -70,6 +70,14 @@ object BookPacks {
             downloadSize = 1_456_996,
         ),
         BookPack(
+            id = "books-hu",
+            languageCode = "hu",
+            title = "Hungarian",
+            summary = "Authentic texts from B1 to C2: Benedek Elek's fairy tales, Hungarian folk tales, Wikipedia reads, and the classics of Molnár, Móricz, Mikszáth, Gárdonyi, Kosztolányi, Krúdy and Jókai, with Petőfi's János vitéz.",
+            url = "$BASE_URL/books-hu.sqlite.gzip",
+            downloadSize = 1_880_609,
+        ),
+        BookPack(
             id = "books-pt",
             languageCode = "pt",
             title = "Portuguese",

@@ -1,0 +1,432 @@
+{
+  "language": "hu",
+  "books": [
+    {
+      "id": "hu-csudafa",
+      "level": "B1",
+      "title": "A csudafa",
+      "author": "Benedek Elek",
+      "summary": "A fairy-tale novella in eight chapters by Hungary's best-loved storyteller (1927): a childless king, a good wizard and a magic tree.",
+      "url": "https://www.gutenberg.org/ebooks/72738",
+      "license": "Public domain",
+      "tags": [
+        "fairy tales",
+        "children",
+        "classic"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 72738,
+      "from": "^Mirkó király és a Bűbájos\\.$",
+      "to": "^Tartalom\\.$"
+    },
+    {
+      "id": "hu-arany-mesekonyv",
+      "level": "B1",
+      "title": "Arany mesekönyv",
+      "author": "Benedek Elek",
+      "summary": "Fairy tales from all over the world retold for children by Benedek Elek in 1913, from the Arabian Nights to Snow-White and Rose-Red.",
+      "url": "https://www.gutenberg.org/ebooks/77874",
+      "license": "Public domain",
+      "tags": [
+        "fairy tales",
+        "children",
+        "classic"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 77874,
+      "from": "^A három kalandos",
+      "to": "^Lábjegyzetek\\.$",
+      "drop": [
+        "\\[\\d+\\]"
+      ]
+    },
+    {
+      "id": "hu-magyarorszag-cikkek",
+      "level": "B1",
+      "title": "Magyarország cikkekben",
+      "author": "Wikipédia",
+      "summary": "Thirty-three short encyclopedia entries on Hungary: Budapest and Lake Balaton, towns and landscapes, food, history and famous Hungarians.",
+      "url": "https://hu.wikipedia.org/",
+      "license": "CC BY-SA 4.0",
+      "tags": [
+        "culture",
+        "travel",
+        "history"
+      ],
+      "source": "wikipedia",
+      "pages": [
+        "Magyarország",
+        "Budapest",
+        "Széchenyi lánchíd",
+        "Hősök tere",
+        "Budai Várnegyed",
+        "Balaton",
+        "Duna",
+        "Tisza",
+        "Hévízi-tó",
+        "Hortobágyi Nemzeti Park",
+        "Aggteleki-karszt",
+        "Debrecen",
+        "Szeged",
+        "Pécs",
+        "Eger",
+        "Hollókő",
+        "Pannonhalmi Bencés Főapátság",
+        "Gulyás (étel)",
+        "Halászlé",
+        "Lángos",
+        "Kürtőskalács",
+        "Pálinka",
+        "Magyar szürke szarvasmarha",
+        "Busójárás",
+        "Rubik-kocka",
+        "I. István magyar király",
+        "I. Mátyás magyar király",
+        "Mohácsi csata",
+        "1848–49-es forradalom és szabadságharc",
+        "Petőfi Sándor",
+        "Liszt Ferenc",
+        "Puskás Ferenc (labdarúgó)",
+        "Magyar nyelv"
+      ],
+      "append": "Forrás: Wikipédia, a szabad enciklopédia (https://hu.wikipedia.org/), a felsorolt szócikkek bevezetői, CC BY-SA 4.0 licenc.",
+      "replace": [
+        [
+          " \\((?:a középkorban |az ókorban |ókori )?(?:németül|latinul|szlovákul|horvátul|szerbül|románul|ukránul|lengyelül|angolul|törökül|görögül)[^()]*\\)",
+          ""
+        ],
+        [
+          ",\\s+(?:németül|latinul)[^()]*(?=\\))",
+          ""
+        ],
+        [
+          " \\(ejtsd: [^()]*\\)",
+          ""
+        ],
+        [
+          "^Gulyás \\(étel\\)$",
+          "Gulyás"
+        ],
+        [
+          "^Puskás Ferenc \\(labdarúgó\\)$",
+          "Puskás Ferenc"
+        ],
+        [
+          "  +",
+          " "
+        ]
+      ],
+      "drop": [
+        "^Forrásszöveg a balatoni[^\\n]*\\n\\n– Horváth József Elek[^\\n]*\\n?"
+      ]
+    },
+    {
+      "id": "hu-kepzelet-kiralyfiak",
+      "level": "B2",
+      "title": "Képzelet-királyfiak",
+      "author": "Kaffka Margit",
+      "summary": "A literary fairy tale of 1909 about the princes of the Land of Imagination, where the flowers give concerts at night.",
+      "url": "https://www.gutenberg.org/ebooks/77268",
+      "license": "Public domain",
+      "tags": [
+        "fairy tales",
+        "children"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 77268,
+      "from": "^Képzeletország\\.$",
+      "to": "^TARTALOM\\.$"
+    },
+    {
+      "id": "hu-toldi-benedek",
+      "level": "B2",
+      "title": "Toldi Miklós",
+      "author": "Benedek Elek",
+      "summary": "The legend of Miklós Toldi, the peasant giant who became the king's greatest knight, told in prose for young readers after Arany János's poem (1911).",
+      "url": "https://hu.wikisource.org/wiki/Toldi_Miklós_(Benedek_Elek)",
+      "license": "Public domain",
+      "tags": [
+        "legends",
+        "children",
+        "adventure",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Toldi Miklós (Benedek Elek)"
+      ],
+      "from": "^Toldi Miklós \\(Arany",
+      "drop": [
+        "^szerző: Benedek Elek\\n"
+      ],
+      "append": "Forrás: Wikiforrás (https://hu.wikisource.org/wiki/Toldi_Miklós_(Benedek_Elek)). Közkincs.",
+      "replace": [
+        [
+          "^- ",
+          "– "
+        ],
+        [
+          " -(?=[\\s,.;:!?])",
+          " –"
+        ]
+      ]
+    },
+    {
+      "id": "hu-erdelyi-nepmesek",
+      "level": "B2",
+      "title": "Magyar népmesék",
+      "author": "Erdélyi János",
+      "summary": "Hungarian folk tales of princes, dragons, táltos horses and clever peasants, as collected by János Erdélyi in 1855.",
+      "url": "https://www.gutenberg.org/ebooks/38605",
+      "license": "Public domain",
+      "tags": [
+        "fairy tales",
+        "classic"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 38605,
+      "from": "^NÉPMESÉK\\.\\n\\n1\\. A liliomleány",
+      "to": "^Pest, 1855\\. Nyomatott",
+      "replace": [
+        [
+          "^\\d+\\. (?=[A-ZÁÉÍÓÖŐÚÜŰ])",
+          ""
+        ],
+        [
+          "^NÉPMESÉK\\.\\n\\n",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": "hu-pal-utcai-fiuk",
+      "level": "B2",
+      "title": "A Pál utcai fiúk",
+      "author": "Molnár Ferenc",
+      "summary": "Two gangs of Budapest schoolboys fight for a vacant lot, and little Nemecsek proves the bravest of them, in the classic novel of 1907.",
+      "url": "https://www.gutenberg.org/ebooks/69689",
+      "license": "Public domain",
+      "tags": [
+        "novel",
+        "children",
+        "classic"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 69689,
+      "from": "^I\\.$"
+    },
+    {
+      "id": "hu-het-krajcar",
+      "level": "B2",
+      "title": "Hét krajcár",
+      "author": "Móricz Zsigmond",
+      "summary": "Móricz's first collection of short stories (1909), opening with a poor mother and son laughing as they hunt the house for seven pennies.",
+      "url": "https://www.gutenberg.org/ebooks/70786",
+      "license": "Public domain",
+      "tags": [
+        "short stories",
+        "classic"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 70786,
+      "from": "^HÉT KRAJCZÁR\\n\\nJól rendelték",
+      "to": "^TARTALOM$"
+    },
+    {
+      "id": "hu-jo-palocok",
+      "level": "C1",
+      "title": "A tót atyafiak; A jó palócok",
+      "author": "Mikszáth Kálmán",
+      "summary": "Mikszáth's breakthrough stories of 1881–82 about the Slovak and Palóc villagers of northern Hungary, full of humour and sadness.",
+      "url": "https://www.gutenberg.org/ebooks/62788",
+      "license": "Public domain",
+      "tags": [
+        "short stories",
+        "classic"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 62788,
+      "from": "^A TÓT ATYAFIAK\\.$",
+      "to": "^Lábjegyzetek\\.$",
+      "drop": [
+        "\\[\\d+\\]"
+      ]
+    },
+    {
+      "id": "hu-szent-peter-esernyoje",
+      "level": "C1",
+      "title": "Szent Péter esernyője",
+      "author": "Mikszáth Kálmán",
+      "summary": "A red umbrella left over a sleeping child becomes a village relic and the key to a lost fortune, in Mikszáth's comic novel of 1895.",
+      "url": "https://www.gutenberg.org/ebooks/68911",
+      "license": "Public domain",
+      "tags": [
+        "novel",
+        "humour",
+        "classic"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 68911,
+      "from": "^ELSŐ RÉSZ\\.\\s+A LEGENDA\\.$",
+      "to": "^Lábjegyzetek\\.$",
+      "drop": [
+        "\\[\\d+\\]"
+      ],
+      "replace": [
+        [
+          "  +",
+          " "
+        ]
+      ]
+    },
+    {
+      "id": "hu-janos-vitez",
+      "level": "C1",
+      "title": "János vitéz",
+      "author": "Petőfi Sándor",
+      "summary": "Petőfi's verse fairy tale of 1844: the shepherd boy Jancsi loses his sweetheart Iluska and wanders the world as a hussar, through giants' land to Fairyland.",
+      "url": "https://www.gutenberg.org/ebooks/41504",
+      "license": "Public domain",
+      "tags": [
+        "poetry",
+        "fairy tales",
+        "adventure",
+        "classic"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 41504,
+      "lines": true,
+      "from": "^JÁNOS VITÉZ\\.$",
+      "to": "^A HELYSÉG KALAPÁCSA\\.$",
+      "drop": [
+        "^\\(Pest\\.\\)\\n\\n1844\\.\\n\\n\\* \\*\\s*\\Z"
+      ],
+      "replace": [
+        [
+          "^ +",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": "hu-legy-jo-mindhalalig",
+      "level": "C1",
+      "title": "Légy jó mindhalálig",
+      "author": "Móricz Zsigmond",
+      "summary": "Little Misi, a poor boy at the old Debrecen college, is drawn into a lottery-ticket theft and learns how unjust the adult world can be (1920).",
+      "url": "https://www.gutenberg.org/ebooks/67140",
+      "license": "Public domain",
+      "tags": [
+        "novel",
+        "classic"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 67140,
+      "from": "^I\\. FEJEZET$",
+      "to": "^Javítások\\.$"
+    },
+    {
+      "id": "hu-egri-csillagok",
+      "level": "C1",
+      "title": "Egri csillagok (I. kötet)",
+      "author": "Gárdonyi Géza",
+      "summary": "The first three parts of the great historical novel of 1901: young Gergely Bornemissza grows up among the Turkish wars that lead to the siege of Eger.",
+      "url": "https://www.gutenberg.org/ebooks/76235",
+      "license": "Public domain",
+      "tags": [
+        "novel",
+        "history",
+        "adventure",
+        "classic"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 76235,
+      "from": "^ELSŐ RÉSZ\\.",
+      "to": "^Lábjegyzetek\\.$",
+      "drop": [
+        "\\[\\d+\\]"
+      ],
+      "replace": [
+        [
+          "  +",
+          " "
+        ]
+      ]
+    },
+    {
+      "id": "hu-bubajosok",
+      "level": "C1",
+      "title": "Bűbájosok",
+      "author": "Kosztolányi Dezső",
+      "summary": "Twenty-one short stories of 1916, little tragedies and little comedies, from a stolen gold watch to a theatre prompter.",
+      "url": "https://www.gutenberg.org/ebooks/61879",
+      "license": "Public domain",
+      "tags": [
+        "short stories",
+        "classic"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 61879,
+      "from": "^KIS TRAGÉDIÁK\\.$",
+      "to": "^TARTALOM\\.$"
+    },
+    {
+      "id": "hu-esik-a-ho",
+      "level": "C1",
+      "title": "Esik a hó",
+      "author": "Karinthy Frigyes",
+      "summary": "Karinthy's first book of short stories (1912): dreamlike, ironic and tender tales of childhood, love and the city.",
+      "url": "https://www.gutenberg.org/ebooks/40669",
+      "license": "Public domain",
+      "tags": [
+        "short stories",
+        "classic"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 40669,
+      "from": "^CIPŐCSOKOR$",
+      "to": "^8 terveim Magam"
+    },
+    {
+      "id": "hu-szindbad-ifjusaga",
+      "level": "C2",
+      "title": "Szindbád ifjúsága",
+      "author": "Krúdy Gyula",
+      "summary": "Krúdy's dreamy wanderer Szindbád travels back to the towns and loves of his youth, in the lyrical prose of 1911.",
+      "url": "https://www.gutenberg.org/ebooks/68816",
+      "license": "Public domain",
+      "tags": [
+        "short stories",
+        "classic"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 68816,
+      "from": "^SZINDBÁD, A HAJÓS\\.",
+      "to": "^TARTALOM:$",
+      "replace": [
+        [
+          "  +",
+          " "
+        ]
+      ]
+    },
+    {
+      "id": "hu-arany-ember",
+      "level": "C2",
+      "title": "Az arany ember (I. rész)",
+      "author": "Jókai Mór",
+      "summary": "The first half of Jókai's novel of 1872: the Danube boatman Mihály Tímár finds a hidden treasure and a girl, and becomes the 'man of gold'.",
+      "url": "https://www.gutenberg.org/ebooks/56591",
+      "license": "Public domain",
+      "tags": [
+        "novel",
+        "adventure",
+        "classic"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 56591,
+      "from": "^A SZENT BORBÁLA\\.$",
+      "to": "^TARTALOM\\.$"
+    }
+  ]
+}
