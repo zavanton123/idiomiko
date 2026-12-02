@@ -174,6 +174,14 @@ object BookPacks {
             downloadSize = 656_906,
         ),
         BookPack(
+            id = "books-lv",
+            languageCode = "lv",
+            title = "Latvian",
+            summary = "Authentic texts from B1 to C2: Rainis's poems for children, Wikipedia reads on Latvia, the country stories of Apsīšu Jēkabs and Poruks, Blaumanis's novellas and his comedy Skroderdienas Silmačos, and the first Latvian novel, Mērnieku laiki.",
+            url = "$BASE_URL/books-lv.sqlite.gzip",
+            downloadSize = 904_956,
+        ),
+        BookPack(
             id = "books-nl",
             languageCode = "nl",
             title = "Dutch",

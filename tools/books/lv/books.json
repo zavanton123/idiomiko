@@ -1,0 +1,525 @@
+{
+  "language": "lv",
+  "books": [
+    {
+      "id": "lv-zelta-sietins",
+      "level": "B1",
+      "title": "Zelta sietiņš. Lellīte Lolīte",
+      "author": "Rainis",
+      "summary": "Rainis's poems for children: little verses about larks, cats and summer dew, and the life of a doll called Lolīte.",
+      "url": "https://wikisource.org/wiki/Zelta_sietiņš",
+      "license": "Public domain",
+      "tags": [
+        "children",
+        "poetry",
+        "classic"
+      ],
+      "source": "wikisource",
+      "site": "wikisource.org",
+      "pages": [
+        "Zelta sietiņš",
+        "Lellīte Lolīte"
+      ],
+      "replace": [
+        [
+          "sa1dā",
+          "saldā"
+        ],
+        [
+          "^(Zelta sietiņš|Cīrulīts|Kaķenīte|Dancītis|Kārlītis|Vērsīts ābolā|Sienāzītis|Vāverīte|Vēzītis|Kara kungs|Zīlīte|Lakstīgala|Zirņa bērni|Zivtiņa un meitiņa|Glomeņa precības|Lieldiena|Drošprātis|Jaunais bērziņš|Visi desmit|Lielais slinkums|Mākonīts un mākonīte|Visi vēji|Divpadsmit mēneši|Sarkani ziedi|Viens pats|Mīkla|Atminējums|Lellīte Lolīte|Laimiņas ilgas|Leļļu tirdziņš|Ziemsvētki|No rīta|Lolīte|Lellīte slima|Noslēpums|Nemierīgas mājas|Leļļu ķēķī|Labu nakti!|Sunītis mācībā|Lolīte baro putniņus|Skolā|Lolītei jāiet skolā|Nopietna mācība|Ciemā jāiet|Ciemā|Stuļģītis|Incis ar kranci|Labas mācības|Mazā lellīte|Lallīte|Loliņas šūpoles|Pavasara darbi|Leļļu veļas diena|Satikšanās sabiedrībā|Inča ģīmetne|Loliņas nelaime|Bažas par Loliņu|Sirga un neatspirga|Kas tālāk notika \\?)$",
+          "@@\\1@@"
+        ],
+        [
+          "\\n\\n",
+          "\\n"
+        ],
+        [
+          "\\n?@@([^@\\n]+)@@\\n",
+          "\\n\\n\\1\\n\\n"
+        ]
+      ]
+    },
+    {
+      "id": "lv-latvija",
+      "level": "B1",
+      "title": "Latvija: zeme un vietas",
+      "author": "Vikipēdija",
+      "summary": "Short encyclopedia entries on Latvia: Riga and its old town, the Daugava and the Gauja, castles, seaside towns, the four regions and the country's birds, oaks and amber.",
+      "url": "https://lv.wikipedia.org/",
+      "license": "CC BY-SA 4.0",
+      "tags": [
+        "travel",
+        "nature",
+        "culture"
+      ],
+      "source": "wikipedia",
+      "pages": [
+        "Latvija",
+        "Rīga",
+        "Vecrīga",
+        "Rīgas Doms",
+        "Rīgas Centrāltirgus",
+        "Daugava",
+        "Gauja",
+        "Gaujas nacionālais parks",
+        "Sigulda",
+        "Turaidas pils",
+        "Cēsis",
+        "Jūrmala",
+        "Baltijas jūra",
+        "Liepāja",
+        "Kuldīga",
+        "Ventas rumba",
+        "Rundāles pils",
+        "Kurzeme",
+        "Vidzeme",
+        "Latgale",
+        "Zemgale",
+        "Sēlija",
+        "Baltais stārķis",
+        "Baltā cielava",
+        "Parastais ozols",
+        "Dzintars"
+      ],
+      "append": "Avots: Vikipēdija, brīvā enciklopēdija (https://lv.wikipedia.org/), minēto rakstu ievadi, licence CC BY-SA 4.0.",
+      "replace": [
+        [
+          "\\s*\\((?:[^()]*?(?:lībiešu|latgaliešu|vācu|poļu|krievu|baltkrievu|igauņu|latīņu|lietuviešu|angliski|vācu nosaukumi): [^()]*)\\)",
+          ""
+        ],
+        [
+          "\\s*\\([^()]*[А-яЁё][^()]*\\)",
+          ""
+        ],
+        [
+          "\\s*\\[v\\.s\\.[^\\]]*\\]",
+          ""
+        ],
+        [
+          "  +",
+          " "
+        ]
+      ]
+    },
+    {
+      "id": "lv-kultura",
+      "level": "B1",
+      "title": "Latviešu kultūra un vēsture",
+      "author": "Vikipēdija",
+      "summary": "Short encyclopedia entries on Latvian culture and history: the language, folk songs and Midsummer, the Song Festival, food, writers and the road to independence.",
+      "url": "https://lv.wikipedia.org/",
+      "license": "CC BY-SA 4.0",
+      "tags": [
+        "culture",
+        "history"
+      ],
+      "source": "wikipedia",
+      "pages": [
+        "Latvieši",
+        "Latviešu valoda",
+        "Latviešu mitoloģija",
+        "Dainas",
+        "Krišjānis Barons",
+        "Jāņi",
+        "Jāņu siers",
+        "Mārtiņi",
+        "Ziemassvētki",
+        "Vispārējie latviešu Dziesmu un deju svētki",
+        "Kokle",
+        "Lielvārdes josta",
+        "Rupjmaize",
+        "Rīgas Melnais balzams",
+        "Laima (zīmols)",
+        "Lāčplēsis (eposs)",
+        "Mērnieku laiki",
+        "Skroderdienas Silmačos",
+        "Rainis",
+        "Aspazija",
+        "Rūdolfs Blaumanis",
+        "Anna Brigadere",
+        "Krišjānis Valdemārs",
+        "Latvijas valsts pasludināšana",
+        "Latvijas karogs",
+        "Brīvības piemineklis",
+        "Baltijas ceļš"
+      ],
+      "append": "Avots: Vikipēdija, brīvā enciklopēdija (https://lv.wikipedia.org/), minēto rakstu ievadi, licence CC BY-SA 4.0.",
+      "replace": [
+        [
+          "\\s*\\((?:[^()]*?(?:lībiešu|latgaliešu|vācu|poļu|krievu|baltkrievu|igauņu|latīņu|lietuviešu|angliski|vācu nosaukumi): [^()]*)\\)",
+          ""
+        ],
+        [
+          "\\s*\\([^()]*[А-яЁё][^()]*\\)",
+          ""
+        ],
+        [
+          "\\s*\\[v\\.s\\.[^\\]]*\\]",
+          ""
+        ],
+        [
+          "  +",
+          " "
+        ]
+      ]
+    },
+    {
+      "id": "lv-knipska",
+      "level": "B2",
+      "title": "Kauja pie Knipskas",
+      "author": "Jānis Poruks",
+      "summary": "Boys at a parish school play at war between 'Turks' and 'Russians', and a poor roofer's son pays for it, in Jānis Poruks's story.",
+      "url": "https://wikisource.org/wiki/Kauja_pie_Knipskas",
+      "license": "Public domain",
+      "tags": [
+        "story",
+        "children",
+        "classic"
+      ],
+      "source": "wikisource",
+      "site": "wikisource.org",
+      "pages": [
+        "Kauja pie Knipskas"
+      ],
+      "replace": [
+        [
+          "ŗ",
+          "r"
+        ],
+        [
+          "Ŗ",
+          "R"
+        ],
+        [
+          "\\b([Vv])aj\\b",
+          "\\1ai"
+        ],
+        [
+          "ievaid ē jās",
+          "ievaidējās"
+        ],
+        [
+          "b a a nolikts",
+          "bija nolikts"
+        ],
+        [
+          "^Vai tik ir piskars\\?",
+          "«Vai tik ir piskars?"
+        ],
+        [
+          "» «",
+          "»\\n\\n«"
+        ]
+      ]
+    },
+    {
+      "id": "lv-kaimini",
+      "level": "B2",
+      "title": "Kaimiņi un citi stāsti",
+      "author": "Apsīšu Jēkabs",
+      "summary": "Four stories of Latvian country life in the 1880s: two quarrelling neighbours, an old soldier godfather, a day at the parish court and ghost stories on a night of fishing.",
+      "url": "https://wikisource.org/wiki/Kaimiņi",
+      "license": "Public domain",
+      "tags": [
+        "short stories",
+        "classic"
+      ],
+      "source": "wikisource",
+      "site": "wikisource.org",
+      "pages": [
+        "Kaimiņi",
+        "Krusttēvs Ādams",
+        "Pie pagasta tiesas",
+        "Laimes spoks"
+      ],
+      "drop": [
+        "^18\\d\\d\\.$"
+      ],
+      "replace": [
+        [
+          "PrātiņuIrbes",
+          "Prātiņu-Irbes"
+        ],
+        [
+          "^# # #$",
+          "* * *"
+        ]
+      ]
+    },
+    {
+      "id": "lv-uz-pilsetu",
+      "level": "B2",
+      "title": "Uz pilsētu",
+      "author": "Apsīšu Jēkabs",
+      "summary": "Country people are tempted to leave their farms for the town, and some of them pay for it, in Apsīšu Jēkabs's story of 1892.",
+      "url": "https://wikisource.org/wiki/Uz_pilsētu",
+      "license": "Public domain",
+      "tags": [
+        "story",
+        "classic"
+      ],
+      "source": "wikisource",
+      "site": "wikisource.org",
+      "pages": [
+        "Uz pilsētu-1",
+        "Uz pilsētu-2",
+        "Uz pilsētu-3"
+      ],
+      "drop": [
+        "\\AUz pilsētu-1\\n",
+        "^Uz pilsētu-[23]\\n",
+        "^18\\d\\d\\.$"
+      ],
+      "replace": [
+        [
+          "^# # #$",
+          "* * *"
+        ]
+      ]
+    },
+    {
+      "id": "lv-svesos-laudis",
+      "level": "B2",
+      "title": "Svešos ļaudīs",
+      "author": "Apsīšu Jēkabs",
+      "summary": "A seaside farmer's son and his wife spend hard years among strangers on a lonely forest farm before coming home, in four scenes of 1888.",
+      "url": "https://wikisource.org/wiki/Svešos_ļaudīs",
+      "license": "Public domain",
+      "tags": [
+        "story",
+        "classic"
+      ],
+      "source": "wikisource",
+      "site": "wikisource.org",
+      "pages": [
+        "1. skats (Dumbrājos)",
+        "2. skats (Dzimtenes atmiņas)",
+        "3. skats (Nāves eņģelis)",
+        "4. skats (Atkal tēva māja)"
+      ],
+      "drop": [
+        "^\\(Turpinājums\\)\\n?",
+        "^18\\d\\d\\.$"
+      ],
+      "replace": [
+        [
+          "^(\\d)\\. skats \\(([^)]+)\\)$",
+          "\\1. skats. \\2"
+        ]
+      ]
+    },
+    {
+      "id": "lv-bagatie-radi",
+      "level": "B2",
+      "title": "Bagātie radi un citi stāsti",
+      "author": "Apsīšu Jēkabs",
+      "summary": "Three more stories of the Latvian countryside: a poor old couple and their rich relatives, a good son-in-law who marries into a farm, and a young man who loses his mind.",
+      "url": "https://wikisource.org/wiki/Bagātie_radi",
+      "license": "Public domain",
+      "tags": [
+        "short stories",
+        "classic"
+      ],
+      "source": "wikisource",
+      "site": "wikisource.org",
+      "pages": [
+        "Bagātie radi",
+        "Iegātnis",
+        "Ārprātīgais"
+      ],
+      "drop": [
+        "^18\\d\\d\\.$"
+      ],
+      "replace": [
+        [
+          "^# #\\n#$",
+          "* * *"
+        ],
+        [
+          "^# # #$",
+          "* * *"
+        ],
+        [
+          "» «",
+          "»\\n\\n«"
+        ]
+      ]
+    },
+    {
+      "id": "lv-skroderdienas",
+      "level": "B2",
+      "title": "Skroderdienas Silmačos",
+      "author": "Rūdolfs Blaumanis",
+      "summary": "Blaumanis's much-loved comedy of 1902: tailors, suitors and Midsummer songs at the Silmači farm.",
+      "url": "https://wikisource.org/wiki/Skroderdienas_Silmačos",
+      "license": "Public domain",
+      "tags": [
+        "plays",
+        "humour",
+        "classic"
+      ],
+      "source": "wikisource",
+      "site": "wikisource.org",
+      "pages": [
+        "I cēliens (Skroderdienas Silmačos)",
+        "II cēliens (Skroderdienas Silmačos)",
+        "III cēliens (Skroderdienas Silmačos)"
+      ],
+      "drop": [
+        "^[IV]+ cēliens \\(Skroderdienas Silmačos\\)\\n",
+        "^\\[N\\.B\\.[^\\]]*\\]\\n?",
+        "^\\(Nobeigums\\)$"
+      ],
+      "replace": [
+        [
+          "IieIākos",
+          "lielākos"
+        ],
+        [
+          "(?<=[a-zāčēģīķļņšūžA-ZĀČĒĢĪĶĻŅŠŪŽ])I(?=[a-zāčēģīķļņšūž])",
+          "l"
+        ],
+        [
+          "vakarēiiem",
+          "vakarējiem"
+        ],
+        [
+          "\\.\\.\\.>man",
+          "... man"
+        ]
+      ]
+    },
+    {
+      "id": "lv-naves-ena",
+      "level": "C1",
+      "title": "Nāves ēnā un citas noveles",
+      "author": "Rūdolfs Blaumanis",
+      "summary": "Four novellas by Blaumanis, among them In the Shadow of Death, about fishermen adrift on an ice floe.",
+      "url": "https://wikisource.org/wiki/Nāves_ēnā",
+      "license": "Public domain",
+      "tags": [
+        "short stories",
+        "classic"
+      ],
+      "source": "wikisource",
+      "site": "wikisource.org",
+      "pages": [
+        "Salna pavasarī",
+        "Nāves ēnā",
+        "Laimes klēpī",
+        "Andriksons"
+      ],
+      "replace": [
+        [
+          "» «",
+          "»\\n\\n«"
+        ],
+        [
+          "»«",
+          "»\\n\\n«"
+        ],
+        [
+          "([.!?…])«",
+          "\\1\\n\\n«"
+        ],
+        [
+          "»(?=\\w)",
+          "» "
+        ]
+      ]
+    },
+    {
+      "id": "lv-raudupiete",
+      "level": "C1",
+      "title": "Raudupiete. Purva bridējs",
+      "author": "Rūdolfs Blaumanis",
+      "summary": "Two longer novellas by Blaumanis: the passion and downfall of a rich farm widow, and a gardener's daughter and the troubled young man she loves.",
+      "url": "https://wikisource.org/wiki/Raudupiete",
+      "license": "Public domain",
+      "tags": [
+        "novella",
+        "classic"
+      ],
+      "source": "wikisource",
+      "site": "wikisource.org",
+      "pages": [
+        "Raudupiete",
+        "Purva bridējs"
+      ],
+      "replace": [
+        [
+          "» «",
+          "»\\n\\n«"
+        ],
+        [
+          "»«",
+          "»\\n\\n«"
+        ],
+        [
+          "([.!?…])«",
+          "\\1\\n\\n«"
+        ],
+        [
+          "»(?=\\w)",
+          "» "
+        ]
+      ]
+    },
+    {
+      "id": "lv-mernieku-laiki",
+      "level": "C2",
+      "title": "Mērnieku laiki",
+      "author": "Reinis un Matīss Kaudzītes",
+      "summary": "The first Latvian novel (1879): land surveyors come to a parish and set off greed, scheming and courtship among its farmers.",
+      "url": "https://wikisource.org/wiki/Mērnieku_laiki",
+      "license": "Public domain",
+      "tags": [
+        "novel",
+        "humour",
+        "classic"
+      ],
+      "source": "wikisource",
+      "site": "wikisource.org",
+      "pages": [
+        "1.daļa (Mērnieku laiki)",
+        "2.daļa (Mērnieku laiki)",
+        "3.daļa (Mērnieku laiki)"
+      ],
+      "drop": [
+        "^\\[1\\] .*\\n?",
+        "\\[1\\]",
+        "^\\(Nobeigums\\.\\)$"
+      ],
+      "replace": [
+        [
+          "­",
+          ""
+        ],
+        [
+          "([a-zāčēģīķļņšūž])- ([a-zāčēģīķļņšūž])",
+          "\\1\\2"
+        ],
+        [
+          "^(\\d{1,2})\\.(?!daļa) ?[^\\n]+$",
+          "\\1."
+        ],
+        [
+          "^(\\d)\\.daļa \\(Mērnieku laiki\\)$",
+          "\\1. daļa"
+        ],
+        [
+          "\\A(1\\. daļa\\n\\n1\\.\\n\\n)Veco krustmāt, kad",
+          "\\1«Veco krustmāt, kad"
+        ],
+        [
+          "rādīji\\?» \" «Tad",
+          "rādīji?»\\n\\n«Tad"
+        ],
+        [
+          "» «",
+          "»\\n\\n«"
+        ]
+      ]
+    }
+  ]
+}
