@@ -150,6 +150,14 @@ object BookPacks {
             downloadSize = 892_916,
         ),
         BookPack(
+            id = "books-no",
+            languageCode = "no",
+            title = "Norwegian",
+            summary = "Authentic texts from A1 to C2: children's picture books, Asbjørnsen and Moe's folk tales, Wikipedia reads on Norway, Amundsen's South Pole journey, and novels by Sigrid Undset and Knut Hamsun.",
+            url = "$BASE_URL/books-no.sqlite.gzip",
+            downloadSize = 416_453,
+        ),
+        BookPack(
             id = "books-pt",
             languageCode = "pt",
             title = "Portuguese",

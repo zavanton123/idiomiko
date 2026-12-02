@@ -1,0 +1,483 @@
+{
+  "language": "no",
+  "books": [
+    {
+      "id": "no-sma-historier",
+      "level": "A1",
+      "title": "Små historier",
+      "author": "StoryWeaver",
+      "summary": "Thirteen very short picture-book stories for first readers: a fat king and his thin dog, a boy who learns to climb down, a red raincoat waiting for rain.",
+      "url": "https://storyweaver.org.in/",
+      "license": "CC BY 4.0",
+      "tags": [
+        "children",
+        "story"
+      ],
+      "source": "storyweaver",
+      "files": [
+        "ca4d24dc56109d2849c02116026e959f",
+        "bff391561be0a82fa00c26d220975f42",
+        "8028c2c6e0a0d13a15c59023a61990b9",
+        "7e994dbdce94dd169360e3ec609e84b1",
+        "0f2d3f514f28328c7499ad376c03088c",
+        "8af776dab406ebf5c8e622d8b7814557",
+        "592772e9c73b01b71e8c7428c06ff472",
+        "e48883c76ba6de383e12840f26629207",
+        "0d31602fb232917d06b8855968b450c1",
+        "77dc5ae05764f903f9ec0d5199625f41",
+        "3ff3a1d3071cfb8afe0ef7dc8b0c4d70",
+        "c3ed5f8508f7981ab3a43fea9264879c",
+        "b02bdec2817c9b594482f768834f3393"
+      ],
+      "drop": [
+        "^Disclaimer: .*\\n?",
+        "^This story: .*\\n?",
+        "^(Cover page|Page \\d+): .*\\n?",
+        "^Some rights reserved\\..*\\n?",
+        "^[^\\n]*\\(Norwegian\\)\\n\\n[^\\n]*\\n?",
+        "^This is a Level \\d book.*\\n?",
+        "^The (Concept|Project|Partners) .*\\n?",
+        "^(Story|Images?|Illustration) Attributions?:.*\\n?",
+        "^Les de følgende setningene[\\s\\S]*?(?=\\n\\n\\(StoryWeaver)",
+        "^REGN MED![\\s\\S]*?(?=\\n\\n\\(StoryWeaver)",
+        "^Gjør det selv!.*\\n?",
+        "^10 ting du kan gjøre.*\\n?"
+      ],
+      "replace": [
+        [
+          "Ckinku",
+          "Chinku"
+        ]
+      ]
+    },
+    {
+      "id": "no-mus-i-huset",
+      "level": "A2",
+      "title": "Mus i huset og andre historier",
+      "author": "StoryWeaver",
+      "summary": "Ten longer children's stories: a mouse that turns a house upside down, a man with a thunderous sneeze, an angry girl and a birthday game of hide-and-seek.",
+      "url": "https://storyweaver.org.in/",
+      "license": "CC BY 4.0",
+      "tags": [
+        "children",
+        "story",
+        "humour"
+      ],
+      "source": "storyweaver",
+      "files": [
+        "8d74982f87c113092599bd15c126bab5",
+        "03f0ca13c9ef2fe6baefdb0b33e2b685",
+        "4b33ffff88927f7e49bbf833db263ef6",
+        "f642164679cee91c9046940f6f08eefd",
+        "f4ea17f227c05ef304313970e5a0ef5f",
+        "2987beb193f04dd3c2ceab5688a4e3b7",
+        "f8ecef875435f5844ef833b26f986dd2",
+        "7521d6405f80d7561d0f270b622a8cac",
+        "40b9f61c0c60617a035798737993430c",
+        "7812e3f9343df7492f6673a138d24fe3"
+      ],
+      "drop": [
+        "^Disclaimer: .*\\n?",
+        "^This story: .*\\n?",
+        "^(Cover page|Page \\d+): .*\\n?",
+        "^Some rights reserved\\..*\\n?",
+        "^[^\\n]*\\(Norwegian\\)\\n\\n[^\\n]*\\n?",
+        "^This is a Level \\d book.*\\n?",
+        "^The (Concept|Project|Partners) .*\\n?",
+        "^(Story|Images?|Illustration) Attributions?:.*\\n?",
+        "^Les de følgende setningene[\\s\\S]*?(?=\\n\\n\\(StoryWeaver)",
+        "^REGN MED![\\s\\S]*?(?=\\n\\n\\(StoryWeaver)",
+        "^Gjør det selv!.*\\n?",
+        "^10 ting du kan gjøre.*\\n?"
+      ]
+    },
+    {
+      "id": "no-askeladden",
+      "level": "B1",
+      "title": "Askeladden og andre eventyr",
+      "author": "P. Chr. Asbjørnsen og Jørgen Moe",
+      "summary": "Eighteen of the best-loved Norwegian folk tales, from the Three Billy Goats Gruff and Ashlad's eating contest with the troll to the husband who was to mind the house.",
+      "url": "https://no.wikisource.org/wiki/Eventyr",
+      "license": "Public domain",
+      "tags": [
+        "fairy tales",
+        "children",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Småguttene som traff trollene på Hedalsskogen",
+        "Mannen som skulde stelle hjemme",
+        "Den syvende far i huset",
+        "De tre bukkene Bruse som skulde til seters og gjøre sig fete",
+        "Bamse Bra-kar",
+        "Presten og klokkeren",
+        "Askeladden som fikk prinsessen til å løgste sig",
+        "Askeladden som kappåt med trollet",
+        "Kverna som står og maler på havsens bunn",
+        "Smørbukk",
+        "Kjerringa mot strømmen",
+        "Herremannsbruden",
+        "Hver synes best om sine barn",
+        "Han far sjøl i stua",
+        "Gudbrand i Lia",
+        "Hanen og reven",
+        "Gutten med øldunken",
+        "Prinsessen som ingen kunde målbinde"
+      ],
+      "replace": [
+        [
+          "([a-zæøå,;—])\\n\\n+(?=[a-zæøå])",
+          "\\1 "
+        ],
+        [
+          "([^\\n])\\n(?=[^\\n])",
+          "\\1 "
+        ],
+        [
+          "  +",
+          " "
+        ]
+      ]
+    },
+    {
+      "id": "no-soria-moria",
+      "level": "B1",
+      "title": "Soria Moria slott og andre eventyr",
+      "author": "P. Chr. Asbjørnsen og Jørgen Moe",
+      "summary": "Six longer Norwegian folk tales of trolls, princesses and poor boys who win the day, among them Soria Moria Castle and The Giant Who Had No Heart in His Body.",
+      "url": "https://no.wikisource.org/wiki/Eventyr",
+      "license": "Public domain",
+      "tags": [
+        "fairy tales",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Risen som ikke hadde noe hjerte på sig",
+        "Smeden som de ikke torde slippe inn i helvete",
+        "Enkesønnen",
+        "Manndatteren og kjerringdatteren",
+        "Soria Moria slott",
+        "Hårslå som aldri vilde hjem gå"
+      ],
+      "replace": [
+        [
+          "([a-zæøå,;—])\\n\\n+(?=[a-zæøå])",
+          "\\1 "
+        ],
+        [
+          "([^\\n])\\n(?=[^\\n])",
+          "\\1 "
+        ],
+        [
+          "  +",
+          " "
+        ]
+      ]
+    },
+    {
+      "id": "no-norge-artikler",
+      "level": "B1",
+      "title": "Norge i artikler",
+      "author": "Wikipedia",
+      "summary": "Thirty short encyclopedia entries on Norway: its cities, fjords and northern lights, the Sami, national day and food, the Vikings, and famous Norwegians.",
+      "url": "https://no.wikipedia.org/",
+      "license": "CC BY-SA 4.0",
+      "tags": [
+        "culture",
+        "travel",
+        "history",
+        "nature"
+      ],
+      "source": "wikipedia",
+      "pages": [
+        "Norge",
+        "Oslo",
+        "Bergen",
+        "Trondheim",
+        "Tromsø",
+        "Nordlys",
+        "Fjord",
+        "Geirangerfjorden",
+        "Lofoten",
+        "Svalbard",
+        "Nordkapplatået",
+        "Jotunheimen",
+        "Samer",
+        "17. mai (grunnlovsdag)",
+        "Bunad",
+        "Brunost",
+        "Fårikål",
+        "Lutefisk",
+        "Vikinger",
+        "Harald Hårfagre",
+        "Stavkirke",
+        "Troll",
+        "Henrik Ibsen",
+        "Edvard Munch",
+        "Fridtjof Nansen",
+        "Roald Amundsen",
+        "Holmenkollbakken",
+        "Hurtigruten",
+        "Hardingfele",
+        "Norsk"
+      ],
+      "drop": [
+        "^Denne artikkelen handler om .*\\n?",
+        "^Se også .*\\n?"
+      ],
+      "replace": [
+        [
+          "  +",
+          " "
+        ]
+      ],
+      "append": "Kilde: Wikipedia, den frie encyklopedi (https://no.wikipedia.org/), innledningene til artiklene, lisens CC BY-SA 4.0."
+    },
+    {
+      "id": "no-munchhausen",
+      "level": "B2",
+      "title": "Baron von Münchhausens vidunderlige historier og eventyr",
+      "author": "Gottfried August Bürger (overs. Nico Hambro)",
+      "summary": "The famous liar Baron Münchhausen tells of his ride on a cannonball, his horse on a church steeple and his trips to the moon, in Nico Hambro's Norwegian of 1919.",
+      "url": "https://no.wikisource.org/wiki/Baron_von_Münchhausens_vidunderlige_historier_og_eventyr",
+      "license": "Public domain",
+      "tags": [
+        "humour",
+        "adventure",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Baron von Münchhausens vidunderlige historier og eventyr/1",
+        "Baron von Münchhausens vidunderlige historier og eventyr/2",
+        "Baron von Münchhausens vidunderlige historier og eventyr/3",
+        "Baron von Münchhausens vidunderlige historier og eventyr/4",
+        "Baron von Münchhausens vidunderlige historier og eventyr/5",
+        "Baron von Münchhausens vidunderlige historier og eventyr/6",
+        "Baron von Münchhausens vidunderlige historier og eventyr/7",
+        "Baron von Münchhausens vidunderlige historier og eventyr/8",
+        "Baron von Münchhausens vidunderlige historier og eventyr/9",
+        "Baron von Münchhausens vidunderlige historier og eventyr/10",
+        "Baron von Münchhausens vidunderlige historier og eventyr/11",
+        "Baron von Münchhausens vidunderlige historier og eventyr/12",
+        "Baron von Münchhausens vidunderlige historier og eventyr/13",
+        "Baron von Münchhausens vidunderlige historier og eventyr/14",
+        "Baron von Münchhausens vidunderlige historier og eventyr/15",
+        "Baron von Münchhausens vidunderlige historier og eventyr/16",
+        "Baron von Münchhausens vidunderlige historier og eventyr/17"
+      ],
+      "replace": [
+        [
+          "([a-zæøå,;—])\\n\\n+(?=[a-zæøå])",
+          "\\1 "
+        ],
+        [
+          "([^\\n])\\n(?=[^\\n])",
+          "\\1 "
+        ],
+        [
+          "  +",
+          " "
+        ]
+      ]
+    },
+    {
+      "id": "no-peter-van-heeren",
+      "level": "C1",
+      "title": "Peter van Heeren tar skeen i den anden haand",
+      "author": "Alf B. Bryn",
+      "summary": "A lazy, rich young man in Kristiania bets that he can hold down a real job, and stumbles into a crime case, in the comic detective novel of 1924.",
+      "url": "https://no.wikisource.org/wiki/Peter_van_Heeren_tar_skeen_i_den_anden_haand",
+      "license": "Public domain",
+      "tags": [
+        "novel",
+        "humour",
+        "mystery"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Peter van Heeren tar skeen i den anden haand/01",
+        "Peter van Heeren tar skeen i den anden haand/02",
+        "Peter van Heeren tar skeen i den anden haand/03",
+        "Peter van Heeren tar skeen i den anden haand/04",
+        "Peter van Heeren tar skeen i den anden haand/05",
+        "Peter van Heeren tar skeen i den anden haand/06",
+        "Peter van Heeren tar skeen i den anden haand/07",
+        "Peter van Heeren tar skeen i den anden haand/08",
+        "Peter van Heeren tar skeen i den anden haand/09",
+        "Peter van Heeren tar skeen i den anden haand/10",
+        "Peter van Heeren tar skeen i den anden haand/11",
+        "Peter van Heeren tar skeen i den anden haand/12",
+        "Peter van Heeren tar skeen i den anden haand/13",
+        "Peter van Heeren tar skeen i den anden haand/14",
+        "Peter van Heeren tar skeen i den anden haand/15",
+        "Peter van Heeren tar skeen i den anden haand/16",
+        "Peter van Heeren tar skeen i den anden haand/17"
+      ],
+      "replace": [
+        [
+          "^0(\\d)$",
+          "\\1"
+        ],
+        [
+          "([a-zæøå,;—])\\n\\n+(?=[a-zæøå])",
+          "\\1 "
+        ],
+        [
+          "([^\\n])\\n(?=[^\\n])",
+          "\\1 "
+        ],
+        [
+          "  +",
+          " "
+        ]
+      ]
+    },
+    {
+      "id": "no-sydpolen",
+      "level": "C1",
+      "title": "Sydpolen",
+      "author": "Roald Amundsen",
+      "summary": "Amundsen's own account of the race to the South Pole (1912): Nansen's foreword, the first telegraphed report, and the Fram's voyage south with a hundred dogs on deck.",
+      "url": "https://no.wikisource.org/wiki/Sydpolen_I",
+      "license": "Public domain",
+      "tags": [
+        "nonfiction",
+        "travel",
+        "adventure",
+        "history"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Sydpolen I/1",
+        "Sydpolen I/2",
+        "Sydpolen I/5"
+      ],
+      "parts": [
+        {
+          "from": "^Når opdageren vender hjem",
+          "to": "^2\\n\\nDEN FØRSTE BERETNING",
+          "title": "Forord av Fridtjof Nansen"
+        },
+        {
+          "from": "^Den 10\\. februar 1911 begyndte",
+          "to": "^5$",
+          "title": "Den første beretning"
+        },
+        {
+          "from": "^Mai maaned 1910",
+          "to": "^„FRAM” VED „KAP MANHUE”",
+          "title": "Mot syd"
+        }
+      ],
+      "drop": [
+        "^i polardragt\\.$",
+        "^Frams maskinist\\.$",
+        "^Kristensen\\. Nødtvedt\\.$"
+      ],
+      "replace": [
+        [
+          "\\n*ANKOMSTEN TIL POLEN<br\\s*>Olav Bjaaland med sit hundespann \\(side 24\\)\\.\\n*",
+          "\\n\\n"
+        ],
+        [
+          "13\\. december\\s+89° 45’",
+          "13. december 89° 45’"
+        ],
+        [
+          "\\n*^[^a-zæøå\\n]*[A-ZÆØÅ]{3}[^a-zæøå\\n]*$\\n*",
+          "\\n\\n"
+        ],
+        [
+          "([a-zæøå,;—])\\n\\n+(?=[a-zæøå])",
+          "\\1 "
+        ],
+        [
+          "([^\\n])\\n(?=[^\\n])",
+          "\\1 "
+        ],
+        [
+          "  +",
+          " "
+        ]
+      ]
+    },
+    {
+      "id": "no-jenny",
+      "level": "C1",
+      "title": "Jenny",
+      "author": "Sigrid Undset",
+      "summary": "The first part of Undset's novel of 1911: a young Norwegian painter in Rome, her friends, and a hesitant love affair with a shy student.",
+      "url": "https://www.gutenberg.org/ebooks/32245",
+      "license": "Public domain",
+      "tags": [
+        "novel",
+        "classic"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 32245,
+      "from": "^I\\.\\n\\nI\\.$",
+      "to": "^II\\.\\n\\nI\\.$",
+      "replace": [
+        [
+          "\\AI\\.\\n\\n",
+          ""
+        ],
+        [
+          "^--\\s*",
+          "— "
+        ],
+        [
+          " ?--+ ?",
+          " — "
+        ],
+        [
+          " — ([,.;:!?])",
+          " —\\1"
+        ],
+        [
+          "  +",
+          " "
+        ]
+      ]
+    },
+    {
+      "id": "no-markens-grode",
+      "level": "C2",
+      "title": "Markens grøde",
+      "author": "Knut Hamsun",
+      "summary": "The first ten chapters of Hamsun's Nobel-prize novel of 1917: a lone man walks into the northern wilderness, clears land and builds a farm with Inger.",
+      "url": "https://www.gutenberg.org/ebooks/43724",
+      "license": "Public domain",
+      "tags": [
+        "novel",
+        "classic",
+        "nature"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 43724,
+      "from": "^I\\n\\nDen lange, lange Sti",
+      "to": "^XI$",
+      "replace": [
+        [
+          "^--\\s*",
+          "— "
+        ],
+        [
+          " ?--+ ?",
+          " — "
+        ],
+        [
+          " — ([,.;:!?])",
+          " —\\1"
+        ],
+        [
+          "  +",
+          " "
+        ]
+      ]
+    }
+  ]
+}
