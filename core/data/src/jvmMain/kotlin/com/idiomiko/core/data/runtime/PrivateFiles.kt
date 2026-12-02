@@ -16,6 +16,15 @@ internal object PrivateFiles {
     /** A new folder in the temporary one that only this user can open. */
     fun temporaryFolder(prefix: String): File = Files.createTempDirectory(prefix).toFile()
 
+    /** [bytes] as [name] in a new temporary folder of its own, both removed when the app ends. */
+    fun temporaryFile(prefix: String, name: String, bytes: ByteArray): File {
+        val folder = temporaryFolder(prefix).apply { deleteOnExit() }
+        return File(folder, name).apply {
+            writeBytes(bytes)
+            deleteOnExit()
+        }
+    }
+
     /**
      * [dir] created for this user alone, or, when it is there already, checked to be a folder (not a
      * link) of this user's and closed to others. Where files have no POSIX permissions (Windows) it is only created.

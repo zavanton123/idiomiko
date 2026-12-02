@@ -2,6 +2,7 @@ package com.idiomiko.core.data.speech
 
 import co.touchlab.kermit.Logger
 import com.idiomiko.core.data.runtime.ManagedPython
+import com.idiomiko.core.data.runtime.PrivateFiles
 import com.idiomiko.core.data.runtime.inUtf8
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.sync.Mutex
@@ -25,6 +26,7 @@ class TtsWorker(private val python: ManagedPython) {
     private var writer: BufferedWriter? = null
     private var reader: BufferedReader? = null
     private var nextId = 0L
+    private var workerScript: File? = null
 
     /** Sends one request and returns the reply; throws on transport or worker errors. */
     suspend fun request(timeoutMs: Long, vararg fields: Pair<String, String>): JsonObject = lock.withLock {
@@ -62,10 +64,8 @@ class TtsWorker(private val python: ManagedPython) {
         process = null; writer = null; reader = null
     }
 
-    private fun script(): File {
-        val target = File(System.getProperty("java.io.tmpdir"), "idiomiko-tts-worker.py")
+    private fun script(): File = workerScript?.takeIf { it.isFile } ?: run {
         val bytes = TtsWorker::class.java.classLoader.getResourceAsStream("tts_worker.py")?.readBytes() ?: error("tts_worker.py is missing from the app")
-        if (!target.exists() || !target.readBytes().contentEquals(bytes)) target.writeBytes(bytes)
-        return target
+        PrivateFiles.temporaryFile("idiomiko-tts", "tts_worker.py", bytes).also { workerScript = it }
     }
 }

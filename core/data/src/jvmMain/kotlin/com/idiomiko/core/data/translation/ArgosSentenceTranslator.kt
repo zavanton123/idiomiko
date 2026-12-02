@@ -3,6 +3,7 @@ package com.idiomiko.core.data.translation
 import kotlin.coroutines.cancellation.CancellationException
 import co.touchlab.kermit.Logger
 import com.idiomiko.core.data.runtime.ManagedPython
+import com.idiomiko.core.data.runtime.PrivateFiles
 import com.idiomiko.core.data.runtime.inUtf8
 import com.idiomiko.core.domain.language.LanguageCodes
 import com.idiomiko.core.domain.model.Language
@@ -58,6 +59,7 @@ class ArgosSentenceTranslator(
     private var writer: BufferedWriter? = null
     private var reader: BufferedReader? = null
     private var startedWith: String? = null
+    private var workerScript: File? = null
     private var nextId = 0L
 
     private val _lastError = MutableStateFlow<LocalTranslationProblem?>(null)
@@ -253,12 +255,10 @@ class ArgosSentenceTranslator(
         process = null; writer = null; reader = null
     }
 
-    private fun extractScript(): File {
-        val target = File(System.getProperty("java.io.tmpdir"), "idiomiko-argos-worker.py")
+    private fun extractScript(): File = workerScript?.takeIf { it.isFile } ?: run {
         val bytes = ArgosSentenceTranslator::class.java.classLoader.getResourceAsStream("argos_worker.py")?.readBytes()
             ?: error("argos_worker.py is missing from the app")
-        if (!target.exists() || !target.readBytes().contentEquals(bytes)) target.writeBytes(bytes)
-        return target
+        PrivateFiles.temporaryFile("idiomiko-argos", "argos_worker.py", bytes).also { workerScript = it }
     }
 
     private companion object {
