@@ -66,7 +66,7 @@ internal object Jcef {
             settings.windowless_rendering_enabled = false
             // One for each runtime: an older Chromium dies on starting with a profile a newer one has written.
             val runtime = System.getProperty("java.runtime.version").orEmpty().replace(Regex("[^A-Za-z0-9._-]"), "_")
-            settings.cache_path = File(System.getProperty("java.io.tmpdir"), "idiomiko-chromium-$runtime").absolutePath
+            settings.cache_path = DesktopFolders.privateFolder(File(DesktopFolders.cache(), "chromium-$runtime")).absolutePath
             CefApp.startup(args)
             // JetBrains Runtime 25 added the path of an out-of-process Chromium server (null: its own) to the call 21 has.
             val start = CefApp::class.java.methods.filter { it.name == "getInstance" }
