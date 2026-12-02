@@ -6,7 +6,7 @@ writes them, cleaned, to tools/books/<code>/text/<id>.txt for tools/build_books.
 Sources a book can name (the wiki sites default to the pack's language, "<code>.wikisource.org"; a
 book's "site" names another, such as "wikisource.org" for languages without a Wikisource of their own):
   {"source": "gutenberg", "gutenberg": 1342}  a Project Gutenberg plain text (public domain in the US; take only
-      authors who died before 1956, and translators too), read from the pglaf mirror, its licence header and
+      works published before 1931 whose authors and translators died before 1956), read from the pglaf mirror, its licence header and
       footer cut; hard-wrapped lines are joined into paragraphs unless "lines": true (poetry)
   {"source": "wikisource", "pages": ["Title/Chapter 1", ...]}  Wikisource pages (public domain texts)
   {"source": "wikibooks", "pages": [...]}  Wikibooks (CC BY-SA 4.0)
@@ -31,6 +31,7 @@ Then, for every source, in this order:
 Usage: python3 tools/fetch_books.py --language pt [--only id,id...]
 """
 import argparse
+import hashlib
 import io
 import json
 import os
@@ -64,7 +65,8 @@ def fetch(url, retries=4):
 
 def cached(url):
     os.makedirs(CACHE, exist_ok=True)
-    name = re.sub(r"[^A-Za-z0-9_.-]+", "_", url)[-150:]
+    # A hash of the whole address keeps pages apart whose names differ only early on (long non-Latin titles).
+    name = hashlib.sha1(url.encode("utf-8")).hexdigest()[:16] + "_" + re.sub(r"[^A-Za-z0-9_.-]+", "_", url)[-100:]
     path = os.path.join(CACHE, name)
     if os.path.exists(path):
         return open(path, "rb").read()
