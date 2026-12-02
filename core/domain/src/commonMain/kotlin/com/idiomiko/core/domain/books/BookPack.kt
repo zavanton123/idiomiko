@@ -46,6 +46,14 @@ object BookPacks {
 
     val all: List<BookPack> = listOf(
         BookPack(
+            id = "books-bg",
+            languageCode = "bg",
+            title = "Bulgarian",
+            summary = "Authentic texts from A2 to C2: Vazov's poems for children, Wikipedia reads on Bulgaria, and the classic stories and novels of Yovkov, Vazov, Aleko Konstantinov, Botev and Zahari Stoyanov.",
+            url = "$BASE_URL/books-bg.sqlite.gzip",
+            downloadSize = 1_013_092,
+        ),
+        BookPack(
             id = "books-ca",
             languageCode = "ca",
             title = "Catalan",
