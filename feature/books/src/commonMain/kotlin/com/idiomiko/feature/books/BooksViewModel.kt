@@ -1,5 +1,7 @@
 package com.idiomiko.feature.books
 
+import com.idiomiko.core.domain.analytics.NoAnalytics
+import com.idiomiko.core.domain.analytics.Analytics
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import co.touchlab.kermit.Logger
@@ -160,6 +162,7 @@ class BooksViewModel(
     private val bookService: BookService,
     private val bookStats: BookStatsService,
     private val packs: BookPackService,
+    private val analytics: Analytics = NoAnalytics,
 ) : ViewModel() {
 
     private val search = MutableStateFlow("")
@@ -212,7 +215,10 @@ class BooksViewModel(
     fun downloadBooks() {
         val code = state.value.languages.firstOrNull { it.id == state.value.currentLanguageId }?.name?.let { LanguageCodes.codeFor(it) } ?: return
         val pack = BookPacks.forLanguage(code).firstOrNull() ?: return
-        viewModelScope.launch { packs.download(pack) }
+        viewModelScope.launch {
+            packs.download(pack)
+            analytics.event("book_added", mapOf("from" to "pack"))
+        }
     }
 
     private fun computeMissingStats(list: List<BookListItem>) {

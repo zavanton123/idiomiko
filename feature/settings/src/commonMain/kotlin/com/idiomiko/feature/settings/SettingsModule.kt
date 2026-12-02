@@ -28,6 +28,7 @@ val settingsModule = module {
         AccountViewModel(
             get(), get(), getOrNull<StorePurchases>()?.let { Subscriptions(it, get()) }, getOrNull<IdentitySignIn>(),
             knownWords = get<LearningLanguageService>().observeKnownWordCounts().map { it.values.sum() },
+            analytics = get(),
         )
     }
     viewModel { SyncPromptViewModel(get(), get()) }

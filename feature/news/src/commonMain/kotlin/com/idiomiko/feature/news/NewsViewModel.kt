@@ -1,5 +1,7 @@
 package com.idiomiko.feature.news
 
+import com.idiomiko.core.domain.analytics.NoAnalytics
+import com.idiomiko.core.domain.analytics.Analytics
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import co.touchlab.kermit.Logger
@@ -176,6 +178,7 @@ class NewsViewModel(
     languages: LanguageRepository,
     settings: SettingsRepository,
     private val clock: Clock = Clock.System,
+    private val analytics: Analytics = NoAnalytics,
 ) : ViewModel() {
     private val _state = MutableStateFlow(NewsUiState())
     val state: StateFlow<NewsUiState> = _state.asStateFlow()
@@ -269,6 +272,7 @@ class NewsViewModel(
             try {
                 val bookId = news.open(item.article, lang, attribution(item.article))
                 updateItem(item.article.url) { it.copy(opening = false) }
+                analytics.event("article_opened", mapOf("from" to "news"))
                 events.send(NewsEvent.Read(bookId))
             } catch (e: CancellationException) {
                 throw e

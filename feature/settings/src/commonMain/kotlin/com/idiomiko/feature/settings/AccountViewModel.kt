@@ -1,5 +1,7 @@
 package com.idiomiko.feature.settings
 
+import com.idiomiko.core.domain.analytics.NoAnalytics
+import com.idiomiko.core.domain.analytics.Analytics
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import com.idiomiko.core.domain.account.AccountException
@@ -79,6 +81,8 @@ class AccountViewModel(
     private val identity: IdentitySignIn? = null,
     /** The words known across the languages being learned, for the sync card's vocabulary row. */
     knownWords: Flow<Int> = emptyFlow(),
+    /** Anonymous usage counts: an account made or signed in to, and how, which also turns sync on. */
+    private val analytics: Analytics = NoAnalytics,
 ) : ViewModel() {
     private var clients = SignInClients()
 
@@ -124,16 +128,19 @@ class AccountViewModel(
     fun signInWith(provider: SignInProvider) = work(AccountTask.SIGNING_IN) {
         val token = identity?.idToken(provider, clients) ?: return@work
         accounts.signInWith(provider, token)
+        analytics.event("signed_in", mapOf("with" to provider.name.lowercase()))
         load()
     }
 
     fun signIn(email: String, password: String) = work(AccountTask.SIGNING_IN) {
         accounts.signIn(email.trim(), password)
+        analytics.event("signed_in", mapOf("with" to "email"))
         load()
     }
 
     fun register(email: String, password: String) = work(AccountTask.SIGNING_IN) {
         accounts.register(email.trim(), password)
+        analytics.event("signed_up", mapOf("with" to "email"))
         load()
     }
 

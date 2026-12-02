@@ -10,10 +10,10 @@ import org.koin.core.module.dsl.viewModel
 import org.koin.dsl.module
 
 val booksModule = module {
-    viewModel { (archived: Boolean) -> BooksViewModel(archived, get(), get(), get(), get(), get(), get()) }
-    viewModel { (bookId: Long?) -> BookFormViewModel(bookId, get(), get(), get(), get(), get(), getOrNull()) }
+    viewModel { (archived: Boolean) -> BooksViewModel(archived, get(), get(), get(), get(), get(), get(), analytics = get()) }
+    viewModel { (bookId: Long?) -> BookFormViewModel(bookId, get(), get(), get(), get(), get(), getOrNull(), analytics = get()) }
     viewModel { (bookId: Long) -> BookPagesViewModel(bookId, get(), get(), get()) }
-    viewModel { FindBooksViewModel(get(), get(), get()) }
+    viewModel { FindBooksViewModel(get(), get(), get(), analytics = get()) }
     viewModel { (bookId: Long, page: Int) -> PageEditViewModel(bookId, page, get(), get(), get()) }
 }
 

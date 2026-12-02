@@ -1,5 +1,7 @@
 package com.idiomiko.feature.books
 
+import com.idiomiko.core.domain.analytics.NoAnalytics
+import com.idiomiko.core.domain.analytics.Analytics
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import co.touchlab.kermit.Logger
@@ -155,6 +157,7 @@ class FindBooksViewModel(
     languages: LanguageRepository,
     settings: SettingsRepository,
     private val clock: Clock = Clock.System,
+    private val analytics: Analytics = NoAnalytics,
 ) : ViewModel() {
     private val _state = MutableStateFlow(FindBooksUiState())
     val state: StateFlow<FindBooksUiState> = _state.asStateFlow()
@@ -292,6 +295,7 @@ class FindBooksViewModel(
                 val id = discovery.addToLibrary(book, lang, ::attribution)
                 library = library + (book.pageUrl to id)
                 updateItem(book) { it.copy(adding = false, libraryId = id) }
+                analytics.event("book_added", mapOf("from" to "library"))
             } catch (e: CancellationException) {
                 throw e
             } catch (e: Exception) {

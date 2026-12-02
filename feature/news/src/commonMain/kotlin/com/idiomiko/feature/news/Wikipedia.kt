@@ -1,5 +1,7 @@
 package com.idiomiko.feature.news
 
+import com.idiomiko.core.domain.analytics.NoAnalytics
+import com.idiomiko.core.domain.analytics.Analytics
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -140,6 +142,7 @@ class WikipediaViewModel(
     private val news: NewsService,
     languages: LanguageRepository,
     settings: SettingsRepository,
+    private val analytics: Analytics = NoAnalytics,
 ) : ViewModel() {
     private val _state = MutableStateFlow(WikiUiState())
     val state: StateFlow<WikiUiState> = _state.asStateFlow()
@@ -200,6 +203,7 @@ class WikipediaViewModel(
             try {
                 val bookId = open(lang)
                 updateItem(item.article) { it.copy(opening = false) }
+                analytics.event("article_opened", mapOf("from" to "wiki"))
                 events.send(WikiEvent.Read(bookId))
             } catch (e: CancellationException) {
                 throw e

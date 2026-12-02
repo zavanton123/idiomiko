@@ -1,5 +1,7 @@
 package com.idiomiko.feature.books
 
+import com.idiomiko.core.domain.analytics.NoAnalytics
+import com.idiomiko.core.domain.analytics.Analytics
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import com.idiomiko.core.data.files.FileImportException
@@ -73,6 +75,7 @@ class BookFormViewModel(
     private val bookService: BookService,
     private val recognizer: TextRecognizer = NoTextRecognizer,
     private val webPages: WebPageReader? = null,
+    private val analytics: Analytics = NoAnalytics,
 ) : ViewModel() {
 
     private val _state = MutableStateFlow(BookFormUiState(readsWebPages = webPages != null))
@@ -278,6 +281,7 @@ class BookFormViewModel(
         viewModelScope.launch {
             try {
                 val id = if (draft.id == null) bookService.create(draft) else { bookService.update(draft, rebuildPages = rebuild); draft.id!! }
+                if (draft.id == null) analytics.event("book_added", mapOf("from" to "own"))
                 events.send(BookFormEvent.Saved(id, draft.id == null))
             } catch (e: BookValidationException) {
                 _state.update { it.copy(busy = false, error = e.message?.let { m -> tr(m) }) }

@@ -1,5 +1,7 @@
 package com.idiomiko.feature.reading
 
+import com.idiomiko.core.domain.analytics.NoAnalytics
+import com.idiomiko.core.domain.analytics.Analytics
 import kotlinx.coroutines.flow.first
 import com.idiomiko.core.domain.service.SetupStatus
 import com.idiomiko.core.domain.service.SetupState
@@ -219,6 +221,8 @@ class ReadingViewModel(
     private val practiceCompletions: PracticeCompletions? = null,
     /** Downloads a voice for the book's language when the chosen engine has none; without it none is offered. */
     private val languageSetup: LanguageSetupService? = null,
+    /** Anonymous usage counts: the stages checked and the pages and lessons done. */
+    private val analytics: Analytics = NoAnalytics,
 ) : ViewModel() {
 
     val canExportToAnki: Boolean get() = anki != null
@@ -422,8 +426,15 @@ class ReadingViewModel(
                 if (unknowns > 0) events.send(ReadingEvent.Toast(trPlural(unknowns, "{0} word marked as known", "{0} words marked as known"), undoable = lastMarkedKnown.isNotEmpty()))
             }
             val stages = readingService.checkStage(bookId, s.pageNumber, stage)
+            val kind = when {
+                s.lesson != null -> "lesson"
+                s.news -> "article"
+                else -> "book"
+            }
+            if (stage !in s.stages) analytics.event("stage_checked", mapOf("stage" to stage.name.lowercase(), "text" to kind))
             // Only the check that completes the page moves on; checking a stage again on a finished page does not.
             if (s.pageStages.all { it in stages } && !s.allStagesDone) {
+                if (s.lesson != null && s.isLastPage) analytics.event("course_lesson_done") else analytics.event("page_done", mapOf("text" to kind, "last" to s.isLastPage))
                 when {
                     // A book's page is a lesson of its own: its end shows over it, and the book goes on at the next page.
                     s.lesson == null && s.pageCount > 1 -> {

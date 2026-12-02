@@ -1,5 +1,7 @@
 package com.idiomiko.feature.flashcards
 
+import com.idiomiko.core.domain.analytics.NoAnalytics
+import com.idiomiko.core.domain.analytics.Analytics
 import kotlinx.coroutines.flow.first
 import com.idiomiko.core.domain.repository.BookRepository
 import androidx.lifecycle.ViewModel
@@ -211,7 +213,11 @@ class FlashcardsViewModel(
      * Again coming back at the end; the answers are reviews all the same. Null for the day's cards.
      */
     private val lesson: List<Long>? = null,
+    /** Anonymous usage counts: each session done, how many cards it took and how they were answered. */
+    private val analytics: Analytics = NoAnalytics,
 ) : ViewModel(), StudyMoreCounts {
+    /** The session done was counted; a card coming up again starts another. */
+    private var sessionCounted = false
 
     /** How loud the microphone is while the sentence is heard; null where none can be. */
     val microphoneLevel: StateFlow<Float>? = speech?.level
@@ -401,6 +407,7 @@ class FlashcardsViewModel(
                 )
             }
             scheduleAuto()
+            countSession(session.card == null && session.nextLearningAt == null && !limitReached, mode)
             if (term != null && language != null) loadExtras(term, language)
             findOutHearing(_state.value.card?.languageCode)
             // Nothing to show while a card being learned waits: look again as its time nears.
@@ -556,6 +563,17 @@ class FlashcardsViewModel(
         val card = _state.value.card
         if (!on) events.trySend(FlashcardsEvent.StopSpeaking)
         else if (card != null && _state.value.revealed) events.trySend(FlashcardsEvent.Speak(card.spoken, card.languageCode))
+    }
+
+    private fun countSession(done: Boolean, mode: AnswerMode) {
+        if (!done) {
+            sessionCounted = false
+            return
+        }
+        val answered = _state.value.answered
+        if (sessionCounted || answered == 0) return
+        sessionCounted = true
+        analytics.event("flashcards_session_done", mapOf("cards" to answered, "lesson" to (lesson != null), "mode" to mode.name.lowercase()))
     }
 
     fun reveal() {

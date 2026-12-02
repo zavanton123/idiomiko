@@ -1,5 +1,7 @@
 package com.idiomiko.feature.videos
 
+import com.idiomiko.core.domain.analytics.NoAnalytics
+import com.idiomiko.core.domain.analytics.Analytics
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import co.touchlab.kermit.Logger
@@ -123,6 +125,7 @@ class AddVideoViewModel(
     private val languages: LanguageRepository,
     private val downloader: SubtitleDownloader,
     private val transcriber: VideoTranscriber? = null,
+    private val analytics: Analytics = NoAnalytics,
 ) : ViewModel() {
     private val _state = MutableStateFlow(AddVideoUiState())
     val state: StateFlow<AddVideoUiState> = _state.asStateFlow()
@@ -324,7 +327,10 @@ class AddVideoViewModel(
                     VideoOrigin.LINK -> addLink(s)
                 }
                 _state.update { it.copy(saving = false) }
-                if (id != null) events.send(AddVideoEvent.Added(id))
+                if (id != null) {
+                    analytics.event("video_added")
+                    events.send(AddVideoEvent.Added(id))
+                }
             } catch (e: CancellationException) {
                 throw e
             } catch (e: VideoImportException) {

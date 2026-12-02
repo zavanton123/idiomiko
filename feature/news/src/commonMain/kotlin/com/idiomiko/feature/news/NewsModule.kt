@@ -8,8 +8,8 @@ import org.koin.core.module.dsl.viewModel
 import org.koin.dsl.module
 
 val newsModule = module {
-    viewModel { NewsViewModel(get(), get(), get()) }
-    viewModel { WikipediaViewModel(get(), get(), get()) }
+    viewModel { NewsViewModel(get(), get(), get(), analytics = get()) }
+    viewModel { WikipediaViewModel(get(), get(), get(), analytics = get()) }
     viewModel { MyArticlesViewModel(get(), get(), get(), get()) }
 }
 
