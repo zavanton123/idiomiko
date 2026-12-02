@@ -41,6 +41,9 @@ internal val elBooks: Map<String, String> = mapOf(
     // PhoneBooks.kt
     "Select books" to "Επιλογή βιβλίων",
     "{0}% known" to "{0}% γνωστό",
+    "{0} of {1} pages done" to "{0} από {1} σελίδες ολοκληρώθηκαν",
+    "Continue with page {0}" to "Συνέχεια από τη σελίδα {0}",
+    "{0} of {1} stages done" to "{0} από {1} στάδια ολοκληρώθηκαν",
     "Book" to "Βιβλίο",
     "{0} of {1} selected" to "Επιλέχθηκαν {0} από {1}",
     "{0} books" to "{0} βιβλίο|{0} βιβλία",

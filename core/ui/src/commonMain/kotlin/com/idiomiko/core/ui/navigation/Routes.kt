@@ -62,6 +62,10 @@ sealed interface Route {
     @Serializable
     data class Read(val bookId: Long, val page: Int? = null) : Route
 
+    /** A book's pages, each opening as a lesson of its own. */
+    @Serializable
+    data class BookPages(val bookId: Long) : Route
+
     /**
      * Exercises on the words being learned on a page, or in the whole book when [page] is null.
      * [setup] is a `PracticeSetup` as text, the default setup when empty; [kinds] are the kinds of

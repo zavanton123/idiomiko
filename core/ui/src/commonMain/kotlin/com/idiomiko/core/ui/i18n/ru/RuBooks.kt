@@ -41,6 +41,9 @@ internal val ruBooks: Map<String, String> = mapOf(
     // PhoneBooks.kt
     "Select books" to "Выбрать книги",
     "{0}% known" to "{0}% известно",
+    "{0} of {1} pages done" to "{0} из {1} страниц пройдено",
+    "Continue with page {0}" to "Продолжить со страницы {0}",
+    "{0} of {1} stages done" to "{0} из {1} этапов пройдено",
     "Book" to "Книга",
     "{0} of {1} selected" to "Выбрано {0} из {1}",
     "{0} books" to "{0} книга|{0} книги|{0} книг",

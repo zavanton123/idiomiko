@@ -101,7 +101,7 @@ internal fun PhoneBooksContent(state: BooksUiState, callbacks: BooksCallbacks, s
             item { EmptyLibrary(state, callbacks.onNewBook, callbacks.onDownloadBooks, callbacks.onFindBooks) }
             return@ScrollList
         } else {
-            continued?.let { book -> item { PhoneContinueCard(book) { callbacks.onOpen(book) } } }
+            continued?.let { book -> item { PhoneContinueCard(book) { callbacks.onContinue(book) } } }
         }
         item {
             Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(AppSpacing.s)) {

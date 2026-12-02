@@ -41,6 +41,9 @@ internal val ptBooks: Map<String, String> = mapOf(
     // PhoneBooks.kt
     "Select books" to "Selecionar livros",
     "{0}% known" to "{0}% conhecido",
+    "{0} of {1} pages done" to "{0} de {1} páginas concluídas",
+    "Continue with page {0}" to "Continuar na página {0}",
+    "{0} of {1} stages done" to "{0} de {1} etapas concluídas",
     "Book" to "Livro",
     "{0} of {1} selected" to "{0} de {1} selecionados",
     "{0} books" to "{0} livro|{0} livros",

@@ -139,7 +139,9 @@ fun BooksScreen(
             return@Scaffold
         }
         val callbacks = BooksCallbacks(
-                onOpen = { onNavigate(Route.Read(it.id)) },
+                // A book of many pages opens on its pages, each a lesson of its own; one page opens as its lesson at once.
+                onOpen = { onNavigate(if (it.pageCount > 1) Route.BookPages(it.id) else Route.Read(it.id)) },
+                onContinue = { onNavigate(Route.Read(it.id)) },
                 onBackToBooks = { onBack?.invoke() ?: onNavigate(Route.Books) },
                 onPractice = { practise(Route.Practice(it.id)) },
                 onEdit = { onNavigate(Route.EditBook(it.id)) },
@@ -188,6 +190,8 @@ fun BooksScreen(
 
 internal class BooksCallbacks(
     val onOpen: (BookListItem) -> Unit = {},
+    /** Going on with the book being read, at the lesson of the page it is open at. */
+    val onContinue: (BookListItem) -> Unit = {},
     /** Practises the words being learned in the whole book. */
     val onPractice: (BookListItem) -> Unit = {},
     val onEdit: (BookListItem) -> Unit = {},
@@ -257,7 +261,7 @@ internal fun BooksContent(state: BooksUiState, callbacks: BooksCallbacks, modifi
             item { EmptyArchive(callbacks.onBackToBooks) }
             return@ScrollList
         }
-        if (!state.archived) state.continueWith?.let { book -> item { ContinueCard(book) { callbacks.onOpen(book) } } }
+        if (!state.archived) state.continueWith?.let { book -> item { ContinueCard(book) { callbacks.onContinue(book) } } }
         item { Toolbar(state, wide, callbacks) }
         if (showChecks) item { BooksSelectionBar(state, callbacks, onDone = { selecting = false; callbacks.onSelectAll(false) }) }
         item {
