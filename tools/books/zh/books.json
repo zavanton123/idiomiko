@@ -1,0 +1,907 @@
+{
+  "language": "zh",
+  "books": [
+    {
+      "id": "zh-xiao-gushi",
+      "level": "A1",
+      "title": "我的第一本故事书",
+      "author": "StoryWeaver",
+      "url": "https://storyweaver.org.in/",
+      "license": "CC BY 4.0",
+      "source": "storyweaver",
+      "summary": "Twenty-four very short picture-book stories for first readers: a yellow ladybird, a boy who can climb up but not down, a first day at school and a fat king with a thin dog.",
+      "tags": [
+        "children",
+        "story"
+      ],
+      "files": [
+        "104ee0888c3ef61de100eb55ea0595f4",
+        "49ac9008531ed9342b8ad614ff090e09",
+        "e94c2bff3254d9c1976952331d771bef",
+        "8b4b61f03ced69dd7037216bca65ce14",
+        "4fa4737602241ec275111947923db32c",
+        "f7cb1009c61a66b20bd8ee753f706e52",
+        "77ff27d4310bbd83ec93725c64c16e1f",
+        "66951f515fc6b329300bf9ba8d161ab8",
+        "7a45f27282b324c14ad4f1d845adb634",
+        "5185914eba8016fa433b182b7e3eb0ae",
+        "df3ca59ae954e0515ff9643d811c1f15",
+        "16b833ffd8d0b83329bd143c7c3ed215",
+        "ece9ed85e09265148076f7bfe3907df3",
+        "143b72354fa94e6bb4f1a221120ac2d2",
+        "2c57adf7cea652c27b3d64d83ef33914",
+        "25366f19683cf6e1a5687758f883860d",
+        "9c28627c805698973148858f2838bf37",
+        "b0b195d8a2e95917d6bd04574175b665",
+        "9dcfb9f66e7f51ceb2c25a415e3df7b1",
+        "9a842f6fc1b77255a6d22e5ee0be5f4e",
+        "c7275fc010623dd567c949748b45db54",
+        "02f09bc721b8854f947849f0e358dff9",
+        "ff379b36e0d78924c0810237d8477ce4",
+        "cd9e92d1506fae475ed99dbe99a0acc5"
+      ],
+      "drop": [
+        "^Disclaimer: .*\\n?",
+        "^This story: .*\\n?",
+        "^(Cover page|Page \\d+): .*\\n?",
+        "^Some rights reserved\\..*\\n?",
+        "^[^\\n]*\\((Mandarin|Chinese) \\(Simplified\\)\\)\\n\\n[^\\n]*\\n?",
+        "^This is a Level \\d book.*\\n?",
+        "^The (Concept|Project|Partners) .*\\n?",
+        "^(Story|Images?|Illustration) Attributions?:.*\\n?",
+        "^#六格童话#.*\\n?",
+        "^Created by .*\\n?",
+        "^Smarter Than His Wife.*\\n?",
+        "^大象鸟\\n+(?=\\(StoryWeaver)",
+        "​"
+      ],
+      "replace": [
+        [
+          "(\\A|\\)\\n\\n)([^\\n]*?(\\S[^\\n]{0,30}))\\n\\n\\3\\n\\n",
+          "\\1\\2\\n\\n"
+        ],
+        [
+          "(?<=[⺀-鿿＀-￯　-〿]) +(?=[⺀-鿿＀-￯　-〿])",
+          ""
+        ],
+        [
+          "(?<=[，。！？：；、“”‘’「」『』（）《》…—]) +| +(?=[，。！？：；、“”‘’「」『』（）《》…—])",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": "zh-tonghua",
+      "level": "A2",
+      "title": "晚安故事",
+      "author": "StoryWeaver",
+      "url": "https://storyweaver.org.in/",
+      "license": "CC BY 4.0",
+      "source": "storyweaver",
+      "summary": "Nineteen picture-book stories and folk tales: two clever rabbits and a greedy wolf, an elephant in the bedroom, scarecrows on parade and a rain of fish.",
+      "tags": [
+        "children",
+        "story",
+        "fables"
+      ],
+      "files": [
+        "62f3a016bc7c4baf552177f1b77aac3e",
+        "06290316d31267f5216d3641b0839852",
+        "dc3acd42d3b4e9e06ab22b4a990ea4f8",
+        "985f2b4e43243a1760780fa2c58f28c7",
+        "306b1ec140281b33bb24924ba06bc3e1",
+        "77ee74c69d33c2e99155a30322df7382",
+        "6b6224b9bc116df966abc5c94c86493e",
+        "e7003b975f834ad8b4b6ebe74131f743",
+        "18ad504dabc7c89210fe0f7cecd0d8d1",
+        "1a5ac70ed32aa0e63e0d266b9481cc03",
+        "b15e3506402ecd64dc4c29d7c0546cbb",
+        "65654484bb3b44951ae59e994a81166e",
+        "bab531cce2f1f104400193f95066973b",
+        "6a82d3606c4dd5ded99cfb0eb9939257",
+        "2712230023ea637d1d0e67f642f7b90d",
+        "a6b1f72f399ae96cce38d4395f02adcb",
+        "d42a1f3ac275f53c723dfcb8ab3fa3cc",
+        "369f80dc64860bbdda465344f879a53b",
+        "be8c318d3c2eb142d64d1d7919b08df3"
+      ],
+      "drop": [
+        "^Disclaimer: .*\\n?",
+        "^This story: .*\\n?",
+        "^(Cover page|Page \\d+): .*\\n?",
+        "^Some rights reserved\\..*\\n?",
+        "^[^\\n]*\\((Mandarin|Chinese) \\(Simplified\\)\\)\\n\\n[^\\n]*\\n?",
+        "^This is a Level \\d book.*\\n?",
+        "^The (Concept|Project|Partners) .*\\n?",
+        "^(Story|Images?|Illustration) Attributions?:.*\\n?",
+        "^#六格童话#.*\\n?",
+        "^Created by .*\\n?",
+        "^Smarter Than His Wife.*\\n?",
+        "^大象鸟\\n+(?=\\(StoryWeaver)",
+        "​"
+      ],
+      "replace": [
+        [
+          "^The Scarecrows on Parade$",
+          "稻草人游行"
+        ],
+        [
+          "(\\A|\\)\\n\\n)([^\\n]*?(\\S[^\\n]{0,30}))\\n\\n\\3\\n\\n",
+          "\\1\\2\\n\\n"
+        ],
+        [
+          "(?<=[⺀-鿿＀-￯　-〿]) +(?=[⺀-鿿＀-￯　-〿])",
+          ""
+        ],
+        [
+          "(?<=[，。！？：；、“”‘’「」『』（）《》…—]) +| +(?=[，。！？：；、“”‘’「」『』（）《》…—])",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": "zh-chang-gushi",
+      "level": "B1",
+      "title": "故事之城",
+      "author": "StoryWeaver",
+      "url": "https://storyweaver.org.in/",
+      "license": "CC BY 4.0",
+      "source": "storyweaver",
+      "summary": "Ten longer children's stories: a city with no time for stories, a sparrow and a snake who are friends, the last elephant bird, how planes fly and the Fibonacci numbers.",
+      "tags": [
+        "children",
+        "story",
+        "science"
+      ],
+      "files": [
+        "9aeed3a0429fac74b2ef9d343edbcc5b",
+        "f408e7a4a20fcf968b81db4becc556bb",
+        "88aefebb417dfe5df8f924c2725ad6b6",
+        "1539c65e833edf54a4c1b0e03a1924b4",
+        "6bbf1261620fa4239a405c326d785e62",
+        "da8b220495e9e6a2458cca0f6361cf18",
+        "a9bad24d0a0202f78502d3264d13cf6e",
+        "a7b16840312463a9f43d37f9cfcbd898",
+        "0643baa2df45507b238915dc343c7b2b",
+        "2bbc1f72eb0c020bb897f75c6e3a8aeb"
+      ],
+      "drop": [
+        "^Disclaimer: .*\\n?",
+        "^This story: .*\\n?",
+        "^(Cover page|Page \\d+): .*\\n?",
+        "^Some rights reserved\\..*\\n?",
+        "^[^\\n]*\\((Mandarin|Chinese) \\(Simplified\\)\\)\\n\\n[^\\n]*\\n?",
+        "^This is a Level \\d book.*\\n?",
+        "^The (Concept|Project|Partners) .*\\n?",
+        "^(Story|Images?|Illustration) Attributions?:.*\\n?",
+        "^#六格童话#.*\\n?",
+        "^Created by .*\\n?",
+        "^Smarter Than His Wife.*\\n?",
+        "^大象鸟\\n+(?=\\(StoryWeaver)",
+        "​"
+      ],
+      "replace": [
+        [
+          "^The Man Who Thought He Was Smarter Than.*$",
+          "自以为聪明的农夫"
+        ],
+        [
+          "(\\A|\\)\\n\\n)([^\\n]*?(\\S[^\\n]{0,30}))\\n\\n\\3\\n\\n",
+          "\\1\\2\\n\\n"
+        ],
+        [
+          "(?<=[⺀-鿿＀-￯　-〿]) +(?=[⺀-鿿＀-￯　-〿])",
+          ""
+        ],
+        [
+          "(?<=[，。！？：；、“”‘’「」『』（）《》…—]) +| +(?=[，。！？：；、“”‘’「」『』（）《》…—])",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": "zh-wenhua-chuanshuo",
+      "level": "B2",
+      "title": "中国的节日、名胜与传说",
+      "author": "维基百科",
+      "summary": "Wikipedia introductions to China's festivals, food, landmarks and arts, and to its best-known legends, from the Moon goddess Chang'e to Hua Mulan.",
+      "url": "https://zh.wikipedia.org/",
+      "license": "CC BY-SA 4.0",
+      "tags": [
+        "nonfiction",
+        "culture",
+        "legends"
+      ],
+      "source": "wikipedia",
+      "site": "zh.wikipedia.org/w/api.php?variant=zh-cn&action=query&x=",
+      "pages": [
+        "春节",
+        "元宵节",
+        "清明节",
+        "端午节",
+        "中秋节",
+        "饺子",
+        "筷子",
+        "中国茶文化",
+        "汉字",
+        "中国书法",
+        "京剧",
+        "太极拳",
+        "长城",
+        "故宫",
+        "秦始皇兵马俑",
+        "西湖",
+        "长江",
+        "黄河",
+        "大熊猫",
+        "丝绸之路",
+        "孔子",
+        "盘古",
+        "女娲补天",
+        "后羿射日",
+        "嫦娥奔月",
+        "精卫填海",
+        "愚公移山",
+        "牛郎织女",
+        "孟姜女",
+        "白蛇传",
+        "梁山伯与祝英台",
+        "花木兰"
+      ],
+      "replace": [
+        [
+          "^春節$",
+          "春节"
+        ],
+        [
+          "^清明節$",
+          "清明节"
+        ],
+        [
+          "^后羿 \\(神话人物\\)$",
+          "后羿"
+        ],
+        [
+          "^梁山伯與祝英台$",
+          "梁山伯与祝英台"
+        ],
+        [
+          "（满语：[^）]*）",
+          ""
+        ],
+        [
+          "(?<=[⺀-鿿＀-￯　-〿]) +(?=[⺀-鿿＀-￯　-〿])",
+          ""
+        ]
+      ],
+      "append": "来源：维基百科，自由的百科全书（https://zh.wikipedia.org/），所引条目的导言，CC BY-SA 4.0许可协议。"
+    },
+    {
+      "license": "Public domain",
+      "source": "wikisource",
+      "site": "zh.wikisource.org/w/api.php?variant=zh-hans&action=parse&x=",
+      "id": "zh-zhu-ziqing",
+      "level": "B2",
+      "title": "背影：朱自清散文",
+      "author": "朱自清",
+      "summary": "Zhu Ziqing's best-loved essays of the 1920s: his father buying oranges at the station, the lotus pond by moonlight, the Qinhuai river at night and the swiftness of time.",
+      "url": "https://zh.wikisource.org/wiki/背影_(散文集)",
+      "tags": [
+        "nonfiction",
+        "classic"
+      ],
+      "pages": [
+        "背影",
+        "匆匆",
+        "荷塘月色",
+        "槳聲燈影裏的秦淮河",
+        "溫州的蹤跡",
+        "阿河",
+        "說夢",
+        "旅行雜記",
+        "女人",
+        "白種人——上帝的驕子",
+        "一封信",
+        "懷魏握青君",
+        "白采",
+        "哀韋杰三君"
+      ],
+      "drop": [
+        "​",
+        "^\\[?编辑\\]?$",
+        "^[^\\n]{0,20}这部作品(在|也可能)[^\\n]*\\n?",
+        "^Public domain.*\\n?",
+        "^[ \\t\\u3000]*[（(]?原载[^\\n]*\\n?",
+        "^据《中华人民共和国著作权法[^\\n]*\\n?",
+        "^《鲁迅全集》由[^\\n]*\\n?",
+        "^本作品现时[^\\n]*\\n?",
+        "^[^\\n]{0,12}《[^》\\n]+》最初发表[^\\n]*\\n?",
+        "^（留）$",
+        "^此作品在全世界[^\\n]*\\n?"
+      ],
+      "replace": [
+        [
+          "^[ \\t\\u00a0\\u3000]+",
+          ""
+        ],
+        [
+          "(?<=[⺀-鿿＀-￯　-〿]) +(?=[⺀-鿿＀-￯　-〿])",
+          ""
+        ],
+        [
+          "(?<=[，。！？：；、“”‘’「」『』（）《》…—]) +| +(?=[，。！？：；、“”‘’「」『』（）《》…—])",
+          ""
+        ]
+      ]
+    },
+    {
+      "license": "Public domain",
+      "source": "wikisource",
+      "site": "zh.wikisource.org/w/api.php?variant=zh-hans&action=parse&x=",
+      "id": "zh-kongshan-lingyu",
+      "level": "C1",
+      "replace": [
+        [
+          "(?<![\\n])\\n(?![\\n])",
+          ""
+        ],
+        [
+          "．",
+          "。"
+        ],
+        [
+          "^[ \\t\\u00a0\\u3000]+",
+          ""
+        ],
+        [
+          "(?<=[⺀-鿿＀-￯　-〿]) +(?=[⺀-鿿＀-￯　-〿])",
+          ""
+        ],
+        [
+          "(?<=[，。！？：；、“”‘’「」『』（）《》…—]) +| +(?=[，。！？：；、“”‘’「」『』（）《》…—])",
+          ""
+        ]
+      ],
+      "title": "空山灵雨",
+      "author": "许地山",
+      "summary": "Xu Dishan's 1925 collection of forty-four short prose pieces, among them the much-read 'Peanuts', full of quiet scenes, parables and Buddhist calm.",
+      "url": "https://zh.wikisource.org/wiki/空山霝雨_(1925)",
+      "tags": [
+        "short stories",
+        "nonfiction",
+        "classic"
+      ],
+      "pages": [
+        "空山霝雨 (1925)/弁言",
+        "空山霝雨 (1925)/心有事",
+        "空山霝雨 (1925)/蟬",
+        "空山霝雨 (1925)/蛇",
+        "空山霝雨 (1925)/笑",
+        "空山霝雨 (1925)/三遷",
+        "空山霝雨 (1925)/香",
+        "空山霝雨 (1925)/願",
+        "空山霝雨 (1925)/山響",
+        "空山霝雨 (1925)/愚婦人",
+        "空山霝雨 (1925)/蜜蜂和農人",
+        "空山霝雨 (1925)/「小俄羅斯」底兵",
+        "空山霝雨 (1925)/愛底痛苦",
+        "空山霝雨 (1925)/信仰底哀傷",
+        "空山霝雨 (1925)/暗途",
+        "空山霝雨 (1925)/你爲什麽不來",
+        "空山霝雨 (1925)/海",
+        "空山霝雨 (1925)/梨花",
+        "空山霝雨 (1925)/難解決的問題",
+        "空山霝雨 (1925)/愛就是刑罰",
+        "空山霝雨 (1925)/債",
+        "空山霝雨 (1925)/暾將出兮東方",
+        "空山霝雨 (1925)/鬼讚",
+        "空山霝雨 (1925)/萬物之母",
+        "空山霝雨 (1925)/春底林野",
+        "空山霝雨 (1925)/花香霧氣中底夢",
+        "空山霝雨 (1925)/𨢬蘼",
+        "空山霝雨 (1925)/七寶池上底鄉思",
+        "空山霝雨 (1925)/銀翎的使命",
+        "空山霝雨 (1925)/美底牢獄",
+        "空山霝雨 (1925)/補破衣的老婦人",
+        "空山霝雨 (1925)/光底死",
+        "空山霝雨 (1925)/再會",
+        "空山霝雨 (1925)/橋邊",
+        "空山霝雨 (1925)/頭髮",
+        "空山霝雨 (1925)/疲倦的母親",
+        "空山霝雨 (1925)/處女的恐怖",
+        "空山霝雨 (1925)/我想",
+        "空山霝雨 (1925)/鄉曲底狂言",
+        "空山霝雨 (1925)/生",
+        "空山霝雨 (1925)/公理戰勝",
+        "空山霝雨 (1925)/面具",
+        "空山霝雨 (1925)/落花生",
+        "空山霝雨 (1925)/別話",
+        "空山霝雨 (1925)/愛流汐張"
+      ],
+      "drop": [
+        "​",
+        "^\\[?编辑\\]?$",
+        "^[^\\n]{0,20}这部作品(在|也可能)[^\\n]*\\n?",
+        "^Public domain.*\\n?",
+        "^[ \\t\\u3000]*[（(]?原载[^\\n]*\\n?",
+        "^据《中华人民共和国著作权法[^\\n]*\\n?",
+        "^《鲁迅全集》由[^\\n]*\\n?",
+        "^本作品现时[^\\n]*\\n?",
+        "^[^\\n]{0,12}《[^》\\n]+》最初发表[^\\n]*\\n?",
+        "^（留）$",
+        "^此作品在全世界[^\\n]*\\n?"
+      ]
+    },
+    {
+      "license": "Public domain",
+      "source": "wikisource",
+      "site": "zh.wikisource.org/w/api.php?variant=zh-hans&action=parse&x=",
+      "id": "zh-zhaohua-xishi",
+      "level": "C1",
+      "title": "朝花夕拾",
+      "author": "鲁迅",
+      "summary": "Lu Xun's 1928 memoir essays of his childhood and youth: the back garden and the old-style school, his nanny Ah Chang, his father's illness and his Japanese teacher Mr Fujino.",
+      "url": "https://zh.wikisource.org/wiki/朝花夕拾",
+      "tags": [
+        "nonfiction",
+        "classic"
+      ],
+      "pages": [
+        "朝花夕拾/小引",
+        "狗·猫·鼠",
+        "阿長與《山海經》",
+        "二十四孝圖",
+        "五猖會",
+        "无常",
+        "從百草園到三味書屋",
+        "父亲的病",
+        "琐记",
+        "藤野先生",
+        "范愛農"
+      ],
+      "drop": [
+        "​",
+        "^\\[?编辑\\]?$",
+        "^[^\\n]{0,20}这部作品(在|也可能)[^\\n]*\\n?",
+        "^Public domain.*\\n?",
+        "^[ \\t\\u3000]*[（(]?原载[^\\n]*\\n?",
+        "^据《中华人民共和国著作权法[^\\n]*\\n?",
+        "^《鲁迅全集》由[^\\n]*\\n?",
+        "^本作品现时[^\\n]*\\n?",
+        "^[^\\n]{0,12}《[^》\\n]+》最初发表[^\\n]*\\n?",
+        "^（留）$",
+        "^此作品在全世界[^\\n]*\\n?"
+      ],
+      "replace": [
+        [
+          "^[ \\t\\u00a0\\u3000]+",
+          ""
+        ],
+        [
+          "(?<=[⺀-鿿＀-￯　-〿]) +(?=[⺀-鿿＀-￯　-〿])",
+          ""
+        ],
+        [
+          "(?<=[，。！？：；、“”‘’「」『』（）《》…—]) +| +(?=[，。！？：；、“”‘’「」『』（）《》…—])",
+          ""
+        ]
+      ]
+    },
+    {
+      "license": "Public domain",
+      "source": "wikisource",
+      "site": "zh.wikisource.org/w/api.php?variant=zh-hans&action=parse&x=",
+      "id": "zh-nahan",
+      "level": "C1",
+      "title": "呐喊",
+      "author": "鲁迅",
+      "summary": "Lu Xun's first story collection (1923), which began modern Chinese fiction: 'A Madman's Diary', 'Kong Yiji', 'My Old Home' and 'The True Story of Ah Q'.",
+      "url": "https://zh.wikisource.org/wiki/吶喊",
+      "tags": [
+        "short stories",
+        "classic"
+      ],
+      "from": "^自序\\n\\n我在年青",
+      "pages": [
+        "吶喊",
+        "狂人日記",
+        "孔乙己",
+        "藥",
+        "明天",
+        "一件小事",
+        "頭髮的故事",
+        "風波",
+        "故鄉",
+        "阿Q正傳",
+        "端午節",
+        "白光",
+        "兔和貓",
+        "鴨的喜劇",
+        "社戲"
+      ],
+      "drop": [
+        "​",
+        "^\\[?编辑\\]?$",
+        "^[^\\n]{0,20}这部作品(在|也可能)[^\\n]*\\n?",
+        "^Public domain.*\\n?",
+        "^[ \\t\\u3000]*[（(]?原载[^\\n]*\\n?",
+        "^据《中华人民共和国著作权法[^\\n]*\\n?",
+        "^《鲁迅全集》由[^\\n]*\\n?",
+        "^本作品现时[^\\n]*\\n?",
+        "^[^\\n]{0,12}《[^》\\n]+》最初发表[^\\n]*\\n?",
+        "^（留）$",
+        "^此作品在全世界[^\\n]*\\n?"
+      ],
+      "replace": [
+        [
+          "^[ \\t\\u00a0\\u3000]+",
+          ""
+        ],
+        [
+          "(?<=[⺀-鿿＀-￯　-〿]) +(?=[⺀-鿿＀-￯　-〿])",
+          ""
+        ],
+        [
+          "(?<=[，。！？：；、“”‘’「」『』（）《》…—]) +| +(?=[，。！？：；、“”‘’「」『』（）《》…—])",
+          ""
+        ]
+      ]
+    },
+    {
+      "license": "Public domain",
+      "source": "wikisource",
+      "site": "zh.wikisource.org/w/api.php?variant=zh-hans&action=parse&x=",
+      "id": "zh-panghuang",
+      "level": "C1",
+      "title": "彷徨",
+      "author": "鲁迅",
+      "summary": "Lu Xun's second story collection (1926): 'The New Year's Sacrifice', 'In the Tavern', 'The Misanthrope', 'Regret for the Past' and seven more.",
+      "url": "https://zh.wikisource.org/wiki/彷徨",
+      "tags": [
+        "short stories",
+        "classic"
+      ],
+      "replace": [
+        [
+          "^伤逝 \\(鲁迅\\)$",
+          "伤逝"
+        ],
+        [
+          "^[ \\t\\u00a0\\u3000]+",
+          ""
+        ],
+        [
+          "(?<=[⺀-鿿＀-￯　-〿]) +(?=[⺀-鿿＀-￯　-〿])",
+          ""
+        ],
+        [
+          "(?<=[，。！？：；、“”‘’「」『』（）《》…—]) +| +(?=[，。！？：；、“”‘’「」『』（）《》…—])",
+          ""
+        ]
+      ],
+      "pages": [
+        "祝福",
+        "在酒樓上",
+        "幸福的家庭",
+        "肥皂",
+        "長明燈",
+        "示衆",
+        "高老夫子",
+        "孤獨者",
+        "傷逝 (魯迅)",
+        "弟兄",
+        "離婚"
+      ],
+      "drop": [
+        "​",
+        "^\\[?编辑\\]?$",
+        "^[^\\n]{0,20}这部作品(在|也可能)[^\\n]*\\n?",
+        "^Public domain.*\\n?",
+        "^[ \\t\\u3000]*[（(]?原载[^\\n]*\\n?",
+        "^据《中华人民共和国著作权法[^\\n]*\\n?",
+        "^《鲁迅全集》由[^\\n]*\\n?",
+        "^本作品现时[^\\n]*\\n?",
+        "^[^\\n]{0,12}《[^》\\n]+》最初发表[^\\n]*\\n?",
+        "^（留）$",
+        "^此作品在全世界[^\\n]*\\n?"
+      ]
+    },
+    {
+      "license": "Public domain",
+      "source": "wikisource",
+      "site": "zh.wikisource.org/w/api.php?variant=zh-hans&action=parse&x=",
+      "id": "zh-chenlun",
+      "level": "C1",
+      "title": "沉沦",
+      "author": "郁达夫",
+      "replace": [
+        [
+          "^沉沦 \\(郁达夫\\)$",
+          "沉沦"
+        ],
+        [
+          "^[ \\t\\u00a0\\u3000]+",
+          ""
+        ],
+        [
+          "(?<=[⺀-鿿＀-￯　-〿]) +(?=[⺀-鿿＀-￯　-〿])",
+          ""
+        ],
+        [
+          "(?<=[，。！？：；、“”‘’「」『』（）《》…—]) +| +(?=[，。！？：；、“”‘’「」『』（）《》…—])",
+          ""
+        ]
+      ],
+      "summary": "Two stories by Yu Dafu: 'Sinking' (1921), the confession of a lonely Chinese student in Japan, and 'Intoxicating Spring Nights' (1924), about a poor writer and a factory girl in Shanghai.",
+      "url": "https://zh.wikisource.org/wiki/沉淪_(郁達夫)",
+      "tags": [
+        "short stories",
+        "classic"
+      ],
+      "pages": [
+        "沉淪 (郁達夫)",
+        "春風沉醉的晚上"
+      ],
+      "drop": [
+        "​",
+        "^\\[?编辑\\]?$",
+        "^[^\\n]{0,20}这部作品(在|也可能)[^\\n]*\\n?",
+        "^Public domain.*\\n?",
+        "^[ \\t\\u3000]*[（(]?原载[^\\n]*\\n?",
+        "^据《中华人民共和国著作权法[^\\n]*\\n?",
+        "^《鲁迅全集》由[^\\n]*\\n?",
+        "^本作品现时[^\\n]*\\n?",
+        "^[^\\n]{0,12}《[^》\\n]+》最初发表[^\\n]*\\n?",
+        "^（留）$",
+        "^此作品在全世界[^\\n]*\\n?"
+      ]
+    },
+    {
+      "license": "Public domain",
+      "source": "wikisource",
+      "site": "zh.wikisource.org/w/api.php?variant=zh-hans&action=parse&x=",
+      "id": "zh-xu-zhimo",
+      "level": "C1",
+      "drop": [
+        "​",
+        "^\\[?编辑\\]?$",
+        "^[^\\n]{0,20}这部作品(在|也可能)[^\\n]*\\n?",
+        "^Public domain.*\\n?",
+        "^[ \\t\\u3000]*[（(]?原载[^\\n]*\\n?",
+        "^据《中华人民共和国著作权法[^\\n]*\\n?",
+        "^《鲁迅全集》由[^\\n]*\\n?",
+        "^本作品现时[^\\n]*\\n?",
+        "^[^\\n]{0,12}《[^》\\n]+》最初发表[^\\n]*\\n?",
+        "^（留）$",
+        "^此作品在全世界[^\\n]*\\n?",
+        "^注释$",
+        "^“一个永恒不变的真理[^\\n]*\\n?"
+      ],
+      "replace": [
+        [
+          "〈（",
+          "（"
+        ],
+        [
+          "）〉",
+          "）"
+        ],
+        [
+          "^[ \\t\\u00a0\\u3000]+",
+          ""
+        ],
+        [
+          "(?<=[⺀-鿿＀-￯　-〿]) +(?=[⺀-鿿＀-￯　-〿])",
+          ""
+        ],
+        [
+          "(?<=[，。！？：；、“”‘’「」『』（）《》…—]) +| +(?=[，。！？：；、“”‘’「」『』（）《》…—])",
+          ""
+        ]
+      ],
+      "title": "再别康桥：徐志摩诗文选",
+      "author": "徐志摩",
+      "summary": "Poems and essays by Xu Zhimo from the 1920s, from 'Saying Goodbye to Cambridge Again' and 'Sayonara' to his essays on Cambridge, Florence and the wish to fly.",
+      "url": "https://zh.wikisource.org/wiki/Author:徐志摩",
+      "tags": [
+        "poetry",
+        "nonfiction",
+        "classic"
+      ],
+      "pages": [
+        "沙揚娜拉",
+        "雪花的快樂",
+        "落葉小唱",
+        "為誰",
+        "這是一個懦怯的世界",
+        "偶然",
+        "翡冷翠的一夜",
+        "再別康橋",
+        "我不知道風是在那一個方向吹",
+        "我所知道的康橋",
+        "翡冷翠山居閒話",
+        "想飛",
+        "北戴河海濱的幻想",
+        "天目山中筆記",
+        "我的祖母之死",
+        "自剖"
+      ]
+    },
+    {
+      "license": "Public domain",
+      "source": "wikisource",
+      "site": "zh.wikisource.org/w/api.php?variant=zh-hans&action=parse&x=",
+      "id": "zh-laocan-youji",
+      "level": "C2",
+      "replace": [
+        [
+          "^第01回$",
+          "第一回　土不制水历年成患　风能鼓浪到处可危"
+        ],
+        [
+          "^第02回$",
+          "第二回　历山山下古帝遗踪　明湖湖边美人绝调"
+        ],
+        [
+          "^第03回$",
+          "第三回　金线东来寻黑虎　布帆西去访苍鹰"
+        ],
+        [
+          "^第04回$",
+          "第四回　宫保求贤爱才若渴　太尊治盗疾恶如仇"
+        ],
+        [
+          "^第05回$",
+          "第五回　烈妇有心殉节　乡人无意逢殃"
+        ],
+        [
+          "^第06回$",
+          "第六回　万家流血顶染猩红　一席谈心辩生狐白"
+        ],
+        [
+          "^第07回$",
+          "第七回　借箸代筹一县策　纳楹闲访百城书"
+        ],
+        [
+          "^第08回$",
+          "第八回　桃花山月下遇虎　柏树峪雪中访贤"
+        ],
+        [
+          "^第09回$",
+          "第九回　一客吟诗负手面壁　三人品茗促膝谈心"
+        ],
+        [
+          "^第10回$",
+          "第十回　骊龙双珠光照琴瑟　犀牛一角声叶箜篌"
+        ],
+        [
+          "^[ \\t\\u00a0\\u3000]+",
+          ""
+        ],
+        [
+          "(?<=[⺀-鿿＀-￯　-〿]) +(?=[⺀-鿿＀-￯　-〿])",
+          ""
+        ],
+        [
+          "(?<=[，。！？：；、“”‘’「」『』（）《》…—]) +| +(?=[，。！？：；、“”‘’「」『』（）《》…—])",
+          ""
+        ]
+      ],
+      "title": "老残游记（第一至十回）",
+      "author": "刘鹗",
+      "summary": "The first ten chapters of Liu E's late-Qing travel novel (1907): the wandering doctor Lao Can in Shandong, the storyteller girl of Daming Lake and the cruel 'honest' officials.",
+      "url": "https://zh.wikisource.org/wiki/老殘遊記",
+      "tags": [
+        "novel",
+        "travel",
+        "classic"
+      ],
+      "pages": [
+        "老殘遊記/第01回",
+        "老殘遊記/第02回",
+        "老殘遊記/第03回",
+        "老殘遊記/第04回",
+        "老殘遊記/第05回",
+        "老殘遊記/第06回",
+        "老殘遊記/第07回",
+        "老殘遊記/第08回",
+        "老殘遊記/第09回",
+        "老殘遊記/第10回"
+      ],
+      "drop": [
+        "​",
+        "^\\[?编辑\\]?$",
+        "^[^\\n]{0,20}这部作品(在|也可能)[^\\n]*\\n?",
+        "^Public domain.*\\n?",
+        "^[ \\t\\u3000]*[（(]?原载[^\\n]*\\n?",
+        "^据《中华人民共和国著作权法[^\\n]*\\n?",
+        "^《鲁迅全集》由[^\\n]*\\n?",
+        "^本作品现时[^\\n]*\\n?",
+        "^[^\\n]{0,12}《[^》\\n]+》最初发表[^\\n]*\\n?",
+        "^（留）$",
+        "^此作品在全世界[^\\n]*\\n?"
+      ]
+    },
+    {
+      "license": "Public domain",
+      "source": "wikisource",
+      "site": "zh.wikisource.org/w/api.php?variant=zh-hans&action=parse&x=",
+      "id": "zh-xiyouji",
+      "level": "C2",
+      "replace": [
+        [
+          "^第001回$",
+          "第一回　灵根育孕源流出　心性修持大道生"
+        ],
+        [
+          "^第002回$",
+          "第二回　悟彻菩提真妙理　断魔归本合元神"
+        ],
+        [
+          "^第003回$",
+          "第三回　四海千山皆拱伏　九幽十类尽除名"
+        ],
+        [
+          "^第004回$",
+          "第四回　官封弼马心何足　名注齐天意未宁"
+        ],
+        [
+          "^第005回$",
+          "第五回　乱蟠桃大圣偷丹　反天宫诸神捉怪"
+        ],
+        [
+          "^第006回$",
+          "第六回　观音赴会问原因　小圣施威降大圣"
+        ],
+        [
+          "^第007回$",
+          "第七回　八卦炉中逃大圣　五行山下定心猿"
+        ],
+        [
+          "^[ \\t\\u00a0\\u3000]+",
+          ""
+        ],
+        [
+          "(?<=[⺀-鿿＀-￯　-〿]) +(?=[⺀-鿿＀-￯　-〿])",
+          ""
+        ],
+        [
+          "(?<=[，。！？：；、“”‘’「」『』（）《》…—]) +| +(?=[，。！？：；、“”‘’「」『』（）《》…—])",
+          ""
+        ]
+      ],
+      "title": "西游记（第一至七回）",
+      "author": "吴承恩",
+      "summary": "The first seven chapters of Journey to the West: the Monkey King is born from a stone, learns magic, wreaks havoc in Heaven and is trapped under the Buddha's mountain.",
+      "url": "https://zh.wikisource.org/wiki/西遊記",
+      "tags": [
+        "novel",
+        "adventure",
+        "legends",
+        "classic"
+      ],
+      "pages": [
+        "西遊記/第001回",
+        "西遊記/第002回",
+        "西遊記/第003回",
+        "西遊記/第004回",
+        "西遊記/第005回",
+        "西遊記/第006回",
+        "西遊記/第007回"
+      ],
+      "drop": [
+        "​",
+        "^\\[?编辑\\]?$",
+        "^[^\\n]{0,20}这部作品(在|也可能)[^\\n]*\\n?",
+        "^Public domain.*\\n?",
+        "^[ \\t\\u3000]*[（(]?原载[^\\n]*\\n?",
+        "^据《中华人民共和国著作权法[^\\n]*\\n?",
+        "^《鲁迅全集》由[^\\n]*\\n?",
+        "^本作品现时[^\\n]*\\n?",
+        "^[^\\n]{0,12}《[^》\\n]+》最初发表[^\\n]*\\n?",
+        "^（留）$",
+        "^此作品在全世界[^\\n]*\\n?"
+      ]
+    }
+  ]
+}

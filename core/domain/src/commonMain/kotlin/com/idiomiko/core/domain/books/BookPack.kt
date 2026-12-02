@@ -293,6 +293,14 @@ object BookPacks {
             url = "$BASE_URL/books-tr.sqlite.gzip",
             downloadSize = 335_483,
         ),
+        BookPack(
+            id = "books-zh",
+            languageCode = "zh",
+            title = "Chinese",
+            summary = "Simplified-character texts from A1 to C2: children's picture books, Wikipedia reads on Chinese festivals and legends, essays by Zhu Ziqing and Xu Zhimo, the stories of Lu Xun and Yu Dafu, and the opening chapters of Journey to the West.",
+            url = "$BASE_URL/books-zh.sqlite.gzip",
+            downloadSize = 601_998,
+        ),
     )
 
     fun forLanguage(code: String): List<BookPack> = all.filter { it.languageCode == code }
