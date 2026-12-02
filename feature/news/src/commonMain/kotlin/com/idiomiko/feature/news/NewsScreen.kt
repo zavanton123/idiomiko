@@ -1,5 +1,7 @@
 package com.idiomiko.feature.news
 
+import androidx.compose.runtime.LaunchedEffect
+import com.idiomiko.core.ui.navigation.LocalAnalytics
 import androidx.compose.material3.pulltorefresh.rememberPullToRefreshState
 import androidx.compose.material3.pulltorefresh.pullToRefresh
 import androidx.compose.material3.pulltorefresh.PullToRefreshDefaults
@@ -121,6 +123,16 @@ fun NewsScreen(
     // A language without news feeds still has its wikis.
     val tab = chosen ?: if (state.languageName.isNotEmpty() && state.sources.isEmpty()) NewsTab.WIKIPEDIA else NewsTab.NEWS
     val tabs: @Composable () -> Unit = { NewsTabs(tab) { chosen = it } }
+    val analytics = LocalAnalytics.current
+    LaunchedEffect(tab) {
+        analytics.screen(
+            when (tab) {
+                NewsTab.NEWS -> "/news/sites"
+                NewsTab.WIKIPEDIA -> "/news/wikis"
+                NewsTab.MINE -> "/news/my-articles"
+            },
+        )
+    }
     val compact = LocalWindowWidth.current.isCompact
     val refresh = if (tab == NewsTab.NEWS) viewModel::refresh else wiki::refresh
     val loading = if (tab == NewsTab.NEWS) state.loading else tab == NewsTab.WIKIPEDIA && wikiState.loading

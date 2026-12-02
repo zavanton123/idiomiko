@@ -1,5 +1,6 @@
 package com.idiomiko.feature.reading
 
+import com.idiomiko.core.ui.navigation.LocalAnalytics
 import androidx.compose.animation.core.animateFloatAsState
 import com.idiomiko.core.ui.theme.readingFontFamily
 import com.idiomiko.core.domain.service.SetupKind
@@ -764,6 +765,17 @@ private fun ReadingBody(
     val compact = LocalWindowWidth.current.isCompact
     // A phone shows the page's words and its quiz in the text's place, between the lesson's bar and its stages.
     var inlineStage by remember { mutableStateOf<InlineStage?>(null) }
+    // A stage shown in the text's place counts as a screen of its own.
+    val analytics = LocalAnalytics.current
+    LaunchedEffect(inlineStage) {
+        when (inlineStage) {
+            is InlineStage.Words -> "/read/vocabulary"
+            InlineStage.QuizSetup -> "/read/quiz-setup"
+            is InlineStage.Quiz -> "/read/quiz"
+            is InlineStage.Flashcards -> "/read/flashcards"
+            null -> null
+        }?.let(analytics::screen)
+    }
     val textReplaced = inlineStage != null
     LaunchedEffect(textReplaced) { onTextReplaced(textReplaced) }
     // Statuses changed in the words or the quiz show in the text once it is back.

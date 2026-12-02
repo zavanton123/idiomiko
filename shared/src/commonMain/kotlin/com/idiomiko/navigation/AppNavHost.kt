@@ -1,5 +1,7 @@
 package com.idiomiko.navigation
 
+import com.idiomiko.core.ui.navigation.analyticsPath
+import com.idiomiko.core.ui.navigation.LocalAnalytics
 import com.idiomiko.core.ui.navigation.LocalFlashcardsDialog
 import com.idiomiko.core.ui.navigation.LocalFlashcardsPanel
 import com.idiomiko.core.ui.navigation.LessonCards
@@ -122,6 +124,9 @@ fun AppNavHost(openHome: Int = 0) {
     // Phones get the main areas as a bottom bar, except while reading, practising or reviewing flashcards; wider screens have them in the top bar.
     val entry by navController.currentBackStackEntryAsState()
     val destination = entry?.destination
+    // Each screen opened is counted once, by its route's name only.
+    val analytics = LocalAnalytics.current
+    LaunchedEffect(destination?.route) { destination?.route?.let { analytics.screen(analyticsPath(it)) } }
     val phoneBar = LocalWindowWidth.current.isCompact && destination != null && !destination.hasRoute<Route.Read>() && !destination.hasRoute<Route.Practice>() && !destination.hasRoute<Route.PracticeWords>() &&
         !destination.hasRoute<Route.ChooseLanguage>() && !destination.hasRoute<Route.Flashcards>() && !destination.hasRoute<Route.Player>()
     // Pages that start a practice show it in this dialog on windows wider than a phone.

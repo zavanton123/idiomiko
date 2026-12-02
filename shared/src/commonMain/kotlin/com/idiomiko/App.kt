@@ -1,5 +1,9 @@
 package com.idiomiko
 
+import com.idiomiko.core.ui.components.appVersion
+import com.idiomiko.core.domain.analytics.AppBuild
+import com.idiomiko.core.domain.analytics.Analytics
+import com.idiomiko.core.ui.navigation.LocalAnalytics
 import kotlin.time.Duration.Companion.seconds
 import com.idiomiko.core.domain.flashcards.PersonalScheduling
 import kotlin.coroutines.cancellation.CancellationException
@@ -199,8 +203,11 @@ fun App(titleBarInset: Dp = 0.dp) {
                         BootstrapState.Ready -> ProvideLearningLanguage(settings.currentLanguageId, onChosen = { openHome++ }) {
                             val flashcards = koinInject<FlashcardService>()
                             val due by remember(flashcards) { flashcards.observeDueCount() }.collectAsStateWithLifecycle(0)
+                            // Some platforms tell the version to the screens only; the usage counts name it.
+                            koinInject<AppBuild>().version = appVersion() ?: "dev"
                             CompositionLocalProvider(
                                 LocalFlashcardsDue provides due,
+                                LocalAnalytics provides koinInject<Analytics>(),
                                 LocalVideosEnabled provides (videoSupported && settings.experimentalVideos),
                             ) {
                                 Column {
