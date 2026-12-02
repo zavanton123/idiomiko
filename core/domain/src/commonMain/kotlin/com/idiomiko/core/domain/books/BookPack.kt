@@ -54,6 +54,14 @@ object BookPacks {
             downloadSize = 865_330,
         ),
         BookPack(
+            id = "books-cs",
+            languageCode = "cs",
+            title = "Czech",
+            summary = "Authentic texts from A1 to C2: children's picture books and Josef Čapek's dog and cat, Wikipedia reads on Czechia, Erben's fairy tales and Jirásek's legends, and the classics of Němcová, Neruda, Karel Čapek and Hašek's Švejk.",
+            url = "$BASE_URL/books-cs.sqlite.gzip",
+            downloadSize = 1_235_844,
+        ),
+        BookPack(
             id = "books-de",
             languageCode = "de",
             title = "German",

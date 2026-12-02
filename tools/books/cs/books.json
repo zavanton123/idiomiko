@@ -1,0 +1,900 @@
+{
+  "language": "cs",
+  "books": [
+    {
+      "id": "cs-prvni-pribehy",
+      "level": "A1",
+      "title": "První příběhy",
+      "author": "StoryWeaver",
+      "summary": "Fourteen very short picture-book stories for first readers: a fat king and his thin dog, a girl's first day at school and a tiger under the bed.",
+      "url": "https://storyweaver.org.in/",
+      "license": "CC BY 4.0",
+      "tags": [
+        "children",
+        "story"
+      ],
+      "source": "storyweaver",
+      "files": [
+        "7f7a9ae68d81e6937582c4dd4ab9f7d7",
+        "be622f42c9a08a69a7b2c62098d17d26",
+        "2b87541ce0c5be6b15889b238e3aff3d",
+        "35ff16de5e9b704efe07dbeaf0f0b199",
+        "d41e903bcf1510d3201770655a0291d5",
+        "788d5f5aaa5398c7606fa6f1eb2bd423",
+        "79925983213604888ff4d2ad5a4cb65f",
+        "82161570f62af5de5806ebb34d98afb8",
+        "003f3c684015bceb054400fb3975ec1a",
+        "957d87ca333edf6e5496a6cf039ddaef",
+        "cd45dda78ab8ea580de3b654a2cccae0",
+        "0d2dcfcf54f99188ee5b062143931f74",
+        "d1e1d0fff218d1a6c5dfc15251ae8032",
+        "b330aac3f9ed26d6447f0b24ea8431fd"
+      ],
+      "drop": [
+        "^Disclaimer: .*\\n?",
+        "^This story: .*\\n?",
+        "^(Cover page|Page \\d+): .*\\n?",
+        "^Some rights reserved\\..*\\n?",
+        "^[^\\n]*\\(Czech\\)\\n\\n[^\\n]*\\n?",
+        "^This is a Level \\d book.*\\n?",
+        "^The (Concept|Project|Partners) .*\\n?",
+        "^(Story|Images?|Illustration) Attributions?:.*\\n?",
+        "^Created by .*\\n?",
+        "^It is a part of an eTwinning.*\\n?"
+      ],
+      "replace": [
+        [
+          "(\\A|\\)\\n\\n)([^\\n]*?(\\S[^\\n]{0,30}))\\n\\n\\3\\n\\n",
+          "\\1\\2\\n\\n"
+        ],
+        [
+          "​",
+          ""
+        ],
+        [
+          ",,\\s?",
+          "„"
+        ],
+        [
+          "‚‘|‘‘",
+          "“"
+        ],
+        [
+          " +([,.!?;:])(?=\\s|$)",
+          "\\1"
+        ],
+        [
+          ",(?=[A-Za-zÁ-Žá-ž])",
+          ", "
+        ],
+        [
+          "(?<=[a-zá-ž])\\.(?=[A-ZÁ-Ž])",
+          ". "
+        ],
+        [
+          "Ach můjBože",
+          "Ach můj Bože"
+        ],
+        [
+          "semnou",
+          "se mnou"
+        ],
+        [
+          "Selvác",
+          "Servác"
+        ],
+        [
+          "Byla tak vyděšený",
+          "Byl tak vyděšený"
+        ],
+        [
+          "A beželi",
+          "A běželi"
+        ],
+        [
+          "^Malý malíři$",
+          "Malí malíři"
+        ],
+        [
+          "rajčata & ",
+          "rajčata a "
+        ],
+        [
+          "ž e se",
+          "že se"
+        ],
+        [
+          "„([^\\\"„“\\n]*)\\\"",
+          "„\\1“"
+        ],
+        [
+          "\\\"([^\\\"\\n]*)\\\"",
+          "„\\1“"
+        ],
+        [
+          "„ +",
+          "„"
+        ],
+        [
+          "(?<!\\S)\\\"(?=\\S)",
+          "„"
+        ],
+        [
+          "\"",
+          "“"
+        ],
+        [
+          "  +",
+          " "
+        ]
+      ]
+    },
+    {
+      "id": "cs-pribehy-pro-deti",
+      "level": "A2",
+      "title": "Příběhy pro malé čtenáře",
+      "author": "StoryWeaver",
+      "summary": "Longer children's stories: a puppy who cannot sleep, a frog who cannot croak, a girl with a cloud of rubbish and a gentle giant.",
+      "url": "https://storyweaver.org.in/",
+      "license": "CC BY 4.0",
+      "tags": [
+        "children",
+        "story",
+        "animals"
+      ],
+      "source": "storyweaver",
+      "files": [
+        "d58738c1e16d496bfbdb83e675dca11a",
+        "7ffeb3a4eaa26ec463cea20ace0179b8",
+        "540d8dd452372eca72189d4e9ef1b0e8",
+        "6d735f28c40b3d80101d0800233f4186",
+        "7950eea4d54536b37a7e5551cc657826",
+        "4071e13faf5204ebddca0d67928b3996",
+        "9166860955a84b9d161c2dcea44206bd",
+        "d39a3b203d65cd50fb9e54f2a4b61ad0",
+        "2e6ad38a0751f06fc38dd8bf2e3b36ad",
+        "b7f3a1f997191ec68cea5c89aa687d58",
+        "781756e93fdb8f67991145e82d9fbcd4",
+        "ed9ea317ccaee54767d0fe4014ba9677"
+      ],
+      "drop": [
+        "^Disclaimer: .*\\n?",
+        "^This story: .*\\n?",
+        "^(Cover page|Page \\d+): .*\\n?",
+        "^Some rights reserved\\..*\\n?",
+        "^[^\\n]*\\(Czech\\)\\n\\n[^\\n]*\\n?",
+        "^This is a Level \\d book.*\\n?",
+        "^The (Concept|Project|Partners) .*\\n?",
+        "^(Story|Images?|Illustration) Attributions?:.*\\n?",
+        "^Created by .*\\n?",
+        "^It is a part of an eTwinning.*\\n?"
+      ],
+      "replace": [
+        [
+          "(\\A|\\)\\n\\n)([^\\n]*?(\\S[^\\n]{0,30}))\\n\\n\\3\\n\\n",
+          "\\1\\2\\n\\n"
+        ],
+        [
+          "​",
+          ""
+        ],
+        [
+          ",,\\s?",
+          "„"
+        ],
+        [
+          "‚‘|‘‘",
+          "“"
+        ],
+        [
+          " +([,.!?;:])(?=\\s|$)",
+          "\\1"
+        ],
+        [
+          ",(?=[A-Za-zÁ-Žá-ž])",
+          ", "
+        ],
+        [
+          "(?<=[a-zá-ž])\\.(?=[A-ZÁ-Ž])",
+          ". "
+        ],
+        [
+          "Ach můjBože",
+          "Ach můj Bože"
+        ],
+        [
+          "semnou",
+          "se mnou"
+        ],
+        [
+          "Selvác",
+          "Servác"
+        ],
+        [
+          "Byla tak vyděšený",
+          "Byl tak vyděšený"
+        ],
+        [
+          "A beželi",
+          "A běželi"
+        ],
+        [
+          "^Malý malíři$",
+          "Malí malíři"
+        ],
+        [
+          "rajčata & ",
+          "rajčata a "
+        ],
+        [
+          "ž e se",
+          "že se"
+        ],
+        [
+          "„([^\\\"„“\\n]*)\\\"",
+          "„\\1“"
+        ],
+        [
+          "\\\"([^\\\"\\n]*)\\\"",
+          "„\\1“"
+        ],
+        [
+          "„ +",
+          "„"
+        ],
+        [
+          "(?<!\\S)\\\"(?=\\S)",
+          "„"
+        ],
+        [
+          "\"",
+          "“"
+        ],
+        [
+          "  +",
+          " "
+        ]
+      ]
+    },
+    {
+      "id": "cs-pejsek-a-kocicka",
+      "level": "A2",
+      "title": "Povídání o pejskovi a kočičce",
+      "author": "Josef Čapek",
+      "summary": "How a little dog and a little cat keep house together: they wash the floor, bake a birthday cake and write to the girls of Nymburk, in the much-loved children's book of 1929.",
+      "url": "https://cs.wikisource.org/wiki/Povídání_o_pejskovi_a_kočičce",
+      "license": "Public domain",
+      "tags": [
+        "children",
+        "animals",
+        "humour",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Povídání o pejskovi a kočičce/O pejskovi a kočičce, jak si myli podlahu",
+        "Povídání o pejskovi a kočičce/Jak si pejsek roztrhl kaťata",
+        "Povídání o pejskovi a kočičce/Jak pejsek s kočičkou slavili 28. říjen",
+        "Povídání o pejskovi a kočičce/Jak to bylo na vánoce",
+        "Povídání o pejskovi a kočičce/O pejskovi a kočičce, jak psali psaní děvčatům do Nymburka",
+        "Povídání o pejskovi a kočičce/O pyšné noční košilce",
+        "Povídání o pejskovi a kočičce/O klucích z Domažlic",
+        "Povídání o pejskovi a kočičce/Jak si pejsek s kočičkou dělali k svátku dort",
+        "Povídání o pejskovi a kočičce/Jak našli panenku, která tence plakala",
+        "Povídání o pejskovi a kočičce/Jak hráli divadlo a na Mikuláše co bylo"
+      ],
+      "append": "Zdroj: Wikizdroje (https://cs.wikisource.org/wiki/Povídání_o_pejskovi_a_kočičce). Volné dílo."
+    },
+    {
+      "id": "cs-cesko-v-clancich",
+      "level": "B1",
+      "title": "Česko v článcích",
+      "author": "Wikipedie",
+      "summary": "Short encyclopedia entries on the Czech Republic: Prague and its landmarks, towns, mountains and rivers, Czech food, and famous Czechs from Charles IV to Václav Havel.",
+      "url": "https://cs.wikipedia.org/",
+      "license": "CC BY-SA 4.0",
+      "tags": [
+        "culture",
+        "travel",
+        "history"
+      ],
+      "source": "wikipedia",
+      "pages": [
+        "Česko",
+        "Čechy",
+        "Morava",
+        "Praha",
+        "Pražský hrad",
+        "Karlův most",
+        "Staroměstský orloj",
+        "Karlštejn",
+        "Brno",
+        "Český Krumlov",
+        "Karlovy Vary",
+        "Kutná Hora",
+        "Krkonoše",
+        "Sněžka",
+        "Šumava",
+        "Vltava",
+        "Česká kuchyně",
+        "Svíčková na smetaně",
+        "Knedlík",
+        "Bramborák",
+        "Becherovka",
+        "Karel IV.",
+        "Jan Hus",
+        "Tomáš Garrigue Masaryk",
+        "Bedřich Smetana",
+        "Antonín Dvořák",
+        "Božena Němcová",
+        "Karel Čapek",
+        "Emil Zátopek",
+        "Sametová revoluce",
+        "Václav Havel",
+        "Čeština"
+      ],
+      "append": "Zdroj: Wikipedie, otevřená encyklopedie (https://cs.wikipedia.org/), úvody uvedených článků, licence CC BY-SA 4.0.",
+      "replace": [
+        [
+          "  +",
+          " "
+        ],
+        [
+          " \\)",
+          ")"
+        ],
+        [
+          "\\( ",
+          "("
+        ]
+      ]
+    },
+    {
+      "id": "cs-broucci",
+      "level": "B1",
+      "title": "Broučci",
+      "author": "Jan Karafiát",
+      "summary": "The life of a little firefly, Brouček, from his first summer night to old age, in the Czech children's classic of 1876.",
+      "url": "https://cs.wikisource.org/wiki/Broučci_(1919)",
+      "license": "Public domain",
+      "tags": [
+        "children",
+        "animals",
+        "nature",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Broučci (1919)/I.",
+        "Broučci (1919)/II.",
+        "Broučci (1919)/III.",
+        "Broučci (1919)/IV.",
+        "Broučci (1919)/V.",
+        "Broučci (1919)/VI.",
+        "Broučci (1919)/VII.",
+        "Broučci (1919)/VIII.",
+        "Broučci (1919)/IX.",
+        "Broučci (1919)/X.",
+        "Broučci (1919)/XI."
+      ],
+      "append": "Zdroj: Wikizdroje (https://cs.wikisource.org/wiki/Broučci_(1919)). Volné dílo.",
+      "drop": [
+        "^[^\\n]*\\(Str\\. \\d+\\.\\)\\n?"
+      ]
+    },
+    {
+      "id": "cs-pohadky",
+      "level": "B2",
+      "title": "České pohádky",
+      "author": "Karel Jaromír Erben, Božena Němcová",
+      "summary": "Classic Czech fairy tales retold by Erben and Němcová: Goldilocks, the three golden hairs of Grandfather Know-All, the Firebird, and the King of Time.",
+      "url": "https://cs.wikisource.org/wiki/Autor:Karel_Jaromír_Erben",
+      "license": "Public domain",
+      "tags": [
+        "fairy tales",
+        "children",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Máj (almanach 1859)/Zlatovláska",
+        "Máj (almanach 1860)/Tři zlaté vlasy Děda-Vševěda",
+        "Máj (almanach 1858)/Pták Ohnivák a liška Ryška",
+        "Máj (almanach 1862)/Král tchoř",
+        "Kdo je hloupější?",
+        "Je-li spravedlnost na světě, či ne",
+        "Král času (Pilnáčkovy pohádky)"
+      ],
+      "append": "Zdroj: Wikizdroje (https://cs.wikisource.org/). Volná díla.",
+      "drop": [
+        "^(English|polski)+\\n",
+        "(?s)^\\*\\n\\nPoznamenání\\..*?\\n\\n(?=[^\\n]{1,60}\\n\\n)"
+      ],
+      "replace": [
+        [
+          "^Král času \\(Pilnáčkovy pohádky\\)$",
+          "Král času"
+        ],
+        [
+          "\\bZena\\b",
+          "Žena"
+        ],
+        [
+          "chválili spravedlnost",
+          "chváliti spravedlnost"
+        ],
+        [
+          "říkali mu\\. lidé",
+          "říkali mu lidé"
+        ],
+        [
+          "aby nu vyloupli",
+          "aby mu vyloupli"
+        ],
+        [
+          "(?<=[^\\n])\\n(?=[a-zá-ž])",
+          " "
+        ],
+        [
+          "  +",
+          " "
+        ]
+      ]
+    },
+    {
+      "id": "cs-stare-povesti",
+      "level": "B2",
+      "title": "Staré pověsti české",
+      "author": "Alois Jirásek",
+      "summary": "The old legends of Bohemia retold by Jirásek in 1894: forefather Čech, Libuše and Přemysl the ploughman, the maidens' war, and tales of old Prague.",
+      "url": "https://cs.wikisource.org/wiki/Staré_pověsti_české_(1959)",
+      "license": "Public domain",
+      "tags": [
+        "legends",
+        "history",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Staré pověsti české (1959)/Úvod (Staré pověsti české)",
+        "Staré pověsti české (1959)/O Čechovi",
+        "Staré pověsti české (1959)/O Krokovi a jeho dcerách",
+        "Staré pověsti české (1959)/O Bivoji",
+        "Staré pověsti české (1959)/O Libuši",
+        "Staré pověsti české (1959)/O Přemyslovi",
+        "Staré pověsti české (1959)/Libušina proroctví",
+        "Staré pověsti české (1959)/Dívčí válka",
+        "Staré pověsti české (1959)/O Křesomyslu a Horymírovi",
+        "Staré pověsti české (1959)/Lucká válka",
+        "Staré pověsti české (1959)/Durynk a Neklan",
+        "Staré pověsti české (1959)/O králi Svatoplukovi",
+        "Staré pověsti české (1959)/O králi Ječmínkovi",
+        "Staré pověsti české (1959)/Praporec sv. Václava",
+        "Staré pověsti české (1959)/O Bruncvíkovi",
+        "Staré pověsti české (1959)/Opatovický poklad",
+        "Staré pověsti české (1959)/O staré Praze",
+        "Staré pověsti české (1959)/Žito kouzelník",
+        "Staré pověsti české (1959)/O králi Václavovi IV.",
+        "Staré pověsti české (1959)/Staroměstský orloj",
+        "Staré pověsti české (1959)/O Daliborovi z Kozojed",
+        "Staré pověsti české (1959)/Ze Židovského Města",
+        "Staré pověsti české (1959)/Smutná místa",
+        "Staré pověsti české (1959)/Faustův dům",
+        "Staré pověsti české (1959)/O Žižkovi",
+        "Staré pověsti české (1959)/Kutnohorští havíři",
+        "Staré pověsti české (1959)/Bílá paní",
+        "Staré pověsti české (1959)/Růžový palouček",
+        "Staré pověsti české (1959)/Boží soud",
+        "Staré pověsti české (1959)/O Janošíkovi",
+        "Staré pověsti české (1959)/Blaničtí rytíři"
+      ],
+      "append": "Zdroj: Wikizdroje (https://cs.wikisource.org/wiki/Staré_pověsti_české_(1959)). Volné dílo.",
+      "replace": [
+        [
+          "^Úvod \\(Staré pověsti české\\)$",
+          "Úvod"
+        ],
+        [
+          "([a-zá-ž])- ([a-zá-ž])",
+          "\\1\\2"
+        ],
+        [
+          "  +",
+          " "
+        ]
+      ]
+    },
+    {
+      "id": "cs-liska-bystrouska",
+      "level": "C1",
+      "title": "Liška Bystrouška",
+      "author": "Rudolf Těsnohlídek",
+      "summary": "A forester catches a fox cub, who escapes, outwits the farmyard and the badger and finds love in the woods, in the comic novel of 1920 that became Janáček's opera.",
+      "url": "https://cs.wikisource.org/wiki/Liška_Bystrouška",
+      "license": "Public domain",
+      "tags": [
+        "novel",
+        "animals",
+        "humour",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Liška Bystrouška/I.",
+        "Liška Bystrouška/II.",
+        "Liška Bystrouška/III.",
+        "Liška Bystrouška/IV.",
+        "Liška Bystrouška/V.",
+        "Liška Bystrouška/VI.",
+        "Liška Bystrouška/VII.",
+        "Liška Bystrouška/VIII.",
+        "Liška Bystrouška/IX.",
+        "Liška Bystrouška/X.",
+        "Liška Bystrouška/XI.",
+        "Liška Bystrouška/XII.",
+        "Liška Bystrouška/XIII.",
+        "Liška Bystrouška/XIV.",
+        "Liška Bystrouška/XVI.",
+        "Liška Bystrouška/XVII.",
+        "Liška Bystrouška/XVIII.",
+        "Liška Bystrouška/XIX.",
+        "Liška Bystrouška/XX.",
+        "Liška Bystrouška/XXI.",
+        "Liška Bystrouška/XXII.",
+        "Liška Bystrouška/XXIII.",
+        "Liška Bystrouška/XXIV."
+      ],
+      "append": "Zdroj: Wikizdroje (https://cs.wikisource.org/wiki/Liška_Bystrouška). Volné dílo."
+    },
+    {
+      "id": "cs-zahradnikuv-rok",
+      "level": "C1",
+      "title": "Zahradníkův rok",
+      "author": "Karel Čapek",
+      "summary": "A gardener's year, month by month, in Karel Čapek's comic sketches of 1929 about digging, seeds, rain, cacti and the joys of soil.",
+      "url": "https://cs.wikisource.org/wiki/Zahradníkův_rok",
+      "license": "Public domain",
+      "tags": [
+        "humour",
+        "nature",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Zahradníkův rok/Jak se zakládají zahrádky",
+        "Zahradníkův rok/Jak vzniká zahradník",
+        "Zahradníkův rok/Zahradníkův leden",
+        "Zahradníkův rok/Semínka",
+        "Zahradníkův rok/Zahradníkův únor",
+        "Zahradníkův rok/O umění zahradnickém",
+        "Zahradníkův rok/Zahradníkův březen",
+        "Zahradníkův rok/Pupence",
+        "Zahradníkův rok/Zahradníkův duben",
+        "Zahradníkův rok/Svátek",
+        "Zahradníkův rok/Zahradníkův máj",
+        "Zahradníkův rok/Požehnaný déšť",
+        "Zahradníkův rok/Zahradníkův červen",
+        "Zahradníkův rok/O zelinářích",
+        "Zahradníkův rok/Zahradníkův červenec",
+        "Zahradníkův rok/Kapitola botanická",
+        "Zahradníkův rok/Zahradníkův srpen",
+        "Zahradníkův rok/O pěstitelích kaktů",
+        "Zahradníkův rok/Zahradníkovo září",
+        "Zahradníkův rok/Půda",
+        "Zahradníkův rok/Zahradníkův říjen",
+        "Zahradníkův rok/O krásách podzimu",
+        "Zahradníkův rok/Zahradníkův listopad",
+        "Zahradníkův rok/Příprava",
+        "Zahradníkův rok/Zahradníkův prosinec",
+        "Zahradníkův rok/O životě zahradnickém"
+      ],
+      "append": "Zdroj: Wikizdroje (https://cs.wikisource.org/wiki/Zahradníkův_rok). Volné dílo.",
+      "replace": [
+        [
+          "ještě\\n\\nvíce druhů",
+          "ještě více druhů"
+        ],
+        [
+          "bezy\\. vysokokmeny",
+          "bezy, vysokokmeny"
+        ],
+        [
+          ",\\.|\\.,",
+          ","
+        ],
+        [
+          " ([;,])",
+          "\\1"
+        ],
+        [
+          "  +",
+          " "
+        ]
+      ]
+    },
+    {
+      "id": "cs-povidky-z-jedne-kapsy",
+      "level": "C1",
+      "title": "Povídky z jedné kapsy",
+      "author": "Karel Čapek",
+      "summary": "Twenty-four witty detective stories of 1929 about policemen, thieves, clairvoyants and ordinary Prague people caught up in crimes.",
+      "url": "https://cs.wikisource.org/wiki/Povídky_z_jedné_kapsy",
+      "license": "Public domain",
+      "tags": [
+        "short stories",
+        "mystery",
+        "humour",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Povídky z jedné kapsy/Případ dr. Mejzlíka",
+        "Povídky z jedné kapsy/Modrá chryzantéma",
+        "Povídky z jedné kapsy/Věštkyně",
+        "Povídky z jedné kapsy/Jasnovidec",
+        "Povídky z jedné kapsy/Tajemství písma",
+        "Povídky z jedné kapsy/Naprostý důkaz",
+        "Povídky z jedné kapsy/Experiment profesora Rousse",
+        "Povídky z jedné kapsy/Ztracený dopis",
+        "Povídky z jedné kapsy/Ukradený spis 139/VII, odd. C",
+        "Povídky z jedné kapsy/Muž, který se nelíbil",
+        "Povídky z jedné kapsy/Básník",
+        "Povídky z jedné kapsy/Případy pana Janíka",
+        "Povídky z jedné kapsy/Pád rodu Votických",
+        "Povídky z jedné kapsy/Rekord",
+        "Povídky z jedné kapsy/Případ Selvinův",
+        "Povídky z jedné kapsy/Šlépěje",
+        "Povídky z jedné kapsy/Kupón",
+        "Povídky z jedné kapsy/Oplatkův konec",
+        "Povídky z jedné kapsy/Poslední soud",
+        "Povídky z jedné kapsy/Zločin v chalupě",
+        "Povídky z jedné kapsy/Zmizení herce Bendy",
+        "Povídky z jedné kapsy/Vražedný útok",
+        "Povídky z jedné kapsy/Propuštěný",
+        "Povídky z jedné kapsy/Zločin na poště"
+      ],
+      "append": "Zdroj: Wikizdroje (https://cs.wikisource.org/wiki/Povídky_z_jedné_kapsy). Volné dílo.",
+      "replace": [
+        [
+          "^VII, odd\\. C$",
+          "Ukradený spis 139/VII, odd. C"
+        ],
+        [
+          "on\\.\\.,",
+          "on..."
+        ],
+        [
+          "dál\\.,Úsvit",
+          "dál. Úsvit"
+        ],
+        [
+          "na poradu\\. já mám",
+          "na poradu. Já mám"
+        ],
+        [
+          "  +",
+          " "
+        ]
+      ]
+    },
+    {
+      "id": "cs-rur",
+      "level": "C1",
+      "title": "R.U.R. (Rossum's Universal Robots)",
+      "author": "Karel Čapek",
+      "summary": "The play of 1920 that gave the world the word robot: a factory makes artificial workers, until they rise against their makers.",
+      "url": "https://www.gutenberg.org/ebooks/13083",
+      "license": "Public domain",
+      "tags": [
+        "plays",
+        "classic"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 13083,
+      "from": "^R\\.U\\.R\\.$",
+      "replace": [
+        [
+          "^--\\s*",
+          "— "
+        ],
+        [
+          " ?--+ ?",
+          " — "
+        ],
+        [
+          " — ([,.;:!?])",
+          " —\\1"
+        ],
+        [
+          "  +",
+          " "
+        ],
+        [
+          "´",
+          "’"
+        ],
+        [
+          "\\bBud jí\\b",
+          "Buď jí"
+        ]
+      ]
+    },
+    {
+      "id": "cs-babicka",
+      "level": "C1",
+      "title": "Babička",
+      "author": "Božena Němcová",
+      "summary": "A wise old grandmother comes to live with her daughter's family in a valley in the Czech countryside, in the best-loved Czech novel of 1855.",
+      "url": "https://cs.wikisource.org/wiki/Babička",
+      "license": "Public domain",
+      "tags": [
+        "novel",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Babička/Úvod",
+        "Babička/I",
+        "Babička/II",
+        "Babička/III",
+        "Babička/IV",
+        "Babička/V",
+        "Babička/VI",
+        "Babička/VII",
+        "Babička/VIII",
+        "Babička/IX",
+        "Babička/X",
+        "Babička/XI",
+        "Babička/XII",
+        "Babička/XIII",
+        "Babička/XIV",
+        "Babička/XV",
+        "Babička/XVI",
+        "Babička/XVII",
+        "Babička/XVIII"
+      ],
+      "append": "Zdroj: Wikizdroje (https://cs.wikisource.org/wiki/Babička). Volné dílo."
+    },
+    {
+      "id": "cs-povidky-malostranske",
+      "level": "C2",
+      "title": "Povídky malostranské",
+      "author": "Jan Neruda",
+      "summary": "Stories of the neighbours, beggars, clerks and old maids of Prague's Lesser Town in the 1840s, in Jan Neruda's collection of 1877.",
+      "url": "https://cs.wikisource.org/wiki/Povídky_malostranské",
+      "license": "Public domain",
+      "tags": [
+        "short stories",
+        "humour",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Povídky malostranské/Týden v tichém domě/I. V košili",
+        "Povídky malostranské/Týden v tichém domě/II. Dům se z větší části probudil",
+        "Povídky malostranské/Týden v tichém domě/III. V rodině pana domácího",
+        "Povídky malostranské/Týden v tichém domě/IV. Monolog lyrický",
+        "Povídky malostranské/Týden v tichém domě/V. Starý mládenec — všeho štěstí vejlupek",
+        "Povídky malostranské/Týden v tichém domě/VI. Rukopis a mračno",
+        "Povídky malostranské/Týden v tichém domě/VII. Kousky zápisků praktikantových",
+        "Povídky malostranské/Týden v tichém domě/VIII. Při pohřbu",
+        "Povídky malostranské/Týden v tichém domě/IX. Další doklad pořekadla",
+        "Povídky malostranské/Týden v tichém domě/X. V době rozechvění",
+        "Povídky malostranské/Týden v tichém domě/XI. Prvotina novellistická, která prosí za laskavé shovění",
+        "Povídky malostranské/Týden v tichém domě/XII. Pět minut po koncertu",
+        "Povídky malostranské/Týden v tichém domě/XIII. Po tahu",
+        "Povídky malostranské/Týden v tichém domě/XIV. Z něžné domácnosti",
+        "Povídky malostranské/Týden v tichém domě/XV. Konec téhodne",
+        "Povídky malostranské/Pan Ryšánek a pan Schlegl",
+        "Povídky malostranské/Přivedla žebráka na mizinu",
+        "Povídky malostranské/O měkkém srdci paní Rusky",
+        "Povídky malostranské/Večerní šplechty",
+        "Povídky malostranské/Doktor Kazisvět",
+        "Povídky malostranské/Hastrman",
+        "Povídky malostranské/Jak si nakouřil pan Vorel pěnovku",
+        "Povídky malostranské/U tří lilií",
+        "Povídky malostranské/Svatováclavská mše",
+        "Povídky malostranské/Jak to přišlo, že dne 20. srpna 1849, o půl jedné s poledne, Rakousko nebylo rozbořeno",
+        "Povídky malostranské/Psáno o letošních Dušičkách",
+        "Povídky malostranské/Figurky"
+      ],
+      "append": "Zdroj: Wikizdroje (https://cs.wikisource.org/wiki/Povídky_malostranské). Volné dílo.",
+      "replace": [
+        [
+          "\\A",
+          "Týden v tichém domě\n\n"
+        ],
+        [
+          "  +",
+          " "
+        ]
+      ],
+      "drop": [
+        "^\\{\\{Vspace\\}\\}?\\n?"
+      ]
+    },
+    {
+      "id": "cs-svejk-v-zazemi",
+      "level": "C2",
+      "title": "Osudy dobrého vojáka Švejka: V zázemí",
+      "author": "Jaroslav Hašek",
+      "summary": "The first book of The Good Soldier Švejk (1921): a cheerful Prague dog-seller is drafted into the Austrian army in 1914 and drives his officers to despair.",
+      "url": "https://cs.wikisource.org/wiki/Osudy_dobrého_vojáka_Švejka_za_světové_války",
+      "license": "Public domain",
+      "tags": [
+        "novel",
+        "humour",
+        "history",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Osudy dobrého vojáka Švejka za světové války/Úvod",
+        "Osudy dobrého vojáka Švejka za světové války/Zasáhnutí dobrého vojáka Švejka do světové války",
+        "Osudy dobrého vojáka Švejka za světové války/Dobrý voják Švejk na policejním ředitelství",
+        "Osudy dobrého vojáka Švejka za světové války/Švejk před soudními lékaři",
+        "Osudy dobrého vojáka Švejka za světové války/Švejka vyhodili z blázince",
+        "Osudy dobrého vojáka Švejka za světové války/Švejk na policejním ředitelství v Salmově ulici",
+        "Osudy dobrého vojáka Švejka za světové války/Švejk opět doma, proraziv začarovaný kruh",
+        "Osudy dobrého vojáka Švejka za světové války/Švejk jde na vojnu",
+        "Osudy dobrého vojáka Švejka za světové války/Švejk simulantem",
+        "Osudy dobrého vojáka Švejka za světové války/Švejk na garnizóně",
+        "Osudy dobrého vojáka Švejka za světové války/Švejk vojenským sluhou u polního kuráta",
+        "Osudy dobrého vojáka Švejka za světové války/Švejk jede s polním kurátem sloužit polní mši",
+        "Osudy dobrého vojáka Švejka za světové války/Náboženská debata",
+        "Osudy dobrého vojáka Švejka za světové války/Švejk jde zaopatřovat",
+        "Osudy dobrého vojáka Švejka za světové války/Švejk vojenským sluhou u nadporučíka Lukáše",
+        "Osudy dobrého vojáka Švejka za světové války/Katastrofa"
+      ],
+      "append": "Zdroj: Wikizdroje (https://cs.wikisource.org/wiki/Osudy_dobrého_vojáka_Švejka_za_světové_války). Volné dílo."
+    },
+    {
+      "id": "cs-kytice",
+      "level": "C2",
+      "title": "Kytice",
+      "author": "Karel Jaromír Erben",
+      "summary": "Erben's thirteen ballads of 1853 drawn from Czech folk legends: the water goblin, the noon witch, the golden spinning wheel and the wedding shirts.",
+      "url": "https://cs.wikisource.org/wiki/Kytice_z_pověstí_národních",
+      "license": "Public domain",
+      "tags": [
+        "poetry",
+        "legends",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Kytice z pověstí národních/Kytice",
+        "Kytice z pověstí národních/Poklad",
+        "Kytice z pověstí národních/Svatební košile",
+        "Kytice z pověstí národních/Polednice",
+        "Kytice z pověstí národních/Zlatý kolovrat",
+        "Kytice z pověstí národních/Štědrý den",
+        "Kytice z pověstí národních/Holoubek",
+        "Kytice z pověstí národních/Záhořovo lože",
+        "Kytice z pověstí národních/Vodník",
+        "Kytice z pověstí národních/Vrba",
+        "Kytice z pověstí národních/Lilie",
+        "Kytice z pověstí národních/Dceřina kletba",
+        "Kytice z pověstí národních/Věštkyně"
+      ],
+      "append": "Zdroj: Wikizdroje (https://cs.wikisource.org/wiki/Kytice_z_pověstí_národních). Volné dílo.",
+      "drop": [
+        "^(English|polski)+\\n"
+      ],
+      "replace": [
+        [
+          "^(Kytice|Poklad|Svatební košile|Polednice|Zlatý kolovrat|Štědrý den|Holoubek|Záhořovo lože|Vodník|Vrba|Lilie|Dceřina kletba|Věštkyně|[IVX]+|— — —)$",
+          "@@\\1@@"
+        ],
+        [
+          "\\n\\n",
+          "\n"
+        ],
+        [
+          "\\n?@@([^@\\n]+)@@\\n",
+          "\\n\\n\\1\\n\\n"
+        ]
+      ]
+    }
+  ]
+}
