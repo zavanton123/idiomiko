@@ -70,6 +70,14 @@ object BookPacks {
             downloadSize = 1_235_844,
         ),
         BookPack(
+            id = "books-cy",
+            languageCode = "cy",
+            title = "Welsh",
+            summary = "Authentic Welsh texts from A2 to C2: nursery rhymes, children's books by O. M. Edwards and Moelona, Wikipedia reads on Wales, and the stories and novels of Daniel Owen, T. Gwynn Jones and W. D. Owen.",
+            url = "$BASE_URL/books-cy.sqlite.gzip",
+            downloadSize = 769_604,
+        ),
+        BookPack(
             id = "books-da",
             languageCode = "da",
             title = "Danish",

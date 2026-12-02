@@ -1,0 +1,696 @@
+{
+  "language": "cy",
+  "books": [
+    {
+      "id": "cy-hwiangerddi",
+      "level": "A2",
+      "title": "Yr Hwiangerddi",
+      "author": "Owen M. Edwards",
+      "summary": "Welsh nursery rhymes collected by O. M. Edwards in 1911: lullabies, counting rhymes and songs about ponies, cats and trips to the fair.",
+      "url": "https://cy.wikisource.org/wiki/Yr_Hwiangerddi_(O_M_Edwards)",
+      "license": "Public domain",
+      "tags": [
+        "poetry",
+        "children",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Yr Hwiangerddi (O M Edwards testun cyfansawdd)"
+      ],
+      "from": "^I Bachgen$",
+      "replace": [
+        [
+          "^(?:[IVXLC]+\\b[.,]? ?)+(?=[A-Z\"(])([^\\n]*?)[.,]?$",
+          "@@\\1@@"
+        ],
+        [
+          "\\n\\n",
+          "\\n"
+        ],
+        [
+          "\\n?@@([^@\\n]+)@@\\n",
+          "\\n\\n\\1\\n\\n"
+        ],
+        [
+          "  +",
+          " "
+        ]
+      ],
+      "to": "^Bu farw awdur"
+    },
+    {
+      "id": "cy-storiau-hanes-cymru",
+      "level": "A2",
+      "title": "Storïau o Hanes Cymru",
+      "author": "Moelona",
+      "summary": "Short, simple chapters on the heroes of Welsh history for schoolchildren, from Caradog and Dewi Sant to Owain Glyndŵr, Mari Jones and Daniel Owen.",
+      "url": "https://cy.wikisource.org/wiki/Storïau_o_Hanes_Cymru_cyf_I",
+      "license": "Public domain",
+      "tags": [
+        "children",
+        "history",
+        "nonfiction"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Storïau o Hanes Cymru cyf I (testun cyfansawdd)"
+      ],
+      "unwrap": true,
+      "from": "^I\\.\\n\\nDechrau Byw",
+      "to": "^GOFYNIADAU AR Y GWERSI$",
+      "drop": [
+        "^[^a-zâêîôûŵŷ\\n]{6,}\\n",
+        "^\\d+\\.\\n",
+        "^[IVXL]+\\.\\n"
+      ],
+      "replace": [
+        [
+          "^Dechrau Byw yng\\n\\nNghymru\\.",
+          "Dechrau Byw yng Nghymru."
+        ],
+        [
+          "^\\d+\\.\\s?",
+          ""
+        ],
+        [
+          "([a-zâêîôûŵŷäëïöüáéíóú])- ([a-zâêîôûŵŷäëïöüáéíóú])",
+          "\\1\\2"
+        ],
+        [
+          "  +",
+          " "
+        ]
+      ]
+    },
+    {
+      "id": "cy-llyfr-del",
+      "level": "B1",
+      "title": "Llyfr Del",
+      "author": "Owen M. Edwards",
+      "summary": "Little Del hears stories down a telephone wire: thirty-four short tales for children by O. M. Edwards, from the mill that grinds salt at the bottom of the sea to brave children and clever dogs.",
+      "url": "https://cy.wikisource.org/wiki/Llyfr_Del",
+      "license": "Public domain",
+      "tags": [
+        "children",
+        "short stories",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Llyfr Del (testun cyfansawdd)"
+      ],
+      "from": "^DEL\\n\\nMae teleffon",
+      "to": "^GEIRFA$",
+      "replace": [
+        [
+          "\\{\\{[A-Za-z]+\\|\\s*",
+          ""
+        ],
+        [
+          "\\}\\}\\]?|\\}\\]",
+          ""
+        ],
+        [
+          "([a-zâêîôûŵŷäëïöüáéíóú,;])\\n\\n?(?=[a-zâêîôûŵŷäëïöüáéíóú])",
+          "\\1 "
+        ],
+        [
+          "^(?=[^\\n]*[a-zâêîôûŵŷäëïöüáéíóú])([^\\n]{1,60}[^\\n.!?\"”’])\\n\\n(?=[^\\n]{1,60}$)",
+          "\\1\\n"
+        ],
+        [
+          "  +",
+          " "
+        ]
+      ]
+    },
+    {
+      "id": "cy-llyfr-nest",
+      "level": "B1",
+      "title": "Llyfr Nest",
+      "author": "Owen M. Edwards",
+      "summary": "On a voyage to the Canaries, little Nest hears true tales from an old sailor, a lonely man, a traveller, an old general and a missionary.",
+      "url": "https://cy.wikisource.org/wiki/Llyfr_Nest",
+      "license": "Public domain",
+      "tags": [
+        "children",
+        "short stories",
+        "adventure"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Llyfr Nest (testun cyfansawdd)"
+      ],
+      "unwrap": true,
+      "from": "^Ystraeon yr Hen Forwr$",
+      "to": "^GEIRFA$",
+      "replace": [
+        [
+          "\\{\\{[A-Za-z]+\\|\\s*",
+          ""
+        ],
+        [
+          "\\}\\}\\]?|\\}\\]",
+          ""
+        ],
+        [
+          "([a-zâêîôûŵŷäëïöüáéíóú])- ([a-zâêîôûŵŷäëïöüáéíóú])",
+          "\\1\\2"
+        ],
+        [
+          "^(?=[^\\n]*[a-zâêîôûŵŷäëïöüáéíóú])([^\\n]{1,60}[^\\n.!?\"”’])\\n\\n(?=[^\\n]{1,60}$)",
+          "\\1\\n"
+        ],
+        [
+          "  +",
+          " "
+        ]
+      ],
+      "drop": [
+        "^—+\\n"
+      ]
+    },
+    {
+      "id": "cy-llyfr-haf",
+      "level": "B1",
+      "title": "Llyfr Haf",
+      "author": "Owen M. Edwards",
+      "summary": "Short pieces for children on animals and birds of the world, from the armadillo and the polar bear to the salmon and the swallow.",
+      "url": "https://cy.wikisource.org/wiki/Llyfr_Haf",
+      "license": "Public domain",
+      "tags": [
+        "children",
+        "animals",
+        "nature"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Llyfr Haf (testun cyfansawdd)"
+      ],
+      "from": "^ANIFEILIAID Y BYD NEWYDD$(?![\\s\\S]{0,200}^Y MOLOCH PIGOG$)",
+      "to": "^GOFYNION A GEIRFA$",
+      "replace": [
+        [
+          "^([^\\n]+)\\n\\n(?=(?i:\\1)$)",
+          ""
+        ],
+        [
+          "^\\d+\\.\\s?",
+          ""
+        ],
+        [
+          "([a-zâêîôûŵŷäëïöüáéíóú])- ([a-zâêîôûŵŷäëïöüáéíóú])",
+          "\\1\\2"
+        ],
+        [
+          "  +",
+          " "
+        ]
+      ],
+      "drop": [
+        "^[IVXL]+\\n"
+      ],
+      "unwrap": true
+    },
+    {
+      "id": "cy-cymru-erthyglau",
+      "level": "B1",
+      "title": "Cymru mewn erthyglau",
+      "author": "Wicipedia",
+      "summary": "Short encyclopedia entries on Wales: its cities, mountains and castles, the red dragon and the anthem, cawl and bara brith, the Eisteddfod, and heroes and legends from Dewi Sant to Owain Glyndŵr.",
+      "url": "https://cy.wikipedia.org/",
+      "license": "CC BY-SA 4.0",
+      "tags": [
+        "culture",
+        "travel",
+        "history"
+      ],
+      "source": "wikipedia",
+      "pages": [
+        "Cymru",
+        "Cymraeg",
+        "Caerdydd",
+        "Abertawe",
+        "Yr Wyddfa",
+        "Eryri",
+        "Bannau Brycheiniog",
+        "Ynys Môn",
+        "Penrhyn Gŵyr",
+        "Llyn Tegid",
+        "Afon Hafren",
+        "Tyddewi",
+        "Castell Caernarfon",
+        "Portmeirion",
+        "Y Ddraig Goch",
+        "Hen Wlad fy Nhadau",
+        "Cenhinen",
+        "Dewi Sant",
+        "Dydd Gŵyl Dewi",
+        "Eisteddfod Genedlaethol Cymru",
+        "Bara brith",
+        "Caws Caerffili",
+        "Llwy garu",
+        "Barcud coch",
+        "Rygbi'r undeb yng Nghymru",
+        "Hywel Dda",
+        "Gwenllian ferch Gruffudd ap Cynan",
+        "Llywelyn ap Gruffudd",
+        "Owain Glyn Dŵr",
+        "Twm Siôn Cati",
+        "Helyntion Beca",
+        "Mari Jones",
+        "Dylan Thomas",
+        "Y Brenin Arthur",
+        "Mabinogi",
+        "Cantre'r Gwaelod",
+        "Chwedl Gelert",
+        "Tylwyth Teg"
+      ],
+      "append": "Ffynhonnell: Wicipedia, y gwyddoniadur rhydd (https://cy.wikipedia.org/), cyflwyniadau'r erthyglau a enwir, trwydded CC BY-SA 4.0.",
+      "replace": [
+        [
+          "\\(Saesneg: Wales;[\\s\\S]*?\\)\\s*",
+          "(Saesneg: Wales) "
+        ],
+        [
+          " ?\\( ynganiad \\)",
+          ""
+        ],
+        [
+          "\\s*\\[[^\\]\\n]*[ˈəɬɡːʊɪ][^\\]\\n]*\\]",
+          ""
+        ],
+        [
+          "  +",
+          " "
+        ]
+      ],
+      "drop": [
+        "^Mae [^\\n]* yn ailgyfeirio[^\\n]*\\n",
+        "^Am Eisteddfod eleni[^\\n]*\\n"
+      ]
+    },
+    {
+      "id": "cy-wers-olaf",
+      "level": "B2",
+      "title": "Y Wers Olaf",
+      "author": "Alphonse Daudet",
+      "summary": "Seven of Alphonse Daudet's stories in Moelona's Welsh translation of 1921, among them The Last Lesson, The Stars and Monsieur Seguin's Goat.",
+      "url": "https://cy.wikisource.org/wiki/Y_Wers_Olaf",
+      "license": "Public domain",
+      "tags": [
+        "short stories",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Y Wers Olaf (testun cyfansawdd)"
+      ],
+      "from": "^Y WERS OLAF\\.\\n\\nYSTORI",
+      "to": "^THE EDUCATIONAL PUBLISHING CO",
+      "replace": [
+        [
+          "\\{\\{[A-Za-z]+\\|\\s*",
+          ""
+        ],
+        [
+          "\\}\\}\\]?|\\}\\]",
+          ""
+        ],
+        [
+          "([a-zâêîôûŵŷäëïöüáéíóú,;])\\n\\n?(?=[a-zâêîôûŵŷäëïöüáéíóú])",
+          "\\1 "
+        ],
+        [
+          "^(?=[^\\n]*[a-zâêîôûŵŷäëïöüáéíóú])([^\\n]{1,60}[^\\n.!?\"”’])\\n\\n(?=[^\\n]{1,60}$)",
+          "\\1\\n"
+        ],
+        [
+          "  +",
+          " "
+        ]
+      ]
+    },
+    {
+      "id": "cy-gwilym-a-benni",
+      "level": "B2",
+      "title": "Gwilym a Benni Bach",
+      "author": "W. Llewelyn Williams",
+      "summary": "An uncle's fond story of two small brothers on a farm in Carmarthenshire, full of their South Walian chatter, from 1894.",
+      "url": "https://cy.wikisource.org/wiki/Gwilym_a_Benni_Bach",
+      "license": "Public domain",
+      "tags": [
+        "novel",
+        "children",
+        "humour",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Gwilym a Benni Bach (testun cyfansawdd)"
+      ],
+      "from": "^PENOD I$",
+      "to": "^EGLURIADUR\\.$",
+      "replace": [
+        [
+          "\\{\\{[A-Za-z]+\\|\\s*",
+          ""
+        ],
+        [
+          "\\}\\}\\]?|\\}\\]",
+          ""
+        ],
+        [
+          "([a-zâêîôûŵŷäëïöüáéíóú,;])\\n\\n?(?=[a-zâêîôûŵŷäëïöüáéíóú])",
+          "\\1 "
+        ],
+        [
+          "^(?=[^\\n]*[a-zâêîôûŵŷäëïöüáéíóú])([^\\n]{1,60}[^\\n.!?\"”’])\\n\\n(?=[^\\n]{1,60}$)",
+          "\\1\\n"
+        ],
+        [
+          "  +",
+          " "
+        ]
+      ],
+      "drop": [
+        "^DIWEDD\\.\\n?"
+      ]
+    },
+    {
+      "id": "cy-brethyn-cartref",
+      "level": "B2",
+      "title": "Brethyn Cartref",
+      "author": "T. Gwynn Jones",
+      "summary": "Fourteen short stories of village life in north Wales from 1913: dogs, preachers, poets, sailors and a woman who wants the vote.",
+      "url": "https://cy.wikisource.org/wiki/Brethyn_Cartref",
+      "license": "Public domain",
+      "tags": [
+        "short stories",
+        "humour",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Brethyn Cartref (testun cyfansawdd)"
+      ],
+      "unwrap": true,
+      "from": "^I\\. TWRC$",
+      "to": "^CAERNARFON:$",
+      "replace": [
+        [
+          "\\{\\{[A-Za-z]+\\|\\s*",
+          ""
+        ],
+        [
+          "\\}\\}\\]?|\\}\\]",
+          ""
+        ],
+        [
+          "([a-zâêîôûŵŷäëïöüáéíóú])- ([a-zâêîôûŵŷäëïöüáéíóú])",
+          "\\1\\2"
+        ],
+        [
+          "^(?=[^\\n]*[a-zâêîôûŵŷäëïöüáéíóú])([^\\n]{1,60}[^\\n.!?\"”’])\\n\\n(?=[^\\n]{1,60}$)",
+          "\\1\\n"
+        ],
+        [
+          "  +",
+          " "
+        ]
+      ]
+    },
+    {
+      "id": "cy-straeon-y-pentan",
+      "level": "B2",
+      "title": "Straeon y Pentan",
+      "author": "Daniel Owen",
+      "summary": "Uncle Edward's fireside tales of the people of a north Wales town, told with Daniel Owen's humour in 1895.",
+      "url": "https://cy.wikisource.org/wiki/Straeon_y_Pentan",
+      "license": "Public domain",
+      "tags": [
+        "short stories",
+        "humour",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Straeon y Pentan (Testun cyfansawdd)"
+      ],
+      "from": "^Doli yr Hafod Lom$",
+      "to": "^DIWEDD$",
+      "replace": [
+        [
+          "\\{\\{[A-Za-z]+\\|\\s*",
+          ""
+        ],
+        [
+          "\\}\\}\\]?|\\}\\]",
+          ""
+        ],
+        [
+          "([a-zâêîôûŵŷäëïöüáéíóú,;])\\n\\n?(?=[a-zâêîôûŵŷäëïöüáéíóú])",
+          "\\1 "
+        ],
+        [
+          "^(?=[^\\n]*[a-zâêîôûŵŷäëïöüáéíóú])([^\\n]{1,60}[^\\n.!?\"”’])\\n\\n(?=[^\\n]{1,60}$)",
+          "\\1\\n"
+        ],
+        [
+          "  +",
+          " "
+        ]
+      ]
+    },
+    {
+      "id": "cy-cymru-fu",
+      "level": "C1",
+      "title": "Cymru Fu",
+      "author": "Isaac Foulkes",
+      "summary": "Welsh legends and folk tales from Isaac Foulkes's collection of 1862: the drowned land of Cantre'r Gwaelod, Taliesin, Cadair Idris, the red bandits of Mawddwy, Culhwch and Olwen and the fairies.",
+      "url": "https://cy.wikisource.org/wiki/Cymru_Fu",
+      "license": "Public domain",
+      "tags": [
+        "legends",
+        "fairy tales",
+        "history",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Cymru Fu (testun cyfansawdd)"
+      ],
+      "unwrap": true,
+      "parts": [
+        {
+          "from": "^CANTREF Y GWAELOD\\.$",
+          "to": "^Y .WLAD. A .SYR ORACL"
+        },
+        {
+          "from": "^TWM GELWYDD TEG$",
+          "to": "^FFRAE FARDDOL YN YR HEN AMSER\\.$"
+        },
+        {
+          "from": "^Y TYLWYTH TEG\\.$",
+          "to": "^EIRY MYNYDD\\.$"
+        }
+      ],
+      "replace": [
+        [
+          "\\{\\{[A-Za-z]+\\|\\s*",
+          ""
+        ],
+        [
+          "\\}\\}\\]?|\\}\\]",
+          ""
+        ],
+        [
+          "([a-zâêîôûŵŷäëïöüáéíóú])- ([a-zâêîôûŵŷäëïöüáéíóú])",
+          "\\1\\2"
+        ],
+        [
+          "^(?=[^\\n]*[a-zâêîôûŵŷäëïöüáéíóú])([^\\n]{1,60}[^\\n.!?\"”’])\\n\\n(?=[^\\n]{1,60}$)",
+          "\\1\\n"
+        ],
+        [
+          "  +",
+          " "
+        ]
+      ]
+    },
+    {
+      "id": "cy-madam-wen",
+      "level": "C1",
+      "title": "Madam Wen",
+      "author": "W. D. Owen",
+      "summary": "The romance of Madam Wen, the gentlewoman highway robber of eighteenth-century Anglesey, and the squire who loves her.",
+      "url": "https://cy.wikisource.org/wiki/Madam_Wen",
+      "license": "Public domain",
+      "tags": [
+        "novel",
+        "adventure",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Madam Wen (testun cyfansawdd)"
+      ],
+      "from": "^I\\.\\n\\nTAFARN Y CWCH$",
+      "to": "^Y DIWEDD\\.$",
+      "replace": [
+        [
+          "\\{\\{[A-Za-z]+\\|\\s*",
+          ""
+        ],
+        [
+          "\\}\\}\\]?|\\}\\]",
+          ""
+        ],
+        [
+          "([a-zâêîôûŵŷäëïöüáéíóú,;])\\n\\n?(?=[a-zâêîôûŵŷäëïöüáéíóú])",
+          "\\1 "
+        ],
+        [
+          "^(?=[^\\n]*[a-zâêîôûŵŷäëïöüáéíóú])([^\\n]{1,60}[^\\n.!?\"”’])\\n\\n(?=[^\\n]{1,60}$)",
+          "\\1\\n"
+        ],
+        [
+          "  +",
+          " "
+        ]
+      ]
+    },
+    {
+      "id": "cy-rhys-lewis",
+      "level": "C1",
+      "title": "Hunangofiant Rhys Lewis",
+      "author": "Daniel Owen",
+      "summary": "The first fifteen chapters of Daniel Owen's great novel of 1885: a minister remembers his poor childhood in a Welsh town, his pious mother and his wild friend Wil Bryan.",
+      "url": "https://cy.wikisource.org/wiki/Hunangofiant_Rhys_Lewis,_Gweinidog_Bethel",
+      "license": "Public domain",
+      "tags": [
+        "novel",
+        "classic",
+        "humour"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Hunangofiant Rhys Lewis, Gweinidog Bethel (testun cyfansawdd)"
+      ],
+      "from": "^RHAGARWEINIAD\\.$",
+      "to": "^PENNOD XVI\\.$",
+      "replace": [
+        [
+          "\\{\\{[A-Za-z]+\\|\\s*",
+          ""
+        ],
+        [
+          "\\}\\}\\]?|\\}\\]",
+          ""
+        ],
+        [
+          "([a-zâêîôûŵŷäëïöüáéíóú,;])\\n\\n?(?=[a-zâêîôûŵŷäëïöüáéíóú])",
+          "\\1 "
+        ],
+        [
+          "^(?=[^\\n]*[a-zâêîôûŵŷäëïöüáéíóú])([^\\n]{1,60}[^\\n.!?\"”’])\\n\\n(?=[^\\n]{1,60}$)",
+          "\\1\\n"
+        ],
+        [
+          "  +",
+          " "
+        ]
+      ]
+    },
+    {
+      "id": "cy-tro-yn-llydaw",
+      "level": "C1",
+      "title": "Tro yn Llydaw",
+      "author": "Owen M. Edwards",
+      "summary": "O. M. Edwards travels through Brittany, the Welsh people's Celtic cousins, and describes its towns, saints, fairs and customs.",
+      "url": "https://cy.wikisource.org/wiki/Tro_yn_Llydaw",
+      "license": "Public domain",
+      "tags": [
+        "travel",
+        "nonfiction",
+        "culture",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Tro yn Llydaw (testun cyfansawdd)"
+      ],
+      "unwrap": true,
+      "from": "^I\\.\\n\\nMYND I'R MÔR\\.$",
+      "replace": [
+        [
+          "\\{\\{[A-Za-z]+\\|\\s*",
+          ""
+        ],
+        [
+          "\\}\\}\\]?|\\}\\]",
+          ""
+        ],
+        [
+          "([a-zâêîôûŵŷäëïöüáéíóú])- ([a-zâêîôûŵŷäëïöüáéíóú])",
+          "\\1\\2"
+        ],
+        [
+          "^(?=[^\\n]*[a-zâêîôûŵŷäëïöüáéíóú])([^\\n]{1,60}[^\\n.!?\"”’])\\n\\n(?=[^\\n]{1,60}$)",
+          "\\1\\n"
+        ],
+        [
+          "  +",
+          " "
+        ]
+      ],
+      "to": "^GEIRFA\\.$",
+      "drop": [
+        "^—{8,}\\n[\\s\\S]*?^—{8,}\\n",
+        "^_{5,}\\n"
+      ]
+    },
+    {
+      "id": "cy-bardd-cwsg",
+      "level": "C2",
+      "title": "Gweledigaethau y Bardd Cwsg",
+      "author": "Ellis Wynne",
+      "summary": "Ellis Wynne's satirical visions of 1703, in which the Sleeping Bard is led through the City of Destruction, Death's kingdom and Hell: a masterpiece of classical Welsh prose.",
+      "url": "https://cy.wikisource.org/wiki/Gweledigaethau_Y_Bardd_Cwsg_(Silvan_Evans_1865)",
+      "license": "Public domain",
+      "tags": [
+        "classic",
+        "humour"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Gweledigaethau Y Bardd Cwsg (Silvan Evans 1865 testun cyfansawdd)"
+      ],
+      "replace": [
+        [
+          "\\{\\{[A-Za-z]+\\|\\s*",
+          ""
+        ],
+        [
+          "\\}\\}\\]?|\\}\\]",
+          ""
+        ],
+        [
+          "([a-zâêîôûŵŷäëïöüáéíóú,;])\\n\\n?(?=[a-zâêîôûŵŷäëïöüáéíóú])",
+          "\\1 "
+        ],
+        [
+          "^(?=[^\\n]*[a-zâêîôûŵŷäëïöüáéíóú])([^\\n]{1,60}[^\\n.!?\"”’])\\n\\n(?=[^\\n]{1,60}$)",
+          "\\1\\n"
+        ],
+        [
+          "  +",
+          " "
+        ]
+      ],
+      "from": "^I—GWELEDIGAETH Y BYD$",
+      "to": "^DIWEDD\\.$"
+    }
+  ]
+}
