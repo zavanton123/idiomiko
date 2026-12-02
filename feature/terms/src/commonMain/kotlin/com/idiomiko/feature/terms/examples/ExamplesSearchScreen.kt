@@ -283,7 +283,7 @@ fun ExamplesSearchScreen(
                 item { PageHeader(query, compact || dialog, onBack, onTerms = { onNavigate(Route.Terms()) }, dialog = dialog) }
                 item { ErrorMessage(state.error) }
                 item { SearchBar(query, viewModel, onSearch = { viewModel.search(); focusList() }) }
-                item { FilterRow(query, state.sources, state.features, viewModel) }
+                item { if (compact) FilterGrid(query, state, viewModel) else FilterRow(query, state.sources, state.features, viewModel) }
                 if (!state.features.phrases) item { SourceNote(tr("This source finds single words only, in the exact form typed.")) }
                 if (state.collocations.isNotEmpty()) item { Collocations(state.collocations, onSearch = { viewModel.searchFor(it); focusList() }) }
                 item {
@@ -503,6 +503,26 @@ internal fun FilterRow(query: ExampleSearchQuery, sources: List<ExampleSourceFea
         FilterFields(query, sources, features, viewModel) { Modifier.width(it) }
         Spacer(Modifier.weight(1f))
         SecondaryButton(tr("Reset filters"), onClick = viewModel::resetFilters, icon = Icons.Default.Refresh)
+    }
+}
+
+/** The filters two to a row, as a phone has the room for, under a heading with the way to reset them. */
+@OptIn(ExperimentalLayoutApi::class)
+@Composable
+internal fun FilterGrid(query: ExampleSearchQuery, state: ExamplesSearchUiState, viewModel: ExamplesSearchViewModel) {
+    Column(Modifier.fillMaxWidth().padding(top = AppSpacing.l), verticalArrangement = Arrangement.spacedBy(AppSpacing.m)) {
+        Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
+            Text(tr("Filters").uppercase(), Modifier.weight(1f), style = AppText.overline, color = MaterialTheme.colorScheme.onSurfaceVariant)
+            LinkText(tr("Reset"), onClick = viewModel::resetFilters, style = AppText.label)
+        }
+        FlowRow(
+            Modifier.fillMaxWidth(),
+            horizontalArrangement = Arrangement.spacedBy(AppSpacing.m),
+            verticalArrangement = Arrangement.spacedBy(AppSpacing.m),
+            maxItemsInEachRow = 2,
+        ) {
+            FilterFields(query, state.sources, state.features, viewModel) { Modifier.weight(1f) }
+        }
     }
 }
 

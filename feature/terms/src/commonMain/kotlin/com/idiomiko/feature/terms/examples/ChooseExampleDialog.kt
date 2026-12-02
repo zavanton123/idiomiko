@@ -7,8 +7,6 @@ import androidx.compose.foundation.focusable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
-import androidx.compose.foundation.layout.ExperimentalLayoutApi
-import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
@@ -83,7 +81,6 @@ import com.idiomiko.core.ui.components.AppIcons
 import com.idiomiko.core.ui.components.EmptyMessage
 import com.idiomiko.core.ui.components.ErrorMessage
 import com.idiomiko.core.ui.components.IconButtonStyle
-import com.idiomiko.core.ui.components.LinkText
 import com.idiomiko.core.ui.components.LoadingIndicator
 import com.idiomiko.core.ui.components.LocalWindowWidth
 import com.idiomiko.core.ui.components.MarkedText
@@ -326,26 +323,6 @@ private fun CurrentExample(sentence: AnnotatedString, translation: String?, dire
         Text(tr("Current example").uppercase(), style = AppText.overline, color = colors.onSurfaceVariant)
         MarkedText(sentence, style = MaterialTheme.typography.titleLarge.copy(color = colors.onSurface, textDirection = direction))
         translation?.let { Text(it, style = MaterialTheme.typography.bodyLarge, color = colors.onSurfaceVariant) }
-    }
-}
-
-/** The filters two to a row, as a phone has the room for, under a heading with the way to reset them. */
-@OptIn(ExperimentalLayoutApi::class)
-@Composable
-private fun FilterGrid(query: ExampleSearchQuery, state: ExamplesSearchUiState, viewModel: ExamplesSearchViewModel) {
-    Column(Modifier.fillMaxWidth().padding(top = AppSpacing.l), verticalArrangement = Arrangement.spacedBy(AppSpacing.m)) {
-        Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
-            Text(tr("Filters").uppercase(), Modifier.weight(1f), style = AppText.overline, color = MaterialTheme.colorScheme.onSurfaceVariant)
-            LinkText(tr("Reset"), onClick = viewModel::resetFilters, style = AppText.label)
-        }
-        FlowRow(
-            Modifier.fillMaxWidth(),
-            horizontalArrangement = Arrangement.spacedBy(AppSpacing.m),
-            verticalArrangement = Arrangement.spacedBy(AppSpacing.m),
-            maxItemsInEachRow = 2,
-        ) {
-            FilterFields(query, state.sources, state.features, viewModel) { Modifier.weight(1f) }
-        }
     }
 }
 
