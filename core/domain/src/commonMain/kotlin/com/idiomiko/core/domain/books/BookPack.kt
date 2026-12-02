@@ -198,6 +198,14 @@ object BookPacks {
             downloadSize = 416_453,
         ),
         BookPack(
+            id = "books-pl",
+            languageCode = "pl",
+            title = "Polish",
+            summary = "Authentic texts from A1 to C2: children's picture books, Wikipedia reads on Poland, the legends of Kraków and Warsaw, Korczak's King Matt and Konopnicka's dwarfs, the short stories and novels of Prus and Sienkiewicz, and Mickiewicz's Pan Tadeusz.",
+            url = "$BASE_URL/books-pl.sqlite.gzip",
+            downloadSize = 1_346_355,
+        ),
+        BookPack(
             id = "books-pt",
             languageCode = "pt",
             title = "Portuguese",

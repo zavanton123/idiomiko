@@ -1,0 +1,1813 @@
+{
+  "language": "pl",
+  "books": [
+    {
+      "id": "pl-pierwsze-historyjki",
+      "level": "A1",
+      "title": "Pierwsze historyjki",
+      "author": "StoryWeaver",
+      "summary": "Ten very short picture-book stories for first readers: a fat king and his thin dog, a boy who hates soap, a clean cat, a girl who hugs every cat in town and a cat to blame for lost homework.",
+      "url": "https://storyweaver.org.in/",
+      "license": "CC BY 4.0",
+      "tags": [
+        "children",
+        "story"
+      ],
+      "source": "storyweaver",
+      "files": [
+        "9b3cddc9971913deece99e399cb482a8",
+        "97e995ed9ccbc6abe999c836a4f85c46",
+        "b707b57c89d60c37806ddcc4f99e191c",
+        "a81fc5cfa2aeea6af5b2b4d276063837",
+        "ab30b63f9c4c4881e4d0296a753468b4",
+        "ca9afa0553d0b7fb8de30d9251de6b86",
+        "979091047d1953f951fef68015b265c8",
+        "20f713b4e5939d421db4c159b7176717",
+        "3a278ccc0a0efc86a48a2da916172971",
+        "81ffcf92d0b9aa5d63f39aca008c0ede"
+      ],
+      "drop": [
+        "^Disclaimer: .*\\n?",
+        "^This story: .*\\n?",
+        "^(Cover page|Page \\d+): .*\\n?",
+        "^Some rights reserved\\..*\\n?",
+        "^[^\\n]*\\(Polish\\)\\n\\n[^\\n]*\\n?",
+        "^This is a Level \\d book.*\\n?",
+        "^The (Concept|Project|Partners) .*\\n?",
+        "^(Story|Images?|Illustration) Attributions?:.*\\n?"
+      ],
+      "replace": [
+        [
+          "(\\A|\\)\\n\\n)([^\\n]*?(\\S[^\\n]{0,30}))\\n\\n\\3\\n\\n",
+          "\\1\\2\\n\\n"
+        ],
+        [
+          "[​´]",
+          ""
+        ],
+        [
+          "Szczęście i Smutek \\(Seria powiedz mi teraz\\)",
+          "Szczęście i smutek"
+        ],
+        [
+          "Myślę, że jest głodne$",
+          "Myślę, że jest głodne."
+        ],
+        [
+          "Jaki się czuje ta Pani\\?",
+          "Jak się czuje ta pani?"
+        ],
+        [
+          "mama karze jej",
+          "mama każe jej"
+        ],
+        [
+          "^Przytuliła kocią mamę\\n\\ni każde",
+          "Przytuliłam kocią mamę i każde"
+        ],
+        [
+          "Mam na imię Julka\\.\\n\\n",
+          "Mam na imię Julka. "
+        ],
+        [
+          "Kot zamlaskał, \"Mniam, mniam\"",
+          "Kot zamlaskał: \"Mniam, mniam\"."
+        ],
+        [
+          "Gdyby pies nie poszedłby",
+          "Gdyby pies nie poszedł"
+        ]
+      ]
+    },
+    {
+      "id": "pl-opowiadania-z-daleka",
+      "level": "A2",
+      "title": "Opowiadania z dalekich krajów",
+      "author": "StoryWeaver",
+      "summary": "Seven longer children's stories from India and beyond: a mouse in the house, a made-up puppy, a haircut day with a tiger, seasonal food, spring, the life of a seed and a girl who became an army doctor.",
+      "url": "https://storyweaver.org.in/",
+      "license": "CC BY 4.0",
+      "tags": [
+        "children",
+        "story"
+      ],
+      "source": "storyweaver",
+      "files": [
+        "a871a291a30cd62e32a4ace897a69094",
+        "f7c85c0d4d50e0042683a257cbfe7331",
+        "f8e426779732bf6a44b33be483ea4707",
+        "a7c8dfd90307ad14a01b8e77b7d1f5c9",
+        "063b23e0bdf32ff13613e9e1a9b6af02",
+        "51c80e8b0cfdb31c60b513b90d51c070",
+        "086ca77d4cf21fdfa25e36739538690a"
+      ],
+      "drop": [
+        "^Disclaimer: .*\\n?",
+        "^This story: .*\\n?",
+        "^(Cover page|Page \\d+): .*\\n?",
+        "^Some rights reserved\\..*\\n?",
+        "^[^\\n]*\\(Polish\\)\\n\\n[^\\n]*\\n?",
+        "^This is a Level \\d book.*\\n?",
+        "^The (Concept|Project|Partners) .*\\n?",
+        "^(Story|Images?|Illustration) Attributions?:.*\\n?"
+      ],
+      "replace": [
+        [
+          "(\\A|\\)\\n\\n)([^\\n]*?(\\S[^\\n]{0,30}))\\n\\n\\3\\n\\n",
+          "\\1\\2\\n\\n"
+        ],
+        [
+          "[​´]",
+          ""
+        ],
+        [
+          "uciekłą pod",
+          "uciekła pod"
+        ],
+        [
+          "wspinają się na okno",
+          "wspinając się na okno"
+        ],
+        [
+          "zobaczyć Shankar\\.",
+          "zobaczyć Shankara."
+        ],
+        [
+          "- powiedział Ammu\\.",
+          "- powiedziała Ammu."
+        ],
+        [
+          "odwiedzili Annu",
+          "odwiedzili Ammu"
+        ],
+        [
+          "dla Sringeriego Srinivas$",
+          "dla Sringeriego Srinivasa."
+        ],
+        [
+          "jak codzień",
+          "jak co dzień"
+        ],
+        [
+          "Ze łazami",
+          "Ze łzami"
+        ],
+        [
+          "Dziadek chce, żeby posadziła",
+          "Dziadek chce, żebym posadziła"
+        ],
+        [
+          "przez cały czas1",
+          "przez cały czas!"
+        ],
+        [
+          "^Srirupa Gupta, Vishnu M Nair\\n\\n",
+          ""
+        ],
+        [
+          "Nasionko - autobiografia",
+          "Nasionko – autobiografia"
+        ],
+        [
+          "do póty, do póki",
+          "dopóty, dopóki"
+        ],
+        [
+          "Ćwiekające",
+          "Ćwierkające"
+        ],
+        [
+          "obiecuje dać",
+          "obiecuję dać"
+        ],
+        [
+          "\\bOh\\b",
+          "Och"
+        ]
+      ]
+    },
+    {
+      "id": "pl-polska-artykuly",
+      "level": "B1",
+      "title": "Polska w artykułach",
+      "author": "Wikipedia",
+      "summary": "Short encyclopedia entries on Poland: its cities and landscapes, food, Christmas Eve, legends of Kraków and Warsaw, famous Poles and key moments of its history.",
+      "url": "https://pl.wikipedia.org/",
+      "license": "CC BY-SA 4.0",
+      "tags": [
+        "culture",
+        "travel",
+        "history"
+      ],
+      "source": "wikipedia",
+      "pages": [
+        "Polska",
+        "Język polski",
+        "Warszawa",
+        "Kraków",
+        "Gdańsk",
+        "Wrocław",
+        "Poznań",
+        "Toruń",
+        "Zakopane",
+        "Wisła",
+        "Morze Bałtyckie",
+        "Tatry",
+        "Morskie Oko",
+        "Bieszczady",
+        "Mazury",
+        "Kaszuby",
+        "Puszcza Białowieska",
+        "Żubr europejski",
+        "Bocian biały",
+        "Bursztyn",
+        "Zamek Królewski na Wawelu",
+        "Zamek w Malborku",
+        "Kopalnia Soli „Wieliczka”",
+        "Smok wawelski",
+        "Syrenka warszawska",
+        "Pierogi",
+        "Bigos",
+        "Barszcz czerwony",
+        "Oscypek",
+        "Pączek",
+        "Wigilia Bożego Narodzenia",
+        "Mieszko I",
+        "Bolesław I Chrobry",
+        "Kazimierz III Wielki",
+        "Jadwiga Andegaweńska",
+        "Bitwa pod Grunwaldem",
+        "Mikołaj Kopernik",
+        "Konstytucja 3 maja",
+        "Adam Mickiewicz",
+        "Fryderyk Chopin",
+        "Henryk Sienkiewicz",
+        "Maria Skłodowska-Curie",
+        "Powstanie warszawskie",
+        "Jan Paweł II",
+        "Solidarność (związek zawodowy)"
+      ],
+      "append": "Źródło: Wikipedia, wolna encyklopedia (https://pl.wikipedia.org/), wstępy do haseł, licencja CC BY-SA 4.0.",
+      "replace": [
+        [
+          "^Inne znaczenia:.*\\n?",
+          ""
+        ],
+        [
+          "\\(wymowa, ",
+          "("
+        ],
+        [
+          "\\(\\d{3}\\.\\d+(?: i \\d{3}\\.\\d+)?[;,] ",
+          "("
+        ],
+        [
+          "[,;] (?:rus|ukr|biał|ros)\\. [А-Яа-яЁёІіЇїЄєҐґ]+",
+          ""
+        ],
+        [
+          ", czasem także elektrum z gr\\. ἤλεκτρον – elektron",
+          ", czasem także elektrum"
+        ],
+        [
+          "\\[[a-z0-9]{1,2}\\]",
+          ""
+        ],
+        [
+          "13 grudnia\\?/24 grudnia",
+          "24 grudnia"
+        ],
+        [
+          ", wym\\. \\[[^\\]]*\\]",
+          ""
+        ],
+        [
+          "↓",
+          ""
+        ],
+        [
+          "  +",
+          " "
+        ]
+      ]
+    },
+    {
+      "id": "pl-legendy-i-podania",
+      "level": "B1",
+      "title": "Legendy, podania i obrazki historyczne",
+      "author": "Cecylia Niewiadomska",
+      "summary": "Poland's founding legends and early history retold for children in 1918: Lech and the white eagle, Krak and the Wawel dragon, Wanda, Piast, Bolesław the Brave, Casimir the Great and Queen Jadwiga.",
+      "url": "https://pl.wikisource.org/wiki/Legendy,_podania_i_obrazki_historyczne",
+      "license": "Public domain",
+      "tags": [
+        "legends",
+        "history",
+        "children",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Czasy przedchrześcijańskie/całość",
+        "Chrobry/całość",
+        "Łokietek — Kazimierz Wielki/całość",
+        "Jadwiga i Jagiełło/całość"
+      ],
+      "append": "Źródło: Wikisource (https://pl.wikisource.org/wiki/Legendy,_podania_i_obrazki_historyczne). Utwór w domenie publicznej.",
+      "replace": [
+        [
+          "otczoneotoczone",
+          "otoczone"
+        ],
+        [
+          "chętniie\\.chętnie\\.",
+          "chętnie."
+        ],
+        [
+          "\\-\\ to—\\ to",
+          "— to"
+        ],
+        [
+          "estjest",
+          "jest"
+        ],
+        [
+          "WrazaWraca",
+          "Wraca"
+        ],
+        [
+          "wiasteczkamiasteczka",
+          "miasteczka"
+        ],
+        [
+          "[​﻿‎]",
+          ""
+        ],
+        [
+          "^[     ]+",
+          ""
+        ],
+        [
+          "^Skan zawiera grafikę( nie w PD)?\\.\\n?",
+          ""
+        ],
+        [
+          " ",
+          " "
+        ],
+        [
+          "ﬂ",
+          "fl"
+        ],
+        [
+          "  +",
+          " "
+        ],
+        [
+          " +([,.;:!?])",
+          "\\1"
+        ],
+        [
+          "^całość\\n\\nI\\.\\n\\n(?=Co to znaczy)",
+          "Czasy przedchrześcijańskie\\n\\n"
+        ],
+        [
+          "^całość\\n\\n(?=W podziemnym zamku)",
+          "Bolesław Chrobry\\n\\n"
+        ],
+        [
+          "^całość\\n\\nBIBLIOTECZKA[\\s\\S]*?Dr\\. № 143\\.\\n\\n",
+          "Łokietek i Kazimierz Wielki\\n\\n"
+        ],
+        [
+          "^całość\\n\\n(?=Jadwiga\\.)",
+          "Jadwiga i Jagiełło\\n\\n"
+        ],
+        [
+          "^[     ]+",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": "pl-krol-macius",
+      "level": "B1",
+      "title": "Król Maciuś Pierwszy",
+      "author": "Janusz Korczak",
+      "summary": "A boy becomes king when his father dies and tries to rule, fight a war and reform his country for children, in Korczak's novel of 1923.",
+      "url": "https://pl.wikisource.org/wiki/Król_Maciuś_Pierwszy",
+      "license": "Public domain",
+      "tags": [
+        "children",
+        "novel",
+        "adventure",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Król Maciuś Pierwszy/całość"
+      ],
+      "append": "Źródło: Wikisource (https://pl.wikisource.org/wiki/Król_Maciuś_Pierwszy). Utwór w domenie publicznej.",
+      "replace": [
+        [
+          "wsętpujewstępuje",
+          "wstępuje"
+        ],
+        [
+          "doktór\\.doktór,",
+          "doktór,"
+        ],
+        [
+          "byłąbyła",
+          "była"
+        ],
+        [
+          "swiętaświęta",
+          "święta"
+        ],
+        [
+          "ktorejktórej",
+          "której"
+        ],
+        [
+          "zaznajomićzaznajomić\\.",
+          "zaznajomić."
+        ],
+        [
+          "źeże",
+          "że"
+        ],
+        [
+          "Kochany„Kochany",
+          "„Kochany"
+        ],
+        [
+          "Król\\.Król“\\.",
+          "Król“."
+        ],
+        [
+          "Felek\\.Felek“\\.",
+          "Felek“."
+        ],
+        [
+          "leźećleżeć",
+          "leżeć"
+        ],
+        [
+          "jakjest",
+          "jest"
+        ],
+        [
+          "bez—\\ bez",
+          "— bez"
+        ],
+        [
+          "onon,",
+          "on,"
+        ],
+        [
+          "nógnóg\\.",
+          "nóg."
+        ],
+        [
+          "wslizgnąłwślizgnął",
+          "wślizgnął"
+        ],
+        [
+          "krolewskakrólewska",
+          "królewska"
+        ],
+        [
+          "lat\\.\\.\\.lat\\.\\.\\.“",
+          "lat...“"
+        ],
+        [
+          "paragrafach\\.\\.\\.paragrafach\\.\\.\\.“",
+          "paragrafach...“"
+        ],
+        [
+          "cholery\\.\\.\\.cholery\\.\\.\\.“",
+          "cholery...“"
+        ],
+        [
+          "abrykfabryk",
+          "fabryk"
+        ],
+        [
+          "juźjuż",
+          "już"
+        ],
+        [
+          "Bum\\ DrumBum–Drum",
+          "Bum–Drum"
+        ],
+        [
+          "Bum\\ DrumaBum–Druma",
+          "Bum–Druma"
+        ],
+        [
+          "Bum\\ DrumemBum–Drumem",
+          "Bum–Drumem"
+        ],
+        [
+          "źebyżeby",
+          "żeby"
+        ],
+        [
+          "wrészciewreszcie",
+          "wreszcie"
+        ],
+        [
+          "Bum\\ DrumBum\\-Drum",
+          "Bum-Drum"
+        ],
+        [
+          "aozęoazę",
+          "oazę"
+        ],
+        [
+          "skargę,skargę\\.",
+          "skargę."
+        ],
+        [
+          "DanDań",
+          "Dań"
+        ],
+        [
+          "doktórdoktór\\.",
+          "doktór."
+        ],
+        [
+          "Klu\\ KluKlu–Klu",
+          "Klu–Klu"
+        ],
+        [
+          "Klu–Klu ",
+          " "
+        ],
+        [
+          "uratować\\.uratować“\\.",
+          "uratować“."
+        ],
+        [
+          "Klu–KluKlu–Klu\\.",
+          "Klu–Klu."
+        ],
+        [
+          "Klu–KiuKlu–Klu",
+          "Klu–Klu"
+        ],
+        [
+          "spór“spór“\\.",
+          "spór“."
+        ],
+        [
+          "[​﻿‎]",
+          ""
+        ],
+        [
+          "^[     ]+",
+          ""
+        ],
+        [
+          "^Skan zawiera grafikę( nie w PD)?\\.\\n?",
+          ""
+        ],
+        [
+          " ",
+          " "
+        ],
+        [
+          "ﬂ",
+          "fl"
+        ],
+        [
+          "  +",
+          " "
+        ],
+        [
+          " +([,.;:!?])",
+          "\\1"
+        ],
+        [
+          "^całość\\n\\nJanusz Korczak[\\s\\S]*?Rynek Starego Miasta 11\\n *",
+          "Król Maciuś Pierwszy\\n\\n"
+        ],
+        [
+          "^[     ]+",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": "pl-legendy-warszawskie",
+      "level": "B2",
+      "title": "Legendy warszawskie",
+      "author": "Artur Oppman",
+      "summary": "Seven legends of old Warsaw told by a grandfather, among them the Mermaid of the Vistula, the Basilisk and the Golden Duck (1925).",
+      "url": "https://pl.wikisource.org/wiki/Legendy_warszawskie",
+      "license": "Public domain",
+      "tags": [
+        "legends",
+        "fairy tales",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Legendy warszawskie/całość"
+      ],
+      "append": "Źródło: Wikisource (https://pl.wikisource.org/wiki/Legendy_warszawskie). Utwór w domenie publicznej.",
+      "replace": [
+        [
+          "[​﻿‎]",
+          ""
+        ],
+        [
+          "^[     ]+",
+          ""
+        ],
+        [
+          "^Skan zawiera grafikę( nie w PD)?\\.\\n?",
+          ""
+        ],
+        [
+          " ",
+          " "
+        ],
+        [
+          "ﬂ",
+          "fl"
+        ],
+        [
+          "  +",
+          " "
+        ],
+        [
+          " +([,.;:!?])",
+          "\\1"
+        ],
+        [
+          "^całość\\n\\nARTUR OPPMAN[\\s\\S]*?(?=^Noc srebrna)",
+          "Legendy warszawskie\\n\\n"
+        ],
+        [
+          "^[     ]+",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": "pl-krasnoludki",
+      "level": "B2",
+      "title": "O krasnoludkach i o sierotce Marysi",
+      "author": "Maria Konopnicka",
+      "summary": "The dwarf king Błystek and his people come out of their crystal cave for spring and befriend Marysia, a poor orphan goose-girl, in Konopnicka's fairy-tale novel.",
+      "url": "https://pl.wikisource.org/wiki/O_krasnoludkach_i_o_sierotce_Marysi",
+      "license": "Public domain",
+      "tags": [
+        "fairy tales",
+        "children",
+        "novel",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "O krasnoludkach i o sierotce Marysi/całość"
+      ],
+      "append": "Źródło: Wikisource (https://pl.wikisource.org/wiki/O_krasnoludkach_i_o_sierotce_Marysi). Utwór w domenie publicznej.",
+      "replace": [
+        [
+          "ZeŻe",
+          "Że"
+        ],
+        [
+          "szed\\ szedł",
+          "szedł"
+        ],
+        [
+          "ciążarciężar",
+          "ciężar"
+        ],
+        [
+          "jagódachjagódkach",
+          "jagódkach"
+        ],
+        [
+          "znaznajomyznajomy",
+          "znajomy"
+        ],
+        [
+          "ZeniłŻenił",
+          "Żenił"
+        ],
+        [
+          "[​﻿‎]",
+          ""
+        ],
+        [
+          "^[     ]+",
+          ""
+        ],
+        [
+          "^Skan zawiera grafikę( nie w PD)?\\.\\n?",
+          ""
+        ],
+        [
+          " ",
+          " "
+        ],
+        [
+          "ﬂ",
+          "fl"
+        ],
+        [
+          "  +",
+          " "
+        ],
+        [
+          " +([,.;:!?])",
+          "\\1"
+        ],
+        [
+          "^całość\\n",
+          "O krasnoludkach i o sierotce Marysi\\n"
+        ],
+        [
+          "króla Błystka\\n\\nrozpoznawał wiosnę",
+          "króla Błystka rozpoznawał wiosnę"
+        ],
+        [
+          "^[     ]+",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": "pl-nowele-prusa",
+      "level": "B2",
+      "title": "Katarynka i inne nowele",
+      "author": "Bolesław Prus",
+      "summary": "Four of Prus's best-loved short stories: a blind girl and a street organ, a worn waistcoat, and two village boys who leave home for the world.",
+      "url": "https://pl.wikisource.org/wiki/Autor:Bolesław_Prus",
+      "license": "Public domain",
+      "tags": [
+        "short stories",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Katarynka",
+        "Kamizelka",
+        "Antek (1899)",
+        "Michałko (1919)"
+      ],
+      "append": "Źródło: Wikisource (https://pl.wikisource.org/). Utwory w domenie publicznej.",
+      "replace": [
+        [
+          "[​﻿‎]",
+          ""
+        ],
+        [
+          "^[     ]+",
+          ""
+        ],
+        [
+          "^Skan zawiera grafikę( nie w PD)?\\.\\n?",
+          ""
+        ],
+        [
+          " ",
+          " "
+        ],
+        [
+          "ﬂ",
+          "fl"
+        ],
+        [
+          "  +",
+          " "
+        ],
+        [
+          " +([,.;:!?])",
+          "\\1"
+        ],
+        [
+          "(?i)^([^\\n]+)\\n\\n\\1\\.?\\n",
+          "\\1\\n"
+        ],
+        [
+          "^Antek \\(1899\\)\\n[\\s\\S]*?(?=^Antek urodził się)",
+          "Antek\\n\\n"
+        ],
+        [
+          "\\n\\nBolesław Prus\\.\\n\\n(?=Michałko)",
+          "\\n\\n"
+        ],
+        [
+          "^Michałko \\(1919\\)\\n[\\s\\S]*?(?=^Roboty przy kolei)",
+          "Michałko\\n\\n"
+        ],
+        [
+          "^KONIEC\\.$",
+          ""
+        ],
+        [
+          "^[     ]+",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": "pl-nowele-sienkiewicza",
+      "level": "C1",
+      "title": "Janko Muzykant i inne nowele",
+      "author": "Henryk Sienkiewicz",
+      "summary": "Four short stories by the Nobel laureate: a village boy who loves music, an old Polish exile keeping a lighthouse in Panama, the last chief of a Texas tribe and a peasant soldier in the Franco-Prussian war.",
+      "url": "https://pl.wikisource.org/wiki/Autor:Henryk_Sienkiewicz",
+      "license": "Public domain",
+      "tags": [
+        "short stories",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Janko muzykant (1931)",
+        "Latarnik",
+        "Sachem (1928)",
+        "Bartek Zwycięzca (1900)/całość"
+      ],
+      "append": "Źródło: Wikisource (https://pl.wikisource.org/). Utwory w domenie publicznej.",
+      "replace": [
+        [
+          "BartekBartek\\.",
+          "Bartek."
+        ],
+        [
+          "radościradości\\.",
+          "radości."
+        ],
+        [
+          "«Wojtka»Wojtka",
+          "»Wojtka"
+        ],
+        [
+          "święcęświecę",
+          "świecę"
+        ],
+        [
+          "temten",
+          "ten"
+        ],
+        [
+          "[​﻿‎]",
+          ""
+        ],
+        [
+          "^[     ]+",
+          ""
+        ],
+        [
+          "^Skan zawiera grafikę( nie w PD)?\\.\\n?",
+          ""
+        ],
+        [
+          " ",
+          " "
+        ],
+        [
+          "ﬂ",
+          "fl"
+        ],
+        [
+          "  +",
+          " "
+        ],
+        [
+          " +([,.;:!?])",
+          "\\1"
+        ],
+        [
+          "é",
+          "e"
+        ],
+        [
+          "É",
+          "E"
+        ],
+        [
+          "^Janko muzykant \\(1931\\)\\n\\nJanko muzykant \\(1884\\)\\S*\\n\\nJANKO MUZYKANT\\n",
+          "Janko muzykant\\n"
+        ],
+        [
+          "^1879\\n\\nZobacz też\\n\\nJanko muzykant \\(1884\\)\\n",
+          ""
+        ],
+        [
+          "^Zobacz też\\n\\nSachem \\(1905\\)\\n",
+          ""
+        ],
+        [
+          "^Sachem \\(1928\\)\\n\\nSACHEM\\.\\n",
+          "Sachem\\n"
+        ],
+        [
+          "^całość\\n\\nBARTEK ZWYCIĘZCA\\n",
+          "Bartek Zwycięzca\\n"
+        ],
+        [
+          "^[     ]+",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": "pl-w-pustyni",
+      "level": "C1",
+      "title": "W pustyni i w puszczy",
+      "author": "Henryk Sienkiewicz",
+      "summary": "Fourteen-year-old Staś and eight-year-old Nel are kidnapped in Egypt during the Mahdist uprising and cross the deserts and jungles of Africa, in Sienkiewicz's adventure novel of 1911.",
+      "url": "https://pl.wikisource.org/wiki/W_pustyni_i_w_puszczy",
+      "license": "Public domain",
+      "tags": [
+        "novel",
+        "adventure",
+        "travel",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "W pustyni i w puszczy/całość"
+      ],
+      "append": "Źródło: Wikisource (https://pl.wikisource.org/wiki/W_pustyni_i_w_puszczy). Utwór w domenie publicznej.",
+      "replace": [
+        [
+          "nad\\.nad",
+          "nad"
+        ],
+        [
+          "przedstawialaprzedstawiała",
+          "przedstawiała"
+        ],
+        [
+          "nóżkinóżki\\.",
+          "nóżki."
+        ],
+        [
+          "ze\\-złejzeszłej",
+          "zeszłej"
+        ],
+        [
+          "NehlNel",
+          "Nel"
+        ],
+        [
+          "OmdurgamieOmdurmanie",
+          "Omdurmanie"
+        ],
+        [
+          "litlelittle",
+          "little"
+        ],
+        [
+          "czasczasu",
+          "czasu"
+        ],
+        [
+          "płacuplacu",
+          "placu"
+        ],
+        [
+          "lewymi\\ lewym",
+          "i lewym"
+        ],
+        [
+          "rumakomrumakom\\ drogę",
+          "rumakom drogę"
+        ],
+        [
+          "przeprzez",
+          "przez"
+        ],
+        [
+          "idźi\\ idź",
+          "i idź"
+        ],
+        [
+          "w\\ środuw\\ środku",
+          "w środku"
+        ],
+        [
+          "[​﻿‎]",
+          ""
+        ],
+        [
+          "^[     ]+",
+          ""
+        ],
+        [
+          "^Skan zawiera grafikę( nie w PD)?\\.\\n?",
+          ""
+        ],
+        [
+          " ",
+          " "
+        ],
+        [
+          "ﬂ",
+          "fl"
+        ],
+        [
+          "  +",
+          " "
+        ],
+        [
+          " +([,.;:!?])",
+          "\\1"
+        ],
+        [
+          "([^\\n])\\n(?=[^\\n])",
+          "\\1 "
+        ],
+        [
+          "  +",
+          " "
+        ],
+        [
+          "^całość\\n",
+          "W pustyni i w puszczy\\n"
+        ],
+        [
+          "^KONIEC\\.$",
+          ""
+        ],
+        [
+          "^[     ]+",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": "pl-klechdy",
+      "level": "C1",
+      "title": "Klechdy, starożytne podania i powieści ludowe",
+      "author": "Kazimierz Władysław Wójcicki",
+      "summary": "Polish folk tales and legends collected in the 1830s: the evil eye, the frog princess, the sorcerer Twardowski, the robber Madej, the devil Boruta and the glass mountain.",
+      "url": "https://pl.wikisource.org/wiki/Klechdy,_starożytne_podania_i_powieści_ludowe_(Wójcicki,_1922)",
+      "license": "Public domain",
+      "tags": [
+        "fairy tales",
+        "legends",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Klechdy, starożytne podania i powieści ludowe (Wójcicki, 1922)/całość"
+      ],
+      "to": "^Przypisy do Klechd",
+      "append": "Źródło: Wikisource (https://pl.wikisource.org/wiki/Klechdy,_starożytne_podania_i_powieści_ludowe_(Wójcicki,_1922)). Utwór w domenie publicznej.",
+      "replace": [
+        [
+          "nałowili,nałowili\\?",
+          "nałowili?"
+        ],
+        [
+          "Nie—\\ Nie",
+          "— Nie"
+        ],
+        [
+          "cieżkiemciężkiem",
+          "ciężkiem"
+        ],
+        [
+          "dono\\ nydonośny",
+          "donośny"
+        ],
+        [
+          "skrwiawionymskrwawionym",
+          "skrwawionym"
+        ],
+        [
+          "samotnysamotny\\.",
+          "samotny."
+        ],
+        [
+          "tublub",
+          "lub"
+        ],
+        [
+          "wspaniływspaniały",
+          "wspaniały"
+        ],
+        [
+          "słrzałęstrzałę",
+          "strzałę"
+        ],
+        [
+          "niesoneniesione",
+          "niesione"
+        ],
+        [
+          "uciekucieka",
+          "ucieka"
+        ],
+        [
+          "wyiazdwyjazd",
+          "wyjazd"
+        ],
+        [
+          "SpojrrzySpojrzy",
+          "Spojrzy"
+        ],
+        [
+          "mama\\.",
+          "ma."
+        ],
+        [
+          "tamta»tamta",
+          "»tamta"
+        ],
+        [
+          "obwiłałaobwijała",
+          "obwijała"
+        ],
+        [
+          "matekmatek\\.",
+          "matek."
+        ],
+        [
+          "orupiedrugie",
+          "drugie"
+        ],
+        [
+          "mordercymordercy\\.",
+          "mordercy."
+        ],
+        [
+          "sądziedzisąsiedzi",
+          "sąsiedzi"
+        ],
+        [
+          "duszy!duszy!«",
+          "duszy!«"
+        ],
+        [
+          "niewinna!niewinna!«",
+          "niewinna!«"
+        ],
+        [
+          "przjaciółprzyjaciół",
+          "przyjaciół"
+        ],
+        [
+          "pyzybórprzybór",
+          "przybór"
+        ],
+        [
+          "pocholepacholę",
+          "pacholę"
+        ],
+        [
+          "siarkasiarka\\.",
+          "siarka."
+        ],
+        [
+          "biskupabiskupa\\.",
+          "biskupa."
+        ],
+        [
+          "zbiegazbiega\\.",
+          "zbiega."
+        ],
+        [
+          "czarowwnicaczarownica",
+          "czarownica"
+        ],
+        [
+          "radosneradosne\\.",
+          "radosne."
+        ],
+        [
+          "zostawałazostawała\\.",
+          "zostawała."
+        ],
+        [
+          "podpisałpodpisał\\.",
+          "podpisał."
+        ],
+        [
+          "wysokąwysoką,",
+          "wysoką,"
+        ],
+        [
+          "odległeodległe\\.",
+          "odległe."
+        ],
+        [
+          "kuternogąkuternogą\\.",
+          "kuternogą."
+        ],
+        [
+          "kominemkominem\\.",
+          "kominem."
+        ],
+        [
+          "Kule\\ ącKulejąc",
+          "Kulejąc"
+        ],
+        [
+          "ja«,ja«\\.",
+          "ja«."
+        ],
+        [
+          "Jonka\\.Jonka,",
+          "Jonka,"
+        ],
+        [
+          "tutajtutaj\\.",
+          "tutaj."
+        ],
+        [
+          "Wali\\ góraWali\\-góra",
+          "Wali-góra"
+        ],
+        [
+          "Wyrwi\\ dąbWyrwi\\-dąb",
+          "Wyrwi-dąb"
+        ],
+        [
+          "s\\ łąsiłą",
+          "siłą"
+        ],
+        [
+          "„Jak»Jak",
+          "»Jak"
+        ],
+        [
+          "parobczaki!parobczaki!«",
+          "parobczaki!«"
+        ],
+        [
+          "„widzę»widzę",
+          "»widzę"
+        ],
+        [
+          "ak\\ m\\ iesiącjak\\ miesiąc",
+          "jak miesiąc"
+        ],
+        [
+          "garnecgarniec",
+          "garniec"
+        ],
+        [
+          "nazwąnazwą\\.",
+          "nazwą."
+        ],
+        [
+          "p\\ erścieniapierścienia",
+          "pierścienia"
+        ],
+        [
+          "Znajdu\\ eZnajduje",
+          "Znajduje"
+        ],
+        [
+          "słudzesłudze\\.",
+          "słudze."
+        ],
+        [
+          "mieszkałamieszkała\\.",
+          "mieszkała."
+        ],
+        [
+          "u\\ łynęłoupłynęło",
+          "upłynęło"
+        ],
+        [
+          "oddałoddał\\.",
+          "oddał."
+        ],
+        [
+          "zloc\\ stychzłocistych",
+          "złocistych"
+        ],
+        [
+          "rzękęrzekę",
+          "rzekę"
+        ],
+        [
+          "śledziśledzi\\.",
+          "śledzi."
+        ],
+        [
+          "patrzypatrzy\\.",
+          "patrzy."
+        ],
+        [
+          "skaczeskacze\\.",
+          "skacze."
+        ],
+        [
+          "Jutro»Jutro",
+          "»Jutro"
+        ],
+        [
+          "ni\\ hnich",
+          "nich"
+        ],
+        [
+          "samotniesamotnie\\.",
+          "samotnie."
+        ],
+        [
+          "s\\ użyćsłużyć",
+          "służyć"
+        ],
+        [
+          "rozk\\ chanyrozkochany",
+          "rozkochany"
+        ],
+        [
+          "lasulasu\\.",
+          "lasu."
+        ],
+        [
+          "Janie\\?Janie\\?«",
+          "Janie?«"
+        ],
+        [
+          "mogę«mogę\\.«",
+          "mogę.«"
+        ],
+        [
+          "zwierzętai\\ zwierzęta",
+          "i zwierzęta"
+        ],
+        [
+          "blizka!blizka!«",
+          "blizka!«"
+        ],
+        [
+          "TrojanaTrojana\\.",
+          "Trojana."
+        ],
+        [
+          "jedzie\\.jedzie\\.«",
+          "jedzie.«"
+        ],
+        [
+          "TynieckimTynieckim\\.",
+          "Tynieckim."
+        ],
+        [
+          "»Cóż—\\ »Cóż",
+          "— »Cóż"
+        ],
+        [
+          "zdalazdala\\.",
+          "zdala."
+        ],
+        [
+          "niąnią\\.",
+          "nią."
+        ],
+        [
+          "nasu\\ nas",
+          "u nas"
+        ],
+        [
+          "ta\\ emniczejtajemniczej",
+          "tajemniczej"
+        ],
+        [
+          "zna\\ azłyznalazły",
+          "znalazły"
+        ],
+        [
+          "cierpieniacierpienia\\.",
+          "cierpienia."
+        ],
+        [
+          "odpow\\ edziodpowiedzi",
+          "odpowiedzi"
+        ],
+        [
+          "niez\\ rzucałamniezarzucałam",
+          "niezarzucałam"
+        ],
+        [
+          "zapow\\ adałzapowiadał",
+          "zapowiadał"
+        ],
+        [
+          "składaskłada\\.",
+          "składa."
+        ],
+        [
+          "smutnych\\.smutnych\\.«",
+          "smutnych.«"
+        ],
+        [
+          "JndówIndów",
+          "Indów"
+        ],
+        [
+          "prom\\ enipromieni",
+          "promieni"
+        ],
+        [
+          "zb\\ iżyłzbliżył",
+          "zbliżył"
+        ],
+        [
+          "Jezusi\\ i\\ mięJezus\\ i\\ imię",
+          "Jezus i imię"
+        ],
+        [
+          "bieśbies",
+          "bies"
+        ],
+        [
+          "masachmasach\\.",
+          "masach."
+        ],
+        [
+          "SiarezyńskiSiarczyński",
+          "Siarczyński"
+        ],
+        [
+          "ze\\ ściazejścia",
+          "zejścia"
+        ],
+        [
+          "są«są\\.«",
+          "są.«"
+        ],
+        [
+          "ZeŻe",
+          "Że"
+        ],
+        [
+          "TwardowskiegoTwardowskiego\\.",
+          "Twardowskiego."
+        ],
+        [
+          "SS\\.",
+          "S."
+        ],
+        [
+          "zwanegozwanego\\.",
+          "zwanego."
+        ],
+        [
+          "podajepodaje:",
+          "podaje:"
+        ],
+        [
+          "okrobnychokropnych",
+          "okropnych"
+        ],
+        [
+          "miewał\\.miewał\\.«",
+          "miewał.«"
+        ],
+        [
+          "1828\\ r\\)1828\\ r\\)\\.",
+          "1828 r)."
+        ],
+        [
+          "n\\ emaniema",
+          "niema"
+        ],
+        [
+          "własnąwłasną\\.",
+          "własną."
+        ],
+        [
+          "dalekiejdalekiej\\.",
+          "dalekiej."
+        ],
+        [
+          "jakejakie",
+          "jakie"
+        ],
+        [
+          "kantyczką\\.kantyczką",
+          "kantyczką"
+        ],
+        [
+          "bracisz\\ ubraciszku",
+          "braciszku"
+        ],
+        [
+          "mam\\.mam\\.«",
+          "mam.«"
+        ],
+        [
+          "spostkaspotka",
+          "spotka"
+        ],
+        [
+          "[​﻿‎]",
+          ""
+        ],
+        [
+          "^[     ]+",
+          ""
+        ],
+        [
+          "^Skan zawiera grafikę( nie w PD)?\\.\\n?",
+          ""
+        ],
+        [
+          " ",
+          " "
+        ],
+        [
+          "ﬂ",
+          "fl"
+        ],
+        [
+          "  +",
+          " "
+        ],
+        [
+          " +([,.;:!?])",
+          "\\1"
+        ],
+        [
+          "([^\\n])\\n(?=[^\\n])",
+          "\\1 "
+        ],
+        [
+          "  +",
+          " "
+        ],
+        [
+          "^całość\\n",
+          "Klechdy\\n"
+        ],
+        [
+          "([,a-ząćęłńóśźż;])\\n\\n(?=[a-ząćęłńóśźż])",
+          "\\1 "
+        ],
+        [
+          "^[     ]+",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": "pl-quo-vadis",
+      "level": "C1",
+      "title": "Quo vadis. Tom I",
+      "author": "Henryk Sienkiewicz",
+      "summary": "The first volume of Sienkiewicz's novel of Nero's Rome (1896): the patrician Vinicius falls for Lygia, a Christian hostage, with the elegant Petronius as his guide.",
+      "url": "https://pl.wikisource.org/wiki/Quo_vadis",
+      "license": "Public domain",
+      "tags": [
+        "novel",
+        "history",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Quo vadis/Tom I/całość"
+      ],
+      "append": "Źródło: Wikisource (https://pl.wikisource.org/wiki/Quo_vadis). Utwór w domenie publicznej.",
+      "replace": [
+        [
+          "ViciniuszaViniciusza",
+          "Viniciusza"
+        ],
+        [
+          "ArsusUrsus",
+          "Ursus"
+        ],
+        [
+          "zależynależy",
+          "należy"
+        ],
+        [
+          "ublub",
+          "lub"
+        ],
+        [
+          "pochowawćpochować",
+          "pochować"
+        ],
+        [
+          "wyściewyjście",
+          "wyjście"
+        ],
+        [
+          "[​﻿‎]",
+          ""
+        ],
+        [
+          "^[     ]+",
+          ""
+        ],
+        [
+          "^Skan zawiera grafikę( nie w PD)?\\.\\n?",
+          ""
+        ],
+        [
+          " ",
+          " "
+        ],
+        [
+          "ﬂ",
+          "fl"
+        ],
+        [
+          "  +",
+          " "
+        ],
+        [
+          " +([,.;:!?])",
+          "\\1"
+        ],
+        [
+          "^całość\\n",
+          "Quo vadis\\n"
+        ],
+        [
+          "^KONIEC TOMU PIERWSZEGO\\.$",
+          ""
+        ],
+        [
+          "^[     ]+",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": "pl-lalka",
+      "level": "C2",
+      "title": "Lalka. Tom I",
+      "author": "Bolesław Prus",
+      "summary": "The first volume of Prus's great Warsaw novel (1890): the merchant Wokulski, risen from poverty, falls hopelessly in love with the aristocratic Izabela Łęcka.",
+      "url": "https://pl.wikisource.org/wiki/Lalka_(Prus)",
+      "license": "Public domain",
+      "tags": [
+        "novel",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Lalka (Prus)/Tom I/całość"
+      ],
+      "append": "Źródło: Wikisource (https://pl.wikisource.org/wiki/Lalka_(Prus)). Utwór w domenie publicznej.",
+      "replace": [
+        [
+          "cynanomcynamon",
+          "cynamon"
+        ],
+        [
+          "służbasłużba\\.",
+          "służba."
+        ],
+        [
+          "WalenrodemWallenrodem",
+          "Wallenrodem"
+        ],
+        [
+          "odpoczynkuodpoczynku\\.",
+          "odpoczynku."
+        ],
+        [
+          "ciagnęłaciągnęła",
+          "ciągnęła"
+        ],
+        [
+          "emergiienergii",
+          "energii"
+        ],
+        [
+          "IzebelaIzabela",
+          "Izabela"
+        ],
+        [
+          "KokieteteryaKokieterya",
+          "Kokieterya"
+        ],
+        [
+          "dziecięciomadziesięcioma",
+          "dziesięcioma"
+        ],
+        [
+          "sukniąsuknią\\.",
+          "suknią."
+        ],
+        [
+          "brabiahrabia",
+          "hrabia"
+        ],
+        [
+          "myśłałmyślał",
+          "myślał"
+        ],
+        [
+          "wdłużwzdłuż",
+          "wzdłuż"
+        ],
+        [
+          "dobrzadobrze",
+          "dobrze"
+        ],
+        [
+          "hraninąhrabiną",
+          "hrabiną"
+        ],
+        [
+          "obebraćodebrać",
+          "odebrać"
+        ],
+        [
+          "[​﻿‎]",
+          ""
+        ],
+        [
+          "^[     ]+",
+          ""
+        ],
+        [
+          "^Skan zawiera grafikę( nie w PD)?\\.\\n?",
+          ""
+        ],
+        [
+          " ",
+          " "
+        ],
+        [
+          "ﬂ",
+          "fl"
+        ],
+        [
+          "  +",
+          " "
+        ],
+        [
+          " +([,.;:!?])",
+          "\\1"
+        ],
+        [
+          "^całość\\n",
+          "Lalka\\n"
+        ],
+        [
+          "^koniec tomu pierwszego\\.$",
+          ""
+        ],
+        [
+          "^[     ]+",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": "pl-pan-tadeusz",
+      "level": "C2",
+      "title": "Pan Tadeusz. Księgi I–V",
+      "author": "Adam Mickiewicz",
+      "summary": "The first five books of Poland's national epic (1834): a feud between two gentry families in a Lithuanian village of 1811, told in verse.",
+      "url": "https://www.gutenberg.org/ebooks/31536",
+      "license": "Public domain",
+      "tags": [
+        "poetry",
+        "classic",
+        "history"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 31536,
+      "lines": true,
+      "from": "^KSIĘGA PIÉRWSZA\\.",
+      "to": "^OBJAŚNIENIA\\.",
+      "replace": [
+        [
+          "(?<=\\S)\\n {4}(?=\\S)",
+          " "
+        ],
+        [
+          " ?--+ ?",
+          " — "
+        ],
+        [
+          "^ +",
+          ""
+        ],
+        [
+          "é",
+          "e"
+        ],
+        [
+          "É",
+          "E"
+        ],
+        [
+          "  +",
+          " "
+        ]
+      ]
+    }
+  ]
+}
