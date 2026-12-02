@@ -174,12 +174,12 @@ private class PageMessages(private val onText: (String) -> Unit) : NSObject(), W
     }
 }
 
-/** An advert's links go to the browser, or they would take the player's place. */
+/** An advert's links go to the browser, or they would take the player's place; what is not a web page goes nowhere. */
 private class PageLinks : NSObject(), WKNavigationDelegateProtocol, WKUIDelegateProtocol {
     private fun leaves(url: NSURL?) = url != null && !YouTubeScripts.staysInPlayer(url.host, url.path)
 
     private fun openInBrowser(url: NSURL?) {
-        url?.let { UIApplication.sharedApplication.openURL(it, options = emptyMap<Any?, Any>(), completionHandler = null) }
+        url?.takeIf { WebLinks.isWeb(it.scheme, it.host) }?.let { UIApplication.sharedApplication.openURL(it, options = emptyMap<Any?, Any>(), completionHandler = null) }
     }
 
     override fun webView(webView: WKWebView, decidePolicyForNavigationAction: WKNavigationAction, decisionHandler: (WKNavigationActionPolicy) -> Unit) {

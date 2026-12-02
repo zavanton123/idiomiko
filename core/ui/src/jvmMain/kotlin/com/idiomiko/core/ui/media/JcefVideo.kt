@@ -103,10 +103,11 @@ internal object Jcef {
             }
         }, true)
         client.addMessageRouter(router)
-        // Whatever would open a window of its own (an advert's page, say) opens in the browser.
+        // Whatever would open a window of its own (an advert's page, say) opens in the browser, when it is a web page.
         client.addLifeSpanHandler(object : CefLifeSpanHandlerAdapter() {
             override fun onBeforePopup(browser: CefBrowser, frame: CefFrame, targetUrl: String?, targetFrameName: String?): Boolean {
-                targetUrl?.let { url -> runCatching { java.awt.Desktop.getDesktop().browse(java.net.URI(url)) } }
+                targetUrl?.let { url -> runCatching { java.net.URI(url) }.getOrNull() }?.takeIf { WebLinks.isWeb(it.scheme, it.host) }
+                    ?.let { uri -> runCatching { java.awt.Desktop.getDesktop().browse(uri) } }
                 return true
             }
         })

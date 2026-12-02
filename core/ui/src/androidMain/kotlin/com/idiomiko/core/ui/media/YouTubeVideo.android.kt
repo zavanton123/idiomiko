@@ -71,10 +71,10 @@ private class AndroidYouTubeController(scope: CoroutineScope, private val web: W
         web.settings.mediaPlaybackRequiresUserGesture = false
         web.addJavascriptInterface(Bridge(), "IdiomikoBridge")
         web.webViewClient = object : WebViewClient() {
-            // An advert's links go to the browser, or they would take the player's place.
+            // An advert's links go to the browser, or they would take the player's place; what is not a web page goes nowhere.
             override fun shouldOverrideUrlLoading(view: WebView, request: WebResourceRequest): Boolean {
                 if (!request.isForMainFrame || YouTubeScripts.staysInPlayer(request.url.host, request.url.path)) return false
-                runCatching { view.context.startActivity(Intent(Intent.ACTION_VIEW, request.url)) }
+                if (WebLinks.isWeb(request.url.scheme, request.url.host)) runCatching { view.context.startActivity(Intent(Intent.ACTION_VIEW, request.url)) }
                 return true
             }
 
