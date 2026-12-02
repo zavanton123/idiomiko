@@ -3,15 +3,30 @@
 Fetches the texts of a book pack (tools/books/<code>/books.json) from their free sources and
 writes them, cleaned, to tools/books/<code>/text/<id>.txt for tools/build_books.py.
 
-Sources a book can name:
+Sources a book can name (the wiki sites default to the pack's language, "<code>.wikisource.org"; a
+book's "site" names another, such as "wikisource.org" for languages without a Wikisource of their own):
+  {"source": "gutenberg", "gutenberg": 1342}  a Project Gutenberg plain text (public domain in the US; take only
+      authors who died before 1956, and translators too), read from the pglaf mirror, its licence header and
+      footer cut; hard-wrapped lines are joined into paragraphs unless "lines": true (poetry)
+  {"source": "wikisource", "pages": ["Title/Chapter 1", ...]}  Wikisource pages (public domain texts)
+  {"source": "wikibooks", "pages": [...]}  Wikibooks (CC BY-SA 4.0)
+  {"source": "wikipedia", "pages": [...]}  Wikipedia article leads (CC BY-SA 4.0); "full": true takes whole articles
+  {"source": "storyweaver", "files": ["8f1279cf…", ...]}  StoryWeaver picture books (CC BY 4.0) from
+      data/storyweaver/<code>.tsv, as cached by tools/build_storyweaver_index.py, one after another with their credits
+  {"source": "url", "text_url": "https://…", "format": "text" | "html"}  any other free text, its licence named in the book
   {"source": "machado", "file": "contos/macn005.txt", "story": "A cartomante"}  the Machado de Assis
       corpus of machado.mec.gov.br (public domain) as packaged by NLTK; "story" picks one story of a
       collection by its title, "part": "romance" takes a whole novel after its front matter
-  {"source": "wikisource", "pages": ["Triste Fim de Policarpo Quaresma/I/I", ...]}  pt.wikisource.org
-  {"source": "wikibooks", "pages": [...]}  pt.wikibooks.org (CC BY-SA 4.0)
-  {"source": "wikipedia", "pages": [...]}  pt.wikipedia.org leads (CC BY-SA 4.0)
   {"source": "machado-collection", "stories": [["contos/macn005.txt", "A cartomante"], ...]}  several corpus stories as one book
 Several pages are joined with a blank line between them, each under its heading.
+
+Then, for every source, in this order:
+  "from": regex    the text starts at its first match (a whole Gutenberg book often opens on contents and a preface)
+  "to": regex      and stops before its first match after that
+  "parts": [{"from": …, "to": …, "title": "…"}, …]   instead of from/to, several pieces of the text joined
+  "drop": [regex, …]       every match removed (multi-line; such as "\\[Illustration[^\\]]*\\]")
+  "replace": [[regex, replacement], …]
+  "append": "…"   a line added at the end, such as the source's credit
 
 Usage: python3 tools/fetch_books.py --language pt [--only id,id...]
 """
@@ -31,6 +46,9 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CACHE = os.path.join(ROOT, "tools", "books", ".cache")
 MACHADO_ZIP = "https://raw.githubusercontent.com/nltk/nltk_data/gh-pages/packages/corpora/machado.zip"
 USER_AGENT = "IdiomikoBookPacks/1.0 (https://github.com/zavanton123/idiomiko)"
+GUTENBERG_MIRRORS = ("https://gutenberg.pglaf.org/cache/epub/{id}/pg{id}.txt", "https://www.gutenberg.org/cache/epub/{id}/pg{id}.txt")
+STORYWEAVER_TEXTS = os.path.join(CACHE, "storyweaver", "books.jsonl")
+LANGUAGE = "pt"  # the pack's language, set by main() from the manifest
 
 
 def fetch(url, retries=4):
@@ -124,12 +142,24 @@ def wiki_page_text(site, page, heading=True):
     return f"{title}\n\n{text}"
 
 
-def wikipedia_intro(page):
-    reply = wiki_api("pt.wikipedia.org", {"action": "query", "prop": "extracts", "explaintext": 1, "exintro": 1, "redirects": 1, "titles": page})
+def site_of(book, kind):
+    """The wiki a book's pages are on: its own "site", or the pack language's wiki of that kind."""
+    return book.get("site") or f"{LANGUAGE}.{kind}.org"
+
+
+def wikipedia_intro(page, site=None, full=False):
+    site = site or f"{LANGUAGE}.wikipedia.org"
+    params = {"action": "query", "prop": "extracts", "explaintext": 1, "redirects": 1, "titles": page}
+    if not full:
+        params["exintro"] = 1
+    reply = wiki_api(site, params)
     p = list(reply["query"]["pages"].values())[0]
     text = (p.get("extract") or "").strip()
     if not text:
-        raise RuntimeError(f"pt.wikipedia.org: {page}: no extract")
+        raise RuntimeError(f"{site}: {page}: no extract")
+    # Whole articles end on their lists of references and links, which are not reading.
+    text = re.split(r"\n=+ *(Referências|References|Einzelnachweise|Références|Referencias|Riferimenti|Ver também|See also|Siehe auch|Voir aussi|Véase también|Weblinks|Liens externes|Enlaces externos|Ligações externas|External links|Bibliografia|Bibliography|Notas|Notes) *=+", text)[0]
+    text = re.sub(r"\n=+ *([^=\n]+?) *=+\n", r"\n\n\1\n\n", text)
     text = re.sub(r"\n{3,}", "\n\n", text)
     return f"{p['title']}\n\n{text}"
 
@@ -247,6 +277,106 @@ def machado_novel(file):
     return unwrap(body)
 
 
+def gutenberg(book_id, lines=False):
+    """A Project Gutenberg plain text between its START and END lines, its italics marks and illustrations gone."""
+    data = None
+    for pattern in GUTENBERG_MIRRORS:
+        try:
+            data = cached(pattern.format(id=book_id))
+            if data.lstrip().startswith(b"<"):
+                raise RuntimeError("an HTML page, not the text")
+            break
+        except Exception as e:  # noqa: BLE001
+            print(f"  {pattern.format(id=book_id)}: {e}", file=sys.stderr)
+            data = None
+    if data is None:
+        raise RuntimeError(f"Gutenberg {book_id}: no mirror had the text")
+    text = data.decode("utf-8", errors="replace").replace("\r\n", "\n").lstrip("\ufeff")
+    start = re.search(r"^\*\*\* ?START OF (THE|THIS) PROJECT GUTENBERG.*$", text, re.MULTILINE)
+    end = re.search(r"^\*\*\* ?END OF (THE|THIS) PROJECT GUTENBERG.*$", text, re.MULTILINE)
+    if not start or not end:
+        raise RuntimeError(f"Gutenberg {book_id}: no START/END lines")
+    body = text[start.end():end.start()]
+    body = re.sub(r"\[Illustration[^\]]*\]", "", body)
+    body = re.sub(r"^Note: Project Gutenberg also has.*(\n.+)*", "", body, flags=re.MULTILINE)
+    body = re.sub(r"^Images of the original pages.*(\n.+)*", "", body, flags=re.MULTILINE)
+    body = re.sub(r"(?<![\w_])_(?=\S)([^_\n]+(?:\n[^_\n]+)*?)(?<=\S)_(?![\w_])", r"\1", body)
+    body = re.sub(r"^\s*(\*\s*){3,}\s*$", "", body, flags=re.MULTILINE)
+    body = re.sub(r"^.*(Produced by|Transcriber|E-text prepared by|This file was produced).*(\n.+)*", "", body, count=1, flags=re.MULTILINE)
+    if lines:
+        body = re.sub(r"[ \t]+\n", "\n", body)
+        return re.sub(r"\n{3,}", "\n\n", body).strip()
+    return unwrap(body)
+
+
+def storyweaver(files):
+    """StoryWeaver picture books, each under its title, with the credits CC BY asks for after its text."""
+    index = {}
+    with open(os.path.join(ROOT, "data", "storyweaver", f"{LANGUAGE}.tsv"), encoding="utf-8") as f:
+        for row in f:
+            cells = row.rstrip("\n").split("\t")
+            if len(cells) >= 5:
+                index[cells[0]] = {"title": cells[3], "authors": cells[4]}
+    texts = {}
+    with open(STORYWEAVER_TEXTS, encoding="utf-8") as f:
+        for line in f:
+            record = json.loads(line)
+            if record["file"] in files:
+                texts[record["file"]] = record["text"]
+    stories = []
+    for file in files:
+        if file not in texts:
+            raise RuntimeError(f"StoryWeaver {file}: not read yet (run tools/build_storyweaver_index.py)")
+        raw = texts[file].replace("\f", "\n\n")
+        lines = raw.split("\n")
+        # The first lines are the title and the credits; the back cover after the story repeats them in English.
+        body = [ln for ln in lines[1:] if not re.match(r"^(Author|Illustrator|Translator|Written by|Illustrated by|Translated by)s?:", ln.strip())]
+        story = "\n".join(ln for ln in body if not re.fullmatch(r"\s*\d{1,3}\s*", ln))
+        story = re.split(r"\n\s*(This book was made possible|Pratham Books goes digital|Brought to you by|This book has been published on StoryWeaver|\(\w+[^)]*\)\s*$)", story)[0]
+        title = index.get(file, {}).get("title") or lines[0].strip()
+        credit = index.get(file, {}).get("authors", "")
+        stories.append(f"{title}\n\n{unwrap(story)}\n\n(StoryWeaver, Pratham Books, CC BY 4.0{': ' + credit if credit else ''})")
+    return "\n\n".join(stories)
+
+
+def from_url(url, form):
+    data = cached(url).decode("utf-8", errors="replace")
+    if form == "html":
+        parser = WikiText()
+        parser.feed(data)
+        return parser.text()
+    return unwrap(data.replace("\r\n", "\n"))
+
+
+def shape(book, text):
+    """The book's own cuts and fixes: from/to or parts, then drop and replace."""
+    def piece(spec, whole):
+        start = 0
+        if spec.get("from"):
+            m = re.search(spec["from"], whole, re.MULTILINE)
+            if not m:
+                raise RuntimeError(f"{book['id']}: 'from' {spec['from']!r} not found")
+            start = m.start()
+        stop = len(whole)
+        if spec.get("to"):
+            m = re.compile(spec["to"], re.MULTILINE).search(whole, start + 1)
+            if not m:
+                raise RuntimeError(f"{book['id']}: 'to' {spec['to']!r} not found")
+            stop = m.start()
+        found = whole[start:stop].strip()
+        return f"{spec['title']}\n\n{found}" if spec.get("title") else found
+
+    if book.get("parts"):
+        text = "\n\n".join(piece(p, text) for p in book["parts"])
+    elif book.get("from") or book.get("to"):
+        text = piece(book, text)
+    for pattern in book.get("drop", []):
+        text = re.sub(pattern, "", text, flags=re.MULTILINE)
+    for pattern, replacement in book.get("replace", []):
+        text = re.sub(pattern, replacement, text, flags=re.MULTILINE)
+    return re.sub(r"\n{3,}", "\n\n", text).strip()
+
+
 def attempt(fetcher, *args, **kwargs):
     """A page that cannot be read is left out, with a warning, so one missing chapter does not stop the bundle."""
     try:
@@ -265,11 +395,18 @@ def text_for(book):
     if source == "machado-collection":
         return "\n\n".join(machado_story(file, story) for file, story in book["stories"])
     if source in ("wikisource", "wikibooks"):
-        site = "pt.wikisource.org" if source == "wikisource" else "pt.wikibooks.org"
+        site = site_of(book, source)
         parts = [found for found in (attempt(wiki_page_text, site, page, heading=book.get("headings", True)) for page in book["pages"]) if found]
         return "\n\n".join(parts)
     if source == "wikipedia":
-        return "\n\n".join(found for found in (attempt(wikipedia_intro, page) for page in book["pages"]) if found)
+        site = site_of(book, "wikipedia")
+        return "\n\n".join(found for found in (attempt(wikipedia_intro, page, site, book.get("full", False)) for page in book["pages"]) if found)
+    if source == "gutenberg":
+        return gutenberg(book["gutenberg"], lines=book.get("lines", False))
+    if source == "storyweaver":
+        return storyweaver(book["files"])
+    if source == "url":
+        return from_url(book["text_url"], book.get("format", "text"))
     raise RuntimeError(f"unknown source {source!r}")
 
 
@@ -280,12 +417,14 @@ def main():
     args = parser.parse_args()
     folder = os.path.join(ROOT, "tools", "books", args.language)
     manifest = json.load(open(os.path.join(folder, "books.json"), encoding="utf-8"))
+    global LANGUAGE
+    LANGUAGE = manifest.get("language", args.language)
     only = {s for s in args.only.split(",") if s}
     os.makedirs(os.path.join(folder, "text"), exist_ok=True)
     for book in manifest["books"]:
         if only and book["id"] not in only:
             continue
-        text = text_for(book)
+        text = shape(book, text_for(book))
         if book.get("append"):
             text = text.rstrip() + "\n\n" + book["append"]
         path = os.path.join(folder, "text", f"{book['id']}.txt")
