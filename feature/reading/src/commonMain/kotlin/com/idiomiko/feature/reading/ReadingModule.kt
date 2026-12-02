@@ -1,5 +1,6 @@
 package com.idiomiko.feature.reading
 
+import androidx.navigation.NavDestination.Companion.hasRoute
 import com.idiomiko.core.domain.courses.CourseService
 import com.idiomiko.core.domain.repository.BookRepository
 import com.idiomiko.feature.reading.practice.PracticeScreen
@@ -25,11 +26,14 @@ val readingModule = module {
 fun NavGraphBuilder.readingGraph(navController: NavController) {
     composable<Route.Read> { entry ->
         val route = entry.toRoute<Route.Read>()
+        // A page opened from the book's pages goes back to them; one opened otherwise opens them in its place.
+        val fromPages = navController.previousBackStackEntry?.destination?.hasRoute<Route.BookPages>() == true
         ReadingScreen(
             bookId = route.bookId,
             initialPage = route.page,
             onNavigate = { navController.navigate(it) },
-            onHome = { navController.navigate(Route.Books) { popUpTo<Route.Courses>() } },
+            onHome = { if (fromPages) navController.popBackStack() else navController.navigate(Route.Books) { popUpTo<Route.Courses>() } },
+            onPages = { if (fromPages) navController.popBackStack() else navController.navigate(Route.BookPages(route.bookId)) { popUpTo<Route.Read> { inclusive = true } } },
             // Back to the course the lesson was opened from, or to the course itself when the lesson was opened straight from the course list.
             onCourse = { courseId -> if (!navController.popBackStack(Route.Course(courseId), inclusive = false)) navController.navigate(Route.Course(courseId)) { popUpTo<Route.Courses>() } },
             // Back to the news the article was opened from.

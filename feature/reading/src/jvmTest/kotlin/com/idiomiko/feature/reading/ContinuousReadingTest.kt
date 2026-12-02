@@ -100,13 +100,15 @@ class ContinuousReadingTest {
         assertEquals(0, turned)
     }
 
+    /** Reading aloud ends with the page, a lesson of its own: the book's next page is not turned to. */
     @Test
-    fun theWholeTextIsReadAcrossPages() {
+    fun readingEndsWithThePage() {
         show(autoPause = false)
         rule.onNodeWithContentDescription("Read the page").performClick()
 
-        assertEquals(sentences, readUntilSilent())
+        assertEquals(sentences.take(2), readUntilSilent())
         rule.waitUntil(5_000) { rule.onAllNodesWithContentDescription("Read the page").fetchSemanticsNodes().isNotEmpty() }
+        assertTrue(rule.onAllNodes(hasText("O dia chega.", substring = true)).fetchSemanticsNodes().isEmpty(), "still on the first page")
     }
 
     /** A sentence that occurs twice on the page is read in each place in turn, with one highlight at a time. */
@@ -118,7 +120,7 @@ class ContinuousReadingTest {
         val current = SemanticsMatcher.expectValue(SemanticsProperties.StateDescription, CURRENT_SENTENCE)
         var mostHighlighted = 0
         val heard = readUntilSilent { mostHighlighted = maxOf(mostHighlighted, rule.onAllNodes(current).fetchSemanticsNodes().size) }
-        assertEquals(listOf("O lobo dorme.", "A noite é fria.", "O lobo dorme.", "O dia chega."), heard)
+        assertEquals(listOf("O lobo dorme.", "A noite é fria.", "O lobo dorme."), heard)
         assertEquals(1, mostHighlighted, "only the sentence being read is highlighted, never its twin too")
     }
 
@@ -232,8 +234,10 @@ class ContinuousReadingTest {
         press(Key.W)
         rule.waitUntil(2_000) { rule.onAllNodesWithContentDescription("Read the page").fetchSemanticsNodes().isNotEmpty() }
 
+        // A page is a lesson of its own: Shift+→ no longer turns to the next.
         press(Key.DirectionRight, shift = true)
-        rule.waitUntil(5_000) { rule.onAllNodes(hasText("O dia chega.", substring = true)).fetchSemanticsNodes().isNotEmpty() }
+        rule.waitForIdle()
+        assertTrue(rule.onAllNodes(hasText("O dia chega.", substring = true)).fetchSemanticsNodes().isEmpty())
     }
 
     /** Ctrl with + and − sizes the text, with Shift the line height; ↑ pauses and resumes like W. */

@@ -78,6 +78,10 @@ internal val plReading: Map<String, String> = mapOf(
     "Courses" to "Kursy",
     "Previous page" to "Poprzednia strona",
     "Next page" to "Następna strona",
+    "Book finished" to "Książka ukończona",
+    "Page {0} done" to "Strona {0} ukończona",
+    "Review page" to "Powtórz stronę",
+    "All pages" to "Wszystkie strony",
     "Long-press the last word of the expression, or tap to cancel." to "Przytrzymaj ostatnie słowo wyrażenia albo dotknij, aby anulować.",
     "or" to "lub",
     "Previous sentence" to "Poprzednie zdanie",
@@ -118,7 +122,6 @@ internal val plReading: Map<String, String> = mapOf(
     "Updating {0} terms" to "Edycja {0} słowa|Edycja {0} słów|Edycja {0} słów",
 
     // PageProgress.kt
-    "{0}  of {1}" to "{0}  z {1}",
 
     // ReadingText.kt
     "Stop" to "Zatrzymaj",

@@ -171,3 +171,75 @@ private fun Stat(icon: ImageVector, value: String, label: String, note: String, 
 private val BADGE_SIZE = 88.dp
 private val STAT_MIN_WIDTH = 160.dp
 private val LESSON_COMPLETE_WIDTH = 900.dp
+
+/**
+ * Shown once a book page's last stage is checked, with confetti: the page done and how many of the book's are, and the
+ * ways on, to the next page's lesson, back to the page, or to the book's pages. The book's last page finishes it.
+ */
+@Composable
+internal fun PageCompleteDialog(
+    done: PageDone,
+    onClose: () -> Unit,
+    onPages: () -> Unit,
+    onNext: () -> Unit,
+) {
+    val compact = LocalWindowWidth.current.isCompact
+    val report: @Composable () -> Unit = {
+        Box(Modifier.size(BADGE_SIZE).clip(AppShapes.circle).background(AppAccents.green.copy(alpha = AppAlpha.tint)), contentAlignment = Alignment.Center) {
+            Icon(Icons.Default.Check, contentDescription = null, tint = AppAccents.green, modifier = Modifier.size(AppSizes.iconHuge))
+        }
+        Text(if (done.last) tr("Book finished") else tr("Page {0} done", done.page), style = AppText.pageTitle, textAlign = TextAlign.Center, modifier = Modifier.testTag("page-complete-title"))
+        Text(
+            tr("{0} of {1} pages done", done.pagesDone, done.pageCount),
+            style = MaterialTheme.typography.bodyLarge,
+            color = MaterialTheme.colorScheme.onSurfaceVariant,
+            textAlign = TextAlign.Center,
+        )
+    }
+    val next: @Composable (Modifier) -> Unit = { modifier ->
+        if (!done.last) PrimaryButton(tr("Next page"), onClick = onNext, modifier = modifier.testTag("page-complete-next"), trailingIcon = Icons.AutoMirrored.Filled.ArrowForward)
+    }
+    val review: @Composable (Modifier) -> Unit = { modifier -> SecondaryButton(tr("Review page"), onClick = onClose, modifier = modifier.testTag("page-complete-review")) }
+    val pages: @Composable (Modifier) -> Unit = { modifier -> LinkText(tr("All pages"), onPages, modifier = modifier.testTag("page-complete-pages")) }
+    if (compact) {
+        AppScreenDialog(onDismissRequest = onClose, modifier = Modifier.testTag("page-complete")) {
+            Box(Modifier.fillMaxSize()) {
+                Column(Modifier.fillMaxSize()) {
+                    ScrollColumn(
+                        Modifier.weight(1f),
+                        contentModifier = Modifier.padding(AppSpacing.l),
+                        verticalArrangement = Arrangement.spacedBy(AppSpacing.l, Alignment.CenterVertically),
+                        horizontalAlignment = Alignment.CenterHorizontally,
+                    ) { report() }
+                    AppDivider()
+                    Column(Modifier.fillMaxWidth().padding(AppSpacing.l), horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(AppSpacing.s)) {
+                        next(Modifier.fillMaxWidth())
+                        review(Modifier.fillMaxWidth())
+                        pages(Modifier)
+                    }
+                }
+                Confetti()
+            }
+        }
+        return
+    }
+    AppDialogSurface(onDismissRequest = onClose, modifier = Modifier.testTag("page-complete"), maxWidth = LESSON_COMPLETE_WIDTH) {
+        Box {
+            ScrollColumn(
+                contentModifier = Modifier.padding(AppSpacing.xxl),
+                verticalArrangement = Arrangement.spacedBy(AppSpacing.l),
+                horizontalAlignment = Alignment.CenterHorizontally,
+            ) {
+                report()
+                AppDivider()
+                Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(AppSpacing.m)) {
+                    pages(Modifier)
+                    Spacer(Modifier.weight(1f))
+                    review(Modifier)
+                    next(Modifier)
+                }
+            }
+        }
+        Confetti()
+    }
+}

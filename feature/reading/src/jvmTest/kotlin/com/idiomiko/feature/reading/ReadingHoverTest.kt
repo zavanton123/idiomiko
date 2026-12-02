@@ -421,9 +421,9 @@ class ReadingHoverTest {
         assertEquals(emptyList(), visited, "the reader stays open")
     }
 
-    /** The compact toolbar shows the page count, while the footer keeps the page-turning action. */
+    /** The compact toolbar shows where the page is in the book; nothing on the page turns to another. */
     @Test
-    fun theToolbarShowsThePagePositionAndMovesBetweenPages() {
+    fun theToolbarShowsThePagePosition() {
         val vm = runBlocking { reader(mainIsDefault = false, pages = 12) }
         startKoin { modules(module { single { LocalSpeech(emptyList()) }; single<SettingsRepository> { settings }; single { sentenceAudio } }) }
         rule.setContent {
@@ -435,10 +435,7 @@ class ReadingHoverTest {
         assertTrue(count > 2, "the book should have several pages")
         rule.waitUntil(5_000) { rule.onAllNodesWithContentDescription("Page 1 of $count").fetchSemanticsNodes().isNotEmpty() }
         assertEquals(1, rule.onAllNodesWithText("T").fetchSemanticsNodes().size, "a phone shows the book title only in its toolbar")
-        assertTrue(rule.onAllNodesWithContentDescription("Previous page").fetchSemanticsNodes().isEmpty(), "the compact toolbar stays informational")
-        rule.onNodeWithContentDescription("Next page").performScrollTo().performClick()
-        rule.waitUntil(5_000) { vm.state.value.pageNumber == 2 }
-        rule.onNodeWithContentDescription("Page 2 of $count").assertExists()
+        for (label in listOf("Previous page", "Next page")) assertTrue(rule.onAllNodesWithContentDescription(label).fetchSemanticsNodes().isEmpty(), label)
         System.getenv("PAGE_PROGRESS_SCREENSHOT")?.let { path ->
             rule.waitForIdle()
             javax.imageio.ImageIO.write(rule.onAllNodes(androidx.compose.ui.test.isRoot())[0].captureToImage().toAwtImage(), "png", File(path))
@@ -550,22 +547,42 @@ class ReadingHoverTest {
         assertEquals(listOf<com.idiomiko.core.ui.navigation.Route>(com.idiomiko.core.ui.navigation.Route.EditBook(1)), visited)
     }
 
-    /** Under the text a button turns back a page: on every page but the first. */
+    /**
+     * A book's page is a lesson of its own: nothing on it turns to another page. Its last stage checked shows its end,
+     * which goes on to the next page's lesson, the book then open at it, or back to the book's pages.
+     */
     @Test
-    fun theFooterTurnsBackAPage() {
+    fun aBookPageIsALessonOfItsOwn() {
         val vm = runBlocking { reader(mainIsDefault = false, pages = 3) }
-        startKoin { modules(module { single { LocalSpeech(emptyList()) }; single<SettingsRepository> { settings }; single { sentenceAudio } }) }
-        rule.setContent { ReadingScreen(bookId = 1, initialPage = null, onNavigate = {}, onHome = {}, viewModel = vm) }
-        rule.waitUntil(5_000) { rule.onAllNodesWithContentDescription("Next page").fetchSemanticsNodes().isNotEmpty() }
-        assertTrue(rule.onAllNodesWithTag("footer-previous").fetchSemanticsNodes().isEmpty(), "the first page has no page before it")
-        vm.goToPage(2)
-        rule.waitUntil(5_000) { rule.onAllNodesWithTag("footer-previous").fetchSemanticsNodes().isNotEmpty() }
-        System.getenv("FOOTER_SCREENSHOT")?.let { path ->
-            rule.waitForIdle()
-            javax.imageio.ImageIO.write(rule.onAllNodes(androidx.compose.ui.test.isRoot())[0].captureToImage().toAwtImage(), "png", File(path))
+        startKoin { modules(module { single { LocalSpeech(emptyList()) }; single<SettingsRepository> { settings }; single { sentenceAudio } }, vocabularyList, practicePane, termPane) }
+        var pages = 0
+        rule.setContent { ReadingScreen(bookId = 1, initialPage = null, onNavigate = {}, onHome = {}, onPages = { pages++ }, viewModel = vm) }
+        rule.waitUntil(5_000) { rule.onAllNodesWithTag("stage-chain").fetchSemanticsNodes().isNotEmpty() }
+        for (label in listOf("Next page", "Previous page")) assertTrue(rule.onAllNodesWithContentDescription(label).fetchSemanticsNodes().isEmpty(), label)
+        assertTrue(rule.onAllNodesWithTag("footer-previous").fetchSemanticsNodes().isEmpty())
+
+        repeat(vm.state.value.pageStages.size) {
+            val before = vm.state.value.stages.size
+            rule.runOnIdle { vm.checkStage() }
+            rule.waitUntil(5_000) { vm.state.value.stages.size > before }
         }
-        rule.onNodeWithTag("footer-previous").performScrollTo().performClick()
-        rule.waitUntil(5_000) { vm.state.value.pageNumber == 1 }
+        rule.waitUntil(5_000) { rule.onAllNodesWithTag("page-complete").fetchSemanticsNodes().isNotEmpty() }
+        rule.onNodeWithTag("page-complete-title").assertTextEquals("Page 1 done")
+        assertEquals(1, vm.state.value.pageNumber, "the page stays until asked to go on")
+        val books = BookRepositoryImpl(provider)
+        assertEquals(2, runBlocking { books.getBook(1)?.currentPageId?.let { id -> books.getPages(1).indexOfFirst { it.id == id } + 1 } }, "the book goes on at the next page")
+        rule.onNodeWithTag("page-complete-next").performClick()
+        rule.waitUntil(5_000) { vm.state.value.pageNumber == 2 && vm.state.value.stages.isEmpty() }
+
+        repeat(vm.state.value.pageStages.size) {
+            val before = vm.state.value.stages.size
+            rule.runOnIdle { vm.checkStage() }
+            rule.waitUntil(5_000) { vm.state.value.stages.size > before }
+        }
+        rule.waitUntil(5_000) { rule.onAllNodesWithTag("page-complete").fetchSemanticsNodes().isNotEmpty() }
+        rule.onNodeWithTag("page-complete-pages").performClick()
+        assertEquals(1, pages)
+        rule.waitUntil(5_000) { rule.onAllNodesWithTag("page-complete").fetchSemanticsNodes().isEmpty() }
     }
 
     /** The stage of checking the words opens the page's words, filters folded away, and a word in them opens in a dialog over the list. */

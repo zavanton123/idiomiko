@@ -78,6 +78,10 @@ internal val frReading: Map<String, String> = mapOf(
     "Courses" to "Cours",
     "Previous page" to "Page précédente",
     "Next page" to "Page suivante",
+    "Book finished" to "Livre terminé",
+    "Page {0} done" to "Page {0} terminée",
+    "Review page" to "Revoir la page",
+    "All pages" to "Toutes les pages",
     "Long-press the last word of the expression, or tap to cancel." to "Appuyez longuement sur le dernier mot de l’expression, ou touchez pour annuler.",
     "or" to "ou",
     "Previous sentence" to "Phrase précédente",
@@ -118,7 +122,6 @@ internal val frReading: Map<String, String> = mapOf(
     "Updating {0} terms" to "Mise à jour de {0} terme|Mise à jour de {0} termes",
 
     // PageProgress.kt
-    "{0}  of {1}" to "{0}  sur {1}",
 
     // ReadingText.kt
     "Stop" to "Arrêter",

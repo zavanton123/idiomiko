@@ -78,6 +78,10 @@ internal val elReading: Map<String, String> = mapOf(
     "Courses" to "Μαθήματα",
     "Previous page" to "Προηγούμενη σελίδα",
     "Next page" to "Επόμενη σελίδα",
+    "Book finished" to "Το βιβλίο τελείωσε",
+    "Page {0} done" to "Η σελίδα {0} ολοκληρώθηκε",
+    "Review page" to "Επανάληψη σελίδας",
+    "All pages" to "Όλες οι σελίδες",
     "Long-press the last word of the expression, or tap to cancel." to "Πατήστε παρατεταμένα την τελευταία λέξη της έκφρασης ή πατήστε για ακύρωση.",
     "or" to "ή",
     "Previous sentence" to "Προηγούμενη πρόταση",
@@ -118,7 +122,6 @@ internal val elReading: Map<String, String> = mapOf(
     "Updating {0} terms" to "Ενημέρωση {0} λέξης|Ενημέρωση {0} λέξεων",
 
     // PageProgress.kt
-    "{0}  of {1}" to "{0}  από {1}",
 
     // ReadingText.kt
     "Stop" to "Διακοπή",

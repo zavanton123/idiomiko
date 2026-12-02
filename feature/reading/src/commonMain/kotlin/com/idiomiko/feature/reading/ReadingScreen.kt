@@ -221,6 +221,8 @@ fun ReadingScreen(
     onCourse: (String) -> Unit = { onHome() },
     /** Leaves a news article for the news. */
     onNews: () -> Unit = { onHome() },
+    /** Leaves a book's page for the book's pages, each a lesson of its own. */
+    onPages: () -> Unit = { onHome() },
     viewModel: ReadingViewModel = koinViewModel(key = "reading-$bookId") { parametersOf(bookId, initialPage) },
 ) {
     val state by viewModel.state.collectAsStateWithLifecycle()
@@ -346,10 +348,10 @@ fun ReadingScreen(
             HotkeyAction.STATUS_UP -> viewModel.shiftStatus(1)
             HotkeyAction.STATUS_DOWN -> viewModel.shiftStatus(-1)
             HotkeyAction.DELETE_TERM -> viewModel.setStatus(TermStatus.UNKNOWN)
-            HotkeyAction.PREVIOUS_PAGE -> viewModel.goToRelativePage(-1)
-            HotkeyAction.NEXT_PAGE -> viewModel.goToRelativePage(1)
-            HotkeyAction.MARK_READ -> viewModel.markPageRead(false, 1)
-            HotkeyAction.MARK_READ_WELL_KNOWN -> viewModel.markPageRead(true, 1)
+            // A page is a lesson of its own: the book's other pages open from its list of pages, not from here.
+            HotkeyAction.PREVIOUS_PAGE, HotkeyAction.NEXT_PAGE -> Unit
+            HotkeyAction.MARK_READ -> viewModel.markPageRead(false, 0)
+            HotkeyAction.MARK_READ_WELL_KNOWN -> viewModel.markPageRead(true, 0)
             HotkeyAction.TRANSLATE_SENTENCE -> viewModel.translate(TextScope.SENTENCE)
             HotkeyAction.TRANSLATE_PARAGRAPH -> viewModel.translate(TextScope.PARAGRAPH)
             HotkeyAction.TRANSLATE_PAGE -> viewModel.translate(TextScope.PAGE)
@@ -516,6 +518,14 @@ fun ReadingScreen(
             onDismiss = { newPlaylist = false },
         )
     }
+    state.pageDone?.let { done ->
+        PageCompleteDialog(
+            done = done,
+            onClose = viewModel::pageDoneSeen,
+            onPages = { viewModel.pageDoneSeen(); onPages() },
+            onNext = viewModel::openNextPage,
+        )
+    }
     state.lessonSummary?.let { summary ->
         LessonCompleteDialog(
             summary = summary,
@@ -652,12 +662,15 @@ private fun ReaderBreadcrumb(state: ReadingUiState, viewModel: ReadingViewModel,
                 overflow = TextOverflow.Ellipsis,
             )
         }
+        // Where the page is in the book; its other pages open from the book's list of pages.
         if (state.pageCount > 1) {
-            PageProgress(
-                state.pageNumber,
-                state.pageCount,
-                viewModel::goToPage,
-                sliderWidth = if (LocalWindowWidth.current.isExpanded) 300.dp else 160.dp,
+            Text(
+                tr("Page {0} of {1}", state.pageNumber, state.pageCount),
+                style = MaterialTheme.typography.bodyMedium,
+                color = MaterialTheme.colorScheme.onSurfaceVariant,
+                maxLines = 1,
+                softWrap = false,
+                modifier = Modifier.testTag("page-position"),
             )
         }
     }
@@ -724,12 +737,8 @@ private fun ReadingBody(
     LaunchedEffect(speaker, playlistPlayer) { speaker.playing.collect { if (it != null && playlistPlayer?.state?.value?.isPlaying == true) playlistPlayer.pause() } }
     SideEffect {
         continuous.autoPause = state.settings.autoPause
-        continuous.turnPage = {
-            if (current.isLastPage) false else {
-                viewModel.goToRelativePage(1)
-                true
-            }
-        }
+        // Reading aloud ends with the page, a lesson of its own.
+        continuous.turnPage = { false }
     }
     val speakWord by rememberUpdatedState { index: Int -> viewModel.wordToSpeak(index)?.let { speaker.speak(it, speechLanguage) } }
     val callbacks = remember(viewModel) {
@@ -1342,20 +1351,17 @@ private fun ReadingFooter(
     val showAnki = last && viewModel.canExportToAnki && bookWords > 0 && state.lesson == null
     val showPlaylist = compact && playlistBookId != null && last
     val showFinish = last && state.lesson == null
-    if (state.isFirstPage && last && !showPracticeAll && !showAnki && !showPlaylist && !showFinish && state.book?.sourceUri.isNullOrBlank()) return
+    if (!showPracticeAll && !showAnki && !showPlaylist && !showFinish && state.book?.sourceUri.isNullOrBlank()) return
     Column(Modifier.fillMaxWidth().padding(top = AppSpacing.xxxl), verticalArrangement = Arrangement.spacedBy(AppSpacing.xxxl)) {
         val source = state.book?.sourceUri
         if (!source.isNullOrBlank()) {
             SourceChip(source) { uriHandler.openUri(source) }
         }
-        if (state.isFirstPage && last && !showPracticeAll && !showAnki && !showPlaylist && !showFinish) return@Column
+        if (!showPracticeAll && !showAnki && !showPlaylist && !showFinish) return@Column
         // Reaches the page's edges, below the text, a line above it.
         val strip = Modifier.bleed(edgePadding).drawBehind { drawLine(colors.outlineVariant, Offset.Zero, Offset(size.width, 0f), 1.dp.toPx()) }
             .padding(horizontal = edgePadding, vertical = if (compact) AppSpacing.l else AppSpacing.xl)
         Row(strip.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(AppSpacing.m)) {
-            if (!state.isFirstPage) {
-                FooterCircle(tr("Previous page"), Icons.AutoMirrored.Filled.ArrowBack, FooterCircleStyle.Outlined, Modifier.testTag("footer-previous")) { viewModel.goToRelativePage(-1) }
-            }
             Spacer(Modifier.weight(1f))
             if (showPracticeAll) {
                 FooterCircle(
@@ -1380,7 +1386,6 @@ private fun ReadingFooter(
                 )
             }
             when {
-                !last -> FooterCircle(tr("Next page"), Icons.AutoMirrored.Filled.ArrowForward, FooterCircleStyle.Filled, onClick = viewModel::nextPage)
                 showFinish -> FooterCircle(if (state.news) tr("Finish article") else tr("Finish book"), Icons.Filled.Check, FooterCircleStyle.Filled, onClick = viewModel::finishBook)
             }
         }

@@ -78,6 +78,10 @@ internal val deReading: Map<String, String> = mapOf(
     "Courses" to "Kurse",
     "Previous page" to "Vorherige Seite",
     "Next page" to "Nächste Seite",
+    "Book finished" to "Buch beendet",
+    "Page {0} done" to "Seite {0} erledigt",
+    "Review page" to "Seite wiederholen",
+    "All pages" to "Alle Seiten",
     "Long-press the last word of the expression, or tap to cancel." to "Halte das letzte Wort des Ausdrucks gedrückt oder tippe, um abzubrechen.",
     "or" to "oder",
     "Previous sentence" to "Vorheriger Satz",
@@ -118,7 +122,6 @@ internal val deReading: Map<String, String> = mapOf(
     "Updating {0} terms" to "{0} Begriff wird bearbeitet|{0} Begriffe werden bearbeitet",
 
     // PageProgress.kt
-    "{0}  of {1}" to "{0}  von {1}",
 
     // ReadingText.kt
     "Stop" to "Stopp",

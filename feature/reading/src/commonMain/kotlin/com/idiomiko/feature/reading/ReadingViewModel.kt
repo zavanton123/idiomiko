@@ -98,6 +98,9 @@ enum class CursorTarget { WORD, UNKNOWN_WORD, COLORED_WORD, SENTENCE_START }
 
 data class PopupState(val itemIndex: Int, val popup: TermPopup)
 
+/** A book's [page] with every stage checked; [pagesDone] of its [pageCount] are, and the [last] page finishes the book. */
+data class PageDone(val page: Int, val pageCount: Int, val pagesDone: Int, val last: Boolean)
+
 data class ReadingUiState(
     /** Whether the page's practice has reached its result, which the Quiz stage waits for before it can be checked. */
     val quizFinished: Boolean = true,
@@ -143,6 +146,8 @@ data class ReadingUiState(
     val stagesReached: Int = 0,
     /** Set once the lesson's last stage is checked, until its summary is put away. */
     val lessonSummary: LessonSummary? = null,
+    /** A book page whose stages were all just checked: its end, shown over it. */
+    val pageDone: PageDone? = null,
     /** The page's own text, rendered; [page] shows it, except while the lesson's questions are worked. */
     val storyPage: RenderedPage = RenderedPage.EMPTY,
     /** The lesson's questions, a paragraph each and each answer in the one after its question; null when the page has none. */
@@ -342,8 +347,6 @@ class ReadingViewModel(
         viewModelScope.launch { load(pageNumber.coerceIn(1, _state.value.pageCount), trackOpen = true) }
     }
 
-    fun goToRelativePage(delta: Int) = goToPage(_state.value.pageNumber + delta)
-
     /** Whether the language can be read in one script of Chinese: Mandarin, whose parser converts its texts. */
     val canChooseChineseScript: Boolean get() = chineseScripts != null && _state.value.language?.parserType == "mandarin"
 
@@ -425,6 +428,12 @@ class ReadingViewModel(
             // Only the check that completes the page moves on; checking a stage again on a finished page does not.
             if (s.pageStages.all { it in stages } && !s.allStagesDone) {
                 when {
+                    // A book's page is a lesson of its own: its end shows over it, and the book goes on at the next page.
+                    s.lesson == null && s.pageCount > 1 -> {
+                        if (!s.isLastPage) books.getPage(bookId, s.pageNumber + 1)?.let { books.setCurrentPage(bookId, it.id) }
+                        val pagesDone = books.getPages(bookId).count { page -> s.pageStages.all { it in page.stages } }
+                        return@launch _state.update { it.copy(stages = stages, pageDone = PageDone(s.pageNumber, s.pageCount, pagesDone, s.isLastPage)) }
+                    }
                     !s.isLastPage -> return@launch load(s.pageNumber + 1, trackOpen = true)
                     s.lesson != null && lessonSummaries != null -> {
                         val words = _state.value.storyPage.words
@@ -446,6 +455,15 @@ class ReadingViewModel(
 
     fun lessonSummarySeen() = _state.update { it.copy(lessonSummary = null) }
 
+    fun pageDoneSeen() = _state.update { it.copy(pageDone = null) }
+
+    /** Opens the lesson of the page after the one just done. */
+    fun openNextPage() {
+        val done = _state.value.pageDone ?: return
+        _state.update { it.copy(pageDone = null) }
+        if (!done.last) goToPage(done.page + 1)
+    }
+
     /** Opens the lesson after this one in the course. */
     fun openNextLesson() {
         val reading = _state.value.lesson ?: return
@@ -455,11 +473,6 @@ class ReadingViewModel(
             _state.update { it.copy(lessonSummary = null) }
             events.send(ReadingEvent.Navigate(book, 1))
         }
-    }
-
-    /** Turns to the next page; a page not read yet is marked read on the way, which counts its words as read. */
-    fun nextPage() {
-        if (ReadingStage.READ_ALOUD in _state.value.stages) goToRelativePage(1) else markPageRead(false, 1)
     }
 
     fun markPageRead(markRestAsKnown: Boolean, thenGoToRelative: Int) {

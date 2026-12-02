@@ -78,6 +78,10 @@ internal val ruReading: Map<String, String> = mapOf(
     "Courses" to "Курсы",
     "Previous page" to "Предыдущая страница",
     "Next page" to "Следующая страница",
+    "Book finished" to "Книга прочитана",
+    "Page {0} done" to "Страница {0} пройдена",
+    "Review page" to "Повторить страницу",
+    "All pages" to "Все страницы",
     "Long-press the last word of the expression, or tap to cancel." to "Нажмите и удерживайте последнее слово выражения или коснитесь, чтобы отменить.",
     "or" to "или",
     "Previous sentence" to "Предыдущее предложение",
@@ -118,7 +122,6 @@ internal val ruReading: Map<String, String> = mapOf(
     "Updating {0} terms" to "Изменение {0} слова|Изменение {0} слов|Изменение {0} слов",
 
     // PageProgress.kt
-    "{0}  of {1}" to "{0}  из {1}",
 
     // ReadingText.kt
     "Stop" to "Остановить",

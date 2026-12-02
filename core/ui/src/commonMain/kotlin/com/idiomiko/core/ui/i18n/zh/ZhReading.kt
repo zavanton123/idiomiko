@@ -78,6 +78,10 @@ internal val zhReading: Map<String, String> = mapOf(
     "Courses" to "课程",
     "Previous page" to "上一页",
     "Next page" to "下一页",
+    "Book finished" to "全书完成",
+    "Page {0} done" to "第 {0} 页完成",
+    "Review page" to "复习本页",
+    "All pages" to "所有页面",
     "Long-press the last word of the expression, or tap to cancel." to "长按短语的最后一个单词，或点按以取消。",
     "or" to "或",
     "Previous sentence" to "上一句",
@@ -118,7 +122,6 @@ internal val zhReading: Map<String, String> = mapOf(
     "Updating {0} terms" to "正在更新 {0} 个词条",
 
     // PageProgress.kt
-    "{0}  of {1}" to "{0}  /  {1}",
 
     // ReadingText.kt
     "Stop" to "停止",
