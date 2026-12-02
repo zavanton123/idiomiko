@@ -8,9 +8,16 @@ on:
       tag:
         description: Release tag to build and attach artifacts to (for example v0.1.0)
         required: true
+      dry_run:
+        description: Build everything but attach nothing (to try a change to this workflow)
+        type: boolean
+        default: false
 
+# Read-only: the build jobs run Gradle, npm and CocoaPods code from many hands, so they may not change the
+# repository or its releases. They upload what they built, and attach.yml, which runs no build code,
+# attaches it (see the attach-* jobs at the end).
 permissions:
-  contents: write
+  contents: read
 
 env:
   RELEASE_TAG: ${{ github.event.release.tag_name || inputs.tag }}
@@ -31,40 +38,54 @@ jobs:
     name: Android APK
     if: ${{ startsWith(github.event.release.tag_name || inputs.tag, 'v') }}
     runs-on: ubuntu-latest
-    # Job-level, so the steps' conditions can see whether they are set.
-    env:
-      ANDROID_KEYSTORE_BASE64: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
-      FIREBASE_APPDIST_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_APPDIST_SERVICE_ACCOUNT }}
     steps:
       - uses: actions/checkout@v4
         with:
           ref: ${{ github.event.release.tag_name || inputs.tag }}
+          persist-credentials: false
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
           java-version: 21
       - uses: gradle/actions/setup-gradle@v4
-      # Every release is signed with the same key, or installed apps could not update to it.
-      - name: Write signing keystore
-        run: |
-          if [ -z "$ANDROID_KEYSTORE_BASE64" ]; then echo "The ANDROID_KEYSTORE_BASE64 secret is missing"; exit 1; fi
-          echo "$ANDROID_KEYSTORE_BASE64" | base64 --decode > "$RUNNER_TEMP/release.keystore"
-          echo "ANDROID_KEYSTORE_FILE=$RUNNER_TEMP/release.keystore" >> "$GITHUB_ENV"
-      - name: Build release APK
+      # Every release is signed with the same key, or installed apps could not update to it. The key and its
+      # passwords are this step's alone, and the key file goes when the build is done.
+      - name: Build and sign the release APK
         env:
+          ANDROID_KEYSTORE_BASE64: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
           ANDROID_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
           ANDROID_KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
           ANDROID_KEY_PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD }}
         run: |
+          if [ -z "$ANDROID_KEYSTORE_BASE64" ]; then echo "The ANDROID_KEYSTORE_BASE64 secret is missing"; exit 1; fi
+          export ANDROID_KEYSTORE_FILE="$RUNNER_TEMP/release.keystore"
+          trap 'rm -f "$ANDROID_KEYSTORE_FILE"' EXIT
+          echo "$ANDROID_KEYSTORE_BASE64" | base64 --decode > "$ANDROID_KEYSTORE_FILE"
           VERSION="${RELEASE_TAG#v}"
           ./gradlew --no-daemon :androidApp:assembleRelease \
             -PreleaseVersion="$VERSION" -PversionCode="$GITHUB_RUN_NUMBER"
           cp androidApp/build/outputs/apk/release/androidApp-release.apk "Idiomiko-$VERSION.apk"
-      - name: Attach APK to the release
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: gh release upload "$RELEASE_TAG" Idiomiko-*.apk --clobber
-      # Testers in the Firebase group "testers" get each release through App Distribution.
+      - uses: actions/upload-artifact@v4
+        with:
+          name: android
+          path: Idiomiko-*.apk
+          if-no-files-found: error
+          retention-days: 3
+
+  # Testers in the Firebase group "testers" get each release through App Distribution. A job of its own, as
+  # firebase-tools comes from npm: it sees the built APK and the Firebase key, nothing else.
+  firebase:
+    name: Firebase App Distribution
+    needs: android
+    if: ${{ !inputs.dry_run }}
+    runs-on: ubuntu-latest
+    # Job-level, so the step's condition can see whether it is set.
+    env:
+      FIREBASE_APPDIST_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_APPDIST_SERVICE_ACCOUNT }}
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: android
       - name: Send the APK to Firebase App Distribution
         if: ${{ env.FIREBASE_APPDIST_SERVICE_ACCOUNT != '' && vars.FIREBASE_ANDROID_APP_ID != '' }}
         run: |
@@ -81,6 +102,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: ${{ github.event.release.tag_name || inputs.tag }}
+          persist-credentials: false
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
@@ -100,10 +122,12 @@ jobs:
           VERSION="${RELEASE_TAG#v}"
           ./gradlew --no-daemon :desktopApp:packageDmg -PreleaseVersion="$VERSION"
           cp desktopApp/build/compose/binaries/main/dmg/*.dmg "Idiomiko-$VERSION-macos-arm64.dmg"
-      - name: Attach DMG to the release
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: gh release upload "$RELEASE_TAG" Idiomiko-*.dmg --clobber
+      - uses: actions/upload-artifact@v4
+        with:
+          name: macos
+          path: Idiomiko-*.dmg
+          if-no-files-found: error
+          retention-days: 3
 
   # Unsigned, as the project has no Apple team: AltStore or Sideloadly sign it with the installer's own Apple ID.
   ios:
@@ -114,6 +138,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: ${{ github.event.release.tag_name || inputs.tag }}
+          persist-credentials: false
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
@@ -133,10 +158,12 @@ jobs:
           mkdir -p "$RUNNER_TEMP/ipa/Payload"
           cp -R "$RUNNER_TEMP/ios/Build/Products/Release-iphoneos/"*.app "$RUNNER_TEMP/ipa/Payload/"
           (cd "$RUNNER_TEMP/ipa" && zip -qry "$GITHUB_WORKSPACE/Idiomiko-$VERSION-ios-unsigned.ipa" Payload)
-      - name: Attach IPA to the release
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: gh release upload "$RELEASE_TAG" Idiomiko-*.ipa --clobber
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ios
+          path: Idiomiko-*.ipa
+          if-no-files-found: error
+          retention-days: 3
 
   windows:
     name: Windows MSI
@@ -149,6 +176,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: ${{ github.event.release.tag_name || inputs.tag }}
+          persist-credentials: false
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
@@ -168,10 +196,12 @@ jobs:
           VERSION="${RELEASE_TAG#v}"
           ./gradlew --no-daemon :desktopApp:packageMsi -PreleaseVersion="$VERSION"
           cp desktopApp/build/compose/binaries/main/msi/*.msi "Idiomiko-$VERSION-windows-x64.msi"
-      - name: Attach MSI to the release
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: gh release upload "$RELEASE_TAG" Idiomiko-*.msi --clobber
+      - uses: actions/upload-artifact@v4
+        with:
+          name: windows
+          path: Idiomiko-*.msi
+          if-no-files-found: error
+          retention-days: 3
 
   linux:
     name: Linux DEB, RPM and tarball
@@ -181,6 +211,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: ${{ github.event.release.tag_name || inputs.tag }}
+          persist-credentials: false
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
@@ -205,10 +236,15 @@ jobs:
           cp desktopApp/build/compose/binaries/main/rpm/*.rpm "Idiomiko-$VERSION-linux-x86_64.rpm"
           # For other distributions: unpack anywhere and run idiomiko/bin/idiomiko.
           tar -czf "Idiomiko-$VERSION-linux-x64.tar.gz" -C desktopApp/build/compose/binaries/main/app .
-      - name: Attach packages to the release
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: gh release upload "$RELEASE_TAG" Idiomiko-*.deb Idiomiko-*.rpm Idiomiko-*.tar.gz --clobber
+      - uses: actions/upload-artifact@v4
+        with:
+          name: linux
+          path: |
+            Idiomiko-*.deb
+            Idiomiko-*.rpm
+            Idiomiko-*.tar.gz
+          if-no-files-found: error
+          retention-days: 3
 
   web:
     name: Web app
@@ -218,6 +254,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: ${{ github.event.release.tag_name || inputs.tag }}
+          persist-credentials: false
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
@@ -232,15 +269,19 @@ jobs:
           dist=webApp/build/dist/wasmJs/productionExecutable
           printf '{"version":"%s"}\n' "$VERSION" > "$dist/version.json"
           tar -czf "Idiomiko-$VERSION-web.tar.gz" --exclude='*.map' -C "$dist" .
-      - name: Attach the web app to the release
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: gh release upload "$RELEASE_TAG" Idiomiko-*-web.tar.gz --clobber
+      - uses: actions/upload-artifact@v4
+        with:
+          name: web
+          path: Idiomiko-*-web.tar.gz
+          if-no-files-found: error
+          retention-days: 3
 
   keep-app-latest:
     name: Keep the newest app release marked latest
     if: ${{ !startsWith(github.event.release.tag_name || inputs.tag, 'v') }}
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
     steps:
       - name: Mark the newest vX.Y.Z release as latest
         env:
@@ -249,3 +290,82 @@ jobs:
           TAG=$(gh release list --repo "$GITHUB_REPOSITORY" --exclude-drafts --exclude-pre-releases --limit 100 --json tagName \
             --jq '[.[].tagName | select(test("^v[0-9]+\\.[0-9]+\\.[0-9]+$"))] | sort_by(ltrimstr("v") | split(".") | map(tonumber)) | last')
           if [ -n "$TAG" ] && [ "$TAG" != "null" ]; then gh release edit "$TAG" --repo "$GITHUB_REPOSITORY" --latest; fi
+
+  # Each platform is attached as soon as its build is done, as the iOS one can take hours.
+  attach-android:
+    name: Attach android
+    needs: android
+    if: ${{ !inputs.dry_run }}
+    uses: ./.github/workflows/attach.yml
+    permissions:
+      contents: write
+      id-token: write
+      attestations: write
+    with:
+      artifact: android
+      tag: ${{ github.event.release.tag_name || inputs.tag }}
+
+  attach-macos:
+    name: Attach macos
+    needs: macos
+    if: ${{ !inputs.dry_run }}
+    uses: ./.github/workflows/attach.yml
+    permissions:
+      contents: write
+      id-token: write
+      attestations: write
+    with:
+      artifact: macos
+      tag: ${{ github.event.release.tag_name || inputs.tag }}
+
+  attach-ios:
+    name: Attach ios
+    needs: ios
+    if: ${{ !inputs.dry_run }}
+    uses: ./.github/workflows/attach.yml
+    permissions:
+      contents: write
+      id-token: write
+      attestations: write
+    with:
+      artifact: ios
+      tag: ${{ github.event.release.tag_name || inputs.tag }}
+
+  attach-windows:
+    name: Attach windows
+    needs: windows
+    if: ${{ !inputs.dry_run }}
+    uses: ./.github/workflows/attach.yml
+    permissions:
+      contents: write
+      id-token: write
+      attestations: write
+    with:
+      artifact: windows
+      tag: ${{ github.event.release.tag_name || inputs.tag }}
+
+  attach-linux:
+    name: Attach linux
+    needs: linux
+    if: ${{ !inputs.dry_run }}
+    uses: ./.github/workflows/attach.yml
+    permissions:
+      contents: write
+      id-token: write
+      attestations: write
+    with:
+      artifact: linux
+      tag: ${{ github.event.release.tag_name || inputs.tag }}
+
+  attach-web:
+    name: Attach web
+    needs: web
+    if: ${{ !inputs.dry_run }}
+    uses: ./.github/workflows/attach.yml
+    permissions:
+      contents: write
+      id-token: write
+      attestations: write
+    with:
+      artifact: web
+      tag: ${{ github.event.release.tag_name || inputs.tag }}
