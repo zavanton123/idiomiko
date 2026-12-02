@@ -1,6 +1,5 @@
 package com.idiomiko.core.data.settings
 
-import co.touchlab.kermit.Logger
 import com.sun.jna.Library
 import com.sun.jna.Native
 import com.sun.jna.Pointer
@@ -8,8 +7,11 @@ import com.sun.jna.platform.win32.Crypt32Util
 import com.sun.jna.ptr.IntByReference
 import com.sun.jna.ptr.PointerByReference
 import com.idiomiko.core.data.db.DatabaseDriverFactory
+import com.idiomiko.core.data.runtime.PrivateFiles
 import java.io.File
+import java.net.URLEncoder
 import java.nio.file.Files
+import java.nio.file.StandardCopyOption
 import java.nio.file.attribute.PosixFilePermissions
 import java.util.Base64
 import java.util.prefs.Preferences
@@ -87,9 +89,12 @@ class WindowsDpapiStore(path: String = "com/idiomiko/secure") : SecureStore {
  * The desktop keyring through `secret-tool` (libsecret) when it is installed; otherwise a file
  * in the app's data folder that only the owner can read.
  */
-class LinuxSecretStore(private val app: String = "idiomiko") : SecureStore {
-    private val dir = File(DatabaseDriverFactory.dataDirectory(), "secure")
-    private val hasSecretTool: Boolean by lazy { runCatching { run(listOf("secret-tool", "--version"), null).first == 0 }.getOrDefault(false) }
+class LinuxSecretStore(
+    private val app: String = "idiomiko",
+    private val dir: File = File(DatabaseDriverFactory.dataDirectory(), "secure"),
+    secretTool: Boolean? = null,
+) : SecureStore {
+    private val hasSecretTool: Boolean by lazy { secretTool ?: runCatching { run(listOf("secret-tool", "--version"), null).first == 0 }.getOrDefault(false) }
 
     override val description: String get() = if (hasSecretTool) "kept in the desktop keyring" else "kept in a file only your user can read"
 
@@ -98,7 +103,7 @@ class LinuxSecretStore(private val app: String = "idiomiko") : SecureStore {
             val (code, out) = run(listOf("secret-tool", "lookup", "app", app, "key", key), null)
             return if (code == 0 && out.isNotEmpty()) out else null
         }
-        return File(dir, key).takeIf { it.exists() }?.readText()
+        return file(key).takeIf { it.exists() }?.readText()
     }
 
     override fun put(key: String, value: String) {
@@ -107,16 +112,26 @@ class LinuxSecretStore(private val app: String = "idiomiko") : SecureStore {
             check(code == 0) { "secret-tool could not store the value" }
             return
         }
-        dir.mkdirs()
-        val file = File(dir, key)
-        file.writeText(value)
-        runCatching { Files.setPosixFilePermissions(file.toPath(), PosixFilePermissions.fromString("rw-------")) }
-            .onFailure { Logger.w { "Could not restrict permissions on ${file.absolutePath}" } }
+        val folder = PrivateFiles.folder(dir).toPath()
+        val ownerOnly = if ("posix" in folder.fileSystem.supportedFileAttributeViews()) arrayOf(PosixFilePermissions.asFileAttribute(PosixFilePermissions.fromString("rw-------"))) else emptyArray()
+        val staged = Files.createTempFile(folder, ".", ".tmp", *ownerOnly)
+        try {
+            Files.writeString(staged, value)
+            Files.move(staged, file(key).toPath(), StandardCopyOption.REPLACE_EXISTING, StandardCopyOption.ATOMIC_MOVE)
+        } finally {
+            Files.deleteIfExists(staged)
+        }
     }
 
     override fun remove(key: String) {
         if (hasSecretTool) run(listOf("secret-tool", "clear", "app", app, "key", key), null)
-        File(dir, key).delete()
+        file(key).delete()
+    }
+
+    /** A key's file; a plain key (letters, digits, `.`, `-`, `_`) keeps its own name, as files of earlier versions have. */
+    internal fun file(key: String): File {
+        val name = URLEncoder.encode(key, Charsets.UTF_8)
+        return File(dir, if (name.all { it == '.' }) name.replace(".", "%2E") else name)
     }
 
     /** Runs a command, feeding [input] on stdin so a secret never appears in the process list. */
