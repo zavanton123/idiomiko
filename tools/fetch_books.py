@@ -97,7 +97,8 @@ class WikiText(HTMLParser):
         a = dict(attrs)
         classes = (a.get("class") or "").split()
         ids = a.get("id") or ""
-        skipped = tag in self.SKIP_TAGS or any(c.startswith(self.SKIP_CLASSES) for c in classes) or ids in ("toc", "navigationHeader")
+        hidden = "display:none" in (a.get("style") or "").replace(" ", "").lower()
+        skipped = hidden or tag in self.SKIP_TAGS or any(c.startswith(self.SKIP_CLASSES) for c in classes) or ids in ("toc", "navigationHeader")
         if tag in ("br", "img"):
             if tag == "br" and not self.skipping():
                 self.out.append("\n")
