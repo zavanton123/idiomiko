@@ -1,0 +1,692 @@
+{
+  "language": "et",
+  "books": [
+    {
+      "id": "et-eesti-artiklites",
+      "level": "B1",
+      "title": "Eesti artiklites",
+      "author": "Vikipeedia",
+      "summary": "Thirty-one short encyclopedia entries on Estonia: its towns and islands, bogs and saunas, Midsummer and the song festival, food, folklore and history.",
+      "url": "https://et.wikipedia.org/",
+      "license": "CC BY-SA 4.0",
+      "tags": [
+        "culture",
+        "travel",
+        "history"
+      ],
+      "source": "wikipedia",
+      "pages": [
+        "Eesti",
+        "Eesti keel",
+        "Tallinn",
+        "Tallinna vanalinn",
+        "Vana Toomas",
+        "Tartu",
+        "Pärnu",
+        "Saaremaa",
+        "Hiiumaa",
+        "Muhu",
+        "Kihnu",
+        "Setomaa",
+        "Lahemaa rahvuspark",
+        "Soomaa rahvuspark",
+        "Raba",
+        "Suitsusaun",
+        "Kiiking",
+        "Jaanipäev",
+        "Mardipäev",
+        "Üldlaulupidu",
+        "Eesti rahvarõivad",
+        "Rukkileib",
+        "Kama",
+        "Kratt",
+        "Kalevipoeg",
+        "Lydia Koidula",
+        "Arvo Pärt",
+        "Eesti Vabariigi aastapäev",
+        "Vabadussõda",
+        "Laulev revolutsioon",
+        "Balti kett"
+      ],
+      "drop": [
+        "\\[[a-z]\\]"
+      ],
+      "append": "Allikas: Vikipeedia, vaba entsüklopeedia (https://et.wikipedia.org/), viidatud artiklite sissejuhatused, litsents CC BY-SA 4.0."
+    },
+    {
+      "id": "et-vanapagana-jutud",
+      "level": "B1",
+      "title": "Vanapagana jutud",
+      "author": "Matthias Johann Eisen",
+      "summary": "Thirty-six short folk tales of the Old Devil, the dim-witted giant of Estonian folklore whom farmhands and soldiers always outwit, collected in 1893.",
+      "url": "https://et.wikisource.org/wiki/Wanapagana_jutud",
+      "license": "Public domain",
+      "tags": [
+        "fairy tales",
+        "legends",
+        "humour",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Wanapagana jutud/Wanapagana sündimine",
+        "Wanapagana jutud/Wanapagan sulaseks",
+        "Wanapagana jutud/Wanapagana tänu",
+        "Wanapagana jutud/Wanapagana pulmas",
+        "Wanapagana jutud/Wanapagan pulmas",
+        "Wanapagana jutud/Hans ja wanapagan",
+        "Wanapagana jutud/Wanapagana kukk",
+        "Wanapagana jutud/Wanapagan niitmas",
+        "Wanapagana jutud/Wanapagan heina koormas",
+        "Wanapagana jutud/Wanapagan karbis",
+        "Wanapagana jutud/Wanapagan maadlemas",
+        "Wanapagana jutud/Wanapagan weskes",
+        "Wanapagana jutud/Wanapagan surnukehas",
+        "Wanapagana jutud/Wanapagan kirstus",
+        "Wanapagana jutud/Wanapagan reel",
+        "Wanapagana jutud/Wanapagana silgu ork",
+        "Wanapagana jutud/Wanapagan ja kütt",
+        "Wanapagana jutud/Wanapagan ja Pühalepa kirikuõpetaja",
+        "Wanapagana jutud/Wanapagana hirmutamine",
+        "Wanapagana jutud/Wanapagana kuju",
+        "Wanapagana jutud/Wanapagana tagaajaja",
+        "Wanapagana jutud/Wanapagan ja hunt",
+        "Wanapagana jutud/Wanapagana majas",
+        "Wanapagana jutud/Wanapagana hooste rautamine",
+        "Wanapagana jutud/Wanapagan ja soldat",
+        "Wanapagana jutud/Kudas wanapagan silmast ilma jäi",
+        "Wanapagana jutud/Tori herra põrgusõit",
+        "Wanapagana jutud/Raudkäega kutser",
+        "Wanapagana jutud/Ilus naene",
+        "Wanapagana jutud/Wahetatud laps",
+        "Wanapagana jutud/Wanamoori saunas käimine",
+        "Wanapagana jutud/Laste õnn",
+        "Wanapagana jutud/Noore kurjawaimu kurjad teod",
+        "Wanapagana jutud/Kassi, roti ja lutika sündimine",
+        "Wanapagana jutud/Kihulaste sündimine",
+        "Wanapagana jutud/Hundi loomine"
+      ],
+      "replace": [
+        [
+          "w",
+          "v"
+        ],
+        [
+          "W",
+          "V"
+        ],
+        [
+          "^([^\\n]+)\\n\\n\\d+\\.\\n\\n\\1\\.\\n\\n(?:[^\\n]{3,50}(?:st|lt)(?: \\([^)\\n]*\\)| \\d{4})?\\.\\n\\n)?",
+          "\\1\n\n"
+        ]
+      ],
+      "append": "Allikas: Vikitekstid (https://et.wikisource.org/wiki/Wanapagana_jutud). Teos on avalikus omandis."
+    },
+    {
+      "id": "et-kuninga-jutud",
+      "level": "B1",
+      "title": "Kuninga-jutud",
+      "author": "Matthias Johann Eisen",
+      "summary": "Fifteen Estonian folk tales of kings, princes and princesses and the shepherd boys who marry them, collected by Eisen in 1906.",
+      "url": "https://et.wikisource.org/wiki/Kuninga-jutud",
+      "license": "Public domain",
+      "tags": [
+        "fairy tales",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Kuninga-jutud/Kudas kuninga tütar seitse paari pastlaid ühe ööga ära kulutas",
+        "Kuninga-jutud/Walge karu",
+        "Kuninga-jutud/Kudas hobune peremehe poja kuningaks aitas",
+        "Kuninga-jutud/Kuninga poeg lendamas",
+        "Kuninga-jutud/Kudas karjapoiss kuningaks sai",
+        "Kuninga-jutud/Kudas pime kuninga wäimeheks sai",
+        "Kuninga-jutud/Ime-sõrmus",
+        "Kuninga-jutud/Rebase häätegu",
+        "Kuninga-jutud/Salakirjaga lind",
+        "Kuninga-jutud/Kuninga tütar tallipoisiks",
+        "Kuninga-jutud/Kuld juukstega poiss",
+        "Kuninga-jutud/Hansust poeg ja walge härg",
+        "Kuninga-jutud/Poja amet",
+        "Kuninga-jutud/Lambakarjane kuninga wäimeheks",
+        "Kuninga-jutud/Wigane rätsepp kuninga wäimeheks"
+      ],
+      "replace": [
+        [
+          "w",
+          "v"
+        ],
+        [
+          "W",
+          "V"
+        ],
+        [
+          "^([^\\n]+)\\n\\n\\d+\\.\\n\\n\\1\\.\\n\\n(?:[^\\n]{3,50}(?:st|lt)(?: \\([^)\\n]*\\)| \\d{4})?\\.\\n\\n)?",
+          "\\1\n\n"
+        ]
+      ],
+      "append": "Allikas: Vikitekstid (https://et.wikisource.org/wiki/Kuninga-jutud). Teos on avalikus omandis."
+    },
+    {
+      "id": "et-ennemuistsed-jutud",
+      "level": "B2",
+      "title": "Eesti rahva ennemuistsed jutud",
+      "author": "Friedrich Reinhold Kreutzwald",
+      "summary": "The classic collection of Estonian fairy tales (1866): the gold spinners, the grateful prince, Cinderella's Estonian sister Tuhka-Triinu and the piper Pilli-Tiidu.",
+      "url": "https://et.wikisource.org/wiki/Eesti_rahva_ennemuistsed_jutud",
+      "license": "Public domain",
+      "tags": [
+        "fairy tales",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Eesti rahva ennemuistsed jutud/Kullaketrajad",
+        "Eesti rahva ennemuistsed jutud/Pikkjalg, Osavkäpp ja Teravsilm",
+        "Eesti rahva ennemuistsed jutud/Vaeselapse käsikivi",
+        "Eesti rahva ennemuistsed jutud/Kaksteistkümmend tütart",
+        "Eesti rahva ennemuistsed jutud/Kuidas vaenelaps kogemata leidis õnne",
+        "Eesti rahva ennemuistsed jutud/Kergejalgne kuningatütar",
+        "Eesti rahva ennemuistsed jutud/Puulane ja Tohtlane",
+        "Eesti rahva ennemuistsed jutud/Lopi ja Lapi",
+        "Eesti rahva ennemuistsed jutud/Nupumees",
+        "Eesti rahva ennemuistsed jutud/Härjapõlvlaste riid",
+        "Eesti rahva ennemuistsed jutud/Võllamehikesed",
+        "Eesti rahva ennemuistsed jutud/Tuhka-Triinu",
+        "Eesti rahva ennemuistsed jutud/Kuidas üks kuningatütar seitse aastat oli maganud",
+        "Eesti rahva ennemuistsed jutud/Tark mees taskus",
+        "Eesti rahva ennemuistsed jutud/Tänulik kuningapoeg",
+        "Eesti rahva ennemuistsed jutud/Maa-alused",
+        "Eesti rahva ennemuistsed jutud/Vägev vähk ja ahne naine",
+        "Eesti rahva ennemuistsed jutud/Põhja konn",
+        "Eesti rahva ennemuistsed jutud/Leitud laps",
+        "Eesti rahva ennemuistsed jutud/Õnnemunake",
+        "Eesti rahva ennemuistsed jutud/Kivialuste ristitütar",
+        "Eesti rahva ennemuistsed jutud/Õnne-rublatükk",
+        "Eesti rahva ennemuistsed jutud/Julge rehepapp",
+        "Eesti rahva ennemuistsed jutud/Kuidas üks kuningapoeg karjapoisi-põlves üles kasvas",
+        "Eesti rahva ennemuistsed jutud/Pilli-Tiidu",
+        "Eesti rahva ennemuistsed jutud/Võõrasema",
+        "Eesti rahva ennemuistsed jutud/Küti kadunud õnn",
+        "Eesti rahva ennemuistsed jutud/Paristaja-poeg",
+        "Eesti rahva ennemuistsed jutud/Helde puuraiuja"
+      ],
+      "append": "Allikas: Vikitekstid (https://et.wikisource.org/wiki/Eesti_rahva_ennemuistsed_jutud). Teos on avalikus omandis."
+    },
+    {
+      "id": "et-kevade",
+      "level": "B2",
+      "title": "Kevade",
+      "author": "Oskar Luts",
+      "summary": "Arno starts at the village school of Paunvere among Toots, Kiir, Tali and Teele, in the best-loved Estonian school novel (first part, 1912).",
+      "url": "https://et.wikisource.org/wiki/Kevade_I",
+      "license": "Public domain",
+      "tags": [
+        "novel",
+        "humour",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Kevade I/I",
+        "Kevade I/II",
+        "Kevade I/III",
+        "Kevade I/IV",
+        "Kevade I/V",
+        "Kevade I/VI",
+        "Kevade I/VII",
+        "Kevade I/VIII",
+        "Kevade I/IX",
+        "Kevade I/X",
+        "Kevade I/XI",
+        "Kevade I/XII",
+        "Kevade I/XIII",
+        "Kevade I/XIV",
+        "Kevade I/XV",
+        "Kevade I/XVI",
+        "Kevade I/XVII",
+        "Kevade I/XVIII",
+        "Kevade I/XIX",
+        "Kevade I/XX",
+        "Kevade I/XXI",
+        "Kevade I/XXII",
+        "Kevade I/XXIII"
+      ],
+      "replace": [
+        [
+          "w",
+          "v"
+        ],
+        [
+          "W",
+          "V"
+        ],
+        [
+          "^([IVXL]+)\\n\\n\\1\\.\\n",
+          "\\1\n"
+        ],
+        [
+          "([^\\n])\\n(?=[^\\n])",
+          "\\1 "
+        ],
+        [
+          "([a-zõäöüšž])\\n\\n(?=[a-zõäöüšž])",
+          "\\1 "
+        ]
+      ],
+      "append": "Allikas: Vikitekstid (https://et.wikisource.org/wiki/Kevade_I). Teos on avalikus omandis."
+    },
+    {
+      "id": "et-anija-mehed",
+      "level": "C1",
+      "title": "Kui Anija mehed Tallinnas käisid",
+      "author": "Eduard Vilde",
+      "summary": "Mait Luts, a village boy said to be the baron's son, makes his way among the Germans of old Tallinn, in the second novel of Vilde's trilogy on the peasant unrest of 1858 (1903).",
+      "url": "https://et.wikisource.org/wiki/Kui_Anija_mehed_Tallinnas_käisiwad",
+      "license": "Public domain",
+      "tags": [
+        "novel",
+        "humour",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Kui Anija mehed Tallinnas käisiwad/1",
+        "Kui Anija mehed Tallinnas käisiwad/2",
+        "Kui Anija mehed Tallinnas käisiwad/3",
+        "Kui Anija mehed Tallinnas käisiwad/4",
+        "Kui Anija mehed Tallinnas käisiwad/5",
+        "Kui Anija mehed Tallinnas käisiwad/6",
+        "Kui Anija mehed Tallinnas käisiwad/7",
+        "Kui Anija mehed Tallinnas käisiwad/8",
+        "Kui Anija mehed Tallinnas käisiwad/9",
+        "Kui Anija mehed Tallinnas käisiwad/10",
+        "Kui Anija mehed Tallinnas käisiwad/11",
+        "Kui Anija mehed Tallinnas käisiwad/12",
+        "Kui Anija mehed Tallinnas käisiwad/13",
+        "Kui Anija mehed Tallinnas käisiwad/14",
+        "Kui Anija mehed Tallinnas käisiwad/15",
+        "Kui Anija mehed Tallinnas käisiwad/16",
+        "Kui Anija mehed Tallinnas käisiwad/17",
+        "Kui Anija mehed Tallinnas käisiwad/18",
+        "Kui Anija mehed Tallinnas käisiwad/19",
+        "Kui Anija mehed Tallinnas käisiwad/20",
+        "Kui Anija mehed Tallinnas käisiwad/21",
+        "Kui Anija mehed Tallinnas käisiwad/22",
+        "Kui Anija mehed Tallinnas käisiwad/23"
+      ],
+      "replace": [
+        [
+          "w",
+          "v"
+        ],
+        [
+          "W",
+          "V"
+        ],
+        [
+          "^(\\d+)\\n\\n\\1\\.\\n\\n([^\\n]+?)\\.?\\n",
+          "\\1. \\2\n"
+        ],
+        [
+          "([a-zõäöüšž]|—)\\n\\n(?=[a-zõäöüšž])",
+          "\\1 "
+        ]
+      ],
+      "append": "Allikas: Vikitekstid (https://et.wikisource.org/wiki/Kui_Anija_mehed_Tallinnas_käisiwad). Teos on avalikus omandis."
+    },
+    {
+      "id": "et-minu-sobrad",
+      "level": "C1",
+      "title": "Minu sõbrad",
+      "author": "Ernst Enno",
+      "summary": "Four affectionate portraits of the odd people a boy befriended while growing up at a village inn, by the poet Ernst Enno (1910).",
+      "url": "https://et.wikisource.org/wiki/Minu_sõbrad",
+      "license": "Public domain",
+      "tags": [
+        "short stories",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Minu sõbrad/Minu esimene sõber.",
+        "Minu sõbrad/Roesu Jüri.",
+        "Minu sõbrad/Saare wana.",
+        "Minu sõbrad/Weli Joonatan."
+      ],
+      "replace": [
+        [
+          "w",
+          "v"
+        ],
+        [
+          "W",
+          "V"
+        ],
+        [
+          "([^\\n])\\n(?=[^\\n])",
+          "\\1 "
+        ]
+      ],
+      "append": "Allikas: Vikitekstid (https://et.wikisource.org/wiki/Minu_sõbrad). Teos on avalikus omandis."
+    },
+    {
+      "id": "et-tasuja",
+      "level": "C1",
+      "title": "Tasuja",
+      "author": "Eduard Bornhöhe",
+      "summary": "The young Estonian Jaanus, called the Avenger, leads the uprising of St George's Night against the German knights, in Bornhöhe's historical adventure of 1880.",
+      "url": "https://et.wikisource.org/wiki/Tasuja",
+      "license": "Public domain",
+      "tags": [
+        "novella",
+        "history",
+        "adventure",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Tasuja/I",
+        "Tasuja/II",
+        "Tasuja/III",
+        "Tasuja/IV",
+        "Tasuja/V",
+        "Tasuja/VI",
+        "Tasuja/VII",
+        "Tasuja/VIII",
+        "Tasuja/IX",
+        "Tasuja/X",
+        "Tasuja/XI",
+        "Tasuja/XII",
+        "Tasuja/XIII",
+        "Tasuja/XIV",
+        "Tasuja/XV",
+        "Tasuja/XVI"
+      ],
+      "append": "Allikas: Vikitekstid (https://et.wikisource.org/wiki/Tasuja). Teos on avalikus omandis."
+    },
+    {
+      "id": "et-libahunt",
+      "level": "C1",
+      "title": "Libahunt",
+      "author": "August Kitzberg",
+      "summary": "The farm girl Tiina, daughter of a 'witch', is driven out by the village as a werewolf, in Kitzberg's tragedy of 1912.",
+      "url": "https://et.wikisource.org/wiki/Libahunt",
+      "license": "Public domain",
+      "tags": [
+        "plays",
+        "legends",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Libahunt/Esimene waatus",
+        "Libahunt/Teine waatus",
+        "Libahunt/Kolmas waatus",
+        "Libahunt/Neljas waatus",
+        "Libahunt/Wiies waatus"
+      ],
+      "replace": [
+        [
+          "w",
+          "v"
+        ],
+        [
+          "W",
+          "V"
+        ],
+        [
+          "^(\\w+ vaatus)\\n\\n[A-ZÕÄÖÜ]+ VAATUS\\.\\n",
+          "\\1\n"
+        ],
+        [
+          "^([A-ZÕÄÖÜ][A-ZÕÄÖÜ -]+):$",
+          "\\1"
+        ],
+        [
+          "^:\\n",
+          ""
+        ]
+      ],
+      "append": "Allikas: Vikitekstid (https://et.wikisource.org/wiki/Libahunt). Teos on avalikus omandis."
+    },
+    {
+      "id": "et-korboja-peremees",
+      "level": "C1",
+      "title": "Kõrboja peremees",
+      "author": "A. H. Tammsaare",
+      "summary": "The proud, one-eyed Katku Villu and Anna, the mistress of the Kõrboja farm, cannot bring themselves to love openly, in Tammsaare's novel of 1922.",
+      "url": "https://et.wikisource.org/wiki/Kõrboja_peremees",
+      "license": "Public domain",
+      "tags": [
+        "novel",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Kõrboja peremees/1",
+        "Kõrboja peremees/2",
+        "Kõrboja peremees/3",
+        "Kõrboja peremees/4",
+        "Kõrboja peremees/5",
+        "Kõrboja peremees/6",
+        "Kõrboja peremees/7",
+        "Kõrboja peremees/8",
+        "Kõrboja peremees/9",
+        "Kõrboja peremees/10",
+        "Kõrboja peremees/11",
+        "Kõrboja peremees/12",
+        "Kõrboja peremees/13",
+        "Kõrboja peremees/14",
+        "Kõrboja peremees/15",
+        "Kõrboja peremees/16",
+        "Kõrboja peremees/17",
+        "Kõrboja peremees/18",
+        "Kõrboja peremees/19",
+        "Kõrboja peremees/20",
+        "Kõrboja peremees/21",
+        "Kõrboja peremees/22",
+        "Kõrboja peremees/23"
+      ],
+      "append": "Allikas: Vikitekstid (https://et.wikisource.org/wiki/Kõrboja_peremees). Teos on avalikus omandis."
+    },
+    {
+      "id": "et-maekula-piimamees",
+      "level": "C1",
+      "title": "Mäeküla piimamees",
+      "author": "Eduard Vilde",
+      "summary": "The poor farmer Tõnu sells his wife's favours to the manor lord for the right to deliver its milk, in Vilde's psychological novel of 1916.",
+      "url": "https://et.wikisource.org/wiki/Mäeküla_piimamees",
+      "license": "Public domain",
+      "tags": [
+        "novel",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Mäeküla piimamees/Esimene peatükk",
+        "Mäeküla piimamees/Teine peatükk",
+        "Mäeküla piimamees/Kolmas peatükk",
+        "Mäeküla piimamees/Neljas peatükk",
+        "Mäeküla piimamees/Viies peatükk",
+        "Mäeküla piimamees/Kuues peatükk",
+        "Mäeküla piimamees/Seitsmes peatükk",
+        "Mäeküla piimamees/Kaheksas peatükk",
+        "Mäeküla piimamees/Üheksas peatükk",
+        "Mäeküla piimamees/Kümnes peatükk",
+        "Mäeküla piimamees/Üheteistkümnes peatükk",
+        "Mäeküla piimamees/Kaheteistkümnes peatükk",
+        "Mäeküla piimamees/Kolmeteistkümnes peatükk",
+        "Mäeküla piimamees/Neljateistkümnes peatükk",
+        "Mäeküla piimamees/Viieteistkümnes peatükk",
+        "Mäeküla piimamees/Kuueteistkümnes peatükk"
+      ],
+      "append": "Allikas: Vikitekstid (https://et.wikisource.org/wiki/Mäeküla_piimamees). Teos on avalikus omandis."
+    },
+    {
+      "id": "et-mahtra-soda",
+      "level": "C2",
+      "title": "Mahtra sõda",
+      "author": "Eduard Vilde",
+      "summary": "The peasants of Mahtra manor rise against serfdom in 1858, in the first novel of Vilde's historical trilogy (1902).",
+      "url": "https://et.wikisource.org/wiki/Mahtra_sõda",
+      "license": "Public domain",
+      "tags": [
+        "novel",
+        "history",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Mahtra sõda/1",
+        "Mahtra sõda/2",
+        "Mahtra sõda/3",
+        "Mahtra sõda/4",
+        "Mahtra sõda/5",
+        "Mahtra sõda/6",
+        "Mahtra sõda/7",
+        "Mahtra sõda/8",
+        "Mahtra sõda/9",
+        "Mahtra sõda/10",
+        "Mahtra sõda/11",
+        "Mahtra sõda/12",
+        "Mahtra sõda/13",
+        "Mahtra sõda/14",
+        "Mahtra sõda/15",
+        "Mahtra sõda/16",
+        "Mahtra sõda/17",
+        "Mahtra sõda/18",
+        "Mahtra sõda/19",
+        "Mahtra sõda/20",
+        "Mahtra sõda/21",
+        "Mahtra sõda/22",
+        "Mahtra sõda/23",
+        "Mahtra sõda/24",
+        "Mahtra sõda/25",
+        "Mahtra sõda/26",
+        "Mahtra sõda/27",
+        "Mahtra sõda/28",
+        "Mahtra sõda/29",
+        "Mahtra sõda/30",
+        "Mahtra sõda/31"
+      ],
+      "replace": [
+        [
+          "w",
+          "v"
+        ],
+        [
+          "W",
+          "V"
+        ],
+        [
+          "^(\\d+)\\n\\n\\1\\.\\n\\n([^\\n]+?)\\.?\\n",
+          "\\1. \\2\n"
+        ],
+        [
+          "([^\\n])\\n(?=[^\\n])",
+          "\\1 "
+        ]
+      ],
+      "append": "Allikas: Vikitekstid (https://et.wikisource.org/wiki/Mahtra_sõda). Teos on avalikus omandis."
+    },
+    {
+      "id": "et-tode-ja-oigus",
+      "level": "C2",
+      "title": "Tõde ja õigus I",
+      "author": "A. H. Tammsaare",
+      "summary": "Andres and Krõõt start their life on the stony Vargamäe farm beside a quarrelsome neighbour, in the first volume (1926) of Estonia's great novel.",
+      "url": "https://et.wikisource.org/wiki/Tõde_ja_õigus_I",
+      "license": "Public domain",
+      "tags": [
+        "novel",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Tõde ja õigus I/I",
+        "Tõde ja õigus I/II",
+        "Tõde ja õigus I/III",
+        "Tõde ja õigus I/IV",
+        "Tõde ja õigus I/V",
+        "Tõde ja õigus I/VI",
+        "Tõde ja õigus I/VII",
+        "Tõde ja õigus I/VIII",
+        "Tõde ja õigus I/IX",
+        "Tõde ja õigus I/X",
+        "Tõde ja õigus I/XI",
+        "Tõde ja õigus I/XII",
+        "Tõde ja õigus I/XIII",
+        "Tõde ja õigus I/XIV",
+        "Tõde ja õigus I/XV",
+        "Tõde ja õigus I/XVI",
+        "Tõde ja õigus I/XVII",
+        "Tõde ja õigus I/XVIII",
+        "Tõde ja õigus I/XIX",
+        "Tõde ja õigus I/XX",
+        "Tõde ja õigus I/XXI",
+        "Tõde ja õigus I/XXII",
+        "Tõde ja õigus I/XXIII",
+        "Tõde ja õigus I/XXIV",
+        "Tõde ja õigus I/XXV",
+        "Tõde ja õigus I/XXVI",
+        "Tõde ja õigus I/XXVII",
+        "Tõde ja õigus I/XXVIII",
+        "Tõde ja õigus I/XXIX",
+        "Tõde ja õigus I/XXX",
+        "Tõde ja õigus I/XXXI",
+        "Tõde ja õigus I/XXXII",
+        "Tõde ja õigus I/XXXIII",
+        "Tõde ja õigus I/XXXIV",
+        "Tõde ja õigus I/XXXV",
+        "Tõde ja õigus I/XXXVI",
+        "Tõde ja õigus I/XXXVII",
+        "Tõde ja õigus I/XXXVIII",
+        "Tõde ja õigus I/XXXIX"
+      ],
+      "append": "Allikas: Vikitekstid (https://et.wikisource.org/wiki/Tõde_ja_õigus_I). Teos on avalikus omandis."
+    },
+    {
+      "id": "et-kalevipoeg",
+      "level": "C2",
+      "title": "Kalevipoeg",
+      "author": "Friedrich Reinhold Kreutzwald",
+      "summary": "The first five songs of the Estonian national epic in verse: the birth of Kalev's son, his mother's death and his search for her across the sea.",
+      "url": "https://et.wikisource.org/wiki/Kalevipoeg",
+      "license": "Public domain",
+      "tags": [
+        "poetry",
+        "legends",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Kalevipoeg/I",
+        "Kalevipoeg/II",
+        "Kalevipoeg/III",
+        "Kalevipoeg/IV",
+        "Kalevipoeg/V"
+      ],
+      "replace": [
+        [
+          "^\\d+ ?(?=\\S)",
+          ""
+        ],
+        [
+          "\\[([^\\]\\n]*)\\]",
+          "\\1"
+        ],
+        [
+          "^[IVX]+\\n\\n(\\w+ lugu)$",
+          "\\1."
+        ],
+        [
+          "([^.!?\\n])\\n\\n(?=\\S)",
+          "\\1\n"
+        ]
+      ],
+      "append": "Allikas: Vikitekstid (https://et.wikisource.org/wiki/Kalevipoeg). Teos on avalikus omandis."
+    }
+  ]
+}

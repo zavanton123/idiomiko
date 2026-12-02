@@ -118,6 +118,14 @@ object BookPacks {
             downloadSize = 1_251_377,
         ),
         BookPack(
+            id = "books-et",
+            languageCode = "et",
+            title = "Estonian",
+            summary = "Authentic texts from B1 to C2: Wikipedia reads on Estonia, folk and fairy tales collected by Eisen and Kreutzwald, Luts's Kevade, the novels of Vilde and Tammsaare, and the national epic Kalevipoeg.",
+            url = "$BASE_URL/books-et.sqlite.gzip",
+            downloadSize = 1_785_290,
+        ),
+        BookPack(
             id = "books-fi",
             languageCode = "fi",
             title = "Finnish",
