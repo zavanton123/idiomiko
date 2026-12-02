@@ -133,6 +133,14 @@ object BookPacks {
             url = "$BASE_URL/books-ru.sqlite.gzip",
             downloadSize = 946_034,
         ),
+        BookPack(
+            id = "books-sv",
+            languageCode = "sv",
+            title = "Swedish",
+            summary = "Authentic texts from A1 to C2: picture books, Elsa Beskow, fairy tales and folk tales, Wikipedia reads, and the stories and novels of Selma Lagerlöf, Hjalmar Söderberg and August Strindberg.",
+            url = "$BASE_URL/books-sv.sqlite.gzip",
+            downloadSize = 836_984,
+        ),
     )
 
     fun forLanguage(code: String): List<BookPack> = all.filter { it.languageCode == code }

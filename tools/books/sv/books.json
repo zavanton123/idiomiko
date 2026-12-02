@@ -1,0 +1,533 @@
+{
+ "language": "sv",
+ "books": [
+  {
+   "id": "sv-forsta-berattelser",
+   "level": "A1",
+   "title": "Första berättelser",
+   "author": "StoryWeaver",
+   "summary": "Eight very short picture-book stories for first readers: two boys and a clever fish, a fat king and his thin dog, a girl who is not afraid of the dark and a cat who is to blame for everything.",
+   "url": "https://storyweaver.org.in/",
+   "license": "CC BY 4.0",
+   "tags": [
+    "children",
+    "story"
+   ],
+   "source": "storyweaver",
+   "files": [
+    "6ad096f9d6775b5a0325977606355bfa",
+    "93d4f0f1931d4ff2a4b86ce6366e26af",
+    "dde7badab9c24c0886d51fb3069de570",
+    "e9363845e703ae542eb4063b3a543f29",
+    "56f61fd3a8c7075eb12e7c923536d67a",
+    "05c38ccef468b3d67a1a138417f49f0b",
+    "074e995d06c95397e3d9cc35ac39545e",
+    "93111d357132145d33d5a90014c2cbe9"
+   ],
+   "drop": [
+    "^Story Attribution:[\\s\\S]*?(?=^\\(StoryWeaver, Pratham Books)",
+    "^Läs dessa meningar om aktiviteter\\.[^\\n]*\\n+Jag tycker om att cykla\\.\\n+Jag tycker om att klättra\\.\\n",
+    "​"
+   ],
+   "replace": [
+    [
+     "trejde",
+     "tredje"
+    ],
+    [
+     "Men jag är får inte",
+     "Men jag får inte"
+    ],
+    [
+     "har hennes bröder sönder",
+     "slår hennes bröder sönder"
+    ]
+   ]
+  },
+  {
+   "id": "sv-beskow",
+   "level": "A2",
+   "title": "Olles skidfärd och Resan till landet Längesen",
+   "author": "Elsa Beskow",
+   "summary": "Two picture-book tales by Elsa Beskow: little Olle skis into the winter forest to visit King Winter, and two children fly on a dragon-shaped log to the land of long ago.",
+   "url": "https://sv.wikisource.org/wiki/Författare:Elsa_Beskow",
+   "license": "Public domain",
+   "tags": [
+    "children",
+    "fairy tales",
+    "classic"
+   ],
+   "source": "wikisource",
+   "pages": [
+    "Olles skidfärd",
+    "Resan till landet Längesen"
+   ],
+   "replace": [
+    [
+     "([^\\n])\\n(?=[^\\n])",
+     "\\1 "
+    ],
+    [
+     "  +",
+     " "
+    ],
+    [
+     "^Saga af Elsa Beskow\\n+",
+     ""
+    ],
+    [
+     "^RESAN TILL LANDET LÄNGESEN\\n+BILDERBOK AV\\n+ELSA BESKOW\\n+Uppsala och Stockholm[^\\n]*\\n+et var",
+     "Det var"
+    ],
+    [
+     "^Uppsala 1923\\.[^\\n]*\\n+Pris kr[^\\n]*",
+     ""
+    ]
+   ]
+  },
+  {
+   "id": "sv-nyblom-sagor",
+   "level": "B1",
+   "title": "Helena Nybloms sagor",
+   "author": "Helena Nyblom",
+   "summary": "Nine fairy tales of 1907 about trolls, princesses, a fiddler, a boy who wanted to see trolls and a little bubble in the sea.",
+   "url": "https://www.gutenberg.org/ebooks/53173",
+   "license": "Public domain",
+   "tags": [
+    "fairy tales",
+    "classic"
+   ],
+   "source": "gutenberg",
+   "gutenberg": 53173,
+   "from": "^Han som försvor sig\\.$",
+   "to": "^-{20,}\\n+INNEHÅLL",
+   "replace": [
+    [
+     "¯([^¯\\n]*)¯",
+     "\\1"
+    ],
+    [
+     "=([^=\\n]+)=",
+     "\\1"
+    ]
+   ]
+  },
+  {
+   "id": "sv-folkhumor",
+   "level": "B1",
+   "title": "Folkhumor",
+   "author": "Elias Grip",
+   "summary": "Fifteen merry folk tales retold for young and old in 1916: clever Kajsa, a farmer who became a doctor, a magic stick and a pot of wits.",
+   "url": "https://www.gutenberg.org/ebooks/76487",
+   "license": "Public domain",
+   "tags": [
+    "fairy tales",
+    "humour",
+    "classic"
+   ],
+   "source": "gutenberg",
+   "gutenberg": 76487,
+   "from": "^KÖPMAN STUUT\\.$",
+   "to": "^DE TVÅ BRÖDERNA\\.$"
+  },
+  {
+   "id": "sv-sverige-artiklar",
+   "level": "B1",
+   "title": "Sverige i artiklar",
+   "author": "Wikipedia",
+   "summary": "Short encyclopedia entries on Sweden: Stockholm and its islands, Lapland and the Sami, midsummer, Lucia and fika, the Vasa ship, the Vikings, Nobel, Astrid Lindgren and ABBA.",
+   "url": "https://sv.wikipedia.org/",
+   "license": "CC BY-SA 4.0",
+   "tags": [
+    "culture",
+    "travel",
+    "history"
+   ],
+   "source": "wikipedia",
+   "pages": [
+    "Stockholm",
+    "Gamla stan",
+    "Göteborg",
+    "Malmö",
+    "Gotland",
+    "Visby",
+    "Öland",
+    "Kiruna",
+    "Kebnekaise",
+    "Vänern",
+    "Midsommar",
+    "Valborgsmässoafton",
+    "Lucia",
+    "Kräftskiva",
+    "Fika",
+    "Kanelbulle",
+    "Smörgåsbord",
+    "Dalahäst",
+    "Vasaloppet",
+    "Regalskeppet Vasa",
+    "Vikingatiden",
+    "Gustav Vasa",
+    "Alfred Nobel",
+    "Nobelpriset",
+    "Astrid Lindgren",
+    "Pippi Långstrump",
+    "Selma Lagerlöf",
+    "ABBA",
+    "Ikea"
+   ],
+   "drop": [
+    "^För andra betydelser, se [^\\n]*\\n?"
+   ],
+   "replace": [
+    [
+     "\\[[^\\]\\n]*\\],? ?",
+     ""
+    ],
+    [
+     " ?\\(\\)",
+     ""
+    ],
+    [
+     "\\(; ",
+     "("
+    ],
+    [
+     "\\( ",
+     "("
+    ],
+    [
+     "  +",
+     " "
+    ]
+   ],
+   "append": "Källa: Wikipedia (https://sv.wikipedia.org), licens CC BY-SA 4.0."
+  },
+  {
+   "id": "sv-nils-holgersson",
+   "level": "B2",
+   "title": "Nils Holgerssons underbara resa genom Sverige",
+   "author": "Selma Lagerlöf",
+   "summary": "The first chapters of Selma Lagerlöf's 1906 classic: naughty Nils is shrunk by an elf and flies across Sweden on the back of a goose.",
+   "url": "https://sv.wikisource.org/wiki/Nils_Holgerssons_underbara_resa_genom_Sverige",
+   "license": "Public domain",
+   "tags": [
+    "novel",
+    "children",
+    "adventure",
+    "animals",
+    "classic"
+   ],
+   "source": "wikisource",
+   "headings": false,
+   "pages": [
+    "Nils Holgerssons underbara resa genom Sverige/1",
+    "Nils Holgerssons underbara resa genom Sverige/2",
+    "Nils Holgerssons underbara resa genom Sverige/3",
+    "Nils Holgerssons underbara resa genom Sverige/4",
+    "Nils Holgerssons underbara resa genom Sverige/5",
+    "Nils Holgerssons underbara resa genom Sverige/6",
+    "Nils Holgerssons underbara resa genom Sverige/7",
+    "Nils Holgerssons underbara resa genom Sverige/8",
+    "Nils Holgerssons underbara resa genom Sverige/9",
+    "Nils Holgerssons underbara resa genom Sverige/10",
+    "Nils Holgerssons underbara resa genom Sverige/11",
+    "Nils Holgerssons underbara resa genom Sverige/12",
+    "Nils Holgerssons underbara resa genom Sverige/13",
+    "Nils Holgerssons underbara resa genom Sverige/14"
+   ],
+   "replace": [
+    [
+     "([^\\n])\\n(?=[^\\n])",
+     "\\1 "
+    ],
+    [
+     "  +",
+     " "
+    ],
+    [
+     "^([A-ZÅÄÖ][A-ZÅÄÖ ,\\-]+\\.) ?((Måndag|Tisdag|Onsdag|Torsdag|Fredag|Lördag|Söndag) \\d+ \\w+\\.)",
+     "\\1\\n\\n\\2"
+    ]
+   ]
+  },
+  {
+   "id": "sv-saga-om-en-saga",
+   "level": "B2",
+   "title": "En saga om en saga och andra sagor",
+   "author": "Selma Lagerlöf",
+   "summary": "Nine tales and legends by Selma Lagerlöf (1908), among them the Christmas rose legend and the girl from Stormyrtorpet.",
+   "url": "https://sv.wikisource.org/wiki/En_saga_om_en_saga_och_andra_sagor",
+   "license": "Public domain",
+   "tags": [
+    "short stories",
+    "legends",
+    "classic"
+   ],
+   "source": "wikisource",
+   "pages": [
+    "En saga om en saga",
+    "Tösen från Stormyrtorpet",
+    "Silvergruvan",
+    "Legenden om julrosorna",
+    "Bröllopsmarschen",
+    "Spelmannen (Lagerlöf)",
+    "En sägen från Jerusalem",
+    "Varför påven blev så gammal",
+    "Luftballongen"
+   ],
+   "drop": [
+    "^Spelmannen \\(Lagerlöf\\)\\n"
+   ],
+   "replace": [
+    [
+     "([^\\n])\\n(?=[^\\n])",
+     "\\1 "
+    ],
+    [
+     "  +",
+     " "
+    ]
+   ]
+  },
+  {
+   "id": "sv-historietter",
+   "level": "B2",
+   "title": "Historietter",
+   "author": "Hjalmar Söderberg",
+   "summary": "Twenty short, ironic Stockholm stories of 1898, among them The Fur Coat and A Cup of Tea.",
+   "url": "https://sv.wikisource.org/wiki/Historietter",
+   "license": "Public domain",
+   "tags": [
+    "short stories",
+    "classic"
+   ],
+   "source": "wikisource",
+   "pages": [
+    "Historietter/Tuschritningen",
+    "Historietter/Drömmen om evigheten",
+    "Historietter/Nattvardens sakrament",
+    "Historietter/Sotarfrun",
+    "Historietter/Pelsen",
+    "Historietter/Kyrkofadern Papinianus",
+    "Historietter/Vox populi",
+    "Historietter/Skuggan",
+    "Historietter/Spleen",
+    "Historietter/En kopp te",
+    "Historietter/Kronärtskockan",
+    "Historietter/Sann historia",
+    "Historietter/Syndens lön",
+    "Historietter/Duggregnet",
+    "Historietter/Historieläraren",
+    "Historietter/Registratorn",
+    "Historietter/Gycklaren",
+    "Historietter/Mardröm",
+    "Historietter/Att döda",
+    "Historietter/En herrelös hund"
+   ],
+   "replace": [
+    [
+     "([^\\n])\\n(?=[^\\n])",
+     "\\1 "
+    ],
+    [
+     "  +",
+     " "
+    ]
+   ]
+  },
+  {
+   "id": "sv-hemsoborna",
+   "level": "C1",
+   "title": "Hemsöborna",
+   "author": "August Strindberg",
+   "summary": "Carlsson, a farmhand from Värmland, comes to run a widow's farm on an island in the Stockholm archipelago, in Strindberg's comic novel of 1887.",
+   "url": "https://www.gutenberg.org/ebooks/30078",
+   "license": "Public domain",
+   "tags": [
+    "novel",
+    "humour",
+    "classic"
+   ],
+   "source": "gutenberg",
+   "gutenberg": 30078,
+   "from": "^FÖRSTA KAPITLET\\.$",
+   "replace": [
+    [
+     "^-- ?",
+     "— "
+    ],
+    [
+     " ?-- ?",
+     " — "
+    ],
+    [
+     "  +",
+     " "
+    ]
+   ]
+  },
+  {
+   "id": "sv-doktor-glas",
+   "level": "C1",
+   "title": "Doktor Glas",
+   "author": "Hjalmar Söderberg",
+   "summary": "The diary of a Stockholm doctor through one hot summer, as he is drawn into the unhappy marriage of a pastor's young wife (1905).",
+   "url": "https://sv.wikisource.org/wiki/Doktor_Glas",
+   "license": "Public domain",
+   "tags": [
+    "novel",
+    "classic"
+   ],
+   "source": "wikisource",
+   "headings": false,
+   "pages": [
+    "Doktor Glas/12 juni",
+    "Doktor Glas/14 juni",
+    "Doktor Glas/15 juni",
+    "Doktor Glas/18 juni",
+    "Doktor Glas/19 juni",
+    "Doktor Glas/21 juni",
+    "Doktor Glas/22 juni",
+    "Doktor Glas/23 juni",
+    "Doktor Glas/28 juni",
+    "Doktor Glas/2 juli",
+    "Doktor Glas/5 juli",
+    "Doktor Glas/6 juli på morgonen",
+    "Doktor Glas/7 juli",
+    "Doktor Glas/9 juli",
+    "Doktor Glas/10 juli",
+    "Doktor Glas/11 juli",
+    "Doktor Glas/13 juli",
+    "Doktor Glas/14 juli",
+    "Doktor Glas/17 juli",
+    "Doktor Glas/24 juli",
+    "Doktor Glas/25 juli",
+    "Doktor Glas/26 juli",
+    "Doktor Glas/2 augusti",
+    "Doktor Glas/3 augusti",
+    "Doktor Glas/7 augusti",
+    "Doktor Glas/8 augusti",
+    "Doktor Glas/9 augusti",
+    "Doktor Glas/10 augusti",
+    "Doktor Glas/12 augusti",
+    "Doktor Glas/13 augusti",
+    "Doktor Glas/14 augusti",
+    "Doktor Glas/17 augusti",
+    "Doktor Glas/21 augusti",
+    "Doktor Glas/22 augusti",
+    "Doktor Glas/23 augusti",
+    "Doktor Glas/24 augusti",
+    "Doktor Glas/25 augusti",
+    "Doktor Glas/27 augusti",
+    "Doktor Glas/28 augusti",
+    "Doktor Glas/4 september",
+    "Doktor Glas/7 september",
+    "Doktor Glas/9 september",
+    "Doktor Glas/20 september",
+    "Doktor Glas/7 oktober"
+   ],
+   "replace": [
+    [
+     "([^\\n])\\n(?=[^\\n])",
+     "\\1 "
+    ],
+    [
+     "  +",
+     " "
+    ]
+   ]
+  },
+  {
+   "id": "sv-gosta-berling",
+   "level": "C2",
+   "title": "Gösta Berlings saga",
+   "author": "Selma Lagerlöf",
+   "summary": "The first chapters of Selma Lagerlöf's debut novel of 1891: a defrocked priest and the merry cavaliers of Ekeby in old Värmland.",
+   "url": "https://sv.wikisource.org/wiki/Gösta_Berlings_saga",
+   "license": "Public domain",
+   "tags": [
+    "novel",
+    "classic"
+   ],
+   "source": "wikisource",
+   "headings": false,
+   "pages": [
+    "Gösta Berlings saga/Kapitel 01",
+    "Gösta Berlings saga/Kapitel 02",
+    "Gösta Berlings saga/Kapitel 03",
+    "Gösta Berlings saga/Kapitel 04",
+    "Gösta Berlings saga/Kapitel 05",
+    "Gösta Berlings saga/Kapitel 06",
+    "Gösta Berlings saga/Kapitel 07",
+    "Gösta Berlings saga/Kapitel 08",
+    "Gösta Berlings saga/Kapitel 09",
+    "Gösta Berlings saga/Kapitel 10",
+    "Gösta Berlings saga/Kapitel 11",
+    "Gösta Berlings saga/Kapitel 12"
+   ],
+   "replace": [
+    [
+     "([^\\n])\\n(?=[^\\n])",
+     "\\1 "
+    ],
+    [
+     "  +",
+     " "
+    ]
+   ]
+  },
+  {
+   "id": "sv-roda-rummet",
+   "level": "C2",
+   "title": "Röda rummet",
+   "author": "August Strindberg",
+   "summary": "The first half of Strindberg's breakthrough novel of 1879: young Arvid Falk leaves his civil-service post for the artists and journalists of Stockholm.",
+   "url": "https://sv.wikisource.org/wiki/Röda_rummet",
+   "license": "Public domain",
+   "tags": [
+    "novel",
+    "humour",
+    "classic"
+   ],
+   "source": "wikisource",
+   "pages": [
+    "Röda rummet/Kapitel 1",
+    "Röda rummet/Kapitel 2",
+    "Röda rummet/Kapitel 3",
+    "Röda rummet/Kapitel 4",
+    "Röda rummet/Kapitel 5",
+    "Röda rummet/Kapitel 6",
+    "Röda rummet/Kapitel 7",
+    "Röda rummet/Kapitel 8",
+    "Röda rummet/Kapitel 9",
+    "Röda rummet/Kapitel 10",
+    "Röda rummet/Kapitel 11",
+    "Röda rummet/Kapitel 12",
+    "Röda rummet/Kapitel 13",
+    "Röda rummet/Kapitel 14"
+   ],
+   "replace": [
+    [
+     "([^\\n])\\n(?=[^\\n])",
+     "\\1 "
+    ],
+    [
+     "  +",
+     " "
+    ],
+    [
+     "^- ",
+     "— "
+    ],
+    [
+     " - ",
+     " — "
+    ],
+    [
+     " -$",
+     " —"
+    ]
+   ]
+  }
+ ]
+}
