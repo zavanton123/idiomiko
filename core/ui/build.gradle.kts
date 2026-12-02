@@ -16,6 +16,7 @@ kotlin {
             api(libs.jetbrains.navigation.compose)
             api(libs.kotlinx.collections.immutable)
             implementation(libs.kotlinx.serialization.json)
+            implementation(libs.ktor.http)
             implementation(libs.kermit)
             implementation(libs.filekit.dialogs.compose)
         }

@@ -28,6 +28,7 @@ import com.idiomiko.core.domain.repository.LanguageRepository
 import com.idiomiko.core.domain.settings.SettingsRepository
 import com.idiomiko.core.ui.media.VideoController
 import com.idiomiko.core.ui.media.VideoProblem
+import com.idiomiko.core.ui.media.WebLinks
 import com.idiomiko.core.ui.media.YouTubeCaptions
 import com.idiomiko.core.ui.media.YouTubeDetails
 import com.idiomiko.core.ui.media.YouTubeTrack
@@ -204,7 +205,7 @@ class AddVideoViewModel(
 
     /** The video's address was typed or pasted: kept when it is a web address. */
     fun setLinkInput(text: String) {
-        val url = webAddress(text)
+        val url = WebLinks.webAddress(text)
         _state.update { s ->
             s.copy(
                 link = s.link.copy(input = text, url = url),
@@ -226,7 +227,7 @@ class AddVideoViewModel(
 
     /** Fetches the subtitles (or their translation) from the address typed for them. */
     fun fetchSubtitles(asTranslation: Boolean) {
-        val url = webAddress(if (asTranslation) state.value.link.translationUrl else state.value.link.subtitlesUrl)
+        val url = WebLinks.webAddress(if (asTranslation) state.value.link.translationUrl else state.value.link.subtitlesUrl)
         if (url == null) {
             _state.update { it.copy(error = "This is not a web address.") }
             return
@@ -402,9 +403,6 @@ class AddVideoViewModel(
             fun matches(track: YouTubeTrack) = languageCode != null && track.languageCode.substringBefore('-').equals(languageCode, ignoreCase = true)
             return tracks.firstOrNull { matches(it) && !it.automatic } ?: tracks.firstOrNull { matches(it) } ?: tracks.firstOrNull()
         }
-
-        /** [text] as an http(s) address, or null. */
-        fun webAddress(text: String): String? = text.trim().takeIf { Regex("""^https?://[^\s/]+\.[^\s]+$""", RegexOption.IGNORE_CASE).matches(it) }
 
         /** A title from a video's address: its file's name, without the extension. */
         fun titleOf(url: String?): String? = url?.substringBefore('?')?.substringBefore('#')?.trimEnd('/')?.substringAfterLast('/')
