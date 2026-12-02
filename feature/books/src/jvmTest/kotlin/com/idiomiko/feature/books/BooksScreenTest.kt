@@ -131,6 +131,16 @@ class BooksScreenTest {
         onNodeWithText("—").assertExists()
     }
 
+    /** Continue goes on with what was read last and not finished: a news article read since the book, though it is not listed with them. */
+    @Test
+    fun continueGoesOnWithAnArticleReadSinceTheBook() {
+        val article = book(9, "O lobo volta", 1, 1, 200, 1.minutes, finished = false, unknownPercent = 20)
+        val state = BooksUiState(loading = false, books = books, articles = listOf(article))
+        assertEquals("O lobo volta", state.continueWith?.title)
+        assertEquals("Long text", state.copy(articles = listOf(article.copy(isCompleted = true))).continueWith?.title, "a finished article leaves the book")
+        assertTrue(state.filteredBooks.none { it.id == 9L }, "articles stay out of the books list")
+    }
+
     /** A filter matching only the book on the Continue card still lists it in the table. */
     @Test
     fun aFilterMatchingOnlyTheContinuedBookListsIt() = runDesktopComposeUiTest(width = 1600, height = 1000) {

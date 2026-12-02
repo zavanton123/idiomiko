@@ -89,6 +89,8 @@ data class BooksUiState(
     val loading: Boolean = true,
     val archived: Boolean = false,
     val books: List<BookListItem> = emptyList(),
+    /** The news and wiki articles opened in the language, which the Continue card can go on with too. */
+    val articles: List<BookListItem> = emptyList(),
     val languages: List<Language> = emptyList(),
     val currentLanguageId: Long = 0,
     val search: String = "",
@@ -134,9 +136,9 @@ data class BooksUiState(
             }
         }
 
-    /** The book being read most recently, to go on with. */
+    /** The book, or news or wiki article, being read most recently, to go on with. */
     val continueWith: BookListItem?
-        get() = books.filter { it.readingStatus == ReadingStatus.READING }.maxByOrNull { it.lastOpened ?: Instant.DISTANT_PAST }
+        get() = (books + articles).filter { it.readingStatus == ReadingStatus.READING }.maxByOrNull { it.lastOpened ?: Instant.DISTANT_PAST }
 
     /** Every tag the listed books have, the most used first. */
     val availableTags: List<String>
@@ -179,8 +181,8 @@ class BooksViewModel(
         languages.observeAll(),
         settings.settings,
         combine(search, selected, tagFilter, ::Triple),
-        combine(options, packs.packs, ::Pair),
-    ) { bookList, languageList, prefs, (query, ticked, tagChoice), (opts, packStates) ->
+        combine(options, packs.packs, books.observeNewsArticles(), ::Triple),
+    ) { bookList, languageList, prefs, (query, ticked, tagChoice), (opts, packStates, articleList) ->
         val currentLanguageId = if (languageList.any { it.id == prefs.currentLanguageId }) prefs.currentLanguageId else 0
         // The page lists the books of the language being learned.
         val listed = if (currentLanguageId == 0L) bookList else bookList.filter { it.languageId == currentLanguageId }
@@ -190,6 +192,7 @@ class BooksViewModel(
             loading = false,
             archived = archived,
             books = listed,
+            articles = articleList.filter { currentLanguageId == 0L || it.languageId == currentLanguageId },
             // Tags only another language's books have do not hide this one's.
             tags = tagChoice.tags.filterTo(linkedSetOf()) { tag -> listed.any { tag in it.tags } },
             matchAllTags = tagChoice.matchAll,

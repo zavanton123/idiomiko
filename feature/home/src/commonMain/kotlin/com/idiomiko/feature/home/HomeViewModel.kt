@@ -116,14 +116,16 @@ class HomeViewModel(
     val state: StateFlow<HomeUiState> = settings.settings.map { it.currentLanguageId }.distinctUntilChanged()
         .flatMapLatest { id ->
             val language = languages.getById(id)
-            val base = combine(courses.observeCourses(id), books.observeBooks(archived = false), flashcards.observeDueCount(), refreshes, error) { courseList, bookList, due, _, problem ->
+            val texts = combine(books.observeBooks(archived = false), books.observeNewsArticles(), ::Pair)
+            val base = combine(courses.observeCourses(id), texts, flashcards.observeDueCount(), refreshes, error) { courseList, (bookList, articles), due, _, problem ->
                 Loaded(
                     HomeUiState(
                         loading = false,
                         languageName = language?.name.orEmpty(),
                         course = courseToContinue(courseList),
                         finishedCourse = courseFinished(courseList),
-                        book = bookList.filter { it.languageId == id && it.lastOpened != null && !it.isCompleted }.maxByOrNull { it.lastOpened ?: Instant.DISTANT_PAST },
+                        // The book, or news or wiki article, read last and not finished.
+                        book = (bookList + articles).filter { it.languageId == id && it.lastOpened != null && !it.isCompleted }.maxByOrNull { it.lastOpened ?: Instant.DISTANT_PAST },
                         flashcardsDue = due,
                         error = problem,
                         suggestedBooks = LevelSuggestions.books(bookList, id),
