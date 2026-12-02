@@ -142,6 +142,14 @@ object BookPacks {
             downloadSize = 860_404,
         ),
         BookPack(
+            id = "books-ja",
+            languageCode = "ja",
+            title = "Japanese",
+            summary = "Authentic texts from A1 to C2: picture books, Wikipedia reads on Japan, the children's stories of Akutagawa and Miyazawa Kenji, and the novels of Natsume Sōseki and Mori Ōgai.",
+            url = "$BASE_URL/books-ja.sqlite.gzip",
+            downloadSize = 565_001,
+        ),
+        BookPack(
             id = "books-ko",
             languageCode = "ko",
             title = "Korean",

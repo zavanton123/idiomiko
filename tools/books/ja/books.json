@@ -1,0 +1,627 @@
+{
+  "language": "ja",
+  "books": [
+    {
+      "id": "ja-hajimete-no-ehon",
+      "level": "A1",
+      "title": "はじめてのえほん",
+      "author": "StoryWeaver",
+      "summary": "Ten very short picture-book stories for first readers: two hungry boys, a singing donkey, a jungle that wastes nothing and a cat that gets the blame.",
+      "url": "https://storyweaver.org.in/",
+      "license": "CC BY 4.0",
+      "tags": [
+        "children",
+        "story"
+      ],
+      "source": "storyweaver",
+      "files": [
+        "a14b2a62b03327b633c79e0a00a602a9",
+        "34552ac2e042cb3564a4bf77f00f4497",
+        "9d3e9a57d05b25bcf4f59f82c47ba094",
+        "ee430191315b1ae456442d9e021b2a6a",
+        "95c2e3df2286ec68a061485ee78472c0",
+        "74f73ec3cf962f8e012701624ecee2c6",
+        "4bc65479738016f8321aa2ffe3df33be",
+        "4ce39e578022627187eefe62cce5db02",
+        "da6907e2f58cf474bf10e39dfcfcf8c1",
+        "50282120ef7feb6eb9d2953bd2f47a83"
+      ],
+      "drop": [
+        "^Story Attribution:[\\s\\S]*?(?=\\n\\n\\(StoryWeaver)",
+        "^(６|6) ?コマ絵本の挑戦[\\s\\S]*?(?=\\n\\n\\(StoryWeaver)",
+        "^この本は、イラストと写真のコンビネーションで制作されました。[\\s\\S]*?(?=\\n\\n\\(StoryWeaver)"
+      ],
+      "replace": [
+        [
+          "[”“\"]([^”“\"\\n]+)[”“\"]",
+          "「\\1」"
+        ],
+        [
+          " ?\\(([^()\\n]*[^\\x00-\\x7f][^()\\n]*)\\) ?",
+          "（\\1）"
+        ],
+        [
+          "(おばあちゃんが)\\n\\n(カップケーキを１０こ)\\n\\n",
+          "\\1\\2"
+        ],
+        [
+          "(ターボはふたつ)\\n\\n(とりました)",
+          "\\1\\2"
+        ],
+        [
+          "(?<=[^\\x00-\\x7f]) +(?=[^\\x00-\\x7f])",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": "ja-ehon-no-ohanashi",
+      "level": "A2",
+      "title": "えほんのおはなし",
+      "author": "StoryWeaver",
+      "summary": "Nine longer children's stories from India and Africa: a girl racing home from school, the king of the birds, dressed-up scarecrows and the stray dogs of Mumbai.",
+      "url": "https://storyweaver.org.in/",
+      "license": "CC BY 4.0",
+      "tags": [
+        "children",
+        "story"
+      ],
+      "source": "storyweaver",
+      "files": [
+        "2fd76d0437a3393764d1b7cabce669da",
+        "0bd7136277b2bbf683b97ff7f32982df",
+        "adb58dc1299398dedebb97f49f250292",
+        "c2d444ac8f7f40632a7df5d0fa81bdc3",
+        "ca09a5e8e7e4720ba9da3ac21008adbe",
+        "e7a9d379a77a6075567f8883e40286ab",
+        "4bd35ffc975853a42b3da7b36f2b099c",
+        "921aca24cc2fbcdcabff2b5795892d60",
+        "b0dda20076d0a1065bf5c5a919391ec7"
+      ],
+      "drop": [
+        "^Story Attribution:[\\s\\S]*?(?=\\n\\n\\(StoryWeaver)",
+        "^(６|6) ?コマ絵本の挑戦[\\s\\S]*?(?=\\n\\n\\(StoryWeaver)",
+        "^この本は、イラストと写真のコンビネーションで制作されました。[\\s\\S]*?(?=\\n\\n\\(StoryWeaver)",
+        "^Photographer: .*\\n?"
+      ],
+      "replace": [
+        [
+          "[”“\"]([^”“\"\\n]+)[”“\"]",
+          "「\\1」"
+        ],
+        [
+          " ?\\(([^()\\n]*[^\\x00-\\x7f][^()\\n]*)\\) ?",
+          "（\\1）"
+        ],
+        [
+          "(?<=[^\\x00-\\x7f]) +(?=[^\\x00-\\x7f])",
+          ""
+        ],
+        [
+          "おおさまがひしかった",
+          "おうさまがほしかった"
+        ],
+        [
+          "おおさま",
+          "おうさま"
+        ],
+        [
+          "おおかん",
+          "おうかん"
+        ],
+        [
+          "すうみませんでした",
+          "すすみませんでした"
+        ],
+        [
+          "べきだ。「いや",
+          "べきだ。」「いや"
+        ],
+        [
+          "ぴ、ぴ! ぴ、ぴ！",
+          "ぴ、ぴ！ぴ、ぴ！"
+        ],
+        [
+          "ムンバイと犬のら犬",
+          "ムンバイと犬\\n\\nのら犬"
+        ]
+      ]
+    },
+    {
+      "id": "ja-kumo-no-ito",
+      "level": "B1",
+      "title": "蜘蛛の糸・魔術",
+      "author": "芥川龍之介",
+      "summary": "Four of Akutagawa's stories for children (1918–1921): the spider's thread from paradise, a woodcutter's magic flute, an Indian magician and a girl held by a witch.",
+      "url": "https://ja.wikisource.org/wiki/蜘蛛の糸",
+      "license": "Public domain",
+      "tags": [
+        "children",
+        "short stories",
+        "fairy tales",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "蜘蛛の糸",
+        "犬と笛",
+        "魔術",
+        "アグニの神"
+      ],
+      "drop": [
+        "^書誌情報\\n",
+        "^姉妹プロジェクト：.*\\n",
+        "^書誌情報の詳細は議論ページをご覧ください。\\n",
+        "^著作者：.*\\n",
+        "^底本.*\\n",
+        "^註：.*\\n",
+        "^本文\\n",
+        "^[ 　]+$\\n?",
+        "〈?［＃[^］\\n]*］〉?",
+        "（[ぁ-ゖァ-ヺー・ゝゞヽヾ 　]+）",
+        "^（[^）\\n]*[年月][^）\\n]*）\\n?",
+        "^目次\\n",
+        "^新字新仮名版?\\n",
+        "^新字旧仮名版\\n",
+        "^この(著作物|作品)は.*(発行|亡くな|没後).*\\n?",
+        "^Public domain.*\\n?"
+      ],
+      "append": "出典：ウィキソース（https://ja.wikisource.org/wiki/蜘蛛の糸）。パブリックドメインの作品です。",
+      "to": "^新字旧仮名$"
+    },
+    {
+      "id": "ja-hitofusa-no-budou",
+      "level": "B1",
+      "title": "一房の葡萄・ルルとミミ",
+      "author": "有島武郎、夢野久作",
+      "summary": "Two classic children's stories of the 1920s: a schoolboy in Yokohama who steals a classmate's paints, and an orphan brother and sister by a lake with a cracked temple bell.",
+      "url": "https://ja.wikisource.org/wiki/一房の葡萄",
+      "license": "Public domain",
+      "tags": [
+        "children",
+        "short stories",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "一房の葡萄",
+        "ルルとミミ"
+      ],
+      "drop": [
+        "^書誌情報\\n",
+        "^姉妹プロジェクト：.*\\n",
+        "^書誌情報の詳細は議論ページをご覧ください。\\n",
+        "^著作者：.*\\n",
+        "^底本.*\\n",
+        "^註：.*\\n",
+        "^本文\\n",
+        "^[ 　]+$\\n?",
+        "〈?［＃[^］\\n]*］〉?",
+        "（[ぁ-ゖァ-ヺー・ゝゞヽヾ 　]+）",
+        "^（[^）\\n]*[年月][^）\\n]*）\\n?",
+        "^この(著作物|作品)は.*(発行|亡くな|没後).*\\n?",
+        "^Public domain.*\\n?"
+      ],
+      "append": "出典：ウィキソース（https://ja.wikisource.org/wiki/一房の葡萄）。パブリックドメインの作品です。"
+    },
+    {
+      "id": "ja-chumon-no-ooi-ryoriten",
+      "level": "B2",
+      "title": "注文の多い料理店",
+      "author": "宮沢賢治",
+      "summary": "Five tales from Miyazawa Kenji's 1924 collection: two hunters in a restaurant with too many orders, a wildcat's acorn trial, snow spirits and dancing deer.",
+      "url": "https://ja.wikisource.org/wiki/注文の多い料理店",
+      "license": "Public domain",
+      "tags": [
+        "children",
+        "short stories",
+        "fairy tales",
+        "nature",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "注文の多い料理店",
+        "どんぐりと山猫",
+        "狼森と笊森、盗森",
+        "水仙月の四日",
+        "鹿踊りのはじまり"
+      ],
+      "drop": [
+        "^書誌情報\\n",
+        "^姉妹プロジェクト：.*\\n",
+        "^書誌情報の詳細は議論ページをご覧ください。\\n",
+        "^著作者：.*\\n",
+        "^底本.*\\n",
+        "^註：.*\\n",
+        "^本文\\n",
+        "^[ 　]+$\\n?",
+        "〈?［＃[^］\\n]*］〉?",
+        "（[ぁ-ゖァ-ヺー・ゝゞヽヾ 　]+）",
+        "^（[^）\\n]*[年月][^）\\n]*）\\n?",
+        "^この(著作物|作品)は.*(発行|亡くな|没後).*\\n?",
+        "^Public domain.*\\n?"
+      ],
+      "append": "出典：ウィキソース（https://ja.wikisource.org/wiki/注文の多い料理店）。パブリックドメインの作品です。"
+    },
+    {
+      "id": "ja-yume-juya",
+      "level": "B2",
+      "title": "夢十夜・文鳥",
+      "author": "夏目漱石",
+      "summary": "Natsume Sōseki's ten strange dreams (1908) and his gentle sketch of a pet finch.",
+      "url": "https://ja.wikisource.org/wiki/夢十夜",
+      "license": "Public domain",
+      "tags": [
+        "short stories",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "夢十夜",
+        "文鳥"
+      ],
+      "drop": [
+        "^書誌情報\\n",
+        "^姉妹プロジェクト：.*\\n",
+        "^書誌情報の詳細は議論ページをご覧ください。\\n",
+        "^著作者：.*\\n",
+        "^底本.*\\n",
+        "^註：.*\\n",
+        "^本文\\n",
+        "^[ 　]+$\\n?",
+        "〈?［＃[^］\\n]*］〉?",
+        "（[ぁ-ゖァ-ヺー・ゝゞヽヾ 　]+）",
+        "^（[^）\\n]*[年月][^）\\n]*）\\n?",
+        "^この(著作物|作品)は.*(発行|亡くな|没後).*\\n?",
+        "^Public domain.*\\n?"
+      ],
+      "append": "出典：ウィキソース（https://ja.wikisource.org/wiki/夢十夜）。パブリックドメインの作品です。"
+    },
+    {
+      "id": "ja-nihon-no-koto",
+      "level": "B2",
+      "title": "日本のことがら",
+      "author": "ウィキペディア",
+      "summary": "Twenty short encyclopedia entries on Japan: its cities and Mount Fuji, food, festivals, clothes, arts and sport.",
+      "url": "https://ja.wikipedia.org/",
+      "license": "CC BY-SA 4.0",
+      "tags": [
+        "nonfiction",
+        "culture"
+      ],
+      "source": "wikipedia",
+      "pages": [
+        "日本",
+        "東京",
+        "京都市",
+        "富士山",
+        "桜",
+        "花見",
+        "寿司",
+        "天ぷら",
+        "ラーメン",
+        "日本料理",
+        "和服",
+        "茶道",
+        "相撲",
+        "正月",
+        "七夕",
+        "盂蘭盆",
+        "折り紙",
+        "俳句",
+        "漫画",
+        "新幹線"
+      ],
+      "append": "出典：ウィキペディア日本語版（https://ja.wikipedia.org/）各記事の冒頭部分、ライセンス CC BY-SA 4.0。",
+      "drop": [
+        "（[^（）\\n]*(英|英語|旧字体|別名)[:：][^（）\\n]*）",
+        "（[ぁ-ゖー/／]+([ 、][^（）\\n]*)?）",
+        " ?\\([^()\\n]*\\)(?= ?[^\\x00-\\x7f])"
+      ],
+      "replace": [
+        [
+          " ([をはがのにでと、。])",
+          "\\1"
+        ]
+      ]
+    },
+    {
+      "id": "ja-rashomon",
+      "level": "C1",
+      "title": "羅生門",
+      "author": "芥川龍之介",
+      "summary": "A servant sheltering from the rain in Kyoto's ruined city gate meets an old woman stealing hair from the dead, in Akutagawa's story of 1915.",
+      "url": "https://www.gutenberg.org/ebooks/1982",
+      "license": "Public domain",
+      "tags": [
+        "short stories",
+        "classic"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 1982,
+      "from": "^　或日",
+      "drop": [
+        "（[ぁ-ゖァ-ヺー\\n]+）"
+      ],
+      "replace": [
+        [
+          "\\n(?=[^　\\n])",
+          ""
+        ],
+        [
+          "\\n　",
+          "\\n\\n"
+        ],
+        [
+          "(?<=[^\\n])　",
+          ""
+        ],
+        [
+          "\\A　",
+          ""
+        ],
+        [
+          "\\s+\\Z",
+          ""
+        ],
+        [
+          "\\A",
+          "羅生門\\n\\n"
+        ]
+      ],
+      "lines": true
+    },
+    {
+      "id": "ja-hana",
+      "level": "C1",
+      "title": "鼻・桃太郎 ほか",
+      "author": "芥川龍之介",
+      "summary": "Six stories by Akutagawa: a monk ashamed of his long nose, a fortune sought from a goddess, Momotarō and the crab's revenge retold with a sting, and a mirage by the sea.",
+      "url": "https://ja.wikisource.org/wiki/鼻",
+      "license": "Public domain",
+      "tags": [
+        "short stories",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "鼻",
+        "運",
+        "桃太郎",
+        "猿蟹合戦",
+        "報恩記",
+        "蜃気楼"
+      ],
+      "drop": [
+        "^書誌情報\\n",
+        "^姉妹プロジェクト：.*\\n",
+        "^書誌情報の詳細は議論ページをご覧ください。\\n",
+        "^著作者：.*\\n",
+        "^底本.*\\n",
+        "^註：.*\\n",
+        "^本文\\n",
+        "^[ 　]+$\\n?",
+        "〈?［＃[^］\\n]*］〉?",
+        "（[ぁ-ゖァ-ヺー・ゝゞヽヾ 　]+）",
+        "^（[^）\\n]*[年月][^）\\n]*）\\n?",
+        "^この(著作物|作品)は.*(発行|亡くな|没後).*\\n?",
+        "^Public domain.*\\n?"
+      ],
+      "append": "出典：ウィキソース（https://ja.wikisource.org/wiki/鼻）。パブリックドメインの作品です。"
+    },
+    {
+      "id": "ja-nogiku-no-haka",
+      "level": "C1",
+      "title": "野菊の墓",
+      "author": "伊藤左千夫",
+      "summary": "A man remembers his first love for his cousin Tamiko in a village by the Edo River, in the tender novella of 1906.",
+      "url": "https://ja.wikisource.org/wiki/野菊の墓",
+      "license": "Public domain",
+      "tags": [
+        "novella",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "野菊の墓"
+      ],
+      "drop": [
+        "^書誌情報\\n",
+        "^姉妹プロジェクト：.*\\n",
+        "^書誌情報の詳細は議論ページをご覧ください。\\n",
+        "^著作者：.*\\n",
+        "^底本.*\\n",
+        "^註：.*\\n",
+        "^本文\\n",
+        "^[ 　]+$\\n?",
+        "〈?［＃[^］\\n]*］〉?",
+        "（[ぁ-ゖァ-ヺー・ゝゞヽヾ 　]+）",
+        "^（[^）\\n]*[年月][^）\\n]*）\\n?",
+        "^この(著作物|作品)は.*(発行|亡くな|没後).*\\n?",
+        "^Public domain.*\\n?"
+      ],
+      "append": "出典：ウィキソース（https://ja.wikisource.org/wiki/野菊の墓）。パブリックドメインの作品です。"
+    },
+    {
+      "id": "ja-remon",
+      "level": "C1",
+      "title": "檸檬 ほか",
+      "author": "梶井基次郎",
+      "summary": "Five prose pieces by Kajii Motojirō (1925–1930): a lemon left like a bomb in a bookshop, a summer in a castle town, winter days, cherry trees and a walk through the dark.",
+      "url": "https://ja.wikisource.org/wiki/檸檬",
+      "license": "Public domain",
+      "tags": [
+        "short stories",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "檸檬",
+        "城のある町にて",
+        "冬の日",
+        "桜の樹の下には",
+        "闇の絵巻"
+      ],
+      "drop": [
+        "^書誌情報\\n",
+        "^姉妹プロジェクト：.*\\n",
+        "^書誌情報の詳細は議論ページをご覧ください。\\n",
+        "^著作者：.*\\n",
+        "^底本.*\\n",
+        "^註：.*\\n",
+        "^本文\\n",
+        "^[ 　]+$\\n?",
+        "〈?［＃[^］\\n]*］〉?",
+        "（[ぁ-ゖァ-ヺー・ゝゞヽヾ 　]+）",
+        "^（[^）\\n]*[年月][^）\\n]*）\\n?",
+        "^この(著作物|作品)は.*(発行|亡くな|没後).*\\n?",
+        "^Public domain.*\\n?"
+      ],
+      "append": "出典：ウィキソース（https://ja.wikisource.org/wiki/檸檬）。パブリックドメインの作品です。"
+    },
+    {
+      "id": "ja-botchan",
+      "level": "C1",
+      "title": "坊っちゃん",
+      "author": "夏目漱石",
+      "summary": "A hot-headed young Tokyo teacher takes a post at a country school and fights its pupils and staff, in Sōseki's comic novel of 1906.",
+      "url": "https://ja.wikisource.org/wiki/坊つちやん",
+      "license": "Public domain",
+      "tags": [
+        "novel",
+        "humour",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "坊つちやん"
+      ],
+      "drop": [
+        "^書誌情報\\n",
+        "^姉妹プロジェクト：.*\\n",
+        "^書誌情報の詳細は議論ページをご覧ください。\\n",
+        "^著作者：.*\\n",
+        "^底本.*\\n",
+        "^註：.*\\n",
+        "^本文\\n",
+        "^[ 　]+$\\n?",
+        "〈?［＃[^］\\n]*］〉?",
+        "（[ぁ-ゖァ-ヺー・ゝゞヽヾ 　]+）",
+        "^（[^）\\n]*[年月][^）\\n]*）\\n?",
+        "^この(著作物|作品)は.*(発行|亡くな|没後).*\\n?",
+        "^Public domain.*\\n?"
+      ],
+      "append": "出典：ウィキソース（https://ja.wikisource.org/wiki/坊つちやん）。パブリックドメインの作品です。",
+      "from": "^一$"
+    },
+    {
+      "id": "ja-sansho-dayu",
+      "level": "C2",
+      "title": "山椒大夫 ほか",
+      "author": "森鷗外",
+      "summary": "Three historical stories by Mori Ōgai: two children sold into slavery and their mother's search, an old couple reunited after decades, and two strange monks.",
+      "url": "https://ja.wikisource.org/wiki/山椒大夫",
+      "license": "Public domain",
+      "tags": [
+        "short stories",
+        "history",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "山椒大夫",
+        "じいさんばあさん",
+        "寒山拾得"
+      ],
+      "drop": [
+        "^書誌情報\\n",
+        "^姉妹プロジェクト：.*\\n",
+        "^書誌情報の詳細は議論ページをご覧ください。\\n",
+        "^著作者：.*\\n",
+        "^底本.*\\n",
+        "^註：.*\\n",
+        "^本文\\n",
+        "^[ 　]+$\\n?",
+        "〈?［＃[^］\\n]*］〉?",
+        "（[ぁ-ゖァ-ヺー・ゝゞヽヾ 　]+）",
+        "^（[^）\\n]*[年月][^）\\n]*）\\n?",
+        "^この(著作物|作品)は.*(発行|亡くな|没後).*\\n?",
+        "^Public domain.*\\n?",
+        "^大正[一二三四五六七八九十]+年[一二三四五六七八九十]+月\\n?"
+      ],
+      "append": "出典：ウィキソース（https://ja.wikisource.org/wiki/山椒大夫）。パブリックドメインの作品です。"
+    },
+    {
+      "id": "ja-wagahai",
+      "level": "C2",
+      "title": "吾輩は猫である（一・二）",
+      "author": "夏目漱石",
+      "summary": "The first two chapters of Sōseki's 1905 satire, told by a nameless cat who watches his teacher master and his visitors.",
+      "url": "https://ja.wikisource.org/wiki/吾輩は猫である",
+      "license": "Public domain",
+      "tags": [
+        "novel",
+        "humour",
+        "animals",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "吾輩は猫である"
+      ],
+      "drop": [
+        "^書誌情報\\n",
+        "^姉妹プロジェクト：.*\\n",
+        "^書誌情報の詳細は議論ページをご覧ください。\\n",
+        "^著作者：.*\\n",
+        "^底本.*\\n",
+        "^註：.*\\n",
+        "^本文\\n",
+        "^[ 　]+$\\n?",
+        "〈?［＃[^］\\n]*］〉?",
+        "（[ぁ-ゖァ-ヺー・ゝゞヽヾ 　]+）",
+        "^（[^）\\n]*[年月][^）\\n]*）\\n?",
+        "^この(著作物|作品)は.*(発行|亡くな|没後).*\\n?",
+        "^Public domain.*\\n?"
+      ],
+      "append": "出典：ウィキソース（https://ja.wikisource.org/wiki/吾輩は猫である）。パブリックドメインの作品です。",
+      "to": "^三$",
+      "from": "^一$"
+    },
+    {
+      "id": "ja-kokoro",
+      "level": "C2",
+      "title": "こころ",
+      "author": "夏目漱石",
+      "summary": "A student befriends a lonely older man he calls Sensei, whose long final letter reveals the guilt of his youth, in Sōseki's novel of 1914.",
+      "url": "https://ja.wikisource.org/wiki/こころ",
+      "license": "Public domain",
+      "tags": [
+        "novel",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "こころ"
+      ],
+      "drop": [
+        "^書誌情報\\n",
+        "^姉妹プロジェクト：.*\\n",
+        "^書誌情報の詳細は議論ページをご覧ください。\\n",
+        "^著作者：.*\\n",
+        "^底本.*\\n",
+        "^註：.*\\n",
+        "^本文\\n",
+        "^[ 　]+$\\n?",
+        "〈?［＃[^］\\n]*］〉?",
+        "（[ぁ-ゖァ-ヺー・ゝゞヽヾ 　]+）",
+        "^（[^）\\n]*[年月][^）\\n]*）\\n?",
+        "^目次\\n\\n(.+\\n\\n){2}.+\\n",
+        "^この(著作物|作品)は.*(発行|亡くな|没後).*\\n?",
+        "^Public domain.*\\n?"
+      ],
+      "append": "出典：ウィキソース（https://ja.wikisource.org/wiki/こころ）。パブリックドメインの作品です。"
+    }
+  ]
+}
