@@ -1,0 +1,684 @@
+{
+  "language": "sk",
+  "books": [
+    {
+      "id": "sk-jadav",
+      "level": "A2",
+      "title": "Jadav a miesto s mnohými stromami",
+      "author": "Vinayak Varma",
+      "summary": "A picture-book story about Jadav Payeng, the Indian man who planted a whole forest by hand, one tree at a time.",
+      "url": "https://storyweaver.org.in/",
+      "license": "CC BY 4.0",
+      "tags": [
+        "children",
+        "story",
+        "nature"
+      ],
+      "source": "storyweaver",
+      "files": [
+        "2c1968204d4cf2f765a227f5a5c19a95"
+      ],
+      "drop": [
+        "^Disclaimer: .*\\n?",
+        "^This story: .*\\n?",
+        "^(Cover page|Page \\d+): .*\\n?",
+        "^Some rights reserved\\..*\\n?",
+        "^[^\\n]*\\(Slovak\\)\\n\\n[^\\n]*\\n?",
+        "^This is a Level \\d book.*\\n?",
+        "^The (Concept|Project|Partners) .*\\n?",
+        "^(Story|Images?|Illustration) Attributions?:.*\\n?"
+      ],
+      "replace": [
+        [
+          "\\A([^\\n]+)\\n\\nstromami\\n",
+          "\\1\\n"
+        ],
+        [
+          "^(Jadav v skutočnom živote) ",
+          "\\1\\n\\n"
+        ],
+        [
+          "^(Vyrastanie s mango stromom: aktivita sadenia stromov) ",
+          "\\1\\n\\n"
+        ]
+      ]
+    },
+    {
+      "id": "sk-mesta-a-hrady",
+      "level": "B1",
+      "title": "Slovensko: mestá a hrady",
+      "author": "Wikipédia",
+      "summary": "Short encyclopedia entries on Slovakia, its capital Bratislava and its towns, castles and folk villages.",
+      "url": "https://sk.wikipedia.org/",
+      "license": "CC BY-SA 4.0",
+      "tags": [
+        "culture",
+        "travel",
+        "history"
+      ],
+      "source": "wikipedia",
+      "pages": [
+        "Slovensko",
+        "Bratislava",
+        "Bratislavský hrad",
+        "Devín (hrad)",
+        "Most SNP",
+        "Košice",
+        "Dóm svätej Alžbety",
+        "Trenčín",
+        "Trenčiansky hrad",
+        "Nitra",
+        "Nitriansky hrad",
+        "Žilina",
+        "Trnava",
+        "Zvolen",
+        "Banská Štiavnica",
+        "Kremnica",
+        "Piešťany",
+        "Spišský hrad",
+        "Spišská Kapitula",
+        "Bojnický zámok",
+        "Oravský hrad",
+        "Vlkolínec",
+        "Čičmany",
+        "Podpoľanie"
+      ],
+      "append": "Zdroj: Wikipédia, slobodná encyklopédia (https://sk.wikipedia.org/), úvody uvedených článkov, licencia CC BY-SA 4.0.",
+      "replace": [
+        [
+          "\\[chýba zdroj\\]",
+          ""
+        ],
+        [
+          " \\(iné názvy: Bojnický hrad, Bojnice;",
+          ""
+        ],
+        [
+          "^Devín \\(hrad\\)$",
+          "Devín"
+        ],
+        [
+          "^Vysoké Tatry \\(pohorie\\)$",
+          "Vysoké Tatry"
+        ],
+        [
+          "^Kriváň \\(vrch v Tatrách\\)$",
+          "Kriváň"
+        ],
+        [
+          "^Máj \\(symbolický strom\\)$",
+          "Máj"
+        ],
+        [
+          "\\s?\\((?=(?:[^()\\n]|\\([^()\\n]*\\))*?(?:maď\\.|nem\\.|poľ\\.|lat\\.|chorv\\.|rus\\.|čes\\.|iné názvy|iné zápisy|ďalšie názvy|normovaný|výslovnosť|pozri|staršie:|starší pravopis|pseudonymy|varianty|skr\\.|skratka|hovorovo|nárečovo|vlastným menom|-toto))(?:[^()\\n]|\\([^()\\n]*\\))*\\)",
+          ""
+        ],
+        [
+          "[ \\t]{2,}",
+          " "
+        ],
+        [
+          " +([,.;:])",
+          "\\1"
+        ],
+        [
+          "\\( ",
+          "("
+        ],
+        [
+          " \\)",
+          ")"
+        ],
+        [
+          "[ \\t]+$",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": "sk-slovenska-priroda",
+      "level": "B1",
+      "title": "Slovenská príroda",
+      "author": "Wikipédia",
+      "summary": "Short encyclopedia entries on Slovakia's mountains, national parks, rivers and caves and the bears, wolves, lynxes and chamois that live there.",
+      "url": "https://sk.wikipedia.org/",
+      "license": "CC BY-SA 4.0",
+      "tags": [
+        "nature",
+        "animals",
+        "travel"
+      ],
+      "source": "wikipedia",
+      "pages": [
+        "Tatry",
+        "Vysoké Tatry (pohorie)",
+        "Gerlachovský štít",
+        "Lomnický štít",
+        "Kriváň (vrch v Tatrách)",
+        "Štrbské pleso",
+        "Tatranský národný park",
+        "Nízke Tatry",
+        "Malá Fatra",
+        "Jánošíkove diery",
+        "Pieninský národný park",
+        "Slovenský raj",
+        "Prielom Hornádu",
+        "Dunaj",
+        "Váh",
+        "Hron",
+        "Zemplínska šírava",
+        "Domica",
+        "Belianska jaskyňa",
+        "Demänovská jaskyňa slobody",
+        "Dobšinská ľadová jaskyňa",
+        "Ochtinská aragonitová jaskyňa",
+        "Medveď hnedý",
+        "Vlk dravý",
+        "Rys ostrovid",
+        "Kamzík vrchovský tatranský",
+        "Svišť tatranský",
+        "Orol skalný"
+      ],
+      "append": "Zdroj: Wikipédia, slobodná encyklopédia (https://sk.wikipedia.org/), úvody uvedených článkov, licencia CC BY-SA 4.0.",
+      "replace": [
+        [
+          "\\[chýba zdroj\\]",
+          ""
+        ],
+        [
+          " \\(iné názvy: Bojnický hrad, Bojnice;",
+          ""
+        ],
+        [
+          "^Devín \\(hrad\\)$",
+          "Devín"
+        ],
+        [
+          "^Vysoké Tatry \\(pohorie\\)$",
+          "Vysoké Tatry"
+        ],
+        [
+          "^Kriváň \\(vrch v Tatrách\\)$",
+          "Kriváň"
+        ],
+        [
+          "^Máj \\(symbolický strom\\)$",
+          "Máj"
+        ],
+        [
+          "\\s?\\((?=(?:[^()\\n]|\\([^()\\n]*\\))*?(?:maď\\.|nem\\.|poľ\\.|lat\\.|chorv\\.|rus\\.|čes\\.|iné názvy|iné zápisy|ďalšie názvy|normovaný|výslovnosť|pozri|staršie:|starší pravopis|pseudonymy|varianty|skr\\.|skratka|hovorovo|nárečovo|vlastným menom|-toto))(?:[^()\\n]|\\([^()\\n]*\\))*\\)",
+          ""
+        ],
+        [
+          "[ \\t]{2,}",
+          " "
+        ],
+        [
+          " +([,.;:])",
+          "\\1"
+        ],
+        [
+          "\\( ",
+          "("
+        ],
+        [
+          " \\)",
+          ")"
+        ],
+        [
+          "[ \\t]+$",
+          ""
+        ]
+      ],
+      "drop": [
+        " - zviera ktoré sa kuklí"
+      ]
+    },
+    {
+      "id": "sk-tradicie-a-dejiny",
+      "level": "B1",
+      "title": "Slovenské tradície a dejiny",
+      "author": "Wikipédia",
+      "summary": "Short encyclopedia entries on Slovak food and folk customs, the fujara and the folk costume, the outlaw Jánošík and the great moments and people of Slovak history.",
+      "url": "https://sk.wikipedia.org/",
+      "license": "CC BY-SA 4.0",
+      "tags": [
+        "culture",
+        "history"
+      ],
+      "source": "wikipedia",
+      "pages": [
+        "Slovenčina",
+        "Bryndzové halušky",
+        "Halušky",
+        "Bryndza",
+        "Oštiepok",
+        "Korbáčik",
+        "Parenica",
+        "Žinčica",
+        "Kapustnica",
+        "Pirohy",
+        "Kofola",
+        "Fujara",
+        "Valaška",
+        "Kroj",
+        "Krpce",
+        "Fašiangy",
+        "Máj (symbolický strom)",
+        "Šibačka",
+        "Oblievačka",
+        "Juraj Jánošík",
+        "Veľká Morava",
+        "Matica slovenská",
+        "Ľudovít Štúr",
+        "Pavol Országh Hviezdoslav",
+        "Milan Rastislav Štefánik",
+        "Slovenské národné povstanie",
+        "Alexander Dubček",
+        "Nežná revolúcia"
+      ],
+      "append": "Zdroj: Wikipédia, slobodná encyklopédia (https://sk.wikipedia.org/), úvody uvedených článkov, licencia CC BY-SA 4.0.",
+      "replace": [
+        [
+          "\\[chýba zdroj\\]",
+          ""
+        ],
+        [
+          " \\(iné názvy: Bojnický hrad, Bojnice;",
+          ""
+        ],
+        [
+          "^Devín \\(hrad\\)$",
+          "Devín"
+        ],
+        [
+          "^Vysoké Tatry \\(pohorie\\)$",
+          "Vysoké Tatry"
+        ],
+        [
+          "^Kriváň \\(vrch v Tatrách\\)$",
+          "Kriváň"
+        ],
+        [
+          "^Máj \\(symbolický strom\\)$",
+          "Máj"
+        ],
+        [
+          "\\s?\\((?=(?:[^()\\n]|\\([^()\\n]*\\))*?(?:maď\\.|nem\\.|poľ\\.|lat\\.|chorv\\.|rus\\.|čes\\.|iné názvy|iné zápisy|ďalšie názvy|normovaný|výslovnosť|pozri|staršie:|starší pravopis|pseudonymy|varianty|skr\\.|skratka|hovorovo|nárečovo|vlastným menom|-toto))(?:[^()\\n]|\\([^()\\n]*\\))*\\)",
+          ""
+        ],
+        [
+          "[ \\t]{2,}",
+          " "
+        ],
+        [
+          " +([,.;:])",
+          "\\1"
+        ],
+        [
+          "\\( ",
+          "("
+        ],
+        [
+          " \\)",
+          ")"
+        ],
+        [
+          "[ \\t]+$",
+          ""
+        ]
+      ],
+      "drop": [
+        "^Korbáčik znamená aj[^\\n]*\\n",
+        "^Slovo šibačka môže[^\\n]*\\n"
+      ]
+    },
+    {
+      "id": "sk-svadba-krala",
+      "level": "C1",
+      "title": "Svadba kráľa veľkomoravského",
+      "author": "Jozef Miloslav Hurban",
+      "summary": "A romantic historical tale of the wedding of King Svätopluk of Great Moravia, told to remind the Slovaks of their glorious past.",
+      "url": "https://sk.wikisource.org/wiki/Svadba_krále_veľkomoravského",
+      "license": "Public domain",
+      "tags": [
+        "novella",
+        "history",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Svadba krále veľkomoravského"
+      ],
+      "headings": false,
+      "append": "Zdroj: Wikizdroje (https://sk.wikisource.org/wiki/Svadba_krále_veľkomoravského). Voľné dielo.",
+      "replace": [
+        [
+          "\\A1\\n\\nStíny Laurítasů[\\s\\S]*?J KOLLÁR\\n",
+          "1\\n"
+        ],
+        [
+          "na\\. ťažko",
+          "na ťažko"
+        ],
+        [
+          "kňažnú\\. so",
+          "kňažnú so"
+        ],
+        [
+          "(?<=\\n)([^\\n]{1,50})\\n\\n(?=(?:[^\\n]{1,50}\\n\\n)*i ďalekému potomstvu!\\n)",
+          "\\1\\n"
+        ],
+        [
+          "za1čalo",
+          "začalo"
+        ],
+        [
+          "EngeJschalka",
+          "Engelschalka"
+        ],
+        [
+          "s\\. hrdinským",
+          "s hrdinským"
+        ],
+        [
+          "vystúpil\\. na rečnisko,a",
+          "vystúpil na rečnisko a"
+        ],
+        [
+          "bol\\. teraz",
+          "bol teraz"
+        ],
+        [
+          "neprenikli\\. cez",
+          "neprenikli cez"
+        ],
+        [
+          "k\\.českému",
+          "k českému"
+        ],
+        [
+          "šedinami\\.pokrytý",
+          "šedinami pokrytý"
+        ],
+        [
+          "nár\\.odu",
+          "národu"
+        ],
+        [
+          "si\\.to",
+          "si to"
+        ],
+        [
+          "([a-záäčďéíĺľňóôŕšťúýž])- ([a-záäčďéíĺľňóôŕšťúýž])",
+          "\\1\\2"
+        ],
+        [
+          "(?<=[a-záäčďéíĺľňóôŕšťúýž])[1I](?=[a-záäčďéíĺľňóôŕšťúýž])",
+          "l"
+        ],
+        [
+          "(?<!\\w)\\](?=[a-záäčďéíĺľňóôŕšťúýž])",
+          "J"
+        ]
+      ]
+    },
+    {
+      "id": "sk-od-silvestra",
+      "level": "C1",
+      "title": "Od Silvestra do Troch kráľov",
+      "author": "Jozef Miloslav Hurban",
+      "summary": "How the vain Mr Šúplata of Bruchoslavice was courted, fooled and married between New Year's Eve and Epiphany, in the comic novella of 1847 often called the first Slovak novella.",
+      "url": "https://sk.wikisource.org/wiki/Od_Silvestra_do_Troch_kráľov",
+      "license": "Public domain",
+      "tags": [
+        "novella",
+        "humour",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Od Silvestra do Troch kráľov"
+      ],
+      "headings": false,
+      "append": "Zdroj: Wikizdroje (https://sk.wikisource.org/wiki/Od_Silvestra_do_Troch_kráľov). Voľné dielo.",
+      "replace": [
+        [
+          "najpamätnejší na svete$",
+          "najpamätnejší na svete."
+        ],
+        [
+          "život\\. najväčšmi",
+          "život najväčšmi"
+        ],
+        [
+          "osoh\\. ja, že som\\. od",
+          "osoh: ja, že som od"
+        ],
+        [
+          "konci\\. uvidíme",
+          "konci uvidíme"
+        ],
+        [
+          "kričala\\. boženkala",
+          "kričala, boženkala"
+        ],
+        [
+          "si\\. žiadal",
+          "si žiadal"
+        ],
+        [
+          "advokát\\. ach",
+          "advokát. Ach"
+        ],
+        [
+          "tam – tam\\. ja vidím",
+          "tam – tam ja vidím"
+        ],
+        [
+          "Milenský\\. ani",
+          "Milenský ani"
+        ],
+        [
+          "stretlo\\. ja reku",
+          "stretlo. Ja reku"
+        ],
+        [
+          "(?<=[a-záäčďéíĺľňóôŕšťúýž])[1I](?=[a-záäčďéíĺľňóôŕšťúýž])",
+          "l"
+        ],
+        [
+          "(?<!\\w)\\](?=[a-záäčďéíĺľňóôŕšťúýž])",
+          "J"
+        ]
+      ]
+    },
+    {
+      "id": "sk-dva-dni-v-chujave",
+      "level": "C2",
+      "title": "Dva dni v Chujave: Deň škaredý",
+      "author": "Jonáš Záborský",
+      "summary": "The first half of Záborský's satire of 1873: the poor Slovak village of Chujava, its scheming notary and Magyarized gentry, and the peasants who pay for it all.",
+      "url": "https://sk.wikisource.org/wiki/Dva_dni_v_Chujave",
+      "license": "Public domain",
+      "tags": [
+        "novel",
+        "humour",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Dva dni v Chujave"
+      ],
+      "headings": false,
+      "append": "Zdroj: Wikizdroje (https://sk.wikisource.org/wiki/Dva_dni_v_Chujave). Voľné dielo.",
+      "from": "^Deň škaredý$",
+      "to": "^Deň pekný$",
+      "replace": [
+        [
+          "zloženými, klobúkmi\\. Garibaldi,' odvetia",
+          "zloženými klobúkmi. ‚Garibaldi,‘ odvetia"
+        ],
+        [
+          "'Povedz mu ty, ak vieš po uhorsky:'",
+          "‚Povedz mu ty, ak vieš po uhorsky.‘"
+        ],
+        [
+          "patá1ii",
+          "patálii"
+        ],
+        [
+          "bez\\. meškania",
+          "bez meškania"
+        ],
+        [
+          "len\\. daktorí",
+          "len daktorí"
+        ],
+        [
+          "On\\. zbiera",
+          "On zbiera"
+        ],
+        [
+          ",,",
+          "„"
+        ],
+        [
+          "(?:(?<=[\\s„(])|^),(?=[\\wÁČĎÉÍĽŇÓÔŠŤÚÝŽ„])([^'\\n]{1,300}?)'(?!\\w)",
+          "‚\\1‘"
+        ],
+        [
+          "(?<=[a-záäčďéíĺľňóôŕšťúýž])[1I](?=[a-záäčďéíĺľňóôŕšťúýž])",
+          "l"
+        ],
+        [
+          "(?<!\\w)\\](?=[a-záäčďéíĺľňóôŕšťúýž])",
+          "J"
+        ]
+      ],
+      "drop": [
+        "^---$"
+      ]
+    },
+    {
+      "id": "sk-balady",
+      "level": "C2",
+      "title": "Slovenské romantické balady",
+      "author": "Ján Botto, Samo Chalupka, Janko Kráľ, Janko Matúška",
+      "summary": "Verse ballads and legends of the Slovak Romantic poets: the death of the outlaw Jánošík, Margita and the cruel stepmother, Turkish wars and enchanted castle rocks.",
+      "url": "https://sk.wikisource.org/",
+      "license": "Public domain",
+      "tags": [
+        "poetry",
+        "legends",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Smrť Jánošíkova",
+        "Margita a Besná",
+        "Žltá ľalia",
+        "Mor ho!",
+        "Turčín Poničan",
+        "Branko",
+        "Likavský väzeň",
+        "Boj pri Jelšave",
+        "Zakliata panna vo Váhu a divný Janko",
+        "Pán v tŕní",
+        "Kozia skala",
+        "Púchovská skala",
+        "Hrdoš"
+      ],
+      "append": "Zdroj: Wikizdroje (https://sk.wikisource.org/). Voľné dielo.",
+      "replace": [
+        [
+          "skale\\. kde",
+          "skale, kde"
+        ],
+        [
+          "i\\.ch",
+          "ich"
+        ],
+        [
+          "(?<=[a-záäčďéíĺľňóôŕšťúýž])[1I](?=[a-záäčďéíĺľňóôŕšťúýž])",
+          "l"
+        ],
+        [
+          "(?<!\\w)\\](?=[a-záäčďéíĺľňóôŕšťúýž])",
+          "J"
+        ],
+        [
+          "^(Smrť Jánošíkova|Margita a Besná|Žltá ľalia)$",
+          "@@\\1@@\\n@@Ján Botto@@"
+        ],
+        [
+          "^(Mor ho\\!|Turčín Poničan|Branko|Likavský väzeň|Boj pri Jelšave)$",
+          "@@\\1@@\\n@@Samo Chalupka@@"
+        ],
+        [
+          "^(Zakliata panna vo Váhu a divný Janko|Pán v tŕní)$",
+          "@@\\1@@\\n@@Janko Kráľ@@"
+        ],
+        [
+          "^(Kozia skala|Púchovská skala|Hrdoš)$",
+          "@@\\1@@\\n@@Janko Matúška@@"
+        ],
+        [
+          "^([^a-záäčďéíĺľňóôŕšťúýž\\n]+|[IVX]+\\.(?: [^\\n]+)?)$",
+          "@@\\1@@"
+        ],
+        [
+          "\\n\\n",
+          "\\n"
+        ],
+        [
+          "\\n?@@([^@\\n]+)@@\\n",
+          "\\n\\n\\1\\n\\n"
+        ]
+      ]
+    },
+    {
+      "id": "sk-hajnikova-zena",
+      "level": "C2",
+      "title": "Hájnikova žena",
+      "author": "Pavol Országh Hviezdoslav",
+      "summary": "Hviezdoslav's verse epic of 1886: a gamekeeper's young wife in the forests of the Tatra foothills defends herself against the lord's son.",
+      "url": "https://sk.wikisource.org/wiki/Hájnikova_žena",
+      "license": "Public domain",
+      "tags": [
+        "poetry",
+        "nature",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Hájnikova žena"
+      ],
+      "headings": false,
+      "append": "Zdroj: Wikizdroje (https://sk.wikisource.org/wiki/Hájnikova_žena). Voľné dielo.",
+      "to": "^Zdroj$",
+      "replace": [
+        [
+          "(?<=[a-záäčďéíĺľňóôŕšťúýž])[1I](?=[a-záäčďéíĺľňóôŕšťúýž])",
+          "l"
+        ],
+        [
+          "(?<!\\w)\\](?=[a-záäčďéíĺľňóôŕšťúýž])",
+          "J"
+        ],
+        [
+          "^(Pozdrav|[IVX]+(?:[ -]+[A-ZÁČĎÉÍĽŇÓÔŠŤÚÝŽ ]+)?)$",
+          "@@\\1@@"
+        ],
+        [
+          "\\n\\n",
+          "\\n"
+        ],
+        [
+          "\\n?@@([^@\\n]+)@@\\n",
+          "\\n\\n\\1\\n\\n"
+        ]
+      ]
+    }
+  ]
+}

@@ -230,6 +230,14 @@ object BookPacks {
             downloadSize = 946_034,
         ),
         BookPack(
+            id = "books-sk",
+            languageCode = "sk",
+            title = "Slovak",
+            summary = "Authentic texts from A2 to C2: a children's story, Wikipedia reads on Slovakia's towns, nature and traditions, and the novellas, satire and verse of Hurban, Záborský, Botto and Hviezdoslav.",
+            url = "$BASE_URL/books-sk.sqlite.gzip",
+            downloadSize = 308_666,
+        ),
+        BookPack(
             id = "books-sl",
             languageCode = "sl",
             title = "Slovenian",
