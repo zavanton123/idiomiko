@@ -680,6 +680,7 @@ class ReadingHoverTest {
         rule.onNodeWithTag("stage-words").performClick()
         rule.waitUntil(5_000) { rule.onAllNodesWithText("Total terms").fetchSemanticsNodes().isNotEmpty() }
         assertTrue(rule.onAllNodesWithTag("phone-sort").fetchSemanticsNodes().isEmpty(), "the lesson's words keep the default order")
+        assertTrue(rule.onAllNodesWithTag("reader-settings").fetchSemanticsNodes().isEmpty(), "no reader, so no reader settings")
         assertTrue(visited.isEmpty(), "the lesson is not left")
         rule.onNodeWithContentDescription("Back to course").assertExists()
         rule.onNodeWithTag("stage-chain").assertExists()
@@ -694,6 +695,7 @@ class ReadingHoverTest {
         rule.onNodeWithTag("check-stage").performClick()
         rule.waitUntil(5_000) { ReadingStage.WORDS in vm.state.value.stages }
         rule.waitUntil(5_000) { rule.onAllNodesWithText("Total terms").fetchSemanticsNodes().isEmpty() }
+        rule.onNodeWithTag("reader-settings").assertExists()
     }
 
     /** On a phone the quiz's choices, then the quiz, show in the text's place too, under the lesson's bar and over its stages. */
@@ -715,6 +717,7 @@ class ReadingHoverTest {
         rule.waitUntil(5_000) { rule.onAllNodesWithText("Practise 1 word").fetchSemanticsNodes().isNotEmpty() }
         rule.onNodeWithTag("stage-chain").assertExists()
         rule.onNodeWithContentDescription("Back to course").assertExists()
+        assertTrue(rule.onAllNodesWithTag("reader-settings").fetchSemanticsNodes().isEmpty(), "no reader, so no reader settings")
         rule.onNodeWithTag("start-practice").performClick()
         rule.waitUntil(10_000) { rule.onAllNodesWithTag("practice-question").fetchSemanticsNodes().isNotEmpty() }
         assertTrue(visited.isEmpty(), "the lesson is not left")

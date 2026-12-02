@@ -253,6 +253,8 @@ fun ReadingScreen(
     var embeddedTermForm by remember { mutableStateOf<TermFormViewModel?>(null) }
     // The lesson's saved words, listed over the reader beyond a phone.
     var lessonVocabulary by remember { mutableStateOf<List<Long>?>(null) }
+    // A phone stage standing in the text's place (the words, the quiz) has no reader settings to open.
+    var textReplaced by remember { mutableStateOf(false) }
     val closeExamples: () -> Unit = {
         examplesLanguageId = null
         viewModel.refresh()
@@ -417,7 +419,7 @@ fun ReadingScreen(
         ) {
             val compact = LocalWindowWidth.current.isCompact
             when {
-                compact -> ReadingHeader(state, onHome = leave, onSettings = openPane)
+                compact -> ReadingHeader(state, onHome = leave, onSettings = openPane.takeUnless { textReplaced })
                 else -> {
                     AppTopBar(title = "Idiomiko", onNavigate = onNavigate, section = when {
                         state.lesson != null -> NavSection.COURSES
@@ -443,6 +445,7 @@ fun ReadingScreen(
                             onNewPlaylist = { newPlaylist = true },
                             onAddedToPlaylist = { name -> toast.show(tr("Added to {0}", name)) },
                             focusText = { runCatching { focusRequester.requestFocus() } },
+                            onTextReplaced = { textReplaced = it },
                             onNavigate = navigateFromReader,
                         )
                     }
@@ -580,7 +583,8 @@ private fun SheetHandle() {
 }
 
 @Composable
-private fun ReadingHeader(state: ReadingUiState, onHome: () -> Unit, onSettings: () -> Unit) {
+/** The phone's bar over the text; [onSettings] is null while a stage stands in the text's place, as there is no reader to set up. */
+private fun ReadingHeader(state: ReadingUiState, onHome: () -> Unit, onSettings: (() -> Unit)?) {
     BarSurface(raised = true) {
         Row(
             Modifier.fillMaxWidth().windowInsetsPadding(WindowInsets.safeDrawing.only(WindowInsetsSides.Top)).padding(horizontal = AppSpacing.s, vertical = AppSpacing.xs),
@@ -612,7 +616,7 @@ private fun ReadingHeader(state: ReadingUiState, onHome: () -> Unit, onSettings:
                 )
             }
             SyncingIndicator()
-            AppIconButton(Icons.Default.Settings, contentDescription = tr("Reader settings"), onClick = onSettings, modifier = Modifier.testTag("reader-settings"))
+            if (onSettings != null) AppIconButton(Icons.Default.Settings, contentDescription = tr("Reader settings"), onClick = onSettings, modifier = Modifier.testTag("reader-settings"))
         }
     }
 }
@@ -681,6 +685,8 @@ private fun ReadingBody(
     /** Confirming that the text went into the playlist with this name. */
     onAddedToPlaylist: (String) -> Unit,
     focusText: () -> Unit,
+    /** Whether a stage a phone shows in place of the text is open. */
+    onTextReplaced: (Boolean) -> Unit,
     /** Leaving the reader from a stage a phone shows in place of the text. */
     onNavigate: (Route) -> Unit,
 ) {
@@ -768,6 +774,8 @@ private fun ReadingBody(
     val compact = LocalWindowWidth.current.isCompact
     // A phone shows the page's words and its quiz in the text's place, between the lesson's bar and its stages.
     var inlineStage by remember { mutableStateOf<InlineStage?>(null) }
+    val textReplaced = inlineStage != null
+    LaunchedEffect(textReplaced) { onTextReplaced(textReplaced) }
     // Statuses changed in the words or the quiz show in the text once it is back.
     val closeInline: () -> Unit = {
         if (inlineStage != null) {
