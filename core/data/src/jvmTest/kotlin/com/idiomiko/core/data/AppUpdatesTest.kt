@@ -19,6 +19,7 @@ import io.ktor.http.headersOf
 import kotlinx.coroutines.test.runTest
 import java.io.File
 import java.nio.file.Files
+import java.nio.file.attribute.PosixFilePermissions
 import java.security.MessageDigest
 import kotlin.test.AfterTest
 import kotlin.test.Test
@@ -51,7 +52,9 @@ class AppUpdatesTest {
           {"tag_name": "v0.6.0", "draft": false, "prerelease": false, "html_url": "https://example/v0.6.0", "body": "Better reading",
            "assets": [
              {"name": "Idiomiko-0.6.0-macos-arm64.dmg", "size": ${installer.size}, "digest": "sha256:$digest", "browser_download_url": "https://example/download/Idiomiko-0.6.0-macos-arm64.dmg"},
-             {"name": "Idiomiko-0.6.0-windows-x64.msi", "size": 10, "digest": "sha256:00", "browser_download_url": "https://example/download/Idiomiko-0.6.0-windows-x64.msi"}
+             {"name": "Idiomiko-0.6.0-windows-x64.msi", "size": 10, "digest": "sha256:00", "browser_download_url": "https://example/download/Idiomiko-0.6.0-windows-x64.msi"},
+             {"name": "Idiomiko-0.6.0-linux-amd64.deb", "size": ${installer.size}, "digest": "sha256:$digest", "browser_download_url": "https://example/download/Idiomiko-0.6.0-linux-amd64.deb"},
+             {"name": "Idiomiko-0.6.0-linux-x86_64.rpm", "size": ${installer.size}, "digest": "sha256:$digest", "browser_download_url": "https://example/download/Idiomiko-0.6.0-linux-x86_64.rpm"}
            ]},
           {"tag_name": "v0.10.0", "draft": false, "prerelease": true, "html_url": "", "body": "", "assets": []},
           {"tag_name": "v0.5.0", "draft": false, "prerelease": false, "html_url": "https://example/v0.5.0", "body": "", "assets": []}
@@ -64,7 +67,7 @@ class AppUpdatesTest {
         requests += request.url.toString()
         when {
             request.url.encodedPath.endsWith("/releases") -> respond(feed, HttpStatusCode.OK, headersOf(HttpHeaders.ContentType, "application/json"))
-            request.url.encodedPath.endsWith(".dmg") -> respond(installer, HttpStatusCode.OK, headersOf(HttpHeaders.ContentLength, installer.size.toString()))
+            listOf(".dmg", ".deb", ".rpm").any { request.url.encodedPath.endsWith(it) } -> respond(installer, HttpStatusCode.OK, headersOf(HttpHeaders.ContentLength, installer.size.toString()))
             else -> respond("", HttpStatusCode.NotFound)
         }
     }) { install(HttpTimeout) }
@@ -131,12 +134,37 @@ class AppUpdatesTest {
     @Test
     fun installingStartsTheScriptThatReplacesTheAppAndEndsTheApp() = runTest {
         val updater = updater()
-        updater.installAndRestart(File(dir, "new.dmg").absolutePath)
+        val dmg = updater.download(updater.check()!!) {}
+        updater.installAndRestart(dmg)
         val command = started.single()
         assertEquals("/bin/bash", command[0])
         assertTrue(command[1].endsWith("install-mac.sh") && File(command[1]).readText() == DesktopAppUpdater.MAC_SCRIPT)
-        assertEquals(listOf(ProcessHandle.current().pid().toString(), File(dir, "new.dmg").absolutePath, File(dir, "Apps/Idiomiko.app").absolutePath, "open"), command.drop(2))
+        assertEquals(listOf(ProcessHandle.current().pid().toString(), dmg, File(dir, "Apps/Idiomiko.app").absolutePath, "open"), command.drop(2))
         assertTrue(exited)
+    }
+
+    @Test
+    fun onlyTheInstallerAsDownloadedAndCheckedIsInstalled() = runTest {
+        val updater = updater()
+        val other = File(dir, "other.dmg").apply { writeBytes(installer) }
+        assertTrue("download" in assertFailsWith<IllegalStateException> { updater.installAndRestart(other.absolutePath) }.message!!)
+
+        val dmg = updater.download(updater.check()!!) {}
+        File(dmg).appendBytes(byteArrayOf(1))
+        assertTrue("changed" in assertFailsWith<IllegalStateException> { updater.installAndRestart(dmg) }.message!!)
+        assertFalse(File(dmg).exists())
+        assertTrue(started.isEmpty())
+        assertFalse(exited)
+    }
+
+    @Test
+    fun theWorkFolderIsClosedToOtherUsers() = runTest {
+        if (System.getProperty("os.name").lowercase().contains("win")) return@runTest
+        val work = File(dir, "work").apply { mkdirs() }
+        Files.setPosixFilePermissions(work.toPath(), PosixFilePermissions.fromString("rwxrwxrwx"))
+        val updater = updater()
+        updater.download(updater.check()!!) {}
+        assertEquals("rwx------", PosixFilePermissions.toString(Files.getPosixFilePermissions(work.toPath())))
     }
 
     @Test
@@ -150,14 +178,18 @@ class AppUpdatesTest {
         assertEquals(Installation.LINUX_DEB, debian(0).installation)
 
         // The password dialog was closed: nothing is installed and the app goes on.
-        val message = assertFailsWith<IllegalStateException> { debian(126).installAndRestart(File(dir, "new.deb").absolutePath) }.message!!
+        val refused = debian(126)
+        val deb = refused.download(refused.check()!!) {}
+        val message = assertFailsWith<IllegalStateException> { refused.installAndRestart(deb) }.message!!
         assertTrue("password" in message)
-        assertEquals(listOf("pkexec", "dpkg", "-i", File(dir, "new.deb").absolutePath), started.single())
+        assertEquals(listOf("pkexec", "dpkg", "-i", deb), started.single())
         assertFalse(exited)
 
         started.clear()
-        debian(0).installAndRestart(File(dir, "new.deb").absolutePath)
-        assertEquals(listOf(listOf("pkexec", "dpkg", "-i", File(dir, "new.deb").absolutePath), listOf(launcher.absolutePath)), started)
+        val updater = debian(0)
+        val again = updater.download(updater.check()!!) {}
+        updater.installAndRestart(again)
+        assertEquals(listOf(listOf("pkexec", "dpkg", "-i", again), listOf(launcher.absolutePath)), started)
         assertTrue(exited)
     }
 
@@ -171,9 +203,10 @@ class AppUpdatesTest {
         )
         assertEquals(Installation.LINUX_RPM, updater.installation)
 
-        updater.installAndRestart(File(dir, "new.rpm").absolutePath)
+        val rpm = updater.download(updater.check()!!) {}
+        updater.installAndRestart(rpm)
         // .github/workflows/update-check.yml upgrades with this same command in a Fedora container.
-        assertEquals(listOf(listOf("pkexec", "rpm", "-U", "--replacepkgs", "--nosignature", File(dir, "new.rpm").absolutePath), listOf(launcher.absolutePath)), started)
+        assertEquals(listOf(listOf("pkexec", "rpm", "-U", "--replacepkgs", "--nosignature", rpm), listOf(launcher.absolutePath)), started)
         assertTrue(exited)
     }
 

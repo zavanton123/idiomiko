@@ -30,6 +30,7 @@ import kotlinx.serialization.json.longOrNull
 import java.io.File
 import java.nio.file.Files
 import java.security.MessageDigest
+import java.util.concurrent.ConcurrentHashMap
 import kotlin.system.exitProcess
 
 /** How the running desktop app was installed, which says which installer updates it and how. */
@@ -56,8 +57,9 @@ enum class Installation(
  * own version is 1.0.0 on macOS until the app reaches 1.0), and a run from the sources has none, so
  * it is never offered an update. The releases are read from GitHub's API: the newest release whose
  * tag is `vX.Y.Z` (the data releases, dictionaries, books and courses, have other tags) and that is
- * newer than the running app. Its installer for this installation is downloaded and checked against
- * the SHA-256 GitHub records for it.
+ * newer than the running app. Its installer for this installation is downloaded, to a folder only
+ * this user can open, and checked against the SHA-256 GitHub records for it; it is checked again
+ * right before it is installed, and only an installer this updater downloaded is installed.
  *
  * Installing: a running app cannot replace itself, so on macOS, Windows and from the tarball a
  * script started before the app quits waits for it to end, puts the new version in its place and
@@ -76,7 +78,8 @@ class DesktopAppUpdater(
     private val releasesUrl: String = System.getProperty(FEED_PROPERTY) ?: RELEASES_URL,
     private val os: String = System.getProperty("os.name").lowercase(),
     private val arch: String = System.getProperty("os.arch").lowercase(),
-    private val workDir: File = File(System.getProperty("java.io.tmpdir"), "idiomiko-update"),
+    /** Where the installer, the install script and its log go; a new private temporary folder when null. */
+    private val workDir: File? = null,
     /** Where the Debian and RPM packages install the app. */
     private val packagesRoot: String = "/opt/",
     /** Whether the installed package is a Debian (true) or RPM (false) one, for an app under [packagesRoot]. */
@@ -89,6 +92,11 @@ class DesktopAppUpdater(
 ) : AppUpdater {
 
     private val json = Json { ignoreUnknownKeys = true }
+
+    private val work: File by lazy { workDir?.let(PrivateFiles::folder) ?: PrivateFiles.temporaryFolder("idiomiko-update") }
+
+    /** The SHA-256 of each installer downloaded, by its path. */
+    private val downloaded = ConcurrentHashMap<String, String>()
 
     /** How this copy was installed, or null when it cannot update itself (a run from the sources, an Intel Mac, a folder it cannot write to). */
     val installation: Installation? by lazy { detectInstallation() }
@@ -134,9 +142,8 @@ class DesktopAppUpdater(
 
     override suspend fun download(update: AppUpdate, onProgress: (Float?) -> Unit): String = withContext(Dispatchers.IO) {
         val installer = update.installer ?: throw IllegalStateException("No installer for this computer")
-        workDir.mkdirs()
-        val file = File(workDir, installer.name)
-        val partial = File(workDir, installer.name + ".part")
+        val file = File(work, installer.name)
+        val partial = File(work, installer.name + ".part")
         val digest = MessageDigest.getInstance("SHA-256")
         client.prepareGet(installer.url) {
             header(HttpHeaders.CacheControl, "no-store")
@@ -159,20 +166,27 @@ class DesktopAppUpdater(
                 }
             }
         }
-        val actual = digest.digest().joinToString("") { "%02x".format(it) }
+        val actual = digest.digest().hex()
         if (installer.sha256 != null && !installer.sha256.equals(actual, ignoreCase = true)) {
             partial.delete()
             throw IllegalStateException("The downloaded installer is damaged (its SHA-256 does not match); try again")
         }
         file.delete()
-        if (!partial.renameTo(file)) throw IllegalStateException("Could not keep the downloaded installer in $workDir")
+        if (!partial.renameTo(file)) throw IllegalStateException("Could not keep the downloaded installer in $work")
+        downloaded[file.absolutePath] = actual
         file.absolutePath
     }
 
     override suspend fun installAndRestart(installer: String) = withContext(Dispatchers.IO) {
         val kind = installation ?: throw IllegalStateException("This copy of the app cannot update itself")
         val file = File(installer)
-        val log = File(workDir, "update.log")
+        val checked = downloaded[file.absolutePath] ?: throw IllegalStateException("This installer was not downloaded by the app; download the update again")
+        if (!file.isFile || sha256(file) != checked) {
+            file.delete()
+            downloaded.remove(file.absolutePath)
+            throw IllegalStateException("The downloaded installer changed after it was checked; download the update again")
+        }
+        val log = File(work, "update.log")
         val pid = ProcessHandle.current().pid().toString()
         Logger.i { "Installing ${file.name} as $kind" }
         when (kind) {
@@ -190,7 +204,7 @@ class DesktopAppUpdater(
                 start(windowsCommand(script.absolutePath, pid, file.absolutePath, appLauncher!!.absolutePath), log)
             }
             Installation.LINUX_DEB, Installation.LINUX_RPM -> {
-                // The RPMs are unsigned, which rpm refuses by default from Fedora 45 on; download() checked the SHA-256 and rpm still checks the package's digests.
+                // The RPMs are unsigned, which rpm refuses by default from Fedora 45 on; the SHA-256 was checked above and rpm still checks the package's digests.
                 val install = if (kind == Installation.LINUX_DEB) listOf("dpkg", "-i") else listOf("rpm", "-U", "--replacepkgs", "--nosignature")
                 val code = run(listOf("pkexec") + install + file.absolutePath, log)
                 if (code != 0) throw IllegalStateException("The package was not installed (${if (code == 126 || code == 127) "the password was not given" else "exit code $code"})")
@@ -201,10 +215,25 @@ class DesktopAppUpdater(
         exit()
     }
 
-    private fun script(name: String, text: String): File = File(workDir.apply { mkdirs() }, name).apply {
+    private fun script(name: String, text: String): File = File(work, name).apply {
         writeText(text)
         setExecutable(true)
     }
+
+    private fun sha256(file: File): String {
+        val digest = MessageDigest.getInstance("SHA-256")
+        file.inputStream().use { input ->
+            val buffer = ByteArray(BUFFER)
+            while (true) {
+                val n = input.read(buffer)
+                if (n < 0) break
+                digest.update(buffer, 0, n)
+            }
+        }
+        return digest.digest().hex()
+    }
+
+    private fun ByteArray.hex(): String = joinToString("") { "%02x".format(it) }
 
     private fun detectInstallation(): Installation? {
         val launcher = appLauncher?.takeIf { it.isFile } ?: return null
