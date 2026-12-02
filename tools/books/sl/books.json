@@ -1,0 +1,616 @@
+{
+  "language": "sl",
+  "books": [
+    {
+      "id": "sl-slovenija-v-clankih",
+      "level": "B1",
+      "title": "Slovenija v člankih",
+      "author": "Wikipedija",
+      "summary": "Short encyclopedia entries on Slovenia: Ljubljana and its castle, lakes, caves and mountains, Slovenian food and customs, and famous Slovenes from Trubar to Plečnik.",
+      "url": "https://sl.wikipedia.org/",
+      "license": "CC BY-SA 4.0",
+      "tags": [
+        "culture",
+        "travel",
+        "nature"
+      ],
+      "source": "wikipedia",
+      "pages": [
+        "Slovenija",
+        "Ljubljana",
+        "Ljubljanski grad",
+        "Maribor",
+        "Piran",
+        "Blejsko jezero",
+        "Bohinjsko jezero",
+        "Triglav",
+        "Triglavski narodni park",
+        "Julijske Alpe",
+        "Logarska dolina",
+        "Soča",
+        "Kras",
+        "Postojnska jama",
+        "Škocjanske jame",
+        "Lipicanec",
+        "Kranjska čebela",
+        "Kozolec",
+        "Slovenska potica",
+        "Kranjska klobasa",
+        "Prekmurska gibanica",
+        "Idrijski žlikrofi",
+        "Kurentovanje",
+        "Planica",
+        "Kralj Matjaž",
+        "Primož Trubar",
+        "France Prešeren",
+        "Ivan Cankar",
+        "Jože Plečnik",
+        "Slovenščina"
+      ],
+      "append": "Vir: Wikipedija, prosta enciklopedija (https://sl.wikipedia.org/), uvodi navedenih člankov, licenca CC BY-SA 4.0.",
+      "drop": [
+        "^Večji (levi|desni) pritoki.*$",
+        " ?\\[[^\\]\\n]{1,40}\\]",
+        " \\(\\)",
+        " ?\\(izgovorjava *\\)"
+      ],
+      "replace": [
+        [
+          "([^\\n])\\n(?=[^\\n])",
+          "\\1\\n\\n"
+        ],
+        [
+          "\\(slovenska izgovarjava: ?; italijansko Pirano\\)",
+          "(italijansko Pirano)"
+        ],
+        [
+          ", , ",
+          ", "
+        ],
+        [
+          "\\( ",
+          "("
+        ],
+        [
+          " \\)",
+          ")"
+        ],
+        [
+          "  +",
+          " "
+        ]
+      ]
+    },
+    {
+      "id": "sl-tolovaj-mataj",
+      "level": "B1",
+      "title": "Tolovaj Mataj in druge slovenske pravljice",
+      "author": "Fran Milčinski",
+      "summary": "Twenty-two Slovenian folk tales retold by Fran Milčinski in 1917, from the robber Mataj to King Matjaž asleep under the mountain.",
+      "url": "https://sl.wikisource.org/wiki/Tolovaj_Mataj_in_druge_slovenske_pravljice",
+      "license": "Public domain",
+      "tags": [
+        "fairy tales",
+        "children",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Tolovaj Mataj",
+        "Puta in petelinček",
+        "Zakleti grad",
+        "Gospod in sv. Peter",
+        "Sojenice in cigan",
+        "Sin jež (Fran Milčinski)",
+        "Mrtvi ženin",
+        "Laži",
+        "Žena ni marala otrok",
+        "Trije hlapci",
+        "Kačji kralj Babilon",
+        "Mačeha in pastorka",
+        "Jurko je iskal strahu",
+        "Muk",
+        "Dva brata (Fran Milčinski)",
+        "Poldrugi Martin",
+        "Zlata hruška",
+        "Predica in mrlič",
+        "Butalski policaj in Cefizelj",
+        "Botra (Fran Milčinski)",
+        "Kralj Matjaž (Fran Milčinski)",
+        "Sojenice in kralj"
+      ],
+      "drop": [
+        "^Za druga istoimenska dela glej .*$"
+      ],
+      "replace": [
+        [
+          "([^\\n])\\n(?=[^\\n])",
+          "\\1\\n\\n"
+        ],
+        [
+          "^Zakleti grad\\n\\nZAKLETI ZAKLAD$",
+          "Zakleti zaklad"
+        ],
+        [
+          "^Laži\\n\\nLaž$",
+          "Laži"
+        ],
+        [
+          "^Kralj Matjaž \\(Fran Milčinski\\)\\n\\nKralj Matjaž \\(Pravljice\\)$",
+          "Kralj Matjaž"
+        ],
+        [
+          "^(Sin jež|Dva brata|Botra) \\(Fran Milčinski\\)$",
+          "\\1"
+        ],
+        [
+          "^PUTA IN PETELINČEK$",
+          "Puta in petelinček"
+        ],
+        [
+          "^MRTVI ŽENIN$",
+          "Mrtvi ženin"
+        ],
+        [
+          "^ŽENA NI MARALA OTROK$",
+          "Žena ni marala otrok"
+        ],
+        [
+          "^TRIJE HLAPCI$",
+          "Trije hlapci"
+        ],
+        [
+          "^KAČJI KRALJ BABILON$",
+          "Kačji kralj Babilon"
+        ],
+        [
+          "^JURKO JE ISKAL STRAHU$",
+          "Jurko je iskal strahu"
+        ],
+        [
+          "^POLDRUGI MARTIN$",
+          "Poldrugi Martin"
+        ],
+        [
+          "^PREDICA IN MRLIČ$",
+          "Predica in mrlič"
+        ],
+        [
+          "\\b(vda|ve|po|se|od|raz|ne|pod|na|le)-(jala|del|klice|dela|govoril|valila|glavar|drago|pirata|prej|zala)\\b",
+          "\\1\\2"
+        ],
+        [
+          "([a-zčšž])- ([a-zčšž])",
+          "\\1 \\2"
+        ],
+        [
+          "\\bTIa\\b",
+          "Tla"
+        ],
+        [
+          "» (?=\\w)",
+          "»"
+        ],
+        [
+          "  +",
+          " "
+        ],
+        [
+          "\\bbiI\\b",
+          "bil"
+        ],
+        [
+          "\\bkra1jestva\\b",
+          "kraljestva"
+        ],
+        [
+          "hišo<",
+          "hišo"
+        ]
+      ]
+    },
+    {
+      "id": "sl-vencek-pravljic",
+      "level": "B1",
+      "title": "Venček pravljic in pripovedek",
+      "author": "Josip Freuensfeld",
+      "summary": "Fairy tales and legends a mother told her son by the stove, written down for children in the 1880s.",
+      "url": "https://sl.wikisource.org/wiki/Venček_pravljic_in_pripovedek",
+      "license": "Public domain",
+      "tags": [
+        "fairy tales",
+        "legends",
+        "children"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Venček pravljic in pripovedek"
+      ],
+      "to": "^Viri$",
+      "replace": [
+        [
+          "\\bpoIjubuje\\b",
+          "poljubuje"
+        ],
+        [
+          "\\bdriCé\\b",
+          "drčé"
+        ]
+      ]
+    },
+    {
+      "id": "sl-martin-krpan",
+      "level": "B2",
+      "title": "Martin Krpan z Vrha",
+      "author": "Fran Levstik",
+      "summary": "A strong salt smuggler from Inner Carniola is called to Vienna to fight the giant Brdavs for the emperor, in Levstik's famous tale of 1858.",
+      "url": "https://sl.wikisource.org/wiki/Martin_Krpan_z_Vrha",
+      "license": "Public domain",
+      "tags": [
+        "story",
+        "humour",
+        "legends",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Martin Krpan z Vrha"
+      ]
+    },
+    {
+      "id": "sl-kekec-na-hudi-poti",
+      "level": "B2",
+      "title": "Kekec na hudi poti",
+      "author": "Josip Vandot",
+      "summary": "Eight-year-old Kekec goes up under the snowy peaks to herd the wild goats of the mountain spirit Prisanek for a sack of gold, in Vandot's story of 1918.",
+      "url": "https://sl.wikisource.org/wiki/Kekec_na_hudi_poti",
+      "license": "Public domain",
+      "tags": [
+        "children",
+        "adventure",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Kekec na hudi poti"
+      ],
+      "drop": [
+        "^(Mali Reji Elsbacherjevi|Stani Rivosechijevi)\\b.*\\n"
+      ],
+      "replace": [
+        [
+          "\\bobrzaa\\b",
+          "obraza"
+        ],
+        [
+          "\\btlwh\\b",
+          "tleh"
+        ],
+        [
+          "\\bvasš\\b",
+          "vaš"
+        ],
+        [
+          "\\bvenjaječimi\\b",
+          "vonjajočimi"
+        ],
+        [
+          "\\bzdražl\\b",
+          "zdržal"
+        ],
+        [
+          "\\bskla\\b",
+          "skal"
+        ],
+        [
+          "\\bpsilonil\\b",
+          "prislonil"
+        ],
+        [
+          "\\bprjazno\\b",
+          "prijazno"
+        ],
+        [
+          "\\bodobnega\\b",
+          "podobnega"
+        ],
+        [
+          "\\bio\\b",
+          "jo"
+        ],
+        [
+          "\\bzdrkniil\\b",
+          "zdrknil"
+        ],
+        [
+          "\\bdejai\\b",
+          "dejal"
+        ],
+        [
+          "\\bihipoma\\b",
+          "hipoma"
+        ],
+        [
+          "\\bpesmemca\\b",
+          "pesemca"
+        ],
+        [
+          "\\bskalvja\\b",
+          "skalovja"
+        ],
+        [
+          "\\btupatma\\b",
+          "tupatam"
+        ],
+        [
+          "\\butalknil\\b",
+          "utaknil"
+        ],
+        [
+          "\\bvidei\\b",
+          "videl"
+        ],
+        [
+          "\\bzganii\\b",
+          "zgani"
+        ],
+        [
+          "\\brazčločno\\b",
+          "razločno"
+        ],
+        [
+          "\\bzadajpazdaj\\b",
+          "zdajpazdaj"
+        ],
+        [
+          "\\bmežikeljn\\b",
+          "mežikelj"
+        ],
+        [
+          "\\bda, bi\\b",
+          "da bi"
+        ]
+      ]
+    },
+    {
+      "id": "sl-kekec-na-volcji-sledi",
+      "level": "B2",
+      "title": "Kekec na volčji sledi",
+      "author": "Josip Vandot",
+      "summary": "Kekec follows the wolf of the wicked herb-woman Pehta to rescue blind little Mojca, in Vandot's mountain story of 1922.",
+      "url": "https://sl.wikisource.org/wiki/Kekec_na_volčji_sledi",
+      "license": "Public domain",
+      "tags": [
+        "children",
+        "adventure",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Kekec na volčji sledi"
+      ],
+      "drop": [
+        "^(Mali Reji Elsbacherjevi|Stani Rivosechijevi)\\b.*\\n"
+      ],
+      "replace": [
+        [
+          "([^\\n])\\n(?=[^\\n])",
+          "\\1 "
+        ],
+        [
+          "  +",
+          " "
+        ]
+      ]
+    },
+    {
+      "id": "sl-bajke-gorjanci",
+      "level": "B2",
+      "title": "Bajke in povesti o Gorjancih",
+      "author": "Janez Trdina",
+      "summary": "Legends and tales of the Gorjanci hills of Lower Carniola, of giants, fairies, werewolves and hermits, written down by Janez Trdina.",
+      "url": "https://sl.wikisource.org/wiki/Bajke_in_povesti_o_Gorjancih_(Ljubljanski_zvon)",
+      "license": "Public domain",
+      "tags": [
+        "legends",
+        "fairy tales",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Bajke in povesti o Gorjancih (Ljubljanski zvon)"
+      ],
+      "from": "^1\\. Cvetnik\\.$",
+      "to": "^15\\. Sveti Feliks\\.$",
+      "drop": [
+        "^Opomnja\\. .*\\n"
+      ]
+    },
+    {
+      "id": "sl-jurij-kozjak",
+      "level": "B2",
+      "title": "Jurij Kozjak, slovenski janičar",
+      "author": "Josip Jurčič",
+      "summary": "A Slovenian boy carried off by the Turks returns as a janissary to the land of his birth, in Jurčič's historical tale of 1864.",
+      "url": "https://sl.wikisource.org/wiki/Jurij_Kozjak",
+      "license": "Public domain",
+      "tags": [
+        "novella",
+        "history",
+        "adventure",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Jurij Kozjak"
+      ],
+      "replace": [
+        [
+          "([^\\n])\\n(?=[^\\n])",
+          "\\1 "
+        ],
+        [
+          "  +",
+          " "
+        ]
+      ]
+    },
+    {
+      "id": "sl-hlapec-jernej",
+      "level": "C1",
+      "title": "Hlapec Jernej in njegova pravica",
+      "author": "Ivan Cankar",
+      "summary": "An old farmhand who built a farm with his own hands is driven from it and goes all the way to the emperor to seek his right, in Cankar's story of 1907.",
+      "url": "https://sl.wikisource.org/wiki/Hlapec_Jernej_in_njegova_pravica",
+      "license": "Public domain",
+      "tags": [
+        "novella",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Hlapec Jernej in njegova pravica"
+      ]
+    },
+    {
+      "id": "sl-cvetje-v-jeseni",
+      "level": "C1",
+      "title": "Cvetje v jeseni",
+      "author": "Ivan Tavčar",
+      "summary": "A tired Ljubljana lawyer falls in love with a young girl on a farm in the hills above Poljane, in Tavčar's novella of 1917.",
+      "url": "https://sl.wikisource.org/wiki/Cvetje_v_jeseni_(Ljubljanski_zvon)",
+      "license": "Public domain",
+      "tags": [
+        "novella",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Cvetje v jeseni (Ljubljanski zvon)"
+      ],
+      "replace": [
+        [
+          "^Cvetje v jeseni \\(Ljubljanski zvon\\)$",
+          "Cvetje v jeseni"
+        ]
+      ]
+    },
+    {
+      "id": "sl-moje-zivljenje",
+      "level": "C1",
+      "title": "Moje življenje",
+      "author": "Ivan Cankar",
+      "summary": "Ivan Cankar remembers his poor childhood in Vrhnika and his mother, in fourteen short autobiographical chapters.",
+      "url": "https://sl.wikisource.org/wiki/Moje_življenje_(Ivan_Cankar)",
+      "license": "Public domain",
+      "tags": [
+        "nonfiction",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Moje življenje (Ivan Cankar)"
+      ],
+      "replace": [
+        [
+          "([^\\n])\\n(?=[^\\n])",
+          "\\1 "
+        ],
+        [
+          "^Moje življenje \\(Ivan Cankar\\)$",
+          "Moje življenje"
+        ],
+        [
+          "  +",
+          " "
+        ]
+      ]
+    },
+    {
+      "id": "sl-deseti-brat",
+      "level": "C1",
+      "title": "Deseti brat",
+      "author": "Josip Jurčič",
+      "summary": "A young tutor arrives at a manor in Lower Carniola and meets the mysterious wanderer Martinek, the tenth brother, in the first Slovenian novel of 1866.",
+      "url": "https://sl.wikisource.org/wiki/Deseti_brat_(Josip_Jurčič)",
+      "license": "Public domain",
+      "tags": [
+        "novel",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Deseti brat (Josip Jurčič)"
+      ],
+      "replace": [
+        [
+          "([^\\n])\\n(?=[^\\n])",
+          "\\1 "
+        ],
+        [
+          "^Deseti brat \\(Josip Jurčič\\)$",
+          "Deseti brat"
+        ],
+        [
+          "  +",
+          " "
+        ]
+      ]
+    },
+    {
+      "id": "sl-na-klancu",
+      "level": "C2",
+      "title": "Na klancu",
+      "author": "Ivan Cankar",
+      "summary": "Francka runs after a cart as a girl and spends her life in poverty on the hill of Vrhnika, in Cankar's novel of 1902.",
+      "url": "https://sl.wikisource.org/wiki/Na_klancu",
+      "license": "Public domain",
+      "tags": [
+        "novel",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Na klancu"
+      ],
+      "replace": [
+        [
+          "([^\\n])\\n(?=[^\\n])",
+          "\\1 "
+        ],
+        [
+          "  +",
+          " "
+        ]
+      ]
+    },
+    {
+      "id": "sl-visoska-kronika",
+      "level": "C2",
+      "title": "Visoška kronika",
+      "author": "Ivan Tavčar",
+      "summary": "A farmer's son tells the story of his family on the Visoko estate in the 17th century, of a buried treasure, a witch trial and his father's guilt.",
+      "url": "https://sl.wikisource.org/wiki/Visoška_kronika",
+      "license": "Public domain",
+      "tags": [
+        "novel",
+        "history",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Visoška kronika"
+      ],
+      "drop": [
+        "^Svoji ženi Frančiški.*\\n",
+        "^1[5-7]\\d\\d\\n"
+      ],
+      "replace": [
+        [
+          ",\\n\\n(?=[a-zčšž])",
+          ", "
+        ]
+      ]
+    }
+  ]
+}

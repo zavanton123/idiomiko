@@ -222,6 +222,14 @@ object BookPacks {
             downloadSize = 946_034,
         ),
         BookPack(
+            id = "books-sl",
+            languageCode = "sl",
+            title = "Slovenian",
+            summary = "Authentic texts from B1 to C2: Slovenian folk tales and Kekec's mountain adventures, Wikipedia reads on Slovenia, and the classic stories and novels of Levstik, Jurčič, Tavčar and Cankar.",
+            url = "$BASE_URL/books-sl.sqlite.gzip",
+            downloadSize = 985_749,
+        ),
+        BookPack(
             id = "books-sr",
             languageCode = "sr",
             title = "Serbian",
