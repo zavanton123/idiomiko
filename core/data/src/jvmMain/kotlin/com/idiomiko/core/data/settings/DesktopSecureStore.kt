@@ -18,26 +18,9 @@ import java.util.prefs.Preferences
 fun desktopSecureStore(): SecureStore {
     val os = System.getProperty("os.name").lowercase()
     return when {
-        os.contains("mac") -> CarriedOverStore(MacKeychainStore(), MacKeychainStore("com.tayra.languages"))
-        os.contains("win") -> CarriedOverStore(WindowsDpapiStore(), WindowsDpapiStore("com/tayra/languages/secure"))
-        else -> CarriedOverStore(LinuxSecretStore(), LinuxSecretStore("tayra-languages"))
-    }
-}
-
-/** A store that takes over, on first use, a value kept by the app's former name, Tayra Languages. */
-class CarriedOverStore(private val store: SecureStore, private val former: SecureStore) : SecureStore {
-    override val description: String get() = store.description
-
-    override fun get(key: String): String? = store.get(key) ?: runCatching { former.get(key) }.getOrNull()?.also {
-        store.put(key, it)
-        runCatching { former.remove(key) }
-    }
-
-    override fun put(key: String, value: String) = store.put(key, value)
-
-    override fun remove(key: String) {
-        store.remove(key)
-        runCatching { former.remove(key) }
+        os.contains("mac") -> MacKeychainStore()
+        os.contains("win") -> WindowsDpapiStore()
+        else -> LinuxSecretStore()
     }
 }
 

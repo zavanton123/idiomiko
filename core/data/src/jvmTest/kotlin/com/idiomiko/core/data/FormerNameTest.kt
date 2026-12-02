@@ -3,7 +3,6 @@ package com.idiomiko.core.data
 import com.idiomiko.core.data.account.AccountClient
 import com.idiomiko.core.data.account.AccountServer
 import com.idiomiko.core.data.account.withCurrentAddress
-import com.idiomiko.core.data.settings.CarriedOverStore
 import com.idiomiko.core.data.settings.InMemorySecureStore
 import com.idiomiko.core.data.settings.desktopPreferences
 import com.idiomiko.sync.DeviceInfo
@@ -28,17 +27,6 @@ class FormerNameTest {
         } finally {
             root.removeNode()
         }
-    }
-
-    @Test
-    fun aSecretKeptUnderTheFormerNameMovesOnFirstUse() {
-        val store = InMemorySecureStore()
-        val former = InMemorySecureStore().apply { put("token", "abc") }
-        val carried = CarriedOverStore(store, former)
-
-        assertEquals("abc", carried.get("token"))
-        assertEquals("abc", store.get("token"))
-        assertNull(former.get("token"))
     }
 
     @Test
