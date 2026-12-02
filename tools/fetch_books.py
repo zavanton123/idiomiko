@@ -53,6 +53,7 @@ USER_AGENT = "IdiomikoBookPacks/1.0 (https://github.com/zavanton123/idiomiko)"
 GUTENBERG_MIRRORS = ("https://gutenberg.pglaf.org/cache/epub/{id}/pg{id}.txt", "https://www.gutenberg.org/cache/epub/{id}/pg{id}.txt")
 STORYWEAVER_TEXTS = os.path.join(CACHE, "storyweaver", "books.jsonl")
 LANGUAGE = "pt"  # the pack's language, set by main() from the manifest
+SKIPPED = []  # pages left out because they could not be read; a run with any fails at the end
 
 
 def fetch(url, retries=4):
@@ -411,6 +412,7 @@ def attempt(fetcher, *args, **kwargs):
         return fetcher(*args, **kwargs)
     except Exception as e:  # noqa: BLE001
         print(f"  warning: {e}", file=sys.stderr)
+        SKIPPED.append(str(e))
         return None
 
 
@@ -465,3 +467,8 @@ def main():
 
 if __name__ == "__main__":
     main()
+    if SKIPPED:
+        print(f"{len(SKIPPED)} page(s) left out, fetch again before building:", file=sys.stderr)
+        for reason in SKIPPED:
+            print(f"  {reason}", file=sys.stderr)
+        sys.exit(1)
