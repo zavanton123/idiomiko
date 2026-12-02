@@ -678,7 +678,8 @@ class ReadingHoverTest {
         }
         rule.waitUntil(5_000) { rule.onAllNodesWithTag("stage-words").fetchSemanticsNodes().isNotEmpty() }
         rule.onNodeWithTag("stage-words").performClick()
-        rule.waitUntil(5_000) { rule.onAllNodesWithTag("phone-sort").fetchSemanticsNodes().isNotEmpty() }
+        rule.waitUntil(5_000) { rule.onAllNodesWithText("Total terms").fetchSemanticsNodes().isNotEmpty() }
+        assertTrue(rule.onAllNodesWithTag("phone-sort").fetchSemanticsNodes().isEmpty(), "the lesson's words keep the default order")
         assertTrue(visited.isEmpty(), "the lesson is not left")
         rule.onNodeWithContentDescription("Back to course").assertExists()
         rule.onNodeWithTag("stage-chain").assertExists()
@@ -692,7 +693,7 @@ class ReadingHoverTest {
         }
         rule.onNodeWithTag("check-stage").performClick()
         rule.waitUntil(5_000) { ReadingStage.WORDS in vm.state.value.stages }
-        rule.waitUntil(5_000) { rule.onAllNodesWithTag("phone-sort").fetchSemanticsNodes().isEmpty() }
+        rule.waitUntil(5_000) { rule.onAllNodesWithText("Total terms").fetchSemanticsNodes().isEmpty() }
     }
 
     /** On a phone the quiz's choices, then the quiz, show in the text's place too, under the lesson's bar and over its stages. */

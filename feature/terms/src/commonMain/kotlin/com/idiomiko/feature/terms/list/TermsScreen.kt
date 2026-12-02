@@ -341,9 +341,9 @@ private fun Toolbar(state: TermsListUiState, viewModel: TermsListViewModel, comp
         verticalArrangement = Arrangement.spacedBy(AppSpacing.m),
         itemVerticalAlignment = Alignment.CenterVertically,
     ) {
-        // Over a text the list is that text's few words: no search or filters.
+        // Over a text the list is that text's few words, in the default order: no search, sorting or filters.
         if (!overText) SearchField(filter.search, { q -> viewModel.updateFilter { it.copy(search = q) } }, tr("Search terms or translations"), if (compact) Modifier.fillMaxWidth() else Modifier.width(SEARCH_FIELD_WIDTH))
-        SelectMenu(
+        if (!overText) SelectMenu(
             options = TermSortOption.entries,
             selected = TermSortOption.entries.firstOrNull { it.sort == state.sort },
             onSelect = { viewModel.setSort(it.sort) },
