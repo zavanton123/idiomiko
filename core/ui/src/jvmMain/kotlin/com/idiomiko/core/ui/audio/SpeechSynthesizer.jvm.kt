@@ -50,7 +50,8 @@ actual class SpeechSynthesizer {
                 return@execute
             }
             try {
-                val process = ProcessBuilder(command).redirectErrorStream(true).start()
+                val process = ProcessBuilder(command).redirectErrorStream(true)
+                    .apply { environment()[SPEECH_TEXT_VARIABLE] = text }.start()
                 current = process
                 process.waitFor()
             } catch (e: Exception) {
@@ -83,7 +84,7 @@ actual class SpeechSynthesizer {
                 val pace = if (rate != 1f) listOf("-r", (MAC_WORDS_PER_MINUTE * rate).toInt().toString()) else emptyList()
                 if (cantonese && voice == null) null else (if (voice != null) listOf("say", "-v", voice) else listOf("say")) + pace + text
             }
-            os.contains("win") -> windowsSpeechCommand(text, language)
+            os.contains("win") -> windowsSpeechCommand(language)
             cantonese -> linuxCantoneseLanguage(linuxVoices)?.let { listOf("spd-say", "-w", "-l", it, text) }
             else -> if (language != null) listOf("spd-say", "-w", "-l", language, text) else listOf("spd-say", "-w", text)
         }
@@ -126,17 +127,25 @@ internal fun linuxCantoneseLanguage(lines: List<String>): String? = lines
     .mapNotNull { it.trim().split(Regex("\\s+")).dropLast(1).lastOrNull() }
     .firstOrNull(CantoneseVoices::matches)
 
-/** A PowerShell command that speaks [text] with System.Speech; for Cantonese it speaks only with a Cantonese voice. */
-internal fun windowsSpeechCommand(text: String, language: String?): List<String> {
-    val escaped = text.replace("'", "''")
+/** The variable the text to speak is handed over in, so it is never part of a command. */
+internal const val SPEECH_TEXT_VARIABLE = "IDIOMIKO_SPEECH_TEXT"
+
+/**
+ * A PowerShell command that speaks the text in [SPEECH_TEXT_VARIABLE] with System.Speech; for Cantonese it
+ * speaks only with a Cantonese voice. The text stays out of the script: PowerShell ends a quoted string at
+ * typographic quotes too, so text in it could run commands.
+ */
+internal fun windowsSpeechCommand(language: String?): List<String> {
+    val speak = "\$s.Speak(\$env:$SPEECH_TEXT_VARIABLE)"
+    val code = language?.filter { it in 'a'..'z' || it == '-' }
     return windowsSpeech(
         when {
             CantoneseVoices.isCantonese(language) ->
-                WINDOWS_CANTONESE_VOICE + "if (\$voice) { \$s.SelectVoice(\$voice.VoiceInfo.Name); \$s.Speak('$escaped') }"
-            language != null ->
-                windowsFindVoice("\$_.VoiceInfo.Culture.TwoLetterISOLanguageName -eq '$language'") +
-                    "if (\$voice) { \$s.SelectVoice(\$voice.VoiceInfo.Name) }; \$s.Speak('$escaped')"
-            else -> "\$s.Speak('$escaped')"
+                WINDOWS_CANTONESE_VOICE + "if (\$voice) { \$s.SelectVoice(\$voice.VoiceInfo.Name); $speak }"
+            !code.isNullOrEmpty() ->
+                windowsFindVoice("\$_.VoiceInfo.Culture.TwoLetterISOLanguageName -eq '$code'") +
+                    "if (\$voice) { \$s.SelectVoice(\$voice.VoiceInfo.Name) }; $speak"
+            else -> speak
         },
     )
 }

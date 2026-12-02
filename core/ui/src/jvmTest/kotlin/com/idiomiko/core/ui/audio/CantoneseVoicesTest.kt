@@ -53,9 +53,9 @@ class CantoneseVoicesTest {
 
     @Test
     fun windowsSpeaksCantoneseOnlyWithACantoneseVoice() {
-        val script = windowsSpeechCommand("佢's", "yue").last()
+        val script = windowsSpeechCommand("yue").last()
         assertTrue("Culture.Name -match '${CantoneseVoices.LOCALES}'" in script, script)
-        assertTrue(script.endsWith("if (\$voice) { \$s.SelectVoice(\$voice.VoiceInfo.Name); \$s.Speak('佢''s') }"), script)
+        assertTrue(script.endsWith("if (\$voice) { \$s.SelectVoice(\$voice.VoiceInfo.Name); \$s.Speak(\$env:IDIOMIKO_SPEECH_TEXT) }"), script)
     }
 
     @Test
@@ -77,10 +77,18 @@ class CantoneseVoicesTest {
             listOf(
                 "powershell", "-NoProfile", "-Command",
                 start + "\$voice = \$s.GetInstalledVoices() | Where-Object { \$_.VoiceInfo.Culture.TwoLetterISOLanguageName -eq 'zh' } | Select-Object -First 1; " +
-                    "if (\$voice) { \$s.SelectVoice(\$voice.VoiceInfo.Name) }; \$s.Speak('你好')",
+                    "if (\$voice) { \$s.SelectVoice(\$voice.VoiceInfo.Name) }; \$s.Speak(\$env:IDIOMIKO_SPEECH_TEXT)",
             ),
-            windowsSpeechCommand("你好", "zh"),
+            windowsSpeechCommand("zh"),
         )
-        assertEquals(start + "\$s.Speak('hi')", windowsSpeechCommand("hi", null).last())
+        assertEquals(start + "\$s.Speak(\$env:IDIOMIKO_SPEECH_TEXT)", windowsSpeechCommand(null).last())
+    }
+
+    /** A language code is the only thing put into the script, and only its letters and hyphens go in. */
+    @Test
+    fun windowsPutsNoQuoteOfALanguageCodeIntoTheScript() {
+        val script = windowsSpeechCommand("zh’); start-process calc; ('").last()
+        assertTrue("-eq 'zhstart-processcalc'" in script, script)
+        assertTrue("calc;" !in script && "’" !in script, script)
     }
 }
