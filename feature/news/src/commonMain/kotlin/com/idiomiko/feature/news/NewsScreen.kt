@@ -40,7 +40,6 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.semantics.Role
-import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.Lifecycle
@@ -233,15 +232,6 @@ internal fun NewsContent(
                 state.allFailed -> part { OutageCard(actions.onRefresh, compact) }
                 state.articles.isEmpty() -> part { EmptyState(tr("No articles found.")) }
                 else -> frontPage(state, actions, context, layout)
-            }
-            if (state.sources.isNotEmpty()) part {
-                Text(
-                    tr("Articles belong to their publishers and are read from their sites for your own learning."),
-                    Modifier.fillMaxWidth().padding(top = AppSpacing.s),
-                    style = MaterialTheme.typography.bodySmall,
-                    color = MaterialTheme.colorScheme.onSurfaceVariant,
-                    textAlign = TextAlign.Center,
-                )
             }
         }
     }
