@@ -126,6 +126,14 @@ object BookPacks {
             downloadSize = 1_880_609,
         ),
         BookPack(
+            id = "books-la",
+            languageCode = "la",
+            title = "Latin",
+            summary = "Latin from A2 to C2: Lhomond's classic school readers, Robinson Crusoe and Treasure Island in Latin, fables and myths, and Caesar, Livy, Apuleius and Ovid.",
+            url = "$BASE_URL/books-la.sqlite.gzip",
+            downloadSize = 1_003_576,
+        ),
+        BookPack(
             id = "books-nl",
             languageCode = "nl",
             title = "Dutch",

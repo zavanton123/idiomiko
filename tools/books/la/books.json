@@ -1,0 +1,2282 @@
+{
+  "language": "la",
+  "books": [
+    {
+      "id": "la-epitome-historiae-sacrae",
+      "level": "A2",
+      "title": "Epitome historiae sacrae",
+      "author": "Carolus Franciscus Lhomond",
+      "summary": "The stories of the Old Testament, from the Creation to the birth of Christ, retold in short, plain Latin sentences for beginners.",
+      "url": "https://la.wikisource.org/wiki/Epitome_historiæ_sacræ",
+      "license": "Public domain",
+      "tags": [
+        "story",
+        "history",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Epitome historiæ sacræ"
+      ],
+      "headings": false,
+      "from": "^HISTORIÆ SACRÆ\\.$",
+      "to": "^Finis Historiæ Sacræ",
+      "drop": [
+        "^\\d+\\.\\s[^\\n]*(?:\\n[^\\n]+)*\\n?"
+      ],
+      "replace": [
+        [
+          "(?<=\\S)\\n(?=\\S)",
+          " "
+        ],
+        [
+          "[āàáâăǎãå]",
+          "a"
+        ],
+        [
+          "[ĀÀÁÂ]",
+          "A"
+        ],
+        [
+          "[ēèéêëĕěėẽ]",
+          "e"
+        ],
+        [
+          "[ĒÈÉÊË]",
+          "E"
+        ],
+        [
+          "[īìíîïĭǐı]",
+          "i"
+        ],
+        [
+          "[ĪÌÍÎÏ]",
+          "I"
+        ],
+        [
+          "[ōòóôŏǒõð]",
+          "o"
+        ],
+        [
+          "[ŌÒÓÔ]",
+          "O"
+        ],
+        [
+          "[ūùúûŭǔ]",
+          "u"
+        ],
+        [
+          "[ŪÙÚÛ]",
+          "U"
+        ],
+        [
+          "[ȳý]",
+          "y"
+        ],
+        [
+          "[ȲÝ]",
+          "Y"
+        ],
+        [
+          "[̀-̃̄̆̈̌]",
+          ""
+        ],
+        [
+          "(?<=[A-Z])Æ|Æ(?=[A-Z])",
+          "AE"
+        ],
+        [
+          "Æ",
+          "Ae"
+        ],
+        [
+          "æ",
+          "ae"
+        ],
+        [
+          "(?<=[A-Z])Œ|Œ(?=[A-Z])",
+          "OE"
+        ],
+        [
+          "Œ",
+          "Oe"
+        ],
+        [
+          "œ",
+          "oe"
+        ],
+        [
+          "j",
+          "i"
+        ],
+        [
+          "J",
+          "I"
+        ],
+        [
+          "\\b(ab|ad|circum|con|de|dis|e|in|ob|pro|re|sub|super|tra)iic",
+          "\\1ic"
+        ],
+        [
+          "\\b(Ab|Ad|Circum|Con|De|Dis|E|In|Ob|Pro|Re|Sub|Super|Tra)iic",
+          "\\1ic"
+        ],
+        [
+          "^HISTORIAE SACRAE\\.$",
+          "EPITOME HISTORIAE SACRAE"
+        ],
+        [
+          "Hierosolyina",
+          "Hierosolyma"
+        ],
+        [
+          "constituit\\. 19 e summo",
+          "constituit. Is e summo"
+        ],
+        [
+          "ü",
+          "u"
+        ],
+        [
+          "Heroeds",
+          "Herodes"
+        ],
+        [
+          "\\{\\{c\\|[^}]*\\}\\s*",
+          ""
+        ],
+        [
+          "\\{\\{hws\\|[^)]*\\)\\) ?",
+          ""
+        ],
+        [
+          "\\bfra tres\\b",
+          "fratres"
+        ],
+        [
+          "\\benira iauzit\\b",
+          "enim iussit"
+        ],
+        [
+          "\\bferetio\\b",
+          "feretro"
+        ],
+        [
+          "\\bnlveus\\b",
+          "alveus"
+        ],
+        [
+          "\\blugenas\\b",
+          "lagenas"
+        ],
+        [
+          "\\bcave no me quidquam ceies\\b",
+          "cave ne me quidquam celes"
+        ],
+        [
+          "\\bludi brio\\b",
+          "ludibrio"
+        ],
+        [
+          "\\bat sun eum\\b",
+          "at eum"
+        ],
+        [
+          "\\bopea\\b",
+          "opes"
+        ],
+        [
+          "\\bsepeli ri\\b",
+          "sepeliri"
+        ],
+        [
+          "\\btul misereatur\\b",
+          "tui misereatur"
+        ],
+        [
+          "\\bmorens\\b",
+          "moerens"
+        ],
+        [
+          "\\bmarens\\b",
+          "maerens"
+        ],
+        [
+          "\\bpraedebat\\b",
+          "praebebat"
+        ],
+        [
+          "\\bpolentiae\\b",
+          "potentiae"
+        ],
+        [
+          "\\bserous\\b",
+          "servus"
+        ],
+        [
+          "\\baunos\\b",
+          "annos"
+        ],
+        [
+          "\\bhos les\\b",
+          "hostes"
+        ],
+        [
+          "\\bfecs\\b",
+          "feci"
+        ],
+        [
+          "\\ba maCui\\b",
+          "a matre. Cui"
+        ],
+        [
+          "\\bfacturum esar\\b",
+          "facturum esse"
+        ],
+        [
+          "\\bablue\\}; ret\\b",
+          "ablueret"
+        ],
+        [
+          "\\bmul ta\\b",
+          "multa"
+        ],
+        [
+          "\\boccidumus\\b",
+          "occidimus"
+        ],
+        [
+          "\\bexprobavit\\b",
+          "exprobravit"
+        ],
+        [
+          "\\bop periebatur\\b",
+          "opperiebatur"
+        ],
+        [
+          "\\bgregen\\b",
+          "gregem"
+        ],
+        [
+          "\\bquilus\\b",
+          "quibus"
+        ],
+        [
+          "\\bplacutus\\b",
+          "placatus"
+        ],
+        [
+          "\\bausua\\b",
+          "ausus"
+        ],
+        [
+          "\\bpei quietem\\b",
+          "per quietem"
+        ],
+        [
+          "\\bel purs una ini mulieri\\b",
+          "et pars una uni mulieri"
+        ],
+        [
+          "\\bleliciis\\b",
+          "deliciis"
+        ],
+        [
+          "\\bbic solus\\b",
+          "hic solus"
+        ],
+        [
+          "\\beain\\b",
+          "eam"
+        ],
+        [
+          "\\bhospilio\\b",
+          "hospitio"
+        ],
+        [
+          "\\bundecem\\b",
+          "undecim"
+        ],
+        [
+          "\\baddussit\\b",
+          "adussit"
+        ],
+        [
+          "\\bquindecimedies\\b",
+          "quindecim dies"
+        ],
+        [
+          "\\bportain\\b",
+          "portam"
+        ],
+        [
+          "\\bgenteni\\b",
+          "gentem"
+        ],
+        [
+          "\\bel com preliensos\\b",
+          "et comprehensos"
+        ],
+        [
+          "\\btontum\\b",
+          "tantum"
+        ],
+        [
+          "\\btibt\\b",
+          "tibi"
+        ],
+        [
+          "\\begresEi\\b",
+          "egressi"
+        ],
+        [
+          "\\bvirtu tem\\b",
+          "virtutem"
+        ],
+        [
+          "\\bexse cratus\\b",
+          "exsecratus"
+        ],
+        [
+          "\\binimicurn\\b",
+          "inimicum"
+        ],
+        [
+          "\\bpraeler\\b",
+          "praeter"
+        ],
+        [
+          "\\bpropbeta\\b",
+          "propheta"
+        ],
+        [
+          "\\bcuin\\b",
+          "cum"
+        ],
+        [
+          "\\bcursumn\\b",
+          "cursum"
+        ],
+        [
+          "\\bpraecepil\\b",
+          "praecepit"
+        ],
+        [
+          "\\bstation sumpat\\b",
+          "statim sumpsit"
+        ],
+        [
+          "\\bgioriam\\b",
+          "gloriam"
+        ],
+        [
+          "\\bnianserunt\\b",
+          "manserunt"
+        ],
+        [
+          "\\bpatientire\\b",
+          "patientiae"
+        ],
+        [
+          "\\bsuun\\b",
+          "suum"
+        ],
+        [
+          "\\bsimulqueambo\\b",
+          "simulque ambo"
+        ],
+        [
+          "\\bconsideraata\\b",
+          "considerata"
+        ],
+        [
+          "\\bdeliniendumn\\b",
+          "deliniendum"
+        ],
+        [
+          "\\bspolis\\b",
+          "spoliis"
+        ],
+        [
+          "\\bbellutn\\b",
+          "bellum"
+        ],
+        [
+          "\\b2 Saul\\b",
+          "Saul"
+        ],
+        [
+          "\\bllebraeis\\b",
+          "Hebraeis"
+        ],
+        [
+          "\\bfidcnter\\b",
+          "fidenter"
+        ],
+        [
+          "\\bmorten\\b",
+          "mortem"
+        ],
+        [
+          "\\bnalu\\b",
+          "natu"
+        ],
+        [
+          "\\bnoninavit\\b",
+          "nominavit"
+        ],
+        [
+          "\\bsecutura ost\\b",
+          "secutura est"
+        ],
+        [
+          "\\bnarravit illia\\b",
+          "narravit illis"
+        ],
+        [
+          "\\bpaium\\b",
+          "palum"
+        ],
+        [
+          "\\becndem\\b",
+          "eundem"
+        ],
+        [
+          "\\bcusu\\b",
+          "casu"
+        ],
+        [
+          "\\bspospondi\\b",
+          "spopondi"
+        ],
+        [
+          "\\bmaneal\\b",
+          "maneat"
+        ],
+        [
+          "\\bremunerubo\\b",
+          "remunerabo"
+        ],
+        [
+          "\\bporrezeris\\b",
+          "perrexeris"
+        ],
+        [
+          "\\bconstiderabat\\b",
+          "considerabat"
+        ],
+        [
+          "\\binvidebant si\\b",
+          "invidebant ei"
+        ],
+        [
+          "\\bfruter\\b",
+          "frater"
+        ],
+        [
+          "\\bfrutre\\b",
+          "fratre"
+        ],
+        [
+          "\\bpaenam\\b",
+          "poenam"
+        ],
+        [
+          "\\bocoulis\\b",
+          "oculis"
+        ],
+        [
+          "\\btrigintu\\b",
+          "triginta"
+        ],
+        [
+          "\\bpafrem neum\\b",
+          "patrem meum"
+        ],
+        [
+          "\\bnuciaverunt\\b",
+          "nunciaverunt"
+        ],
+        [
+          "\\bca paulatim\\b",
+          "ea paulatim"
+        ],
+        [
+          "\\bdivisaa\\b",
+          "divisae"
+        ],
+        [
+          "\\bpee estum\\b",
+          "peccatum"
+        ],
+        [
+          "\\bcomi tes\\b",
+          "comites"
+        ],
+        [
+          "\\baciet partem\\b",
+          "aciei partem"
+        ],
+        [
+          "\\bMadianite\\b",
+          "Madianitae"
+        ],
+        [
+          "\\biuvenem exenit\\b",
+          "iuvenem exemit"
+        ],
+        [
+          "\\btomedebant\\b",
+          "comedebant"
+        ],
+        [
+          "\\bse mar\\b",
+          "se mari"
+        ],
+        [
+          "\\bplus aquo\\b",
+          "plus aequo"
+        ],
+        [
+          "\\bQuum luae\\b",
+          "Quum duae"
+        ],
+        [
+          "\\bin edem\\b",
+          "in eadem"
+        ],
+        [
+          "\\bsposponderat\\b",
+          "spoponderat"
+        ]
+      ]
+    },
+    {
+      "id": "la-de-viris-illustribus",
+      "level": "B1",
+      "title": "De viris illustribus urbis Romae",
+      "author": "Carolus Franciscus Lhomond",
+      "summary": "Short lives of the great Romans, from Romulus to Augustus, told in the simple Latin of a classic school reader.",
+      "url": "https://la.wikisource.org/wiki/De_viris_illustribus_urbis_Romae_a_Romulo_ad_Augustum",
+      "license": "Public domain",
+      "tags": [
+        "history",
+        "legends",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "De viris illustribus urbis Romae a Romulo ad Augustum/Romani imperii exordium",
+        "De viris illustribus urbis Romae a Romulo ad Augustum/Romulus, Romanorum rex primus",
+        "De viris illustribus urbis Romae a Romulo ad Augustum/Numa Pompilius, Romanorum rex secundus",
+        "De viris illustribus urbis Romae a Romulo ad Augustum/Tullus Hostilius, Romanorum rex tertius",
+        "De viris illustribus urbis Romae a Romulo ad Augustum/Ancus Marcius, Romanorum rex quartus",
+        "De viris illustribus urbis Romae a Romulo ad Augustum/Lucius Tarquinius Priscus, Romanorum rex quintus",
+        "De viris illustribus urbis Romae a Romulo ad Augustum/Servius Tullius, Romanorum rex sextus",
+        "De viris illustribus urbis Romae a Romulo ad Augustum/Tarquinius Superbus, Romanorum rex septimus et ultimus",
+        "De viris illustribus urbis Romae a Romulo ad Augustum/Junius Brutus, Romanorum consul primus",
+        "De viris illustribus urbis Romae a Romulo ad Augustum/Horatius Cocles",
+        "De viris illustribus urbis Romae a Romulo ad Augustum/Mucius Scaevola",
+        "De viris illustribus urbis Romae a Romulo ad Augustum/Claelia Virgo",
+        "De viris illustribus urbis Romae a Romulo ad Augustum/Publius Valerius Publicola",
+        "De viris illustribus urbis Romae a Romulo ad Augustum/Fabii trecenti sex",
+        "De viris illustribus urbis Romae a Romulo ad Augustum/Aulus Posthumius dictator",
+        "De viris illustribus urbis Romae a Romulo ad Augustum/Menenius Agrippa",
+        "De viris illustribus urbis Romae a Romulo ad Augustum/Quinctius Cincinnatus",
+        "De viris illustribus urbis Romae a Romulo ad Augustum/Caius Marcius Coriolanus",
+        "De viris illustribus urbis Romae a Romulo ad Augustum/Lucius Virginius Centurio",
+        "De viris illustribus urbis Romae a Romulo ad Augustum/Caius Licinius Stolo",
+        "De viris illustribus urbis Romae a Romulo ad Augustum/Marcus Furius Camillus",
+        "De viris illustribus urbis Romae a Romulo ad Augustum/Titus Manlius Torquatus",
+        "De viris illustribus urbis Romae a Romulo ad Augustum/Publius Decius Publius",
+        "De viris illustribus urbis Romae a Romulo ad Augustum/Valerius Corvinus",
+        "De viris illustribus urbis Romae a Romulo ad Augustum/Spurius Posthumius",
+        "De viris illustribus urbis Romae a Romulo ad Augustum/Lucius Papirius Cursor",
+        "De viris illustribus urbis Romae a Romulo ad Augustum/Publius Valerius Laevinius",
+        "De viris illustribus urbis Romae a Romulo ad Augustum/Caius Fabricius",
+        "De viris illustribus urbis Romae a Romulo ad Augustum/Manius Curius",
+        "De viris illustribus urbis Romae a Romulo ad Augustum/Appius Claudius Caudex",
+        "De viris illustribus urbis Romae a Romulo ad Augustum/Caius Duilius",
+        "De viris illustribus urbis Romae a Romulo ad Augustum/Aulus Attilius Calatinus",
+        "De viris illustribus urbis Romae a Romulo ad Augustum/Marcus Atilius Regulus",
+        "De viris illustribus urbis Romae a Romulo ad Augustum/Appius Claudius Pulcher",
+        "De viris illustribus urbis Romae a Romulo ad Augustum/Caius Lutatius",
+        "De viris illustribus urbis Romae a Romulo ad Augustum/Quintus Fabius Maximus",
+        "De viris illustribus urbis Romae a Romulo ad Augustum/Paulus Aemilius et Terentius Varro",
+        "De viris illustribus urbis Romae a Romulo ad Augustum/Marcus Claudius Marcellus",
+        "De viris illustribus urbis Romae a Romulo ad Augustum/Claudius Nero et Marcus Livius Salinator",
+        "De viris illustribus urbis Romae a Romulo ad Augustum/Publius Cornelius Scipio Africanus",
+        "De viris illustribus urbis Romae a Romulo ad Augustum/Lucius Scipio Asiaticus",
+        "De viris illustribus urbis Romae a Romulo ad Augustum/Publius Scipio Nasica",
+        "De viris illustribus urbis Romae a Romulo ad Augustum/Marcus Porcius Cato",
+        "De viris illustribus urbis Romae a Romulo ad Augustum/Titus Quinctius Flaminius",
+        "De viris illustribus urbis Romae a Romulo ad Augustum/Lucius Paulus Aemilius Macedonicus",
+        "De viris illustribus urbis Romae a Romulo ad Augustum/Caius Popilius Laenas",
+        "De viris illustribus urbis Romae a Romulo ad Augustum/Publius Scipio Aemilianus",
+        "De viris illustribus urbis Romae a Romulo ad Augustum/Tertium Bellum Punicum",
+        "De viris illustribus urbis Romae a Romulo ad Augustum/Tiberius Gracchus et Caius Gracchus",
+        "De viris illustribus urbis Romae a Romulo ad Augustum/Lucius Mummius Achaicus",
+        "De viris illustribus urbis Romae a Romulo ad Augustum/Quintus Metellus Macedonicus",
+        "De viris illustribus urbis Romae a Romulo ad Augustum/Quintus Metellus Numiducus",
+        "De viris illustribus urbis Romae a Romulo ad Augustum/Marcus Aemilius Scaurus",
+        "De viris illustribus urbis Romae a Romulo ad Augustum/Publius Rutilius Rufus",
+        "De viris illustribus urbis Romae a Romulo ad Augustum/Marcus Livius Drusus",
+        "De viris illustribus urbis Romae a Romulo ad Augustum/Caius Marius",
+        "De viris illustribus urbis Romae a Romulo ad Augustum/Primum Civile Bellum",
+        "De viris illustribus urbis Romae a Romulo ad Augustum/Lucius Cornelius Sylla",
+        "De viris illustribus urbis Romae a Romulo ad Augustum/Lucius Lucullus",
+        "De viris illustribus urbis Romae a Romulo ad Augustum/Quintus Sertorius",
+        "De viris illustribus urbis Romae a Romulo ad Augustum/Cnaeus Pompeius Magnus",
+        "De viris illustribus urbis Romae a Romulo ad Augustum/Secundum Civile Bellum",
+        "De viris illustribus urbis Romae a Romulo ad Augustum/Caius Julius Caesar",
+        "De viris illustribus urbis Romae a Romulo ad Augustum/Marcus Cato Uticensis",
+        "De viris illustribus urbis Romae a Romulo ad Augustum/Marcus Tullius Cicero",
+        "De viris illustribus urbis Romae a Romulo ad Augustum/Marcus Brutus",
+        "De viris illustribus urbis Romae a Romulo ad Augustum/Octavius Caesar Augustus",
+        "De viris illustribus urbis Romae a Romulo ad Augustum/Actiaca pugna"
+      ],
+      "replace": [
+        [
+          "[āàáâăǎãå]",
+          "a"
+        ],
+        [
+          "[ĀÀÁÂ]",
+          "A"
+        ],
+        [
+          "[ēèéêëĕěėẽ]",
+          "e"
+        ],
+        [
+          "[ĒÈÉÊË]",
+          "E"
+        ],
+        [
+          "[īìíîïĭǐı]",
+          "i"
+        ],
+        [
+          "[ĪÌÍÎÏ]",
+          "I"
+        ],
+        [
+          "[ōòóôŏǒõð]",
+          "o"
+        ],
+        [
+          "[ŌÒÓÔ]",
+          "O"
+        ],
+        [
+          "[ūùúûŭǔ]",
+          "u"
+        ],
+        [
+          "[ŪÙÚÛ]",
+          "U"
+        ],
+        [
+          "[ȳý]",
+          "y"
+        ],
+        [
+          "[ȲÝ]",
+          "Y"
+        ],
+        [
+          "[̀-̃̄̆̈̌]",
+          ""
+        ],
+        [
+          "(?<=[A-Z])Æ|Æ(?=[A-Z])",
+          "AE"
+        ],
+        [
+          "Æ",
+          "Ae"
+        ],
+        [
+          "æ",
+          "ae"
+        ],
+        [
+          "(?<=[A-Z])Œ|Œ(?=[A-Z])",
+          "OE"
+        ],
+        [
+          "Œ",
+          "Oe"
+        ],
+        [
+          "œ",
+          "oe"
+        ],
+        [
+          "j",
+          "i"
+        ],
+        [
+          "J",
+          "I"
+        ],
+        [
+          "\\b(ab|ad|circum|con|de|dis|e|in|ob|pro|re|sub|super|tra)iic",
+          "\\1ic"
+        ],
+        [
+          "\\b(Ab|Ad|Circum|Con|De|Dis|E|In|Ob|Pro|Re|Sub|Super|Tra)iic",
+          "\\1ic"
+        ],
+        [
+          "\\blbi\\b",
+          "Ibi"
+        ],
+        [
+          "\\bllle\\b",
+          "Ille"
+        ],
+        [
+          "\\btringinta\\b",
+          "triginta"
+        ],
+        [
+          "\\bfecilae\\b",
+          "fetiale"
+        ],
+        [
+          "\\bmitit\\b",
+          "mittit"
+        ],
+        [
+          "\\bdictarori\\b",
+          "dictatori"
+        ],
+        [
+          "\\bimporatoris\\b",
+          "imperatoris"
+        ],
+        [
+          "\\bingnavia\\b",
+          "ignavia"
+        ],
+        [
+          "\\bacesserat\\b",
+          "accesserat"
+        ],
+        [
+          "\\bpalentes\\b",
+          "palantes"
+        ],
+        [
+          "\\bconnumbiumque\\b",
+          "connubiumque"
+        ],
+        [
+          "\\bmississet\\b",
+          "misisset"
+        ],
+        [
+          "\\bindeoque\\b",
+          "ideoque"
+        ],
+        [
+          "\\bsanginolentam\\b",
+          "sanguinolentam"
+        ]
+      ]
+    },
+    {
+      "id": "la-fabulae-appleton",
+      "level": "B1",
+      "title": "Fabulae virginibus puerisque",
+      "author": "R. B. Appleton",
+      "summary": "Greek and Roman myths and tales, from Ulysses and the Cyclops to Pyramus and Thisbe, retold in easy Latin for young readers.",
+      "url": "https://www.gutenberg.org/ebooks/57615",
+      "license": "Public domain",
+      "tags": [
+        "legends",
+        "short stories",
+        "children"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 57615,
+      "from": "^DĒ SĀGĪS$",
+      "to": "^INDEX VERBŌRUM$",
+      "drop": [
+        "\\[Image:[^\\]]*\\]\\n?"
+      ],
+      "replace": [
+        [
+          "[āàáâăǎãå]",
+          "a"
+        ],
+        [
+          "[ĀÀÁÂ]",
+          "A"
+        ],
+        [
+          "[ēèéêëĕěėẽ]",
+          "e"
+        ],
+        [
+          "[ĒÈÉÊË]",
+          "E"
+        ],
+        [
+          "[īìíîïĭǐı]",
+          "i"
+        ],
+        [
+          "[ĪÌÍÎÏ]",
+          "I"
+        ],
+        [
+          "[ōòóôŏǒõð]",
+          "o"
+        ],
+        [
+          "[ŌÒÓÔ]",
+          "O"
+        ],
+        [
+          "[ūùúûŭǔ]",
+          "u"
+        ],
+        [
+          "[ŪÙÚÛ]",
+          "U"
+        ],
+        [
+          "[ȳý]",
+          "y"
+        ],
+        [
+          "[ȲÝ]",
+          "Y"
+        ],
+        [
+          "[̀-̃̄̆̈̌]",
+          ""
+        ],
+        [
+          "(?<=[A-Z])Æ|Æ(?=[A-Z])",
+          "AE"
+        ],
+        [
+          "Æ",
+          "Ae"
+        ],
+        [
+          "æ",
+          "ae"
+        ],
+        [
+          "(?<=[A-Z])Œ|Œ(?=[A-Z])",
+          "OE"
+        ],
+        [
+          "Œ",
+          "Oe"
+        ],
+        [
+          "œ",
+          "oe"
+        ],
+        [
+          "j",
+          "i"
+        ],
+        [
+          "J",
+          "I"
+        ],
+        [
+          "\\b(ab|ad|circum|con|de|dis|e|in|ob|pro|re|sub|super|tra)iic",
+          "\\1ic"
+        ],
+        [
+          "\\b(Ab|Ad|Circum|Con|De|Dis|E|In|Ob|Pro|Re|Sub|Super|Tra)iic",
+          "\\1ic"
+        ]
+      ]
+    },
+    {
+      "id": "la-robinson-crusoeus",
+      "level": "B1",
+      "title": "Robinson Crusoeus",
+      "author": "Franciscus Iosephus Goffaux",
+      "summary": "Robinson Crusoe shipwrecked, alone on his island and then with Friday, in Goffaux's Latin retelling of Campe's version for schoolboys.",
+      "url": "https://www.gutenberg.org/ebooks/73030",
+      "license": "Public domain",
+      "tags": [
+        "novel",
+        "adventure",
+        "children",
+        "classic"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 73030,
+      "from": "^Caput primum\\.$",
+      "to": "^Finis\\.$",
+      "drop": [
+        "^—+$",
+        "^— ↑ .*$",
+        "\\[\\d+\\]"
+      ],
+      "replace": [
+        [
+          "[ \\u202f]+([;:!?])",
+          "\\1"
+        ],
+        [
+          "[āàáâăǎãå]",
+          "a"
+        ],
+        [
+          "[ĀÀÁÂ]",
+          "A"
+        ],
+        [
+          "[ēèéêëĕěėẽ]",
+          "e"
+        ],
+        [
+          "[ĒÈÉÊË]",
+          "E"
+        ],
+        [
+          "[īìíîïĭǐı]",
+          "i"
+        ],
+        [
+          "[ĪÌÍÎÏ]",
+          "I"
+        ],
+        [
+          "[ōòóôŏǒõð]",
+          "o"
+        ],
+        [
+          "[ŌÒÓÔ]",
+          "O"
+        ],
+        [
+          "[ūùúûŭǔ]",
+          "u"
+        ],
+        [
+          "[ŪÙÚÛ]",
+          "U"
+        ],
+        [
+          "[ȳý]",
+          "y"
+        ],
+        [
+          "[ȲÝ]",
+          "Y"
+        ],
+        [
+          "[̀-̃̄̆̈̌]",
+          ""
+        ],
+        [
+          "(?<=[A-Z])Æ|Æ(?=[A-Z])",
+          "AE"
+        ],
+        [
+          "Æ",
+          "Ae"
+        ],
+        [
+          "æ",
+          "ae"
+        ],
+        [
+          "(?<=[A-Z])Œ|Œ(?=[A-Z])",
+          "OE"
+        ],
+        [
+          "Œ",
+          "Oe"
+        ],
+        [
+          "œ",
+          "oe"
+        ],
+        [
+          "j",
+          "i"
+        ],
+        [
+          "J",
+          "I"
+        ],
+        [
+          "\\b(ab|ad|circum|con|de|dis|e|in|ob|pro|re|sub|super|tra)iic",
+          "\\1ic"
+        ],
+        [
+          "\\b(Ab|Ad|Circum|Con|De|Dis|E|In|Ob|Pro|Re|Sub|Super|Tra)iic",
+          "\\1ic"
+        ]
+      ]
+    },
+    {
+      "id": "la-evangelium-marci",
+      "level": "B1",
+      "title": "Evangelium secundum Marcum",
+      "author": "Hieronymus (Vulgata)",
+      "summary": "The Gospel of Mark, the shortest life of Jesus, in Saint Jerome's Vulgate translation.",
+      "url": "https://la.wikisource.org/wiki/Evangelium_secundum_Marcum_(Hieronymus)",
+      "license": "Public domain",
+      "tags": [
+        "story",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Evangelium secundum Marcum (Hieronymus)"
+      ],
+      "headings": false,
+      "from": "^Evangelium secundum Marcum$",
+      "drop": [
+        "\\[(?! Cap\\.)[^\\]]*\\] ?"
+      ],
+      "replace": [
+        [
+          "^\\[ Cap\\. ([IVXL]+)[.,][^\\]]*\\] ?",
+          "Caput \\1\\n\\n"
+        ],
+        [
+          "[āàáâăǎãå]",
+          "a"
+        ],
+        [
+          "[ĀÀÁÂ]",
+          "A"
+        ],
+        [
+          "[ēèéêëĕěėẽ]",
+          "e"
+        ],
+        [
+          "[ĒÈÉÊË]",
+          "E"
+        ],
+        [
+          "[īìíîïĭǐı]",
+          "i"
+        ],
+        [
+          "[ĪÌÍÎÏ]",
+          "I"
+        ],
+        [
+          "[ōòóôŏǒõð]",
+          "o"
+        ],
+        [
+          "[ŌÒÓÔ]",
+          "O"
+        ],
+        [
+          "[ūùúûŭǔ]",
+          "u"
+        ],
+        [
+          "[ŪÙÚÛ]",
+          "U"
+        ],
+        [
+          "[ȳý]",
+          "y"
+        ],
+        [
+          "[ȲÝ]",
+          "Y"
+        ],
+        [
+          "[̀-̃̄̆̈̌]",
+          ""
+        ],
+        [
+          "(?<=[A-Z])Æ|Æ(?=[A-Z])",
+          "AE"
+        ],
+        [
+          "Æ",
+          "Ae"
+        ],
+        [
+          "æ",
+          "ae"
+        ],
+        [
+          "(?<=[A-Z])Œ|Œ(?=[A-Z])",
+          "OE"
+        ],
+        [
+          "Œ",
+          "Oe"
+        ],
+        [
+          "œ",
+          "oe"
+        ],
+        [
+          "j",
+          "i"
+        ],
+        [
+          "J",
+          "I"
+        ],
+        [
+          "\\b(ab|ad|circum|con|de|dis|e|in|ob|pro|re|sub|super|tra)iic",
+          "\\1ic"
+        ],
+        [
+          "\\b(Ab|Ad|Circum|Con|De|Dis|E|In|Ob|Pro|Re|Sub|Super|Tra)iic",
+          "\\1ic"
+        ]
+      ]
+    },
+    {
+      "id": "la-eutropius",
+      "level": "B2",
+      "title": "Breviarium historiae Romanae",
+      "author": "Eutropius",
+      "summary": "The whole history of Rome, from Romulus to the emperor Jovian, told briefly and plainly in ten short books of the fourth century.",
+      "url": "https://la.wikisource.org/wiki/Breviarium_historiae_romanae",
+      "license": "Public domain",
+      "tags": [
+        "history",
+        "nonfiction",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Breviarium historiae romanae/Liber I",
+        "Breviarium historiae romanae/Liber II",
+        "Breviarium historiae romanae/Liber III",
+        "Breviarium historiae romanae/Liber IV",
+        "Breviarium historiae romanae/Liber V",
+        "Breviarium historiae romanae/Liber VI",
+        "Breviarium historiae romanae/Liber VII",
+        "Breviarium historiae romanae/Liber VIII",
+        "Breviarium historiae romanae/Liber IX",
+        "Breviarium historiae romanae/Liber X"
+      ],
+      "drop": [
+        "^\\d+\\n\\n"
+      ],
+      "replace": [
+        [
+          "[āàáâăǎãå]",
+          "a"
+        ],
+        [
+          "[ĀÀÁÂ]",
+          "A"
+        ],
+        [
+          "[ēèéêëĕěėẽ]",
+          "e"
+        ],
+        [
+          "[ĒÈÉÊË]",
+          "E"
+        ],
+        [
+          "[īìíîïĭǐı]",
+          "i"
+        ],
+        [
+          "[ĪÌÍÎÏ]",
+          "I"
+        ],
+        [
+          "[ōòóôŏǒõð]",
+          "o"
+        ],
+        [
+          "[ŌÒÓÔ]",
+          "O"
+        ],
+        [
+          "[ūùúûŭǔ]",
+          "u"
+        ],
+        [
+          "[ŪÙÚÛ]",
+          "U"
+        ],
+        [
+          "[ȳý]",
+          "y"
+        ],
+        [
+          "[ȲÝ]",
+          "Y"
+        ],
+        [
+          "[̀-̃̄̆̈̌]",
+          ""
+        ],
+        [
+          "(?<=[A-Z])Æ|Æ(?=[A-Z])",
+          "AE"
+        ],
+        [
+          "Æ",
+          "Ae"
+        ],
+        [
+          "æ",
+          "ae"
+        ],
+        [
+          "(?<=[A-Z])Œ|Œ(?=[A-Z])",
+          "OE"
+        ],
+        [
+          "Œ",
+          "Oe"
+        ],
+        [
+          "œ",
+          "oe"
+        ],
+        [
+          "j",
+          "i"
+        ],
+        [
+          "J",
+          "I"
+        ],
+        [
+          "\\b(ab|ad|circum|con|de|dis|e|in|ob|pro|re|sub|super|tra)iic",
+          "\\1ic"
+        ],
+        [
+          "\\b(Ab|Ad|Circum|Con|De|Dis|E|In|Ob|Pro|Re|Sub|Super|Tra)iic",
+          "\\1ic"
+        ]
+      ]
+    },
+    {
+      "id": "la-phaedrus",
+      "level": "B2",
+      "title": "Fabulae Aesopiae",
+      "author": "Phaedrus",
+      "summary": "The five books of Phaedrus's verse fables after Aesop: the wolf and the lamb, the fox and the crow, the frogs who wanted a king.",
+      "url": "https://la.wikisource.org/wiki/Fabulae_(Phaedrus)",
+      "license": "Public domain",
+      "tags": [
+        "fables",
+        "poetry",
+        "animals",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Fabulae (Phaedrus)/Liber I",
+        "Fabulae (Phaedrus)/Liber II",
+        "Fabulae (Phaedrus)/Liber III",
+        "Fabulae (Phaedrus)/Liber IV",
+        "Fabulae (Phaedrus)/Liber V"
+      ],
+      "drop": [
+        "^\\d+ "
+      ],
+      "replace": [
+        [
+          "^\\[PROLOGUS\\].*$",
+          "Prologus"
+        ],
+        [
+          "^\\[EPILOGUS\\].*$",
+          "Epilogus"
+        ],
+        [
+          "[\\[\\]]",
+          ""
+        ],
+        [
+          " +([;:!?»])",
+          "\\1"
+        ],
+        [
+          "« +",
+          "«"
+        ],
+        [
+          "[āàáâăǎãå]",
+          "a"
+        ],
+        [
+          "[ĀÀÁÂ]",
+          "A"
+        ],
+        [
+          "[ēèéêëĕěėẽ]",
+          "e"
+        ],
+        [
+          "[ĒÈÉÊË]",
+          "E"
+        ],
+        [
+          "[īìíîïĭǐı]",
+          "i"
+        ],
+        [
+          "[ĪÌÍÎÏ]",
+          "I"
+        ],
+        [
+          "[ōòóôŏǒõð]",
+          "o"
+        ],
+        [
+          "[ŌÒÓÔ]",
+          "O"
+        ],
+        [
+          "[ūùúûŭǔ]",
+          "u"
+        ],
+        [
+          "[ŪÙÚÛ]",
+          "U"
+        ],
+        [
+          "[ȳý]",
+          "y"
+        ],
+        [
+          "[ȲÝ]",
+          "Y"
+        ],
+        [
+          "[̀-̃̄̆̈̌]",
+          ""
+        ],
+        [
+          "(?<=[A-Z])Æ|Æ(?=[A-Z])",
+          "AE"
+        ],
+        [
+          "Æ",
+          "Ae"
+        ],
+        [
+          "æ",
+          "ae"
+        ],
+        [
+          "(?<=[A-Z])Œ|Œ(?=[A-Z])",
+          "OE"
+        ],
+        [
+          "Œ",
+          "Oe"
+        ],
+        [
+          "œ",
+          "oe"
+        ],
+        [
+          "j",
+          "i"
+        ],
+        [
+          "J",
+          "I"
+        ],
+        [
+          "\\b(ab|ad|circum|con|de|dis|e|in|ob|pro|re|sub|super|tra)iic",
+          "\\1ic"
+        ],
+        [
+          "\\b(Ab|Ad|Circum|Con|De|Dis|E|In|Ob|Pro|Re|Sub|Super|Tra)iic",
+          "\\1ic"
+        ],
+        [
+          "\\n\\n",
+          "\n"
+        ],
+        [
+          "(?:^|\\n)([IVXLC]+\\. [^\\n]+|Liber [IVX]+|Prologus|Epilogus)\\n",
+          "\\n\\n\\1\\n\\n"
+        ]
+      ]
+    },
+    {
+      "id": "la-caesar-bellum-gallicum",
+      "level": "C1",
+      "title": "De bello Gallico, libri I–IV",
+      "author": "Gaius Iulius Caesar",
+      "summary": "Caesar's own account of his first four years of war in Gaul: the Helvetii, Ariovistus, the Belgae, and the crossings of the Rhine and to Britain.",
+      "url": "https://www.gutenberg.org/ebooks/218",
+      "license": "Public domain",
+      "tags": [
+        "history",
+        "nonfiction",
+        "classic"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 218,
+      "from": "^C\\. IULI CAESARIS DE BELLO GALLICO COMMENTARIUS PRIMUS$",
+      "drop": [
+        "[\\[\\]]",
+        "^End of (the )?Project Gutenberg.*$"
+      ],
+      "replace": [
+        [
+          "[āàáâăǎãå]",
+          "a"
+        ],
+        [
+          "[ĀÀÁÂ]",
+          "A"
+        ],
+        [
+          "[ēèéêëĕěėẽ]",
+          "e"
+        ],
+        [
+          "[ĒÈÉÊË]",
+          "E"
+        ],
+        [
+          "[īìíîïĭǐı]",
+          "i"
+        ],
+        [
+          "[ĪÌÍÎÏ]",
+          "I"
+        ],
+        [
+          "[ōòóôŏǒõð]",
+          "o"
+        ],
+        [
+          "[ŌÒÓÔ]",
+          "O"
+        ],
+        [
+          "[ūùúûŭǔ]",
+          "u"
+        ],
+        [
+          "[ŪÙÚÛ]",
+          "U"
+        ],
+        [
+          "[ȳý]",
+          "y"
+        ],
+        [
+          "[ȲÝ]",
+          "Y"
+        ],
+        [
+          "[̀-̃̄̆̈̌]",
+          ""
+        ],
+        [
+          "(?<=[A-Z])Æ|Æ(?=[A-Z])",
+          "AE"
+        ],
+        [
+          "Æ",
+          "Ae"
+        ],
+        [
+          "æ",
+          "ae"
+        ],
+        [
+          "(?<=[A-Z])Œ|Œ(?=[A-Z])",
+          "OE"
+        ],
+        [
+          "Œ",
+          "Oe"
+        ],
+        [
+          "œ",
+          "oe"
+        ],
+        [
+          "j",
+          "i"
+        ],
+        [
+          "J",
+          "I"
+        ],
+        [
+          "\\b(ab|ad|circum|con|de|dis|e|in|ob|pro|re|sub|super|tra)iic",
+          "\\1ic"
+        ],
+        [
+          "\\b(Ab|Ad|Circum|Con|De|Dis|E|In|Ob|Pro|Re|Sub|Super|Tra)iic",
+          "\\1ic"
+        ]
+      ]
+    },
+    {
+      "id": "la-pericla-magonis",
+      "level": "C1",
+      "title": "Pericla Navarchi Magonis",
+      "author": "Leo Cahun, Latine Arcadius Avellanus",
+      "summary": "The Phoenician captain Mago sails for King Hiram of Tyre beyond the Pillars of Hercules, in a sea adventure set a thousand years before Christ.",
+      "url": "https://www.gutenberg.org/ebooks/48681",
+      "license": "Public domain",
+      "tags": [
+        "novel",
+        "adventure",
+        "history"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 48681,
+      "from": "^Pericla Navarchi Magonis$",
+      "to": "^Finis\\. Notæ auctoris",
+      "drop": [
+        "^1\\.(?: [^\\n]*)?(?:\\n\\n(?!Caput |Pars |Rex Aurei|Domus atque|Monile$|Ostium Cl|Suppetiarium|Finis)[^\\n]+)*",
+        "\\[\\d+\\]"
+      ],
+      "replace": [
+        [
+          " ?\\\\ ",
+          " "
+        ],
+        [
+          "[āàáâăǎãå]",
+          "a"
+        ],
+        [
+          "[ĀÀÁÂ]",
+          "A"
+        ],
+        [
+          "[ēèéêëĕěėẽ]",
+          "e"
+        ],
+        [
+          "[ĒÈÉÊË]",
+          "E"
+        ],
+        [
+          "[īìíîïĭǐı]",
+          "i"
+        ],
+        [
+          "[ĪÌÍÎÏ]",
+          "I"
+        ],
+        [
+          "[ōòóôŏǒõð]",
+          "o"
+        ],
+        [
+          "[ŌÒÓÔ]",
+          "O"
+        ],
+        [
+          "[ūùúûŭǔ]",
+          "u"
+        ],
+        [
+          "[ŪÙÚÛ]",
+          "U"
+        ],
+        [
+          "[ȳý]",
+          "y"
+        ],
+        [
+          "[ȲÝ]",
+          "Y"
+        ],
+        [
+          "[̀-̃̄̆̈̌]",
+          ""
+        ],
+        [
+          "(?<=[A-Z])Æ|Æ(?=[A-Z])",
+          "AE"
+        ],
+        [
+          "Æ",
+          "Ae"
+        ],
+        [
+          "æ",
+          "ae"
+        ],
+        [
+          "(?<=[A-Z])Œ|Œ(?=[A-Z])",
+          "OE"
+        ],
+        [
+          "Œ",
+          "Oe"
+        ],
+        [
+          "œ",
+          "oe"
+        ],
+        [
+          "j",
+          "i"
+        ],
+        [
+          "J",
+          "I"
+        ],
+        [
+          "\\b(ab|ad|circum|con|de|dis|e|in|ob|pro|re|sub|super|tra)iic",
+          "\\1ic"
+        ],
+        [
+          "\\b(Ab|Ad|Circum|Con|De|Dis|E|In|Ob|Pro|Re|Sub|Super|Tra)iic",
+          "\\1ic"
+        ]
+      ]
+    },
+    {
+      "id": "la-insula-thesauraria",
+      "level": "C1",
+      "title": "Insula Thesauraria",
+      "author": "Robertus Ludovicus Stevenson, Latine Arcadius Avellanus",
+      "summary": "Jim Hawkins, the old pirate's map, Long John Silver and the hunt for Flint's gold: Treasure Island in Latin.",
+      "url": "https://www.gutenberg.org/ebooks/68935",
+      "license": "Public domain",
+      "tags": [
+        "novel",
+        "adventure",
+        "classic"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 68935,
+      "from": "^Pars prima Pirata Veteranus\\.$",
+      "to": "^Some changes were made",
+      "drop": [
+        "^1\\.(?: [^\\n]*)?(?:\\n\\n(?!Caput |Pars |Rex Aurei|Domus atque|Monile$|Ostium Cl|Suppetiarium|Finis)[^\\n]+)*",
+        "\\[\\d+\\]"
+      ],
+      "replace": [
+        [
+          " ?\\\\ ",
+          " "
+        ],
+        [
+          "[āàáâăǎãå]",
+          "a"
+        ],
+        [
+          "[ĀÀÁÂ]",
+          "A"
+        ],
+        [
+          "[ēèéêëĕěėẽ]",
+          "e"
+        ],
+        [
+          "[ĒÈÉÊË]",
+          "E"
+        ],
+        [
+          "[īìíîïĭǐı]",
+          "i"
+        ],
+        [
+          "[ĪÌÍÎÏ]",
+          "I"
+        ],
+        [
+          "[ōòóôŏǒõð]",
+          "o"
+        ],
+        [
+          "[ŌÒÓÔ]",
+          "O"
+        ],
+        [
+          "[ūùúûŭǔ]",
+          "u"
+        ],
+        [
+          "[ŪÙÚÛ]",
+          "U"
+        ],
+        [
+          "[ȳý]",
+          "y"
+        ],
+        [
+          "[ȲÝ]",
+          "Y"
+        ],
+        [
+          "[̀-̃̄̆̈̌]",
+          ""
+        ],
+        [
+          "(?<=[A-Z])Æ|Æ(?=[A-Z])",
+          "AE"
+        ],
+        [
+          "Æ",
+          "Ae"
+        ],
+        [
+          "æ",
+          "ae"
+        ],
+        [
+          "(?<=[A-Z])Œ|Œ(?=[A-Z])",
+          "OE"
+        ],
+        [
+          "Œ",
+          "Oe"
+        ],
+        [
+          "œ",
+          "oe"
+        ],
+        [
+          "j",
+          "i"
+        ],
+        [
+          "J",
+          "I"
+        ],
+        [
+          "\\b(ab|ad|circum|con|de|dis|e|in|ob|pro|re|sub|super|tra)iic",
+          "\\1ic"
+        ],
+        [
+          "\\b(Ab|Ad|Circum|Con|De|Dis|E|In|Ob|Pro|Re|Sub|Super|Tra)iic",
+          "\\1ic"
+        ]
+      ]
+    },
+    {
+      "id": "la-mons-spes",
+      "level": "C1",
+      "title": "Mons Spes et novellae aliae",
+      "author": "Arcadius Avellanus",
+      "summary": "Stories put into Latin by Avellanus: a boy's errand in the American Revolution, Ruskin's King of the Golden River, a haunted house, Maupassant's The Necklace and Stevenson's The Sire de Malétroit's Door.",
+      "url": "https://www.gutenberg.org/ebooks/64146",
+      "license": "Public domain",
+      "tags": [
+        "short stories",
+        "fairy tales",
+        "adventure"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 64146,
+      "from": "^Mons Spes\\.$",
+      "to": "^1\\.$",
+      "drop": [
+        "^1\\.(?: [^\\n]*)?(?:\\n\\n(?!Caput |Pars |Rex Aurei|Domus atque|Monile$|Ostium Cl|Suppetiarium|Finis)[^\\n]+)*",
+        "\\[\\d+\\]"
+      ],
+      "replace": [
+        [
+          " ?\\\\ ",
+          " "
+        ],
+        [
+          "[āàáâăǎãå]",
+          "a"
+        ],
+        [
+          "[ĀÀÁÂ]",
+          "A"
+        ],
+        [
+          "[ēèéêëĕěėẽ]",
+          "e"
+        ],
+        [
+          "[ĒÈÉÊË]",
+          "E"
+        ],
+        [
+          "[īìíîïĭǐı]",
+          "i"
+        ],
+        [
+          "[ĪÌÍÎÏ]",
+          "I"
+        ],
+        [
+          "[ōòóôŏǒõð]",
+          "o"
+        ],
+        [
+          "[ŌÒÓÔ]",
+          "O"
+        ],
+        [
+          "[ūùúûŭǔ]",
+          "u"
+        ],
+        [
+          "[ŪÙÚÛ]",
+          "U"
+        ],
+        [
+          "[ȳý]",
+          "y"
+        ],
+        [
+          "[ȲÝ]",
+          "Y"
+        ],
+        [
+          "[̀-̃̄̆̈̌]",
+          ""
+        ],
+        [
+          "(?<=[A-Z])Æ|Æ(?=[A-Z])",
+          "AE"
+        ],
+        [
+          "Æ",
+          "Ae"
+        ],
+        [
+          "æ",
+          "ae"
+        ],
+        [
+          "(?<=[A-Z])Œ|Œ(?=[A-Z])",
+          "OE"
+        ],
+        [
+          "Œ",
+          "Oe"
+        ],
+        [
+          "œ",
+          "oe"
+        ],
+        [
+          "j",
+          "i"
+        ],
+        [
+          "J",
+          "I"
+        ],
+        [
+          "\\b(ab|ad|circum|con|de|dis|e|in|ob|pro|re|sub|super|tra)iic",
+          "\\1ic"
+        ],
+        [
+          "\\b(Ab|Ad|Circum|Con|De|Dis|E|In|Ob|Pro|Re|Sub|Super|Tra)iic",
+          "\\1ic"
+        ]
+      ]
+    },
+    {
+      "id": "la-livius-liber-primus",
+      "level": "C2",
+      "title": "Ab urbe condita, liber I",
+      "author": "Titus Livius",
+      "summary": "The first book of Livy's history of Rome: Aeneas, Romulus and Remus, the seven kings, Lucretia and the end of the monarchy.",
+      "url": "https://la.wikisource.org/wiki/Ab_urbe_condita/Liber_I",
+      "license": "Public domain",
+      "tags": [
+        "history",
+        "legends",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Ab urbe condita/Liber I"
+      ],
+      "drop": [
+        "^[IVXLC]+\\.\\n\\n",
+        "\\[\\d+\\] ?"
+      ],
+      "replace": [
+        [
+          " ?a\\. \\d+ \\(\\d+\\) ?",
+          "\n\n"
+        ],
+        [
+          " \\d+([:;,.])",
+          "\\1"
+        ],
+        [
+          "fatis,\\) rimo",
+          "fatis, primo"
+        ],
+        [
+          "civium humerus",
+          "civium numerus"
+        ],
+        [
+          "[āàáâăǎãå]",
+          "a"
+        ],
+        [
+          "[ĀÀÁÂ]",
+          "A"
+        ],
+        [
+          "[ēèéêëĕěėẽ]",
+          "e"
+        ],
+        [
+          "[ĒÈÉÊË]",
+          "E"
+        ],
+        [
+          "[īìíîïĭǐı]",
+          "i"
+        ],
+        [
+          "[ĪÌÍÎÏ]",
+          "I"
+        ],
+        [
+          "[ōòóôŏǒõð]",
+          "o"
+        ],
+        [
+          "[ŌÒÓÔ]",
+          "O"
+        ],
+        [
+          "[ūùúûŭǔ]",
+          "u"
+        ],
+        [
+          "[ŪÙÚÛ]",
+          "U"
+        ],
+        [
+          "[ȳý]",
+          "y"
+        ],
+        [
+          "[ȲÝ]",
+          "Y"
+        ],
+        [
+          "[̀-̃̄̆̈̌]",
+          ""
+        ],
+        [
+          "(?<=[A-Z])Æ|Æ(?=[A-Z])",
+          "AE"
+        ],
+        [
+          "Æ",
+          "Ae"
+        ],
+        [
+          "æ",
+          "ae"
+        ],
+        [
+          "(?<=[A-Z])Œ|Œ(?=[A-Z])",
+          "OE"
+        ],
+        [
+          "Œ",
+          "Oe"
+        ],
+        [
+          "œ",
+          "oe"
+        ],
+        [
+          "j",
+          "i"
+        ],
+        [
+          "J",
+          "I"
+        ],
+        [
+          "\\b(ab|ad|circum|con|de|dis|e|in|ob|pro|re|sub|super|tra)iic",
+          "\\1ic"
+        ],
+        [
+          "\\b(Ab|Ad|Circum|Con|De|Dis|E|In|Ob|Pro|Re|Sub|Super|Tra)iic",
+          "\\1ic"
+        ]
+      ]
+    },
+    {
+      "id": "la-amor-et-psyche",
+      "level": "C2",
+      "title": "Amor et Psyche",
+      "author": "Lucius Apuleius",
+      "summary": "The fairy tale of Cupid and Psyche, the princess who married an unseen god, from Apuleius's novel The Golden Ass.",
+      "url": "https://la.wikisource.org/wiki/Metamorphoses_(Apuleius)",
+      "license": "Public domain",
+      "tags": [
+        "fairy tales",
+        "legends",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Metamorphoses (Apuleius)/Liber IV",
+        "Metamorphoses (Apuleius)/Liber V",
+        "Metamorphoses (Apuleius)/Liber VI"
+      ],
+      "parts": [
+        {
+          "from": "^28\\.$",
+          "to": "^Liber V$"
+        },
+        {
+          "from": "^Liber V$",
+          "to": "^Liber VI$"
+        },
+        {
+          "from": "^Liber VI$",
+          "to": "^25\\.$"
+        }
+      ],
+      "drop": [
+        "^\\d+\\.\\n\\n",
+        "^Liber V\\n\\n"
+      ],
+      "replace": [
+        [
+          "[āàáâăǎãå]",
+          "a"
+        ],
+        [
+          "[ĀÀÁÂ]",
+          "A"
+        ],
+        [
+          "[ēèéêëĕěėẽ]",
+          "e"
+        ],
+        [
+          "[ĒÈÉÊË]",
+          "E"
+        ],
+        [
+          "[īìíîïĭǐı]",
+          "i"
+        ],
+        [
+          "[ĪÌÍÎÏ]",
+          "I"
+        ],
+        [
+          "[ōòóôŏǒõð]",
+          "o"
+        ],
+        [
+          "[ŌÒÓÔ]",
+          "O"
+        ],
+        [
+          "[ūùúûŭǔ]",
+          "u"
+        ],
+        [
+          "[ŪÙÚÛ]",
+          "U"
+        ],
+        [
+          "[ȳý]",
+          "y"
+        ],
+        [
+          "[ȲÝ]",
+          "Y"
+        ],
+        [
+          "[̀-̃̄̆̈̌]",
+          ""
+        ],
+        [
+          "(?<=[A-Z])Æ|Æ(?=[A-Z])",
+          "AE"
+        ],
+        [
+          "Æ",
+          "Ae"
+        ],
+        [
+          "æ",
+          "ae"
+        ],
+        [
+          "(?<=[A-Z])Œ|Œ(?=[A-Z])",
+          "OE"
+        ],
+        [
+          "Œ",
+          "Oe"
+        ],
+        [
+          "œ",
+          "oe"
+        ],
+        [
+          "j",
+          "i"
+        ],
+        [
+          "J",
+          "I"
+        ],
+        [
+          "\\b(ab|ad|circum|con|de|dis|e|in|ob|pro|re|sub|super|tra)iic",
+          "\\1ic"
+        ],
+        [
+          "\\b(Ab|Ad|Circum|Con|De|Dis|E|In|Ob|Pro|Re|Sub|Super|Tra)iic",
+          "\\1ic"
+        ]
+      ]
+    },
+    {
+      "id": "la-ovidius-metamorphoses",
+      "level": "C2",
+      "title": "Metamorphoses, libri I et III",
+      "author": "Publius Ovidius Naso",
+      "summary": "Two books of Ovid's poem of transformations: the creation and the flood, Apollo and Daphne, Io, then Cadmus, Actaeon, Narcissus and Echo, and Pentheus.",
+      "url": "https://la.wikisource.org/wiki/Metamorphoses_(Ovidius)",
+      "license": "Public domain",
+      "tags": [
+        "poetry",
+        "legends",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Metamorphoses (Ovidius)/Liber I",
+        "Metamorphoses (Ovidius)/Liber III"
+      ],
+      "drop": [
+        " +\\d+$"
+      ],
+      "replace": [
+        [
+          "[āàáâăǎãå]",
+          "a"
+        ],
+        [
+          "[ĀÀÁÂ]",
+          "A"
+        ],
+        [
+          "[ēèéêëĕěėẽ]",
+          "e"
+        ],
+        [
+          "[ĒÈÉÊË]",
+          "E"
+        ],
+        [
+          "[īìíîïĭǐı]",
+          "i"
+        ],
+        [
+          "[ĪÌÍÎÏ]",
+          "I"
+        ],
+        [
+          "[ōòóôŏǒõð]",
+          "o"
+        ],
+        [
+          "[ŌÒÓÔ]",
+          "O"
+        ],
+        [
+          "[ūùúûŭǔ]",
+          "u"
+        ],
+        [
+          "[ŪÙÚÛ]",
+          "U"
+        ],
+        [
+          "[ȳý]",
+          "y"
+        ],
+        [
+          "[ȲÝ]",
+          "Y"
+        ],
+        [
+          "[̀-̃̄̆̈̌]",
+          ""
+        ],
+        [
+          "(?<=[A-Z])Æ|Æ(?=[A-Z])",
+          "AE"
+        ],
+        [
+          "Æ",
+          "Ae"
+        ],
+        [
+          "æ",
+          "ae"
+        ],
+        [
+          "(?<=[A-Z])Œ|Œ(?=[A-Z])",
+          "OE"
+        ],
+        [
+          "Œ",
+          "Oe"
+        ],
+        [
+          "œ",
+          "oe"
+        ],
+        [
+          "j",
+          "i"
+        ],
+        [
+          "J",
+          "I"
+        ],
+        [
+          "\\b(ab|ad|circum|con|de|dis|e|in|ob|pro|re|sub|super|tra)iic",
+          "\\1ic"
+        ],
+        [
+          "\\b(Ab|Ad|Circum|Con|De|Dis|E|In|Ob|Pro|Re|Sub|Super|Tra)iic",
+          "\\1ic"
+        ],
+        [
+          "\\n\\n",
+          "\n"
+        ],
+        [
+          "(?:^|\\n)(Liber [IVX]+)\\n",
+          "\\n\\n\\1\\n\\n"
+        ]
+      ]
+    }
+  ]
+}
