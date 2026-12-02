@@ -17,6 +17,9 @@ env:
   # The account service is accountServer in gradle.properties, the same for every build; it wins over
   # this variable, which only matters if that line is ever removed.
   IDIOMIKO_ACCOUNT_SERVER: ${{ vars.ACCOUNT_SERVER }}
+  # The Umami website the released apps count their anonymous usage under (analyticsServer in gradle.properties
+  # names the server); without it a build sends nothing.
+  IDIOMIKO_ANALYTICS_SITE: ${{ vars.ANALYTICS_SITE }}
   # The JetBrains Runtime the desktop apps ship with: its JCEF build carries the Chromium that plays videos.
   JBR_JDK: 21.0.10
   JBR_BUILD: b1163.110
