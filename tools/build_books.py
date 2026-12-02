@@ -24,6 +24,8 @@ import sqlite3
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "book-packs")
 FORMAT = 1
+# Book packs download in the background on any connection (LanguageAssets), so each stays small.
+MAX_SIZE = 3_000_000
 
 SCHEMA = """
 CREATE TABLE meta (key TEXT NOT NULL PRIMARY KEY, value TEXT NOT NULL);
@@ -66,6 +68,12 @@ def main():
     for book, _, words in books:
         print(f"  {book['level']}  {book['title']:<45} {words:>8,} words")
     print(f"downloadSize for BookPacks.kt: {os.path.getsize(out + '.gzip')}")
+    size = os.path.getsize(out + ".gzip")
+    if size > MAX_SIZE:
+        print(f"WARNING: {size / 1e6:.1f} MB is over the {MAX_SIZE / 1e6:.1f} MB a pack may weigh: the apps download it on any connection")
+    for book, _, words in books:
+        if words < 300:
+            print(f"WARNING: {book['id']} has only {words} words")
 
 
 def write_pack(path, language, books):

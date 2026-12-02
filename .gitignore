@@ -25,6 +25,9 @@ captures
 /book-packs/
 # Downloaded sources for tools/fetch_books.py
 /tools/books/.cache/
+# Fetched texts are rebuilt from each books.json; only the first pack keeps its texts in git.
+/tools/books/*/text/
+!/tools/books/pt/text/
 __pycache__/
 
 # CocoaPods
