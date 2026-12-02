@@ -1,0 +1,626 @@
+{
+  "language": "he",
+  "books": [
+    {
+      "id": "he-hagim-maachalim",
+      "level": "B1",
+      "title": "חגים ומאכלים בישראל",
+      "author": "ויקיפדיה",
+      "summary": "Short encyclopedia entries on the Jewish holidays and the everyday foods of Israel, from Shabbat and Passover to falafel and shakshuka.",
+      "url": "https://he.wikipedia.org/",
+      "license": "CC BY-SA 4.0",
+      "tags": [
+        "culture",
+        "nonfiction"
+      ],
+      "source": "wikipedia",
+      "pages": [
+        "שבת",
+        "ראש השנה",
+        "יום הכיפורים",
+        "סוכות",
+        "שמחת תורה",
+        "חנוכה",
+        "ט\"ו בשבט",
+        "פורים",
+        "פסח",
+        "ל\"ג בעומר",
+        "שבועות",
+        "יום העצמאות",
+        "חלה",
+        "מצה",
+        "סופגנייה",
+        "אוזני המן",
+        "פלאפל",
+        "טחינה",
+        "שקשוקה",
+        "פיתה",
+        "בורקס",
+        "ג'חנון",
+        "מלאווח",
+        "במבה",
+        "סלט ישראלי"
+      ],
+      "append": "מקור: ויקיפדיה, האנציקלופדיה החופשית (https://he.wikipedia.org/), פתיחות הערכים המובאים, ברישיון CC BY-SA 4.0.",
+      "replace": [
+        [
+          "^[^\\n(]* \\(בטורקית:[^\\n]*?\\)\\) הם מאפים",
+          "בורקס הם מאפים"
+        ],
+        [
+          "\\s*\\((?:[^()]|\\([^()]*\\))*?[A-Za-zͰ-ϿЀ-ӿ԰-֏؀-ۿ](?:[^()]|\\([^()]*\\))*\\)",
+          ""
+        ],
+        [
+          "\\s*\\([^()]*(?:בערבית|באנגלית|בארמנית|ביוונית|בלטינית|ביידיש|מאנגלית|בטורקית|שם מדעי|תעתיק|Ⓘ)[^()]*\\)",
+          ""
+        ],
+        [
+          "[‎‏]*Ⓘ[‎‏]*",
+          ""
+        ],
+        [
+          "[֑-ׇֽֿׁׂׅׄ]",
+          ""
+        ],
+        [
+          "סכות או סכת",
+          "סוכות"
+        ],
+        [
+          "\\bסכות\\b",
+          "סוכות"
+        ],
+        [
+          "\\bחנכה\\b",
+          "חנוכה"
+        ],
+        [
+          "\\bהכפרים\\b",
+          "הכיפורים"
+        ],
+        [
+          "\\bהכתל\\b",
+          "הכותל"
+        ],
+        [
+          "\\bספגניה\\b",
+          "סופגנייה"
+        ],
+        [
+          "\\bספגנית\\b",
+          "סופגנית"
+        ],
+        [
+          "  +",
+          " "
+        ],
+        [
+          " ([,.;:])",
+          "\\1"
+        ]
+      ]
+    },
+    {
+      "id": "he-mekomot-teva",
+      "level": "B1",
+      "title": "מקומות וטבע בארץ ישראל",
+      "author": "ויקיפדיה",
+      "summary": "Short encyclopedia entries on the cities, landscapes, plants and animals of Israel, from Jerusalem and the Dead Sea to the hoopoe and the almond tree.",
+      "url": "https://he.wikipedia.org/",
+      "license": "CC BY-SA 4.0",
+      "tags": [
+        "nature",
+        "travel",
+        "culture",
+        "nonfiction"
+      ],
+      "source": "wikipedia",
+      "pages": [
+        "ירושלים",
+        "העיר העתיקה של ירושלים",
+        "הכותל המערבי",
+        "תל אביב-יפו",
+        "חיפה",
+        "עכו",
+        "צפת",
+        "נצרת",
+        "באר שבע",
+        "אילת",
+        "ים המלח",
+        "הכנרת",
+        "נהר הירדן",
+        "החרמון",
+        "הכרמל",
+        "מצדה",
+        "עין גדי",
+        "מכתש רמון",
+        "הנגב",
+        "הגליל",
+        "עמק יזרעאל",
+        "צבי ארץ ישראלי",
+        "דוכיפת מצויה",
+        "יעל נובי",
+        "כלנית מצויה",
+        "רקפת",
+        "שקד מצוי",
+        "זית אירופי",
+        "תמר מצוי"
+      ],
+      "append": "מקור: ויקיפדיה, האנציקלופדיה החופשית (https://he.wikipedia.org/), פתיחות הערכים המובאים, ברישיון CC BY-SA 4.0.",
+      "replace": [
+        [
+          "\\s*\\((?:[^()]|\\([^()]*\\))*?[A-Za-zͰ-ϿЀ-ӿ԰-֏؀-ۿ](?:[^()]|\\([^()]*\\))*\\)",
+          ""
+        ],
+        [
+          "\\s*\\([^()]*(?:בערבית|באנגלית|בארמנית|ביוונית|בלטינית|ביידיש|מאנגלית|בטורקית|שם מדעי|תעתיק|Ⓘ)[^()]*\\)",
+          ""
+        ],
+        [
+          "[‎‏]*Ⓘ[‎‏]*",
+          ""
+        ],
+        [
+          "[֑-ׇֽֿׁׂׅׄ]",
+          ""
+        ],
+        [
+          "סכות או סכת",
+          "סוכות"
+        ],
+        [
+          "\\bסכות\\b",
+          "סוכות"
+        ],
+        [
+          "\\bחנכה\\b",
+          "חנוכה"
+        ],
+        [
+          "\\bהכפרים\\b",
+          "הכיפורים"
+        ],
+        [
+          "\\bהכתל\\b",
+          "הכותל"
+        ],
+        [
+          "\\bספגניה\\b",
+          "סופגנייה"
+        ],
+        [
+          "\\bספגנית\\b",
+          "סופגנית"
+        ],
+        [
+          "  +",
+          " "
+        ],
+        [
+          " ([,.;:])",
+          "\\1"
+        ]
+      ],
+      "drop": [
+        " ?באנגלית נקרא העץ[^.]*\\."
+      ]
+    },
+    {
+      "id": "he-grimm",
+      "level": "B2",
+      "title": "מעשיות האחים גרים",
+      "author": "האחים גרים; תרגם דוד פרישמן",
+      "summary": "Eleven Grimm fairy tales, including Little Red Riding Hood, the Bremen town musicians and the elves and the shoemaker, in David Frischmann's biblical-style Hebrew of 1919.",
+      "url": "https://benyehuda.org/author/142",
+      "license": "Public domain",
+      "tags": [
+        "fairy tales",
+        "children",
+        "classic"
+      ],
+      "source": "url",
+      "format": "text",
+      "text_urls": [
+        "https://raw.githubusercontent.com/projectbenyehuda/public_domain_dump/master/txt_stripped/p142/m59071.txt",
+        "https://raw.githubusercontent.com/projectbenyehuda/public_domain_dump/master/txt_stripped/p142/m59072.txt",
+        "https://raw.githubusercontent.com/projectbenyehuda/public_domain_dump/master/txt_stripped/p142/m59074.txt",
+        "https://raw.githubusercontent.com/projectbenyehuda/public_domain_dump/master/txt_stripped/p142/m59077.txt",
+        "https://raw.githubusercontent.com/projectbenyehuda/public_domain_dump/master/txt_stripped/p142/m59078.txt",
+        "https://raw.githubusercontent.com/projectbenyehuda/public_domain_dump/master/txt_stripped/p142/m59079.txt",
+        "https://raw.githubusercontent.com/projectbenyehuda/public_domain_dump/master/txt_stripped/p142/m59081.txt",
+        "https://raw.githubusercontent.com/projectbenyehuda/public_domain_dump/master/txt_stripped/p142/m59082.txt",
+        "https://raw.githubusercontent.com/projectbenyehuda/public_domain_dump/master/txt_stripped/p142/m59084.txt",
+        "https://raw.githubusercontent.com/projectbenyehuda/public_domain_dump/master/txt_stripped/p142/m59068.txt",
+        "https://raw.githubusercontent.com/projectbenyehuda/public_domain_dump/master/txt_stripped/p142/m59067.txt"
+      ],
+      "drop": [
+        "^.*↩︎\\s*$",
+        "^את הטקסט\\[ים\\] לעיל הפיקו.*$",
+        "^\\d+\\.(?:jpg|png)$",
+        "^\\d{1,3}$"
+      ],
+      "replace": [
+        [
+          "(?<=[א-ת\"'”.,;:!?…)\\]])\\d{1,3}(?=[\\s.,;:!?…\"”)\\]–-]|$)",
+          ""
+        ],
+        [
+          " \\d{1,2} (?=[:.,;!?])",
+          ""
+        ],
+        [
+          "(?<= )\\d{1,2}(?=[א-ת])",
+          ""
+        ],
+        [
+          "(?<=[א-ת])\\d{1,3}(?=־)",
+          ""
+        ],
+        [
+          "([^\\n]{60,}[א-ת,־])\\n\\s*\\n(?=[א-ת])",
+          "\\1 "
+        ],
+        [
+          "([א-ת])־ ([א-ת])",
+          "\\1־\\2"
+        ]
+      ],
+      "append": "מקור: פרויקט בן־יהודה (https://benyehuda.org/author/142), מתוך \"שיחות\" בתרגום דוד פרישמן, אודיסה: מוריה, תרע\"ט 1919. היצירות נחלת הכלל."
+    },
+    {
+      "id": "he-andersen",
+      "level": "B2",
+      "title": "הגדות וסיפורים מאת אנדרסן",
+      "author": "הנס כריסטיאן אנדרסן; תרגם דוד פרישמן",
+      "summary": "Eight of Andersen's best-known tales, among them The Little Match Girl, The Emperor's New Clothes, The Nightingale and The Princess and the Pea, in David Frischmann's translation of 1896.",
+      "url": "https://benyehuda.org/collections/10949",
+      "license": "Public domain",
+      "tags": [
+        "fairy tales",
+        "children",
+        "classic"
+      ],
+      "source": "url",
+      "format": "text",
+      "text_urls": [
+        "https://raw.githubusercontent.com/projectbenyehuda/public_domain_dump/master/txt_stripped/p142/m1292.txt",
+        "https://raw.githubusercontent.com/projectbenyehuda/public_domain_dump/master/txt_stripped/p142/m8233.txt",
+        "https://raw.githubusercontent.com/projectbenyehuda/public_domain_dump/master/txt_stripped/p142/m7823.txt",
+        "https://raw.githubusercontent.com/projectbenyehuda/public_domain_dump/master/txt_stripped/p142/m2110.txt",
+        "https://raw.githubusercontent.com/projectbenyehuda/public_domain_dump/master/txt_stripped/p142/m1294.txt",
+        "https://raw.githubusercontent.com/projectbenyehuda/public_domain_dump/master/txt_stripped/p142/m5871.txt",
+        "https://raw.githubusercontent.com/projectbenyehuda/public_domain_dump/master/txt_stripped/p142/m8269.txt",
+        "https://raw.githubusercontent.com/projectbenyehuda/public_domain_dump/master/txt_stripped/p142/m17249.txt"
+      ],
+      "drop": [
+        "^.*↩︎\\s*$",
+        "^את הטקסט\\[ים\\] לעיל הפיקו.*$",
+        "^\\d+\\.(?:jpg|png)$",
+        "^\\d{1,3}$"
+      ],
+      "replace": [
+        [
+          "(?<=[א-ת\"'”.,;:!?…)\\]])\\d{1,3}(?=[\\s.,;:!?…\"”)\\]–-]|$)",
+          ""
+        ],
+        [
+          " \\d{1,2} (?=[:.,;!?])",
+          ""
+        ],
+        [
+          "(?<= )\\d{1,2}(?=[א-ת])",
+          ""
+        ],
+        [
+          "(?<=[א-ת])\\d{1,3}(?=־)",
+          ""
+        ],
+        [
+          "([^\\n]{60,}[א-ת,־])\\n\\s*\\n(?=[א-ת])",
+          "\\1 "
+        ],
+        [
+          "([א-ת])־ ([א-ת])",
+          "\\1־\\2"
+        ]
+      ],
+      "append": "מקור: פרויקט בן־יהודה (https://benyehuda.org/collections/10949), מתוך \"ה. אנדרסן: הגדות וספורים\" בתרגום דוד פרישמן, ורשה: אלכסנדר ז' כהן, תרנ\"ו 1896. היצירות נחלת הכלל."
+    },
+    {
+      "id": "he-sviv-haaretz",
+      "level": "B2",
+      "title": "סביב הארץ בשמונים יום",
+      "author": "ז'ול ורן; תרגם אליעזר בן־יהודה",
+      "summary": "Jules Verne's Around the World in Eighty Days in the 1909 translation by Eliezer Ben-Yehuda, the reviver of spoken Hebrew.",
+      "url": "https://benyehuda.org/read/3718",
+      "license": "Public domain",
+      "tags": [
+        "novel",
+        "adventure",
+        "travel",
+        "classic"
+      ],
+      "source": "url",
+      "text_url": "https://raw.githubusercontent.com/projectbenyehuda/public_domain_dump/master/txt_stripped/p22/m3718.txt",
+      "format": "text",
+      "from": "^א\\.$",
+      "drop": [
+        "^.*↩︎\\s*$",
+        "^את הטקסט\\[ים\\] לעיל הפיקו.*$",
+        "^\\d+\\.jpg$"
+      ],
+      "replace": [
+        [
+          "(?<=[א-ת\"'”.,;:!?…)\\]])\\d{1,3}(?=[\\s.,;:!?…\"”)\\]–-]|$)",
+          ""
+        ],
+        [
+          "(?<=[א-ת])\\d{1,3}(?=־)",
+          ""
+        ],
+        [
+          "(?<=[א-ת])\\d{1,3}(?=[א-ת])",
+          " "
+        ]
+      ],
+      "append": "מקור: פרויקט בן־יהודה (https://benyehuda.org/read/3718). היצירה נחלת הכלל."
+    },
+    {
+      "id": "he-alisa",
+      "level": "B2",
+      "title": "עליסה בארץ הנפלאות",
+      "author": "לואיס קרול; תרגם אריה ליב סמיאטיצקי",
+      "summary": "Lewis Carroll's Alice in Wonderland in the first Hebrew translation (1923): the white rabbit, the Mad Hatter and the Queen of Hearts.",
+      "url": "https://benyehuda.org/read/34262",
+      "license": "Public domain",
+      "tags": [
+        "novel",
+        "children",
+        "fairy tales",
+        "classic"
+      ],
+      "source": "url",
+      "text_url": "https://raw.githubusercontent.com/projectbenyehuda/public_domain_dump/master/txt_stripped/p1045/m34262.txt",
+      "format": "text",
+      "from": "^פרק ראשון",
+      "drop": [
+        "^.*↩︎\\s*$",
+        "^את הטקסט\\[ים\\] לעיל הפיקו.*$",
+        "^\\d+\\.jpg$"
+      ],
+      "replace": [
+        [
+          "(?<=[א-ת\"'”.,;:!?…)\\]])\\d{1,3}(?=[\\s.,;:!?…\"”)\\]–-]|$)",
+          ""
+        ],
+        [
+          "(?<=[א-ת])\\d{1,3}(?=־)",
+          ""
+        ],
+        [
+          "(?<=[א-ת])\\d{1,3}(?=[א-ת])",
+          " "
+        ],
+        [
+          "([א-ת])־ ([א-ת])",
+          "\\1־\\2"
+        ]
+      ],
+      "append": "מקור: פרויקט בן־יהודה (https://benyehuda.org/read/34262). היצירה נחלת הכלל."
+    },
+    {
+      "id": "he-robinson",
+      "level": "C1",
+      "title": "רובינסון קרוזו",
+      "author": "דניאל דפו; תרגם אשר ברש",
+      "summary": "The first part of Defoe's Robinson Crusoe in Asher Barash's translation of 1921: the shipwreck, the years alone on the island, and Friday.",
+      "url": "https://benyehuda.org/read/61163",
+      "license": "Public domain",
+      "tags": [
+        "novel",
+        "adventure",
+        "classic"
+      ],
+      "source": "url",
+      "text_url": "https://raw.githubusercontent.com/projectbenyehuda/public_domain_dump/master/txt_stripped/p1274/m61163.txt",
+      "format": "text",
+      "from": "^פרק א:",
+      "to": "^פרק כ\"ד:",
+      "drop": [
+        "^.*↩︎\\s*$",
+        "^את הטקסט\\[ים\\] לעיל הפיקו.*$",
+        "^\\d+\\.jpg$"
+      ],
+      "replace": [
+        [
+          "(?<=[א-ת\"'”.,;:!?…)\\]])\\d{1,3}(?=[\\s.,;:!?…\"”)\\]–-]|$)",
+          ""
+        ]
+      ],
+      "append": "מקור: פרויקט בן־יהודה (https://benyehuda.org/read/61163). היצירה נחלת הכלל."
+    },
+    {
+      "id": "he-mahorei-hagader",
+      "level": "C1",
+      "title": "מאחורי הגדר",
+      "author": "חיים נחמן ביאליק",
+      "summary": "Bialik's novella of 1909 about Noah, a Jewish boy in a timber suburb, and Marinka, the Christian orphan girl behind the fence.",
+      "url": "https://benyehuda.org/read/5279",
+      "license": "Public domain",
+      "tags": [
+        "novella",
+        "classic"
+      ],
+      "source": "url",
+      "text_url": "https://raw.githubusercontent.com/projectbenyehuda/public_domain_dump/master/txt_stripped/p89/m5279.txt",
+      "format": "text",
+      "drop": [
+        "^.*↩︎\\s*$",
+        "^את הטקסט\\[ים\\] לעיל הפיקו.*$",
+        "^\\d+\\.jpg$"
+      ],
+      "append": "מקור: פרויקט בן־יהודה (https://benyehuda.org/read/5279). היצירה נחלת הכלל."
+    },
+    {
+      "id": "he-sefiah",
+      "level": "C1",
+      "title": "ספיח",
+      "author": "חיים נחמן ביאליק",
+      "summary": "Bialik's lyrical memoir of his early childhood in a Ukrainian village, the forest, the heder and his first letters.",
+      "url": "https://benyehuda.org/read/6377",
+      "license": "Public domain",
+      "tags": [
+        "novella",
+        "classic"
+      ],
+      "source": "url",
+      "text_url": "https://raw.githubusercontent.com/projectbenyehuda/public_domain_dump/master/txt_stripped/p89/m6377.txt",
+      "format": "text",
+      "drop": [
+        "^.*↩︎\\s*$",
+        "^את הטקסט\\[ים\\] לעיל הפיקו.*$",
+        "^\\d+\\.jpg$"
+      ],
+      "replace": [
+        [
+          "(?<=[א-ת\"'”.,;:!?…)\\]])\\d{1,3}(?=[\\s.,;:!?…\"”)\\]–-]|$)",
+          ""
+        ]
+      ],
+      "append": "מקור: פרויקט בן־יהודה (https://benyehuda.org/read/6377). היצירה נחלת הכלל."
+    },
+    {
+      "id": "he-bayamim-hahem",
+      "level": "C1",
+      "title": "בימים ההם",
+      "author": "יהודה שטיינברג",
+      "summary": "Yehuda Steinberg's 1906 novella in which an old man tells his son of the years he served as a Jewish soldier in the Tsar's army.",
+      "url": "https://benyehuda.org/read/40947",
+      "license": "Public domain",
+      "tags": [
+        "novella",
+        "history",
+        "classic"
+      ],
+      "source": "url",
+      "text_url": "https://raw.githubusercontent.com/projectbenyehuda/public_domain_dump/master/txt_stripped/p117/m40947.txt",
+      "format": "text",
+      "drop": [
+        "^.*↩︎\\s*$",
+        "^את הטקסט\\[ים\\] לעיל הפיקו.*$",
+        "^\\d+\\.jpg$"
+      ],
+      "replace": [
+        [
+          "(?<=[א-ת\"'”.,;:!?…)\\]])\\d{1,3}(?=[\\s.,;:!?…\"”)\\]–-]|$)",
+          ""
+        ],
+        [
+          "\\Aבימים ההם\\n\\n(?=בימים ההם:)",
+          ""
+        ]
+      ],
+      "append": "מקור: פרויקט בן־יהודה (https://benyehuda.org/read/40947). היצירה נחלת הכלל."
+    },
+    {
+      "id": "he-toldot-ahava",
+      "level": "C1",
+      "title": "תולדות אהבה אחת",
+      "author": "משה סמילנסקי",
+      "summary": "Moshe Smilansky's novella of 1924, a love story among the early Jewish settlers of the moshavot in Ottoman Palestine.",
+      "url": "https://benyehuda.org/read/27906",
+      "license": "Public domain",
+      "tags": [
+        "novella",
+        "classic"
+      ],
+      "source": "url",
+      "text_url": "https://raw.githubusercontent.com/projectbenyehuda/public_domain_dump/master/txt_stripped/p727/m27906.txt",
+      "format": "text",
+      "from": "^חלק ראשון$",
+      "drop": [
+        "^.*↩︎\\s*$",
+        "^את הטקסט\\[ים\\] לעיל הפיקו.*$",
+        "^\\d+\\.jpg$"
+      ],
+      "replace": [
+        [
+          "(?<=[א-ת\"'”.,;:!?…)\\]])\\d{1,3}(?=[\\s.,;:!?…\"”)\\]–-]|$)",
+          ""
+        ]
+      ],
+      "append": "מקור: פרויקט בן־יהודה (https://benyehuda.org/read/27906). היצירה נחלת הכלל."
+    },
+    {
+      "id": "he-lean",
+      "level": "C1",
+      "title": "לאן?",
+      "author": "מרדכי זאב פיארברג",
+      "summary": "Feierberg's novella of 1899 about Nachman, a yeshiva boy torn between the old faith and the new ideas, who asks where his people should go.",
+      "url": "https://benyehuda.org/read/6432",
+      "license": "Public domain",
+      "tags": [
+        "novella",
+        "classic"
+      ],
+      "source": "url",
+      "text_url": "https://raw.githubusercontent.com/projectbenyehuda/public_domain_dump/master/txt_stripped/p42/m6432.txt",
+      "format": "text",
+      "drop": [
+        "^.*↩︎\\s*$",
+        "^את הטקסט\\[ים\\] לעיל הפיקו.*$",
+        "^\\d+\\.jpg$"
+      ],
+      "append": "מקור: פרויקט בן־יהודה (https://benyehuda.org/read/6432). היצירה נחלת הכלל."
+    },
+    {
+      "id": "he-shchol-vechishalon",
+      "level": "C2",
+      "title": "שכול וכשלון",
+      "author": "יוסף חיים ברנר",
+      "summary": "The first part of Brenner's last novel (1920): Hefetz, a young pioneer in Jaffa and Jerusalem, falls ill and drifts among his relatives.",
+      "url": "https://benyehuda.org/read/869",
+      "license": "Public domain",
+      "tags": [
+        "novel",
+        "classic"
+      ],
+      "source": "url",
+      "text_url": "https://raw.githubusercontent.com/projectbenyehuda/public_domain_dump/master/txt_stripped/p66/m869.txt",
+      "format": "text",
+      "to": "^חלק שני$",
+      "drop": [
+        "^.*↩︎\\s*$",
+        "^את הטקסט\\[ים\\] לעיל הפיקו.*$",
+        "^\\d+\\.jpg$",
+        "^\\[תר\"ף\\]$"
+      ],
+      "append": "מקור: פרויקט בן־יהודה (https://benyehuda.org/read/869). היצירה נחלת הכלל."
+    },
+    {
+      "id": "he-susati",
+      "level": "C2",
+      "title": "סוסתי",
+      "author": "מנדלי מוכר ספרים",
+      "summary": "Mendele's satirical tale of Yisrolik, a student who meets a beaten old mare that turns out to be an enchanted prince and an image of the Jewish people.",
+      "url": "https://benyehuda.org/read/2821",
+      "license": "Public domain",
+      "tags": [
+        "novel",
+        "humour",
+        "classic"
+      ],
+      "source": "url",
+      "text_url": "https://raw.githubusercontent.com/projectbenyehuda/public_domain_dump/master/txt_stripped/p44/m2821.txt",
+      "format": "text",
+      "from": "^פרק ראשון$",
+      "drop": [
+        "^.*↩︎\\s*$",
+        "^את הטקסט\\[ים\\] לעיל הפיקו.*$",
+        "^\\d+\\.jpg$"
+      ],
+      "append": "מקור: פרויקט בן־יהודה (https://benyehuda.org/read/2821). היצירה נחלת הכלל."
+    }
+  ]
+}

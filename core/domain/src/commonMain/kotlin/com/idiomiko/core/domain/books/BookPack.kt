@@ -158,6 +158,14 @@ object BookPacks {
             downloadSize = 669_397,
         ),
         BookPack(
+            id = "books-he",
+            languageCode = "he",
+            title = "Hebrew",
+            summary = "Classic Hebrew from B1 to C2: Wikipedia reads on Israel's holidays, food and landscapes, Grimm and Andersen in David Frischmann's translations, Ben-Yehuda's Jules Verne, the first Hebrew Alice and Robinson Crusoe, and stories by Bialik, Brenner, Mendele, Feierberg, Steinberg and Smilansky.",
+            url = "$BASE_URL/books-he.sqlite.gzip",
+            downloadSize = 777_746,
+        ),
+        BookPack(
             id = "books-hu",
             languageCode = "hu",
             title = "Hungarian",
