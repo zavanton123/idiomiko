@@ -1,0 +1,1000 @@
+{
+  "language": "ca",
+  "books": [
+    {
+      "id": "ca-primeres-histories",
+      "level": "A1",
+      "title": "Primeres històries",
+      "author": "StoryWeaver",
+      "summary": "Seven very short picture-book stories for first readers: thirsty animals at the waterhole, hide-and-seek, a red raincoat and a donkey looking for a friend.",
+      "url": "https://storyweaver.org.in/",
+      "license": "CC BY 4.0",
+      "tags": [
+        "children",
+        "story",
+        "animals"
+      ],
+      "source": "storyweaver",
+      "files": [
+        "9d8e0a085c448b83d6f7e065ee45dd34",
+        "fe186091d2a5d678bcc1aecbd1f5aece",
+        "f485c1891aebbbfbcbdccf820648c5e4",
+        "b21cd0901dc6f7af0d0f7105dc5960bd",
+        "9eb6b0b9c7e693170b113ba529ca52f6",
+        "f6ef26c385782c7cc8df61305ab61bbc",
+        "a7cf35201a22fcde4eb5a98329eaff3a"
+      ],
+      "drop": [
+        "^Story Attribution:.*\\n?",
+        "^This story: .*\\n?",
+        "^(Story|Images?|Illustration) Attributions?:.*\\n?",
+        "^(Cover page|Page \\d+): .*\\n?",
+        "^Disclaimer: .*\\n?",
+        "^Some rights reserved\\..*\\n?",
+        "^[^\\n]*\\(Catalan\\)\\n\\n[^\\n]*\\n?",
+        "^This is a Level \\d book.*\\n?",
+        "​"
+      ],
+      "replace": [
+        [
+          "iquatre",
+          "i quatre"
+        ],
+        [
+          "Qué és",
+          "Què és"
+        ],
+        [
+          "^Que és això\\?",
+          "Què és això?"
+        ],
+        [
+          "sen's",
+          "se'ns"
+        ],
+        [
+          "On son les",
+          "On són les"
+        ],
+        [
+          "Pe`ro",
+          "Però"
+        ],
+        [
+          "com tú!",
+          "com tu!"
+        ],
+        [
+          "¨\"va, anem a pescar\"\\.",
+          "«Va, anem a pescar.»"
+        ],
+        [
+          "\\n[ \\t]+\\n",
+          "\\n\\n"
+        ],
+        [
+          "(\\A|\\)\\n\\n)([^\\n]*?(\\S[^\\n]{0,30}))\\n\\n\\3\\n\\n",
+          "\\1\\2\\n\\n"
+        ]
+      ]
+    },
+    {
+      "id": "ca-grans-felins",
+      "level": "B1",
+      "title": "Grans felins",
+      "author": "Viquillibres",
+      "summary": "A children's book on the big cats, from the lion, the tiger and the jaguar to the lynx, the caracal and the wildcat: where they live, what they eat and how they hunt.",
+      "url": "https://ca.wikibooks.org/wiki/Viquijúnior:Grans_felins",
+      "license": "CC BY-SA 4.0",
+      "tags": [
+        "children",
+        "animals",
+        "nature"
+      ],
+      "source": "wikibooks",
+      "pages": [
+        "Viquijúnior:Grans felins/Introducció",
+        "Viquijúnior:Grans felins/Lleó",
+        "Viquijúnior:Grans felins/Tigre",
+        "Viquijúnior:Grans felins/Lleopard",
+        "Viquijúnior:Grans felins/Jaguar",
+        "Viquijúnior:Grans felins/Guepard",
+        "Viquijúnior:Grans felins/Puma",
+        "Viquijúnior:Grans felins/Pantera de les neus",
+        "Viquijúnior:Grans felins/Linx",
+        "Viquijúnior:Grans felins/Ocelot",
+        "Viquijúnior:Grans felins/Caracal",
+        "Viquijúnior:Grans felins/Serval",
+        "Viquijúnior:Grans felins/Gat salvatge"
+      ],
+      "drop": [
+        "^del llibre Viquijúnior:Grans felins\\n?",
+        "^Enllaços (a la|al) [Ww]eb$\\n?(\\n?Visita San Diego's zoo[^\\n]*\\n?)?",
+        "^El nom dels lleopards es deu[^\\n]*\\n?",
+        "^quant mesuren\\n?",
+        " També els agrada caçar peixos i preses\\."
+      ],
+      "replace": [
+        [
+          "\\AIntroducció",
+          "Els grans felins"
+        ],
+        [
+          "estàs veien",
+          "estàs veient"
+        ],
+        [
+          "Però que hi ha darrera",
+          "Però què hi ha darrere"
+        ],
+        [
+          "un entre comercial",
+          "un centre comercial"
+        ],
+        [
+          "enlloc de com a",
+          "en lloc de com a"
+        ],
+        [
+          "familia",
+          "família"
+        ],
+        [
+          "Les llepoards femella fan només dos terços de la mida dels lleopards mascle",
+          "Les femelles de lleopard fan només dos terços de la mida dels mascles"
+        ],
+        [
+          "menjar-se-la tranquil",
+          "menjar-se'l tranquil"
+        ],
+        [
+          "escalar \\(encara que no molt bé\\) nedat",
+          "escalar (encara que no molt bé), nedar"
+        ],
+        [
+          "Aquest quatre",
+          "Aquests quatre"
+        ],
+        [
+          "alc coll",
+          "al coll"
+        ],
+        [
+          "LEs ratlles",
+          "Les ratlles"
+        ],
+        [
+          "de la junga",
+          "de la jungla"
+        ],
+        [
+          "la India",
+          "l'Índia"
+        ],
+        [
+          "caçen",
+          "cacen"
+        ],
+        [
+          "s'ho ensen dos cos abans de saltar",
+          "s'ho pensen dos cops abans de saltar"
+        ],
+        [
+          "animenats",
+          "anomenats"
+        ],
+        [
+          "siberà",
+          "siberià"
+        ],
+        [
+          "fins i al nord",
+          "fins i tot al nord"
+        ],
+        [
+          "jaguards",
+          "jaguars"
+        ],
+        [
+          "Nou Mín",
+          "Nou Món"
+        ],
+        [
+          "Comprova quan en saps",
+          "Comprova quant en saps"
+        ],
+        [
+          "guepards aduls",
+          "guepards adults"
+        ],
+        [
+          "corredords",
+          "corredors"
+        ],
+        [
+          "gazel·les, impales nyus, i llebres",
+          "gaseles, impales, nyus i llebres"
+        ],
+        [
+          "gueàrds",
+          "guepards"
+        ],
+        [
+          "quepards",
+          "guepards"
+        ],
+        [
+          "senzillamens",
+          "senzillament"
+        ],
+        [
+          "llegena",
+          "llegenda"
+        ],
+        [
+          "guèpards",
+          "guepards"
+        ],
+        [
+          "Exceptuant els pumes, els lleopards són",
+          "Exceptuant els pumes, els guepards són"
+        ],
+        [
+          "felins mes petits",
+          "felins més petits"
+        ],
+        [
+          "un increïble rugit crit penetrant",
+          "un increïble crit penetrant"
+        ],
+        [
+          "l'hi va ensenyar al puma",
+          "el va ensenyar al puma"
+        ],
+        [
+          "pel Amèrica",
+          "per l'Amèrica"
+        ],
+        [
+          "des de la Columbia fins",
+          "des del Canadà fins"
+        ],
+        [
+          "Califòrina",
+          "Califòrnia"
+        ],
+        [
+          "Manten-te",
+          "Mantén-te"
+        ],
+        [
+          "tampoc d'ajupis",
+          "tampoc t'ajupis"
+        ],
+        [
+          "t'ataca a a tu",
+          "t'ataca a tu"
+        ],
+        [
+          "per pergar un puma",
+          "per pegar un puma"
+        ],
+        [
+          "possiblesparelles",
+          "possibles parelles"
+        ],
+        [
+          "en perill\"\\.",
+          "en perill."
+        ],
+        [
+          "otorga",
+          "atorga"
+        ],
+        [
+          "amençats",
+          "amenaçats"
+        ],
+        [
+          "acostument",
+          "acostumen"
+        ],
+        [
+          "els femelles",
+          "les femelles"
+        ],
+        [
+          "fan uns a 107",
+          "fan fins a 107"
+        ],
+        [
+          "sigilosament",
+          "sigil·losament"
+        ],
+        [
+          "es freqüentment es troben",
+          "freqüentment es troben"
+        ],
+        [
+          "de més el nord",
+          "del nord"
+        ],
+        [
+          "i i a tots",
+          "i a tots"
+        ],
+        [
+          "ocelots,,",
+          "ocelots,"
+        ],
+        [
+          "assegurs",
+          "asseguts"
+        ],
+        [
+          "o bé viuren en",
+          "o bé viuen en"
+        ],
+        [
+          "adunts",
+          "adults"
+        ],
+        [
+          "molt de tems",
+          "molt de temps"
+        ],
+        [
+          "veure tan les seves",
+          "veure tant les seves"
+        ],
+        [
+          "els escoti",
+          "els escolti"
+        ],
+        [
+          "taquesnegres",
+          "taques negres"
+        ],
+        [
+          "sometent",
+          "sotmetent"
+        ],
+        [
+          "va ser domestitcats pel egipcis",
+          "van ser domesticats pels egipcis"
+        ],
+        [
+          "eruopeus",
+          "europeus"
+        ],
+        [
+          "com a deús",
+          "com a déus"
+        ]
+      ],
+      "append": "Font: Viquillibres, Viquijúnior «Grans felins» (https://ca.wikibooks.org/wiki/Viquijúnior:Grans_felins), llicència CC BY-SA 4.0."
+    },
+    {
+      "id": "ca-catalunya-articles",
+      "level": "B1",
+      "title": "Catalunya en articles",
+      "author": "Viquipèdia",
+      "summary": "Short encyclopedia entries on Catalonia and the Catalan-speaking lands: Barcelona and Gaudí, Montserrat and the Pyrenees, castells, the sardana, Sant Jordi and Catalan food.",
+      "url": "https://ca.wikipedia.org/",
+      "license": "CC BY-SA 4.0",
+      "tags": [
+        "culture",
+        "travel",
+        "history"
+      ],
+      "source": "wikipedia",
+      "pages": [
+        "Catalunya",
+        "Barcelona",
+        "Sagrada Família",
+        "Antoni Gaudí",
+        "Montserrat",
+        "Pirineus",
+        "Costa Brava",
+        "Delta de l'Ebre",
+        "Mallorca",
+        "Andorra",
+        "València",
+        "Català",
+        "Castells",
+        "Sardana",
+        "Diada de Sant Jordi",
+        "Revetlla de Sant Joan",
+        "Caga tió",
+        "Patum de Berga",
+        "Pa amb tomàquet",
+        "Crema catalana",
+        "Calçotada",
+        "Futbol Club Barcelona",
+        "Jaume I",
+        "Ramon Llull",
+        "Jacint Verdaguer",
+        "Pau Casals",
+        "Joan Miró",
+        "Salvador Dalí"
+      ],
+      "replace": [
+        [
+          " \\(pronunciat en català central, pronunciació en català: \\[[^\\]]*\\]\\)",
+          ""
+        ],
+        [
+          " \\(pronunciat en català occidental IPA: [^)]*\\)",
+          ""
+        ],
+        [
+          " \\(pronunciat en valencià, [^)]*\\)",
+          ""
+        ],
+        [
+          " \\(català oriental: \\[[^\\]]*\\]\\)",
+          ""
+        ],
+        [
+          "fonètica en català: \\[[^\\]]*\\]; de vegades",
+          "de vegades"
+        ],
+        [
+          "qulificar",
+          "qualificar"
+        ],
+        [
+          "de de la mitologia",
+          "de la mitologia"
+        ],
+        [
+          "amor\\.És",
+          "amor. És"
+        ],
+        [
+          "  +",
+          " "
+        ]
+      ],
+      "append": "Font: Viquipèdia, l’enciclopèdia lliure (https://ca.wikipedia.org/), introduccions dels articles citats, llicència CC BY-SA 4.0."
+    },
+    {
+      "id": "ca-contes-andersen",
+      "level": "B1",
+      "title": "Contes d'Andersen",
+      "author": "Hans Christian Andersen",
+      "summary": "Six of Andersen's fairy tales, among them The Little Match Girl and The Princess and the Pea, in Josep Massó i Ventós's Catalan of 1907.",
+      "url": "https://ca.wikisource.org/wiki/Contes_(Andersen)",
+      "license": "Public domain",
+      "tags": [
+        "fairy tales",
+        "children",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Contes (Andersen) - Les Cigonyes",
+        "Contes (Andersen) - La venedoreta de mistos",
+        "Contes (Andersen) - La princesa i el pesol",
+        "Contes (Andersen) - Historia d'una mare",
+        "Contes (Andersen) - El vell acluca-ulls",
+        "Contes (Andersen) - El company de camí"
+      ],
+      "drop": [
+        "^Contes \\(Andersen\\) - [^\\n]*\\n\\n"
+      ],
+      "replace": [
+        [
+          "([^\\n])\\n(?=[^\\n])",
+          "\\1 "
+        ],
+        [
+          "(?<=[\\s—])l(?= )",
+          "el"
+        ],
+        [
+          "(?<=[\\s—])ls(?= )",
+          "els"
+        ],
+        [
+          "(?<=[\\s—])s(?= )",
+          "es"
+        ],
+        [
+          "(?<=[\\s—])n(?= )",
+          "en"
+        ],
+        [
+          "(?<=[\\s—])m(?= )",
+          "em"
+        ],
+        [
+          "(?<=[\\s—])t(?= )",
+          "et"
+        ],
+        [
+          "\\bden (?=[A-ZÀ-Ú])",
+          "d'en "
+        ],
+        [
+          "\\bsen\\b",
+          "se'n"
+        ],
+        [
+          "^No s ",
+          "No es "
+        ],
+        [
+          "  +",
+          " "
+        ]
+      ],
+      "append": "Font: Viquitexts (https://ca.wikisource.org/wiki/Contes_(Andersen)), traducció de Josep Massó i Ventós (1907). Obra de domini públic."
+    },
+    {
+      "id": "ca-contes-tolstoi",
+      "level": "B2",
+      "title": "Contes de Tolstoi",
+      "author": "Lev Tolstoi",
+      "summary": "Five of Tolstoy's moral folk tales, among them How Much Land Does a Man Need, in Joaquim Casas i Carbó's Catalan of 1903.",
+      "url": "https://ca.wikisource.org/wiki/Contes._Primera_serie",
+      "license": "Public domain",
+      "tags": [
+        "short stories",
+        "fables",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Contes. Primera serie/No s pot tirar llenya al foc",
+        "Contes. Primera serie/Historia veritable",
+        "Contes. Primera serie/El mujik Pakhom",
+        "Contes. Primera serie/Els pressecs",
+        "Contes. Primera serie/El jutge savi"
+      ],
+      "replace": [
+        [
+          "([^\\n])\\n(?=[^\\n])",
+          "\\1 "
+        ],
+        [
+          "(?<=[\\s—])l(?= )",
+          "el"
+        ],
+        [
+          "(?<=[\\s—])ls(?= )",
+          "els"
+        ],
+        [
+          "(?<=[\\s—])s(?= )",
+          "es"
+        ],
+        [
+          "(?<=[\\s—])n(?= )",
+          "en"
+        ],
+        [
+          "(?<=[\\s—])m(?= )",
+          "em"
+        ],
+        [
+          "(?<=[\\s—])t(?= )",
+          "et"
+        ],
+        [
+          "\\bden (?=[A-ZÀ-Ú])",
+          "d'en "
+        ],
+        [
+          "\\bsen\\b",
+          "se'n"
+        ],
+        [
+          "^No s ",
+          "No es "
+        ],
+        [
+          "(^VII\\n[\\s\\S]*?^)VII$",
+          "\\1VIII"
+        ],
+        [
+          "  +",
+          " "
+        ]
+      ],
+      "append": "Font: Viquitexts (https://ca.wikisource.org/wiki/Contes._Primera_serie), traducció de Joaquim Casas i Carbó (1903). Obra de domini públic."
+    },
+    {
+      "id": "ca-en-pere-contes",
+      "level": "B2",
+      "title": "En Pere i altres contes",
+      "author": "Claudi Planas i Font",
+      "summary": "Short stories and sketches of country and city life, of love, jealousy and childhood, published in 1919.",
+      "url": "https://www.gutenberg.org/ebooks/20658",
+      "license": "Public domain",
+      "tags": [
+        "short stories",
+        "classic"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 20658,
+      "to": "^FI$",
+      "replace": [
+        [
+          "  +",
+          " "
+        ]
+      ]
+    },
+    {
+      "id": "ca-meu-amic-pellini",
+      "level": "B2",
+      "title": "El meu amic Pellini i altres contes",
+      "author": "Prudenci Bertrana",
+      "summary": "Prudenci Bertrana's stories of 1923, beginning with the giant Italian foreman Pellini.",
+      "url": "https://www.gutenberg.org/ebooks/74649",
+      "license": "Public domain",
+      "tags": [
+        "short stories",
+        "classic"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 74649,
+      "from": "^## El meu amic Pellini$",
+      "replace": [
+        [
+          "^#+ +",
+          ""
+        ],
+        [
+          "\\*\\*",
+          ""
+        ],
+        [
+          "^--+\\s*",
+          "— "
+        ],
+        [
+          " ?--+ ?",
+          " — "
+        ],
+        [
+          " — ([,.;:!?])",
+          " —\\1"
+        ],
+        [
+          "  +",
+          " "
+        ]
+      ]
+    },
+    {
+      "id": "ca-rondallaire",
+      "level": "C1",
+      "title": "Lo rondallaire",
+      "author": "Francesc Maspons i Labrós",
+      "summary": "Catalan folk tales collected in 1871, from Joan de l'Os, the bear's son, to clever peasants, giants and enchanted princesses.",
+      "url": "https://www.gutenberg.org/ebooks/75409",
+      "license": "Public domain",
+      "tags": [
+        "fairy tales",
+        "legends",
+        "classic"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 75409,
+      "from": "^## Joan de l'os\\.$",
+      "replace": [
+        [
+          "^#+ +",
+          ""
+        ],
+        [
+          "\\*\\*",
+          ""
+        ],
+        [
+          "^--+\\s*",
+          "— "
+        ],
+        [
+          " ?--+ ?",
+          " — "
+        ],
+        [
+          " — ([,.;:!?])",
+          " —\\1"
+        ],
+        [
+          "  +",
+          " "
+        ]
+      ]
+    },
+    {
+      "id": "ca-gracies-emporda",
+      "level": "C1",
+      "title": "Les gràcies de l'Empordà",
+      "author": "Pere Coromines",
+      "summary": "A loving portrait of the Empordà countryside, its villages, people, songs and customs, written in 1919.",
+      "url": "https://www.gutenberg.org/ebooks/75521",
+      "license": "Public domain",
+      "tags": [
+        "culture",
+        "travel",
+        "classic"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 75521,
+      "from": "^## Història d'aquest llibre$",
+      "replace": [
+        [
+          "^#+ +",
+          ""
+        ],
+        [
+          "\\*\\*",
+          ""
+        ],
+        [
+          "^--+\\s*",
+          "— "
+        ],
+        [
+          " ?--+ ?",
+          " — "
+        ],
+        [
+          " — ([,.;:!?])",
+          " —\\1"
+        ],
+        [
+          "  +",
+          " "
+        ]
+      ]
+    },
+    {
+      "id": "ca-auca-senyor-esteve",
+      "level": "C1",
+      "title": "L'auca del senyor Esteve",
+      "author": "Santiago Rusiñol",
+      "summary": "Three generations of a Barcelona haberdasher's family, the solid shopkeeper Esteve and his artist son, in Rusiñol's comic novel of 1907.",
+      "url": "https://www.gutenberg.org/ebooks/56856",
+      "license": "Public domain",
+      "tags": [
+        "novel",
+        "humour",
+        "classic"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 56856,
+      "from": "^L'ESTEVET$",
+      "to": "^FI$",
+      "drop": [
+        "^\\[Il·lustració\\]\\n?"
+      ],
+      "replace": [
+        [
+          "\\[Il·lustració: ([^\\]]*)\\]",
+          "\\1"
+        ],
+        [
+          "  +",
+          " "
+        ]
+      ]
+    },
+    {
+      "id": "ca-pinya-de-rosa",
+      "level": "C1",
+      "title": "Pinya de rosa",
+      "author": "Joaquim Ruyra",
+      "summary": "Joaquim Ruyra's stories of the sea and the woods of Blanes, among them Les senyoretes del mar and La Fineta.",
+      "url": "https://www.gutenberg.org/ebooks/15346",
+      "license": "Public domain",
+      "tags": [
+        "short stories",
+        "nature",
+        "classic"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 15346,
+      "from": "^LLIBRE PRIMER - IMPRESSIONS$",
+      "to": "^FI$",
+      "replace": [
+        [
+          "  +",
+          " "
+        ]
+      ]
+    },
+    {
+      "id": "ca-escanyapobres",
+      "level": "C1",
+      "title": "L'escanyapobres",
+      "author": "Narcís Oller",
+      "summary": "A miserly grain dealer squeezes a small town dry and plots to marry for money, in Narcís Oller's novella of 1884.",
+      "url": "https://www.gutenberg.org/ebooks/72856",
+      "license": "Public domain",
+      "tags": [
+        "novella",
+        "classic"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 72856,
+      "from": "^## I\\.$",
+      "drop": [
+        "^Mars de 1884\\.\\n?"
+      ],
+      "replace": [
+        [
+          "^#+ +",
+          ""
+        ],
+        [
+          "\\*\\*",
+          ""
+        ],
+        [
+          "^--+\\s*",
+          "— "
+        ],
+        [
+          " ?--+ ?",
+          " — "
+        ],
+        [
+          " — ([,.;:!?])",
+          " —\\1"
+        ],
+        [
+          "  +",
+          " "
+        ]
+      ]
+    },
+    {
+      "id": "ca-josafat",
+      "level": "C1",
+      "title": "Josafat",
+      "author": "Prudenci Bertrana",
+      "summary": "The hulking bell-ringer of Girona cathedral and the woman who tempts him, in Bertrana's dark novella of 1906.",
+      "url": "https://www.gutenberg.org/ebooks/73408",
+      "license": "Public domain",
+      "tags": [
+        "novella",
+        "classic"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 73408,
+      "from": "^## I$",
+      "replace": [
+        [
+          "^#+ +",
+          ""
+        ],
+        [
+          "\\*\\*",
+          ""
+        ],
+        [
+          "^--+\\s*",
+          "— "
+        ],
+        [
+          " ?--+ ?",
+          " — "
+        ],
+        [
+          " — ([,.;:!?])",
+          " —\\1"
+        ],
+        [
+          "  +",
+          " "
+        ]
+      ]
+    },
+    {
+      "id": "ca-punyalada",
+      "level": "C2",
+      "title": "La punyalada",
+      "author": "Marià Vayreda",
+      "summary": "Love, revenge and bandits in the mountains of Olot during the Carlist wars, in Vayreda's novel of 1904.",
+      "url": "https://ca.wikisource.org/wiki/La_punyalada",
+      "license": "Public domain",
+      "tags": [
+        "novel",
+        "adventure",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "La punyalada/Capítol I",
+        "La punyalada/Capítol II",
+        "La punyalada/Capítol III",
+        "La punyalada/Capítol IV",
+        "La punyalada/Capítol V",
+        "La punyalada/Capítol VI",
+        "La punyalada/Capítol VII",
+        "La punyalada/Capítol VIII",
+        "La punyalada/Capítol IX",
+        "La punyalada/Capítol X",
+        "La punyalada/Capítol XI",
+        "La punyalada/Capítol XII",
+        "La punyalada/Capítol XIII",
+        "La punyalada/Capítol XIV",
+        "La punyalada/Capítol XV",
+        "La punyalada/Capítol XVI",
+        "La punyalada/Capítol XVII",
+        "La punyalada/Capítol XVIII",
+        "La punyalada/Capítol XIX",
+        "La punyalada/Capítol XX",
+        "La punyalada/Capítol XXI",
+        "La punyalada/Capítol XXII",
+        "La punyalada/Capítol XXIII",
+        "La punyalada/Capítol XXIV",
+        "La punyalada/Capítol XXV"
+      ],
+      "drop": [
+        "^Capítol [IVXL]+\\n\\n",
+        "^31 Janer de 1902\\.\\n?"
+      ],
+      "replace": [
+        [
+          "([^\\n])\\n(?=[^\\n])",
+          "\\1 "
+        ],
+        [
+          "  +",
+          " "
+        ]
+      ],
+      "append": "Font: Viquitexts (https://ca.wikisource.org/wiki/La_punyalada). Obra de domini públic."
+    },
+    {
+      "id": "ca-sots-ferestecs",
+      "level": "C2",
+      "title": "Els sots feréstecs",
+      "author": "Raimon Casellas",
+      "summary": "A young priest is sent to a wild mountain parish and slowly broken by it, in the great Catalan modernist novel of 1901.",
+      "url": "https://www.gutenberg.org/ebooks/75701",
+      "license": "Public domain",
+      "tags": [
+        "novel",
+        "classic"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 75701,
+      "from": "^## I L'Aleix",
+      "to": "^Fi\\.$",
+      "replace": [
+        [
+          "^#+ +",
+          ""
+        ],
+        [
+          "\\*\\*",
+          ""
+        ],
+        [
+          "^--+\\s*",
+          "— "
+        ],
+        [
+          " ?--+ ?",
+          " — "
+        ],
+        [
+          " — ([,.;:!?])",
+          " —\\1"
+        ],
+        [
+          "  +",
+          " "
+        ]
+      ]
+    }
+  ]
+}

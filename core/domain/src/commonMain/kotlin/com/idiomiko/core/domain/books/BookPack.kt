@@ -46,6 +46,14 @@ object BookPacks {
 
     val all: List<BookPack> = listOf(
         BookPack(
+            id = "books-ca",
+            languageCode = "ca",
+            title = "Catalan",
+            summary = "Authentic texts from A1 to C2: picture books, Viquipèdia reads on Catalonia, Andersen and Tolstoy in early Catalan translations, folk tales, and the stories and novels of Rusiñol, Ruyra, Oller, Bertrana, Vayreda and Casellas.",
+            url = "$BASE_URL/books-ca.sqlite.gzip",
+            downloadSize = 865_330,
+        ),
+        BookPack(
             id = "books-de",
             languageCode = "de",
             title = "German",
