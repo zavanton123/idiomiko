@@ -1,0 +1,808 @@
+{
+  "language": "nl",
+  "books": [
+    {
+      "id": "nl-eerste-verhalen",
+      "level": "A1",
+      "title": "Eerste verhalen",
+      "author": "StoryWeaver",
+      "summary": "Thirteen very short picture-book stories about friends, family, school and animals.",
+      "url": "https://storyweaver.org.in/",
+      "license": "CC BY 4.0",
+      "tags": [
+        "children",
+        "story"
+      ],
+      "source": "storyweaver",
+      "files": [
+        "0ece46bfdea6857f83c4a11ad613a5c9",
+        "60fc01cba5333b427d8b85fec774aac1",
+        "a72763c33419c50ab44b96431cca024d",
+        "984a7806813835671dc51d20d4df86c1",
+        "161ec42958bebe59da0b2fcd43ffec20",
+        "e59715017b2beb61ee9026f20d498a22",
+        "ec64443c11fc5bff87e3eaea9614c9f0",
+        "1dd5bb32b8c9baec883dafcb6c426c66",
+        "7275413d8401d9c082ee9ae2d6240f0e",
+        "b63e943e461ecef7e0f2a3b3b1ff04cf",
+        "07162c7181562b6ec3af2dba1fe04fd4",
+        "597e467ce7c3408a932a2113681ac7c9",
+        "c9829a6fbf393d34e3d1ef8b0e860bdb"
+      ],
+      "drop": [
+        "^Disclaimer: .*\\n?",
+        "^This story: .*\\n?",
+        "^(Cover page|Page \\d+): .*\\n?",
+        "^Some rights reserved\\..*\\n?",
+        "^[^\\n]*\\(Dutch\\)\\n\\n[^\\n]*\\n?",
+        "^This is a Level \\d book.*\\n?",
+        "^The (Concept|Project|Partners) .*\\n?",
+        "^(Story|Images?|Illustration) Attributions?:.*\\n?",
+        "^Kleur deze tekening in zoals jij wil!\\n?"
+      ],
+      "replace": [
+        [
+          "(\\A|\\)\\n\\n)([^\\n]*?(\\S[^\\n]{0,30}))\\n\\n\\3\\n\\n",
+          "\\1\\2\\n\\n"
+        ],
+        [
+          "The doelpalen",
+          "De doelpalen"
+        ],
+        [
+          "geïrriteerd toen terugkwamen",
+          "geïrriteerd toen we terugkwamen"
+        ],
+        [
+          "om haarzelf klaar te maken",
+          "om zich klaar te maken"
+        ],
+        [
+          "Kom\\. speel",
+          "Kom, speel"
+        ],
+        [
+          "Was als mijn benen",
+          "Wat als mijn benen"
+        ],
+        [
+          "mijn geheimen land",
+          "mijn geheime land"
+        ],
+        [
+          "een rode t-shirt",
+          "een rood T-shirt"
+        ],
+        [
+          "Een beetje bezorgt",
+          "Een beetje bezorgd"
+        ],
+        [
+          "was gestoord door",
+          "werd gestoord door"
+        ],
+        [
+          "Hoe kan mijn afspraak behouden",
+          "Hoe kan ik mijn afspraak nakomen"
+        ],
+        [
+          "Ze pikte het op",
+          "Ze pakte hem op"
+        ],
+        [
+          "pikte een half opgegeten pakoda op",
+          "pakte een half opgegeten pakoda"
+        ],
+        [
+          "dan had ik ze niet moeten herstellen\\. En had ik ze niet",
+          "dan had ik hem niet moeten herstellen. En had ik hem niet"
+        ],
+        [
+          "bezorgt",
+          "bezorgd"
+        ],
+        [
+          "Vijf antilopen en zwijnen",
+          "Vijf antilopen en zes zwijnen"
+        ],
+        [
+          "Één",
+          "Eén"
+        ]
+      ]
+    },
+    {
+      "id": "nl-verhalen-van-ver",
+      "level": "A2",
+      "title": "Verhalen van ver",
+      "author": "StoryWeaver",
+      "summary": "Five longer picture-book stories: buying books, a boy's box of useful things, a trip in a space boat, a cuckoo's song and a picky eater.",
+      "url": "https://storyweaver.org.in/",
+      "license": "CC BY 4.0",
+      "tags": [
+        "children",
+        "story",
+        "animals"
+      ],
+      "source": "storyweaver",
+      "files": [
+        "64629c57c12626c0c99bb8994dedf91e",
+        "e458ff3755d094445707f80a3e1cb760",
+        "45d3acf6171a97b0f165effa142b1f7a",
+        "ba860fd9c163666f3087d96e658c2de1",
+        "820e4d18751ba975bd3d62f8c552658f"
+      ],
+      "drop": [
+        "^Disclaimer: .*\\n?",
+        "^This story: .*\\n?",
+        "^(Cover page|Page \\d+): .*\\n?",
+        "^Some rights reserved\\..*\\n?",
+        "^[^\\n]*\\(Dutch\\)\\n\\n[^\\n]*\\n?",
+        "^This is a Level \\d book.*\\n?",
+        "^The (Concept|Project|Partners) .*\\n?",
+        "^(Story|Images?|Illustration) Attributions?:.*\\n?",
+        "^Kleur deze tekening in zoals jij wil!\\n?"
+      ],
+      "replace": [
+        [
+          "(\\A|\\)\\n\\n)([^\\n]*?(\\S[^\\n]{0,30}))\\n\\n\\3\\n\\n",
+          "\\1\\2\\n\\n"
+        ],
+        [
+          "\"Here, Mangal",
+          "\"Hier, Mangal"
+        ],
+        [
+          "Raju woont in the stad",
+          "Raju woont in de stad"
+        ],
+        [
+          "die ik ooit gehoord hebt",
+          "die ik ooit gehoord heb"
+        ],
+        [
+          "mijn stem mooi vind\"",
+          "mijn stem mooi vindt\""
+        ],
+        [
+          "\"Ja, Opa, ze zo mooi",
+          "\"Ja, Opa, ze zingt zo mooi"
+        ],
+        [
+          "moet be baby",
+          "moet de baby"
+        ],
+        [
+          "in een het nest",
+          "in het nest"
+        ],
+        [
+          "niemand kan groeten eten",
+          "niemand kan groenten eten"
+        ],
+        [
+          "niemand zou groeten hoeven",
+          "niemand zou groenten hoeven"
+        ],
+        [
+          "zeiden\"Uiteraard, niemand kan groenten eten,\"\\.",
+          "zeiden: \"Uiteraard, niemand kan groenten eten.\""
+        ],
+        [
+          "alle ander kinderen",
+          "alle andere kinderen"
+        ],
+        [
+          "Kies welke je wil\\.\"",
+          "Kies welke je wilt.\""
+        ],
+        [
+          "Deze boeken gaan over dieren",
+          "\"Deze boeken gaan over dieren"
+        ]
+      ]
+    },
+    {
+      "id": "nl-lage-landen",
+      "level": "B1",
+      "title": "De Lage Landen",
+      "author": "Wikipedia",
+      "summary": "Encyclopedia introductions to the Netherlands and Flanders: cities, landscape, water works, food, feasts and famous people.",
+      "url": "https://nl.wikipedia.org/",
+      "license": "CC BY-SA 4.0",
+      "tags": [
+        "culture",
+        "travel",
+        "history",
+        "nonfiction"
+      ],
+      "source": "wikipedia",
+      "pages": [
+        "Nederland",
+        "Amsterdam",
+        "Rotterdam",
+        "Den Haag",
+        "Utrecht (stad)",
+        "Vlaanderen",
+        "Antwerpen (stad)",
+        "Gent",
+        "Brugge",
+        "Waddenzee",
+        "Afsluitdijk",
+        "Deltawerken",
+        "Windmolen",
+        "Kinderdijk",
+        "Tulp",
+        "Keukenhof",
+        "Fiets",
+        "Elfstedentocht",
+        "Sinterklaasfeest",
+        "Koningsdag (Nederland)",
+        "Stroopwafel",
+        "Goudse kaas",
+        "Hollandse Nieuwe",
+        "Drop",
+        "Gouden Eeuw (Nederland)",
+        "Rembrandt van Rijn",
+        "Johannes Vermeer",
+        "Vincent van Gogh",
+        "Anne Frank",
+        "Nijntje"
+      ],
+      "append": "Bron: Wikipedia, de vrije encyclopedie (https://nl.wikipedia.org/), inleidingen van de genoemde artikelen, licentie CC BY-SA 4.0.",
+      "drop": [
+        "^Bij windmolens kan men twee hoofdtypen onderscheiden:[\\s\\S]*?De rest van dit artikel gaat over dit type\\.\\n?",
+        " \\(دولبند\\)",
+        ", IPA: /[^/]*/"
+      ],
+      "replace": [
+        [
+          "^(Utrecht|Antwerpen) \\(stad\\)$",
+          "\\1"
+        ],
+        [
+          "^Gouden Eeuw \\(Nederland\\)$",
+          "Gouden Eeuw"
+        ],
+        [
+          "^Koningsdag \\(Nederland\\)$",
+          "Koningsdag"
+        ],
+        [
+          " \\(\\)",
+          ""
+        ],
+        [
+          "\\(; ",
+          "("
+        ],
+        [
+          "kan zo nuttig kan worden",
+          "kan zo nuttig worden"
+        ],
+        [
+          "  +",
+          " "
+        ],
+        [
+          "Nedersaksische Waddenzee\\]",
+          "Nedersaksische Waddenzee"
+        ]
+      ]
+    },
+    {
+      "id": "nl-kabouters-in-het-bosch",
+      "level": "B1",
+      "title": "Kabouters in het bosch",
+      "author": "Kees Valkenstein",
+      "summary": "Four funny tales of the gnomes Kobold and Gnoom, who live in a wood and play tricks on people and on each other.",
+      "url": "https://www.gutenberg.org/ebooks/46263",
+      "license": "Public domain",
+      "tags": [
+        "children",
+        "fairy tales",
+        "humour"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 46263,
+      "from": "^Het sprookje van de twee Kabouters\\.$",
+      "drop": [
+        "^\\[Illustrati(e|on)[^\\]]*\\]\\n?",
+        "^End of (the )?Project Gutenberg.*\\n?"
+      ],
+      "replace": [
+        [
+          "^--\\s*",
+          "— "
+        ],
+        [
+          " ?--+ ?",
+          " — "
+        ],
+        [
+          " — ([,.;:!?])",
+          " —\\1"
+        ],
+        [
+          "  +",
+          " "
+        ]
+      ]
+    },
+    {
+      "id": "nl-grimm-sprookjes",
+      "level": "B1",
+      "title": "Sprookjes van Grimm",
+      "author": "Jacob en Wilhelm Grimm",
+      "summary": "Twenty-two fairy tales of the Brothers Grimm, among them Sleeping Beauty, Snow White, Rumpelstiltskin and Tom Thumb, in a Dutch translation by M. van Eeden-Van Vloten.",
+      "url": "https://www.gutenberg.org/ebooks/22555",
+      "license": "Public domain",
+      "tags": [
+        "fairy tales",
+        "children",
+        "classic"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 22555,
+      "from": "^XXXV\\.$",
+      "to": "^LVII\\.$",
+      "drop": [
+        "^\\[Illustrati(e|on)[^\\]]*\\]\\n?",
+        "^End of (the )?Project Gutenberg.*\\n?",
+        "^[XLVI]+\\.\\n"
+      ],
+      "replace": [
+        [
+          "^--\\s*",
+          "— "
+        ],
+        [
+          " ?--+ ?",
+          " — "
+        ],
+        [
+          " — ([,.;:!?])",
+          " —\\1"
+        ],
+        [
+          "  +",
+          " "
+        ],
+        [
+          "»",
+          "„"
+        ],
+        [
+          "«",
+          "”"
+        ]
+      ]
+    },
+    {
+      "id": "nl-andersen-sprookjes",
+      "level": "B1",
+      "title": "Sprookjes van Andersen",
+      "author": "Hans Christian Andersen",
+      "summary": "Twelve of Andersen's best-loved tales, from The Ugly Duckling and The Tinderbox to The Little Match Girl and The Emperor's New Clothes, retold in Dutch by S. J. Andriessen.",
+      "url": "https://www.gutenberg.org/ebooks/25580",
+      "license": "Public domain",
+      "tags": [
+        "fairy tales",
+        "children",
+        "classic"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 25580,
+      "parts": [
+        {
+          "from": "^HET LEELIJKE JONGE EENDJE\\.$",
+          "to": "^DE OUDE STRAATLANTAARN\\.$"
+        },
+        {
+          "from": "^DE GROOTE KLAAS EN DE KLEINE KLAAS\\.$",
+          "to": "^DE BLOEMEN VAN DE KLEINE IDA\\.$"
+        },
+        {
+          "from": "^DE ONWRIKBARE TINNEN SOLDAAT\\.$",
+          "to": "^DE GOUDEN SCHAT\\.$"
+        },
+        {
+          "from": "^DE PRINSES OP DE ERWT\\.$",
+          "to": "^OLE LUK-OIE\\.$"
+        },
+        {
+          "from": "^DE WILDE ZWANEN\\.$",
+          "to": "^HET MADELIEFJE\\.$"
+        },
+        {
+          "from": "^HET LUCIFERSMEISJE\\.$",
+          "to": "^DE SNEEUWMAN\\.$"
+        },
+        {
+          "from": "^DE NIEUWE KLEEREN VAN DEN KEIZER\\.$",
+          "to": "^DE MESTKEVER\\.$"
+        },
+        {
+          "from": "^DE NACHTEGAAL\\.$",
+          "to": "^EEN GESCHIEDENIS\\.$"
+        }
+      ],
+      "drop": [
+        "^\\[Illustrati(e|on)[^\\]]*\\]\\n?",
+        "^End of (the )?Project Gutenberg.*\\n?",
+        "\\[\\d+\\]"
+      ],
+      "replace": [
+        [
+          "^--\\s*",
+          "— "
+        ],
+        [
+          " ?--+ ?",
+          " — "
+        ],
+        [
+          " — ([,.;:!?])",
+          " —\\1"
+        ],
+        [
+          "  +",
+          " "
+        ],
+        [
+          "«",
+          "„"
+        ],
+        [
+          "»",
+          "”"
+        ]
+      ]
+    },
+    {
+      "id": "nl-dik-trom",
+      "level": "B1",
+      "title": "Uit het leven van Dik Trom",
+      "author": "C. Joh. Kieviet",
+      "summary": "The classic Dutch children's book about Dik Trom, a fat, good-hearted village boy whose pranks keep getting him into trouble.",
+      "url": "https://www.gutenberg.org/ebooks/29712",
+      "license": "Public domain",
+      "tags": [
+        "children",
+        "novel",
+        "humour",
+        "classic"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 29712,
+      "from": "^EERSTE HOOFDSTUK\\.$",
+      "to": "^De zes volgende boeken",
+      "drop": [
+        "^\\[Illustrati(e|on)[^\\]]*\\]\\n?",
+        "^End of (the )?Project Gutenberg.*\\n?"
+      ],
+      "replace": [
+        [
+          "^--\\s*",
+          "— "
+        ],
+        [
+          " ?--+ ?",
+          " — "
+        ],
+        [
+          " — ([,.;:!?])",
+          " —\\1"
+        ],
+        [
+          "  +",
+          " "
+        ]
+      ]
+    },
+    {
+      "id": "nl-regen-en-zonneschijn",
+      "level": "B1",
+      "title": "Regen en zonneschijn",
+      "author": "Tine van Berken",
+      "summary": "Three stories about schoolgirls, among them cheerful Lachebekje, who laughs at everything until laughing gets her into trouble.",
+      "url": "https://www.gutenberg.org/ebooks/78971",
+      "license": "Public domain",
+      "tags": [
+        "children",
+        "short stories"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 78971,
+      "from": "^LACHEBEKJE\\.$",
+      "drop": [
+        "^\\[Illustrati(e|on)[^\\]]*\\]\\n?",
+        "^End of (the )?Project Gutenberg.*\\n?"
+      ],
+      "replace": [
+        [
+          "^--\\s*",
+          "— "
+        ],
+        [
+          " ?--+ ?",
+          " — "
+        ],
+        [
+          " — ([,.;:!?])",
+          " —\\1"
+        ],
+        [
+          "  +",
+          " "
+        ]
+      ]
+    },
+    {
+      "id": "nl-kinderen-uit-mn-klas",
+      "level": "B2",
+      "title": "Kinderen uit m'n klas",
+      "author": "P. J. Cohen de Vries",
+      "summary": "A schoolteacher's warm and funny sketches of the children in her class in Rotterdam, one child per story.",
+      "url": "https://www.gutenberg.org/ebooks/41240",
+      "license": "Public domain",
+      "tags": [
+        "short stories",
+        "humour"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 41240,
+      "from": "^CHRIS\\.$",
+      "to": "^\\+-{5,}",
+      "drop": [
+        "^\\[Illustrati(e|on)[^\\]]*\\]\\n?",
+        "^End of (the )?Project Gutenberg.*\\n?"
+      ],
+      "replace": [
+        [
+          "^--\\s*",
+          "— "
+        ],
+        [
+          " ?--+ ?",
+          " — "
+        ],
+        [
+          " — ([,.;:!?])",
+          " —\\1"
+        ],
+        [
+          "  +",
+          " "
+        ],
+        [
+          "~([^~\\n]+)~",
+          "\\1"
+        ],
+        [
+          "_",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": "nl-kleine-johannes",
+      "level": "B2",
+      "title": "De kleine Johannes",
+      "author": "Frederik van Eeden",
+      "summary": "A boy who talks with animals and an elf goes looking for the book that explains everything: a fairy tale that turns into a novel about growing up.",
+      "url": "https://www.gutenberg.org/ebooks/10819",
+      "license": "Public domain",
+      "tags": [
+        "novel",
+        "fairy tales",
+        "nature",
+        "classic"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 10819,
+      "from": "^I$",
+      "drop": [
+        "^\\[Illustrati(e|on)[^\\]]*\\]\\n?",
+        "^End of (the )?Project Gutenberg.*\\n?"
+      ],
+      "replace": [
+        [
+          "^--\\s*",
+          "— "
+        ],
+        [
+          " ?--+ ?",
+          " — "
+        ],
+        [
+          " — ([,.;:!?])",
+          " —\\1"
+        ],
+        [
+          "  +",
+          " "
+        ]
+      ]
+    },
+    {
+      "id": "nl-camera-obscura",
+      "level": "C1",
+      "title": "Camera obscura",
+      "author": "Hildebrand",
+      "summary": "Humorous sketches of Dutch life in the 1830s, from boys and childhood mishaps to the courtship in the Stastok family.",
+      "url": "https://www.gutenberg.org/ebooks/15975",
+      "license": "Public domain",
+      "tags": [
+        "short stories",
+        "humour",
+        "classic"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 15975,
+      "from": "^JONGENS\\.$",
+      "to": "^VAREN EN RIJDEN\\.$",
+      "drop": [
+        "^\\[Illustrati(e|on)[^\\]]*\\]\\n?",
+        "^End of (the )?Project Gutenberg.*\\n?",
+        "\\s?\\[\\d+\\]"
+      ],
+      "replace": [
+        [
+          "^--\\s*",
+          "— "
+        ],
+        [
+          " ?--+ ?",
+          " — "
+        ],
+        [
+          " — ([,.;:!?])",
+          " —\\1"
+        ],
+        [
+          "  +",
+          " "
+        ],
+        [
+          "_",
+          ""
+        ],
+        [
+          "\\b([1-9])o\\. ?",
+          "\\1° "
+        ]
+      ]
+    },
+    {
+      "id": "nl-noodlot",
+      "level": "C1",
+      "title": "Noodlot",
+      "author": "Louis Couperus",
+      "summary": "A short, dark novel: in London, Frank takes in his destitute old friend Bertie, who then sets out to destroy Frank's engagement.",
+      "url": "https://www.gutenberg.org/ebooks/17659",
+      "license": "Public domain",
+      "tags": [
+        "novel",
+        "classic"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 17659,
+      "from": "^HOOFDSTUK I\\.$",
+      "drop": [
+        "^\\[Illustrati(e|on)[^\\]]*\\]\\n?",
+        "^End of (the )?Project Gutenberg.*\\n?"
+      ],
+      "replace": [
+        [
+          "^--\\s*",
+          "— "
+        ],
+        [
+          " ?--+ ?",
+          " — "
+        ],
+        [
+          " — ([,.;:!?])",
+          " —\\1"
+        ],
+        [
+          "  +",
+          " "
+        ]
+      ]
+    },
+    {
+      "id": "nl-pallieter",
+      "level": "C2",
+      "title": "Pallieter",
+      "author": "Felix Timmermans",
+      "summary": "A year in the life of Pallieter, a Flemish country man who lives for sun, food, feasts and nature, told in rich Flemish prose.",
+      "url": "https://www.gutenberg.org/ebooks/11355",
+      "license": "Public domain",
+      "tags": [
+        "novel",
+        "nature",
+        "classic"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 11355,
+      "from": "^EEN FIJNE MORGEND IN DE MEI$",
+      "drop": [
+        "^\\[Illustrati(e|on)[^\\]]*\\]\\n?",
+        "^End of (the )?Project Gutenberg.*\\n?"
+      ],
+      "replace": [
+        [
+          "^--\\s*",
+          "— "
+        ],
+        [
+          " ?--+ ?",
+          " — "
+        ],
+        [
+          " — ([,.;:!?])",
+          " —\\1"
+        ],
+        [
+          "  +",
+          " "
+        ],
+        [
+          "\\^\\{([a-z]+)\\}",
+          "\\1"
+        ]
+      ]
+    },
+    {
+      "id": "nl-max-havelaar",
+      "level": "C2",
+      "title": "Max Havelaar",
+      "author": "Multatuli",
+      "summary": "The first ten chapters of the great Dutch novel: the pompous coffee broker Droogstoppel, and the honest official Havelaar arriving in Lebak on Java.",
+      "url": "https://www.gutenberg.org/ebooks/11024",
+      "license": "Public domain",
+      "tags": [
+        "novel",
+        "history",
+        "classic"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 11024,
+      "from": "^EERSTE HOOFDSTUK",
+      "to": "^ELFDE HOOFDSTUK$",
+      "drop": [
+        "^\\[Illustrati(e|on)[^\\]]*\\]\\n?",
+        "^End of (the )?Project Gutenberg.*\\n?",
+        "\\[\\d+\\]"
+      ],
+      "replace": [
+        [
+          "^_{5,} \\|[ |]*LAST & Co[ |]*MAKELAARS IN KOFFI[ |]*Lauriergracht, N° 37[ |]*_{5,}\\|$",
+          "LAST & Co\\nMakelaars in koffi\\nLauriergracht, N° 37"
+        ],
+        [
+          "^--\\s*",
+          "— "
+        ],
+        [
+          " ?--+ ?",
+          " — "
+        ],
+        [
+          " — ([,.;:!?])",
+          " —\\1"
+        ],
+        [
+          "  +",
+          " "
+        ],
+        [
+          "_",
+          ""
+        ]
+      ]
+    }
+  ]
+}

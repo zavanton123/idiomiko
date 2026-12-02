@@ -78,6 +78,14 @@ object BookPacks {
             downloadSize = 1_880_609,
         ),
         BookPack(
+            id = "books-nl",
+            languageCode = "nl",
+            title = "Dutch",
+            summary = "Authentic texts from A1 to C2: picture books, Wikipedia reads on the Low Countries, Grimm and Andersen, Dik Trom, and classics by Hildebrand, Van Eeden, Couperus, Timmermans and Multatuli.",
+            url = "$BASE_URL/books-nl.sqlite.gzip",
+            downloadSize = 892_916,
+        ),
+        BookPack(
             id = "books-pt",
             languageCode = "pt",
             title = "Portuguese",
