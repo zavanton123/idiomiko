@@ -46,6 +46,14 @@ object BookPacks {
 
     val all: List<BookPack> = listOf(
         BookPack(
+            id = "books-de",
+            languageCode = "de",
+            title = "German",
+            summary = "Authentic texts from A1 to C2: children's picture books, Wikipedia reads, the fairy tales of the Brothers Grimm and Hauff, Heidi and Maja the Bee, and the stories and novels of Storm, Kafka, Zweig, Thomas Mann and Fontane.",
+            url = "$BASE_URL/books-de.sqlite.gzip",
+            downloadSize = 1_112_204,
+        ),
+        BookPack(
             id = "books-en",
             languageCode = "en",
             title = "English",

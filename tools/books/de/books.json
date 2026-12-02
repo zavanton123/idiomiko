@@ -1,0 +1,826 @@
+{
+  "language": "de",
+  "books": [
+    {
+      "id": "de-erste-geschichten",
+      "level": "A1",
+      "title": "Erste Geschichten",
+      "author": "StoryWeaver",
+      "summary": "Seventeen very short picture-book stories for first readers: a red ball, a lost yo-yo, a red raincoat, a greedy mouse and a squirrel looking for a birthday present.",
+      "url": "https://storyweaver.org.in/",
+      "license": "CC BY 4.0",
+      "tags": [
+        "children",
+        "story"
+      ],
+      "source": "storyweaver",
+      "files": [
+        "94c51dd9e11616994df7a0d422978c07",
+        "6a560995b8cc36582896fc878c95c0aa",
+        "e4ab53947a53d7d6ab2f3aa771f7f898",
+        "0f7fde92000ad30f8554c819385cae29",
+        "b601d99a9922f68927787970fab5205f",
+        "7af8b274c89124490199d0adde07907d",
+        "3b38f2ab601543b415e8afd85ede7c90",
+        "24a53e25a97e5fcddec7b4b03af5ac9f",
+        "34e7e1dbb6d4feaf474da949cf9bfa4c",
+        "d78e313729b12b54bd159844159a8093",
+        "967de40d64ebdd9cb43bf05ac5738713",
+        "a533b645c6ef793e2847f3152aa4fc9d",
+        "9cef7eaaa210baae9762aab82ccfc342",
+        "e77e6a08db9660c605c65bb3086a14a9",
+        "b896b1fddb5813b336b93d0a3fe660e1",
+        "0d12152f8ee9431cb0c3993708f8244d",
+        "b1fdf0d7aff4d93536d721a0f929cb3c"
+      ],
+      "drop": [
+        "^Disclaimer: .*\\n?",
+        "^This story: .*\\n?",
+        "^(Cover page|Page \\d+): .*\\n?",
+        "^Some rights reserved\\..*\\n?",
+        "^[^\\n]*\\(German\\)\\n\\n[^\\n]*\\n?",
+        "^This is a Level \\d book.*\\n?",
+        "^The (Concept|Project|Partners) .*\\n?",
+        "^(Story|Images?|Illustration) Attributions?:.*\\n?",
+        "^#6FrameStoryChallenge.*\\n?",
+        "^Created by .*\\n?",
+        "^Mache das Geräusch mit dem Teil deines Körpers[\\s\\S]*?Stampfen\\n?"
+      ],
+      "replace": [
+        [
+          "(\\A|\\)\\n\\n)([^\\n]*?(\\S[^\\n]{0,30}))\\n\\n\\3\\n\\n",
+          "\\1\\2\\n\\n"
+        ],
+        [
+          "​",
+          ""
+        ],
+        [
+          "  +",
+          " "
+        ],
+        [
+          "sechs mal -\\n\\nklatsch",
+          "sechs mal – klatsch"
+        ],
+        [
+          "anmacht\\. l\\n",
+          "anmacht.\\n"
+        ],
+        [
+          "^Nanditha Chandraprakash, Partha Sengupta[^\\n]*\\n\\n",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": "de-geschichten-fuer-kinder",
+      "level": "A2",
+      "title": "Geschichten für Kinder",
+      "author": "StoryWeaver",
+      "summary": "Sixteen longer children's stories: a tiger under the bed, a girl's first day at a German school, a made-up puppy, a bear's birthday and a rain of fish.",
+      "url": "https://storyweaver.org.in/",
+      "license": "CC BY 4.0",
+      "tags": [
+        "children",
+        "story"
+      ],
+      "source": "storyweaver",
+      "files": [
+        "516fb3e5b3a9c20091d5638e0e2fcfc5",
+        "54bf43292f120d368f488b970de7ba96",
+        "4216406167b6c7086faca2ee8c198bf5",
+        "b8eb2d6ed7dad3fc215d4d1e11a7c106",
+        "d5a4c5ff1e0449f7942e72d30ae026ee",
+        "a4df94a68a24733bb3f545226d882d60",
+        "4bbb4f6f0029e29a093a95e064d336ae",
+        "d1b5246762d34d88592657bc15deb20a",
+        "e72c2e6591daaa72e93b945fb3674f22",
+        "8afa3d0b778431e816ca15dc4e95d384",
+        "36d17d66ff4c595f19e862f0efa0dc06",
+        "88860f5d8091ed44d6478b6fa6a7e87a",
+        "b20d83c1f58589f6b81a493aa611a5f9",
+        "612b037e9053a39f4371641eb9119fb7",
+        "dae2ec9d8441ad4daf60ab799ce6264c",
+        "9b95533682af02c1a7d675c7e9f00a57"
+      ],
+      "drop": [
+        "^Disclaimer: .*\\n?",
+        "^This story: .*\\n?",
+        "^(Cover page|Page \\d+): .*\\n?",
+        "^Some rights reserved\\..*\\n?",
+        "^[^\\n]*\\(German\\)\\n\\n[^\\n]*\\n?",
+        "^This is a Level \\d book.*\\n?",
+        "^The (Concept|Project|Partners) .*\\n?",
+        "^(Story|Images?|Illustration) Attributions?:.*\\n?",
+        "^#6FrameStoryChallenge.*\\n?",
+        "^Created by .*\\n?",
+        "^Mache das Geräusch mit dem Teil deines Körpers[\\s\\S]*?Stampfen\\n?"
+      ],
+      "replace": [
+        [
+          "(\\A|\\)\\n\\n)([^\\n]*?(\\S[^\\n]{0,30}))\\n\\n\\3\\n\\n",
+          "\\1\\2\\n\\n"
+        ],
+        [
+          "​",
+          ""
+        ],
+        [
+          "  +",
+          " "
+        ],
+        [
+          "sechs mal -\\n\\nklatsch",
+          "sechs mal – klatsch"
+        ],
+        [
+          "anmacht\\. l\\n",
+          "anmacht.\\n"
+        ],
+        [
+          "^Nanditha Chandraprakash, Partha Sengupta[^\\n]*\\n\\n",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": "de-grimms-maerchen",
+      "level": "B1",
+      "title": "Grimms Märchen",
+      "author": "Jacob und Wilhelm Grimm",
+      "summary": "Twenty-eight of the Brothers Grimm's best-known fairy tales, from the Frog King and Hansel and Gretel to Snow White, Rumpelstiltskin and Little Red Riding Hood.",
+      "url": "https://www.gutenberg.org/ebooks/77905",
+      "license": "Public domain",
+      "tags": [
+        "fairy tales",
+        "children",
+        "classic"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 77905,
+      "parts": [
+        {
+          "from": "^Die Wichtelmänner$",
+          "to": "^Der·treue·Johannes$"
+        },
+        {
+          "from": "^Der Froschkönig",
+          "to": "^Der Bärenhäuter$"
+        },
+        {
+          "from": "^Brüderchen und Schwesterchen$",
+          "to": "^Von dem Fischer un syner Fru$"
+        },
+        {
+          "from": "^Dornröschen$",
+          "to": "^Die Hochzeit der Frau Füchsin$"
+        },
+        {
+          "from": "^Sneewittchen$",
+          "to": "^Die Geschenke des kleinen Volkes$"
+        },
+        {
+          "from": "^Frau Holle$",
+          "to": "^Die drei Vügelkens$"
+        },
+        {
+          "from": "^König Drosselbart$",
+          "to": "^Die Rübe$"
+        },
+        {
+          "from": "^Rotkäppchen$",
+          "to": "^Der Hund und der Sperling$"
+        },
+        {
+          "from": "^Rumpelstilzchen$",
+          "to": "^Der Sperling und seine vier Kinder$"
+        },
+        {
+          "from": "^Die sieben Schwaben$",
+          "to": "^Der Fuchs und die Frau Gevatterin$"
+        }
+      ],
+      "replace": [
+        [
+          "^--\\s*",
+          "– "
+        ],
+        [
+          " ?--+ ?",
+          " – "
+        ],
+        [
+          " – ([,.;:!?])",
+          " –\\1"
+        ],
+        [
+          "  +",
+          " "
+        ],
+        [
+          "~([^~\\n]+)~",
+          "\\1"
+        ],
+        [
+          "·",
+          " "
+        ],
+        [
+          ">([^<\\n]+)<",
+          "›\\1‹"
+        ],
+        [
+          "^Tischchen Goldesel, Knüppel aus deck dich, und dem Sack$",
+          "Tischchen deck dich, Goldesel und Knüppel aus dem Sack"
+        ]
+      ]
+    },
+    {
+      "id": "de-deutschland-artikel",
+      "level": "B1",
+      "title": "Deutschland in Artikeln",
+      "author": "Wikipedia",
+      "summary": "Short encyclopedia entries on Germany, Austria and Switzerland: cities and landmarks, landscapes, food, festivals, history and famous people.",
+      "url": "https://de.wikipedia.org/",
+      "license": "CC BY-SA 4.0",
+      "tags": [
+        "culture",
+        "travel",
+        "history"
+      ],
+      "source": "wikipedia",
+      "pages": [
+        "Deutschland",
+        "Berlin",
+        "Brandenburger Tor",
+        "Hamburg",
+        "München",
+        "Köln",
+        "Kölner Dom",
+        "Schloss Neuschwanstein",
+        "Rhein",
+        "Schwarzwald",
+        "Bodensee",
+        "Zugspitze",
+        "Brezel",
+        "Schwarzwälder Kirschtorte",
+        "Sauerkraut",
+        "Weihnachtsmarkt",
+        "Oktoberfest",
+        "Karneval, Fastnacht und Fasching",
+        "Berliner Mauer",
+        "Deutsche Wiedervereinigung",
+        "Johann Wolfgang von Goethe",
+        "Ludwig van Beethoven",
+        "Albert Einstein",
+        "Brüder Grimm",
+        "Österreich",
+        "Wien",
+        "Schweiz",
+        "Deutsche Sprache"
+      ],
+      "append": "Quelle: Wikipedia, die freie Enzyklopädie (https://de.wikipedia.org/), Einleitungen der genannten Artikel, Lizenz CC BY-SA 4.0.",
+      "replace": [
+        [
+          "­",
+          ""
+        ],
+        [
+          "\\s*\\[[^\\]\\n]*\\]",
+          ""
+        ],
+        [
+          "\\(\\s*;?\\s*regiolektal auch\\s*;\\s*",
+          "("
+        ],
+        [
+          " \\(standarddeutsch[^)]*bairisch\\s*\\)",
+          ""
+        ],
+        [
+          " \\(kölsch\\s*\\)",
+          ""
+        ],
+        [
+          "\\(schweizerdeutsch Schwiz,[^)]*?lateinisch Helvetia\\)",
+          "(schweizerdeutsch Schwiz, lateinisch Helvetia)"
+        ],
+        [
+          "\\((Aussprache|standarddeutsch)\\s*\\)",
+          ""
+        ],
+        [
+          "\\(\\s*;\\s*",
+          "("
+        ],
+        [
+          "\\(\\s*\\)",
+          ""
+        ],
+        [
+          "\\s*;\\s*\\)",
+          ")"
+        ],
+        [
+          "  +",
+          " "
+        ],
+        [
+          " ([,;)])",
+          "\\1"
+        ],
+        [
+          "([^\\n])\\n(?=[^\\n])",
+          "\\1\\n\\n"
+        ]
+      ]
+    },
+    {
+      "id": "de-heidi",
+      "level": "B1",
+      "title": "Heidis Lehr- und Wanderjahre",
+      "author": "Johanna Spyri",
+      "summary": "Little Heidi is sent to live with her gruff grandfather in the Swiss Alps, then taken away to Frankfurt, in the much-loved children's novel of 1880.",
+      "url": "https://www.gutenberg.org/ebooks/7500",
+      "license": "Public domain",
+      "tags": [
+        "children",
+        "novel",
+        "classic"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 7500,
+      "from": "^Zum Alm-Öhi hinauf$",
+      "replace": [
+        [
+          "^--\\s*",
+          "– "
+        ],
+        [
+          " ?--+ ?",
+          " – "
+        ],
+        [
+          " – ([,.;:!?])",
+          " –\\1"
+        ],
+        [
+          "  +",
+          " "
+        ]
+      ]
+    },
+    {
+      "id": "de-biene-maja",
+      "level": "B2",
+      "title": "Die Biene Maja und ihre Abenteuer",
+      "author": "Waldemar Bonsels",
+      "summary": "The young bee Maja leaves her hive to see the world and meets beetles, spiders, grasshoppers and the dangerous hornets, in the children's classic of 1912.",
+      "url": "https://www.gutenberg.org/ebooks/21021",
+      "license": "Public domain",
+      "tags": [
+        "children",
+        "novel",
+        "animals",
+        "nature",
+        "classic"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 21021,
+      "from": "^Erstes Kapitel$",
+      "to": "^\\+Ende\\+$",
+      "replace": [
+        [
+          "^--\\s*",
+          "– "
+        ],
+        [
+          " ?--+ ?",
+          " – "
+        ],
+        [
+          " – ([,.;:!?])",
+          " –\\1"
+        ],
+        [
+          "  +",
+          " "
+        ],
+        [
+          "\\+([^+\\n]+)\\+",
+          "\\1"
+        ]
+      ]
+    },
+    {
+      "id": "de-max-und-moritz",
+      "level": "B2",
+      "title": "Max und Moritz",
+      "author": "Wilhelm Busch",
+      "summary": "The seven pranks of two wicked boys in rhyming verse, Wilhelm Busch's famous picture story of 1865.",
+      "url": "https://www.gutenberg.org/ebooks/17161",
+      "license": "Public domain",
+      "tags": [
+        "poetry",
+        "humour",
+        "children",
+        "classic"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 17161,
+      "lines": true,
+      "from": "^VORWORT\\.$",
+      "replace": [
+        [
+          "^--\\s*",
+          "– "
+        ],
+        [
+          " ?--+ ?",
+          " – "
+        ],
+        [
+          " – ([,.;:!?])",
+          " –\\1"
+        ],
+        [
+          "  +",
+          " "
+        ],
+        [
+          "in \\[im\\] Pulverblitz",
+          "im Pulverblitz"
+        ],
+        [
+          "^\\[»Danke,«[^\\n]*\\n",
+          ""
+        ],
+        [
+          "[ \\t]+$",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": "de-hauff-maerchen",
+      "level": "B2",
+      "title": "Märchen-Almanach auf das Jahr 1826",
+      "author": "Wilhelm Hauff",
+      "summary": "Oriental tales told by travellers in a desert caravan, among them Caliph Stork and Little Muck.",
+      "url": "https://www.gutenberg.org/ebooks/6638",
+      "license": "Public domain",
+      "tags": [
+        "fairy tales",
+        "adventure",
+        "classic"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 6638,
+      "from": "^Die Karawane$",
+      "drop": [
+        "^Wilhelm Hauff\\n"
+      ],
+      "replace": [
+        [
+          "^--\\s*",
+          "– "
+        ],
+        [
+          " ?--+ ?",
+          " – "
+        ],
+        [
+          " – ([,.;:!?])",
+          " –\\1"
+        ],
+        [
+          "  +",
+          " "
+        ],
+        [
+          "\\*",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": "de-immensee",
+      "level": "B2",
+      "title": "Immensee",
+      "author": "Theodor Storm",
+      "summary": "An old man remembers his childhood love Elisabeth and the summer he lost her, in Storm's short novella of 1849.",
+      "url": "https://www.gutenberg.org/ebooks/6651",
+      "license": "Public domain",
+      "tags": [
+        "novella",
+        "classic"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 6651,
+      "from": "^DER ALTE$",
+      "replace": [
+        [
+          "^--\\s*",
+          "– "
+        ],
+        [
+          " ?--+ ?",
+          " – "
+        ],
+        [
+          " – ([,.;:!?])",
+          " –\\1"
+        ],
+        [
+          "  +",
+          " "
+        ]
+      ],
+      "drop": [
+        " ?\\[Fußnote:[^\\]]*\\]"
+      ]
+    },
+    {
+      "id": "de-verwandlung",
+      "level": "B2",
+      "title": "Die Verwandlung",
+      "author": "Franz Kafka",
+      "summary": "Gregor Samsa wakes one morning to find he has turned into a giant insect, in Kafka's novella of 1915.",
+      "url": "https://www.gutenberg.org/ebooks/22367",
+      "license": "Public domain",
+      "tags": [
+        "novella",
+        "classic"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 22367,
+      "from": "^I\\.$",
+      "replace": [
+        [
+          "^--\\s*",
+          "– "
+        ],
+        [
+          " ?--+ ?",
+          " – "
+        ],
+        [
+          " – ([,.;:!?])",
+          " –\\1"
+        ],
+        [
+          "  +",
+          " "
+        ],
+        [
+          "möglicher- ja",
+          "möglicher – ja"
+        ]
+      ]
+    },
+    {
+      "id": "de-brennendes-geheimnis",
+      "level": "C1",
+      "title": "Brennendes Geheimnis",
+      "author": "Stefan Zweig",
+      "summary": "A lonely boy at a mountain hotel slowly sees through the young baron who befriends him only to court his mother, in Zweig's story of 1911.",
+      "url": "https://www.gutenberg.org/ebooks/24173",
+      "license": "Public domain",
+      "tags": [
+        "novella",
+        "classic"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 24173,
+      "from": "^Der Partner$",
+      "to": "^Druck von M\\. Lindenbaum",
+      "replace": [
+        [
+          "^--\\s*",
+          "– "
+        ],
+        [
+          " ?--+ ?",
+          " – "
+        ],
+        [
+          " – ([,.;:!?])",
+          " –\\1"
+        ],
+        [
+          "  +",
+          " "
+        ],
+        [
+          "=([^=\\n]+)=",
+          "\\1"
+        ]
+      ]
+    },
+    {
+      "id": "de-tonio-kroeger",
+      "level": "C1",
+      "title": "Tonio Kröger",
+      "author": "Thomas Mann",
+      "summary": "A young writer torn between art and ordinary life looks back on his first loves, in Thomas Mann's novella of 1903.",
+      "url": "https://www.gutenberg.org/ebooks/23313",
+      "license": "Public domain",
+      "tags": [
+        "novella",
+        "classic"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 23313,
+      "from": "^I$",
+      "replace": [
+        [
+          "^--\\s*",
+          "– "
+        ],
+        [
+          " ?--+ ?",
+          " – "
+        ],
+        [
+          " – ([,.;:!?])",
+          " –\\1"
+        ],
+        [
+          "  +",
+          " "
+        ],
+        [
+          ">([^<\\n]+)<",
+          "›\\1‹"
+        ]
+      ]
+    },
+    {
+      "id": "de-taugenichts",
+      "level": "C1",
+      "title": "Aus dem Leben eines Taugenichts",
+      "author": "Joseph von Eichendorff",
+      "summary": "A miller's carefree son sets off with his fiddle into the world, to Vienna and Italy, in the Romantic novella of 1826.",
+      "url": "https://www.gutenberg.org/ebooks/35312",
+      "license": "Public domain",
+      "tags": [
+        "novella",
+        "humour",
+        "travel",
+        "classic"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 35312,
+      "from": "^Erstes Kapitel$",
+      "to": "^Druck von Breitkopf",
+      "replace": [
+        [
+          "^--\\s*",
+          "– "
+        ],
+        [
+          " ?--+ ?",
+          " – "
+        ],
+        [
+          " – ([,.;:!?])",
+          " –\\1"
+        ],
+        [
+          "  +",
+          " "
+        ],
+        [
+          "=([^=\\n]+)=",
+          "\\1"
+        ],
+        [
+          "_",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": "de-schimmelreiter",
+      "level": "C1",
+      "title": "Der Schimmelreiter",
+      "author": "Theodor Storm",
+      "summary": "Hauke Haien rises to dike master on the North Sea coast and fights the sea and his neighbours' superstition, in Storm's last novella of 1888.",
+      "url": "https://www.gutenberg.org/ebooks/74008",
+      "license": "Public domain",
+      "tags": [
+        "novella",
+        "legends",
+        "classic"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 74008,
+      "from": "^Was ich zu berichten",
+      "replace": [
+        [
+          "^--\\s*",
+          "– "
+        ],
+        [
+          " ?--+ ?",
+          " – "
+        ],
+        [
+          " – ([,.;:!?])",
+          " –\\1"
+        ],
+        [
+          "  +",
+          " "
+        ]
+      ]
+    },
+    {
+      "id": "de-effi-briest",
+      "level": "C2",
+      "title": "Effi Briest",
+      "author": "Theodor Fontane",
+      "summary": "Seventeen-year-old Effi marries a much older baron and lives to regret a brief affair, in Fontane's novel of 1895.",
+      "url": "https://www.gutenberg.org/ebooks/5323",
+      "license": "Public domain",
+      "tags": [
+        "novel",
+        "classic"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 5323,
+      "from": "^Erstes Kapitel$",
+      "replace": [
+        [
+          "^--\\s*",
+          "– "
+        ],
+        [
+          " ?--+ ?",
+          " – "
+        ],
+        [
+          " – ([,.;:!?])",
+          " –\\1"
+        ],
+        [
+          "  +",
+          " "
+        ],
+        [
+          "(festzustellen|Keith)- ",
+          "\\1 – "
+        ],
+        [
+          " - ",
+          " – "
+        ]
+      ]
+    },
+    {
+      "id": "de-buddenbrooks",
+      "level": "C2",
+      "title": "Buddenbrooks (Teil 1–3)",
+      "author": "Thomas Mann",
+      "summary": "The first three parts of Thomas Mann's novel of 1901 about the decline of a merchant family in Lübeck: a housewarming dinner, Tony's childhood and her unhappy marriage.",
+      "url": "https://www.gutenberg.org/ebooks/34811",
+      "license": "Public domain",
+      "tags": [
+        "novel",
+        "classic",
+        "history"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 34811,
+      "from": "^Erster Teil$",
+      "to": "^Vierter Teil$",
+      "replace": [
+        [
+          "^--\\s*",
+          "– "
+        ],
+        [
+          " ?--+ ?",
+          " – "
+        ],
+        [
+          " – ([,.;:!?])",
+          " –\\1"
+        ],
+        [
+          "  +",
+          " "
+        ],
+        [
+          "=([^=\\n]+)=",
+          "\\1"
+        ],
+        [
+          "_",
+          ""
+        ]
+      ]
+    }
+  ]
+}
