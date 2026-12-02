@@ -149,6 +149,10 @@ class BooksScreenTest {
         show(books.take(1), phone = true)
         waitForIdle()
         onNodeWithText("CONTINUE READING").assertExists()
+        // A new book is added from a button on the page, under the book being read.
+        onNodeWithTag("phone-new-book").assertExists()
+        assertTrue(onNodeWithTag("phone-new-book").fetchSemanticsNode().boundsInRoot.top > onNodeWithTag("continue-card").fetchSemanticsNode().boundsInRoot.bottom)
+        System.getenv("BOOKS_PHONE_SCREENSHOT")?.let { save(it) }
         onNode(hasScrollToIndexAction()).performScrollToNode(hasText("No other books yet"))
         onNodeWithText("No other books yet").assertExists()
         onNodeWithText("No books match these filters.").assertDoesNotExist()
@@ -228,7 +232,7 @@ class BooksScreenTest {
                     CompositionLocalProvider(LocalLearningLanguage provides LearningLanguageState(listOf(1L to "Portuguese"), 1L) {}) {
                         Surface(color = MaterialTheme.colorScheme.surfaceContainerLow) {
                             Column {
-                                AppTopBar(title = "Books", onNavigate = {}, section = NavSection.BOOKS, actions = { PhoneBooksMenu(archived = false, selecting, onSelecting = { selecting = it }, onNewBook = {}, onArchive = {}) })
+                                AppTopBar(title = "Books", onNavigate = {}, section = NavSection.BOOKS, actions = { PhoneBooksMenu(archived = false, selecting, onSelecting = { selecting = it }, onArchive = {}) })
                                 PhoneBooksContent(
                                     state,
                                     BooksCallbacks(

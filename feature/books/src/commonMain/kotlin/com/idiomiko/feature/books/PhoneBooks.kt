@@ -35,13 +35,10 @@ import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import com.idiomiko.core.domain.model.BookListItem
 import com.idiomiko.core.ui.components.AppBottomSheet
-import com.idiomiko.core.ui.components.AppIconButton
 import com.idiomiko.core.ui.components.AppIcons
 import com.idiomiko.core.ui.components.AppMenuItem
 import com.idiomiko.core.ui.components.ButtonSize
 import com.idiomiko.core.ui.components.ChipSize
-import com.idiomiko.core.ui.components.IconButtonSize
-import com.idiomiko.core.ui.components.IconButtonStyle
 import com.idiomiko.core.ui.components.LinkText
 import com.idiomiko.core.ui.components.OverflowMenu
 import com.idiomiko.core.ui.components.PrimaryButton
@@ -61,17 +58,13 @@ import com.idiomiko.core.ui.theme.AppShapes
 import com.idiomiko.core.ui.theme.AppSpacing
 import com.idiomiko.core.ui.theme.AppText
 
-/** The phone bar's list menu (ticking books, the archive) and the button for a new book. */
+/** The phone bar's list menu: ticking books, finding free ones, the archive. */
 @Composable
-internal fun PhoneBooksMenu(archived: Boolean, selecting: Boolean, onSelecting: (Boolean) -> Unit, onNewBook: () -> Unit, onArchive: () -> Unit, onFindBooks: () -> Unit = {}) {
+internal fun PhoneBooksMenu(archived: Boolean, selecting: Boolean, onSelecting: (Boolean) -> Unit, onArchive: () -> Unit, onFindBooks: () -> Unit = {}) {
     OverflowMenu(tr("List actions")) { close ->
         AppMenuItem(text = { Text(if (selecting) tr("Done selecting") else tr("Select books")) }, onClick = { close(); onSelecting(!selecting) })
         if (!archived) AppMenuItem(text = { Text(tr("Find free books")) }, onClick = { close(); onFindBooks() })
         if (!archived) AppMenuItem(text = { Text(tr("Book archive")) }, onClick = { close(); onArchive() })
-    }
-    if (!archived) {
-        AppIconButton(Icons.Default.Add, contentDescription = tr("New book"), onClick = onNewBook, modifier = Modifier.testTag("phone-new-book"), size = IconButtonSize.Large, style = IconButtonStyle.Filled)
-        Spacer(Modifier.width(AppSpacing.s))
     }
 }
 
@@ -102,6 +95,7 @@ internal fun PhoneBooksContent(state: BooksUiState, callbacks: BooksCallbacks, s
             return@ScrollList
         } else {
             continued?.let { book -> item { PhoneContinueCard(book) { callbacks.onContinue(book) } } }
+            item { SecondaryButton(tr("Add a book"), onClick = callbacks.onNewBook, modifier = Modifier.fillMaxWidth().testTag("phone-new-book"), icon = Icons.Default.Add) }
         }
         item {
             Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(AppSpacing.s)) {
