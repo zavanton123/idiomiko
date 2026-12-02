@@ -1,9 +1,9 @@
 # The user guide as a website on GitHub Pages; built by .github/workflows/guide.yml.
 site_name: Idiomiko user guide
-site_url: https://zavanton123.github.io/tayra-languages/
+site_url: https://guide.idiomiko.com/
 site_description: How to use Idiomiko, the app that teaches a language through reading.
-repo_url: https://github.com/zavanton123/tayra-languages
-repo_name: tayra-languages
+repo_url: https://github.com/zavanton123/idiomiko
+repo_name: idiomiko
 edit_uri: edit/main/docs/guide/
 copyright: Idiomiko™ · <a href="https://idiomiko.com/">idiomiko.com</a>
 
@@ -51,7 +51,7 @@ extra:
       link: https://idiomiko.com/
       name: idiomiko.com
     - icon: fontawesome/brands/github
-      link: https://github.com/zavanton123/tayra-languages
+      link: https://github.com/zavanton123/idiomiko
       name: Source on GitHub
 
 markdown_extensions:
