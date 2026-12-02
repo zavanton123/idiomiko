@@ -1,0 +1,554 @@
+{
+  "language": "lt",
+  "books": [
+    {
+      "id": "lt-lietuva-trumpai",
+      "level": "B1",
+      "title": "Lietuva trumpai",
+      "author": "Vikipedija",
+      "summary": "Fifty short encyclopedia entries on Lithuania: Vilnius and its castles, the Curonian Spit, cepelinai and šakotis, folk songs and crosses, kings, book smugglers and the Baltic Way.",
+      "url": "https://lt.wikipedia.org/",
+      "license": "CC BY-SA 4.0",
+      "tags": [
+        "culture",
+        "travel",
+        "history"
+      ],
+      "source": "wikipedia",
+      "pages": [
+        "Lietuva",
+        "Lietuvos vėliava",
+        "Vytis",
+        "Lietuvos himnas",
+        "Lietuvių kalba",
+        "Vilnius",
+        "Gedimino pilis",
+        "Užupis",
+        "Aušros vartai",
+        "Kaunas",
+        "Klaipėda",
+        "Šiauliai",
+        "Trakų salos pilis",
+        "Kuršių nerija",
+        "Nida",
+        "Raganų kalnas",
+        "Palanga",
+        "Druskininkai",
+        "Aukštaitijos nacionalinis parkas",
+        "Nemunas",
+        "Kryžių kalnas",
+        "Puntukas",
+        "Gintaras",
+        "Baltasis gandras",
+        "Didžkukuliai",
+        "Bulvių plokštainis",
+        "Šaltibarščiai",
+        "Šakotis",
+        "Sutartinė",
+        "Baltijos šalių dainų ir šokių šventės",
+        "Kryždirbystė",
+        "Rūpintojėlis",
+        "Lietuvos vyrų krepšinio rinktinė",
+        "Mindaugas",
+        "Gediminas",
+        "Vytautas Didysis",
+        "Žalgirio mūšis",
+        "Lietuvos Didžioji Kunigaikštystė",
+        "Spaudos draudimas",
+        "Knygnešystė",
+        "Jonas Basanavičius",
+        "Lietuvos Nepriklausomybės Aktas",
+        "Kristijonas Donelaitis",
+        "Maironis",
+        "Žemaitė",
+        "Jonas Biliūnas",
+        "Mikalojus Konstantinas Čiurlionis",
+        "Lituanica",
+        "Baltijos kelias",
+        "Aktas dėl Lietuvos nepriklausomos valstybės atstatymo"
+      ],
+      "append": "Šaltinis: Vikipedija, laisvoji enciklopedija (https://lt.wikipedia.org/), cituotų straipsnių įžangos, licencija CC BY-SA 4.0.",
+      "replace": [
+        [
+          "[\\u0300\\u0301\\u0303]",
+          ""
+        ],
+        [
+          " \\(vok\\. Kurische Nehrung, rus\\. [^)]*\\)",
+          ""
+        ],
+        [
+          " \\(bltr\\. Нёман[^)]*\\)",
+          ""
+        ],
+        [
+          "Šaltibarščiai \\(lenk\\.[^–]*\\) –",
+          "Šaltibarščiai –"
+        ],
+        [
+          " \\(est\\. Laulupidu[^)]*\\)",
+          ""
+        ],
+        [
+          "lot\\. Gedeminne, Gedeminnus; ",
+          ""
+        ],
+        [
+          " \\(LDK, rusėn\\.[^)]*\\)",
+          " (LDK)"
+        ],
+        [
+          " \\(latv\\. Baltijas ceļš, est\\. Balti kett\\)",
+          ""
+        ],
+        [
+          "Vytis \\(lenk\\.[^)]*\\)",
+          "Vytis"
+        ],
+        [
+          "^Apie kalną Skuodo rajone[^\\n]*\\n\\n",
+          ""
+        ],
+        [
+          "  +",
+          " "
+        ]
+      ]
+    },
+    {
+      "id": "lt-biliunas-apsakymai",
+      "level": "B2",
+      "title": "Brisiaus galas ir kiti apsakymai",
+      "author": "Jonas Biliūnas",
+      "summary": "Fifteen short stories by the master of the Lithuanian short story: a boy who shoots a kitten, an old dog's end, a beggar, a thief and a village under serfdom.",
+      "url": "https://lt.wikisource.org/wiki/Jonas_Biliūnas",
+      "license": "Public domain",
+      "tags": [
+        "short stories",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Kliudžiau",
+        "Brisiaus galas",
+        "Lazda",
+        "Laimės žiburys",
+        "Joniukas",
+        "Ubagas",
+        "Vagis",
+        "Nelaimė",
+        "Pakeleivingi",
+        "Žvaigždė",
+        "Tikėjimas",
+        "Jis ir ji",
+        "Vieną rudenio dieną...",
+        "Svečiai",
+        "Piestupys"
+      ],
+      "replace": [
+        [
+          "([^\\n])\\n(?=[^\\n])",
+          "\\1 "
+        ],
+        [
+          "(^|[.!?…] |– )0 ",
+          "\\1O "
+        ],
+        [
+          "(?<=\\s)0 (?=[a-ząčęėįšųūž])",
+          "o "
+        ]
+      ]
+    },
+    {
+      "id": "lt-satrijos-ragana-apsakymai",
+      "level": "B2",
+      "title": "Iš daktaro pasakojimų ir kiti apsakymai",
+      "author": "Šatrijos Ragana",
+      "summary": "Four stories by Šatrijos Ragana: a doctor's winter memory, an autumn day, a mother whose soldier son comes home crippled, and a shepherd boy who longs for school.",
+      "url": "https://lt.wikisource.org/wiki/Šatrijos_Ragana",
+      "license": "Public domain",
+      "tags": [
+        "short stories",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Iš daktaro pasakojimų",
+        "Rudens dieną",
+        "Sulaukė",
+        "Į šviesą"
+      ]
+    },
+    {
+      "id": "lt-vincas-stonis",
+      "level": "B2",
+      "title": "Vincas Stonis",
+      "author": "Šatrijos Ragana",
+      "summary": "A village boy longs to go to school while his father wants him on the farm, in Šatrijos Ragana's story of 1906.",
+      "url": "https://lt.wikisource.org/wiki/Vincas_Stonis",
+      "license": "Public domain",
+      "tags": [
+        "novella",
+        "children",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Vincas Stonis"
+      ],
+      "drop": [
+        "^Zueriche, 22 — V\\. 1905\\.\\n?"
+      ]
+    },
+    {
+      "id": "lt-sventes-ir-mitai",
+      "level": "B2",
+      "title": "Lietuvių šventės ir mitai",
+      "author": "Vikipedija",
+      "summary": "Encyclopedia articles on Lithuanian folklore and holidays: the tale of Eglė the queen of serpents, Jūratė and Kastytis, laumės, kaukai and aitvarai, the fern flower, Christmas Eve, Shrovetide, Midsummer and Kaziukas fair.",
+      "url": "https://lt.wikipedia.org/",
+      "license": "CC BY-SA 4.0",
+      "tags": [
+        "culture",
+        "legends",
+        "fairy tales"
+      ],
+      "source": "wikipedia",
+      "full": true,
+      "pages": [
+        "Eglė žalčių karalienė",
+        "Jūratė ir Kastytis",
+        "Laumė",
+        "Kaukas",
+        "Aitvaras (mitologija)",
+        "Gabija",
+        "Paparčio žiedas",
+        "Kūčios",
+        "Užgavėnės",
+        "Joninės",
+        "Kaziuko mugė"
+      ],
+      "append": "Šaltinis: Vikipedija, laisvoji enciklopedija (https://lt.wikipedia.org/), cituoti straipsniai, licencija CC BY-SA 4.0.",
+      "parts": [
+        {
+          "from": "^Eglė žalčių karalienė$",
+          "to": "^Šaltiniai$"
+        },
+        {
+          "from": "^Jūratė ir Kastytis$",
+          "to": "^Kūriniai$"
+        },
+        {
+          "from": "^Laumė$",
+          "to": "^== Šaltiniai =="
+        },
+        {
+          "from": "^Kaukas$",
+          "to": "^Vardo etimologija$"
+        },
+        {
+          "from": "^Aitvaras \\(mitologija\\)$",
+          "to": "^Šaltiniai$"
+        },
+        {
+          "from": "^Gabija$",
+          "to": "^== Literatūra =="
+        },
+        {
+          "from": "^Paparčio žiedas$",
+          "to": "^Kūčios$"
+        },
+        {
+          "from": "^Kūčios$",
+          "to": "^Šaltiniai$"
+        },
+        {
+          "from": "^Užgavėnės$",
+          "to": "^Užgavėnės Žemaitijoje$"
+        },
+        {
+          "from": "^Joninės$",
+          "to": "^== Nuorodos =="
+        },
+        {
+          "from": "^Kaziuko mugė$",
+          "to": "^Taip pat skaitykite$"
+        }
+      ],
+      "drop": [
+        "^Šaltiniai\\n\\n(?=Senuose)",
+        "^Kitos reikšmės:[^\\n]*\\n",
+        "^Etimologija\\n\\nŽodis kū[^\\n]*\\n\\n"
+      ],
+      "replace": [
+        [
+          "\\n\\(Plungė\\);",
+          " (Plungė);"
+        ],
+        [
+          "^Aitvaras \\(mitologija\\)$",
+          "Aitvaras"
+        ],
+        [
+          "[\\u0300\\u0301\\u0303]",
+          ""
+        ],
+        [
+          " \\(latv\\. Papardes zieds\\)",
+          ""
+        ],
+        [
+          " \\(šalutinis kirčiavimo normos variantas – Jõninės\\)",
+          ""
+        ],
+        [
+          " \\(iš vok\\. Puck\\)",
+          ""
+        ],
+        [
+          "  +",
+          " "
+        ]
+      ]
+    },
+    {
+      "id": "lt-liudna-pasaka",
+      "level": "C1",
+      "title": "Liūdna pasaka",
+      "author": "Jonas Biliūnas",
+      "summary": "Biliūnas's novella of 1906: a serf joins the 1863 uprising and his young wife waits for him for the rest of her life.",
+      "url": "https://lt.wikisource.org/wiki/Liūdna_pasaka",
+      "license": "Public domain",
+      "tags": [
+        "novella",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Liūdna pasaka"
+      ],
+      "replace": [
+        [
+          "([^\\n])\\n(?=[^\\n])",
+          "\\1 "
+        ],
+        [
+          "(^|[.!?…] |– )0 ",
+          "\\1O "
+        ],
+        [
+          "(?<=\\s)0 (?=[a-ząčęėįšųūž])",
+          "o "
+        ]
+      ]
+    },
+    {
+      "id": "lt-zemaite-apsakymai",
+      "level": "C1",
+      "title": "Sodžiaus vaizdeliai",
+      "author": "Žemaitė",
+      "summary": "Two village sketches by Žemaitė: neighbours keeping vigil over a dying old woman, and a farmer who will not get out of bed to cart manure.",
+      "url": "https://lt.wikisource.org/wiki/Žemaitė",
+      "license": "Public domain",
+      "tags": [
+        "short stories",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Budynė",
+        "Mėšlavežis"
+      ]
+    },
+    {
+      "id": "lt-maironis-eilerasciai",
+      "level": "C1",
+      "title": "Pavasario balsai",
+      "author": "Maironis",
+      "summary": "Forty-two poems and ballads by Lithuania's national poet, from Trakų pilis and Lietuva brangi to the legends of Jūratė and Kastytis and Čičinskas.",
+      "url": "https://lt.wikisource.org/wiki/Maironis",
+      "license": "Public domain",
+      "tags": [
+        "poetry",
+        "legends",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Užtrauksme naują giesmę",
+        "Lietuva brangi",
+        "Trakų pilis",
+        "Nuo Birutės kalno",
+        "Vilnius",
+        "Kur bėga Šešupė",
+        "Mano gimtinė",
+        "Pavasaris",
+        "Vasaros naktys",
+        "Saulei leidžiantis",
+        "Užmigo žemė",
+        "Suolelis miške",
+        "Tupi šarka",
+        "Kukavo gegutė",
+        "Augo putinas",
+        "Uosis ir žmogus",
+        "Miškas ūžia",
+        "Tu girele, tu žalioji",
+        "Lietuvis ir giria",
+        "Milžinų kapai",
+        "Minija",
+        "Daina (Už Raseinių, ant Dubysos...)",
+        "Oi neverk, matušėle!",
+        "Neužmirštuolė gėlė",
+        "Senelio skundas",
+        "Šalin dūsavimai",
+        "Nedaugel mūsų",
+        "Nebeužtvenksi upės",
+        "Eina garsas",
+        "Poezija",
+        "Ačiū tau, Viešpatie",
+        "Rudens dienos",
+        "Sudieu",
+        "Senatvė",
+        "Ne vienas metas, risčia prabėgęs...",
+        "Išliksiu aš gyvas paveiksle tame...",
+        "Vakaras (Ant ežero Keturių Kantonų)",
+        "Jūratė ir Kastytis",
+        "Medvėgalio kalnas",
+        "Šatrijos kalnas",
+        "Užkeiktas Skapiškio varpas",
+        "Čičinskas"
+      ],
+      "replace": [
+        [
+          "^(Užtrauksme\\ naują\\ giesmę|Lietuva\\ brangi|Trakų\\ pilis|Nuo\\ Birutės\\ kalno|Vilnius|Kur\\ bėga\\ Šešupė|Mano\\ gimtinė|Pavasaris|Vasaros\\ naktys|Saulei\\ leidžiantis|Užmigo\\ žemė|Suolelis\\ miške|Tupi\\ šarka|Kukavo\\ gegutė|Augo\\ putinas|Uosis\\ ir\\ žmogus|Miškas\\ ūžia|Tu\\ girele,\\ tu\\ žalioji|Lietuvis\\ ir\\ giria|Milžinų\\ kapai|Minija|Daina\\ \\(Už\\ Raseinių,\\ ant\\ Dubysos\\.\\.\\.\\)|Oi\\ neverk,\\ matušėle!|Neužmirštuolė\\ gėlė|Senelio\\ skundas|Šalin\\ dūsavimai|Nedaugel\\ mūsų|Nebeužtvenksi\\ upės|Eina\\ garsas|Poezija|Ačiū\\ tau,\\ Viešpatie|Rudens\\ dienos|Sudieu|Senatvė|Ne\\ vienas\\ metas,\\ risčia\\ prabėgęs\\.\\.\\.|Išliksiu\\ aš\\ gyvas\\ paveiksle\\ tame\\.\\.\\.|Vakaras\\ \\(Ant\\ ežero\\ Keturių\\ Kantonų\\)|Jūratė\\ ir\\ Kastytis|Medvėgalio\\ kalnas|Šatrijos\\ kalnas|Užkeiktas\\ Skapiškio\\ varpas|Čičinskas)$",
+          "@@\\1@@"
+        ],
+        [
+          "\\n\\n",
+          "\n"
+        ],
+        [
+          "\\n?@@([^@\\n]+)@@\\n",
+          "\\n\\n\\1\\n\\n"
+        ]
+      ],
+      "drop": [
+        "^\\* \\* \\*\\n"
+      ]
+    },
+    {
+      "id": "lt-sename-dvare",
+      "level": "C1",
+      "title": "Sename dvare",
+      "author": "Šatrijos Ragana",
+      "summary": "A daughter remembers her childhood on an old manor with her gentle mother, in Šatrijos Ragana's best-loved novella of 1922.",
+      "url": "https://lt.wikisource.org/wiki/Sename_dvare",
+      "license": "Public domain",
+      "tags": [
+        "novel",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Sename dvare"
+      ],
+      "drop": [],
+      "replace": [
+        [
+          "\\A(Sename dvare\\n\\n)Akles[^\\n]*\\n\\nIst nur[^\\n]*\\n\\nGetė\\n\\n",
+          "\\1"
+        ],
+        [
+          "\\\\'",
+          "'"
+        ]
+      ]
+    },
+    {
+      "id": "lt-palangos-juze",
+      "level": "C2",
+      "title": "Palangos Juzė",
+      "author": "Motiejus Valančius",
+      "summary": "A wandering tailor from Palanga tells, over many evenings, of the weddings, customs and songs of the Samogitian villages, in Bishop Valančius's book of 1869.",
+      "url": "https://lt.wikisource.org/wiki/Palangos_Juzė",
+      "license": "Public domain",
+      "tags": [
+        "novella",
+        "classic",
+        "humour"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Palangos Juzė"
+      ],
+      "to": "^Žodynas$"
+    },
+    {
+      "id": "lt-dedes-ir-dedienes",
+      "level": "C2",
+      "title": "Dėdės ir dėdienės",
+      "author": "Vaižgantas",
+      "summary": "Vaižgantas's novella of 1929 about the unmarried uncles and aunts who worked on a family farm for nothing and the love that passed them by.",
+      "url": "https://lt.wikisource.org/wiki/Dėdės_ir_dėdienės",
+      "license": "Public domain",
+      "tags": [
+        "novella",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Dėdės ir dėdienės"
+      ]
+    },
+    {
+      "id": "lt-virsininkai",
+      "level": "C2",
+      "title": "Viršininkai",
+      "author": "Vincas Kudirka",
+      "summary": "Kudirka's satire of 1895 on the Russian officials who ruled a Lithuanian district, grabbing bribes and bullying the villages.",
+      "url": "https://lt.wikisource.org/wiki/Viršininkai",
+      "license": "Public domain",
+      "tags": [
+        "humour",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Viršininkai"
+      ]
+    },
+    {
+      "id": "lt-metai",
+      "level": "C2",
+      "title": "Metai",
+      "author": "Kristijonas Donelaitis",
+      "summary": "The four seasons of the Lithuanian peasants of East Prussia, from spring joys to winter cares, in Donelaitis's hexameter poem, the first classic of Lithuanian literature.",
+      "url": "https://lt.wikisource.org/wiki/Metai",
+      "license": "Public domain",
+      "tags": [
+        "poetry",
+        "nature",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Metai"
+      ],
+      "replace": [
+        [
+          "^(Metai|Pavasario linksmybės|Vasaros darbai|Rudenio gėrybės|Žiemos rūpesčiai)$",
+          "@@\\1@@"
+        ],
+        [
+          "\\n\\n",
+          "\n"
+        ],
+        [
+          "\\n?@@([^@\\n]+)@@\\n",
+          "\\n\\n\\1\\n\\n"
+        ]
+      ]
+    }
+  ]
+}

@@ -158,6 +158,14 @@ object BookPacks {
             downloadSize = 1_003_576,
         ),
         BookPack(
+            id = "books-lt",
+            languageCode = "lt",
+            title = "Lithuanian",
+            summary = "Authentic texts from B1 to C2: Wikipedia reads on Lithuania and its folklore, and the stories, novels and poems of Biliūnas, Šatrijos Ragana, Žemaitė, Vaižgantas, Maironis and Donelaitis.",
+            url = "$BASE_URL/books-lt.sqlite.gzip",
+            downloadSize = 656_906,
+        ),
+        BookPack(
             id = "books-nl",
             languageCode = "nl",
             title = "Dutch",
