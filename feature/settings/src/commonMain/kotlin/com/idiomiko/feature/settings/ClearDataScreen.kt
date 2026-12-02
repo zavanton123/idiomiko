@@ -251,7 +251,7 @@ private fun ActionButtons(state: ClearDataUiState, onCancel: () -> Unit, onClear
 private fun RemovedColumn(state: ClearDataUiState, modifier: Modifier) {
     val colors = MaterialTheme.colorScheme
     Column(modifier, verticalArrangement = Arrangement.spacedBy(AppSpacing.xl)) {
-        CardHeader(tr("Will be removed"), tr("Everything you added, learned or downloaded."), icon = AppIcons.RemoveCircle, tint = colors.error, size = CardHeaderSize.Large)
+        CardHeader(tr("Will be removed"), icon = AppIcons.RemoveCircle, tint = colors.error, size = CardHeaderSize.Large)
         ClearGroup.entries.forEach { group -> GroupRow(group, state) }
     }
 }
@@ -279,15 +279,6 @@ internal fun GroupRow(group: ClearGroup, state: ClearDataUiState) {
                 },
                 style = AppText.itemTitle,
             )
-            Text(
-                when (group) {
-                    ClearGroup.LEARNING -> tr("Books, courses, progress, vocabulary and flashcards")
-                    ClearGroup.OFFLINE -> tr("Downloaded courses, dictionaries, voices and translation models")
-                    ClearGroup.CACHE -> tr("Sentences stored for replay")
-                },
-                style = MaterialTheme.typography.bodyMedium,
-                color = colors.onSurfaceVariant,
-            )
             problems.forEach { Text(tr("Could not remove: {0}", it), style = MaterialTheme.typography.bodySmall, color = colors.error) }
         }
         if (state.started) {
@@ -304,7 +295,7 @@ internal fun GroupRow(group: ClearGroup, state: ClearDataUiState) {
 @Composable
 private fun RemainsColumn(state: ClearDataUiState, onBackup: () -> Unit, modifier: Modifier) {
     Column(modifier, verticalArrangement = Arrangement.spacedBy(AppSpacing.xl)) {
-        CardHeader(tr("Will remain"), tr("Your app setup is not affected."), icon = AppIcons.VerifiedUser, size = CardHeaderSize.Large)
+        CardHeader(tr("Will remain"), icon = AppIcons.VerifiedUser, size = CardHeaderSize.Large)
         RemainingItems()
         Spacer(Modifier.weight(1f, fill = false))
         BackupNotice {
@@ -317,16 +308,13 @@ private fun RemainsColumn(state: ClearDataUiState, onBackup: () -> Unit, modifie
 @Composable
 internal fun RemainingItems() {
     listOf(
-        Triple(Icons.Default.Settings, tr("Settings"), tr("Themes, fonts, languages and preferences")),
-        Triple(AppIcons.FileOutline, tr("Backup files"), tr("Restore one later to recover your learning data")),
-        Triple(AppIcons.Translate, tr("Installed engines"), tr("Speech and translation engines remain installed")),
-    ).forEach { (icon, title, detail) ->
+        Icons.Default.Settings to tr("Settings"),
+        AppIcons.FileOutline to tr("Backup files"),
+        AppIcons.Translate to tr("Installed engines"),
+    ).forEach { (icon, title) ->
         Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(AppSpacing.l)) {
             IconTile(icon)
-            Column(verticalArrangement = Arrangement.spacedBy(AppSpacing.xxs)) {
-                Text(title, style = AppText.itemTitle)
-                Text(detail, style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
-            }
+            Text(title, style = AppText.itemTitle)
         }
     }
 }

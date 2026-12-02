@@ -51,12 +51,12 @@ internal fun PhoneClearDataScreen(
     ) { padding ->
         ScrollColumn(Modifier.padding(padding).fillMaxWidth(), contentModifier = Modifier.padding(horizontal = AppSpacing.l, vertical = AppSpacing.m), verticalArrangement = Arrangement.spacedBy(AppSpacing.l)) {
             AppCard {
-                CardHeader(tr("Will be removed"), tr("Everything you added, learned or downloaded."), icon = AppIcons.RemoveCircle, tint = colors.error, size = CardHeaderSize.Dense)
+                CardHeader(tr("Will be removed"), icon = AppIcons.RemoveCircle, tint = colors.error, size = CardHeaderSize.Dense)
                 AppDivider(Modifier.padding(vertical = AppSpacing.l))
                 Column(verticalArrangement = Arrangement.spacedBy(AppSpacing.l)) { ClearGroup.entries.forEach { GroupRow(it, state) } }
             }
             AppCard {
-                CardHeader(tr("Will remain"), tr("Your app setup is not affected."), icon = AppIcons.VerifiedUser, size = CardHeaderSize.Dense)
+                CardHeader(tr("Will remain"), icon = AppIcons.VerifiedUser, size = CardHeaderSize.Dense)
                 AppDivider(Modifier.padding(vertical = AppSpacing.l))
                 Column(verticalArrangement = Arrangement.spacedBy(AppSpacing.l)) { RemainingItems() }
             }
