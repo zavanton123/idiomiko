@@ -41,7 +41,7 @@ data class ImportedDictionary(
 
     companion object {
         /** Where the web app's cache keeps imported packs; nothing is served there. */
-        const val IMPORTED_URL = "https://imported.tayra.invalid"
+        const val IMPORTED_URL = "https://imported.idiomiko.invalid"
 
         /** A file-safe key for a dictionary's title: lowercase letters and digits joined by hyphens. */
         fun keyFor(title: String, taken: Collection<String>): String {
