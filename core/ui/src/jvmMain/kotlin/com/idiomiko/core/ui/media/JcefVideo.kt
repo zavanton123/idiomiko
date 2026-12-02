@@ -43,6 +43,7 @@ import org.cef.handler.CefResourceRequestHandlerAdapter
 import org.cef.misc.BoolRef
 import org.cef.network.CefRequest
 import java.io.File
+import java.nio.file.Files
 import java.util.concurrent.ConcurrentHashMap
 import java.util.concurrent.atomic.AtomicInteger
 
@@ -160,12 +161,13 @@ internal class JcefController(scope: CoroutineScope, private val source: VideoSo
     private val answers = ConcurrentHashMap<Int, CompletableDeferred<String?>>()
     private val next = AtomicInteger(0)
     private var onWatchPage = source is VideoSource.YouTube && source.id in embedRefused
+    private val page: File? = (source as? VideoSource.Link)?.let { linkPage(it.url) }
     val browser: CefBrowser?
 
     init {
         val url = when (source) {
             is VideoSource.YouTube -> if (onWatchPage) YouTubeScripts.watchUrl(source.id, source.language) else YouTubeScripts.embedUrl(source.id, source.language)
-            is VideoSource.Link -> linkPage(source.url).toURI().toString()
+            is VideoSource.Link -> page!!.toURI().toString()
         }
         browser = Jcef.open(url, this)
         if (browser == null) problem.value = VideoProblem.Failed("The video could not be played.")
@@ -239,6 +241,7 @@ internal class JcefController(scope: CoroutineScope, private val source: VideoSo
         super.release()
         answers.values.forEach { it.complete(null) }
         browser?.let(Jcef::close)
+        page?.parentFile?.deleteRecursively()
     }
 
     private companion object {
@@ -246,9 +249,12 @@ internal class JcefController(scope: CoroutineScope, private val source: VideoSo
     }
 }
 
-/** A page of its own around a video link, offering the same calls as YouTube's page; HLS streams play through hls.js. */
+/**
+ * A page of its own around a video link, offering the same calls as YouTube's page; HLS streams play through hls.js.
+ * It is written in a new temporary folder that only this user can open.
+ */
 private fun linkPage(url: String): File {
-    val page = File(System.getProperty("java.io.tmpdir"), "idiomiko-video-${url.hashCode().toUInt()}.html")
+    val page = File(Files.createTempDirectory("idiomiko-video").toFile(), "video.html")
     val quoted = JsonPrimitive(url).toString()
     page.writeText(
         """
