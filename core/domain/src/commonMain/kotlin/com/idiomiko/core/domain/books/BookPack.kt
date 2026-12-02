@@ -134,6 +134,14 @@ object BookPacks {
             downloadSize = 1_880_609,
         ),
         BookPack(
+            id = "books-it",
+            languageCode = "it",
+            title = "Italian",
+            summary = "Authentic texts from A1 to C2: picture-book stories, Pinocchio, Capuana's fairy tales and Gian Burrasca, Cuore and Salgari, and the stories and novels of Pirandello, Verga, Deledda, Svevo and Manzoni.",
+            url = "$BASE_URL/books-it.sqlite.gzip",
+            downloadSize = 860_404,
+        ),
+        BookPack(
             id = "books-ko",
             languageCode = "ko",
             title = "Korean",

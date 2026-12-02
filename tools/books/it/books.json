@@ -1,0 +1,1024 @@
+{
+  "language": "it",
+  "books": [
+    {
+      "id": "it-prime-storie",
+      "level": "A1",
+      "title": "Prime storie",
+      "author": "StoryWeaver",
+      "summary": "Seventeen very short picture-book stories for first readers: a fat king and his thin dog, a red raincoat, a lost sock and a lion with toothache.",
+      "url": "https://storyweaver.org.in/",
+      "license": "CC BY 4.0",
+      "tags": [
+        "children",
+        "story"
+      ],
+      "source": "storyweaver",
+      "files": [
+        "2a59312269abaa6e511a4cb73c8e13e0",
+        "fac1ce8d87d45a1c5df4de379bb19483",
+        "acf3329142a42ecbef29eadcc4927b12",
+        "d2bfca6e1fc69f9206a52fe2f5df65de",
+        "6614ebf63280b6b41c79364b6936ee8e",
+        "118d4cb5711021a29ecb38133ee07749",
+        "2f4f009945789cd03aca5cd05de13f25",
+        "473685853ec10c238b43cd957cc3277e",
+        "2ea8771b0e87c4596917b45a8ef3ec39",
+        "7c748bb8f732551538953ca9bb3cefbd",
+        "066f3b938c21d0e530d51ee7c875ea67",
+        "a03a1fbc6027577ae0dbb248eb64c63b",
+        "339d0a256074cb6598933e350f40cd7f",
+        "847152a986c9a73114b62d95c7429197",
+        "35d6a28e7e8ccde8f16be5bae31b5d91",
+        "4f4977364b2a3662f413e3aaf6eb99f2",
+        "3d702702b781f33b8b5632e7f30c4303"
+      ],
+      "drop": [
+        "^Disclaimer: .*\\n?",
+        "^This story: .*\\n?",
+        "^(Cover page|Page \\d+): .*\\n?",
+        "^Some rights reserved\\..*\\n?",
+        "^[^\\n]*\\(Italian\\)\\n\\n[^\\n]*\\n?",
+        "^This is a Level \\d book.*\\n?",
+        "^The (Concept|Project|Partners) .*\\n?",
+        "^(Story|Images?|Illustration) Attributions?:.*\\n?",
+        "^Created by .*\\n?",
+        "^Caro lettore.*\\n?",
+        "^# ?6 ?Frame ?Story ?Challenge.*\\n?",
+        "^L'idea Il paesaggio.*\\n?",
+        "^I partner .*\\n?",
+        "^FAI IL TUO PICCOLO CALZINO.*\\n?",
+        "^Ghum-Ghum vive sul grande fiume.*\\n?"
+      ],
+      "replace": [
+        [
+          "(\\A|\\)\\n\\n)([^\\n]*?(\\S[^\\n]{0,30}))\\n\\n\\3\\n\\n",
+          "\\1\\2\\n\\n"
+        ],
+        [
+          "abbaiare1",
+          "abbaiare!"
+        ],
+        [
+          "tutti i igiorni",
+          "tutti i giorni"
+        ],
+        [
+          "Veena e Vijay",
+          "Veena e Vinay"
+        ],
+        [
+          "(?<!\\w)papa'",
+          "papà"
+        ],
+        [
+          "(?<!\\w)pero'",
+          "però"
+        ],
+        [
+          "(?<!\\w)e' ",
+          "è "
+        ],
+        [
+          "(?<!\\w)E' ",
+          "È "
+        ],
+        [
+          "Siccita'",
+          "Siccità"
+        ],
+        [
+          "Riportó",
+          "Riportò"
+        ],
+        [
+          "osservano Toto\\. che",
+          "osservavano Toto, che"
+        ]
+      ]
+    },
+    {
+      "id": "it-storie-piccoli-lettori",
+      "level": "A2",
+      "title": "Storie per piccoli lettori",
+      "author": "StoryWeaver",
+      "summary": "Seventeen children's stories and folk tales: a tiger under the bed, granny's lost glasses, the king of the birds and the life of the singer Miriam Makeba.",
+      "url": "https://storyweaver.org.in/",
+      "license": "CC BY 4.0",
+      "tags": [
+        "children",
+        "story",
+        "fables"
+      ],
+      "source": "storyweaver",
+      "files": [
+        "c1aa030199a038f0c58b3d1c64c33d70",
+        "c733fc9b814b30ae50857c12c288bd2a",
+        "a03a6b187bc6b158ff28f3a4f7cd43eb",
+        "b67f8536f7cd914ac47d30f543b27bec",
+        "5b98485a2a4ad12afe10d8bede349ec7",
+        "d52631184b3776efd66f73c7ab8da756",
+        "385ca5afe7a064881d6b1f0f5b0845aa",
+        "4573ba437b92f76cbf0d360f8c790c7f",
+        "a60b3c3d68e6f3e9c51bf4e114b7f658",
+        "c688cc65eccc391e13f71fb2e0be1a74",
+        "ba570e832befe6c4ad9e9c2b5492e722",
+        "31661d728236b7e611e156e07cd6e307",
+        "5dabae4d4963dc8e6a1e065c927005bc",
+        "2753b73169ae05e0e7f6a78ed7a55d1c",
+        "98856949ee30d4d46c7f7376ac7b478e",
+        "0f4696cdaccd65dfa90ec92470dd2c9b",
+        "d6d225e628cfc29cb361f957381c09ea"
+      ],
+      "drop": [
+        "^Disclaimer: .*\\n?",
+        "^This story: .*\\n?",
+        "^(Cover page|Page \\d+): .*\\n?",
+        "^Some rights reserved\\..*\\n?",
+        "^[^\\n]*\\(Italian\\)\\n\\n[^\\n]*\\n?",
+        "^This is a Level \\d book.*\\n?",
+        "^The (Concept|Project|Partners) .*\\n?",
+        "^(Story|Images?|Illustration) Attributions?:.*\\n?",
+        "^Created by .*\\n?",
+        "^Caro lettore.*\\n?",
+        "^# ?6 ?Frame ?Story ?Challenge.*\\n?",
+        "^L'idea Il paesaggio.*\\n?",
+        "^I partner .*\\n?",
+        "^FAI IL TUO PICCOLO CALZINO.*\\n?",
+        "^Ghum-Ghum vive sul grande fiume.*\\n?"
+      ],
+      "replace": [
+        [
+          "(\\A|\\)\\n\\n)([^\\n]*?(\\S[^\\n]{0,30}))\\n\\n\\3\\n\\n",
+          "\\1\\2\\n\\n"
+        ],
+        [
+          "lemancavano",
+          "le mancavano"
+        ],
+        [
+          "Vi ci porterò ” disse",
+          "Vi ci porterò” disse"
+        ],
+        [
+          "archietetto",
+          "architetto"
+        ],
+        [
+          "sogno di di Kaushik",
+          "sogno di Kaushik"
+        ],
+        [
+          "cappello di Kaushk",
+          "cappello di Kaushik"
+        ],
+        [
+          "amico di Marianna",
+          "amico di Arianna"
+        ],
+        [
+          "disse\\n\\nArianna\\.",
+          "disse Arianna."
+        ],
+        [
+          "perfavore",
+          "per favore"
+        ],
+        [
+          "Tanto tempo fa\\. in",
+          "Tanto tempo fa, in"
+        ],
+        [
+          "ache se non piove",
+          "anche se non piove"
+        ],
+        [
+          "(?<!\\w)papa'",
+          "papà"
+        ],
+        [
+          "(?<!\\w)pero'",
+          "però"
+        ],
+        [
+          "(?<!\\w)e' ",
+          "è "
+        ],
+        [
+          "(?<!\\w)E' ",
+          "È "
+        ],
+        [
+          "Siccita'",
+          "Siccità"
+        ],
+        [
+          "Riportó",
+          "Riportò"
+        ],
+        [
+          "osservano Toto\\. che",
+          "osservavano Toto, che"
+        ]
+      ]
+    },
+    {
+      "id": "it-pinocchio",
+      "level": "B1",
+      "title": "Le avventure di Pinocchio",
+      "author": "Carlo Collodi",
+      "summary": "The wooden puppet who runs away from Geppetto, whose nose grows when he lies, in Collodi's classic of 1883.",
+      "url": "https://www.gutenberg.org/ebooks/52484",
+      "license": "Public domain",
+      "tags": [
+        "children",
+        "novel",
+        "fairy tales",
+        "classic"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 52484,
+      "from": "^I\\.$",
+      "to": "^INDICE$",
+      "drop": [
+        "^\\[Illustrazione[^\\]]*\\]\\n?"
+      ]
+    },
+    {
+      "id": "it-capuana-fiabe",
+      "level": "B1",
+      "title": "C'era una volta... Fiabe",
+      "author": "Luigi Capuana",
+      "summary": "Eleven fairy tales of kings, fairies, enchanted horses and talking frogs, written by Luigi Capuana in 1882 in the manner of Sicilian folk tales.",
+      "url": "https://it.wikisource.org/wiki/C%27era_una_volta..._Fiabe",
+      "license": "Public domain",
+      "tags": [
+        "fairy tales",
+        "children",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "C'era una volta... Fiabe/Spera di sole",
+        "C'era una volta... Fiabe/Le arance d'oro",
+        "C'era una volta... Fiabe/Ranocchino",
+        "C'era una volta... Fiabe/Senza-orecchie",
+        "C'era una volta... Fiabe/L'albero che parla",
+        "C'era una volta... Fiabe/La fontana della bellezza",
+        "C'era una volta... Fiabe/Il cavallo di bronzo",
+        "C'era una volta... Fiabe/La figlia del re",
+        "C'era una volta... Fiabe/Serpentina",
+        "C'era una volta... Fiabe/Il soldo bucato",
+        "C'era una volta... Fiabe/Testa-di-rospo"
+      ],
+      "replace": [
+        [
+          "^[^\n]*&#039;[^\n]*\n",
+          ""
+        ],
+        [
+          "\\A([^\n]+\n\n)era una volta",
+          "\\1C’era una volta"
+        ],
+        [
+          "([a-zà-ù,;])\n\n([a-zà-ù])",
+          "\\1 \\2"
+        ],
+        [
+          "(Ma il Mago arricciò il naso:\n\n)",
+          "\\1— Pagnottaccia, stiacciataccia\nVia, lavatevi la faccia! —\n\n"
+        ],
+        [
+          "(Vorrebbe la Reginotta\\. Dice:\n\n)",
+          "\\1Ho lavorato tanto,\nE le fatiche mie son sparse al vento.\n\n"
+        ],
+        [
+          "(e intanto cantava:\n\n)(Infatti ecco il figlio)",
+          "\\1— Oh, il bel ranno! Oh, il bel ranno!\nPresto fuori salteranno.\n\n\\2"
+        ],
+        [
+          "(salta fuori vivo, il primo\\.\n\n)",
+          "\\1— Oh, il bel ranno! Oh, il bel ranno!\nPresto fuori salteranno.\n\n"
+        ],
+        [
+          "(Così tutti e sei i fratellini\\.\n\n)",
+          "\\1— Oh, il bel ranno! Oh, il bel ranno!\nPresto fuori salteranno.\n\n"
+        ],
+        [
+          "(ebbe la corona reale\\.\n\n)",
+          "\\1Chi la vuol cruda, chi la vuol cotta;\nChi non gli piace, me la riporti.\n\n"
+        ],
+        [
+          "(regnarono a lungo dopo di lui\\.\n\n)",
+          "\\1Stretta la foglia, e larga la via,\nDite la vostra, chè ho detta la mia.\n\n"
+        ],
+        [
+          "(soleva dirgli:\n\n)",
+          "\\1Bimbo mio, tu sarai barone!\nBimbo mio, tu sarai duca!\nBimbo mio, tu sarai principe!\nBimbo mio, tu sarai Re!\n\n"
+        ],
+        [
+          "^(E si era avverato\\.\n\n)",
+          "\\1Stretta è la foglia, larga è la via,\nDite la vostra, chè ho detto la mia.\n\n"
+        ],
+        [
+          "(Serpentina corre pericolo di morte:\n\n)",
+          "\\1E se muore Serpentina,\nTutto il regno va in rovina.\n\n"
+        ],
+        [
+          "(furono celebrate le nozze\\.\n\n)",
+          "\\1E furono marito e moglie;\nE a lui il frutto e noi le foglie.\n\n"
+        ],
+        [
+          "(e intanto diceva scherzando:\n\n)",
+          "\\1Cavallo, mio cavallo,\nSalta dal piedistallo;\nNon metter piede in fallo,\nCavallo, mio cavallo.\n\n"
+        ],
+        [
+          "(menargli il calcio, disse:\n\n)",
+          "\\1Cavallo, mio cavallo,\nNon metter piede in fallo;\nTorna sul piedistallo,\nCavallo, mio cavallo.\n\n"
+        ],
+        [
+          "(che bella sorellina ti è nata\\.\n\n)",
+          "\\1Sorellina non me n’è nata,\nA peso d’oro fu comprata.\nMamma cagna, mamma cagna,\nSiete voi la vera mamma.\n\n"
+        ],
+        [
+          "(disse Testa-di-rospo\\.\n\n)",
+          "\\1Vestito bello, fatto da poco,\nVestito nuovo fatto di fuoco,\nMamma cagna, mamma cagna,\nSiete voi la vera mamma.\n\n"
+        ],
+        [
+          "(non se ne)\\s*\n\n(dava per inteso)",
+          "\\1 \\2"
+        ]
+      ],
+      "append": "Fonte: Wikisource (https://it.wikisource.org/wiki/C%27era_una_volta..._Fiabe). Opera di pubblico dominio.",
+      "drop": [
+        "^C'era una volta\\.\\.\\.\\.\\n(\\n\\d+\\n)?"
+      ]
+    },
+    {
+      "id": "it-gian-burrasca",
+      "level": "B1",
+      "title": "Il giornalino di Gian Burrasca",
+      "author": "Vamba",
+      "summary": "The diary of nine-year-old Giannino Stoppani, whose pranks turn his family upside down: the first three months of Vamba's comic classic (1907–1912).",
+      "url": "https://it.wikisource.org/wiki/Il_giornalino_di_Gian_Burrasca",
+      "license": "Public domain",
+      "tags": [
+        "children",
+        "novel",
+        "humour",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Il giornalino di Gian Burrasca/20 settembre",
+        "Il giornalino di Gian Burrasca/21 settembre",
+        "Il giornalino di Gian Burrasca/6 ottobre",
+        "Il giornalino di Gian Burrasca/7 ottobre",
+        "Il giornalino di Gian Burrasca/8 ottobre",
+        "Il giornalino di Gian Burrasca/9 ottobre",
+        "Il giornalino di Gian Burrasca/12 ottobre",
+        "Il giornalino di Gian Burrasca/15 ottobre",
+        "Il giornalino di Gian Burrasca/16 ottobre",
+        "Il giornalino di Gian Burrasca/17 ottobre/1",
+        "Il giornalino di Gian Burrasca/17 ottobre/2",
+        "Il giornalino di Gian Burrasca/18 ottobre",
+        "Il giornalino di Gian Burrasca/19 ottobre",
+        "Il giornalino di Gian Burrasca/24 ottobre",
+        "Il giornalino di Gian Burrasca/25 ottobre",
+        "Il giornalino di Gian Burrasca/26 ottobre",
+        "Il giornalino di Gian Burrasca/29 ottobre",
+        "Il giornalino di Gian Burrasca/30 ottobre",
+        "Il giornalino di Gian Burrasca/31 ottobre",
+        "Il giornalino di Gian Burrasca/1 novembre",
+        "Il giornalino di Gian Burrasca/2 novembre",
+        "Il giornalino di Gian Burrasca/5 novembre",
+        "Il giornalino di Gian Burrasca/6 novembre",
+        "Il giornalino di Gian Burrasca/7 novembre",
+        "Il giornalino di Gian Burrasca/9 novembre",
+        "Il giornalino di Gian Burrasca/15 novembre",
+        "Il giornalino di Gian Burrasca/16 novembre",
+        "Il giornalino di Gian Burrasca/18 novembre",
+        "Il giornalino di Gian Burrasca/19 novembre",
+        "Il giornalino di Gian Burrasca/20 novembre",
+        "Il giornalino di Gian Burrasca/22 novembre",
+        "Il giornalino di Gian Burrasca/23 novembre",
+        "Il giornalino di Gian Burrasca/24 novembre",
+        "Il giornalino di Gian Burrasca/28 novembre",
+        "Il giornalino di Gian Burrasca/29 novembre",
+        "Il giornalino di Gian Burrasca/30 novembre"
+      ],
+      "append": "Fonte: Wikisource (https://it.wikisource.org/wiki/Il_giornalino_di_Gian_Burrasca). Opera di pubblico dominio.",
+      "drop": [
+        "^\\d\\n\\n(?=17 ottobre)",
+        "^\\.{10,}\\n",
+        "^Note\n"
+      ],
+      "replace": [
+        [
+          "(?i)^([^\n]+)\n\n(\\1\\.?)\n",
+          "\\2\n"
+        ],
+        [
+          "([^\n])\n([a-zà-ù])",
+          "\\1 \\2"
+        ],
+        [
+          "([a-zà-ù,;])\n\n([a-zà-ù])",
+          "\\1 \\2"
+        ]
+      ]
+    },
+    {
+      "id": "it-italia-articoli",
+      "level": "B2",
+      "title": "L'Italia in articoli",
+      "author": "Wikipedia",
+      "summary": "Short encyclopedia entries on Italy: its cities and landscapes, food, festivals, history and famous people.",
+      "url": "https://it.wikipedia.org/",
+      "license": "CC BY-SA 4.0",
+      "tags": [
+        "culture",
+        "travel",
+        "history"
+      ],
+      "source": "wikipedia",
+      "pages": [
+        "Italia",
+        "Roma",
+        "Colosseo",
+        "Venezia",
+        "Carnevale di Venezia",
+        "Firenze",
+        "Milano",
+        "Napoli",
+        "Scavi archeologici di Pompei",
+        "Vesuvio",
+        "Torre di Pisa",
+        "Toscana",
+        "Sicilia",
+        "Etna",
+        "Sardegna",
+        "Dolomiti",
+        "Pizza",
+        "Pasta",
+        "Spaghetti alla carbonara",
+        "Gelato",
+        "Caffè espresso",
+        "Parmigiano Reggiano",
+        "Tiramisù",
+        "Palio di Siena",
+        "Dante Alighieri",
+        "Leonardo da Vinci",
+        "Michelangelo Buonarroti",
+        "Galileo Galilei",
+        "Giuseppe Garibaldi",
+        "Lingua italiana"
+      ],
+      "append": "Fonte: Wikipedia, l'enciclopedia libera (https://it.wikipedia.org/), introduzioni delle voci citate, licenza CC BY-SA 4.0.",
+      "replace": [
+        [
+          "\\s*\\([^()]*[ˈˌːʦʣɛɔʎɲʃʒɑ̃ã/][^()]*\\)",
+          ""
+        ],
+        [
+          "\\s*;\\s*\\[[^\\]]*\\][^;,)]*",
+          ""
+        ],
+        [
+          "  +",
+          " "
+        ],
+        [
+          " +\n",
+          "\n"
+        ]
+      ]
+    },
+    {
+      "id": "it-cuore",
+      "level": "B2",
+      "title": "Cuore",
+      "author": "Edmondo De Amicis",
+      "summary": "A Turin schoolboy's diary of his third-grade year, with its classmates, teachers and monthly tales: the first four months of De Amicis's 1886 classic.",
+      "url": "https://it.wikisource.org/wiki/Cuore_(1889)",
+      "license": "Public domain",
+      "tags": [
+        "children",
+        "novel",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Cuore (1889)/Ottobre/Il primo giorno di scuola",
+        "Cuore (1889)/Ottobre/Il nostro maestro",
+        "Cuore (1889)/Ottobre/Una disgrazia",
+        "Cuore (1889)/Ottobre/Il ragazzo calabrese",
+        "Cuore (1889)/Ottobre/I miei compagni",
+        "Cuore (1889)/Ottobre/Un tratto generoso",
+        "Cuore (1889)/Ottobre/La mia maestra di prima superiore",
+        "Cuore (1889)/Ottobre/In una soffitta",
+        "Cuore (1889)/Ottobre/La scuola",
+        "Cuore (1889)/Ottobre/Il piccolo patriotta padovano",
+        "Cuore (1889)/Novembre/Lo spazzacamino",
+        "Cuore (1889)/Novembre/Il giorno dei morti",
+        "Cuore (1889)/Novembre/Il mio amico Garrone",
+        "Cuore (1889)/Novembre/Il carbonaio e il signore",
+        "Cuore (1889)/Novembre/La maestra di mio fratello",
+        "Cuore (1889)/Novembre/Mia madre",
+        "Cuore (1889)/Novembre/Il mio compagno Coretti",
+        "Cuore (1889)/Novembre/Il Direttore",
+        "Cuore (1889)/Novembre/I soldati",
+        "Cuore (1889)/Novembre/Il protettore di Nelli",
+        "Cuore (1889)/Novembre/Il primo della classe",
+        "Cuore (1889)/Novembre/La piccola vedetta lombarda",
+        "Cuore (1889)/Novembre/I poveri",
+        "Cuore (1889)/Dicembre/Il trafficante",
+        "Cuore (1889)/Dicembre/Vanità",
+        "Cuore (1889)/Dicembre/La prima nevicata",
+        "Cuore (1889)/Dicembre/Il muratorino",
+        "Cuore (1889)/Dicembre/Una palla di neve",
+        "Cuore (1889)/Dicembre/Le maestre",
+        "Cuore (1889)/Dicembre/In casa del ferito",
+        "Cuore (1889)/Dicembre/Il piccolo scrivano fiorentino",
+        "Cuore (1889)/Dicembre/La volontà",
+        "Cuore (1889)/Dicembre/Gratitudine",
+        "Cuore (1889)/Gennaio/Il maestro supplente",
+        "Cuore (1889)/Gennaio/La libreria di Stardi",
+        "Cuore (1889)/Gennaio/Il figliuolo del fabbro ferraio",
+        "Cuore (1889)/Gennaio/Una bella visita",
+        "Cuore (1889)/Gennaio/I funerali di Vittorio Emanuele",
+        "Cuore (1889)/Gennaio/Franti, cacciato dalla scuola",
+        "Cuore (1889)/Gennaio/Il tamburino sardo",
+        "Cuore (1889)/Gennaio/L'amor di patria",
+        "Cuore (1889)/Gennaio/Invidia",
+        "Cuore (1889)/Gennaio/La madre di Franti",
+        "Cuore (1889)/Gennaio/Speranza"
+      ],
+      "append": "Fonte: Wikisource (https://it.wikisource.org/wiki/Cuore_(1889)). Opera di pubblico dominio.",
+      "replace": [
+        [
+          "&#039;",
+          "’"
+        ],
+        [
+          "^([^a-z\n]{3,})\n\n[\\s\\S]*?\n\n([^\n]+)\n\n\\1\n",
+          "\\2\n\n\\1\n"
+        ],
+        [
+          "(?i)^([^\n]+)\n\n(\\1\\.?)\n",
+          "\\2\n"
+        ],
+        [
+          "^La mia maestra di prima superiore\n\n",
+          ""
+        ],
+        [
+          "^Il mio amico Garrone\n\nNOVEMBRE\\.\n",
+          ""
+        ],
+        [
+          "([^\n])\n([a-zà-ù])",
+          "\\1 \\2"
+        ],
+        [
+          "([a-zà-ù,;])\n\n([a-zà-ù])",
+          "\\1 \\2"
+        ]
+      ]
+    },
+    {
+      "id": "it-tigri-mompracem",
+      "level": "B2",
+      "title": "Le tigri di Mompracem",
+      "author": "Emilio Salgari",
+      "summary": "Sandokan, the pirate Tiger of Malaysia, falls in love with the Pearl of Labuan: the first thirteen chapters of Salgari's adventure novel of 1900.",
+      "url": "https://it.wikisource.org/wiki/Le_tigri_di_Mompracem",
+      "license": "Public domain",
+      "tags": [
+        "novel",
+        "adventure",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Le tigri di Mompracem/Capitolo I - I pirati di Mompracem",
+        "Le tigri di Mompracem/Capitolo II - Ferocia e generosità",
+        "Le tigri di Mompracem/Capitolo III - L'incrociatore",
+        "Le tigri di Mompracem/Capitolo IV - Tigri e leopardi",
+        "Le tigri di Mompracem/Capitolo V - La \"Perla di Labuan\"",
+        "Le tigri di Mompracem/Capitolo VI - Lord James Guillonk",
+        "Le tigri di Mompracem/Capitolo VII - Guarigione ed amore",
+        "Le tigri di Mompracem/Capitolo VIII - La caccia alla tigre",
+        "Le tigri di Mompracem/Capitolo IX - Il tradimento",
+        "Le tigri di Mompracem/Capitolo X - La caccia al pirata",
+        "Le tigri di Mompracem/Capitolo XI - Giro-Batol",
+        "Le tigri di Mompracem/Capitolo XII - La canoa di Giro-Batol",
+        "Le tigri di Mompracem/Capitolo XIII - In rotta per Mompracem"
+      ],
+      "append": "Fonte: Wikisource (https://it.wikisource.org/wiki/Le_tigri_di_Mompracem). Opera di pubblico dominio.",
+      "replace": [
+        [
+          "^Capitolo ([IVXL]+) - [^\n]*\n\nCapitolo \\1\n\n([^\n]+)\n",
+          "Capitolo \\1. \\2\n"
+        ],
+        [
+          "([^\n])\n([a-zà-ù])",
+          "\\1 \\2"
+        ],
+        [
+          "([a-zà-ù,;])\n\n([a-zà-ù])",
+          "\\1 \\2"
+        ]
+      ]
+    },
+    {
+      "id": "it-pirandello-novelle",
+      "level": "B2",
+      "title": "Novelle per un anno (scelta)",
+      "author": "Luigi Pirandello",
+      "summary": "Twelve of Pirandello's short stories, from the broken oil jar of La giara to the miner who discovers the moon and the clerk who hears a train whistle.",
+      "url": "https://it.wikisource.org/wiki/Novelle_per_un_anno",
+      "license": "Public domain",
+      "tags": [
+        "short stories",
+        "humour",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "La giara (Novella, 1928)",
+        "Ciàula scopre la Luna",
+        "Il treno ha fischiato",
+        "La carriola",
+        "Certi obblighi",
+        "La mosca",
+        "Pensaci, Giacomino! (Novella, 1928)",
+        "Lo scaldino",
+        "Marsina stretta",
+        "Tu ridi",
+        "La tragedia d'un personaggio",
+        "Il figlio cambiato"
+      ],
+      "append": "Fonte: Wikisource (https://it.wikisource.org/wiki/Novelle_per_un_anno). Opera di pubblico dominio.",
+      "replace": [
+        [
+          "^[^\n.!?]{3,60}\n\n(?:[IVXL]+\\.?\n\n)?(?=[A-ZÀ-ÙÈ’' ,!.]{4,}\n)",
+          ""
+        ],
+        [
+          "^[IVXL]+\\.?\n\n(?=[A-ZÀ-ÙÈ’' ,!.]{4,}\n)",
+          ""
+        ],
+        [
+          "^([A-ZÀ-ÙÈ])\n\n(\\S)",
+          "\\1\\2"
+        ],
+        [
+          "([^\n])\n([a-zà-ù])",
+          "\\1 \\2"
+        ],
+        [
+          "([a-zà-ù,;])\n\n([a-zà-ù])",
+          "\\1 \\2"
+        ],
+        [
+          "^F arneticava",
+          "Farneticava"
+        ],
+        [
+          "^Q uand’ho",
+          "Quand’ho"
+        ],
+        [
+          "^Pensaci, Giacomino! \\(Novella, 1928\\)\n\n",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": "it-mattia-pascal",
+      "level": "C1",
+      "title": "Il fu Mattia Pascal",
+      "author": "Luigi Pirandello",
+      "summary": "A man reads of his own death in the paper and starts a new life under another name: the first nine chapters of Pirandello's novel of 1904.",
+      "url": "https://it.wikisource.org/wiki/Il_fu_Mattia_Pascal",
+      "license": "Public domain",
+      "tags": [
+        "novel",
+        "humour",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Il fu Mattia Pascal/1",
+        "Il fu Mattia Pascal/2",
+        "Il fu Mattia Pascal/3",
+        "Il fu Mattia Pascal/4",
+        "Il fu Mattia Pascal/5",
+        "Il fu Mattia Pascal/6",
+        "Il fu Mattia Pascal/7",
+        "Il fu Mattia Pascal/8",
+        "Il fu Mattia Pascal/9"
+      ],
+      "append": "Fonte: Wikisource (https://it.wikisource.org/wiki/Il_fu_Mattia_Pascal). Opera di pubblico dominio.",
+      "replace": [
+        [
+          "^\\d+\n\n(?=§)",
+          ""
+        ],
+        [
+          "\\(filosofica\\)\n\na mo' di scusa\\.",
+          "(filosofica) a mo' di scusa."
+        ],
+        [
+          "([^\n])\n([a-zà-ù])",
+          "\\1 \\2"
+        ],
+        [
+          "([a-zà-ù,;])\n\n([a-zà-ù])",
+          "\\1 \\2"
+        ]
+      ]
+    },
+    {
+      "id": "it-verga-novelle",
+      "level": "C1",
+      "title": "Novelle",
+      "author": "Giovanni Verga",
+      "summary": "Verga's Sicilian stories of 1880–1883, among them Rosso Malpelo, Cavalleria rusticana, La Lupa and La roba.",
+      "url": "https://it.wikisource.org/wiki/Vita_dei_campi_(1881)",
+      "license": "Public domain",
+      "tags": [
+        "short stories",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Vita dei campi (1881)/Fantasticheria",
+        "Vita dei campi (1881)/Jeli il pastore",
+        "Vita dei campi (1881)/Rosso Malpelo",
+        "Vita dei campi (1881)/Cavalleria rusticana",
+        "Vita dei campi (1881)/La Lupa",
+        "Vita dei campi (1881)/L'amante di Gramigna",
+        "Vita dei campi (1881)/Guerra di santi",
+        "Novelle rusticane/La roba",
+        "Novelle rusticane/Libertà",
+        "Novelle rusticane/Malaria",
+        "Novelle rusticane/Storia dell'asino di S. Giuseppe",
+        "Novelle rusticane/Pane nero"
+      ],
+      "append": "Fonte: Wikisource (https://it.wikisource.org/wiki/Vita_dei_campi_(1881), https://it.wikisource.org/wiki/Novelle_rusticane). Opere di pubblico dominio.",
+      "drop": [
+        "^Wikipedia\n",
+        "^Altri progetti\n"
+      ],
+      "replace": [
+        [
+          "&#039;",
+          "’"
+        ],
+        [
+          "&quot;",
+          "\""
+        ],
+        [
+          "(?i)^([^\n]+)\n\n(\\1\\.?)\n",
+          "\\2\n"
+        ],
+        [
+          "([^\n])\n([a-zà-ù])",
+          "\\1 \\2"
+        ],
+        [
+          "([a-zà-ù,;])\n\n([a-zà-ù])",
+          "\\1 \\2"
+        ]
+      ]
+    },
+    {
+      "id": "it-canne-al-vento",
+      "level": "C1",
+      "title": "Canne al vento",
+      "author": "Grazia Deledda",
+      "summary": "The decline of the noble Pintor sisters and their servant Efix in a Sardinian village: the first ten chapters of Deledda's novel of 1913.",
+      "url": "https://it.wikisource.org/wiki/Canne_al_vento",
+      "license": "Public domain",
+      "tags": [
+        "novel",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Canne al vento/I",
+        "Canne al vento/II",
+        "Canne al vento/III",
+        "Canne al vento/IV",
+        "Canne al vento/V",
+        "Canne al vento/VI",
+        "Canne al vento/VII",
+        "Canne al vento/VIII",
+        "Canne al vento/IX",
+        "Canne al vento/X"
+      ],
+      "append": "Fonte: Wikisource (https://it.wikisource.org/wiki/Canne_al_vento). Opera di pubblico dominio.",
+      "drop": [
+        "^Note\n"
+      ],
+      "replace": [
+        [
+          "^I\n\nCANNE AL VENTO\n",
+          "I\n"
+        ],
+        [
+          "^([IVX]+)\n\n\\1\\.\n",
+          "\\1.\n"
+        ],
+        [
+          "(come un eroe di Omero, cantava:\n\n)",
+          "\\1Su turcu non si cheret reduire,\nAnzis pro gherrare est animosu,\nS’arabu inferocidu est coraggiosu,\nSi parat prontu nè cheret fuire....\n\n"
+        ],
+        [
+          "(come una prèfica:\n\n)",
+          "\\1Basta, non poto pius relatare,\nDiscurro su chi poto insa memoria;\nChi àppana in dogni passu sa vittoria,\nDe poder tottu l’Africa acquistare;\nTranquillos e sanos a torrare,\nLos assistan sos Santos de sa Gloria,\nE cun bona memoria e vertude\nTorren a dom’issoro chin salude!\n\n"
+        ],
+        [
+          "([^\n])\n([a-zà-ù])",
+          "\\1 \\2"
+        ],
+        [
+          "([a-zà-ù,;])\n\n([a-zà-ù])",
+          "\\1 \\2"
+        ]
+      ]
+    },
+    {
+      "id": "it-coscienza-zeno",
+      "level": "C1",
+      "title": "La coscienza di Zeno",
+      "author": "Italo Svevo",
+      "summary": "Zeno Cosini writes his memoirs for his psychoanalyst: his last cigarettes and his father's death, the opening chapters of Svevo's novel of 1923.",
+      "url": "https://it.wikisource.org/wiki/La_coscienza_di_Zeno",
+      "license": "Public domain",
+      "tags": [
+        "novel",
+        "humour",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "La coscienza di Zeno/Prefazione",
+        "La coscienza di Zeno/Preambolo",
+        "La coscienza di Zeno/Il fumo",
+        "La coscienza di Zeno/La morte di mio padre"
+      ],
+      "append": "Fonte: Wikisource (https://it.wikisource.org/wiki/La_coscienza_di_Zeno). Opera di pubblico dominio.",
+      "replace": [
+        [
+          "&#039;",
+          "’"
+        ],
+        [
+          "&quot;",
+          "\""
+        ],
+        [
+          "(?i)^([^\n]+)\n\n(\\1\\.?)\n",
+          "\\2\n"
+        ],
+        [
+          "([^\n])\n([a-zà-ù])",
+          "\\1 \\2"
+        ],
+        [
+          "([a-zà-ù,;])\n\n([a-zà-ù])",
+          "\\1 \\2"
+        ]
+      ]
+    },
+    {
+      "id": "it-malavoglia",
+      "level": "C2",
+      "title": "I Malavoglia",
+      "author": "Giovanni Verga",
+      "summary": "A Sicilian fishing family loses its boat and its cargo of lupins and fights to keep its house: the first six chapters of Verga's novel of 1881.",
+      "url": "https://it.wikisource.org/wiki/I_Malavoglia",
+      "license": "Public domain",
+      "tags": [
+        "novel",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "I Malavoglia/Capitolo I",
+        "I Malavoglia/Capitolo II",
+        "I Malavoglia/Capitolo III",
+        "I Malavoglia/Capitolo IV",
+        "I Malavoglia/Capitolo V",
+        "I Malavoglia/Capitolo VI"
+      ],
+      "append": "Fonte: Wikisource (https://it.wikisource.org/wiki/I_Malavoglia). Opera di pubblico dominio.",
+      "replace": [
+        [
+          "^Capitolo [IVX]+\n\n(?=[IVX]+\\.\n)",
+          ""
+        ],
+        [
+          "&#039;",
+          "’"
+        ],
+        [
+          "&quot;",
+          "\""
+        ],
+        [
+          "(?i)^([^\n]+)\n\n(\\1\\.?)\n",
+          "\\2\n"
+        ],
+        [
+          "([^\n])\n([a-zà-ù])",
+          "\\1 \\2"
+        ],
+        [
+          "([a-zà-ù,;])\n\n([a-zà-ù])",
+          "\\1 \\2"
+        ]
+      ]
+    },
+    {
+      "id": "it-promessi-sposi",
+      "level": "C2",
+      "title": "I promessi sposi",
+      "author": "Alessandro Manzoni",
+      "summary": "Renzo and Lucia's wedding is forbidden by the tyrant Don Rodrigo, and they must flee their village: the first eight chapters of Manzoni's novel (1840 edition).",
+      "url": "https://it.wikisource.org/wiki/I_promessi_sposi_(1840)",
+      "license": "Public domain",
+      "tags": [
+        "novel",
+        "history",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "I promessi sposi (1840)/Capitolo I",
+        "I promessi sposi (1840)/Capitolo II",
+        "I promessi sposi (1840)/Capitolo III",
+        "I promessi sposi (1840)/Capitolo IV",
+        "I promessi sposi (1840)/Capitolo V",
+        "I promessi sposi (1840)/Capitolo VI",
+        "I promessi sposi (1840)/Capitolo VII",
+        "I promessi sposi (1840)/Capitolo VIII"
+      ],
+      "append": "Fonte: Wikisource (https://it.wikisource.org/wiki/I_promessi_sposi_(1840)). Opera di pubblico dominio.",
+      "replace": [
+        [
+          "^Capitolo I\n\nI PROMESSI SPOSI\\.\n\n",
+          ""
+        ],
+        [
+          "^(CAPITOLO II\\.\n\n)racconta",
+          "\\1Si racconta"
+        ],
+        [
+          "^I\n\n(?=Il qual padre)",
+          ""
+        ],
+        [
+          "^([A-Z])\n\n([a-z])",
+          "\\1\\2"
+        ],
+        [
+          "&#039;",
+          "’"
+        ],
+        [
+          "&quot;",
+          "\""
+        ],
+        [
+          "(?i)^([^\n]+)\n\n(\\1\\.?)\n",
+          "\\2\n"
+        ],
+        [
+          "([^\n])\n([a-zà-ù])",
+          "\\1 \\2"
+        ],
+        [
+          "([a-zà-ù,;])\n\n([a-zà-ù])",
+          "\\1 \\2"
+        ],
+        [
+          "^Q uel ramo",
+          "Quel ramo"
+        ],
+        [
+          "^C arneade",
+          "Carneade"
+        ],
+        [
+          "^In che posso ubbidirla\\? ”",
+          "“In che posso ubbidirla?”"
+        ]
+      ]
+    }
+  ]
+}
