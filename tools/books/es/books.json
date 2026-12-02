@@ -1,0 +1,1643 @@
+{
+  "language": "es",
+  "books": [
+    {
+      "id": "es-primeras-historias",
+      "level": "A1",
+      "title": "Primeras historias",
+      "author": "StoryWeaver",
+      "summary": "Twenty very short picture-book stories about children, animals and everyday life, for first steps in reading.",
+      "url": "https://storyweaver.org.in/",
+      "license": "CC BY 4.0",
+      "tags": [
+        "children",
+        "story"
+      ],
+      "source": "storyweaver",
+      "files": [
+        "1d4c0859b70992d59d17c53d668866a8",
+        "fa8fa50c1a6b9086e9a5186f904a0f6e",
+        "fa03845ddb42184ce16bf6865dc3b1b8",
+        "07b0eeea8db84aff86d726207adec5e4",
+        "f7330be6e9a316a9f38f0aef8221d0f3",
+        "26874768945a82c591394ebdc57a9de2",
+        "dd94c3b2b6bbfa0bc4f4ccca2657582a",
+        "9cf17525c9b49a87ba698e866fba00b6",
+        "002df9cd668e308e0c83a9d91634371e",
+        "614d9d446e71fb3e1abf3b55b48fd18c",
+        "b779964ca1cee6b5a57c8e2d6f53ffee",
+        "b1e976f21f9423fb60d6a8006b2e9b95",
+        "aeb6f892ce204ff09e39e19f43359926",
+        "620800f4137f6fa442a3136ce7aecc63",
+        "73fedac713524f878d111b9266b91b5e",
+        "eac324e8377fed6d8e4301f8e6c7f325",
+        "a2d29dbb05b252ec7cfab2121cf4aef6",
+        "44d44f60dc2000a0f594f07be8251d60",
+        "98f6a1e662810ca2f5aa8ccd548f496e",
+        "cb20144ec3257074e9366e7a218786c8"
+      ],
+      "drop": [
+        "^Disclaimer: .*\\n?",
+        "^This story: .*\\n?",
+        "^(Cover page|Page \\d+): .*\\n?",
+        "^Some rights reserved\\..*\\n?",
+        "^[^\\n]*\\(Spanish\\)\\n\\n[^\\n]*\\n?",
+        "^This is a Level \\d book.*\\n?",
+        "^The (Concept|Project|Partners) .*\\n?",
+        "^(Story|Images?|Illustration) Attributions?:.*\\n?",
+        "^El concepto .*\\n?",
+        "^Los socios .*\\n?",
+        "^#6FrameStoryChallenge.*\\n?",
+        "^En la imagen de arriba encontrar:.*\\n?"
+      ],
+      "replace": [
+        [
+          "(\\A|\\)\\n\\n)([^\\n]*?(\\S[^\\n]{0,30}))\\n\\n\\3\\n\\n",
+          "\\1\\2\\n\\n"
+        ],
+        [
+          "¨",
+          ""
+        ],
+        [
+          "​",
+          ""
+        ],
+        [
+          "era demasiado corto\\n",
+          "era demasiado corta.\\n"
+        ],
+        [
+          "\", Digo\\.",
+          "\", digo."
+        ],
+        [
+          "!\" Digo\\.",
+          "!\", digo."
+        ],
+        [
+          "Chatu aterrizó",
+          "Chotu aterrizó"
+        ],
+        [
+          "dandogracias",
+          "dando gracias"
+        ],
+        [
+          "mosquitovolaba",
+          "mosquito volaba"
+        ],
+        [
+          "Aajicuando",
+          "Aaji cuando"
+        ],
+        [
+          "colais translated",
+          "cola is translated"
+        ]
+      ]
+    },
+    {
+      "id": "es-cuentos-del-mundo",
+      "level": "A2",
+      "title": "Cuentos de todo el mundo",
+      "author": "StoryWeaver",
+      "summary": "Thirteen picture-book stories from India and Africa: dancing elephants, a clever hummingbird, an elephant in a girl's bedroom, and the lives of Wangari Maathai and Miriam Makeba.",
+      "url": "https://storyweaver.org.in/",
+      "license": "CC BY 4.0",
+      "tags": [
+        "children",
+        "story",
+        "animals"
+      ],
+      "source": "storyweaver",
+      "files": [
+        "2f1193b1c415dbf01835611379b87efd",
+        "1057b5bf77f1b8a13dbc66ec8bf4b366",
+        "8c08e9a92c2e4a517eedd2eabce6e449",
+        "6ba193b5ee98e935e65255c43c860340",
+        "7a8ccc40aae771aaabae107717da5d79",
+        "b63e798d31cc5e147b4512846cfb51d3",
+        "e2f6f53552f1a5119d5dd11bcb5c8673",
+        "3acdbd8ce339f3f35999a7e79e0adc6b",
+        "9d4817a158cfc78c2848e39db160cc99",
+        "4ea9c0a3f1789c8e9c0dede5e9148cf0",
+        "e4f82ab567f7edef72d21797dbf1482c",
+        "e5f326c65c06b3ef3851f3b3033792eb",
+        "8cbb7ddc2d9120e0d5bd36f49e75a1a5"
+      ],
+      "drop": [
+        "^Disclaimer: .*\\n?",
+        "^This story: .*\\n?",
+        "^(Cover page|Page \\d+): .*\\n?",
+        "^Some rights reserved\\..*\\n?",
+        "^[^\\n]*\\(Spanish\\)\\n\\n[^\\n]*\\n?",
+        "^This is a Level \\d book.*\\n?",
+        "^The (Concept|Project|Partners) .*\\n?",
+        "^(Story|Images?|Illustration) Attributions?:.*\\n?",
+        "^El concepto .*\\n?",
+        "^Los socios .*\\n?",
+        "^#6FrameStoryChallenge.*\\n?",
+        "^¿Conoces a tus frijoles\\?.*\\n?",
+        "^\"\\n",
+        " \\*Halwa: dulce de India"
+      ],
+      "replace": [
+        [
+          "(\\A|\\)\\n\\n)([^\\n]*?(\\S[^\\n]{0,30}))\\n\\n\\3\\n\\n",
+          "\\1\\2\\n\\n"
+        ],
+        [
+          "¨",
+          ""
+        ],
+        [
+          "​",
+          ""
+        ],
+        [
+          "frijolmungo",
+          "frijol mungo"
+        ],
+        [
+          "afuerahace",
+          "afuera hace"
+        ],
+        [
+          "aparecenunas",
+          "aparecen unas"
+        ],
+        [
+          "El objetivo de#",
+          "El objetivo de #"
+        ]
+      ]
+    },
+    {
+      "id": "es-historias-largas",
+      "level": "B1",
+      "title": "Historias más largas",
+      "author": "StoryWeaver",
+      "summary": "Nine longer illustrated stories: a man who plants a forest, a lion who swims out of the zoo, a noisy bird in a king's palace, a boy weaver's magic and more.",
+      "url": "https://storyweaver.org.in/",
+      "license": "CC BY 4.0",
+      "tags": [
+        "children",
+        "story",
+        "nature"
+      ],
+      "source": "storyweaver",
+      "files": [
+        "747e0b0b2f710eb7748c76ffbf006029",
+        "5e1298241b1cc0c87526c41be9cd103c",
+        "f68da2a185a4154a905caab834bfd847",
+        "8e2cecdb95039842bc11dd8884e68594",
+        "666ef0c86d2e7aedba0e747e73f3ec19",
+        "c72d40e7f8402c6112149d247045ebff",
+        "61ffa8ce1cdce7f4683fd91040e9ce01",
+        "69a6efc0d326a9c09fbf0382c4204370",
+        "eee61147abf54459a044f4a07e8d59ef"
+      ],
+      "drop": [
+        "^Disclaimer: .*\\n?",
+        "^This story: .*\\n?",
+        "^(Cover page|Page \\d+): .*\\n?",
+        "^Some rights reserved\\..*\\n?",
+        "^[^\\n]*\\(Spanish\\)\\n\\n[^\\n]*\\n?",
+        "^This is a Level \\d book.*\\n?",
+        "^The (Concept|Project|Partners) .*\\n?",
+        "^(Story|Images?|Illustration) Attributions?:.*\\n?",
+        "^El concepto .*\\n?",
+        "^Los socios .*\\n?",
+        "^#6FrameStoryChallenge.*\\n?",
+        "^Crecer como un mango:.*\\n?",
+        "^Una vez que tu semilla se haya transformado.*\\n?",
+        "^Sobre las ilustraciones.*\\n?"
+      ],
+      "replace": [
+        [
+          "(\\A|\\)\\n\\n)([^\\n]*?(\\S[^\\n]{0,30}))\\n\\n\\3\\n\\n",
+          "\\1\\2\\n\\n"
+        ],
+        [
+          "¨",
+          ""
+        ],
+        [
+          "​",
+          ""
+        ],
+        [
+          "copade",
+          "copa de"
+        ],
+        [
+          "quela palma",
+          "que la palma"
+        ],
+        [
+          "Lasimágenes",
+          "Las imágenes"
+        ]
+      ]
+    },
+    {
+      "id": "es-cuentos-de-la-selva",
+      "level": "B1",
+      "title": "Cuentos de la selva",
+      "author": "Horacio Quiroga",
+      "summary": "Eight animal tales of the Misiones jungle written for children: the giant turtle, the flamingos' stockings, the lazy bee and more.",
+      "url": "https://es.wikisource.org/wiki/Cuentos_de_la_selva",
+      "license": "Public domain",
+      "tags": [
+        "children",
+        "animals",
+        "short stories",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "La tortuga gigante",
+        "Las medias de los flamencos",
+        "El loro pelado",
+        "La guerra de los yacarés",
+        "La gama ciega",
+        "Historia de dos cachorros de coatí y de dos cachorros de hombre",
+        "El paso del Yabebirí",
+        "La abeja haragana"
+      ],
+      "replace": [
+        [
+          "^LA TORTUGA GIGANTE$",
+          "La tortuga gigante"
+        ],
+        [
+          "^LAS MEDIAS DE LOS FLAMENCOS$",
+          "Las medias de los flamencos"
+        ],
+        [
+          "^EL LORO PELADO$",
+          "El loro pelado"
+        ],
+        [
+          "^LA GUERRA DE LOS YACARES$",
+          "La guerra de los yacarés"
+        ],
+        [
+          "^LA GAMA CIEGA$",
+          "La gama ciega"
+        ],
+        [
+          "^HISTORIA DE DOS CACHORROS\\n\\nDE COATI Y DE DOS CACHORROS DE\\n\\nHOMBRE\\.$",
+          "Historia de dos cachorros de coatí y de dos cachorros de hombre"
+        ],
+        [
+          "^EL PASO DEL YABEBIRI$",
+          "El paso del Yabebirí"
+        ],
+        [
+          "^LA ABEJA HARAGANA$",
+          "La abeja haragana"
+        ],
+        [
+          "^abía una vez",
+          "Había una vez"
+        ],
+        [
+          "^ierta vez",
+          "Cierta vez"
+        ],
+        [
+          "^n (un|el) río",
+          "En \\1 río"
+        ],
+        [
+          "\\bfué\\b",
+          "fue"
+        ],
+        [
+          "\\bFué\\b",
+          "Fue"
+        ],
+        [
+          "\\bfuí\\b",
+          "fui"
+        ],
+        [
+          "\\bdió\\b",
+          "dio"
+        ],
+        [
+          "\\bvió\\b",
+          "vio"
+        ],
+        [
+          "\\bví\\b",
+          "vi"
+        ],
+        [
+          "\\bdí\\b",
+          "di"
+        ],
+        [
+          "\\bDí\\b",
+          "Di"
+        ],
+        [
+          "\\bá\\b",
+          "a"
+        ],
+        [
+          "\\bÁ\\b",
+          "A"
+        ],
+        [
+          "\\bó\\b",
+          "o"
+        ],
+        [
+          "\\bÓ\\b",
+          "O"
+        ],
+        [
+          "\\bé\\b",
+          "e"
+        ],
+        [
+          "\\bú\\b",
+          "u"
+        ]
+      ],
+      "append": "Fuente: Wikisource (https://es.wikisource.org/wiki/Cuentos_de_la_selva). Obra de dominio público."
+    },
+    {
+      "id": "es-espana-articulos",
+      "level": "B1",
+      "title": "España en artículos",
+      "author": "Wikipedia",
+      "summary": "Short encyclopedia reads on Spain: its cities, landscapes, food, festivals, art and history.",
+      "url": "https://es.wikipedia.org/",
+      "license": "CC BY-SA 4.0",
+      "tags": [
+        "culture",
+        "travel",
+        "history"
+      ],
+      "source": "wikipedia",
+      "pages": [
+        "España",
+        "Madrid",
+        "Barcelona",
+        "Sevilla",
+        "Granada",
+        "Alhambra",
+        "Toledo",
+        "Santiago de Compostela",
+        "Camino de Santiago",
+        "Islas Canarias",
+        "Pirineos",
+        "Paella",
+        "Tortilla de patatas",
+        "Gazpacho",
+        "Jamón serrano",
+        "Flamenco",
+        "Fallas",
+        "Sanfermines",
+        "La Tomatina",
+        "Museo del Prado",
+        "Diego Velázquez",
+        "Francisco de Goya",
+        "Templo Expiatorio de la Sagrada Familia",
+        "Antoni Gaudí",
+        "Idioma español"
+      ],
+      "replace": [
+        [
+          "​(?=\\w)",
+          " "
+        ],
+        [
+          "​",
+          ""
+        ],
+        [
+          " \\(en catalán pronunciado [^)]*\\)",
+          ""
+        ],
+        [
+          ", pronunciado \\[[^\\]]*\\]",
+          ""
+        ],
+        [
+          " \\(en maya: \\)",
+          ""
+        ],
+        [
+          "\\[cita requerida\\]",
+          ""
+        ],
+        [
+          "[ \\t]+$",
+          ""
+        ],
+        [
+          "  +",
+          " "
+        ]
+      ],
+      "append": "Fuente: Wikipedia, la enciclopedia libre (https://es.wikipedia.org/), introducciones de los artículos citados, licencia CC BY-SA 4.0."
+    },
+    {
+      "id": "es-hispanoamerica-articulos",
+      "level": "B1",
+      "title": "Hispanoamérica en artículos",
+      "author": "Wikipedia",
+      "summary": "Short encyclopedia reads on the Spanish-speaking countries of the Americas: their cities, peoples, food, music and wonders.",
+      "url": "https://es.wikipedia.org/",
+      "license": "CC BY-SA 4.0",
+      "tags": [
+        "culture",
+        "travel",
+        "nature"
+      ],
+      "source": "wikipedia",
+      "pages": [
+        "Hispanoamérica",
+        "México",
+        "Ciudad de México",
+        "Día de Muertos",
+        "México-Tenochtitlan",
+        "Chichén Itzá",
+        "Tacos",
+        "Mariachi",
+        "Frida Kahlo",
+        "Cuba",
+        "La Habana",
+        "Colombia",
+        "Café de Colombia",
+        "Perú",
+        "Machu Picchu",
+        "Imperio incaico",
+        "Lago Titicaca",
+        "Cordillera de los Andes",
+        "Río Amazonas",
+        "Islas Galápagos",
+        "Chile",
+        "Desierto de Atacama",
+        "Argentina",
+        "Buenos Aires",
+        "Tango",
+        "Mate (infusión)",
+        "Patagonia",
+        "Cataratas del Iguazú",
+        "Simón Bolívar"
+      ],
+      "replace": [
+        [
+          "​(?=\\w)",
+          " "
+        ],
+        [
+          "​",
+          ""
+        ],
+        [
+          " \\(en catalán pronunciado [^)]*\\)",
+          ""
+        ],
+        [
+          ", pronunciado \\[[^\\]]*\\]",
+          ""
+        ],
+        [
+          " \\(en maya: \\)",
+          ""
+        ],
+        [
+          "\\[cita requerida\\]",
+          ""
+        ],
+        [
+          "[ \\t]+$",
+          ""
+        ],
+        [
+          "  +",
+          " "
+        ]
+      ],
+      "append": "Fuente: Wikipedia, la enciclopedia libre (https://es.wikipedia.org/), introducciones de los artículos citados, licencia CC BY-SA 4.0."
+    },
+    {
+      "id": "es-edad-de-oro",
+      "level": "B2",
+      "title": "La Edad de Oro",
+      "author": "José Martí",
+      "summary": "Stories and talks from Martí's magazine for the children of the Americas: three heroes of independence, Meñique the giant-killer, the enchanted shrimp, the black doll and more.",
+      "url": "https://www.gutenberg.org/ebooks/19898",
+      "license": "Public domain",
+      "tags": [
+        "children",
+        "short stories",
+        "history",
+        "classic"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 19898,
+      "parts": [
+        {
+          "from": "^A los niños que lean «La Edad de Oro»\\.$",
+          "to": "^Dos milagros$"
+        },
+        {
+          "from": "^Meñique$",
+          "to": "^Cada uno a su oficio$"
+        },
+        {
+          "from": "^Bebé y el señor don Pomposo$",
+          "to": "^La última página$"
+        },
+        {
+          "from": "^La historia del hombre, contada por sus casas$",
+          "to": "^Los dos príncipes\\.$"
+        },
+        {
+          "from": "^Nené traviesa\\.$",
+          "to": "^La perla de la mora$"
+        },
+        {
+          "from": "^Las ruinas indias\\.$",
+          "to": "^Músicos, poetas y pintores\\.$"
+        },
+        {
+          "from": "^El camarón encantado$",
+          "to": "^El Padre las Casas\\.$"
+        },
+        {
+          "from": "^Historia de la cuchara y el tenedor$",
+          "to": "^La galería de las máquinas$"
+        }
+      ],
+      "replace": [
+        [
+          "/P\\s*",
+          ""
+        ],
+        [
+          "\\s*P/",
+          ""
+        ],
+        [
+          "^(A los niños que lean «La Edad de Oro»|Nené traviesa|Las ruinas indias)\\.$",
+          "\\1"
+        ],
+        [
+          "^--\\s*",
+          "— "
+        ],
+        [
+          " ?--+ ?",
+          " — "
+        ],
+        [
+          " — ([,.;:!?])",
+          " —\\1"
+        ],
+        [
+          "  +",
+          " "
+        ]
+      ]
+    },
+    {
+      "id": "es-leyendas-becquer",
+      "level": "B2",
+      "title": "Leyendas",
+      "author": "Gustavo Adolfo Bécquer",
+      "summary": "Bécquer's romantic legends of old Spain: a ghostly organist, green-eyed water spirits, a ray of moonlight, the haunted Mount of Souls.",
+      "url": "https://www.gutenberg.org/ebooks/53552",
+      "license": "Public domain",
+      "tags": [
+        "legends",
+        "short stories",
+        "classic"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 53552,
+      "from": "^MAESE PÉREZ EL ORGANISTA$",
+      "to": "^DESDE MI CELDA$",
+      "drop": [
+        "^\\[Ilustración[^\\]]*\\]\\n?"
+      ],
+      "replace": [
+        [
+          "^--\\s*",
+          "— "
+        ],
+        [
+          " ?--+ ?",
+          " — "
+        ],
+        [
+          " — ([,.;:!?])",
+          " —\\1"
+        ],
+        [
+          "  +",
+          " "
+        ],
+        [
+          "\\bfué\\b",
+          "fue"
+        ],
+        [
+          "\\bFué\\b",
+          "Fue"
+        ],
+        [
+          "\\bfuí\\b",
+          "fui"
+        ],
+        [
+          "\\bdió\\b",
+          "dio"
+        ],
+        [
+          "\\bvió\\b",
+          "vio"
+        ],
+        [
+          "\\bví\\b",
+          "vi"
+        ],
+        [
+          "\\bdí\\b",
+          "di"
+        ],
+        [
+          "\\bDí\\b",
+          "Di"
+        ],
+        [
+          "\\bá\\b",
+          "a"
+        ],
+        [
+          "\\bÁ\\b",
+          "A"
+        ],
+        [
+          "\\bó\\b",
+          "o"
+        ],
+        [
+          "\\bÓ\\b",
+          "O"
+        ],
+        [
+          "\\bé\\b",
+          "e"
+        ],
+        [
+          "\\bú\\b",
+          "u"
+        ]
+      ]
+    },
+    {
+      "id": "es-sombrero-tres-picos",
+      "level": "B2",
+      "title": "El sombrero de tres picos",
+      "author": "Pedro Antonio de Alarcón",
+      "summary": "A comic Andalusian tale of a miller, his clever wife and the magistrate in the three-cornered hat who tries to win her.",
+      "url": "https://es.wikisource.org/wiki/El_sombrero_de_tres_picos_(1874)",
+      "license": "Public domain",
+      "tags": [
+        "novella",
+        "humour",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "El sombrero de tres picos (1874)/Capítulo I",
+        "El sombrero de tres picos (1874)/Capítulo II",
+        "El sombrero de tres picos (1874)/Capítulo III",
+        "El sombrero de tres picos (1874)/Capítulo IV",
+        "El sombrero de tres picos (1874)/Capítulo V",
+        "El sombrero de tres picos (1874)/Capítulo VI",
+        "El sombrero de tres picos (1874)/Capítulo VII",
+        "El sombrero de tres picos (1874)/Capítulo VIII",
+        "El sombrero de tres picos (1874)/Capítulo IX",
+        "El sombrero de tres picos (1874)/Capítulo X",
+        "El sombrero de tres picos (1874)/Capítulo XI",
+        "El sombrero de tres picos (1874)/Capítulo XII",
+        "El sombrero de tres picos (1874)/Capítulo XIII",
+        "El sombrero de tres picos (1874)/Capítulo XIV",
+        "El sombrero de tres picos (1874)/Capítulo XV",
+        "El sombrero de tres picos (1874)/Capítulo XVI",
+        "El sombrero de tres picos (1874)/Capítulo XVII",
+        "El sombrero de tres picos (1874)/Capítulo XVIII",
+        "El sombrero de tres picos (1874)/Capítulo XIX",
+        "El sombrero de tres picos (1874)/Capítulo XX",
+        "El sombrero de tres picos (1874)/Capítulo XXI",
+        "El sombrero de tres picos (1874)/Capítulo XXII",
+        "El sombrero de tres picos (1874)/Capítulo XXIII",
+        "El sombrero de tres picos (1874)/Capítulo XXIV",
+        "El sombrero de tres picos (1874)/Capítulo XXV",
+        "El sombrero de tres picos (1874)/Capítulo XXVI",
+        "El sombrero de tres picos (1874)/Capítulo XXVII",
+        "El sombrero de tres picos (1874)/Capítulo XXVIII",
+        "El sombrero de tres picos (1874)/Capítulo XXIX",
+        "El sombrero de tres picos (1874)/Capítulo XXX",
+        "El sombrero de tres picos (1874)/Capítulo XXXI",
+        "El sombrero de tres picos (1874)/Capítulo XXXII",
+        "El sombrero de tres picos (1874)/Capítulo XXXIII",
+        "El sombrero de tres picos (1874)/Capítulo XXXIV",
+        "El sombrero de tres picos (1874)/Capítulo XXXV",
+        "El sombrero de tres picos (1874)/Capítulo XXXVI"
+      ],
+      "replace": [
+        [
+          "^Capítulo ([IVXL]+)\\n\\nCapítulo \\1: (.+)$",
+          "\\1\\n\\n\\2"
+        ],
+        [
+          "^Capítulo ([IVXL]+)\\n\\ni: i\\n\\n(EL SOMBRERO DE TRES PICOS\\.\\n\\n)?\\1\\.\\n\\n",
+          "\\1\\n\\n"
+        ],
+        [
+          "(^| )-(?=[¿¡\\wÁÉÍÓÚ])",
+          "\\1—"
+        ],
+        [
+          "\\.—",
+          ". —"
+        ],
+        [
+          "Borbon",
+          "Borbón"
+        ],
+        [
+          "Cárlos",
+          "Carlos"
+        ],
+        [
+          "Lúcas",
+          "Lucas"
+        ],
+        [
+          "Napoleon",
+          "Napoleón"
+        ],
+        [
+          "\\balgun\\b",
+          "algún"
+        ],
+        [
+          "\\bdemas\\b",
+          "demás"
+        ],
+        [
+          "\\bdespues\\b",
+          "después"
+        ],
+        [
+          "\\bsegun\\b",
+          "según"
+        ],
+        [
+          "\\bjamon\\b",
+          "jamón"
+        ],
+        [
+          "\\bporton\\b",
+          "portón"
+        ],
+        [
+          "\\bentónces\\b",
+          "entonces"
+        ],
+        [
+          "\\bléjos\\b",
+          "lejos"
+        ],
+        [
+          "\\bmárgen\\b",
+          "margen"
+        ],
+        [
+          "\\bménos\\b",
+          "menos"
+        ],
+        [
+          "\\bántes\\b",
+          "antes"
+        ],
+        [
+          "\\bprosáica\\b",
+          "prosaica"
+        ],
+        [
+          "\\bdón\\b",
+          "don"
+        ],
+        [
+          "\\bTendria\\b",
+          "Tendría"
+        ],
+        [
+          "\\bdia\\b",
+          "día"
+        ],
+        [
+          "\\bdinastias\\b",
+          "dinastías"
+        ],
+        [
+          "\\bfrias\\b",
+          "frías"
+        ],
+        [
+          "(\\w)cion(es)?\\b",
+          "\\1ción\\2"
+        ],
+        [
+          "ciónes\\b",
+          "ciones"
+        ],
+        [
+          "\\b(hab|ten|dec|exist|conduc|corr|resid|segu|serv|sol|suced|viv|sab|met)ia(n?)\\b",
+          "\\1ía\\2"
+        ],
+        [
+          "\\bfué\\b",
+          "fue"
+        ],
+        [
+          "\\bFué\\b",
+          "Fue"
+        ],
+        [
+          "\\bfuí\\b",
+          "fui"
+        ],
+        [
+          "\\bdió\\b",
+          "dio"
+        ],
+        [
+          "\\bvió\\b",
+          "vio"
+        ],
+        [
+          "\\bví\\b",
+          "vi"
+        ],
+        [
+          "\\bdí\\b",
+          "di"
+        ],
+        [
+          "\\bDí\\b",
+          "Di"
+        ],
+        [
+          "\\bá\\b",
+          "a"
+        ],
+        [
+          "\\bÁ\\b",
+          "A"
+        ],
+        [
+          "\\bó\\b",
+          "o"
+        ],
+        [
+          "\\bÓ\\b",
+          "O"
+        ],
+        [
+          "\\bé\\b",
+          "e"
+        ],
+        [
+          "\\bú\\b",
+          "u"
+        ]
+      ],
+      "append": "Fuente: Wikisource (https://es.wikisource.org/wiki/El_sombrero_de_tres_picos_(1874)). Obra de dominio público."
+    },
+    {
+      "id": "es-clarin-cuentos",
+      "level": "B2",
+      "title": "El Señor y lo demás son cuentos",
+      "author": "Leopoldo Alas «Clarín»",
+      "summary": "Clarín's short stories of Asturias and its people, among them the much-loved «¡Adiós, Cordera!».",
+      "url": "https://www.gutenberg.org/ebooks/62361",
+      "license": "Public domain",
+      "tags": [
+        "short stories",
+        "classic"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 62361,
+      "from": "^EL SEÑOR$",
+      "to": "^FIN$",
+      "drop": [
+        "^NOTAS:\\n\\n\\[1\\][^\\n]*\\n?",
+        "\\[\\d\\]"
+      ],
+      "replace": [
+        [
+          "^--\\s*",
+          "— "
+        ],
+        [
+          " ?--+ ?",
+          " — "
+        ],
+        [
+          " — ([,.;:!?])",
+          " —\\1"
+        ],
+        [
+          "  +",
+          " "
+        ],
+        [
+          "\\bfué\\b",
+          "fue"
+        ],
+        [
+          "\\bFué\\b",
+          "Fue"
+        ],
+        [
+          "\\bfuí\\b",
+          "fui"
+        ],
+        [
+          "\\bdió\\b",
+          "dio"
+        ],
+        [
+          "\\bvió\\b",
+          "vio"
+        ],
+        [
+          "\\bví\\b",
+          "vi"
+        ],
+        [
+          "\\bdí\\b",
+          "di"
+        ],
+        [
+          "\\bDí\\b",
+          "Di"
+        ],
+        [
+          "\\bá\\b",
+          "a"
+        ],
+        [
+          "\\bÁ\\b",
+          "A"
+        ],
+        [
+          "\\bó\\b",
+          "o"
+        ],
+        [
+          "\\bÓ\\b",
+          "O"
+        ],
+        [
+          "\\bé\\b",
+          "e"
+        ],
+        [
+          "\\bú\\b",
+          "u"
+        ]
+      ]
+    },
+    {
+      "id": "es-pardo-bazan-cuentos",
+      "level": "B2",
+      "title": "Cuentos de amor",
+      "author": "Emilia Pardo Bazán",
+      "summary": "Short stories of love in all its forms by the great Galician novelist.",
+      "url": "https://www.gutenberg.org/ebooks/55514",
+      "license": "Public domain",
+      "tags": [
+        "short stories",
+        "classic"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 55514,
+      "from": "^El amor asesinado$",
+      "to": "^INDICE$",
+      "replace": [
+        [
+          "_",
+          ""
+        ],
+        [
+          "^--\\s*",
+          "— "
+        ],
+        [
+          " ?--+ ?",
+          " — "
+        ],
+        [
+          " — ([,.;:!?])",
+          " —\\1"
+        ],
+        [
+          "  +",
+          " "
+        ],
+        [
+          "\\bfué\\b",
+          "fue"
+        ],
+        [
+          "\\bFué\\b",
+          "Fue"
+        ],
+        [
+          "\\bfuí\\b",
+          "fui"
+        ],
+        [
+          "\\bdió\\b",
+          "dio"
+        ],
+        [
+          "\\bvió\\b",
+          "vio"
+        ],
+        [
+          "\\bví\\b",
+          "vi"
+        ],
+        [
+          "\\bdí\\b",
+          "di"
+        ],
+        [
+          "\\bDí\\b",
+          "Di"
+        ],
+        [
+          "\\bá\\b",
+          "a"
+        ],
+        [
+          "\\bÁ\\b",
+          "A"
+        ],
+        [
+          "\\bó\\b",
+          "o"
+        ],
+        [
+          "\\bÓ\\b",
+          "O"
+        ],
+        [
+          "\\bé\\b",
+          "e"
+        ],
+        [
+          "\\bú\\b",
+          "u"
+        ]
+      ]
+    },
+    {
+      "id": "es-cuentos-de-amor-quiroga",
+      "level": "C1",
+      "title": "Cuentos de amor de locura y de muerte",
+      "author": "Horacio Quiroga",
+      "summary": "Quiroga's famous tales of love, madness and death, set in Buenos Aires and the jungle of Misiones.",
+      "url": "https://www.gutenberg.org/ebooks/13507",
+      "license": "Public domain",
+      "tags": [
+        "short stories",
+        "mystery",
+        "classic"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 13507,
+      "from": "^#UNA ESTACION DE AMOR#$",
+      "to": "^FIN$",
+      "replace": [
+        [
+          "#([^#\\n]+)#",
+          "\\1"
+        ],
+        [
+          "_",
+          ""
+        ],
+        [
+          "^--\\s*",
+          "— "
+        ],
+        [
+          " ?--+ ?",
+          " — "
+        ],
+        [
+          " — ([,.;:!?])",
+          " —\\1"
+        ],
+        [
+          "  +",
+          " "
+        ],
+        [
+          "\\bfué\\b",
+          "fue"
+        ],
+        [
+          "\\bFué\\b",
+          "Fue"
+        ],
+        [
+          "\\bfuí\\b",
+          "fui"
+        ],
+        [
+          "\\bdió\\b",
+          "dio"
+        ],
+        [
+          "\\bvió\\b",
+          "vio"
+        ],
+        [
+          "\\bví\\b",
+          "vi"
+        ],
+        [
+          "\\bdí\\b",
+          "di"
+        ],
+        [
+          "\\bDí\\b",
+          "Di"
+        ],
+        [
+          "\\bá\\b",
+          "a"
+        ],
+        [
+          "\\bÁ\\b",
+          "A"
+        ],
+        [
+          "\\bó\\b",
+          "o"
+        ],
+        [
+          "\\bÓ\\b",
+          "O"
+        ],
+        [
+          "\\bé\\b",
+          "e"
+        ],
+        [
+          "\\bú\\b",
+          "u"
+        ]
+      ]
+    },
+    {
+      "id": "es-tradiciones-peruanas",
+      "level": "C1",
+      "title": "Tradiciones peruanas",
+      "author": "Ricardo Palma",
+      "summary": "Witty short tales of colonial Lima, half history and half legend.",
+      "url": "https://www.gutenberg.org/ebooks/21282",
+      "license": "Public domain",
+      "tags": [
+        "short stories",
+        "history",
+        "humour",
+        "classic"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 21282,
+      "from": "^LOS DUENDES DEL CUZCO$",
+      "to": "^TRES CUESTIONES HISTORICAS SOBRE PIZARRO$",
+      "drop": [
+        "\\[\\d+\\]"
+      ],
+      "replace": [
+        [
+          "^--\\s*",
+          "— "
+        ],
+        [
+          " ?--+ ?",
+          " — "
+        ],
+        [
+          " — ([,.;:!?])",
+          " —\\1"
+        ],
+        [
+          "  +",
+          " "
+        ],
+        [
+          "\\bfué\\b",
+          "fue"
+        ],
+        [
+          "\\bFué\\b",
+          "Fue"
+        ],
+        [
+          "\\bfuí\\b",
+          "fui"
+        ],
+        [
+          "\\bdió\\b",
+          "dio"
+        ],
+        [
+          "\\bvió\\b",
+          "vio"
+        ],
+        [
+          "\\bví\\b",
+          "vi"
+        ],
+        [
+          "\\bdí\\b",
+          "di"
+        ],
+        [
+          "\\bDí\\b",
+          "Di"
+        ],
+        [
+          "\\bá\\b",
+          "a"
+        ],
+        [
+          "\\bÁ\\b",
+          "A"
+        ],
+        [
+          "\\bó\\b",
+          "o"
+        ],
+        [
+          "\\bÓ\\b",
+          "O"
+        ],
+        [
+          "\\bé\\b",
+          "e"
+        ],
+        [
+          "\\bú\\b",
+          "u"
+        ]
+      ]
+    },
+    {
+      "id": "es-marianela",
+      "level": "C1",
+      "title": "Marianela",
+      "author": "Benito Pérez Galdós",
+      "summary": "The tender, tragic story of a poor orphan girl who guides a blind young man through the mining country of northern Spain.",
+      "url": "https://www.gutenberg.org/ebooks/17340",
+      "license": "Public domain",
+      "tags": [
+        "novel",
+        "classic"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 17340,
+      "from": "^-I-$",
+      "to": "^FIN DE «MARIANELA»",
+      "replace": [
+        [
+          "^-([IVXL]+)-$",
+          "\\1"
+        ],
+        [
+          "^--\\s*",
+          "— "
+        ],
+        [
+          " ?--+ ?",
+          " — "
+        ],
+        [
+          " — ([,.;:!?])",
+          " —\\1"
+        ],
+        [
+          "  +",
+          " "
+        ],
+        [
+          "\\bfué\\b",
+          "fue"
+        ],
+        [
+          "\\bFué\\b",
+          "Fue"
+        ],
+        [
+          "\\bfuí\\b",
+          "fui"
+        ],
+        [
+          "\\bdió\\b",
+          "dio"
+        ],
+        [
+          "\\bvió\\b",
+          "vio"
+        ],
+        [
+          "\\bví\\b",
+          "vi"
+        ],
+        [
+          "\\bdí\\b",
+          "di"
+        ],
+        [
+          "\\bDí\\b",
+          "Di"
+        ],
+        [
+          "\\bá\\b",
+          "a"
+        ],
+        [
+          "\\bÁ\\b",
+          "A"
+        ],
+        [
+          "\\bó\\b",
+          "o"
+        ],
+        [
+          "\\bÓ\\b",
+          "O"
+        ],
+        [
+          "\\bé\\b",
+          "e"
+        ],
+        [
+          "\\bú\\b",
+          "u"
+        ]
+      ]
+    },
+    {
+      "id": "es-niebla",
+      "level": "C1",
+      "title": "Niebla",
+      "author": "Miguel de Unamuno",
+      "summary": "Unamuno's playful 'nivola' about Augusto Pérez, a lovesick young man who finally goes to argue with his own author.",
+      "url": "https://www.gutenberg.org/ebooks/49836",
+      "license": "Public domain",
+      "tags": [
+        "novel",
+        "humour",
+        "classic"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 49836,
+      "from": "^I$",
+      "to": "^ÍNDICE$",
+      "drop": [
+        "^\\[1\\] Historia que he contado[^\\n]*\\n?",
+        "\\[1\\]",
+        "^\\[Ilustración\\]\\n?"
+      ],
+      "replace": [
+        [
+          "_",
+          ""
+        ],
+        [
+          "^--\\s*",
+          "— "
+        ],
+        [
+          " ?--+ ?",
+          " — "
+        ],
+        [
+          " — ([,.;:!?])",
+          " —\\1"
+        ],
+        [
+          "  +",
+          " "
+        ],
+        [
+          "\\bfué\\b",
+          "fue"
+        ],
+        [
+          "\\bFué\\b",
+          "Fue"
+        ],
+        [
+          "\\bfuí\\b",
+          "fui"
+        ],
+        [
+          "\\bdió\\b",
+          "dio"
+        ],
+        [
+          "\\bvió\\b",
+          "vio"
+        ],
+        [
+          "\\bví\\b",
+          "vi"
+        ],
+        [
+          "\\bdí\\b",
+          "di"
+        ],
+        [
+          "\\bDí\\b",
+          "Di"
+        ],
+        [
+          "\\bá\\b",
+          "a"
+        ],
+        [
+          "\\bÁ\\b",
+          "A"
+        ],
+        [
+          "\\bó\\b",
+          "o"
+        ],
+        [
+          "\\bÓ\\b",
+          "O"
+        ],
+        [
+          "\\bé\\b",
+          "e"
+        ],
+        [
+          "\\bú\\b",
+          "u"
+        ]
+      ]
+    },
+    {
+      "id": "es-lazarillo",
+      "level": "C2",
+      "title": "La vida de Lazarillo de Tormes",
+      "author": "Anónimo",
+      "summary": "The first picaresque novel (1554): a poor boy tells how he survived a blind beggar, a stingy priest and a starving squire.",
+      "url": "https://es.wikisource.org/wiki/El_Lazarillo_de_Tormes",
+      "license": "Public domain",
+      "tags": [
+        "novella",
+        "humour",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "El Lazarillo de Tormes/Prólogo",
+        "El Lazarillo de Tormes/Tratado primero",
+        "El Lazarillo de Tormes/Tratado segundo",
+        "El Lazarillo de Tormes/Tratado tercero",
+        "El Lazarillo de Tormes/Tratado cuarto",
+        "El Lazarillo de Tormes/Tratado quinto",
+        "El Lazarillo de Tormes/Tratado sexto",
+        "El Lazarillo de Tormes/Tratado séptimo"
+      ],
+      "replace": [
+        [
+          "\\APrólogo\\n\\nPROLOGO\\n",
+          "PRÓLOGO\\n"
+        ],
+        [
+          "^Tratado séptimo\\n\\nTRATADO SEPTIMO$",
+          "TRATADO SÉPTIMO"
+        ],
+        [
+          "\\bfué\\b",
+          "fue"
+        ],
+        [
+          "\\bFué\\b",
+          "Fue"
+        ],
+        [
+          "\\bfuí\\b",
+          "fui"
+        ],
+        [
+          "\\bdió\\b",
+          "dio"
+        ],
+        [
+          "\\bvió\\b",
+          "vio"
+        ],
+        [
+          "\\bví\\b",
+          "vi"
+        ],
+        [
+          "\\bdí\\b",
+          "di"
+        ],
+        [
+          "\\bDí\\b",
+          "Di"
+        ],
+        [
+          "\\bá\\b",
+          "a"
+        ],
+        [
+          "\\bÁ\\b",
+          "A"
+        ],
+        [
+          "\\bó\\b",
+          "o"
+        ],
+        [
+          "\\bÓ\\b",
+          "O"
+        ],
+        [
+          "\\bé\\b",
+          "e"
+        ],
+        [
+          "\\bú\\b",
+          "u"
+        ]
+      ],
+      "append": "Fuente: Wikisource (https://es.wikisource.org/wiki/El_Lazarillo_de_Tormes). Obra de dominio público."
+    },
+    {
+      "id": "es-quijote",
+      "level": "C2",
+      "title": "Don Quijote de la Mancha (primeros capítulos)",
+      "author": "Miguel de Cervantes",
+      "summary": "The first twenty-two chapters of Cervantes's masterpiece: the gentleman who reads too many books of chivalry rides out as a knight, fights windmills and frees the galley slaves, with Sancho Panza beside him.",
+      "url": "https://www.gutenberg.org/ebooks/2000",
+      "license": "Public domain",
+      "tags": [
+        "novel",
+        "humour",
+        "adventure",
+        "classic"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 2000,
+      "from": "^Capítulo primero\\. ",
+      "to": "^Capítulo XXIII\\. ",
+      "replace": [
+        [
+          "^--\\s*",
+          "— "
+        ],
+        [
+          " ?--+ ?",
+          " — "
+        ],
+        [
+          " — ([,.;:!?])",
+          " —\\1"
+        ],
+        [
+          "  +",
+          " "
+        ]
+      ]
+    }
+  ]
+}

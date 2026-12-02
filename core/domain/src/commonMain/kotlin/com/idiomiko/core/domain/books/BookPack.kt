@@ -78,6 +78,14 @@ object BookPacks {
             downloadSize = 1_027_862,
         ),
         BookPack(
+            id = "books-es",
+            languageCode = "es",
+            title = "Spanish",
+            summary = "Authentic texts from A1 to C2: picture books, Wikipedia reads on Spain and Latin America, Quiroga's jungle tales and Bécquer's legends, and classics from Lazarillo and Don Quijote to Galdós and Unamuno.",
+            url = "$BASE_URL/books-es.sqlite.gzip",
+            downloadSize = 1_251_377,
+        ),
+        BookPack(
             id = "books-fi",
             languageCode = "fi",
             title = "Finnish",
