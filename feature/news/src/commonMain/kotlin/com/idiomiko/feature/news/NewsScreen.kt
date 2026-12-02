@@ -1,5 +1,8 @@
 package com.idiomiko.feature.news
 
+import androidx.compose.material3.pulltorefresh.rememberPullToRefreshState
+import androidx.compose.material3.pulltorefresh.pullToRefresh
+import androidx.compose.material3.pulltorefresh.PullToRefreshDefaults
 import com.idiomiko.core.ui.components.ScrollRow
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
@@ -52,7 +55,6 @@ import com.idiomiko.core.domain.news.NewsTopics
 import com.idiomiko.core.ui.components.AppBottomSheet
 import com.idiomiko.core.ui.components.AppCheckbox
 import com.idiomiko.core.ui.components.AppDivider
-import com.idiomiko.core.ui.components.AppIconButton
 import com.idiomiko.core.ui.components.AppIcons
 import com.idiomiko.core.ui.components.AppMenu
 import com.idiomiko.core.ui.components.AppSwitch
@@ -123,50 +125,60 @@ fun NewsScreen(onNavigate: (Route) -> Unit, viewModel: NewsViewModel = koinViewM
                 title = tr("News"),
                 onNavigate = onNavigate,
                 section = NavSection.NEWS,
-                // A wide window's page has its own Refresh by the title.
-                actions = { if (compact) AppIconButton(Icons.Default.Refresh, contentDescription = tr("Refresh"), onClick = refresh, enabled = !loading) },
             )
         },
         containerColor = MaterialTheme.colorScheme.surfaceContainerLow,
     ) { padding ->
-        if (tab == NewsTab.WIKIPEDIA) {
-            WikipediaContent(
-                wikiState,
-                WikiActions(
-                    onWiki = wiki::setWiki,
-                    onQuery = wiki::setQuery,
-                    onLength = wiki::setLength,
-                    onHideRead = wiki::setHideRead,
-                    onMore = wiki::loadMore,
-                    onOpen = wiki::open,
-                    onOpenWhole = wiki::openWhole,
-                    onRetry = wiki::refresh,
-                ),
-                Modifier.padding(padding),
-                tabs,
-            )
-            return@Scaffold
+        // On a phone, pulling the page down fetches the feeds again (a wide window's page has its own Refresh by the
+        // title); offline, the page then says the news can't be reached.
+        val pull = rememberPullToRefreshState()
+        Box(Modifier.padding(padding).pullToRefresh(isRefreshing = loading, state = pull, enabled = compact, onRefresh = refresh)) {
+            NewsTabContent(tab, state, wikiState, viewModel, wiki, tabs)
+            if (compact) PullToRefreshDefaults.Indicator(pull, isRefreshing = loading, modifier = Modifier.align(Alignment.TopCenter).testTag("news-pull-indicator"))
         }
-        NewsContent(
-            state,
-            NewsActions(
-                onQuery = viewModel::setQuery,
-                onPeriod = viewModel::setPeriod,
-                onSort = viewModel::setSort,
-                onSource = viewModel::toggleSource,
-                onAllSources = viewModel::showAllSources,
-                onHideRead = viewModel::setHideRead,
-                onTopic = viewModel::setTopic,
-                onClear = viewModel::clearFilters,
-                onShowAll = viewModel::showAll,
-                onOpen = viewModel::open,
-                onSeen = viewModel::seen,
-                onRefresh = viewModel::refresh,
-            ),
-            Modifier.padding(padding),
-            tabs = tabs,
-        )
     }
+}
+
+/** The chosen tab's page: the wikis, or the news sites' front page. */
+@Composable
+private fun NewsTabContent(tab: NewsTab, state: NewsUiState, wikiState: WikiUiState, viewModel: NewsViewModel, wiki: WikipediaViewModel, tabs: @Composable () -> Unit) {
+    if (tab == NewsTab.WIKIPEDIA) {
+        WikipediaContent(
+            wikiState,
+            WikiActions(
+                onWiki = wiki::setWiki,
+                onQuery = wiki::setQuery,
+                onLength = wiki::setLength,
+                onHideRead = wiki::setHideRead,
+                onMore = wiki::loadMore,
+                onOpen = wiki::open,
+                onOpenWhole = wiki::openWhole,
+                onRetry = wiki::refresh,
+            ),
+            Modifier,
+            tabs,
+        )
+        return
+    }
+    NewsContent(
+        state,
+        NewsActions(
+            onQuery = viewModel::setQuery,
+            onPeriod = viewModel::setPeriod,
+            onSort = viewModel::setSort,
+            onSource = viewModel::toggleSource,
+            onAllSources = viewModel::showAllSources,
+            onHideRead = viewModel::setHideRead,
+            onTopic = viewModel::setTopic,
+            onClear = viewModel::clearFilters,
+            onShowAll = viewModel::showAll,
+            onOpen = viewModel::open,
+            onSeen = viewModel::seen,
+            onRefresh = viewModel::refresh,
+        ),
+        Modifier,
+        tabs = tabs,
+    )
 }
 
 /** The choice between the news sites' feeds and the wikis, at the start of the controls. */
