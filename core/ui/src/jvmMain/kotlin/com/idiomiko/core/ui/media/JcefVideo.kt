@@ -255,7 +255,7 @@ internal class JcefController(scope: CoroutineScope, private val source: VideoSo
  */
 private fun linkPage(url: String): File {
     val page = File(Files.createTempDirectory("idiomiko-video").toFile(), "video.html")
-    val quoted = JsonPrimitive(url).toString()
+    val quoted = scriptString(url)
     page.writeText(
         """
         <!doctype html><html><head><meta charset="utf-8"><style>html,body{margin:0;height:100%;background:#000}video{width:100%;height:100%;object-fit:contain}</style>
@@ -281,3 +281,11 @@ private fun linkPage(url: String): File {
     )
     return page
 }
+
+/**
+ * [text] as a string in a page's `<script>`: JSON leaves `</script>` as it is, which would end the
+ * script there, so `<`, `>` and `&` are written as escapes (and the two line separators older scripts end lines at).
+ */
+internal fun scriptString(text: String): String = JsonPrimitive(text).toString()
+    .replace("<", "\\u003c").replace(">", "\\u003e").replace("&", "\\u0026")
+    .replace("\u2028", "\\u2028").replace("\u2029", "\\u2029")
