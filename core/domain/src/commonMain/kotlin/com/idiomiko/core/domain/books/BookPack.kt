@@ -126,6 +126,14 @@ object BookPacks {
             downloadSize = 1_880_609,
         ),
         BookPack(
+            id = "books-ko",
+            languageCode = "ko",
+            title = "Korean",
+            summary = "Authentic texts from A1 to C2: picture books, Bang Jeong-hwan's tales and fairy tales for children, the 1920s short stories of Hyeon Jin-geon, Kim Dong-in, Na Do-hyang and Choe Seo-hae, and Yi Gwang-su's novel Heartless.",
+            url = "$BASE_URL/books-ko.sqlite.gzip",
+            downloadSize = 466_733,
+        ),
+        BookPack(
             id = "books-la",
             languageCode = "la",
             title = "Latin",
