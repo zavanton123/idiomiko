@@ -1,5 +1,7 @@
 package com.idiomiko.core.data
 
+import com.idiomiko.core.domain.settings.HotkeyAction
+import com.idiomiko.core.domain.settings.Hotkey
 import com.idiomiko.core.domain.flashcards.AnswerMode
 import kotlin.time.Instant
 import kotlinx.serialization.json.JsonObject
@@ -284,6 +286,24 @@ class SyncEngineTest {
         assertEquals(false, phone.settings.current.flashcardAutoplay)
         assertEquals(AnswerMode.TYPE, phone.settings.current.flashcardAnswerMode)
         assertEquals("$pt", phone.settings.current.myLanguages)
+    }
+
+    /** A shortcut changed on one computer and another changed on a second both reach each; one cleared stays cleared. */
+    @Test
+    fun theShortcutsFollowTheAccountOneByOne() = runBlocking<Unit> {
+        phone.settings.update { it.copy(hotkeys = it.hotkeys + (HotkeyAction.TRANSLATE_SENTENCE to Hotkey("Y", ctrl = true)) + (HotkeyAction.NEXT_WORD to null)) }
+        phone.engine.syncNow()
+        Thread.sleep(5)
+        desktop.settings.update { it.copy(hotkeys = it.hotkeys + (HotkeyAction.PREV_WORD to Hotkey("J", alt = true))) }
+        desktop.engine.syncNow()
+        phone.engine.syncNow()
+        for (device in listOf(phone, desktop)) {
+            val keys = device.settings.current.hotkeys
+            assertEquals(Hotkey("Y", ctrl = true), keys[HotkeyAction.TRANSLATE_SENTENCE])
+            assertEquals(null, keys[HotkeyAction.NEXT_WORD], "cleared on the phone")
+            assertEquals(Hotkey("J", alt = true), keys[HotkeyAction.PREV_WORD])
+            assertEquals(HotkeyAction.START_HOVER.default, keys[HotkeyAction.START_HOVER], "untouched shortcuts keep their defaults")
+        }
     }
 
     @Test

@@ -5,14 +5,16 @@ import com.idiomiko.core.domain.flashcards.AutoAnswer
 import com.idiomiko.core.domain.flashcards.BacklogOrder
 import com.idiomiko.core.domain.flashcards.NewCardMix
 import com.idiomiko.core.domain.flashcards.NewCardOrder
+import com.idiomiko.core.domain.settings.Hotkey
+import com.idiomiko.core.domain.settings.HotkeyAction
 import com.idiomiko.core.domain.settings.UserSettings
 
 /** A setting that follows the account: its value as text, and when it last changed (0: never, here). */
 data class SyncedValue(val name: String, val value: String, val at: Long)
 
 /**
- * The settings that follow the account: the languages chosen, the interface's among them, and how
- * learning is set up. The rest, how the app looks, sounds and reaches its services, belongs to each device.
+ * The settings that follow the account: the languages chosen, the interface's among them, how
+ * learning is set up, and the keyboard shortcuts. The rest, how the app looks, sounds and reaches its services, belongs to each device.
  */
 internal object SyncedSettings {
     class Field(val name: String, val read: (UserSettings) -> String, val write: (UserSettings, String) -> UserSettings)
@@ -57,7 +59,15 @@ internal object SyncedSettings {
         flag("flashcardLeechSuspend", { it.flashcardLeechSuspend }) { s, v -> s.copy(flashcardLeechSuspend = v) },
         text("practiceSetupReading", { it.practiceSetupReading }) { s, v -> s.copy(practiceSetupReading = v) },
         text("practiceSetupVocabulary", { it.practiceSetupVocabulary }) { s, v -> s.copy(practiceSetupVocabulary = v) },
-    )
+    ) + hotkeys()
+
+    /**
+     * A field for each shortcut, empty when it has no key, so a key changed on one computer and
+     * another changed elsewhere both keep. Ctrl stands for ⌘ on a Mac, so a key means the same on each.
+     */
+    private fun hotkeys(): List<Field> = HotkeyAction.entries.map { action ->
+        text("hotkey.${action.name}", { it.hotkeys[action]?.serialized ?: "" }) { s, v -> s.copy(hotkeys = s.hotkeys + (action to Hotkey.parse(v))) }
+    }
 
     fun stampKey(name: String) = "sync.setting.$name"
 }
