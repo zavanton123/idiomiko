@@ -8,7 +8,6 @@ import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.widthIn
 import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.automirrored.filled.ArrowForward
 import androidx.compose.material.icons.filled.Add
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Scaffold
@@ -154,7 +153,7 @@ private fun FoundBookDialog(item: FoundBookItem, actions: FindBooksActions, onDi
         },
         confirmButton = {
             if (item.libraryId != null) {
-                PrimaryButton(tr("Read"), onClick = { actions.onRead(item) }, modifier = Modifier.testTag("dialog-read"), trailingIcon = Icons.AutoMirrored.Filled.ArrowForward)
+                PrimaryButton(tr("Read"), onClick = { actions.onRead(item) }, modifier = Modifier.testTag("dialog-read"))
             } else {
                 PrimaryButton(
                     when { item.adding -> tr("Adding…"); item.error != null -> tr("Try again"); else -> tr("Add to library") },
