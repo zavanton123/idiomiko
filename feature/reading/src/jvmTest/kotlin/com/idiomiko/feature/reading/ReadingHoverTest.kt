@@ -759,23 +759,27 @@ class ReadingHoverTest {
         }
     }
 
-    /** The flashcards stage opens the day's flashcards, as the Flashcards page has them, over the text. */
+    /** The flashcards stage opens the cards of the page's words being learned over the text. */
     @Test
-    fun theFlashcardsStageOpensTheDaysCardsOverTheText() {
+    fun theFlashcardsStageOpensTheLessonsCardsOverTheText() {
         val course = Course("pt-mini-0100", "pt", "Em casa e com a família", "", CourseLevel.A1, "", listOf(Lesson("pt-mini-0100-01", "A casa nova", "", "O lobo dorme.")))
         val vm = runBlocking { reader(mainIsDefault = false, lesson = LessonReading(course, course.lessons[0])) }
         startKoin { modules(module { single { LocalSpeech(emptyList()) }; single<SettingsRepository> { settings }; single { sentenceAudio } }) }
         val visited = mutableListOf<com.idiomiko.core.ui.navigation.Route>()
         var closeCards: (() -> Unit)? = null
+        var given: List<Long>? = null
         rule.setContent {
-            CompositionLocalProvider(LocalFlashcardsDialog provides { onClose -> closeCards = onClose; Box(Modifier.testTag("day-flashcards")) { LocalStageCheck.current?.invoke(onClose) } }) {
+            CompositionLocalProvider(LocalFlashcardsDialog provides { cards, onClose -> closeCards = onClose; given = cards.termIds; Box(Modifier.testTag("day-flashcards")) { LocalStageCheck.current?.invoke(onClose) } }) {
                 ReadingScreen(bookId = 1, initialPage = null, onNavigate = { visited += it }, onHome = {}, onCourse = {}, viewModel = vm)
             }
         }
         rule.waitUntil(5_000) { rule.onAllNodesWithTag("stage-flashcards").fetchSemanticsNodes().isNotEmpty() }
+        vm.markToLearn(vm.index("lobo"))
+        rule.waitUntil(5_000) { vm.state.value.items.any { it.renderText == "lobo" && it.status.isLearning } }
         rule.onNodeWithTag("stage-flashcards").performClick()
         rule.waitUntil(5_000) { rule.onAllNodesWithTag("day-flashcards").fetchSemanticsNodes().isNotEmpty() }
         assertEquals(ReadingStage.FLASHCARDS, vm.state.value.stage)
+        assertEquals(listOfNotNull(vm.state.value.items.first { it.renderText == "lobo" }.termId), given, "only the page's word being learned")
         assertTrue(visited.isEmpty(), "the text is not left")
         closeCards!!()
         rule.waitUntil(5_000) { rule.onAllNodesWithTag("day-flashcards").fetchSemanticsNodes().isEmpty() }
@@ -798,8 +802,8 @@ class ReadingHoverTest {
         rule.setContent {
             CompositionLocalProvider(
                 LocalWindowWidth provides WindowWidth.COMPACT,
-                LocalFlashcardsDialog provides { _ -> dialogs++ },
-                com.idiomiko.core.ui.navigation.LocalFlashcardsPanel provides { _ -> Box(Modifier.testTag("inline-flashcards")) },
+                LocalFlashcardsDialog provides { _, _ -> dialogs++ },
+                com.idiomiko.core.ui.navigation.LocalFlashcardsPanel provides { _, _ -> Box(Modifier.testTag("inline-flashcards")) },
             ) {
                 ReadingScreen(bookId = 1, initialPage = null, onNavigate = {}, onHome = {}, onCourse = {}, viewModel = vm)
             }
@@ -937,20 +941,24 @@ class ReadingHoverTest {
         assertTrue(check.right <= 360.dp, "the check is on the screen")
     }
 
-    /** The quiz cannot be checked until the page's practice reaches its result, nor the flashcards while cards are due. */
+    /**
+     * The quiz cannot be checked until the page's practice reaches its result, nor the flashcards until the cards of
+     * the page's words being learned are answered; a page with none of those has nothing to wait for.
+     */
     @Test
     fun theQuizAndFlashcardsWaitToBeDone() {
         val completions = com.idiomiko.core.domain.practice.PracticeCompletions()
-        var due by mutableStateOf(3)
         val course = Course("pt-mini-0100", "pt", "Em casa", "", CourseLevel.A1, "", listOf(Lesson("pt-mini-0100-01", "A casa nova", "", "O lobo dorme na floresta.")))
         val vm = runBlocking { reader(mainIsDefault = false, lesson = LessonReading(course, course.lessons[0]), completions = completions) }
         startKoin { modules(module { single { LocalSpeech(emptyList()) }; single<SettingsRepository> { settings }; single { sentenceAudio } }, vocabularyList) }
-        rule.setContent {
-            CompositionLocalProvider(com.idiomiko.core.ui.components.LocalFlashcardsDue provides due) {
-                ReadingScreen(bookId = 1, initialPage = null, onNavigate = {}, onHome = {}, onCourse = {}, viewModel = vm)
-            }
-        }
+        rule.setContent { ReadingScreen(bookId = 1, initialPage = null, onNavigate = {}, onHome = {}, onCourse = {}, viewModel = vm) }
         rule.waitUntil(5_000) { rule.onAllNodesWithTag("stage-chain").fetchSemanticsNodes().isNotEmpty() }
+
+        vm.selectStage(ReadingStage.FLASHCARDS)
+        rule.waitUntil(5_000) { vm.state.value.stage == ReadingStage.FLASHCARDS }
+        rule.waitUntil(5_000) { runCatching { rule.onNodeWithTag("check-stage").assertIsEnabled() }.isSuccess }
+        vm.markToLearn(vm.index("lobo"))
+        rule.waitUntil(5_000) { vm.state.value.items.any { it.renderText == "lobo" && it.status.isLearning } }
 
         vm.selectStage(ReadingStage.QUIZ)
         rule.waitUntil(5_000) { vm.state.value.stage == ReadingStage.QUIZ }
@@ -960,8 +968,8 @@ class ReadingHoverTest {
 
         vm.selectStage(ReadingStage.FLASHCARDS)
         rule.waitUntil(5_000) { vm.state.value.stage == ReadingStage.FLASHCARDS }
-        rule.onNodeWithTag("check-stage").assertIsNotEnabled()
-        due = 0
+        rule.waitUntil(5_000) { runCatching { rule.onNodeWithTag("check-stage").assertIsNotEnabled() }.isSuccess }
+        vm.lessonCardsDone()
         rule.waitUntil(5_000) { runCatching { rule.onNodeWithTag("check-stage").assertIsEnabled() }.isSuccess }
     }
 

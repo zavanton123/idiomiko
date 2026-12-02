@@ -165,6 +165,8 @@ internal val deCourses: Map<String, String> = mapOf(
     "Suspend card" to "Karte pausieren",
     "Nothing to review right now" to "Gerade gibt es nichts zu wiederholen",
     "All done for today" to "Für heute alles erledigt",
+    "The lesson's cards are done" to "Die Karten der Lektion sind erledigt",
+    "No cards for this lesson's words" to "Keine Karten für die Wörter dieser Lektion",
     "No cards are due" to "Keine Karten fällig",
     "A card you are learning comes back at {0}." to "Eine Karte, die du lernst, kommt um {0} wieder.",
     "You answered {0} cards. Come back tomorrow for more." to "Du hast {0} Karte beantwortet. Komm morgen für weitere wieder.|Du hast {0} Karten beantwortet. Komm morgen für weitere wieder.",

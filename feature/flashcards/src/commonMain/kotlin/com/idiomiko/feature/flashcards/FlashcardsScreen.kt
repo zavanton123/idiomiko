@@ -166,17 +166,20 @@ import kotlinx.datetime.TimeZone
 import kotlinx.datetime.toLocalDateTime
 import org.koin.compose.koinInject
 import org.koin.compose.viewmodel.koinViewModel
+import androidx.compose.runtime.rememberUpdatedState
+import org.koin.core.parameter.parametersOf
+import com.idiomiko.core.ui.navigation.LessonCards
 
-/** The day's flashcards, as the Flashcards page has them, in a dialog over a text, which is not left. */
+/** A lesson's flashcards in a dialog over its text, which is not left. */
 @Composable
-fun FlashcardsDialog(onNavigate: (Route) -> Unit, onClose: () -> Unit) {
+fun FlashcardsDialog(lesson: LessonCards, onNavigate: (Route) -> Unit, onClose: () -> Unit) {
     AppDialogSurface(
         onDismissRequest = onClose,
         modifier = Modifier.fillMaxHeight().testTag("flashcards-dialog"),
         maxWidth = FLASHCARDS_DIALOG_WIDTH,
         color = MaterialTheme.colorScheme.surfaceContainerLow,
     ) {
-        FreshViewModels { FlashcardsScreen(onNavigate = { onClose(); onNavigate(it) }, onClose = onClose) }
+        FreshViewModels { FlashcardsScreen(onNavigate = { onClose(); onNavigate(it) }, onClose = onClose, lesson = lesson) }
     }
 }
 
@@ -184,17 +187,21 @@ fun FlashcardsDialog(onNavigate: (Route) -> Unit, onClose: () -> Unit) {
  * Reviewing the flashcards of the language being learned, one card at a time; with [onClose], in a dialog.
  * A [limit] makes it a quick session, which stops after that many answers unless asked to go on. [inline] puts it
  * inside another screen, such as a phone's lesson, whose bars give the way out: a title, and nothing to close.
+ * A [lesson] goes over its own words' cards instead of the day's.
  */
 @Composable
 fun FlashcardsScreen(
     onNavigate: (Route) -> Unit,
-    viewModel: FlashcardsViewModel = koinViewModel(),
+    lesson: LessonCards? = null,
+    viewModel: FlashcardsViewModel = if (lesson == null) koinViewModel() else koinViewModel(key = "lesson-cards-${lesson.termIds.hashCode()}") { parametersOf(lesson.termIds) },
     onClose: (() -> Unit)? = null,
     onBack: (() -> Unit)? = null,
     limit: Int? = null,
     inline: Boolean = false,
 ) {
     val state by viewModel.state.collectAsStateWithLifecycle()
+    val done by rememberUpdatedState(lesson?.onDone)
+    LaunchedEffect(state.lessonDone) { if (state.lessonDone) done?.invoke() }
     val speaker = rememberSpeaker(koinInject(), koinInject(), koinInject<SentenceAudio>())
     CollectEvents(viewModel.events) { event ->
         when (event) {
@@ -226,7 +233,7 @@ fun FlashcardsScreen(
     // Nothing moves on by itself while something is open over the card.
     LaunchedEffect(overlay) { viewModel.pauseAuto(overlay) }
     // Over a lesson, the lesson's stages are the way on once the cards are done.
-    val overLesson = inline || LocalStageCheck.current != null
+    val overLesson = lesson != null || inline || LocalStageCheck.current != null
     CompositionLocalProvider(LocalOverLesson provides overLesson) {
     Scaffold(
         topBar = {
@@ -1107,14 +1114,19 @@ private fun Finished(state: FlashcardsUiState, actions: FlashcardActions) {
             QuickSessionDone(state, actions)
             return@Column
         }
+        val lesson = LocalOverLesson.current
         val title = when {
             waiting != null -> tr("Nothing to review right now")
+            lesson && state.answered > 0 -> tr("The lesson's cards are done")
+            lesson -> tr("No cards for this lesson's words")
             state.answered > 0 -> tr("All done for today")
             else -> tr("No cards are due")
         }
         Text(title, style = AppText.headline, textAlign = TextAlign.Center)
         val detail = when {
             waiting != null -> tr("A card you are learning comes back at {0}.", clockTime(waiting))
+            lesson && state.answered > 0 -> trPlural(state.answered, "You answered {0} card.", "You answered {0} cards.")
+            lesson -> null
             state.answered > 0 -> trPlural(state.answered, "You answered {0} card. Come back tomorrow for more.", "You answered {0} cards. Come back tomorrow for more.")
             else -> null
         }

@@ -49,6 +49,7 @@ import kotlin.time.Duration.Companion.seconds
 import kotlin.time.Duration
 import kotlin.time.Instant
 import kotlin.time.TimeSource
+import kotlin.time.Clock
 
 /** What a card shows: the same content as the cards exported to Anki. */
 data class CardContent(
@@ -134,6 +135,8 @@ data class FlashcardsUiState(
     val limit: Int? = null,
     /** The quick session has had its [limit] of answers: no card shows until it is asked to go on. */
     val limitReached: Boolean = false,
+    /** A lesson's cards are gone over, every one answered. */
+    val lessonDone: Boolean = false,
 ) {
     /**
      * How the card on show is answered: by showing it when it has no blank to fill, and by typing
@@ -171,8 +174,8 @@ data class ExtraPass(val study: ExtraStudy, val termIds: List<Long>, val done: I
         copy(termIds = if (rating == Rating.AGAIN) termIds + termIds[done] else termIds, done = done + 1)
 }
 
-/** A step to go back over: the pass as it stood, and the answer to take back when one was saved. */
-private class SessionStep(val pass: ExtraPass?, val answered: FlashcardService.Answered? = null)
+/** A step to go back over: the pass and a lesson's cards left as they stood, and the answer to take back when one was saved. */
+private class SessionStep(val pass: ExtraPass?, val answered: FlashcardService.Answered? = null, val lessonLeft: List<Long>? = null)
 
 /** A text to go back to after the cards, by its id. */
 data class ReadingToContinue(val bookId: Long)
@@ -203,6 +206,11 @@ class FlashcardsViewModel(
     private val sentences: SentenceTranslations? = null,
     /** Hears the sentence said aloud; null where nothing can, and the cards cannot be answered by speaking. */
     private val speech: SpeechRecognition? = null,
+    /**
+     * A lesson's words being learned: their cards alone are gone over, each once whether due or not, one answered
+     * Again coming back at the end; the answers are reviews all the same. Null for the day's cards.
+     */
+    private val lesson: List<Long>? = null,
 ) : ViewModel(), StudyMoreCounts {
 
     /** How loud the microphone is while the sentence is heard; null where none can be. */
@@ -219,6 +227,9 @@ class FlashcardsViewModel(
 
     /** The extra pass under way, kept here as well as in the state so a load reads the one it acts on. */
     private var pass: ExtraPass? = null
+
+    /** The [lesson]'s cards still to answer, the one on show first; null until they are looked up. */
+    private var lessonLeft: List<Long>? = null
 
     /** The answers a quick session stops after; null for none. */
     private var limit: Int? = null
@@ -270,7 +281,7 @@ class FlashcardsViewModel(
         val audio = audio ?: return
         speechJob?.cancel()
         speechJob = viewModelScope.launch {
-            val terms = service.sessionTerms(languageId)
+            val terms = sessionTerms()
             val groups = terms.groupBy { it.languageId }.mapNotNull { (id, group) ->
                 val code = languages.getById(id)?.let { LanguageCodes.codeFor(it.name) } ?: return@mapNotNull null
                 val spoken = group.map { term -> term.sentence?.trim()?.takeIf { it.isNotEmpty() } ?: term.displayText }
@@ -386,6 +397,7 @@ class FlashcardsViewModel(
                     showTimer = settings.current.flashcardShowTimer,
                     limit = limit,
                     limitReached = limitReached,
+                    lessonDone = lesson != null && session.card == null,
                 )
             }
             scheduleAuto()
@@ -406,6 +418,7 @@ class FlashcardsViewModel(
      * deleted meanwhile, else the day's next once the pass is over.
      */
     private suspend fun nextSession(prefer: Long?): FlashcardService.Session {
+        if (lesson != null) return nextOfLesson(lesson, prefer)
         if (prefer != null) return service.next(languageId, prefer)
         while (true) {
             val going = pass ?: return service.next(languageId)
@@ -413,6 +426,32 @@ class FlashcardsViewModel(
             val session = service.next(languageId, id)
             if (session.card?.termId == id) return session
             pass = going.copy(done = going.done + 1)
+        }
+    }
+
+    /** The cards' terms in the order they come up: the lesson's left, or the day's. */
+    private suspend fun sessionTerms(): List<Term> = if (lesson != null) service.termsOf(lessonLeft ?: lesson) else service.sessionTerms(languageId)
+
+    /** The lesson's next card, [prefer]'s when given, with the counts of the lesson's cards left; none once all are answered. */
+    private suspend fun nextOfLesson(termIds: List<Long>, prefer: Long?): FlashcardService.Session {
+        var left = lessonLeft ?: service.cardsOf(termIds).map { it.termId }
+        while (true) {
+            val id = prefer ?: left.firstOrNull()
+            val session = id?.let { service.next(languageId, it) }
+            if (id != null && session?.card?.termId != id) {
+                // Suspended or deleted meanwhile: passed over.
+                left = left.filter { it != id }
+                if (prefer == null) continue
+            }
+            lessonLeft = left
+            val states = service.cardsOf(left).map { it.schedule.state }
+            val counts = DueCounts(
+                new = states.count { it == CardState.NEW },
+                learning = states.count { it == CardState.LEARNING || it == CardState.RELEARNING },
+                review = states.count { it == CardState.REVIEW },
+            )
+            val shown = session?.takeIf { it.card?.termId == id }
+            return (shown ?: FlashcardService.Session(null, null, emptyMap(), counts, null, Clock.System.now())).copy(counts = counts, nextLearningAt = null, backlog = null)
         }
     }
 
@@ -486,7 +525,7 @@ class FlashcardsViewModel(
      * time, so that theirs are at hand when they come; the translator keeps them.
      */
     private suspend fun translateAhead(term: Term, language: Language) {
-        val session = service.sessionTerms(languageId)
+        val session = sessionTerms()
         val after = session.indexOfFirst { it.id == term.id }.takeIf { it >= 0 } ?: return
         session.drop(after + 1).filter { it.languageId == language.id && it.sentenceTranslation.isNullOrBlank() }
             .mapNotNull { next -> next.sentence?.takeIf(String::isNotBlank)?.let { next.id to it } }
@@ -550,7 +589,9 @@ class FlashcardsViewModel(
                 _state.value.typedResult != null -> AnswerMode.TYPE
                 else -> AnswerMode.SHOW
             }
-            val answered = service.answer(card, rating, answeredBy, shownAt?.elapsedNow())?.also { steps.addLast(SessionStep(going, it)) }
+            val before = lessonLeft
+            lessonLeft = before?.let { left -> if (left.firstOrNull() == card.termId) left.drop(1) + listOfNotNull(card.termId.takeIf { rating == Rating.AGAIN }) else left }
+            val answered = service.answer(card, rating, answeredBy, shownAt?.elapsedNow())?.also { steps.addLast(SessionStep(going, it, before)) }
             val leech = answered?.takeIf { it.leech }?.let { LeechNote(word, it.lapses, it.suspended) }
             _state.update { it.copy(answered = it.answered + 1, leech = leech) }
             load()
@@ -560,6 +601,7 @@ class FlashcardsViewModel(
     /** The pass moves past [termId]'s card when it was the one it had on show. */
     private fun passOn(termId: Long) {
         pass?.let { going -> if (going.current == termId) pass = going.copy(done = going.done + 1) }
+        lessonLeft = lessonLeft?.filter { it != termId }
     }
 
     /** Adds [count] new cards to today's limit and shows the next card. */
@@ -732,6 +774,7 @@ class FlashcardsViewModel(
             val answered = step.answered
             if (answered != null) service.undo(answered)
             pass = step.pass
+            if (lesson != null) lessonLeft = step.lessonLeft
             _state.update { it.copy(answered = if (answered != null) (it.answered - 1).coerceAtLeast(0) else it.answered, leech = null) }
             load(prefer = answered?.before?.termId)
         }
@@ -755,7 +798,7 @@ class FlashcardsViewModel(
         val card = current ?: return
         current = null
         events.trySend(FlashcardsEvent.StopSpeaking)
-        val inPass = pass?.current == card.termId
+        val inPass = pass?.current == card.termId || lesson != null
         passOn(card.termId)
         viewModelScope.launch {
             if (!inPass) service.skip(listOf(card.termId))

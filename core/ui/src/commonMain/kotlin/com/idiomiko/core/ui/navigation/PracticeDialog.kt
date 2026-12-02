@@ -22,14 +22,17 @@ val LocalPracticeDialog = staticCompositionLocalOf<(@Composable (route: Route, o
  */
 val LocalStageCheck = staticCompositionLocalOf<(@Composable (onClose: () -> Unit) -> Unit)?> { null }
 
-/** Shows the day's flashcards in a dialog over a text, calling back when it is closed; null where the app does not provide it. */
-val LocalFlashcardsDialog = staticCompositionLocalOf<(@Composable (onClose: () -> Unit) -> Unit)?> { null }
+/** A lesson's words being learned, whose flashcards alone are gone over; [onDone] is told once every one is answered. */
+class LessonCards(val termIds: List<Long>, val onDone: () -> Unit)
+
+/** Shows a lesson's flashcards in a dialog over its text, calling back when it is closed; null where the app does not provide it. */
+val LocalFlashcardsDialog = staticCompositionLocalOf<(@Composable (cards: LessonCards, onClose: () -> Unit) -> Unit)?> { null }
 
 /**
- * The day's flashcards filling the space they are put in, as a phone's lesson shows them between its bar and its
+ * A lesson's flashcards filling the space they are put in, as a phone's lesson shows them between its bar and its
  * stages, leaving by [onClose] for what they open; null where the app does not provide them.
  */
-val LocalFlashcardsPanel = staticCompositionLocalOf<(@Composable (onClose: () -> Unit) -> Unit)?> { null }
+val LocalFlashcardsPanel = staticCompositionLocalOf<(@Composable (cards: LessonCards, onClose: () -> Unit) -> Unit)?> { null }
 
 /**
  * The way to start a practice from this page: on a window wider than a phone, in the

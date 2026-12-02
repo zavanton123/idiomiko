@@ -165,6 +165,8 @@ internal val elCourses: Map<String, String> = mapOf(
     "Suspend card" to "Αναστολή κάρτας",
     "Nothing to review right now" to "Δεν υπάρχει τίποτα για επανάληψη αυτή τη στιγμή",
     "All done for today" to "Τελειώσατε για σήμερα",
+    "The lesson's cards are done" to "Οι κάρτες του μαθήματος τελείωσαν",
+    "No cards for this lesson's words" to "Δεν υπάρχουν κάρτες για τις λέξεις αυτού του μαθήματος",
     "No cards are due" to "Δεν υπάρχουν κάρτες για επανάληψη",
     "A card you are learning comes back at {0}." to "Μια κάρτα που μαθαίνετε επιστρέφει στις {0}.",
     "You answered {0} cards. Come back tomorrow for more." to "Απαντήσατε σε {0} κάρτα. Επιστρέψτε αύριο για περισσότερες.|Απαντήσατε σε {0} κάρτες. Επιστρέψτε αύριο για περισσότερες.",

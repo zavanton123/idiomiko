@@ -2,6 +2,7 @@ package com.idiomiko.navigation
 
 import com.idiomiko.core.ui.navigation.LocalFlashcardsDialog
 import com.idiomiko.core.ui.navigation.LocalFlashcardsPanel
+import com.idiomiko.core.ui.navigation.LessonCards
 import com.idiomiko.feature.flashcards.FlashcardsDialog
 import com.idiomiko.feature.flashcards.FlashcardsScreen
 import com.idiomiko.core.ui.components.FreshViewModels
@@ -127,11 +128,11 @@ fun AppNavHost(openHome: Int = 0) {
     val practiceDialog = remember<@Composable (Route, () -> Unit) -> Unit>(navController) {
         { route, onClose -> PracticeDialog(route, onNavigate = { navController.navigate(it) }, onClose = onClose) }
     }
-    val flashcardsDialog = remember<@Composable (() -> Unit) -> Unit>(navController) {
-        { onClose -> FlashcardsDialog(onNavigate = { navController.navigate(it) }, onClose = onClose) }
+    val flashcardsDialog = remember<@Composable (LessonCards, () -> Unit) -> Unit>(navController) {
+        { cards, onClose -> FlashcardsDialog(cards, onNavigate = { navController.navigate(it) }, onClose = onClose) }
     }
-    val flashcardsPanel = remember<@Composable (() -> Unit) -> Unit>(navController) {
-        { onClose -> FreshViewModels { FlashcardsScreen(onNavigate = { onClose(); navController.navigate(it) }, onClose = onClose, inline = true) } }
+    val flashcardsPanel = remember<@Composable (LessonCards, () -> Unit) -> Unit>(navController) {
+        { cards, onClose -> FreshViewModels { FlashcardsScreen(onNavigate = { onClose(); navController.navigate(it) }, onClose = onClose, inline = true, lesson = cards) } }
     }
     // A voice the playlist player asked for is fetched at once, even on mobile data.
     val assets = koinInject<LanguageAssets>()

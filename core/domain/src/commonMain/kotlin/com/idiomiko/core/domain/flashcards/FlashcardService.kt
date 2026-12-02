@@ -144,6 +144,19 @@ class FlashcardService(
         settings.update { it.copy(flashcardExtraNew = ExtraNew.add(it.flashcardExtraNew, today, languageId, count)) }
     }
 
+    /** The cards of [termIds] that can be reviewed, in that order: suspended ones and those of words without a sentence are left out. */
+    suspend fun cardsOf(termIds: List<Long>): List<Flashcard> {
+        cards.reconcile(clock.now())
+        val wordOnly = cards.wordOnly()
+        return termIds.distinct().mapNotNull { id -> cards.get(id)?.takeIf { !it.suspended && id !in wordOnly } }
+    }
+
+    /** The terms [termIds], in that order. */
+    suspend fun termsOf(termIds: List<Long>): List<Term> {
+        val byId = terms.getByIds(termIds).associateBy { it.id }
+        return termIds.distinct().mapNotNull { byId[it] }
+    }
+
     /** The terms of the cards [study] goes over, in the order they come up; suspended cards are left out. */
     suspend fun extraCards(languageId: Long?, study: ExtraStudy, random: Random = Random.Default): List<Long> {
         val now = clock.now()

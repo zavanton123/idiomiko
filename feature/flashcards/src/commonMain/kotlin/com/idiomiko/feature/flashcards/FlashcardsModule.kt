@@ -9,7 +9,7 @@ import org.koin.core.module.dsl.viewModel
 import org.koin.dsl.module
 
 val flashcardsModule = module {
-    viewModel { FlashcardsViewModel(get(), get(), get(), get(), get(), get(), get(), books = get(), sentences = get(), speech = getOrNull()) }
+    viewModel { params -> FlashcardsViewModel(get(), get(), get(), get(), get(), get(), get(), books = get(), sentences = get(), speech = getOrNull(), lesson = params.getOrNull()) }
     viewModel { BrowseFlashcardsViewModel(get(), get(), get(), get(), deckExport = get(), sentences = get()) }
 }
 

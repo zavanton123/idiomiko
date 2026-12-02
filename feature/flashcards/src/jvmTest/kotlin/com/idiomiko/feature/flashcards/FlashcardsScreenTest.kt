@@ -132,12 +132,16 @@ class FlashcardsScreenTest {
         /** Shown over a lesson, whose stages lead on once the cards are done. */
         overLesson: Boolean = false,
         speech: SpeechRecognition? = null,
+        /** A lesson's words being learned, looked up once the words are saved; their cards alone are gone over. */
+        lesson: (suspend () -> List<Long>)? = null,
     ): FlashcardsViewModel {
+        var lessonIds: List<Long>? = null
         val languageId = runBlocking {
             val id = languages.save(Language(name = "Portuguese"))
             settings.update { it.copy(currentLanguageId = id, nativeLanguage = "ru", flashcardAnswerMode = answerMode) }
             termId = terms.save(Term(languageId = id, text = "comprar", textLc = "comprar", status = TermStatus.NEW_1, translation = "купить, покупать", sentence = sentence))
             moreTerms(id)
+            lessonIds = lesson?.invoke()
             id
         }
         val noDictionary = object : OfflineDictionary {
@@ -151,7 +155,7 @@ class FlashcardsScreenTest {
             override val name = "Fake"
             override suspend fun suggestTranslation(text: String, language: Language): String? = null
         }
-        val viewModel = FlashcardsViewModel(service, languages, settings, translator, noDictionary, WordTranslationService(terms, noDictionary, suggestions, settings), audio, books = books, speech = speech)
+        val viewModel = FlashcardsViewModel(service, languages, settings, translator, noDictionary, WordTranslationService(terms, noDictionary, suggestions, settings), audio, books = books, speech = speech, lesson = lessonIds)
         setContent {
             IdiomikoTheme {
                 ProvideWindowWidth {
@@ -527,6 +531,48 @@ class FlashcardsScreenTest {
         onNodeWithTag("answer-mode-TYPE").performClick()
         waitUntil(timeoutMillis = 5_000) { onAllNodesWithTag("flashcard-typed").fetchSemanticsNodes().isNotEmpty() }
         save("FLASHCARD_PHONE_TYPE_SCREENSHOT")
+    }
+
+    /**
+     * Over a lesson only its words' cards come up, every one whether due or not, one answered Again coming back at the
+     * end; the answers are reviews, and the lesson's done once all are answered.
+     */
+    @Test
+    fun aLessonGoesOverItsOwnWordsCardsOnly() = runDesktopComposeUiTest(width = 1586, height = 1000) {
+        var casa = 0L
+        val viewModel = show(overLesson = true, moreTerms = { id ->
+            casa = terms.save(Term(languageId = id, text = "casa", textLc = "casa", status = TermStatus.NEW_1, translation = "дом", sentence = "A casa é grande."))
+            terms.save(Term(languageId = id, text = "mesa", textLc = "mesa", status = TermStatus.NEW_1, translation = "стол", sentence = "A mesa é velha."))
+        }, lesson = { listOf(termId, casa) })
+        val shown = mutableListOf<String>()
+        while (true) {
+            waitUntil(timeoutMillis = 5_000) { viewModel.state.value.card != null || viewModel.state.value.lessonDone }
+            val card = viewModel.state.value.card ?: break
+            shown += card.word
+            assertEquals(2, viewModel.state.value.sessionTotal, "the lesson's two cards, not the day's three")
+            // The first card is forgotten once and comes back after the other.
+            answerShown(if (shown.size == 1) "Again" else "Good")
+            waitUntil(timeoutMillis = 5_000) { viewModel.state.value.card?.word != card.word || viewModel.state.value.lessonDone || shown.size > 3 }
+            if (shown.size > 3) break
+        }
+        assertEquals(listOf("comprar", "casa", "comprar"), shown)
+        waitUntil(timeoutMillis = 5_000) { onAllNodesWithText("The lesson's cards are done").fetchSemanticsNodes().isNotEmpty() }
+        assertEquals(listOf(Rating.AGAIN, Rating.GOOD), runBlocking { service.reviews(termId) }.map { it.rating }.sorted(), "the answers are reviews")
+        // Gone over again, the lesson shows its cards though none is due now.
+        val again = FlashcardsViewModel(service, languages, settings, object : SentenceTranslator { override suspend fun translate(text: String, language: Language): String? = null },
+            object : OfflineDictionary {
+                override suspend fun isAvailable(dictionary: DictionaryId) = false
+                override suspend fun lookup(dictionary: DictionaryId, text: String) = error("not installed")
+            }, WordTranslationService(terms, object : OfflineDictionary {
+                override suspend fun isAvailable(dictionary: DictionaryId) = false
+                override suspend fun lookup(dictionary: DictionaryId, text: String) = error("not installed")
+            }, object : TermTranslationProvider {
+                override val name = "Fake"
+                override suspend fun suggestTranslation(text: String, language: Language): String? = null
+            }, settings), lesson = listOf(termId, casa))
+        waitUntil(timeoutMillis = 5_000) { again.state.value.card != null }
+        assertEquals("comprar", again.state.value.card?.word)
+        assertEquals(2, again.state.value.counts.total)
     }
 
     private fun ComposeUiTest.answerShown(rating: String) {
@@ -1103,7 +1149,7 @@ class FlashcardsScreenTest {
         show(overLesson = true)
         onNodeWithContentDescription("More actions").performClick()
         onNodeWithText("Delete card").performClick()
-        waitUntil(timeoutMillis = 5_000) { onAllNodesWithText("No cards are due").fetchSemanticsNodes().isNotEmpty() }
+        waitUntil(timeoutMillis = 5_000) { onAllNodesWithText("No cards for this lesson's words").fetchSemanticsNodes().isNotEmpty() }
         for (tag in listOf("study-more", "continue-reading")) assertEquals(0, onAllNodesWithTag(tag).fetchSemanticsNodes().size, tag)
         assertEquals(0, onAllNodesWithText("Previous card").fetchSemanticsNodes().size)
     }

@@ -6,6 +6,7 @@ import com.idiomiko.core.domain.service.SetupKind
 import com.idiomiko.core.ui.components.LocalPreparing
 import com.idiomiko.core.ui.navigation.LocalFlashcardsDialog
 import com.idiomiko.core.ui.navigation.LocalFlashcardsPanel
+import com.idiomiko.core.ui.navigation.LessonCards
 import com.idiomiko.core.ui.navigation.LocalStageCheck
 import com.idiomiko.core.domain.model.ReadingStage
 import androidx.compose.material.icons.filled.Close
@@ -136,7 +137,6 @@ import com.idiomiko.core.domain.service.SentenceAudioState
 import com.idiomiko.core.domain.service.SentenceAudio
 import org.koin.compose.getKoin
 import androidx.compose.runtime.collectAsState
-import com.idiomiko.core.ui.components.LocalFlashcardsDue
 import org.koin.compose.koinInject
 import com.idiomiko.core.domain.language.LanguageCodes
 import com.idiomiko.core.domain.morphology.Chinese
@@ -783,7 +783,8 @@ private fun ReadingBody(
             viewModel.refresh()
         }
     }
-    var flashcards by remember { mutableStateOf(false) }
+    // The page's words being learned whose flashcards the dialog goes over; null while it is closed.
+    var flashcards by remember { mutableStateOf<List<Long>?>(null) }
     val flashcardsDialog = LocalFlashcardsDialog.current
     val flashcardsPanel = LocalFlashcardsPanel.current
     val noLearning = tr("No words on this page are being learned")
@@ -798,8 +799,8 @@ private fun ReadingBody(
             }
             // The day's cards, as the Flashcards page has them.
             ReadingStage.FLASHCARDS -> when {
-                compact && flashcardsPanel != null -> inlineStage = InlineStage.Flashcards
-                flashcardsDialog != null -> flashcards = true
+                compact && flashcardsPanel != null -> inlineStage = InlineStage.Flashcards(viewModel.pageLearningTermIds())
+                flashcardsDialog != null -> flashcards = viewModel.pageLearningTermIds()
             }
             else -> Unit
         }
@@ -821,9 +822,9 @@ private fun ReadingBody(
             PracticeSetupDialog(PracticeSource.Page(book.id, state.pageNumber), onStart = { setup -> quizSetup = false; onPractice(setup) }, onDismiss = { quizSetup = false })
         }
     }
-    if (flashcards) {
+    flashcards?.let { termIds ->
         CompositionLocalProvider(LocalStageCheck provides stageCheck(state, ReadingStage.FLASHCARDS, viewModel::checkStage)) {
-            flashcardsDialog?.invoke { flashcards = false; viewModel.refresh() }
+            flashcardsDialog?.invoke(LessonCards(termIds, viewModel::lessonCardsDone)) { flashcards = null; viewModel.refresh() }
         }
     }
     // The story's, also while the lesson's questions stand in for it: the reading stage's words to mark.
@@ -1176,7 +1177,8 @@ private sealed interface InlineStage {
     class Words(val termIds: List<Long>) : InlineStage
     data object QuizSetup : InlineStage
     class Quiz(val setup: PracticeSetup) : InlineStage
-    data object Flashcards : InlineStage
+    /** The flashcards of the page's words being learned, [termIds]. */
+    class Flashcards(val termIds: List<Long>) : InlineStage
 }
 
 /** [stage] in the text's place; [onShow] moves on to another, from the quiz's choice to the quiz and back. */
@@ -1198,7 +1200,7 @@ private fun InlineStageView(
         is InlineStage.Quiz -> FreshViewModels {
             PracticeScreen(page, stage.setup, onNavigate = leave, onBack = onClose, dialog = true, onPractiseAgain = { onShow(InlineStage.QuizSetup) })
         }
-        InlineStage.Flashcards -> LocalFlashcardsPanel.current?.invoke(onClose)
+        is InlineStage.Flashcards -> LocalFlashcardsPanel.current?.invoke(LessonCards(stage.termIds, viewModel::lessonCardsDone), onClose)
     }
 }
 
@@ -1217,7 +1219,7 @@ private fun stageCheck(state: ReadingUiState, stage: ReadingStage, onCheck: () -
 private fun stageWaitsFor(state: ReadingUiState): String? {
     if (state.stage in state.stages) return null
     return when (state.stage) {
-        ReadingStage.FLASHCARDS -> tr("Answer all the flashcards first").takeIf { LocalFlashcardsDue.current > 0 }
+        ReadingStage.FLASHCARDS -> tr("Answer all the flashcards first").takeIf { state.lessonCardsDonePage != state.pageNumber && state.page.words.any { it.status.isLearning && it.termId != null } }
         ReadingStage.QUIZ -> tr("Finish the quiz first").takeIf { !state.quizFinished }
         else -> null
     }

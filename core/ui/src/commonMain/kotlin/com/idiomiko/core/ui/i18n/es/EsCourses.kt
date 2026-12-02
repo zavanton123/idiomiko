@@ -165,6 +165,8 @@ internal val esCourses: Map<String, String> = mapOf(
     "Suspend card" to "Suspender tarjeta",
     "Nothing to review right now" to "Ahora no hay nada que repasar",
     "All done for today" to "Listo por hoy",
+    "The lesson's cards are done" to "Las tarjetas de la lección están hechas",
+    "No cards for this lesson's words" to "No hay tarjetas para las palabras de esta lección",
     "No cards are due" to "No hay tarjetas pendientes",
     "A card you are learning comes back at {0}." to "Una tarjeta que estás aprendiendo vuelve a las {0}.",
     "You answered {0} cards. Come back tomorrow for more." to "Has respondido {0} tarjeta. Vuelve mañana para más.|Has respondido {0} tarjetas. Vuelve mañana para más.",

@@ -165,6 +165,8 @@ internal val plCourses: Map<String, String> = mapOf(
     "Suspend card" to "Wstrzymaj fiszkę",
     "Nothing to review right now" to "Teraz nie ma nic do powtórki",
     "All done for today" to "Na dziś wszystko",
+    "The lesson's cards are done" to "Fiszki z tej lekcji zrobione",
+    "No cards for this lesson's words" to "Brak fiszek dla słów z tej lekcji",
     "No cards are due" to "Brak fiszek do powtórki",
     "A card you are learning comes back at {0}." to "Fiszka w nauce wróci o {0}.",
     "You answered {0} cards. Come back tomorrow for more." to "Za tobą {0} fiszka. Wróć jutro po kolejne.|Za tobą {0} fiszki. Wróć jutro po kolejne.|Za tobą {0} fiszek. Wróć jutro po kolejne.",

@@ -165,6 +165,8 @@ internal val zhCourses: Map<String, String> = mapOf(
     "Suspend card" to "暂停卡片",
     "Nothing to review right now" to "现在没有需要复习的内容",
     "All done for today" to "今天的任务已完成",
+    "The lesson's cards are done" to "本课的卡片已完成",
+    "No cards for this lesson's words" to "本课的单词没有卡片",
     "No cards are due" to "没有待复习的卡片",
     "A card you are learning comes back at {0}." to "一张学习中的卡片将于 {0} 再次出现。",
     "You answered {0} cards. Come back tomorrow for more." to "你回答了 {0} 张卡片。明天再来继续吧。",

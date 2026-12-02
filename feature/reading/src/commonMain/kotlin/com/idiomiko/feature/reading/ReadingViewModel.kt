@@ -101,6 +101,8 @@ data class PopupState(val itemIndex: Int, val popup: TermPopup)
 data class ReadingUiState(
     /** Whether the page's practice has reached its result, which the Quiz stage waits for before it can be checked. */
     val quizFinished: Boolean = true,
+    /** The page whose words being learned had their flashcards all answered, which the Flashcards stage waits for. */
+    val lessonCardsDonePage: Int? = null,
     val loading: Boolean = true,
     /** Set while the text's words go into Anki. */
     val ankiProgress: AnkiProgress? = null,
@@ -1221,6 +1223,9 @@ class ReadingViewModel(
     }
 
     /** The page's words being learned, for its quiz and flashcards. */
+    /** Every flashcard of the page's words being learned was answered. */
+    fun lessonCardsDone() = _state.update { it.copy(lessonCardsDonePage = it.pageNumber) }
+
     fun pageLearningTermIds(): List<Long> = _state.value.page.words.filter { it.status.isLearning }.mapNotNull { it.termId }.distinct()
 }
 

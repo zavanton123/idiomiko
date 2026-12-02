@@ -165,6 +165,8 @@ internal val ruCourses: Map<String, String> = mapOf(
     "Suspend card" to "Приостановить карточку",
     "Nothing to review right now" to "Сейчас повторять нечего",
     "All done for today" to "На сегодня всё",
+    "The lesson's cards are done" to "Карточки урока пройдены",
+    "No cards for this lesson's words" to "Для слов этого урока нет карточек",
     "No cards are due" to "Нет карточек к повторению",
     "A card you are learning comes back at {0}." to "Изучаемая карточка вернётся в {0}.",
     "You answered {0} cards. Come back tomorrow for more." to "Вы ответили на {0} карточку. Возвращайтесь завтра за новыми.|Вы ответили на {0} карточки. Возвращайтесь завтра за новыми.|Вы ответили на {0} карточек. Возвращайтесь завтра за новыми.",
