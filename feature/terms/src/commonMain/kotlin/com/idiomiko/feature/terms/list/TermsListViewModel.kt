@@ -119,11 +119,12 @@ class TermsListViewModel(
     private val pageFlow = combine(filter, sort, page, pageSize) { f, s, p, size -> Base(TermListPage(emptyList(), 0), f, s, p, size) }
         .flatMapLatest { base -> terms.observeList(base.filter, base.sort, base.page * base.pageSize, base.pageSize).map { base.copy(page_ = it) } }
 
+    /** The overview's counts: of the language's words, or of the words given (a lesson's) when there are some. */
     @OptIn(ExperimentalCoroutinesApi::class)
     private fun count(min: TermStatus, max: TermStatus) = filter
-        .map { it.languageId }
+        .map { it.languageId to it.termIds }
         .distinctUntilChanged()
-        .flatMapLatest { languageId -> terms.observeList(TermListFilter(languageId = languageId, minStatus = min, maxStatus = max), TermListSort(), 0, 1) }
+        .flatMapLatest { (languageId, termIds) -> terms.observeList(TermListFilter(languageId = languageId, minStatus = min, maxStatus = max, termIds = termIds), TermListSort(), 0, 1) }
         .map { it.totalCount }
 
     private val counts = combine(

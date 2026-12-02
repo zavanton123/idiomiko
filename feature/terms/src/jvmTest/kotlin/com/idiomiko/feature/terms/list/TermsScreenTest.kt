@@ -266,12 +266,14 @@ class TermsScreenTest {
         System.getenv("TERMS_SCREENSHOT")?.let { ImageIO.write(onAllNodes(isRoot())[0].captureToImage().toAwtImage(), "png", File(it.replace(".png", "-dialog.png"))) }
     }
 
-    /** A reader's page opens on its words being learned; showing all words adds its known ones and stays on the page. */
+    /** A reader's page opens on its words being learned, counted in the overview; showing all words adds its known ones and stays on the page. */
     @Test
     fun aPageOpensOnItsLearningWords() = runDesktopComposeUiTest(width = 1586, height = 1000) {
         // gostar (known), comprar (learning 1) and pensar (learning 3) are on the page; produtos is not.
         show(termIds = listOf(1L, 2L, 5L))
         waitForList("comprar", "pensar", hidden = listOf("gostar", "produtos"))
+        // The overview counts the page's words only: one known and two learning, not the whole vocabulary's five.
+        waitUntil(timeoutMillis = 5_000) { shownIn("vocabulary-overview", "3") && shownIn("legend-known", "1") && shownIn("legend-learning", "2") }
         onAllNodesWithText("Clear filters")[0].performClick()
         waitForList("gostar", "comprar", "pensar", hidden = listOf("produtos"))
     }
