@@ -402,4 +402,8 @@ internal val elSettingsMore: Map<String, String> = mapOf(
     "Start again" to "Από την αρχή",
     "Play the next playlist" to "Αναπαραγωγή της επόμενης λίστας",
     "Count listening toward the daily goal" to "Να μετράει η ακρόαση στον ημερήσιο στόχο",
+    // Privacy (SettingsScreen.kt)
+    "Privacy" to "Απόρρητο",
+    "Share anonymous usage statistics" to "Κοινοποίηση ανώνυμων στατιστικών χρήσης",
+    "Counts of the screens you open and the steps you finish, without your account, words or texts, to show what to improve." to "Μετρά τις οθόνες που ανοίγετε και τα βήματα που ολοκληρώνετε, χωρίς τον λογαριασμό, τις λέξεις ή τα κείμενά σας, ώστε να φαίνεται τι χρειάζεται βελτίωση.",
 )

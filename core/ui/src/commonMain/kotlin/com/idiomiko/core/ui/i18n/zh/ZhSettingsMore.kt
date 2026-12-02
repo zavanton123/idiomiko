@@ -402,4 +402,8 @@ internal val zhSettingsMore: Map<String, String> = mapOf(
     "Start again" to "从头开始",
     "Play the next playlist" to "播放下一个播放列表",
     "Count listening toward the daily goal" to "将收听计入每日目标",
+    // Privacy (SettingsScreen.kt)
+    "Privacy" to "隐私",
+    "Share anonymous usage statistics" to "分享匿名使用统计",
+    "Counts of the screens you open and the steps you finish, without your account, words or texts, to show what to improve." to "统计你打开的页面和完成的步骤，不含你的账号、单词或文本，用于了解需要改进的地方。",
 )

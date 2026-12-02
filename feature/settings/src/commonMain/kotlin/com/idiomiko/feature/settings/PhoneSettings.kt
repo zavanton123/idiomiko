@@ -88,6 +88,7 @@ internal fun PhoneSettingsScreen(settings: UserSettings, viewModel: SettingsView
             ContentCard(tr("Display word statuses"), subtitle = null, icon = AppIcons.Visibility, dense = true, modifier = Modifier.testTag("word-statuses")) {
                 SwitchSetting(tr("Show learning levels"), description = tr("Statuses 1 to 4 for words being learned, and Ignored, rather than only New, Learning and Known."), checked = settings.showLearningLevels, dense = true) { v -> viewModel.update { it.copy(showLearningLevels = v) } }
             }
+            PrivacyCard(settings, viewModel, dense = true)
         }
     }
     if (themeSheet) {

@@ -402,4 +402,8 @@ internal val ruSettingsMore: Map<String, String> = mapOf(
     "Start again" to "Начать заново",
     "Play the next playlist" to "Включить следующий плейлист",
     "Count listening toward the daily goal" to "Засчитывать прослушивание в дневную цель",
+    // Privacy (SettingsScreen.kt)
+    "Privacy" to "Конфиденциальность",
+    "Share anonymous usage statistics" to "Отправлять анонимную статистику использования",
+    "Counts of the screens you open and the steps you finish, without your account, words or texts, to show what to improve." to "Считает открытые экраны и пройденные шаги без вашего аккаунта, слов и текстов, чтобы было видно, что улучшить.",
 )

@@ -402,4 +402,8 @@ internal val deSettingsMore: Map<String, String> = mapOf(
     "Start again" to "Von vorn beginnen",
     "Play the next playlist" to "Nächste Playlist abspielen",
     "Count listening toward the daily goal" to "Zuhören zum Tagesziel zählen",
+    // Privacy (SettingsScreen.kt)
+    "Privacy" to "Datenschutz",
+    "Share anonymous usage statistics" to "Anonyme Nutzungsstatistik teilen",
+    "Counts of the screens you open and the steps you finish, without your account, words or texts, to show what to improve." to "Zählt, welche Bildschirme du öffnest und welche Schritte du abschließt, ohne dein Konto, deine Wörter oder Texte, um zu zeigen, was sich verbessern lässt.",
 )

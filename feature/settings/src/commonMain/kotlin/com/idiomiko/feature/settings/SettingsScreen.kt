@@ -143,6 +143,7 @@ fun SettingsScreen(onNavigate: (Route) -> Unit, onBack: (() -> Unit)? = null, vi
                             AppearanceCard(settings, viewModel)
                             ReadingCard(settings, viewModel, onHoverFont = { hoveredFont = it })
                             WordStatusesCard(settings, viewModel)
+                            PrivacyCard(settings, viewModel)
                         }
                         Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(AppSpacing.xl)) {
                             PreviewCard(previewed)
@@ -153,6 +154,7 @@ fun SettingsScreen(onNavigate: (Route) -> Unit, onBack: (() -> Unit)? = null, vi
                     ReadingCard(settings, viewModel, onHoverFont = { hoveredFont = it })
                     PreviewCard(previewed)
                     WordStatusesCard(settings, viewModel)
+                    PrivacyCard(settings, viewModel)
                 }
             }
         }
@@ -261,6 +263,16 @@ private fun WordStatusesCard(settings: UserSettings, viewModel: SettingsViewMode
     ContentCard(tr("Display word statuses"), null, icon = AppIcons.Visibility, modifier = Modifier.testTag("word-statuses")) {
         SwitchSetting(tr("Show learning levels"), tr("Statuses 1 to 4 for words being learned, and Ignored, rather than only New, Learning and Known."), settings.showLearningLevels) { v ->
             viewModel.update { it.copy(showLearningLevels = v) }
+        }
+    }
+}
+
+/** Whether the app sends its anonymous usage counts. */
+@Composable
+internal fun PrivacyCard(settings: UserSettings, viewModel: SettingsViewModel, dense: Boolean = false) {
+    ContentCard(tr("Privacy"), null, icon = AppIcons.VerifiedUser, dense = dense, modifier = Modifier.testTag("privacy")) {
+        SwitchSetting(tr("Share anonymous usage statistics"), tr("Counts of the screens you open and the steps you finish, without your account, words or texts, to show what to improve."), settings.shareUsageStatistics, dense = dense) { v ->
+            viewModel.update { it.copy(shareUsageStatistics = v) }
         }
     }
 }

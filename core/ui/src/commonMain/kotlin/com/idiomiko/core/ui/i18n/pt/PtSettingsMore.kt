@@ -402,4 +402,8 @@ internal val ptSettingsMore: Map<String, String> = mapOf(
     "Start again" to "Começar de novo",
     "Play the next playlist" to "Tocar a próxima playlist",
     "Count listening toward the daily goal" to "Contar a escuta na meta diária",
+    // Privacy (SettingsScreen.kt)
+    "Privacy" to "Privacidade",
+    "Share anonymous usage statistics" to "Compartilhar estatísticas de uso anônimas",
+    "Counts of the screens you open and the steps you finish, without your account, words or texts, to show what to improve." to "Conta as telas que você abre e as etapas que conclui, sem sua conta, suas palavras ou seus textos, para mostrar o que melhorar.",
 )
