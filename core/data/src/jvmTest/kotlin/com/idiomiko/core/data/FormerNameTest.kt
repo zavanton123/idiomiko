@@ -4,31 +4,15 @@ import com.idiomiko.core.data.account.AccountClient
 import com.idiomiko.core.data.account.AccountServer
 import com.idiomiko.core.data.account.withCurrentAddress
 import com.idiomiko.core.data.settings.InMemorySecureStore
-import com.idiomiko.core.data.settings.desktopPreferences
 import com.idiomiko.sync.DeviceInfo
 import io.ktor.client.HttpClient
 import io.ktor.client.engine.mock.MockEngine
-import java.util.prefs.Preferences
 import kotlin.test.Test
 import kotlin.test.assertEquals
 import kotlin.test.assertNull
 
 /** What the app kept as Tayra Languages carries over to Idiomiko. */
 class FormerNameTest {
-    @Test
-    fun preferencesKeptUnderTheFormerNameAreCarriedOver() {
-        val root = Preferences.userRoot().node("idiomiko-test-${System.nanoTime()}")
-        try {
-            root.node("com/tayra/languages").put("theme", "dark")
-            assertEquals("dark", desktopPreferences(root).get("theme", null))
-
-            root.node("com/tayra/languages").put("theme", "light")
-            assertEquals("dark", desktopPreferences(root).get("theme", null), "carried over once, then the app's own win")
-        } finally {
-            root.removeNode()
-        }
-    }
-
     @Test
     fun aSignInAndSyncMadeAtTheFormerAddressCarryOver() {
         val secure = InMemorySecureStore()

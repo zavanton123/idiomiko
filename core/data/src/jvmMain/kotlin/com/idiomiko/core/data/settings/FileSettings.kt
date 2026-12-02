@@ -77,13 +77,5 @@ private fun save(values: Properties, file: File) {
     Files.move(temp.toPath(), target.toPath(), StandardCopyOption.REPLACE_EXISTING, StandardCopyOption.ATOMIC_MOVE)
 }
 
-/** The app's preferences; those of its former name, Tayra Languages, are carried over on first start. */
-fun desktopPreferences(root: Preferences = Preferences.userRoot()): Preferences {
-    val node = root.node("com/idiomiko")
-    if (node.keys().isEmpty() && root.nodeExists("com/tayra/languages")) {
-        val former = root.node("com/tayra/languages")
-        for (key in former.keys()) former.get(key, null)?.let { node.put(key, it) }
-        node.flush()
-    }
-    return node
-}
+/** The app's preferences. */
+fun desktopPreferences(): Preferences = Preferences.userRoot().node("com/idiomiko")
