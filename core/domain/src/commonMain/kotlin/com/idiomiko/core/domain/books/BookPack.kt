@@ -46,6 +46,14 @@ object BookPacks {
 
     val all: List<BookPack> = listOf(
         BookPack(
+            id = "books-fr",
+            languageCode = "fr",
+            title = "French",
+            summary = "Authentic texts from A1 to C2: children's picture books, Perrault's fairy tales, Wikipedia reads on France, and the stories and novels of Daudet, Maupassant, Verne, Leblanc, Voltaire, Flaubert, Hugo and Proust.",
+            url = "$BASE_URL/books-fr.sqlite.gzip",
+            downloadSize = 1_456_996,
+        ),
+        BookPack(
             id = "books-pt",
             languageCode = "pt",
             title = "Portuguese",

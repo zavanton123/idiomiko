@@ -1,0 +1,774 @@
+{
+  "language": "fr",
+  "books": [
+    {
+      "id": "fr-premieres-histoires",
+      "level": "A1",
+      "title": "Premières histoires",
+      "author": "StoryWeaver",
+      "summary": "Twenty very short picture-book stories for first readers: a turtle, a red raincoat, a bear cub who wants the moon and a cat who rescues a mouse.",
+      "url": "https://storyweaver.org.in/",
+      "license": "CC BY 4.0",
+      "tags": [
+        "children",
+        "story"
+      ],
+      "source": "storyweaver",
+      "files": [
+        "be6dedbbc4be81d943a92055206a9398",
+        "544e0a619c0fae23a45eed089938bcc2",
+        "cf1b6c084445c0892660737620e18231",
+        "f861c734534e08dc6d55b278cf96fd04",
+        "ce82c00e2e70cf1e52e571177f71aa53",
+        "ea174665c6b28bfc2f11edbebac97831",
+        "39d23a45ea7113b0bdd2e8445761991c",
+        "a79d7db19e6e5ae6737cdc9203c7ba59",
+        "e4368b192f94c1d4546758f66f07cfa6",
+        "97c08ed644255b7808a03a5da14d1b92",
+        "a27b8ac303da1a278889a73f68b6db15",
+        "fa61b8dd3cc4dcd2733a7bdafb755152",
+        "03bac40da635552f0650242887fce75d",
+        "63217e376f4df5f4575cfe61e2c768de",
+        "d22fd7927eee6b7630989a478ed57b08",
+        "1cf53856b957f2c7c03c6990a9c48277",
+        "21b4ec249843da6aae3c78c3d3612391",
+        "26b33aba160c58638990b6cf0e53a0ad",
+        "166de84e4fec6c7e03537c688ade7730",
+        "9307d4f16b0c2109d203a1508b9a81be"
+      ],
+      "drop": [
+        "^Disclaimer: .*\\n?",
+        "^This story: .*\\n?",
+        "^(Cover page|Page \\d+): .*\\n?",
+        "^Some rights reserved\\..*\\n?",
+        "^[^\\n]*\\(French\\)\\n\\n[^\\n]*\\n?",
+        "^This is a Level \\d book.*\\n?",
+        "^The (Concept|Project|Partners) .*\\n?",
+        "^Dédicace de .*\\n?",
+        "^(Story|Images?|Illustration) Attributions?:.*\\n?"
+      ],
+      "replace": [
+        [
+          "(\\A|\\)\\n\\n)([^\\n]*?(\\S[^\\n]{0,30}))\\n\\n\\3\\n\\n",
+          "\\1\\2\\n\\n"
+        ]
+      ]
+    },
+    {
+      "id": "fr-histoires-du-monde",
+      "level": "A2",
+      "title": "Histoires du monde entier",
+      "author": "StoryWeaver",
+      "summary": "Fifteen children's stories and folk tales from India and Africa, from Goldilocks to the king of the birds.",
+      "url": "https://storyweaver.org.in/",
+      "license": "CC BY 4.0",
+      "tags": [
+        "children",
+        "story",
+        "fables"
+      ],
+      "source": "storyweaver",
+      "files": [
+        "e5928db37255b7f43c09af6a2de8b85b",
+        "74efc0e01e89935d868f0aa060de4258",
+        "fa2864bb77cb7948e105ed89d2d3e510",
+        "abad2b8b1a898cc140f9eaa406abea21",
+        "463a4f2e5c9ec8403abdbeafd61a2187",
+        "c6e87d6e800da6418faf976963de9db1",
+        "f9865e3d5bdba31c391ceb3bc68f127e",
+        "19c24b8ff65a3f7ef7a64dfc49d45297",
+        "918dd264ac56fe47aa9b659027d57fbd",
+        "dd913700ab4e93f10ff177c53b244aea",
+        "afd77969731fd032023db86d2f85a9cd",
+        "aacac52fd344e1f61f1fdfa163d2c2f2",
+        "bfd7d00b689ece6506fb84f3091899b4",
+        "98a601b1fdd3b531aeb2fdac2f59cd90",
+        "ed1d3711720fd37a9bd4882c6ccf55ed"
+      ],
+      "drop": [
+        "^Disclaimer: .*\\n?",
+        "^This story: .*\\n?",
+        "^(Cover page|Page \\d+): .*\\n?",
+        "^Some rights reserved\\..*\\n?",
+        "^[^\\n]*\\(French\\)\\n\\n[^\\n]*\\n?",
+        "^This is a Level \\d book.*\\n?",
+        "^The (Concept|Project|Partners) .*\\n?",
+        "^Dédicace de .*\\n?",
+        "^(Story|Images?|Illustration) Attributions?:.*\\n?"
+      ],
+      "replace": [
+        [
+          "(\\A|\\)\\n\\n)([^\\n]*?(\\S[^\\n]{0,30}))\\n\\n\\3\\n\\n",
+          "\\1\\2\\n\\n"
+        ]
+      ]
+    },
+    {
+      "id": "fr-grandes-histoires",
+      "level": "A2",
+      "title": "Grandes histoires pour jeunes lecteurs",
+      "author": "StoryWeaver",
+      "summary": "Thirteen longer children's books: a runaway lion, an elephant bird, fireflies, butterflies and a trip into space.",
+      "url": "https://storyweaver.org.in/",
+      "license": "CC BY 4.0",
+      "tags": [
+        "children",
+        "story",
+        "nature"
+      ],
+      "source": "storyweaver",
+      "files": [
+        "f86656d29b6087ea1ba02fd9d3b509bb",
+        "340f22ea00e0c3f1ceb3cb74be4239f1",
+        "fc4427e0de04bc4134a0fb6dc8d7fcf2",
+        "0666e7481d82d796777f0d90d48a0622",
+        "a3d03be381729985bdb8031696cdd230",
+        "708aa756317ea8ab4c09efea54bf6786",
+        "7a4d3f06e06f09431512020a7217d427",
+        "2b55dc694cf3e3fad57bad7de3a94714",
+        "d2c0ab315d8fc4118adf3b28a8b6c900",
+        "9b56850e9d0d5ac2d2cbcd9719ad6abf",
+        "dfe8ef7b2782d989f4ce00c57f26fc9c",
+        "6dde33bfe9fe29f0da7e05cda27a1856",
+        "55ad16f6a5fafadc46d1a39d56495c4f"
+      ],
+      "drop": [
+        "^Disclaimer: .*\\n?",
+        "^This story: .*\\n?",
+        "^(Cover page|Page \\d+): .*\\n?",
+        "^Some rights reserved\\..*\\n?",
+        "^[^\\n]*\\(French\\)\\n\\n[^\\n]*\\n?",
+        "^This is a Level \\d book.*\\n?",
+        "^The (Concept|Project|Partners) .*\\n?",
+        "^Dédicace de .*\\n?",
+        "^(Story|Images?|Illustration) Attributions?:.*\\n?"
+      ],
+      "replace": [
+        [
+          "(\\A|\\)\\n\\n)([^\\n]*?(\\S[^\\n]{0,30}))\\n\\n\\3\\n\\n",
+          "\\1\\2\\n\\n"
+        ]
+      ]
+    },
+    {
+      "id": "fr-contes-perrault",
+      "level": "B1",
+      "title": "Contes de ma mère l’Oye",
+      "author": "Charles Perrault",
+      "summary": "Perrault's eight prose fairy tales of 1697, from Little Red Riding Hood and Cinderella to Puss in Boots and Tom Thumb.",
+      "url": "https://fr.wikisource.org/wiki/Contes_de_Perrault_(éd._1902)",
+      "license": "Public domain",
+      "tags": [
+        "fairy tales",
+        "children",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Contes de Perrault (éd. 1902)/Le petit Chaperon rouge",
+        "Contes de Perrault (éd. 1902)/La Barbe-Bleue",
+        "Contes de Perrault (éd. 1902)/Le maître Chat ou le Chat botté",
+        "Contes de Perrault (éd. 1902)/Cendrillon ou la petite Pantoufle de verre",
+        "Contes de Perrault (éd. 1902)/Les Fées",
+        "Contes de Perrault (éd. 1902)/La Belle au Bois dormant",
+        "Contes de Perrault (éd. 1902)/Le Petit Poucet",
+        "Contes de Perrault (éd. 1902)/Riquet à la Houppe"
+      ],
+      "drop": [
+        "^CONTE\\.\\n",
+        "^LES CONTES DE PERRAULT\\n\\n",
+        "^_{3,}\\n?"
+      ],
+      "replace": [
+        [
+          "﻿",
+          ""
+        ],
+        [
+          "\\A([^\\n]+)\\n\\n\\1\\n",
+          "\\1\\n"
+        ],
+        [
+          "([^\\n])\\n(?=[^\\n])",
+          "\\1 "
+        ]
+      ],
+      "append": "Source : Wikisource (https://fr.wikisource.org/wiki/Contes_de_Perrault_(éd._1902)). Œuvre du domaine public."
+    },
+    {
+      "id": "fr-malheurs-de-sophie",
+      "level": "B1",
+      "title": "Les malheurs de Sophie",
+      "author": "Comtesse de Ségur",
+      "summary": "The mischief of little Sophie in her family's country house, in the much-loved children's book of 1858.",
+      "url": "https://www.gutenberg.org/ebooks/15058",
+      "license": "Public domain",
+      "tags": [
+        "children",
+        "novel",
+        "classic"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 15058,
+      "from": "^I--La poupée de cire\\.$",
+      "to": "^End of (the )?Project Gutenberg",
+      "replace": [
+        [
+          "^--\\s*",
+          "— "
+        ],
+        [
+          " ?--+ ?",
+          " — "
+        ],
+        [
+          " — ([,.;:!?])",
+          " —\\1"
+        ],
+        [
+          "  +",
+          " "
+        ],
+        [
+          "_",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": "fr-france-articles",
+      "level": "B1",
+      "title": "La France en articles",
+      "author": "Wikipédia",
+      "summary": "Twenty-four short encyclopedia entries on France: Paris, its landmarks and regions, food, the Tour de France, history and famous people.",
+      "url": "https://fr.wikipedia.org/",
+      "license": "CC BY-SA 4.0",
+      "tags": [
+        "culture",
+        "travel",
+        "history"
+      ],
+      "source": "wikipedia",
+      "pages": [
+        "France",
+        "Paris",
+        "Tour Eiffel",
+        "Musée du Louvre",
+        "Mont-Saint-Michel",
+        "Château de Versailles",
+        "Châteaux de la Loire",
+        "Provence",
+        "Bretagne",
+        "Corse",
+        "Mont Blanc",
+        "Baguette (pain)",
+        "Croissant (viennoiserie)",
+        "Camembert de Normandie",
+        "Crêpe",
+        "Tour de France",
+        "Fête nationale française",
+        "Révolution française",
+        "Jeanne d'Arc",
+        "Napoléon Ier",
+        "Victor Hugo",
+        "Molière",
+        "Édith Piaf",
+        "Langue française"
+      ],
+      "append": "Source : Wikipédia, l’encyclopédie libre (https://fr.wikipedia.org/), introductions des articles cités, licence CC BY-SA 4.0.",
+      "replace": [
+        [
+          " \\(prononcé [^)]*?« province »\\)",
+          ""
+        ],
+        [
+          "\\s*;\\s*prononcer \\[brɛjs\\][^)]*\\)",
+          ")"
+        ],
+        [
+          "\\s*[\\[/][^\\]/\\n]*[ʁɑɔəɛʃʒŋɲˈχ][^\\]/\\n]*[\\]/]",
+          ""
+        ],
+        [
+          "\\(\\s*;\\s*",
+          "("
+        ],
+        [
+          "  +",
+          " "
+        ]
+      ]
+    },
+    {
+      "id": "fr-poil-de-carotte",
+      "level": "B2",
+      "title": "Poil de Carotte",
+      "author": "Jules Renard",
+      "summary": "Short scenes from the childhood of a red-haired boy and his unloving mother, in Jules Renard's classic of 1894.",
+      "url": "https://www.gutenberg.org/ebooks/4559",
+      "license": "Public domain",
+      "tags": [
+        "novel",
+        "classic",
+        "humour"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 4559,
+      "from": "^Les Poules$",
+      "to": "^TABLE$",
+      "replace": [
+        [
+          "^--\\s*",
+          "— "
+        ],
+        [
+          " ?--+ ?",
+          " — "
+        ],
+        [
+          " — ([,.;:!?])",
+          " —\\1"
+        ],
+        [
+          "  +",
+          " "
+        ],
+        [
+          "_",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": "fr-lettres-de-mon-moulin",
+      "level": "B2",
+      "title": "Lettres de mon moulin",
+      "author": "Alphonse Daudet",
+      "summary": "Stories and sketches of Provence written from an old windmill, with Monsieur Seguin's goat and the Pope's mule.",
+      "url": "https://www.gutenberg.org/ebooks/11770",
+      "license": "Public domain",
+      "tags": [
+        "short stories",
+        "classic"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 11770,
+      "from": "^AVANT-PROPOS$",
+      "to": "^TABLE$",
+      "replace": [
+        [
+          "^--\\s*",
+          "— "
+        ],
+        [
+          " ?--+ ?",
+          " — "
+        ],
+        [
+          " — ([,.;:!?])",
+          " —\\1"
+        ],
+        [
+          "  +",
+          " "
+        ],
+        [
+          "_",
+          ""
+        ]
+      ],
+      "drop": [
+        "^\\[Note \\d+:[^\\]]*\\]\\n?",
+        "\\[\\d+\\]"
+      ]
+    },
+    {
+      "id": "fr-maupassant-contes",
+      "level": "B2",
+      "title": "Contes du jour et de la nuit",
+      "author": "Guy de Maupassant",
+      "summary": "Twenty-one short stories of 1885, among them La Parure, the tale of a borrowed necklace.",
+      "url": "https://www.gutenberg.org/ebooks/14790",
+      "license": "Public domain",
+      "tags": [
+        "short stories",
+        "classic"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 14790,
+      "from": "^LE CRIME AU PÈRE BONIFACE$",
+      "to": "^TABLE DES MATIÈRES$",
+      "replace": [
+        [
+          "^--\\s*",
+          "— "
+        ],
+        [
+          " ?--+ ?",
+          " — "
+        ],
+        [
+          " — ([,.;:!?])",
+          " —\\1"
+        ],
+        [
+          "  +",
+          " "
+        ]
+      ]
+    },
+    {
+      "id": "fr-tour-du-monde",
+      "level": "B2",
+      "title": "Le tour du monde en quatre-vingts jours",
+      "author": "Jules Verne",
+      "summary": "Phileas Fogg bets that he can travel around the world in eighty days, in Jules Verne's adventure novel of 1873.",
+      "url": "https://www.gutenberg.org/ebooks/800",
+      "license": "Public domain",
+      "tags": [
+        "novel",
+        "adventure",
+        "travel",
+        "classic"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 800,
+      "from": "^I$",
+      "to": "^End of (the )?Project Gutenberg",
+      "replace": [
+        [
+          "^--\\s*",
+          "— "
+        ],
+        [
+          " ?--+ ?",
+          " — "
+        ],
+        [
+          " — ([,.;:!?])",
+          " —\\1"
+        ],
+        [
+          "  +",
+          " "
+        ]
+      ],
+      "drop": [
+        "^\\[\\d+\\] .*\\n?",
+        "\\[\\d+\\]"
+      ]
+    },
+    {
+      "id": "fr-arsene-lupin",
+      "level": "C1",
+      "title": "Arsène Lupin, gentleman-cambrioleur",
+      "author": "Maurice Leblanc",
+      "summary": "Nine adventures of the gentleman burglar Arsène Lupin, from his arrest on a liner to his duel with Herlock Sholmès.",
+      "url": "https://www.gutenberg.org/ebooks/32854",
+      "license": "Public domain",
+      "tags": [
+        "short stories",
+        "mystery",
+        "classic"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 32854,
+      "from": "^L'ARRESTATION D'ARSÈNE LUPIN$",
+      "to": "^TABLE DES MATIÈRES$",
+      "drop": [
+        "^-{4,}$"
+      ],
+      "replace": [
+        [
+          "^--\\s*",
+          "— "
+        ],
+        [
+          " ?--+ ?",
+          " — "
+        ],
+        [
+          " — ([,.;:!?])",
+          " —\\1"
+        ],
+        [
+          "  +",
+          " "
+        ]
+      ]
+    },
+    {
+      "id": "fr-candide",
+      "level": "C1",
+      "title": "Candide, ou l’optimisme",
+      "author": "Voltaire",
+      "summary": "Young Candide is thrown out of a castle and travels a cruel world, still told that all is for the best, in Voltaire's satire of 1759.",
+      "url": "https://www.gutenberg.org/ebooks/4650",
+      "license": "Public domain",
+      "tags": [
+        "novella",
+        "humour",
+        "classic"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 4650,
+      "from": "^CHAPITRE I\\. ",
+      "drop": [
+        "^\\[[0-9a-z]+\\] .*\\n?",
+        "\\[[0-9a-z]+\\]"
+      ],
+      "replace": [
+        [
+          "^--\\s*",
+          "— "
+        ],
+        [
+          " ?--+ ?",
+          " — "
+        ],
+        [
+          " — ([,.;:!?])",
+          " —\\1"
+        ],
+        [
+          "  +",
+          " "
+        ]
+      ]
+    },
+    {
+      "id": "fr-fables",
+      "level": "C1",
+      "title": "Fables choisies",
+      "author": "Jean de La Fontaine",
+      "summary": "Fifty of La Fontaine's best-known verse fables, from the cicada and the ant to the two pigeons.",
+      "url": "https://fr.wikisource.org/wiki/Fables_de_La_Fontaine_(éd._1874)",
+      "license": "Public domain",
+      "tags": [
+        "fables",
+        "poetry",
+        "animals",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Fables de La Fontaine (éd. 1874)/La Cigale et la Fourmi",
+        "Fables de La Fontaine (éd. 1874)/Le Corbeau et le Renard",
+        "Fables de La Fontaine (éd. 1874)/La Grenouille qui se veut faire aussi grosse que le Bœuf",
+        "Fables de La Fontaine (éd. 1874)/Le Loup et le Chien",
+        "Fables de La Fontaine (éd. 1874)/Le Rat de Ville, et le Rat des Champs",
+        "Fables de La Fontaine (éd. 1874)/Le Loup et l’Agneau",
+        "Fables de La Fontaine (éd. 1874)/Le Renard et la Cigogne",
+        "Fables de La Fontaine (éd. 1874)/La Mort et le Bûcheron",
+        "Fables de La Fontaine (éd. 1874)/Le Chêne et le Roseau",
+        "Fables de La Fontaine (éd. 1874)/Conseil tenu par les Rats",
+        "Fables de La Fontaine (éd. 1874)/Le Lion et le Rat",
+        "Fables de La Fontaine (éd. 1874)/La Colombe et la Fourmi",
+        "Fables de La Fontaine (éd. 1874)/Le Lièvre et les Grenouilles",
+        "Fables de La Fontaine (éd. 1874)/Le Coq et le Renard",
+        "Fables de La Fontaine (éd. 1874)/Le Meunier, son Fils, et l’Âne",
+        "Fables de La Fontaine (éd. 1874)/Les Grenouilles qui demandent un Roi",
+        "Fables de La Fontaine (éd. 1874)/Le Renard et le Bouc",
+        "Fables de La Fontaine (éd. 1874)/Le Loup devenu Berger",
+        "Fables de La Fontaine (éd. 1874)/Le Renard et les Raisins",
+        "Fables de La Fontaine (éd. 1874)/Le Lion devenu vieux",
+        "Fables de La Fontaine (éd. 1874)/Le Lion amoureux",
+        "Fables de La Fontaine (éd. 1874)/La Mouche et la Fourmi",
+        "Fables de La Fontaine (éd. 1874)/Le Jardinier et son Seigneur",
+        "Fables de La Fontaine (éd. 1874)/Le Geai paré des plumes du Paon",
+        "Fables de La Fontaine (éd. 1874)/Le Loup, la Chèvre et le Chevreau",
+        "Fables de La Fontaine (éd. 1874)/L’Alouette et ses petits, avec le Maître d’un champ",
+        "Fables de La Fontaine (éd. 1874)/Le Pot de terre et le Pot de fer",
+        "Fables de La Fontaine (éd. 1874)/Le petit Poisson et le Pêcheur",
+        "Fables de La Fontaine (éd. 1874)/Le Laboureur et ses enfants",
+        "Fables de La Fontaine (éd. 1874)/La Poule aux œufs d’or",
+        "Fables de La Fontaine (éd. 1874)/L’Âne vêtu de la peau du Lion",
+        "Fables de La Fontaine (éd. 1874)/Le Lièvre et la Tortue",
+        "Fables de La Fontaine (éd. 1874)/Phébus et Borée",
+        "Fables de La Fontaine (éd. 1874)/Le Villageois et le Serpent",
+        "Fables de La Fontaine (éd. 1874)/Le Charretier embourbé",
+        "Fables de La Fontaine (éd. 1874)/Les Animaux malades de la peste",
+        "Fables de La Fontaine (éd. 1874)/Le Héron",
+        "Fables de La Fontaine (éd. 1874)/La Fille",
+        "Fables de La Fontaine (éd. 1874)/La Laitière et le Pot au lait",
+        "Fables de La Fontaine (éd. 1874)/Le Chat, la Belette, et le petit Lapin",
+        "Fables de La Fontaine (éd. 1874)/Le Coche et la Mouche",
+        "Fables de La Fontaine (éd. 1874)/Le Savetier et le Financier",
+        "Fables de La Fontaine (éd. 1874)/L’Ours et l’Amateur des Jardins",
+        "Fables de La Fontaine (éd. 1874)/Les deux Amis",
+        "Fables de La Fontaine (éd. 1874)/Les deux Pigeons",
+        "Fables de La Fontaine (éd. 1874)/L’Huître et les Plaideurs",
+        "Fables de La Fontaine (éd. 1874)/Le Gland et la Citrouille",
+        "Fables de La Fontaine (éd. 1874)/La Tortue et les deux Canards",
+        "Fables de La Fontaine (éd. 1874)/Le Vieillard et les trois jeunes Hommes",
+        "Fables de La Fontaine (éd. 1874)/Le Chat et les deux Moineaux"
+      ],
+      "append": "Source : Wikisource (https://fr.wikisource.org/wiki/Fables_de_La_Fontaine_(éd._1874)). Œuvre du domaine public.",
+      "replace": [
+        [
+          "[﻿‌]",
+          ""
+        ],
+        [
+          "^LIVRE [^\\n]+\\n\\n",
+          ""
+        ],
+        [
+          "^([^\\n]+)\\n\\n[IVXL]+\\n\\n",
+          "@@\\1@@\\n\\n"
+        ],
+        [
+          "(@@\\n\\n)(?:[^\\na-zà-öø-ÿœ]+\\n\\n)+",
+          "\\1"
+        ],
+        [
+          "\\n\\n",
+          "\n"
+        ],
+        [
+          "\\n?@@([^@\\n]+)@@\\n",
+          "\\n\\n\\1\\n\\n"
+        ]
+      ]
+    },
+    {
+      "id": "fr-trois-contes",
+      "level": "C1",
+      "title": "Trois contes",
+      "author": "Gustave Flaubert",
+      "summary": "Flaubert's three tales of 1877: the faithful servant Félicité and her parrot, Saint Julian, and Herodias.",
+      "url": "https://www.gutenberg.org/ebooks/12065",
+      "license": "Public domain",
+      "tags": [
+        "short stories",
+        "classic"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 12065,
+      "from": "^UN COEUR SIMPLE$",
+      "replace": [
+        [
+          "^--\\s*",
+          "— "
+        ],
+        [
+          " ?--+ ?",
+          " — "
+        ],
+        [
+          " — ([,.;:!?])",
+          " —\\1"
+        ],
+        [
+          "  +",
+          " "
+        ]
+      ]
+    },
+    {
+      "id": "fr-grand-meaulnes",
+      "level": "C1",
+      "title": "Le grand Meaulnes",
+      "author": "Alain-Fournier",
+      "summary": "A schoolboy stumbles on a mysterious party in a lost manor and spends his youth searching for it, in the novel of 1913.",
+      "url": "https://www.gutenberg.org/ebooks/5781",
+      "license": "Public domain",
+      "tags": [
+        "novel",
+        "classic"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 5781,
+      "from": "^PREMIÈRE PARTIE$",
+      "to": "^TABLE DES MATIÈRES$",
+      "replace": [
+        [
+          "^--\\s*",
+          "— "
+        ],
+        [
+          " ?--+ ?",
+          " — "
+        ],
+        [
+          " — ([,.;:!?])",
+          " —\\1"
+        ],
+        [
+          "  +",
+          " "
+        ]
+      ]
+    },
+    {
+      "id": "fr-miserables-fantine",
+      "level": "C2",
+      "title": "Les Misérables : Fantine",
+      "author": "Victor Hugo",
+      "summary": "The first part of Les Misérables (1862): the good bishop, the convict Jean Valjean, and the sad story of Fantine.",
+      "url": "https://www.gutenberg.org/ebooks/17489",
+      "license": "Public domain",
+      "tags": [
+        "novel",
+        "classic",
+        "history"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 17489,
+      "from": "^Livre premier--Un juste\\n\\nChapitre I$",
+      "replace": [
+        [
+          "^--\\s*",
+          "— "
+        ],
+        [
+          " ?--+ ?",
+          " — "
+        ],
+        [
+          " — ([,.;:!?])",
+          " —\\1"
+        ],
+        [
+          "  +",
+          " "
+        ]
+      ]
+    },
+    {
+      "id": "fr-combray",
+      "level": "C2",
+      "title": "Du côté de chez Swann : Combray",
+      "author": "Marcel Proust",
+      "summary": "Combray, the opening of In Search of Lost Time (1913): a childhood in a country town, a goodnight kiss and the madeleine.",
+      "url": "https://www.gutenberg.org/ebooks/2650",
+      "license": "Public domain",
+      "tags": [
+        "novel",
+        "classic"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 2650,
+      "from": "^PREMIÈRE PARTIE COMBRAY$",
+      "to": "^DEUXIÈME PARTIE",
+      "replace": [
+        [
+          "^--\\s*",
+          "— "
+        ],
+        [
+          " ?--+ ?",
+          " — "
+        ],
+        [
+          " — ([,.;:!?])",
+          " —\\1"
+        ],
+        [
+          "  +",
+          " "
+        ]
+      ]
+    }
+  ]
+}
