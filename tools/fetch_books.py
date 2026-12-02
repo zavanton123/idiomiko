@@ -14,6 +14,7 @@ book's "site" names another, such as "wikisource.org" for languages without a Wi
   {"source": "storyweaver", "files": ["8f1279cf…", ...]}  StoryWeaver picture books (CC BY 4.0) from
       data/storyweaver/<code>.tsv, as cached by tools/build_storyweaver_index.py, one after another with their credits
   {"source": "url", "text_url": "https://…", "format": "text" | "html"}  any other free text, its licence named in the book
+      ("text_urls": [...] joins several pages, such as a work split into one page per chapter)
   {"source": "machado", "file": "contos/macn005.txt", "story": "A cartomante"}  the Machado de Assis
       corpus of machado.mec.gov.br (public domain) as packaged by NLTK; "story" picks one story of a
       collection by its title, "part": "romance" takes a whole novel after its front matter
@@ -427,6 +428,8 @@ def text_for(book):
     if source == "storyweaver":
         return storyweaver(book["files"])
     if source == "url":
+        if "text_urls" in book:
+            return "\n\n".join(from_url(u, book.get("format", "text")) for u in book["text_urls"])
         return from_url(book["text_url"], book.get("format", "text"))
     raise RuntimeError(f"unknown source {source!r}")
 
