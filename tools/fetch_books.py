@@ -63,11 +63,15 @@ def fetch(url, retries=4):
         time.sleep(2 * (attempt + 1))
 
 
-def cached(url):
-    os.makedirs(CACHE, exist_ok=True)
+def cache_path(url):
     # A hash of the whole address keeps pages apart whose names differ only early on (long non-Latin titles).
     name = hashlib.sha1(url.encode("utf-8")).hexdigest()[:16] + "_" + re.sub(r"[^A-Za-z0-9_.-]+", "_", url)[-100:]
-    path = os.path.join(CACHE, name)
+    return os.path.join(CACHE, name)
+
+
+def cached(url):
+    os.makedirs(CACHE, exist_ok=True)
+    path = cache_path(url)
     if os.path.exists(path):
         return open(path, "rb").read()
     data = fetch(url)
@@ -124,9 +128,20 @@ class WikiText(HTMLParser):
         return text.strip()
 
 
-def wiki_api(site, params):
+def wiki_api(site, params, tries=6):
+    """A MediaWiki API reply. A rate limit or a reply that is not JSON is not kept: it is fetched again after a pause."""
     query = urllib.parse.urlencode({**params, "format": "json"})
-    return json.loads(cached(f"https://{site}/w/api.php?{query}"))
+    url = f"https://{site}/w/api.php?{query}"
+    for attempt in range(tries):
+        try:
+            reply = json.loads(cached(url))
+            if not (isinstance(reply, dict) and reply.get("error", {}).get("code") in ("ratelimited", "maxlag", "readonly", "internal_api_error_DBQueryError")):
+                return reply
+        except ValueError:
+            pass
+        os.remove(cache_path(url))
+        time.sleep(10 * (attempt + 1))
+    raise RuntimeError(f"{site}: no usable reply after {tries} tries for {params}")
 
 
 def wiki_page_text(site, page, heading=True):
@@ -299,7 +314,8 @@ def gutenberg(book_id, lines=False):
     if not start or not end:
         raise RuntimeError(f"Gutenberg {book_id}: no START/END lines")
     body = text[start.end():end.start()]
-    body = re.sub(r"\[Illustration[^\]]*\]", "", body)
+    body = re.sub(r"\[[^\]\n]{0,20}(?i:illustr|ilustr|abbildung|afbeelding|kuva|kép)[^\]]*\]", "", body)
+    body = re.sub(r"^\s*End of (the )?Project Gutenberg.*$", "", body, flags=re.MULTILINE | re.IGNORECASE)
     body = re.sub(r"^Note: Project Gutenberg also has.*(\n.+)*", "", body, flags=re.MULTILINE)
     body = re.sub(r"^Images of the original pages.*(\n.+)*", "", body, flags=re.MULTILINE)
     body = re.sub(r"(?<![\w_])_(?=\S)([^_\n]+(?:\n[^_\n]+)*?)(?<=\S)_(?![\w_])", r"\1", body)
