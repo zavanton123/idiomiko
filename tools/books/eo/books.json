@@ -1,0 +1,1079 @@
+{
+  "language": "eo",
+  "books": [
+    {
+      "id": "eo-ekzercoj",
+      "level": "A2",
+      "title": "Ekzercoj de la Fundamento",
+      "author": "L. L. Zamenhof",
+      "summary": "Zamenhof's own graded exercises from 1894 that teach the whole language step by step, in short everyday sentences.",
+      "url": "https://www.gutenberg.org/ebooks/8224",
+      "license": "Public domain",
+      "tags": [
+        "nonfiction",
+        "classic"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 8224,
+      "from": "^EKZERCOJ$",
+      "to": "^II\\n\\nFABELOJ KAJ LEGENDOJ",
+      "replace": [
+        [
+          "cx",
+          "ĉ"
+        ],
+        [
+          "gx",
+          "ĝ"
+        ],
+        [
+          "hx",
+          "ĥ"
+        ],
+        [
+          "jx",
+          "ĵ"
+        ],
+        [
+          "sx",
+          "ŝ"
+        ],
+        [
+          "ux",
+          "ŭ"
+        ],
+        [
+          "Cx",
+          "Ĉ"
+        ],
+        [
+          "Gx",
+          "Ĝ"
+        ],
+        [
+          "Hx",
+          "Ĥ"
+        ],
+        [
+          "Jx",
+          "Ĵ"
+        ],
+        [
+          "Sx",
+          "Ŝ"
+        ],
+        [
+          "Ux",
+          "Ŭ"
+        ],
+        [
+          "CX",
+          "Ĉ"
+        ],
+        [
+          "GX",
+          "Ĝ"
+        ],
+        [
+          "HX",
+          "Ĥ"
+        ],
+        [
+          "JX",
+          "Ĵ"
+        ],
+        [
+          "SX",
+          "Ŝ"
+        ],
+        [
+          "UX",
+          "Ŭ"
+        ],
+        [
+          "^--\\s*",
+          "— "
+        ],
+        [
+          " ?--+ ?",
+          " — "
+        ],
+        [
+          " — ([,.;:!?])",
+          " —\\1"
+        ],
+        [
+          "  +",
+          " "
+        ],
+        [
+          "perla oreloj",
+          "per la oreloj"
+        ],
+        [
+          " +([:;!?])",
+          "\\1"
+        ],
+        [
+          "_",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": "eo-fabeloj-andersen",
+      "level": "B1",
+      "title": "Fabeloj de Andersen",
+      "author": "Hans Christian Andersen",
+      "summary": "Twenty-three of Andersen's best-loved fairy tales, from the little mermaid to the snow queen, in Zamenhof's own translation.",
+      "url": "https://eo.wikisource.org/wiki/Fabeloj_de_Andersen_(Zamenhof)",
+      "license": "Public domain",
+      "tags": [
+        "fairy tales",
+        "children",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Fabeloj de Andersen (Zamenhof)/Fajrilo",
+        "Fabeloj de Andersen (Zamenhof)/Malgranda Niko kaj granda Niko",
+        "Fabeloj de Andersen (Zamenhof)/Reĝidino sur pizo",
+        "Fabeloj de Andersen (Zamenhof)/Floroj de la malgranda Ida",
+        "Fabeloj de Andersen (Zamenhof)/Elinjo-Fingreto",
+        "Fabeloj de Andersen (Zamenhof)/Malbonkonduta knabo",
+        "Fabeloj de Andersen (Zamenhof)/La virineto de maro",
+        "Fabeloj de Andersen (Zamenhof)/La novaj vestoj de la Reĝo",
+        "Fabeloj de Andersen (Zamenhof)/Persista stana soldato",
+        "Fabeloj de Andersen (Zamenhof)/Sovaĝaj cignoj",
+        "Fabeloj de Andersen (Zamenhof)/Fluganta Kofro",
+        "Fabeloj de Andersen (Zamenhof)/Cikonioj",
+        "Fabeloj de Andersen (Zamenhof)/La najtingalo",
+        "Fabeloj de Andersen (Zamenhof)/Gefianĉoj",
+        "Fabeloj de Andersen (Zamenhof)/La malbela anasido",
+        "Fabeloj de Andersen (Zamenhof)/Abio",
+        "Fabeloj de Andersen (Zamenhof)/Neĝa Reĝino",
+        "Fabeloj de Andersen (Zamenhof)/Paŝtisto de porkoj",
+        "Fabeloj de Andersen (Zamenhof)/Knabineto kun alumetoj",
+        "Fabeloj de Andersen (Zamenhof)/Ruĝaj ŝuoj",
+        "Fabeloj de Andersen (Zamenhof)/Avineto",
+        "Fabeloj de Andersen (Zamenhof)/Feliĉa familio",
+        "Fabeloj de Andersen (Zamenhof)/Guto da akvo"
+      ],
+      "append": "Fonto: Vikifontaro (https://eo.wikisource.org/wiki/Fabeloj_de_Andersen_(Zamenhof)), tradukis L. L. Zamenhof. Verko en publika havaĵo.",
+      "replace": [
+        [
+          "autaŭ",
+          "antaŭ"
+        ],
+        [
+          "tranŝ montojn",
+          "trans montojn"
+        ],
+        [
+          "\\baudŭ\\b",
+          "aŭdu"
+        ],
+        [
+          "havuvs grandsinujoran",
+          "havus grandsinjoran"
+        ],
+        [
+          "\\bvolaŝ\\b",
+          "volas"
+        ],
+        [
+          "ŝaumo",
+          "ŝaŭmo"
+        ],
+        [
+          "manĝajo",
+          "manĝaĵo"
+        ],
+        [
+          "teksila por mi",
+          "teksita por mi"
+        ],
+        [
+          "srandan sumon",
+          "grandan sumon"
+        ],
+        [
+          "sia olico",
+          "sia ofico"
+        ],
+        [
+          "la helan desegnon",
+          "la belan desegnon"
+        ],
+        [
+          "La rego donacis",
+          "La reĝo donacis"
+        ],
+        [
+          "([^\\n.!?:;\"“”»’…])\\n(?=[^\\n])",
+          "\\1 "
+        ],
+        [
+          "([^\\n])\\n(?=[^\\n])",
+          "\\1\\n\\n"
+        ],
+        [
+          "« ",
+          "«"
+        ],
+        [
+          " »",
+          "»"
+        ],
+        [
+          "»(?=\\w)",
+          "» "
+        ],
+        [
+          " +([:;!?])",
+          "\\1"
+        ],
+        [
+          "  +",
+          " "
+        ]
+      ]
+    },
+    {
+      "id": "eo-esperantujo",
+      "level": "B1",
+      "title": "Esperantujo en artikoloj",
+      "author": "Vikipedio",
+      "summary": "Short encyclopedia entries on Esperanto itself: Zamenhof, the first book, the green star, the world congresses, Esperanto literature and culture.",
+      "url": "https://eo.wikipedia.org/",
+      "license": "CC BY-SA 4.0",
+      "tags": [
+        "culture",
+        "history",
+        "nonfiction"
+      ],
+      "source": "wikipedia",
+      "pages": [
+        "Esperanto",
+        "L. L. Zamenhof",
+        "Klara Zamenhof",
+        "Bjalistoko",
+        "Volapuko",
+        "Unua Libro",
+        "Fundamento de Esperanto",
+        "Akademio de Esperanto",
+        "Plena Ilustrita Vortaro de Esperanto",
+        "Plena Manlibro de Esperanta Gramatiko",
+        "Esperanto-movado",
+        "Universala Esperanto-Asocio",
+        "Hector Hodler",
+        "Universala Kongreso de Esperanto",
+        "Internacia Junulara Kongreso",
+        "Tutmonda Esperantista Junulara Organizo",
+        "Manifesto de Prago",
+        "Esperanto-flago",
+        "Verda stelo",
+        "La Espero",
+        "Samideano",
+        "Fina Venko",
+        "Zamenhofa Tago",
+        "Esperantujo",
+        "Pasporta Servo",
+        "Denaskaj Esperanto-parolantoj",
+        "Esperanto-kulturo",
+        "Esperanta literaturo",
+        "Kazimierz Bein",
+        "Julio Baghy",
+        "Kálmán Kalocsay",
+        "William Auld",
+        "Gerda malaperis!",
+        "Monato",
+        "Esperanto-muziko",
+        "Esperanto-muzeo",
+        "Vikipedio en Esperanto",
+        "Lernu!",
+        "Duolingo"
+      ],
+      "append": "Fonto: Vikipedio, la libera enciklopedio (https://eo.wikipedia.org/), enkondukoj de la cititaj artikoloj, permesilo CC BY-SA 4.0.",
+      "drop": [
+        "^ .*\\n?"
+      ],
+      "replace": [
+        [
+          " ?(IFA: ?)?\\[[^\\]\\n]*[ˈʲɨɔɒɟːʧ][^\\]\\n]*\\]",
+          ""
+        ],
+        [
+          " \\[ŭiljam old\\]",
+          ""
+        ],
+        [
+          "\\(\\s*;\\s*",
+          "("
+        ],
+        [
+          "([^\\n])\\n(?=[^\\n])",
+          "\\1\\n\\n"
+        ],
+        [
+          "  +",
+          " "
+        ]
+      ]
+    },
+    {
+      "id": "eo-karavano",
+      "level": "B1",
+      "title": "La karavano",
+      "author": "Wilhelm Hauff",
+      "summary": "Merchants crossing the desert tell each other oriental fairy tales, Caliph Stork and Little Muck among them, in Hauff's collection of 1826.",
+      "url": "https://www.gutenberg.org/ebooks/22070",
+      "license": "Public domain",
+      "tags": [
+        "fairy tales",
+        "classic"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 22070,
+      "from": "^LA KARAVANO\\.$",
+      "drop": [
+        "^\\[\\d+\\] .*\\n?",
+        "\\[\\d+\\]"
+      ],
+      "replace": [
+        [
+          "^--\\s*",
+          "— "
+        ],
+        [
+          " ?--+ ?",
+          " — "
+        ],
+        [
+          " — ([,.;:!?])",
+          " —\\1"
+        ],
+        [
+          "  +",
+          " "
+        ],
+        [
+          "_",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": "eo-alicio",
+      "level": "B2",
+      "title": "La aventuroj de Alicio en Mirlando",
+      "author": "Lewis Carroll",
+      "summary": "Alice falls down a rabbit hole into a world of talking animals and mad tea parties, in E. L. Kearney's translation of 1910.",
+      "url": "https://www.gutenberg.org/ebooks/17482",
+      "license": "Public domain",
+      "tags": [
+        "novel",
+        "children",
+        "humour",
+        "classic"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 17482,
+      "from": "^CXAPITRO I$",
+      "drop": [
+        "^\\[Ilustra[^\\]]*\\]\\n?",
+        "^\\[\\d+\\] .*\\n?",
+        "\\[\\d+\\]"
+      ],
+      "replace": [
+        [
+          "cx",
+          "ĉ"
+        ],
+        [
+          "gx",
+          "ĝ"
+        ],
+        [
+          "hx",
+          "ĥ"
+        ],
+        [
+          "jx",
+          "ĵ"
+        ],
+        [
+          "sx",
+          "ŝ"
+        ],
+        [
+          "ux",
+          "ŭ"
+        ],
+        [
+          "Cx",
+          "Ĉ"
+        ],
+        [
+          "Gx",
+          "Ĝ"
+        ],
+        [
+          "Hx",
+          "Ĥ"
+        ],
+        [
+          "Jx",
+          "Ĵ"
+        ],
+        [
+          "Sx",
+          "Ŝ"
+        ],
+        [
+          "Ux",
+          "Ŭ"
+        ],
+        [
+          "CX",
+          "Ĉ"
+        ],
+        [
+          "GX",
+          "Ĝ"
+        ],
+        [
+          "HX",
+          "Ĥ"
+        ],
+        [
+          "JX",
+          "Ĵ"
+        ],
+        [
+          "SX",
+          "Ŝ"
+        ],
+        [
+          "UX",
+          "Ŭ"
+        ],
+        [
+          "^--\\s*",
+          "— "
+        ],
+        [
+          " ?--+ ?",
+          " — "
+        ],
+        [
+          " — ([,.;:!?])",
+          " —\\1"
+        ],
+        [
+          "  +",
+          " "
+        ],
+        [
+          "_",
+          ""
+        ],
+        [
+          " \\(se vi volas vidi kiel, vidu la ilustraĵon sur paĝo 120 \\[[^\\]]*\\]\\)",
+          ""
+        ]
+      ],
+      "to": "^\\[En la libro mem, la piednotoj"
+    },
+    {
+      "id": "eo-tri-noveloj",
+      "level": "B2",
+      "title": "Tri noveloj",
+      "author": "Aleksandr Puŝkin",
+      "summary": "Pushkin's Queen of Spades, The Snowstorm and The Shot, three Russian tales of gambling, chance and honour.",
+      "url": "https://www.gutenberg.org/ebooks/63105",
+      "license": "Public domain",
+      "tags": [
+        "short stories",
+        "classic"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 63105,
+      "from": "^PIKREĜINO$",
+      "to": "^Piednotoj$",
+      "drop": [
+        "^\\[\\d+\\] .*\\n?",
+        "\\[\\d+\\]"
+      ],
+      "replace": [
+        [
+          "^--\\s*",
+          "— "
+        ],
+        [
+          " ?--+ ?",
+          " — "
+        ],
+        [
+          " — ([,.;:!?])",
+          " —\\1"
+        ],
+        [
+          "  +",
+          " "
+        ],
+        [
+          "_",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": "eo-perdita-kaj-retrovita",
+      "level": "B2",
+      "title": "Perdita kaj retrovita",
+      "author": "Émile Boirac",
+      "summary": "An original Esperanto fairy tale of a proud king, a witch's curse and a lost prince, told by one of the language's pioneers.",
+      "url": "https://www.gutenberg.org/ebooks/74344",
+      "license": "Public domain",
+      "tags": [
+        "fairy tales",
+        "story",
+        "classic"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 74344,
+      "from": "^PERDITA KAJ RETROVITA$",
+      "to": "^Presa Esperantista Societo, 33",
+      "drop": [
+        "^\\[\\d+\\] .*\\n?",
+        "\\[\\d+\\]"
+      ],
+      "replace": [
+        [
+          "\\+([^+\\n]+)\\+",
+          "\\1"
+        ],
+        [
+          "^--\\s*",
+          "— "
+        ],
+        [
+          " ?--+ ?",
+          " — "
+        ],
+        [
+          " — ([,.;:!?])",
+          " —\\1"
+        ],
+        [
+          "  +",
+          " "
+        ],
+        [
+          "_",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": "eo-orientaj-fabeloj",
+      "level": "B2",
+      "title": "Orientaj fabeloj",
+      "author": "Vlas Doroŝeviĉ",
+      "summary": "Witty satirical fables set at the court of Harun al-Rashid, where Truth keeps trying to get into the palace.",
+      "url": "https://www.gutenberg.org/ebooks/74405",
+      "license": "Public domain",
+      "tags": [
+        "fables",
+        "humour",
+        "classic"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 74405,
+      "from": "^LA FABELO PRI FABELO$",
+      "to": "^ALDONO$",
+      "drop": [
+        "^\\[\\d+\\] .*\\n?",
+        "\\[\\d+\\]"
+      ],
+      "replace": [
+        [
+          "^--\\s*",
+          "— "
+        ],
+        [
+          " ?--+ ?",
+          " — "
+        ],
+        [
+          " — ([,.;:!?])",
+          " —\\1"
+        ],
+        [
+          "  +",
+          " "
+        ],
+        [
+          "_",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": "eo-taglibro",
+      "level": "B2",
+      "title": "Taglibro de vilaĝ-pedelo",
+      "author": "Steen Steensen Blicher",
+      "summary": "The diary of a Danish village clerk who loves a noble lady above his station, a short classic of 1824.",
+      "url": "https://www.gutenberg.org/ebooks/22901",
+      "license": "Public domain",
+      "tags": [
+        "novella",
+        "classic"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 22901,
+      "from": "^Føulum(\\[\\d+\\])?, la 1-an de Januaro 1708",
+      "drop": [
+        "^\\[Piednoto \\d+:[^\\]]*\\]\\n?",
+        "^\\[\\d+\\] .*\\n?",
+        "\\[\\d+\\]"
+      ],
+      "replace": [
+        [
+          "^--\\s*",
+          "— "
+        ],
+        [
+          " ?--+ ?",
+          " — "
+        ],
+        [
+          " — ([,.;:!?])",
+          " —\\1"
+        ],
+        [
+          "  +",
+          " "
+        ],
+        [
+          "_",
+          ""
+        ]
+      ],
+      "to": "^Maksimoj kaj Pensoj\\."
+    },
+    {
+      "id": "eo-batalo-de-l-vivo",
+      "level": "C1",
+      "title": "La batalo de l' vivo",
+      "author": "Charles Dickens",
+      "summary": "A doctor's two daughters and a sacrifice made for love, in Dickens's Christmas novella of 1846, translated by Zamenhof.",
+      "url": "https://www.gutenberg.org/ebooks/24501",
+      "license": "Public domain",
+      "tags": [
+        "novella",
+        "classic"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 24501,
+      "from": "^PARTO UNUA\\.$",
+      "drop": [
+        "^\\[\\*+\\] .*\\n?",
+        " ?\\[\\*+\\]",
+        "^\\[\\d+\\] .*\\n?",
+        "\\[\\d+\\]"
+      ],
+      "replace": [
+        [
+          "cx",
+          "ĉ"
+        ],
+        [
+          "gx",
+          "ĝ"
+        ],
+        [
+          "hx",
+          "ĥ"
+        ],
+        [
+          "jx",
+          "ĵ"
+        ],
+        [
+          "sx",
+          "ŝ"
+        ],
+        [
+          "ux",
+          "ŭ"
+        ],
+        [
+          "Cx",
+          "Ĉ"
+        ],
+        [
+          "Gx",
+          "Ĝ"
+        ],
+        [
+          "Hx",
+          "Ĥ"
+        ],
+        [
+          "Jx",
+          "Ĵ"
+        ],
+        [
+          "Sx",
+          "Ŝ"
+        ],
+        [
+          "Ux",
+          "Ŭ"
+        ],
+        [
+          "CX",
+          "Ĉ"
+        ],
+        [
+          "GX",
+          "Ĝ"
+        ],
+        [
+          "HX",
+          "Ĥ"
+        ],
+        [
+          "JX",
+          "Ĵ"
+        ],
+        [
+          "SX",
+          "Ŝ"
+        ],
+        [
+          "UX",
+          "Ŭ"
+        ],
+        [
+          "^--\\s*",
+          "— "
+        ],
+        [
+          " ?--+ ?",
+          " — "
+        ],
+        [
+          " — ([,.;:!?])",
+          " —\\1"
+        ],
+        [
+          "  +",
+          " "
+        ],
+        [
+          "_",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": "eo-rego-de-la-montoj",
+      "level": "C1",
+      "title": "La reĝo de la montoj",
+      "author": "Edmond About",
+      "summary": "A German botanist and two English ladies are captured by the gentlemanly bandit king of the Greek mountains, a comic adventure of 1857.",
+      "url": "https://www.gutenberg.org/ebooks/65835",
+      "license": "Public domain",
+      "tags": [
+        "novel",
+        "adventure",
+        "humour",
+        "classic"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 65835,
+      "from": "^I\\n\\nS-ro HERMANN SCHULTZ",
+      "to": "^VORTARA NOTO$",
+      "drop": [
+        "^\\[\\d+\\] .*\\n?",
+        "\\[\\d+\\]"
+      ],
+      "replace": [
+        [
+          "^--\\s*",
+          "— "
+        ],
+        [
+          " ?--+ ?",
+          " — "
+        ],
+        [
+          " — ([,.;:!?])",
+          " —\\1"
+        ],
+        [
+          "  +",
+          " "
+        ],
+        [
+          "_",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": "eo-marta",
+      "level": "C1",
+      "title": "Marta",
+      "author": "Eliza Orzeszko",
+      "summary": "A young widow in Warsaw searches for work to feed her daughter, in Orzeszkowa's novel of 1873, translated by Zamenhof.",
+      "url": "https://www.gutenberg.org/ebooks/61860",
+      "license": "Public domain",
+      "tags": [
+        "novel",
+        "classic"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 61860,
+      "from": "^MARTA$\\n\\n(?!Rakonto)",
+      "to": "^Noto de transskribinto",
+      "drop": [
+        "^\\[\\d+\\] .*\\n?",
+        "\\[\\d+\\]"
+      ],
+      "replace": [
+        [
+          "^--\\s*",
+          "— "
+        ],
+        [
+          " ?--+ ?",
+          " — "
+        ],
+        [
+          " — ([,.;:!?])",
+          " —\\1"
+        ],
+        [
+          "  +",
+          " "
+        ],
+        [
+          "_",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": "eo-stranga-heredajo",
+      "level": "C1",
+      "title": "Stranga heredaĵo",
+      "author": "H. A. Luyken",
+      "summary": "An original Esperanto novel of 1922: a strange will, a missing heir and a family mystery in England.",
+      "url": "https://www.gutenberg.org/ebooks/55954",
+      "license": "Public domain",
+      "tags": [
+        "novel",
+        "mystery"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 55954,
+      "from": "^ĈAPITRO I$",
+      "to": "^Piednotoj$",
+      "drop": [
+        "^\\[\\d+\\] .*\\n?",
+        "\\[\\d+\\]"
+      ],
+      "replace": [
+        [
+          "^--\\s*",
+          "— "
+        ],
+        [
+          " ?--+ ?",
+          " — "
+        ],
+        [
+          " — ([,.;:!?])",
+          " —\\1"
+        ],
+        [
+          "  +",
+          " "
+        ],
+        [
+          "_",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": "eo-vojago-en-mia-cambro",
+      "level": "C2",
+      "title": "Vojaĝo interne de mia ĉambro",
+      "author": "Xavier de Maistre",
+      "summary": "Confined to his room for forty-two days, a young officer travels around it and through his own thoughts, in the playful classic of 1794.",
+      "url": "https://www.gutenberg.org/ebooks/25539",
+      "license": "Public domain",
+      "tags": [
+        "novella",
+        "humour",
+        "classic"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 25539,
+      "from": "^ĈAPITRO UNUA\\.$",
+      "to": "^-------$",
+      "drop": [
+        "^\\[\\d+\\] .*\\n?",
+        "\\[\\d+\\]",
+        "\\(\\d\\)"
+      ],
+      "replace": [
+        [
+          "^--\\s*",
+          "— "
+        ],
+        [
+          " ?--+ ?",
+          " — "
+        ],
+        [
+          " — ([,.;:!?])",
+          " —\\1"
+        ],
+        [
+          "  +",
+          " "
+        ],
+        [
+          "_",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": "eo-hamleto",
+      "level": "C2",
+      "title": "Hamleto, reĝido de Danujo",
+      "author": "William Shakespeare",
+      "summary": "Shakespeare's tragedy of the Danish prince who must avenge his father, in Zamenhof's translation of 1894.",
+      "url": "https://www.gutenberg.org/ebooks/37279",
+      "license": "Public domain",
+      "tags": [
+        "plays",
+        "classic"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 37279,
+      "drop": [
+        "^\\[\\d+\\] .*\\n?",
+        "\\[\\d+\\]"
+      ],
+      "replace": [
+        [
+          "ch",
+          "ĉ"
+        ],
+        [
+          "Ch",
+          "Ĉ"
+        ],
+        [
+          "CH",
+          "Ĉ"
+        ],
+        [
+          "gh",
+          "ĝ"
+        ],
+        [
+          "Gh",
+          "Ĝ"
+        ],
+        [
+          "GH",
+          "Ĝ"
+        ],
+        [
+          "hh",
+          "ĥ"
+        ],
+        [
+          "Hh",
+          "Ĥ"
+        ],
+        [
+          "HH",
+          "Ĥ"
+        ],
+        [
+          "jh",
+          "ĵ"
+        ],
+        [
+          "Jh",
+          "Ĵ"
+        ],
+        [
+          "JH",
+          "Ĵ"
+        ],
+        [
+          "sh",
+          "ŝ"
+        ],
+        [
+          "Sh",
+          "Ŝ"
+        ],
+        [
+          "SH",
+          "Ŝ"
+        ],
+        [
+          "au",
+          "aŭ"
+        ],
+        [
+          "Au",
+          "Aŭ"
+        ],
+        [
+          "AU",
+          "AŬ"
+        ],
+        [
+          "^--\\s*",
+          "— "
+        ],
+        [
+          " ?--+ ?",
+          " — "
+        ],
+        [
+          " — ([,.;:!?])",
+          " —\\1"
+        ],
+        [
+          "  +",
+          " "
+        ],
+        [
+          " \\}",
+          ","
+        ],
+        [
+          "_",
+          ""
+        ]
+      ],
+      "from": "^PERSONOJ:",
+      "to": "^KOLEKTO ESPERANTA APROBITA"
+    }
+  ]
+}

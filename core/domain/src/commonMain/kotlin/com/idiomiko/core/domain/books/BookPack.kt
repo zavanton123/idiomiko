@@ -62,6 +62,14 @@ object BookPacks {
             downloadSize = 1_601_046,
         ),
         BookPack(
+            id = "books-eo",
+            languageCode = "eo",
+            title = "Esperanto",
+            summary = "Authentic texts from A2 to C2: Zamenhof's own exercises and his translations of Andersen, Dickens and Hamlet, Wikipedia reads on the Esperanto world, original Esperanto stories and novels, and classic fairy tales and novellas.",
+            url = "$BASE_URL/books-eo.sqlite.gzip",
+            downloadSize = 1_027_862,
+        ),
+        BookPack(
             id = "books-fr",
             languageCode = "fr",
             title = "French",
