@@ -35,7 +35,6 @@ fun AboutScreen(onNavigate: (Route) -> Unit, onBack: () -> Unit = { onNavigate(R
             Text(BRAND_NAME, style = MaterialTheme.typography.headlineSmall)
             versionLabel()?.let { Text(it, modifier = Modifier.testTag("about-version"), style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant) }
             Text(tr("Learn languages by reading. Import texts, select words to look them up and track what you know."), style = MaterialTheme.typography.bodyLarge)
-            Text(tr("A reader for learning languages through texts, on Android, iOS, desktop and the web."), style = MaterialTheme.typography.bodyMedium)
             Text(tr("Credits"), style = MaterialTheme.typography.titleMedium)
             CREDITS.forEach { Text(tr(it), style = MaterialTheme.typography.bodySmall) }
             Text(tr("Idiomiko is a trademark. The app's code is free software under the GNU GPL, which does not grant the use of the name or the logo."), Modifier.testTag("about-trademark"), style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
@@ -52,13 +51,8 @@ private val TEXT_WIDTH = 720.dp
 
 /** Where the app's dictionaries, sentences, lists and recordings come from, and under which licences. */
 private val CREDITS = listOf(
-    "Offline dictionaries are built from Wiktionary, through kaikki.org and wiktionary-to-yomitan, licensed CC BY-SA 4.0. Japanese ones add JMdict, the names pack is JMnedict, and kanji come from KANJIDIC2, all by the Electronic Dictionary Research and Development Group (EDRDG), licensed CC BY-SA 4.0. Chinese-English adds CC-CEDICT by MDBG, licensed CC BY-SA 4.0. The Toki Pona dictionaries come from lipu Linku, licensed CC BY-SA 4.0.",
-    "The pitch accent notation was provided by Uros O. through his free database Kanjium, licensed CC BY-SA 4.0.",
-    "Example sentences come from Tatoeba, licensed CC BY 2.0 FR. Recorded pronunciations come from Lingua Libre and Wiktionary on Wikimedia Commons; each names its speaker and links to its licence.",
-    "Online lookups in the term pane and on flashcards come from Wiktionary through WiktApi (wiktapi.dev), licensed CC BY-SA 4.0; each links to its entry, and its recordings to their pages on Wikimedia Commons.",
-    "Other example sentences come from the Leipzig Corpora Collection (Universität Leipzig), licensed CC BY 4.0; each links to the article it was taken from.",
-    "Word frequency lists come from wordfreq by Robyn Speer and from FrequencyWords by Hermit Dave (OpenSubtitles counts), both licensed CC BY-SA 4.0, and from the Leipzig Corpora Collection (Universität Leipzig).",
-    "The inflection rules, furigana and reading code port Yomitan (GPL-3.0); the Japanese inflections and number, era and area readers follow 10ten Japanese Reader (GPL-3.0); the tone colours, zhuyin and grammar links come from the Zhongwen Chinese reader (GPL-2.0 or later). Japanese text on desktop is cut with Kuromoji (Apache 2.0) and MeCab's IPADIC dictionary. Chinese is converted between simplified and traditional characters with the tables of Open Chinese Convert (OpenCC, Apache 2.0), as GoldenDict converts it.",
-    "PDF files are read with Apache PDFBox, and on Android with PDFBox-Android by Tom Roush, both licensed Apache 2.0.",
-    "Text in photos is read on the device: with Tesseract (Apache 2.0) and Leptonica (BSD) through bytedeco's JavaCPP builds (Apache 2.0), using the tessdata_fast models (Apache 2.0); on Android also with Google's ML Kit, and on iOS with Apple's Vision.",
+    "Dictionaries: Wiktionary; JMdict, JMnedict and KANJIDIC2 by the EDRDG; CC-CEDICT by MDBG; lipu Linku; and Kanjium by Uros O. All licensed CC BY-SA 4.0.",
+    "Sentences and recordings: Tatoeba (CC BY 2.0 FR), the Leipzig Corpora Collection (CC BY 4.0), and Lingua Libre and Wiktionary on Wikimedia Commons.",
+    "Word frequencies: wordfreq by Robyn Speer and FrequencyWords by Hermit Dave (CC BY-SA 4.0), and the Leipzig Corpora Collection.",
+    "Code and tools: Yomitan, 10ten Japanese Reader and Zhongwen (GPL); Kuromoji, OpenCC, Apache PDFBox, PDFBox-Android, JavaCPP and Tesseract (Apache 2.0); Leptonica (BSD); MeCab's IPADIC.",
 )
