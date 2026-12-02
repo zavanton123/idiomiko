@@ -24,6 +24,7 @@ Then, for every source, in this order:
   "from": regex    the text starts at its first match (a whole Gutenberg book often opens on contents and a preface)
   "to": regex      and stops before its first match after that
   "parts": [{"from": …, "to": …, "title": "…"}, …]   instead of from/to, several pieces of the text joined
+  "unwrap": true   lines broken inside paragraphs joined (Wikisource pages from scans), before the cuts
   "drop": [regex, …]       every match removed (multi-line; such as "\\[Illustration[^\\]]*\\]")
   "replace": [[regex, replacement], …]
   "append": "…"   a line added at the end, such as the source's credit
@@ -384,6 +385,8 @@ def shape(book, text):
         found = whole[start:stop].strip()
         return f"{spec['title']}\n\n{found}" if spec.get("title") else found
 
+    if book.get("unwrap"):
+        text = unwrap(text)
     if book.get("parts"):
         text = "\n\n".join(piece(p, text) for p in book["parts"])
     elif book.get("from") or book.get("to"):
