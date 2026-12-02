@@ -61,7 +61,7 @@ class FeedNewsReader(private val client: HttpClient) : NewsFeedReader {
 
     companion object {
         /** News sites, like Wikimedia, are asked politely, with a way to reach the app's makers. */
-        const val USER_AGENT = "Idiomiko/1.0 (https://github.com/zavanton123/tayra-languages)"
+        const val USER_AGENT = "Idiomiko/1.0 (https://github.com/zavanton123/idiomiko)"
         private const val TIMEOUT = 30_000L
 
         /** A feed item this long, in letters, is the article itself, not a summary of it. */

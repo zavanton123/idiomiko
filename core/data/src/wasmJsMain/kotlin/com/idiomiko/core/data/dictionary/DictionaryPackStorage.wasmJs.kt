@@ -12,7 +12,7 @@ import kotlin.js.Promise
 /** Packs keep their GitHub address as their key; the browser may not read GitHub's release downloads, so they come from the web app's mirror. */
 internal fun cacheInstall(url: String): Promise<JsAny?> = cacheInstallFrom(url, mirrored(url))
 
-private const val RELEASES = "https://github.com/zavanton123/tayra-languages/releases/download/"
+private const val RELEASES = "https://github.com/zavanton123/idiomiko/releases/download/"
 private const val MIRROR = "https://app.idiomiko.com/packs/"
 
 internal fun mirrored(url: String): String = if (url.startsWith(RELEASES)) MIRROR + url.removePrefix(RELEASES) else url

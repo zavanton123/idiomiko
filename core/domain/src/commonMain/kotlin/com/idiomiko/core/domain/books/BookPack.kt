@@ -39,7 +39,7 @@ data class PackedBook(
 
 /** The book packs the app knows how to download. */
 object BookPacks {
-    private const val BASE_URL = "https://github.com/zavanton123/tayra-languages/releases/download/books-v1"
+    private const val BASE_URL = "https://github.com/zavanton123/idiomiko/releases/download/books-v1"
 
     /** The source every book of a pack is marked with, followed by the pack's id and the book's: how the library tells them from the reader's own books. */
     const val SOURCE_PREFIX = "tayra-books://"

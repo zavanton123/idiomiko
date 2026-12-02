@@ -266,7 +266,7 @@ class WikisourceCatalog(
 
     internal companion object {
         /** Wikimedia asks for a User-Agent that says how to reach the app's makers. */
-        const val USER_AGENT = "Idiomiko/1.0 (https://github.com/zavanton123/tayra-languages)"
+        const val USER_AGENT = "Idiomiko/1.0 (https://github.com/zavanton123/idiomiko)"
         const val PAGE_SIZE = 25
         const val SEARCH_SIZE = 40
         const val BATCH = 50

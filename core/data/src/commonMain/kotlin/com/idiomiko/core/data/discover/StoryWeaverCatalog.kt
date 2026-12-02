@@ -34,7 +34,7 @@ import kotlinx.coroutines.sync.withLock
  */
 class StoryWeaverCatalog(
     private val client: HttpClient,
-    private val indexUrl: String = "https://cdn.jsdelivr.net/gh/zavanton123/tayra-languages@main/data/storyweaver",
+    private val indexUrl: String = "https://cdn.jsdelivr.net/gh/zavanton123/idiomiko@main/data/storyweaver",
     private val storageUrl: String = "https://studio.learningequality.org/content/storage",
     /** The lines of a PDF's text layer; the platform's PDF reader, replaced in tests. */
     private val pdf: suspend (ByteArray) -> String = { bytes -> pdfLines(bytes).first },

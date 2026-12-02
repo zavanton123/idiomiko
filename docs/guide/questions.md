@@ -15,5 +15,5 @@ Click it and edit the translation, or pick a better meaning from the dictionary 
 Click the name and press **I** to ignore it, and it stops being highlighted.
 
 **Something is wrong or missing?**
-[Open an issue](https://github.com/zavanton123/tayra-languages/issues) or write to
+[Open an issue](https://github.com/zavanton123/idiomiko/issues) or write to
 hello@idiomiko.com.

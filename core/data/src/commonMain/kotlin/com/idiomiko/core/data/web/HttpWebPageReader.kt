@@ -68,7 +68,7 @@ class HttpWebPageReader(private val client: HttpClient) : WebPageReader {
 
     companion object {
         /** Sites are asked as a browser asks, with a way to reach the app's makers. */
-        const val USER_AGENT = "Mozilla/5.0 (compatible; Idiomiko/1.0; +https://github.com/zavanton123/tayra-languages)"
+        const val USER_AGENT = "Mozilla/5.0 (compatible; Idiomiko/1.0; +https://github.com/zavanton123/idiomiko)"
         private const val TIMEOUT = 30_000L
 
         /** An article shorter than this, in letters, is not one: an error page, a page of links. */

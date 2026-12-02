@@ -1,6 +1,6 @@
 # Install
 
-Downloads are on the [latest release](https://github.com/zavanton123/tayra-languages/releases/latest).
+Downloads are on the [latest release](https://github.com/zavanton123/idiomiko/releases/latest).
 
 | Platform | File | Notes |
 | --- | --- | --- |

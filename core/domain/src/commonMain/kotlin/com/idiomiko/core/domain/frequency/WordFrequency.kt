@@ -82,7 +82,7 @@ fun interface FrequencyListDownloads {
     companion object {
         /** Raised, with a new release, when the lists change in a way the installed copies must not keep. */
         const val VERSION = 1
-        const val URL = "https://github.com/zavanton123/tayra-languages/releases/download/frequency-v$VERSION"
+        const val URL = "https://github.com/zavanton123/idiomiko/releases/download/frequency-v$VERSION"
     }
 }
 

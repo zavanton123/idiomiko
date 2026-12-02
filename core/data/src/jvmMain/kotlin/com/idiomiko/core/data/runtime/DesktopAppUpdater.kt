@@ -239,7 +239,7 @@ class DesktopAppUpdater(
         const val VERSION_PROPERTY = "idiomiko.version"
         /** A releases list to read instead of GitHub's, for trying updates out. */
         const val FEED_PROPERTY = "idiomiko.updateFeed"
-        const val RELEASES_URL = "https://api.github.com/repos/zavanton123/tayra-languages/releases?per_page=30"
+        const val RELEASES_URL = "https://api.github.com/repos/zavanton123/idiomiko/releases?per_page=30"
         private val TAG = Regex("""v\d+\.\d+\.\d+""")
         private const val TIMEOUT = 30_000L
         private const val DOWNLOAD_TIMEOUT = 30 * 60_000L

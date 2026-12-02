@@ -47,7 +47,7 @@ CATALOG = os.path.join(ROOT, "core/domain/src/commonMain/kotlin/com/idiomiko/cor
 DATABASE_URL = "https://freedict.org/freedict-database.json"
 RELEASE = "freedict-v1"
 CLI = os.path.join(ROOT, "cli/build/install/idiomiko/bin/idiomiko")
-USER_AGENT = "Idiomiko/1.0 (https://github.com/zavanton123/tayra-languages)"
+USER_AGENT = "Idiomiko/1.0 (https://github.com/zavanton123/idiomiko)"
 
 # FreeDict's ISO 639-3 codes, by the app's codes for them; the others are languages the app does not know.
 CODES = {

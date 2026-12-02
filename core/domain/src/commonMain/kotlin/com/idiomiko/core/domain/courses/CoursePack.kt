@@ -24,7 +24,7 @@ data class CoursePack(
 
 /** The course packs the app knows how to download. */
 object CoursePacks {
-    private const val BASE_URL = "https://github.com/zavanton123/tayra-languages/releases/download/courses-v1"
+    private const val BASE_URL = "https://github.com/zavanton123/idiomiko/releases/download/courses-v1"
 
     val all: List<CoursePack> = listOf(
         CoursePack(

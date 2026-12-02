@@ -154,7 +154,7 @@ data class DictionaryPack(val id: DictionaryId, val title: String, val url: Stri
 
 /** The packs the app knows how to download, by title. */
 object DictionaryPacks {
-    private const val RELEASES_URL = "https://github.com/zavanton123/tayra-languages/releases/download"
+    private const val RELEASES_URL = "https://github.com/zavanton123/idiomiko/releases/download"
 
     /** Languages with packs, as sources or as the language of the glosses, by ISO 639 code. */
     private val names: Map<String, String> = mapOf(

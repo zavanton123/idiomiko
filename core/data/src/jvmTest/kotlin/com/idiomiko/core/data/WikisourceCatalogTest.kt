@@ -91,7 +91,7 @@ class WikisourceCatalogTest {
         assertEquals(false, page.hasMore)
         assertEquals("/api/rest_v1/metrics/pageviews/top/pt.wikisource/all-access/2026/09/all-days", requests.first { it.url.host == "wikimedia.org" }.url.encodedPath)
         // Wikimedia asks to be told who is asking; every request says so and lets the web build read the answer.
-        assertTrue(requests.all { "github.com/zavanton123/tayra-languages" in it.headers[HttpHeaders.UserAgent].orEmpty() })
+        assertTrue(requests.all { "github.com/zavanton123/idiomiko" in it.headers[HttpHeaders.UserAgent].orEmpty() })
         assertTrue(requests.filter { it.url.encodedPath.endsWith("api.php") }.all { it.url.parameters["origin"] == "*" })
     }
 
