@@ -134,7 +134,7 @@ data class UserSettings(
     val flashcardLeechThreshold: Int = 8,
     /** A card that becomes a leech is suspended, not only marked as one. */
     val flashcardLeechSuspend: Boolean = false,
-    /** How cards are answered on this device: shown, or typed or said first. */
+    /** How cards are answered: shown, or typed or said first. */
     val flashcardAnswerMode: AnswerMode = AnswerMode.SHOW,
     /** How many cards a page of the flashcard browser holds. */
     val flashcardBrowsePageSize: Int = 50,

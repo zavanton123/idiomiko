@@ -1,5 +1,6 @@
 package com.idiomiko.core.data
 
+import com.idiomiko.core.domain.flashcards.AnswerMode
 import kotlin.time.Instant
 import kotlinx.serialization.json.JsonObject
 import com.idiomiko.core.data.repository.FlashcardRepositoryImpl
@@ -276,10 +277,12 @@ class SyncEngineTest {
         assertEquals(0, desktop.engine.syncNow().changed)
 
         Thread.sleep(5)
-        desktop.settings.update { it.copy(flashcardNewPerDay = 10) }
+        desktop.settings.update { it.copy(flashcardNewPerDay = 10, flashcardAutoplay = false, flashcardAnswerMode = AnswerMode.TYPE) }
         desktop.engine.syncNow()
         phone.engine.syncNow()
         assertEquals(10, phone.settings.current.flashcardNewPerDay)
+        assertEquals(false, phone.settings.current.flashcardAutoplay)
+        assertEquals(AnswerMode.TYPE, phone.settings.current.flashcardAnswerMode)
         assertEquals("$pt", phone.settings.current.myLanguages)
     }
 
