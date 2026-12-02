@@ -369,7 +369,7 @@ def shape(book, text):
     if book.get("parts"):
         text = "\n\n".join(piece(p, text) for p in book["parts"])
     elif book.get("from") or book.get("to"):
-        text = piece(book, text)
+        text = piece({"from": book.get("from"), "to": book.get("to")}, text)
     for pattern in book.get("drop", []):
         text = re.sub(pattern, "", text, flags=re.MULTILINE)
     for pattern, replacement in book.get("replace", []):
