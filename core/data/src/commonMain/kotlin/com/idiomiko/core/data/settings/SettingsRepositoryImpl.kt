@@ -162,6 +162,7 @@ class SettingsRepositoryImpl(
             uiLanguage = LanguageCatalog.interfaceOption(store.getString(Keys.UI_LANGUAGE, defaults.uiLanguage)).code,
             flashcardBrowsePageSize = store.getInt(Keys.FLASHCARD_BROWSE_PAGE_SIZE, defaults.flashcardBrowsePageSize),
             checkForUpdates = store.getBoolean(Keys.CHECK_FOR_UPDATES, defaults.checkForUpdates),
+            shareUsageStatistics = store.getBoolean(Keys.SHARE_USAGE_STATISTICS, defaults.shareUsageStatistics),
             skippedUpdate = store.getString(Keys.SKIPPED_UPDATE, defaults.skippedUpdate),
             lastUpdateCheck = store.getLong(Keys.LAST_UPDATE_CHECK, defaults.lastUpdateCheck),
             commandLineSetUp = store.getBoolean(Keys.COMMAND_LINE_SET_UP, defaults.commandLineSetUp),
@@ -299,6 +300,7 @@ class SettingsRepositoryImpl(
         store.putString(Keys.UI_LANGUAGE, s.uiLanguage)
         store.putInt(Keys.FLASHCARD_BROWSE_PAGE_SIZE, s.flashcardBrowsePageSize)
         store.putBoolean(Keys.CHECK_FOR_UPDATES, s.checkForUpdates)
+        store.putBoolean(Keys.SHARE_USAGE_STATISTICS, s.shareUsageStatistics)
         store.putString(Keys.SKIPPED_UPDATE, s.skippedUpdate)
         store.putLong(Keys.LAST_UPDATE_CHECK, s.lastUpdateCheck)
         store.putBoolean(Keys.COMMAND_LINE_SET_UP, s.commandLineSetUp)
@@ -417,6 +419,7 @@ class SettingsRepositoryImpl(
         const val FLASHCARD_LEARN_STEPS = "flashcard_learn_steps"
         const val FLASHCARD_RELEARN_STEPS = "flashcard_relearn_steps"
         const val FLASHCARD_AUTOPLAY = "flashcard_autoplay"
+        const val SHARE_USAGE_STATISTICS = "share_usage_statistics"
         const val FLASHCARD_TWO_BUTTONS = "flashcard_two_buttons"
         const val FLASHCARD_ANSWER_MODE = "flashcard_answer_mode"
         const val FLASHCARD_BACKLOG_ORDER = "flashcard_backlog_order"

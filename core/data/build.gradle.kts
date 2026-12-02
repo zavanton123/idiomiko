@@ -72,6 +72,31 @@ val generateBuildAccountServer by tasks.registering {
     }
 }
 
+// Where the apps send their anonymous usage counts (Umami; -PanalyticsServer, -PanalyticsSite or
+// IDIOMIKO_ANALYTICS_SERVER, IDIOMIKO_ANALYTICS_SITE). The site comes with release builds only: without it a build
+// counts nothing, so development never adds to the numbers.
+val analyticsServer = providers.gradleProperty("analyticsServer").orElse(providers.environmentVariable("IDIOMIKO_ANALYTICS_SERVER")).orElse("")
+val analyticsSite = providers.gradleProperty("analyticsSite").orElse(providers.environmentVariable("IDIOMIKO_ANALYTICS_SITE")).orElse("")
+val generateBuildAnalytics by tasks.registering {
+    val server = analyticsServer
+    val site = analyticsSite
+    val output = layout.buildDirectory.dir("generated/analytics/kotlin")
+    inputs.property("analyticsServer", server)
+    inputs.property("analyticsSite", site)
+    outputs.dir(output)
+    doLast {
+        val file = output.get().file("com/idiomiko/core/data/analytics/BuildAnalytics.kt").asFile
+        file.parentFile.mkdirs()
+        fun clean(value: String) = value.trim().replace("\\", "").replace("\"", "").replace("$", "")
+        file.writeText(
+            "package com.idiomiko.core.data.analytics\n\n" +
+                "/** Where this build sends its usage counts, and as which Umami website; empty for none. */\n" +
+                "internal const val BUILD_ANALYTICS_SERVER = \"${clean(server.get())}\"\n" +
+                "internal const val BUILD_ANALYTICS_SITE = \"${clean(site.get())}\"\n",
+        )
+    }
+}
+
 kotlin {
     applyDefaultHierarchyTemplate()
 
@@ -86,6 +111,7 @@ kotlin {
         }
 
         commonMain.get().kotlin.srcDir(generateBuildAccountServer)
+        commonMain.get().kotlin.srcDir(generateBuildAnalytics)
         commonMain.dependencies {
             api(projects.core.domain)
             implementation(projects.syncProtocol)

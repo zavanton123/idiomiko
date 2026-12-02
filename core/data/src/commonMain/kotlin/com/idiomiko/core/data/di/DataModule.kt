@@ -1,5 +1,12 @@
 package com.idiomiko.core.data.di
 
+import com.idiomiko.core.domain.analytics.NoAnalytics
+import com.idiomiko.core.domain.analytics.AppBuild
+import com.idiomiko.core.domain.analytics.Analytics
+import com.idiomiko.core.data.analytics.analyticsClient
+import com.idiomiko.core.data.analytics.UmamiAnalytics
+import com.idiomiko.core.data.analytics.BUILD_ANALYTICS_SITE
+import com.idiomiko.core.data.analytics.BUILD_ANALYTICS_SERVER
 import com.idiomiko.core.data.repository.ListeningLogImpl
 import com.idiomiko.core.data.repository.OwnFontRepositoryImpl
 import com.idiomiko.core.domain.fonts.OwnFontRepository
@@ -213,6 +220,17 @@ val dataModule: Module = module {
     single<PackChoices> { get<SyncedPacks>() }
     single { SyncRunner(get()) }
     single<LanguageRepository> { LanguageRepositoryImpl(get()) }
+    // Anonymous usage counts, where the build names a place for them (release builds); nothing otherwise.
+    single { AppBuild() }
+    single<Analytics> {
+        if (BUILD_ANALYTICS_SERVER.isBlank() || BUILD_ANALYTICS_SITE.isBlank()) return@single NoAnalytics
+        val settings = get<SettingsRepository>()
+        val languages = get<LanguageRepository>()
+        UmamiAnalytics(
+            createPlainHttpClient(), BUILD_ANALYTICS_SERVER, BUILD_ANALYTICS_SITE, get(), ::analyticsClient, get<Settings>(), settings,
+            learning = { languages.getById(settings.current.currentLanguageId)?.let { LanguageCodes.codeFor(it.name) } },
+        )
+    }
     single<BookRepository> { BookRepositoryImpl(get()) }
     single<VideoRepository> { VideoRepositoryImpl(get()) }
     single<TermRepository> {

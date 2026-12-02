@@ -141,6 +141,8 @@ data class UserSettings(
     val hotkeys: Map<HotkeyAction, Hotkey?> = HotkeyAction.defaults,
     /** Whether the desktop app looks for a new release when it starts. */
     val checkForUpdates: Boolean = true,
+    /** Whether anonymous usage counts are sent (Analytics); each device decides for itself, so it is not synced. */
+    val shareUsageStatistics: Boolean = true,
     /** A release the user chose to skip; it is not offered at start. */
     val skippedUpdate: String = "",
     /** When the app last looked for a new release, in milliseconds since the epoch. */
