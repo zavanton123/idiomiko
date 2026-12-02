@@ -36,11 +36,9 @@ import androidx.compose.ui.unit.dp
 import com.idiomiko.core.domain.model.BookListItem
 import com.idiomiko.core.ui.components.AppBottomSheet
 import com.idiomiko.core.ui.components.AppIcons
-import com.idiomiko.core.ui.components.AppMenuItem
 import com.idiomiko.core.ui.components.ButtonSize
 import com.idiomiko.core.ui.components.ChipSize
 import com.idiomiko.core.ui.components.LinkText
-import com.idiomiko.core.ui.components.OverflowMenu
 import com.idiomiko.core.ui.components.PrimaryButton
 import com.idiomiko.core.ui.components.ScrollList
 import com.idiomiko.core.ui.components.SearchField
@@ -58,26 +56,16 @@ import com.idiomiko.core.ui.theme.AppShapes
 import com.idiomiko.core.ui.theme.AppSpacing
 import com.idiomiko.core.ui.theme.AppText
 
-/** The phone bar's list menu: ticking books, finding free ones, the archive. */
-@Composable
-internal fun PhoneBooksMenu(archived: Boolean, selecting: Boolean, onSelecting: (Boolean) -> Unit, onArchive: () -> Unit, onFindBooks: () -> Unit = {}) {
-    OverflowMenu(tr("List actions")) { close ->
-        AppMenuItem(text = { Text(if (selecting) tr("Done selecting") else tr("Select books")) }, onClick = { close(); onSelecting(!selecting) })
-        if (!archived) AppMenuItem(text = { Text(tr("Find free books")) }, onClick = { close(); onFindBooks() })
-        if (!archived) AppMenuItem(text = { Text(tr("Book archive")) }, onClick = { close(); onArchive() })
-    }
-}
-
 /**
  * The books on a phone, in one column: the one being read as a card to go on with, the search with the
  * status, tags and order behind Filters, and the library as cards.
  */
 @Composable
-internal fun PhoneBooksContent(state: BooksUiState, callbacks: BooksCallbacks, selecting: Boolean, onDone: () -> Unit, modifier: Modifier = Modifier) {
+internal fun PhoneBooksContent(state: BooksUiState, callbacks: BooksCallbacks, onDone: () -> Unit, modifier: Modifier = Modifier) {
     val colors = MaterialTheme.colorScheme
-    val showChecks = selecting || state.selectedBooks.isNotEmpty()
-    // Selection replaces the continue card, so a visible continued book is never repeated below it.
-    val continued = state.continueWith?.takeIf { !state.archived && !showChecks }
+    // Every book has its checkbox; once one is ticked, the selection's bar replaces the continue card.
+    val selecting = state.selectedBooks.isNotEmpty()
+    val continued = state.continueWith?.takeIf { !state.archived && !selecting }
     val books = continued?.let { shown -> state.filteredBooks.filter { it.id != shown.id } } ?: state.filteredBooks
     var sheet by remember { mutableStateOf<PhoneBooksSheet?>(null) }
     ScrollList(
@@ -109,11 +97,11 @@ internal fun PhoneBooksContent(state: BooksUiState, callbacks: BooksCallbacks, s
                 )
             }
         }
-        if (showChecks) item { BooksSelectionBar(state, callbacks, onDone) }
+        if (selecting) item { BooksSelectionBar(state, callbacks, onDone) }
         if (books.isEmpty()) {
             item { NoBooks(state.archived, callbacks.onNewBook, onlyContinued = state.filteredBooks.isNotEmpty(), onFindBooks = callbacks.onFindBooks, onClearFilters = callbacks::clearFilters, onBackToBooks = callbacks.onBackToBooks) }
         } else {
-            items(books.size, key = { books[it].id }) { i -> Box(itemMotion()) { PhoneBookCard(books[i], books[i].id in state.selected, showChecks, callbacks) } }
+            items(books.size, key = { books[it].id }) { i -> Box(itemMotion()) { PhoneBookCard(books[i], books[i].id in state.selected, callbacks) } }
         }
         item { LibraryFooter(state, onSelect = null, Modifier.padding(horizontal = AppSpacing.xs, vertical = AppSpacing.xs)) }
     }
@@ -204,20 +192,23 @@ internal fun PhoneContinueCard(book: BookListItem, onContinue: () -> Unit) {
     }
 }
 
-/** A book as a card: cover, title, length, the share of its words known, and its progress ring. */
+/**
+ * A book as a card: its checkbox, cover, title, length, the share of its words known, and its progress ring. The card
+ * opens the book; only the checkbox ticks it.
+ */
 @Composable
-private fun PhoneBookCard(book: BookListItem, selected: Boolean, selecting: Boolean, callbacks: BooksCallbacks) {
+private fun PhoneBookCard(book: BookListItem, selected: Boolean, callbacks: BooksCallbacks) {
     val colors = MaterialTheme.colorScheme
     val shape = AppShapes.card
     val press = remember { MutableInteractionSource() }
     Row(
         Modifier.fillMaxWidth().pressScale(press).clip(shape).border(AppBorders.hairline(if (selected) colors.primary.copy(alpha = AppAlpha.half) else colors.outlineVariant), shape)
             .background(if (selected) colors.primary.copy(alpha = AppAlpha.wash) else colors.surface)
-            .clickable(press, LocalIndication.current) { if (selecting) callbacks.onToggle(book) else callbacks.onOpen(book) }
+            .clickable(press, LocalIndication.current) { callbacks.onOpen(book) }
             .testTag("book-row-${book.id}").padding(start = AppSpacing.m, end = AppSpacing.xs, top = AppSpacing.m, bottom = AppSpacing.m),
         verticalAlignment = Alignment.CenterVertically,
     ) {
-        if (selecting) Box(Modifier.padding(end = AppSpacing.xs)) { BookCheckbox(book, selected, callbacks) }
+        Box(Modifier.padding(end = AppSpacing.xs)) { BookCheckbox(book, selected, callbacks) }
         BookCover(book, THUMB)
         Spacer(Modifier.width(AppSpacing.m))
         Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(AppSpacing.xxs)) {
@@ -227,7 +218,8 @@ private fun PhoneBookCard(book: BookListItem, selected: Boolean, selecting: Bool
         }
         Spacer(Modifier.width(AppSpacing.s))
         ProgressRing(book, SMALL_RING)
-        BookMenu(book, callbacks, selecting)
+        // The checkbox ticks it: its menu has no Select.
+        BookMenu(book, callbacks, selecting = true)
     }
 }
 

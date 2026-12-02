@@ -104,7 +104,7 @@ class BooksTableTest {
                     Surface(color = MaterialTheme.colorScheme.surfaceContainerLow) {
                         Column {
                             AppTopBar(title = if (phone) "Books" else "Idiomiko", onNavigate = {}, section = NavSection.BOOKS)
-                            if (phone) PhoneBooksContent(state, callbacks, selecting = false, onDone = {}) else BooksContent(state, callbacks)
+                            if (phone) PhoneBooksContent(state, callbacks, onDone = {}) else BooksContent(state, callbacks)
                         }
                     }
                 }

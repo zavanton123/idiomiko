@@ -38,8 +38,8 @@ import com.idiomiko.core.ui.theme.AppText
 internal val readPages = listOf(
     MoreEntry("Courses", AppIcons.ReadCourses, Route.Courses),
     MoreEntry("Books", AppIcons.ReadBooks, Route.Books),
-    MoreEntry("Find free books", AppIcons.ReadFindBooks, Route.FindBooks),
     MoreEntry("Book archive", AppIcons.ReadArchive, Route.ArchivedBooks),
+    MoreEntry("Find free books", AppIcons.ReadFindBooks, Route.FindBooks),
     MoreEntry("News", AppIcons.ReadNews, Route.News),
 )
 

@@ -101,7 +101,7 @@ class BooksScreenTest {
                                     onArchiveSelected = { bulk["archive"] = state.selectedBooks.map { it.title } },
                                     onDeleteSelected = { bulk["delete"] = state.selectedBooks.map { it.title } },
                                 )
-                            if (phone) PhoneBooksContent(state, callbacks, selecting = false, onDone = {}) else BooksContent(state, callbacks)
+                            if (phone) PhoneBooksContent(state, callbacks, onDone = {}) else BooksContent(state, callbacks)
                         }
                     }
                 }
@@ -224,7 +224,7 @@ class BooksScreenTest {
     /** A phone shows the book being read as a card, the library as cards, and sorts and filters from sheets. */
     @Test
     fun aPhoneListsBooksAsCardsAndFiltersFromSheets() = runDesktopComposeUiTest(width = 400, height = 1400) {
-        var selecting by mutableStateOf(false)
+        val opened = mutableListOf<String>()
         setContent {
             var state by remember { mutableStateOf(BooksUiState(loading = false, books = books)) }
             IdiomikoTheme {
@@ -232,10 +232,11 @@ class BooksScreenTest {
                     CompositionLocalProvider(LocalLearningLanguage provides LearningLanguageState(listOf(1L to "Portuguese"), 1L) {}) {
                         Surface(color = MaterialTheme.colorScheme.surfaceContainerLow) {
                             Column {
-                                AppTopBar(title = "Books", onNavigate = {}, section = NavSection.BOOKS, actions = { PhoneBooksMenu(archived = false, selecting, onSelecting = { selecting = it }, onArchive = {}) })
+                                AppTopBar(title = "Books", onNavigate = {}, section = NavSection.BOOKS)
                                 PhoneBooksContent(
                                     state,
                                     BooksCallbacks(
+                                        onOpen = { opened += it.title },
                                         onSort = { state = state.copy(sort = it) },
                                         onProgress = { state = state.copy(progress = it) },
                                         onTags = { tags, all -> state = state.copy(tags = tags, matchAllTags = all) },
@@ -243,8 +244,7 @@ class BooksScreenTest {
                                         onSelectAll = { all -> state = state.copy(selected = if (all) state.filteredBooks.map { it.id }.toSet() else emptySet()) },
                                         onArchiveSelected = { bulk["archive"] = state.selectedBooks.map { it.title } },
                                     ),
-                                    selecting = selecting,
-                                    onDone = { selecting = false; state = state.copy(selected = emptySet()) },
+                                    onDone = { state = state.copy(selected = emptySet()) },
                                 )
                             }
                         }
@@ -280,17 +280,20 @@ class BooksScreenTest {
         waitUntil(timeoutMillis = 5_000) { onAllNodesWithText("Demo").fetchSemanticsNodes().isEmpty() }
         onNodeWithText("A Maldição").assertExists()
 
-        // Ticking books starts from the bar's menu.
-        onNodeWithContentDescription("List actions").performClick()
-        onNodeWithText("Select books").performClick()
-        onNodeWithText("CONTINUE READING").assertDoesNotExist()
-        onNodeWithTag("book-row-1").assertExists()
+        // The bar has no menu: each book has its checkbox, and the card itself opens the book.
+        onNodeWithContentDescription("List actions").assertDoesNotExist()
+        onNodeWithTag("book-row-5").performClick()
+        assertEquals(listOf("A Maldição"), opened)
+        onNodeWithText("1 of 2 selected").assertDoesNotExist()
         onNodeWithContentDescription("Select A Maldição").performClick()
         onNodeWithText("1 of 2 selected").assertExists()
+        onNodeWithText("CONTINUE READING").assertDoesNotExist()
+        onNodeWithTag("book-row-1").assertExists()
         onNodeWithText("Archive").performClick()
         assertEquals(listOf("A Maldição"), bulk["archive"])
         onNodeWithTag("done-selecting").performClick()
-        assertEquals(0, onAllNodesWithContentDescription("Select A Maldição").fetchSemanticsNodes().size)
+        onNodeWithText("CONTINUE READING").assertExists()
+        assertEquals(1, onAllNodesWithContentDescription("Select A Maldição").fetchSemanticsNodes().size, "the checkbox stays")
     }
 
     @Test
@@ -304,7 +307,7 @@ class BooksScreenTest {
                         LocalLearningLanguage provides LearningLanguageState(listOf(1L to "Portuguese"), 1L) {},
                     ) {
                         Surface(color = MaterialTheme.colorScheme.surfaceContainerLow) {
-                            PhoneBooksContent(BooksUiState(loading = false, books = books), BooksCallbacks(), selecting = false, onDone = {})
+                            PhoneBooksContent(BooksUiState(loading = false, books = books), BooksCallbacks(), onDone = {})
                         }
                     }
                 }

@@ -116,8 +116,6 @@ fun BooksScreen(
     var pendingDelete by remember { mutableStateOf<BookListItem?>(null) }
     var confirmDeleteSelected by remember { mutableStateOf(false) }
     val compact = LocalWindowWidth.current.isCompact
-    // On a phone, ticking books starts from the list menu in the bar, so the choice lives here.
-    var selecting by rememberSaveable { mutableStateOf(false) }
     val practise = rememberPracticeOpener(onNavigate)
 
     Scaffold(
@@ -127,9 +125,6 @@ fun BooksScreen(
                 onNavigate = onNavigate,
                 onBack = onBack,
                 section = NavSection.BOOKS,
-                actions = {
-                    if (compact) PhoneBooksMenu(archived, selecting, onSelecting = { selecting = it; if (!it) viewModel.selectAll(false) }, onArchive = { onNavigate(Route.ArchivedBooks) }, onFindBooks = { onNavigate(Route.FindBooks) })
-                },
             )
         },
         containerColor = MaterialTheme.colorScheme.surfaceContainerLow,
@@ -161,7 +156,7 @@ fun BooksScreen(
                 onDownloadBooks = viewModel::downloadBooks,
                 onFindBooks = { onNavigate(Route.FindBooks) },
             )
-        if (compact) PhoneBooksContent(state, callbacks, selecting = selecting, onDone = { selecting = false; viewModel.selectAll(false) }, modifier = Modifier.padding(padding))
+        if (compact) PhoneBooksContent(state, callbacks, onDone = { viewModel.selectAll(false) }, modifier = Modifier.padding(padding))
         else BooksContent(state = state, callbacks = callbacks, modifier = Modifier.padding(padding))
     }
 

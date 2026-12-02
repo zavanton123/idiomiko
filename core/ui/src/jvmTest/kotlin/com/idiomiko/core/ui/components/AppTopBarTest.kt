@@ -56,7 +56,7 @@ class AppTopBarTest {
         val visited = mutableListOf<Route>()
         setContent { MaterialTheme { AppTopBar(title = "Courses", onNavigate = { visited += it }, section = NavSection.COURSES) } }
         for (gone in listOf("Courses", "Books", "News", "All books")) onNodeWithText(gone).assertDoesNotExist()
-        val pages = listOf("Courses" to Route.Courses, "Books" to Route.Books, "Find free books" to Route.FindBooks, "Book archive" to Route.ArchivedBooks, "News" to Route.News)
+        val pages = listOf("Courses" to Route.Courses, "Books" to Route.Books, "Book archive" to Route.ArchivedBooks, "Find free books" to Route.FindBooks, "News" to Route.News)
         for ((label, _) in pages) {
             onNodeWithText("Read").performClick()
             waitUntil(timeoutMillis = 5_000) { onAllNodesWithText(label).fetchSemanticsNodes().isNotEmpty() }

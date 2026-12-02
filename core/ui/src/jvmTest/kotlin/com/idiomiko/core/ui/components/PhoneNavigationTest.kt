@@ -66,7 +66,7 @@ class PhoneNavigationTest {
         onNodeWithTag("phone-nav-READ").assertIsSelected()
         onNodeWithTag("phone-nav-READ").performClick()
         waitUntil(timeoutMillis = 5_000) { onAllNodesWithTag("read-sheet").fetchSemanticsNodes().isNotEmpty() }
-        for (page in listOf("Courses", "Books", "Find free books", "Book archive", "News")) onNodeWithTag("read-$page").assertExists()
+        for (page in listOf("Courses", "Books", "Book archive", "Find free books", "News")) onNodeWithTag("read-$page").assertExists()
         System.getenv("READ_SHEET_SCREENSHOT")?.let { path ->
             waitForIdle()
             javax.imageio.ImageIO.write(onAllNodes(isRoot()).onLast().captureToImage().toAwtImage(), "png", java.io.File(path))
