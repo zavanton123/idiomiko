@@ -4,6 +4,7 @@ import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.ExperimentalLayoutApi
+import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.size
@@ -39,10 +40,11 @@ sealed interface CoverageCheck {
 @Composable
 fun CoverageLine(difficulty: Difficulty?, check: CoverageCheck, tag: String, onCheck: (() -> Unit)? = null) {
     val colors = MaterialTheme.colorScheme
-    Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(AppSpacing.m)) {
+    // The level above, what it means for this reader under it: side by side the sentence wraps beside the tag.
+    Column(verticalArrangement = Arrangement.spacedBy(AppSpacing.s)) {
         difficulty?.let { DifficultyTag(it) }
         when (check) {
-            CoverageCheck.Checking -> {
+            CoverageCheck.Checking -> Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(AppSpacing.m)) {
                 AppSpinner(size = SpinnerSize.Small)
                 Text(tr("Checking the words…"), style = MaterialTheme.typography.bodyMedium, color = colors.onSurfaceVariant)
             }
