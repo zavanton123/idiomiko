@@ -5,7 +5,6 @@ import app.cash.sqldelight.async.coroutines.awaitAsList
 import app.cash.sqldelight.async.coroutines.awaitAsOne
 import app.cash.sqldelight.async.coroutines.awaitAsOneOrNull
 import com.russhwolf.settings.Settings
-import com.idiomiko.core.data.account.withCurrentAddress
 import com.idiomiko.core.data.db.DatabaseProvider
 import com.idiomiko.core.data.db.Practice_progress
 import com.idiomiko.core.data.db.Sync_tombstones
@@ -97,7 +96,7 @@ class SyncEngine(
     override suspend fun needsCombining(): Boolean = running.withLock {
         val account = transport.syncAccount() ?: throw AccountException(AccountProblem.SIGNED_OUT, "Not signed in")
         val db = provider.database()
-        val synced = settings.getStringOrNull(ACCOUNT)?.let(::withCurrentAddress) == account && withContext(databaseDispatcher) { db.syncQueries.state().awaitAsOne() }.last_seq > 0
+        val synced = settings.getStringOrNull(ACCOUNT) == account && withContext(databaseDispatcher) { db.syncQueries.state().awaitAsOne() }.last_seq > 0
         if (synced) return@withLock false
         withContext(databaseDispatcher) { db.syncRecordsQueries.hasOwnLibrary().awaitAsOne() } && transport.pull(0, 1).records.isNotEmpty()
     }
@@ -106,7 +105,7 @@ class SyncEngine(
         val account = transport.syncAccount() ?: throw AccountException(AccountProblem.SIGNED_OUT, "Not signed in")
         val db = provider.database()
         // What this device sent and took went to another account: the one now gets all of it.
-        if (settings.getStringOrNull(ACCOUNT)?.let(::withCurrentAddress) != account) {
+        if (settings.getStringOrNull(ACCOUNT) != account) {
             withContext(databaseDispatcher) {
                 db.syncQueries.startOver()
                 db.syncRecordsQueries.clearPending()
@@ -203,7 +202,7 @@ class SyncEngine(
 
     private fun syncedWithThisAccount(): Boolean {
         val account = transport.syncAccount() ?: return false
-        return settings.getStringOrNull(ACCOUNT)?.let(::withCurrentAddress) == account
+        return settings.getStringOrNull(ACCOUNT) == account
     }
 
     /** Whether the next sync would send anything: what [syncNow] reads, without making it into records to send. */

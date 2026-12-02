@@ -57,14 +57,6 @@ import kotlinx.serialization.builtins.ListSerializer
 import kotlin.time.Clock
 import kotlin.time.Instant
 
-/** Addresses the account service had before, by its address now: a sign-in and a sync made there carry over. */
-internal val FORMER_ADDRESSES = mapOf("https://idiomiko.com" to listOf("https://95.111.244.23.sslip.io"))
-
-/** A sync account ("address id") with a former address of the service given its address now. */
-internal fun withCurrentAddress(account: String): String = FORMER_ADDRESSES.entries.firstNotNullOfOrNull { (now, before) ->
-    before.firstOrNull { account.startsWith("$it ") }?.let { now + account.removePrefix(it) }
-} ?: account
-
 /** The account service's address for this device, or null when this build has none. */
 fun interface AccountServer {
     fun url(): String?
@@ -84,10 +76,6 @@ class AccountClient(
     /** Whether the refresh token is a browser cookie the service's own pages share (the web app). */
     private val sharedSignIn: Boolean = false,
 ) : AccountRepository, SyncTransport {
-    init {
-        carryOverFormerSignIn()
-    }
-
     private val _signedIn = MutableStateFlow(secure.get(key(EMAIL))?.takeIf { secure.get(key(REFRESH)) != null })
     override val signedIn: StateFlow<String?> = _signedIn.asStateFlow()
 
@@ -328,16 +316,6 @@ class AccountClient(
             }
         }
         return AccountException(problem, error?.message ?: "The account service answered ${response.status.value}")
-    }
-
-    private fun carryOverFormerSignIn() {
-        val now = server.url()?.trimEnd('/') ?: return
-        if (secure.get(key(REFRESH)) != null) return
-        val before = FORMER_ADDRESSES[now].orEmpty().firstOrNull { secure.get("account.$it.$REFRESH") != null } ?: return
-        for (name in listOf(REFRESH, EMAIL, USER)) {
-            secure.get("account.$before.$name")?.let { secure.put(key(name), it) }
-            secure.remove("account.$before.$name")
-        }
     }
 
     /** Where a sign-in is kept: per service, as a token is good only for the service that gave it. */
