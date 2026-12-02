@@ -1,0 +1,832 @@
+{
+ "language": "da",
+ "books": [
+  {
+   "id": "da-andersen-eventyr",
+   "level": "B1",
+   "title": "Eventyr",
+   "author": "H.C. Andersen",
+   "summary": "Twelve of Hans Christian Andersen's best-loved short fairy tales, from The Princess and the Pea and The Emperor's New Clothes to The Tinderbox, in their original 19th-century wording.",
+   "url": "https://da.wikisource.org/wiki/Forfatter:Hans_Christian_Andersen",
+   "license": "Public domain",
+   "tags": [
+    "fairy tales",
+    "children",
+    "classic"
+   ],
+   "source": "wikisource",
+   "pages": [
+    "Prindsessen paa Ærten",
+    "Keiserens nye Klæder",
+    "Den lille Pige med Svovlstikkerne",
+    "Pengegrisen",
+    "Stoppenaalen",
+    "Den standhaftige Tinsoldat",
+    "Klods-Hans",
+    "Svinedrengen",
+    "Hyrdinden og Skorsteensfeieren",
+    "Hvad Fatter gjør, det er altid det Rigtige",
+    "Sneemanden",
+    "Fyrtøiet"
+   ],
+   "replace": [
+    [
+     "­",
+     ""
+    ],
+    [
+     "(\\w)-\\n(?=[a-zæøå])",
+     "\\1"
+    ],
+    [
+     "([a-zæøå,;])\\n\\n(?=[a-zæøå])",
+     "\\1 "
+    ],
+    [
+     "([^\\n])\\n(?=[^\\n])",
+     "\\1 "
+    ],
+    [
+     "  +",
+     " "
+    ]
+   ],
+   "drop": [
+    "^Udgivet første gang:.*$"
+   ]
+  },
+  {
+   "id": "da-den-grimme-aelling",
+   "level": "B1",
+   "title": "Den grimme Ælling og andre eventyr",
+   "author": "H.C. Andersen",
+   "summary": "Four longer Andersen tales for children: Little Ida's Flowers, The Fir Tree, The Ugly Duckling and Thumbelina.",
+   "url": "https://da.wikisource.org/wiki/Forfatter:Hans_Christian_Andersen",
+   "license": "Public domain",
+   "tags": [
+    "fairy tales",
+    "children",
+    "classic"
+   ],
+   "source": "wikisource",
+   "pages": [
+    "Den lille Idas blomster",
+    "Grantræet",
+    "Den grimme Ælling",
+    "Tommelise"
+   ],
+   "replace": [
+    [
+     "­",
+     ""
+    ],
+    [
+     "(\\w)-\\n(?=[a-zæøå])",
+     "\\1"
+    ],
+    [
+     "([a-zæøå,;])\\n\\n(?=[a-zæøå])",
+     "\\1 "
+    ],
+    [
+     "([^\\n])\\n(?=[^\\n])",
+     "\\1 "
+    ],
+    [
+     "  +",
+     " "
+    ]
+   ],
+   "drop": [
+    "^Udgivet første gang:.*$"
+   ]
+  },
+  {
+   "id": "da-folkeaeventyr",
+   "level": "B1",
+   "title": "Danske Folkeæventyr",
+   "author": "Svend Grundtvig",
+   "summary": "Danish folk tales collected by Svend Grundtvig: Esben Ashlad and the king's daughter, clever farmhands, foolish suitors and the devil outwitted, told in a plain storytelling voice.",
+   "url": "https://da.wikisource.org/wiki/Danske_Folkeæventyr_ved_Svend_Grundtvig",
+   "license": "Public domain",
+   "tags": [
+    "fairy tales",
+    "legends",
+    "classic"
+   ],
+   "source": "wikisource",
+   "pages": [
+    "Esben Askepuster",
+    "De to Gavtyve",
+    "Den døve Mand",
+    "Den halte Skrædder",
+    "Det lille Øg",
+    "Duestegen",
+    "En underlig Svend",
+    "Frieren",
+    "Fuglereden",
+    "Kyllerylle",
+    "Ligtalen",
+    "Lykken og Forstanden",
+    "Penge kan gjøre alting godt",
+    "Prokuratorens Raad",
+    "Præst og Degn",
+    "Haltefanden",
+    "En Slædefart"
+   ],
+   "replace": [
+    [
+     "(?i)^(.+)\\n\\n\\1\\.?$",
+     "\\1"
+    ],
+    [
+     "­",
+     ""
+    ],
+    [
+     "(\\w)-\\n(?=[a-zæøå])",
+     "\\1"
+    ],
+    [
+     "([a-zæøå,;])\\n\\n(?=[a-zæøå])",
+     "\\1 "
+    ],
+    [
+     "([^\\n])\\n(?=[^\\n])",
+     "\\1 "
+    ],
+    [
+     "  +",
+     " "
+    ],
+    [
+     "^Gog Dag!",
+     "God Dag!"
+    ],
+    [
+     "udi den den dybe",
+     "udi den dybe"
+    ],
+    [
+     "d`er",
+     "der"
+    ]
+   ],
+   "drop": [
+    "^Med Tegning(er)? af .*$"
+   ]
+  },
+  {
+   "id": "da-guldfuglen",
+   "level": "B1",
+   "title": "Guldfuglen og andre Folkeæventyr",
+   "author": "Svend Grundtvig",
+   "summary": "Six longer Danish wonder tales from Svend Grundtvig's collection, among them The Golden Bird, Brave Heart and Who Gets Angry First.",
+   "url": "https://da.wikisource.org/wiki/Danske_Folkeæventyr_ved_Svend_Grundtvig",
+   "license": "Public domain",
+   "tags": [
+    "fairy tales",
+    "legends",
+    "classic"
+   ],
+   "source": "wikisource",
+   "pages": [
+    "Frisk Mod",
+    "Graaben",
+    "Guldfuglen",
+    "Hvem der først bliver vred",
+    "Sundhedsfrugterne",
+    "Tabt og fundet"
+   ],
+   "replace": [
+    [
+     "(?i)^(.+)\\n\\n\\1\\.?$",
+     "\\1"
+    ],
+    [
+     "­",
+     ""
+    ],
+    [
+     "(\\w)-\\n(?=[a-zæøå])",
+     "\\1"
+    ],
+    [
+     "([a-zæøå,;])\\n\\n(?=[a-zæøå])",
+     "\\1 "
+    ],
+    [
+     "([^\\n])\\n(?=[^\\n])",
+     "\\1 "
+    ],
+    [
+     "  +",
+     " "
+    ],
+    [
+     "^Gog Dag!",
+     "God Dag!"
+    ],
+    [
+     "udi den den dybe",
+     "udi den dybe"
+    ],
+    [
+     "d`er",
+     "der"
+    ]
+   ],
+   "drop": [
+    "^Med Tegning(er)? af .*$"
+   ]
+  },
+  {
+   "id": "da-danmark-artikler",
+   "level": "B1",
+   "title": "Danmark i korte træk",
+   "author": "Wikipedia",
+   "summary": "Short Danish Wikipedia introductions to Denmark: its cities, islands and coasts, Vikings and the flag, castles and Tivoli, rye bread and smørrebrød, holidays, and famous Danes from Andersen to Niels Bohr.",
+   "url": "https://da.wikipedia.org/",
+   "license": "CC BY-SA 4.0",
+   "tags": [
+    "nonfiction",
+    "culture",
+    "history"
+   ],
+   "source": "wikipedia",
+   "pages": [
+    "Danmark",
+    "Dansk (sprog)",
+    "København",
+    "Aarhus",
+    "Odense",
+    "Jylland",
+    "Fyn",
+    "Sjælland",
+    "Bornholm",
+    "Skagen",
+    "Møns Klint",
+    "Limfjorden",
+    "Vadehavet",
+    "Grønland",
+    "Færøerne",
+    "Vikingetiden",
+    "Jellingstenene",
+    "Dannebrog",
+    "Kronborg",
+    "Roskilde Domkirke",
+    "Rundetårn",
+    "Nyhavn",
+    "Tivoli",
+    "Den lille Havfrue (statue)",
+    "Lego",
+    "Smørrebrød",
+    "Rugbrød",
+    "Frikadelle",
+    "Flæskesteg",
+    "Wienerbrød",
+    "Æbleskive",
+    "Jul i Danmark",
+    "Fastelavn",
+    "Sankthansaften",
+    "Hans Christian Andersen",
+    "Søren Kierkegaard",
+    "Karen Blixen",
+    "Niels Bohr",
+    "Carl Nielsen",
+    "Øresundsbroen"
+   ],
+   "append": "Kilde: Wikipedia, den frie encyklopædi (https://da.wikipedia.org/), indledningerne til de nævnte artikler, licens CC BY-SA 4.0.",
+   "drop": [
+    "^For (alternative|andre) betydninger.*$",
+    "^Der er for få eller ingen kildehenvisninger.*$",
+    "^ ?Denne artikel .*$"
+   ],
+   "replace": [
+    [
+     " ?\\(\\[[^\\]\\n]*\\]\\)",
+     ""
+    ],
+    [
+     ", \\[[^\\]\\n]*\\]",
+     ""
+    ],
+    [
+     " \\['[^\\]\\n]*\\]",
+     ""
+    ],
+    [
+     "  +",
+     " "
+    ],
+    [
+     " ,",
+     ","
+    ]
+   ]
+  },
+  {
+   "id": "da-andersen-flere-eventyr",
+   "level": "B2",
+   "title": "Flere eventyr",
+   "author": "H.C. Andersen",
+   "summary": "Andersen's longer and richer tales: The Little Mermaid, The Snow Queen, The Nightingale, The Wild Swans, Ole Shut-Eye and The Flying Trunk.",
+   "url": "https://da.wikisource.org/wiki/Forfatter:Hans_Christian_Andersen",
+   "license": "Public domain",
+   "tags": [
+    "fairy tales",
+    "classic"
+   ],
+   "source": "wikisource",
+   "pages": [
+    "Nattergalen",
+    "Den flyvende Kuffert",
+    "Ole Lukøie",
+    "De vilde Svaner",
+    "Den lille Havfrue",
+    "Sneedronningen"
+   ],
+   "replace": [
+    [
+     "­",
+     ""
+    ],
+    [
+     "(\\w)-\\n(?=[a-zæøå])",
+     "\\1"
+    ],
+    [
+     "([a-zæøå,;])\\n\\n(?=[a-zæøå])",
+     "\\1 "
+    ],
+    [
+     "([^\\n])\\n(?=[^\\n])",
+     "\\1 "
+    ],
+    [
+     "  +",
+     " "
+    ]
+   ],
+   "drop": [
+    "^Udgivet første gang:.*$"
+   ]
+  },
+  {
+   "id": "da-pontoppidan-noveller",
+   "level": "B2",
+   "title": "Fortællinger fra Landsbyen",
+   "author": "Henrik Pontoppidan",
+   "summary": "Short stories of poor village life in 19th-century Denmark by the Nobel laureate Henrik Pontoppidan.",
+   "url": "https://da.wikisource.org/wiki/Forfatter:Henrik_Pontoppidan",
+   "license": "Public domain",
+   "tags": [
+    "short stories",
+    "classic"
+   ],
+   "source": "wikisource",
+   "pages": [
+    "Ane-Mette",
+    "Naadsensbrød",
+    "Et Grundskud",
+    "Hans og Trine",
+    "Knokkelmanden",
+    "Vandreren"
+   ],
+   "replace": [
+    [
+     "(?i)^(.+)\\n\\n\\1\\.?$",
+     "\\1"
+    ],
+    [
+     "­",
+     ""
+    ],
+    [
+     "(\\w)-\\n(?=[a-zæøå])",
+     "\\1"
+    ],
+    [
+     "([a-zæøå,;])\\n\\n(?=[a-zæøå])",
+     "\\1 "
+    ],
+    [
+     "([^\\n])\\n(?=[^\\n])",
+     "\\1 "
+    ],
+    [
+     "  +",
+     " "
+    ],
+    [
+     "^ANE-METTE$",
+     "Ane-Mette"
+    ]
+   ]
+  },
+  {
+   "id": "da-bang-noveller",
+   "level": "B2",
+   "title": "Irene Holm og andre fortællinger",
+   "author": "Herman Bang",
+   "summary": "Herman Bang's short stories, led by Irene Holm, the touching tale of an ageing dance teacher in a Jutland village.",
+   "url": "https://da.wikisource.org/wiki/Forfatter:Herman_Bang",
+   "license": "Public domain",
+   "tags": [
+    "short stories",
+    "classic"
+   ],
+   "source": "wikisource",
+   "pages": [
+    "Irene Holm",
+    "En Fortælling om Elskov",
+    "En Fortælling om Lykken",
+    "En Fortælling om dem der skal dø"
+   ],
+   "replace": [
+    [
+     "(?i)^(.+)\\n\\n\\1\\.?$",
+     "\\1"
+    ],
+    [
+     "­",
+     ""
+    ],
+    [
+     "(\\w)-\\n(?=[a-zæøå])",
+     "\\1"
+    ],
+    [
+     "([a-zæøå,;])\\n\\n(?=[a-zæøå])",
+     "\\1 "
+    ],
+    [
+     "([^\\n])\\n(?=[^\\n])",
+     "\\1 "
+    ],
+    [
+     "  +",
+     " "
+    ],
+    [
+     "^EN FORTÆLLING\\n\\nOM\\n\\n[A-ZÆØÅ ]+\\n\\nTIL [A-ZÆØÅ. ]+\\n\\n",
+     ""
+    ]
+   ]
+  },
+  {
+   "id": "da-gjongehovdingen",
+   "level": "B2",
+   "title": "Gjøngehøvdingen",
+   "author": "Carit Etlar",
+   "summary": "The first part of Carit Etlar's swashbuckling adventure novel about Svend Gjønge, the peasant leader who fights the Swedish invaders in 1658, in modern spelling.",
+   "url": "https://da.wikisource.org/wiki/Gjøngehøvdingen",
+   "license": "Public domain",
+   "tags": [
+    "novel",
+    "adventure",
+    "history",
+    "classic"
+   ],
+   "source": "wikisource",
+   "pages": [
+    "Gjøngehøvdingen"
+   ],
+   "to": "^Hvor alterbægeret gemtes$",
+   "replace": [
+    [
+     "­",
+     ""
+    ],
+    [
+     "(\\w)-\\n(?=[a-zæøå])",
+     "\\1"
+    ],
+    [
+     "([a-zæøå,;])\\n\\n(?=[a-zæøå])",
+     "\\1 "
+    ],
+    [
+     "([^\\n])\\n(?=[^\\n])",
+     "\\1 "
+    ],
+    [
+     "  +",
+     " "
+    ],
+    [
+     "^(.{45,}[A-Za-zæøåÆØÅ,;])\\n\\n(?=[A-Za-zæøåÆØÅ])",
+     "\\1 "
+    ],
+    [
+     "^(.{45,}[A-Za-zæøåÆØÅ,;])\\n\\n(?=[A-Za-zæøåÆØÅ])",
+     "\\1 "
+    ],
+    [
+     "  +",
+     " "
+    ]
+   ]
+  },
+  {
+   "id": "da-landsbydegn",
+   "level": "C1",
+   "title": "Brudstykker af en Landsbydegns Dagbog",
+   "author": "Steen Steensen Blicher",
+   "summary": "Blicher's classic novella, the diary of a Jutland parish clerk whose hopeless love for the noble daughter of Tjele manor sets the course of his life.",
+   "url": "https://da.wikisource.org/wiki/Brudstykker_af_en_Landsbydegns_Dagbog",
+   "license": "Public domain",
+   "tags": [
+    "novella",
+    "classic"
+   ],
+   "source": "wikisource",
+   "pages": [
+    "Brudstykker af en Landsbydegns Dagbog"
+   ],
+   "replace": [
+    [
+     "­",
+     ""
+    ],
+    [
+     "(\\w)-\\n(?=[a-zæøå])",
+     "\\1"
+    ],
+    [
+     "([a-zæøå,;])\\n\\n(?=[a-zæøå])",
+     "\\1 "
+    ],
+    [
+     "([^\\n])\\n(?=[^\\n])",
+     "\\1 "
+    ],
+    [
+     "  +",
+     " "
+    ],
+    [
+     "GUD Skjenke os Alle",
+     "Gud skjenke os Alle"
+    ],
+    [
+     "Moder Siger",
+     "Moder siger"
+    ],
+    [
+     "gjorde Store Øine",
+     "gjorde store Øine"
+    ],
+    [
+     "jeg Skal blive præst",
+     "jeg skal blive Præst"
+    ],
+    [
+     "glæde Sig,",
+     "glæde sig,"
+    ],
+    [
+     "mig Stort i",
+     "mig stort i"
+    ],
+    [
+     "^Brudstykker af en Landsbydegns\\n\\nDagbog\\n\\nAf St\\. St\\. Blicher\\n\\nUdgivet af Forening for Boghaandværk\\n\\nKjøbenhavn MDCCCCV\\.\\n\\n",
+     ""
+    ]
+   ],
+   "to": "^Fortællingen er her trykt"
+  },
+  {
+   "id": "da-jacobsen-noveller",
+   "level": "C1",
+   "title": "Mogens og andre Noveller",
+   "author": "J.P. Jacobsen",
+   "summary": "J.P. Jacobsen's finely painted short stories, among them Mogens, Fru Fønss and The Plague in Bergamo.",
+   "url": "https://da.wikisource.org/wiki/Mogens_og_andre_Noveller",
+   "license": "Public domain",
+   "tags": [
+    "short stories",
+    "classic"
+   ],
+   "source": "wikisource",
+   "pages": [
+    "Mogens",
+    "Et Skud i Taagen",
+    "To Verdener",
+    "Pesten i Bergamo",
+    "Fru Fønss",
+    "Der burde have været Roser"
+   ],
+   "replace": [
+    [
+     "(?i)^(.+)\\n\\n\\1\\.?$",
+     "\\1"
+    ],
+    [
+     "­",
+     ""
+    ],
+    [
+     "(\\w)-\\n(?=[a-zæøå])",
+     "\\1"
+    ],
+    [
+     "([a-zæøå,;])\\n\\n(?=[a-zæøå])",
+     "\\1 "
+    ],
+    [
+     "([^\\n])\\n(?=[^\\n])",
+     "\\1 "
+    ],
+    [
+     "  +",
+     " "
+    ]
+   ],
+   "drop": [
+    "^\\(1[89]\\d\\d\\.\\)$"
+   ]
+  },
+  {
+   "id": "da-nordenvinden",
+   "level": "C1",
+   "title": "Under Nordenvindens Svøbe",
+   "author": "Knud Rasmussen",
+   "summary": "The polar explorer Knud Rasmussen's stories of Greenlandic life, faith and old magic, gathered on his 1902-04 expedition.",
+   "url": "https://www.gutenberg.org/ebooks/34747",
+   "license": "Public domain",
+   "tags": [
+    "short stories",
+    "legends",
+    "culture",
+    "travel"
+   ],
+   "source": "gutenberg",
+   "gutenberg": 34747,
+   "from": "^VESTGRØNLÆNDERE$",
+   "drop": [
+    "^INDHOLD\\n+Side\\n+(?:[^\\n]*?\\s{2,}\\d+\\n+)+"
+   ],
+   "replace": [
+    [
+     "­",
+     ""
+    ],
+    [
+     "--",
+     "—"
+    ]
+   ]
+  },
+  {
+   "id": "da-ved-vejen",
+   "level": "C1",
+   "title": "Ved Vejen",
+   "author": "Herman Bang",
+   "summary": "Herman Bang's quiet masterpiece about Katinka, the stationmaster's wife at a small country railway stop, and a love she never lives out.",
+   "url": "https://www.gutenberg.org/ebooks/13175",
+   "license": "Public domain",
+   "tags": [
+    "novel",
+    "classic"
+   ],
+   "source": "gutenberg",
+   "gutenberg": 13175,
+   "from": "^I$",
+   "replace": [
+    [
+     "#([^#\\n]+)#",
+     "\\1"
+    ],
+    [
+     "o\\^ Glassene",
+     "og Glassene"
+    ],
+    [
+     "^-(?=\\S)",
+     "— "
+    ],
+    [
+     "--",
+     "—"
+    ]
+   ]
+  },
+  {
+   "id": "da-pelle",
+   "level": "C1",
+   "title": "Pelle Erobreren. Barndom",
+   "author": "Martin Andersen Nexø",
+   "summary": "The first volume of Nexø's great novel: the boy Pelle and his old father Lasse come from Sweden to work as farmhands on a Bornholm estate.",
+   "url": "https://www.gutenberg.org/ebooks/76563",
+   "license": "Public domain",
+   "tags": [
+    "novel",
+    "classic"
+   ],
+   "source": "gutenberg",
+   "gutenberg": 76563,
+   "from": "^I$",
+   "to": "^Afskriverens bemærkninger",
+   "drop": [
+    "^\\[\\d+\\] .*$",
+    "\\[\\d+\\]"
+   ],
+   "replace": [
+    [
+     "­",
+     ""
+    ],
+    [
+     "--",
+     "—"
+    ]
+   ]
+  },
+  {
+   "id": "da-kongens-fald",
+   "level": "C2",
+   "title": "Kongens Fald",
+   "author": "Johannes V. Jensen",
+   "summary": "Johannes V. Jensen's historical novel of the 16th century, following the soldier Mikkel Thøgersen in the age of King Christian II, voted the best Danish novel of the 20th century.",
+   "url": "https://www.gutenberg.org/ebooks/36942",
+   "license": "Public domain",
+   "tags": [
+    "novel",
+    "history",
+    "classic"
+   ],
+   "source": "gutenberg",
+   "gutenberg": 36942,
+   "from": "^Mikkel$",
+   "replace": [
+    [
+     "­",
+     ""
+    ],
+    [
+     "--",
+     "—"
+    ]
+   ]
+  },
+  {
+   "id": "da-marie-grubbe",
+   "level": "C2",
+   "title": "Fru Marie Grubbe",
+   "author": "J.P. Jacobsen",
+   "summary": "J.P. Jacobsen's novel of the 17th-century noblewoman Marie Grubbe, who falls from the court of Copenhagen to life as a ferryman's wife.",
+   "url": "https://www.gutenberg.org/ebooks/44275",
+   "license": "Public domain",
+   "tags": [
+    "novel",
+    "history",
+    "classic"
+   ],
+   "source": "gutenberg",
+   "gutenberg": 44275,
+   "from": "^I\\.$",
+   "drop": [
+    "^\\[\\d+\\] .*$",
+    "\\[\\d+\\]",
+    "^\\.{5,}[ .]*$"
+   ],
+   "replace": [
+    [
+     "­",
+     ""
+    ],
+    [
+     "--",
+     "—"
+    ]
+   ]
+  },
+  {
+   "id": "da-lykke-per",
+   "level": "C2",
+   "title": "Lykke-Per. Første Del",
+   "author": "Henrik Pontoppidan",
+   "summary": "The first part of Pontoppidan's Nobel-winning novel about Per Sidenius, a pastor's son who breaks with his home to conquer Copenhagen as an engineer.",
+   "url": "https://www.gutenberg.org/ebooks/51384",
+   "license": "Public domain",
+   "tags": [
+    "novel",
+    "classic"
+   ],
+   "source": "gutenberg",
+   "gutenberg": 51384,
+   "from": "^Første Kapitel\\.$",
+   "replace": [
+    [
+     "­",
+     ""
+    ],
+    [
+     "--",
+     "—"
+    ]
+   ]
+  }
+ ]
+}

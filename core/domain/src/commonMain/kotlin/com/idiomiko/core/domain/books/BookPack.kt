@@ -62,6 +62,14 @@ object BookPacks {
             downloadSize = 1_235_844,
         ),
         BookPack(
+            id = "books-da",
+            languageCode = "da",
+            title = "Danish",
+            summary = "Danish classics from B1 to C2: Andersen's fairy tales, Grundtvig's folk tales, Wikipedia reads on Denmark, and stories and novels by Blicher, Bang, Jacobsen, Pontoppidan, Nexø and Johannes V. Jensen.",
+            url = "$BASE_URL/books-da.sqlite.gzip",
+            downloadSize = 1_436_061,
+        ),
+        BookPack(
             id = "books-de",
             languageCode = "de",
             title = "German",
