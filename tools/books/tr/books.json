@@ -1,0 +1,914 @@
+{
+  "language": "tr",
+  "books": [
+    {
+      "id": "tr-resimli-hikayeler",
+      "level": "A1",
+      "title": "Resimli Hikâyeler",
+      "author": "StoryWeaver",
+      "summary": "Ten short picture-book stories for first readers: a fat king and his thin dog, a sleepy donkey, a cloud on a trip and a runaway gorilla.",
+      "url": "https://storyweaver.org.in/",
+      "license": "CC BY 4.0",
+      "tags": [
+        "children",
+        "story",
+        "animals"
+      ],
+      "source": "storyweaver",
+      "files": [
+        "f2bf9ffd37d4062bbca49a3726fb1c3a",
+        "cee41992d5bd8cbb37143da523c32c3c",
+        "1d84e4d633e0e1a6300062992a682cb4",
+        "bdf11885b0c24949b4fd873ee2e6b45d",
+        "5d5bcf6f51ed114c65cde4052bc84314",
+        "cdb7d93e823770b554bf7e91cbe505ff",
+        "ed5541136a8778d33bb88db7bebe04a2",
+        "b7fe8751d618ff4effffd683f1551a1b",
+        "3b2eb65c96f47097f530c50f686de9b1",
+        "293d55625bdd4666a9049001770cef4b"
+      ],
+      "drop": [
+        "^Disclaimer: .*\\n?",
+        "^This story: .*\\n?",
+        "^(Cover page|Page \\d+): .*\\n?",
+        "^Some rights reserved\\..*\\n?",
+        "^[^\\n]*\\(Turkish\\)\\n\\n[^\\n]*\\n?",
+        "^This is a Level \\d book.*\\n?",
+        "^(Story|Images?|Illustration) Attributions?:.*\\n?",
+        "^Sevgili Okuyucu,[^\\n]*\\n?",
+        "^#6FrameStoryChallenge[^\\n]*\\n?"
+      ],
+      "replace": [
+        [
+          "(\\A|\\)\\n\\n)([^\\n]*?(\\S[^\\n]{0,30}))\\n\\n\\3\\n\\n",
+          "\\1\\2\\n\\n"
+        ],
+        [
+          "​",
+          ""
+        ],
+        [
+          "Bu yüzen de",
+          "Bu yüzden de"
+        ],
+        [
+          "koşmunun",
+          "komşusunun"
+        ],
+        [
+          "Mimu ",
+          "Mima "
+        ],
+        [
+          "bağardı",
+          "bağırdı"
+        ],
+        [
+          "bağarmaya",
+          "bağırmaya"
+        ],
+        [
+          "çağardı",
+          "çağırdı"
+        ],
+        [
+          "Çuni ",
+          "Çinu "
+        ],
+        [
+          "Kağatçı",
+          "Kağıtçı"
+        ],
+        [
+          "babasının yanı koşup",
+          "babasının yanına koşup"
+        ],
+        [
+          "Pilastik",
+          "Plastik"
+        ],
+        [
+          "ismilerini",
+          "isimlerini"
+        ],
+        [
+          "Çantasında bir şey",
+          "Çantasından bir şey"
+        ],
+        [
+          "hergün",
+          "her gün"
+        ],
+        [
+          "herşeyi",
+          "her şeyi"
+        ],
+        [
+          "gözüküyor\\. başka",
+          "gözüküyor. Başka"
+        ],
+        [
+          "Tabi ki",
+          "Tabii ki"
+        ],
+        [
+          "'Mima, sen neden\\s*mutsuzsun\\?'Mima",
+          "'Mima, sen neden mutsuzsun?' Mima"
+        ],
+        [
+          "o da\\n\\nbenimle",
+          "o da benimle"
+        ],
+        [
+          "^Ben Ve En iyi Arkadaşım Tina$",
+          "Ben ve En İyi Arkadaşım Tina"
+        ],
+        [
+          "Sadece et yiyebilirim\\?",
+          "Sadece et yiyebilirim."
+        ],
+        [
+          "gorilla Gogo",
+          "goril Gogo"
+        ],
+        [
+          "' Kağıtçı",
+          "'Kağıtçı"
+        ]
+      ]
+    },
+    {
+      "id": "tr-turkiye-gezisi",
+      "level": "B1",
+      "title": "Türkiye'yi Geziyorum",
+      "author": "Vikipedi",
+      "summary": "Short encyclopedia entries on Turkey and its places: Istanbul and its landmarks, Ankara, Cappadocia, Pamukkale, Ephesus and Göbeklitepe.",
+      "url": "https://tr.wikipedia.org/",
+      "license": "CC BY-SA 4.0",
+      "tags": [
+        "travel",
+        "culture",
+        "nature"
+      ],
+      "source": "wikipedia",
+      "pages": [
+        "Türkiye",
+        "İstanbul",
+        "Ayasofya",
+        "Topkapı Sarayı",
+        "Sultanahmet Camii",
+        "Galata Kulesi",
+        "Kapalıçarşı",
+        "İstanbul Boğazı",
+        "Ankara",
+        "İzmir",
+        "Bursa",
+        "Konya",
+        "Antalya",
+        "Trabzon",
+        "Kapadokya",
+        "Pamukkale",
+        "Efes",
+        "Troya",
+        "Göbeklitepe",
+        "Nemrut Dağı",
+        "Ağrı Dağı",
+        "Van Gölü",
+        "Karadeniz",
+        "Safranbolu",
+        "Mardin"
+      ],
+      "replace": [
+        [
+          "\\s*\\((?:[^()\\n]|\\([^()\\n]*\\))*[Ͱ-ϿЀ-ӿ԰-֏֐-ۿႠ-ჿﭐ-﻿一-鿿\\U00010C00-\\U00010C4F\\U00012000-\\U0001247F](?:[^()\\n]|\\([^()\\n]*\\))*\\)",
+          ""
+        ],
+        [
+          " Tavla anlamında Osmanlıca [^.]*\\.",
+          ""
+        ],
+        [
+          " Mutfağında böreğe yer verilen ülkeler ve böreği nasıl adlandırdıkları aşağıdaki gibidir:",
+          ""
+        ],
+        [
+          "^(Yunanistan: Bur|Arnavutluk: Byrek|Bulgaristan: Banica|Sırbistan: Burek|Bosna-Hersek'te içinde)[^\\n]*\\n?",
+          ""
+        ],
+        [
+          "\\s*\\(\\s*[,;]?\\s*\\)",
+          ""
+        ],
+        [
+          "\\(\\s*[;,]\\s*",
+          "("
+        ],
+        [
+          "  +",
+          " "
+        ],
+        [
+          " ([,.;])",
+          "\\1"
+        ]
+      ],
+      "append": "Kaynak: Vikipedi, özgür ansiklopedi (https://tr.wikipedia.org/), anılan maddelerin giriş bölümleri, CC BY-SA 4.0 lisansı."
+    },
+    {
+      "id": "tr-turk-kulturu",
+      "level": "B1",
+      "title": "Türk Kültürü ve Mutfağı",
+      "author": "Vikipedi",
+      "summary": "Short encyclopedia entries on Turkish food and customs: tea and coffee, baklava and simit, Nasreddin Hodja, shadow puppets, oil wrestling and the holidays.",
+      "url": "https://tr.wikipedia.org/",
+      "license": "CC BY-SA 4.0",
+      "tags": [
+        "culture",
+        "nonfiction"
+      ],
+      "source": "wikipedia",
+      "pages": [
+        "Türk mutfağı",
+        "Kahvaltı",
+        "Türk çayı",
+        "Türk kahvesi",
+        "Simit",
+        "Menemen",
+        "Börek",
+        "Mantı",
+        "Lahmacun",
+        "Kebap",
+        "Dolma",
+        "Baklava",
+        "Lokum",
+        "Ayran",
+        "Maraş dövme dondurması",
+        "Türk hamamı",
+        "Türk halısı",
+        "Tavla",
+        "Bağlama",
+        "Nasreddin Hoca",
+        "Keloğlan",
+        "Karagöz ve Hacivat",
+        "Yağlı güreş",
+        "Nevruz",
+        "Hıdırellez",
+        "Ramazan Bayramı",
+        "Kurban Bayramı",
+        "23 Nisan Ulusal Egemenlik ve Çocuk Bayramı",
+        "Türkçe"
+      ],
+      "replace": [
+        [
+          "\\s*\\((?:[^()\\n]|\\([^()\\n]*\\))*[Ͱ-ϿЀ-ӿ԰-֏֐-ۿႠ-ჿﭐ-﻿一-鿿\\U00010C00-\\U00010C4F\\U00012000-\\U0001247F](?:[^()\\n]|\\([^()\\n]*\\))*\\)",
+          ""
+        ],
+        [
+          " Tavla anlamında Osmanlıca [^.]*\\.",
+          ""
+        ],
+        [
+          " Mutfağında böreğe yer verilen ülkeler ve böreği nasıl adlandırdıkları aşağıdaki gibidir:",
+          ""
+        ],
+        [
+          "^(Yunanistan: Bur|Arnavutluk: Byrek|Bulgaristan: Banica|Sırbistan: Burek|Bosna-Hersek'te içinde)[^\\n]*\\n?",
+          ""
+        ],
+        [
+          "\\s*\\(\\s*[,;]?\\s*\\)",
+          ""
+        ],
+        [
+          "\\(\\s*[;,]\\s*",
+          "("
+        ],
+        [
+          "  +",
+          " "
+        ],
+        [
+          " ([,.;])",
+          "\\1"
+        ]
+      ],
+      "append": "Kaynak: Vikipedi, özgür ansiklopedi (https://tr.wikipedia.org/), anılan maddelerin giriş bölümleri, CC BY-SA 4.0 lisansı."
+    },
+    {
+      "id": "tr-turk-tarihi",
+      "level": "B2",
+      "title": "Türk Tarihinden Sayfalar",
+      "author": "Vikipedi",
+      "summary": "Encyclopedia entries on the history of the Turks and Anatolia, from the Hittites and the Orkhon inscriptions to the Ottomans, Gallipoli, Atatürk and the Republic, with poets such as Yunus Emre.",
+      "url": "https://tr.wikipedia.org/",
+      "license": "CC BY-SA 4.0",
+      "tags": [
+        "history",
+        "culture",
+        "nonfiction"
+      ],
+      "source": "wikipedia",
+      "pages": [
+        "Hititler",
+        "Türk Kağanlığı",
+        "Orhun Yazıtları",
+        "Büyük Selçuklu İmparatorluğu",
+        "Malazgirt Meydan Muharebesi",
+        "Anadolu Selçuklu Devleti",
+        "Yunus Emre",
+        "Mevlânâ Celâleddîn-i Rûmî",
+        "Dede Korkut Kitabı",
+        "Osmanlı İmparatorluğu",
+        "Osman Gazi",
+        "İstanbul'un Fethi",
+        "II. Mehmed",
+        "I. Süleyman",
+        "Mimar Sinan",
+        "Pîrî Reis",
+        "Evliya Çelebi",
+        "Lale Devri",
+        "Tanzimat",
+        "Çanakkale Savaşı",
+        "Türk Kurtuluş Savaşı",
+        "Mustafa Kemal Atatürk",
+        "Türkiye Büyük Millet Meclisi",
+        "Türkiye'de cumhuriyetin ilanı",
+        "Harf Devrimi",
+        "Âşık Veysel"
+      ],
+      "replace": [
+        [
+          "\\s*\\((?:[^()\\n]|\\([^()\\n]*\\))*[Ͱ-ϿЀ-ӿ԰-֏֐-ۿႠ-ჿﭐ-﻿一-鿿\\U00010C00-\\U00010C4F\\U00012000-\\U0001247F](?:[^()\\n]|\\([^()\\n]*\\))*\\)",
+          ""
+        ],
+        [
+          " Tavla anlamında Osmanlıca [^.]*\\.",
+          ""
+        ],
+        [
+          " Mutfağında böreğe yer verilen ülkeler ve böreği nasıl adlandırdıkları aşağıdaki gibidir:",
+          ""
+        ],
+        [
+          "^(Yunanistan: Bur|Arnavutluk: Byrek|Bulgaristan: Banica|Sırbistan: Burek|Bosna-Hersek'te içinde)[^\\n]*\\n?",
+          ""
+        ],
+        [
+          "\\s*\\(\\s*[,;]?\\s*\\)",
+          ""
+        ],
+        [
+          "\\(\\s*[;,]\\s*",
+          "("
+        ],
+        [
+          "  +",
+          " "
+        ],
+        [
+          " ([,.;])",
+          "\\1"
+        ]
+      ],
+      "append": "Kaynak: Vikipedi, özgür ansiklopedi (https://tr.wikipedia.org/), anılan maddelerin giriş bölümleri, CC BY-SA 4.0 lisansı."
+    },
+    {
+      "id": "tr-kasagi",
+      "level": "B2",
+      "title": "Kaşağı ve Başka Hikâyeler",
+      "author": "Ömer Seyfettin",
+      "summary": "Twelve short stories by Ömer Seyfettin, from the boyhood tale of the currycomb and a village school to wily judges, a burning shrine and a folk tale of three pieces of advice.",
+      "url": "https://tr.wikisource.org/wiki/Kişi:Ömer_Seyfettin",
+      "license": "Public domain",
+      "tags": [
+        "short stories",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Kaşağı",
+        "Falaka",
+        "İlk Cinayet",
+        "Bir Kayışın Tesiri",
+        "Kerâmet",
+        "Rüşvet",
+        "Yüzakı",
+        "Nasıl Kurtarmış?",
+        "Kurumuş Ağaçlar",
+        "Çakmak",
+        "Binecek Şey",
+        "Üç Nasihat"
+      ],
+      "drop": [
+        "^Dipnotlar\\n?",
+        "^Kaynakça\\n?",
+        "^Çocukluk hatıralarından\\n?",
+        "^Ömer Seyfettin\\n?",
+        "^🙝🙟\\n?",
+        "^Sayfa başı\\n?",
+        "Public domainPublic domainfalsefalse\\n?",
+        "^Gelişmiş\\nÖzel karakterler\\n[\\s\\S]*?(?=^Vire$)"
+      ],
+      "replace": [
+        [
+          "﻿",
+          ""
+        ],
+        [
+          "­",
+          ""
+        ],
+        [
+          "^: ",
+          ""
+        ],
+        [
+          "^([^\\n]+?) \\(hikâye\\)$",
+          "\\1"
+        ],
+        [
+          "^\\.\\.\\.\\.+\\n",
+          ""
+        ],
+        [
+          "değil mi\\n\\nMagdacığım",
+          "değil mi Magdacığım"
+        ],
+        [
+          "kanlı\\n\\nMakedonya",
+          "kanlı Makedonya"
+        ],
+        [
+          "([a-zçğıöşüâîû,;])\\n\\n?([a-zçğıöşüâîû])",
+          "\\1 \\2"
+        ]
+      ],
+      "append": "Kaynak: Vikikaynak (https://tr.wikisource.org/wiki/Kişi:Ömer_Seyfettin). Kamu malı eser."
+    },
+    {
+      "id": "tr-perili-kosk",
+      "level": "B2",
+      "title": "Perili Köşk ve Başka Hikâyeler",
+      "author": "Ömer Seyfettin",
+      "summary": "Thirteen comic stories by Ömer Seyfettin: a haunted mansion, a clipped moustache, high heels, fleas, caviar and other follies of Istanbul life.",
+      "url": "https://tr.wikisource.org/wiki/Kişi:Ömer_Seyfettin",
+      "license": "Public domain",
+      "tags": [
+        "short stories",
+        "humour",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Kesik Bıyık",
+        "Yüksek Ökçeler",
+        "Perili Köşk",
+        "Korkunç Bir Ceza",
+        "Antiseptik",
+        "Havyar",
+        "Pireler",
+        "Kurbağa Duası",
+        "Terakki",
+        "Aşk ve Ayak Parmakları",
+        "Velinimet",
+        "İffet",
+        "Yeni Bir Hediye"
+      ],
+      "drop": [
+        "^Dipnotlar\\n?",
+        "^Kaynakça\\n?",
+        "^Çocukluk hatıralarından\\n?",
+        "^Ömer Seyfettin\\n?",
+        "^🙝🙟\\n?",
+        "^Sayfa başı\\n?",
+        "Public domainPublic domainfalsefalse\\n?",
+        "^Gelişmiş\\nÖzel karakterler\\n[\\s\\S]*?(?=^Vire$)"
+      ],
+      "replace": [
+        [
+          "﻿",
+          ""
+        ],
+        [
+          "­",
+          ""
+        ],
+        [
+          "^: ",
+          ""
+        ],
+        [
+          "^([^\\n]+?) \\(hikâye\\)$",
+          "\\1"
+        ],
+        [
+          "^\\.\\.\\.\\.+\\n",
+          ""
+        ],
+        [
+          "değil mi\\n\\nMagdacığım",
+          "değil mi Magdacığım"
+        ],
+        [
+          "kanlı\\n\\nMakedonya",
+          "kanlı Makedonya"
+        ],
+        [
+          "([a-zçğıöşüâîû,;])\\n\\n?([a-zçğıöşüâîû])",
+          "\\1 \\2"
+        ]
+      ],
+      "append": "Kaynak: Vikikaynak (https://tr.wikisource.org/wiki/Kişi:Ömer_Seyfettin). Kamu malı eser."
+    },
+    {
+      "id": "tr-pembe-incili-kaftan",
+      "level": "C1",
+      "title": "Pembe İncili Kaftan",
+      "author": "Ömer Seyfettin",
+      "summary": "Six historical stories by Ömer Seyfettin from the Ottoman past: the proud envoy of The Pink Pearl Kaftan, the swordsmith of Diyet, a headless martyr and a galley slave freed.",
+      "url": "https://tr.wikisource.org/wiki/Kişi:Ömer_Seyfettin",
+      "license": "Public domain",
+      "tags": [
+        "short stories",
+        "history",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Pembe İncili Kaftan",
+        "Diyet",
+        "Başını Vermeyen Şehit",
+        "Forsa",
+        "Topuz",
+        "Nâdan"
+      ],
+      "drop": [
+        "^Dipnotlar\\n?",
+        "^Kaynakça\\n?",
+        "^Çocukluk hatıralarından\\n?",
+        "^Ömer Seyfettin\\n?",
+        "^🙝🙟\\n?",
+        "^Sayfa başı\\n?",
+        "Public domainPublic domainfalsefalse\\n?",
+        "^Gelişmiş\\nÖzel karakterler\\n[\\s\\S]*?(?=^Vire$)"
+      ],
+      "replace": [
+        [
+          "﻿",
+          ""
+        ],
+        [
+          "­",
+          ""
+        ],
+        [
+          "^: ",
+          ""
+        ],
+        [
+          "^([^\\n]+?) \\(hikâye\\)$",
+          "\\1"
+        ],
+        [
+          "^\\.\\.\\.\\.+\\n",
+          ""
+        ],
+        [
+          "değil mi\\n\\nMagdacığım",
+          "değil mi Magdacığım"
+        ],
+        [
+          "kanlı\\n\\nMakedonya",
+          "kanlı Makedonya"
+        ],
+        [
+          "([a-zçğıöşüâîû,;])\\n\\n?([a-zçğıöşüâîû])",
+          "\\1 \\2"
+        ]
+      ],
+      "append": "Kaynak: Vikikaynak (https://tr.wikisource.org/wiki/Kişi:Ömer_Seyfettin). Kamu malı eser."
+    },
+    {
+      "id": "tr-kutuk",
+      "level": "C1",
+      "title": "Kütük ve Başka Tarihî Hikâyeler",
+      "author": "Ömer Seyfettin",
+      "summary": "Five more historical stories by Ömer Seyfettin: a fortress frightened by a cannon made of a log, the last stand at Vire, a sultan's decree and Saladin's sorcerer.",
+      "url": "https://tr.wikisource.org/wiki/Kişi:Ömer_Seyfettin",
+      "license": "Public domain",
+      "tags": [
+        "short stories",
+        "history",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Kütük",
+        "Vire",
+        "Ferman",
+        "Teselli",
+        "Büyücü"
+      ],
+      "drop": [
+        "^Dipnotlar\\n?",
+        "^Kaynakça\\n?",
+        "^Çocukluk hatıralarından\\n?",
+        "^Ömer Seyfettin\\n?",
+        "^🙝🙟\\n?",
+        "^Sayfa başı\\n?",
+        "Public domainPublic domainfalsefalse\\n?",
+        "^Gelişmiş\\nÖzel karakterler\\n[\\s\\S]*?(?=^Vire$)"
+      ],
+      "replace": [
+        [
+          "﻿",
+          ""
+        ],
+        [
+          "­",
+          ""
+        ],
+        [
+          "^: ",
+          ""
+        ],
+        [
+          "^([^\\n]+?) \\(hikâye\\)$",
+          "\\1"
+        ],
+        [
+          "^\\.\\.\\.\\.+\\n",
+          ""
+        ],
+        [
+          "değil mi\\n\\nMagdacığım",
+          "değil mi Magdacığım"
+        ],
+        [
+          "kanlı\\n\\nMakedonya",
+          "kanlı Makedonya"
+        ],
+        [
+          "([a-zçğıöşüâîû,;])\\n\\n?([a-zçğıöşüâîû])",
+          "\\1 \\2"
+        ]
+      ],
+      "append": "Kaynak: Vikikaynak (https://tr.wikisource.org/wiki/Kişi:Ömer_Seyfettin). Kamu malı eser."
+    },
+    {
+      "id": "tr-bomba",
+      "level": "C1",
+      "title": "Bomba ve Başka Hikâyeler",
+      "author": "Ömer Seyfettin",
+      "summary": "Seven stories by Ömer Seyfettin of the Balkan wars and the front, from the grim tale of The Bomb to a train of refugees and a night at the trenches.",
+      "url": "https://tr.wikisource.org/wiki/Kişi:Ömer_Seyfettin",
+      "license": "Public domain",
+      "tags": [
+        "short stories",
+        "history",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Bomba",
+        "Hürriyet Bayrakları",
+        "Mehdi",
+        "Müjde",
+        "Namus",
+        "Tuğra"
+      ],
+      "drop": [
+        "^Dipnotlar\\n?",
+        "^Kaynakça\\n?",
+        "^Çocukluk hatıralarından\\n?",
+        "^Ömer Seyfettin\\n?",
+        "^🙝🙟\\n?",
+        "^Sayfa başı\\n?",
+        "Public domainPublic domainfalsefalse\\n?",
+        "^Gelişmiş\\nÖzel karakterler\\n[\\s\\S]*?(?=^Vire$)"
+      ],
+      "replace": [
+        [
+          "﻿",
+          ""
+        ],
+        [
+          "­",
+          ""
+        ],
+        [
+          "^: ",
+          ""
+        ],
+        [
+          "^([^\\n]+?) \\(hikâye\\)$",
+          "\\1"
+        ],
+        [
+          "^\\.\\.\\.\\.+\\n",
+          ""
+        ],
+        [
+          "değil mi\\n\\nMagdacığım",
+          "değil mi Magdacığım"
+        ],
+        [
+          "kanlı\\n\\nMakedonya",
+          "kanlı Makedonya"
+        ],
+        [
+          "([a-zçğıöşüâîû,;])\\n\\n?([a-zçğıöşüâîû])",
+          "\\1 \\2"
+        ]
+      ],
+      "append": "Kaynak: Vikikaynak (https://tr.wikisource.org/wiki/Kişi:Ömer_Seyfettin). Kamu malı eser."
+    },
+    {
+      "id": "tr-zeytin-ekmek",
+      "level": "C1",
+      "title": "Zeytin Ekmek ve Başka Hikâyeler",
+      "author": "Ömer Seyfettin",
+      "summary": "Six stories by Ömer Seyfettin of love, jealousy and poverty in Istanbul, from a starving young mother to a ferry crossing to Kadıköy.",
+      "url": "https://tr.wikisource.org/wiki/Kişi:Ömer_Seyfettin",
+      "license": "Public domain",
+      "tags": [
+        "short stories",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Zeytin Ekmek",
+        "Aşk Dalgası",
+        "Balkon (hikâye)",
+        "Bir Hatıra",
+        "Kıskançlık",
+        "Çirkinliğin Esrarı"
+      ],
+      "drop": [
+        "^Dipnotlar\\n?",
+        "^Kaynakça\\n?",
+        "^Çocukluk hatıralarından\\n?",
+        "^Ömer Seyfettin\\n?",
+        "^🙝🙟\\n?",
+        "^Sayfa başı\\n?",
+        "Public domainPublic domainfalsefalse\\n?",
+        "^Gelişmiş\\nÖzel karakterler\\n[\\s\\S]*?(?=^Vire$)"
+      ],
+      "replace": [
+        [
+          "﻿",
+          ""
+        ],
+        [
+          "­",
+          ""
+        ],
+        [
+          "^: ",
+          ""
+        ],
+        [
+          "^([^\\n]+?) \\(hikâye\\)$",
+          "\\1"
+        ],
+        [
+          "^\\.\\.\\.\\.+\\n",
+          ""
+        ],
+        [
+          "değil mi\\n\\nMagdacığım",
+          "değil mi Magdacığım"
+        ],
+        [
+          "kanlı\\n\\nMakedonya",
+          "kanlı Makedonya"
+        ],
+        [
+          "([a-zçğıöşüâîû,;])\\n\\n?([a-zçğıöşüâîû])",
+          "\\1 \\2"
+        ]
+      ],
+      "append": "Kaynak: Vikikaynak (https://tr.wikisource.org/wiki/Kişi:Ömer_Seyfettin). Kamu malı eser."
+    },
+    {
+      "id": "tr-fon-sadristayn",
+      "level": "C1",
+      "title": "Fon Sadriştayn’ın Karısı ve Başka Hikâyeler",
+      "author": "Ömer Seyfettin",
+      "summary": "Five satirical stories by Ömer Seyfettin: the German Von Sadriştayn and his Turkish wife and son, an upstart pasha and a schoolteacher's diary.",
+      "url": "https://tr.wikisource.org/wiki/Kişi:Ömer_Seyfettin",
+      "license": "Public domain",
+      "tags": [
+        "short stories",
+        "humour",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Fon Sadriştayn’ın Karısı",
+        "Fon Sadriştayn’ın Oğlu",
+        "Piç",
+        "Yuf Borusu Seni Bekliyor",
+        "Niçin Zengin Olmamış?"
+      ],
+      "drop": [
+        "^Dipnotlar\\n?",
+        "^Kaynakça\\n?",
+        "^Çocukluk hatıralarından\\n?",
+        "^Ömer Seyfettin\\n?",
+        "^🙝🙟\\n?",
+        "^Sayfa başı\\n?",
+        "Public domainPublic domainfalsefalse\\n?",
+        "^Gelişmiş\\nÖzel karakterler\\n[\\s\\S]*?(?=^Vire$)"
+      ],
+      "replace": [
+        [
+          "﻿",
+          ""
+        ],
+        [
+          "­",
+          ""
+        ],
+        [
+          "^: ",
+          ""
+        ],
+        [
+          "^([^\\n]+?) \\(hikâye\\)$",
+          "\\1"
+        ],
+        [
+          "^\\.\\.\\.\\.+\\n",
+          ""
+        ],
+        [
+          "değil mi\\n\\nMagdacığım",
+          "değil mi Magdacığım"
+        ],
+        [
+          "kanlı\\n\\nMakedonya",
+          "kanlı Makedonya"
+        ],
+        [
+          "([a-zçğıöşüâîû,;])\\n\\n?([a-zçğıöşüâîû])",
+          "\\1 \\2"
+        ]
+      ],
+      "append": "Kaynak: Vikikaynak (https://tr.wikisource.org/wiki/Kişi:Ömer_Seyfettin). Kamu malı eser."
+    },
+    {
+      "id": "tr-safahat",
+      "level": "C2",
+      "title": "Safahat'tan Seçmeler",
+      "author": "Mehmet Âkif Ersoy",
+      "summary": "Narrative poems of Istanbul street life from Safahat (1911), with the poet's ode to the fallen of Gallipoli.",
+      "url": "https://tr.wikisource.org/wiki/Kişi:Mehmet_Âkif_Ersoy",
+      "license": "Public domain",
+      "tags": [
+        "poetry",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Küfe",
+        "Seyfi Baba",
+        "Hasta",
+        "Meyhane",
+        "Mahalle Kahvesi",
+        "Kocakarı ile Ömer",
+        "Bayram",
+        "Fatih Camii",
+        "Çanakkale Şehitlerine"
+      ],
+      "drop": [
+        "^«Asım»dan bir parça\\n?",
+        "^ÇANAKKALE ŞEHİTLERİNE\\n?",
+        "^Mehmed Âkif\\n?"
+      ],
+      "replace": [
+        [
+          "﻿",
+          ""
+        ],
+        [
+          "^(Küfe|Seyfi Baba|Hasta|Meyhane|Mahalle Kahvesi|Kocakarı ile Ömer|Bayram|Fatih Camii|Çanakkale Şehitlerine)\\n\\n",
+          "@@\\1@@\\n"
+        ],
+        [
+          "\\n\\n",
+          "\\n"
+        ],
+        [
+          "\\n?@@([^@\\n]+)@@\\n",
+          "\\n\\n\\1\\n\\n"
+        ],
+        [
+          "^-(?=\\S)",
+          "— "
+        ]
+      ],
+      "append": "Kaynak: Vikikaynak (https://tr.wikisource.org/wiki/Kişi:Mehmet_Âkif_Ersoy). Kamu malı eser."
+    }
+  ]
+}

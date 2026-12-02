@@ -181,6 +181,14 @@ object BookPacks {
             url = "$BASE_URL/books-sv.sqlite.gzip",
             downloadSize = 836_984,
         ),
+        BookPack(
+            id = "books-tr",
+            languageCode = "tr",
+            title = "Turkish",
+            summary = "Authentic texts from A1 to C2: picture books, Wikipedia reads on Turkey's places, food and history, the short stories of Ömer Seyfettin and the poems of Mehmet Âkif Ersoy.",
+            url = "$BASE_URL/books-tr.sqlite.gzip",
+            downloadSize = 335_483,
+        ),
     )
 
     fun forLanguage(code: String): List<BookPack> = all.filter { it.languageCode == code }
