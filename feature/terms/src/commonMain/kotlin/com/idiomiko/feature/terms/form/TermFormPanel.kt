@@ -428,9 +428,9 @@ private fun TermHeading(state: TermFormUiState, direction: TextDirection, onEdit
         Text(state.draft.text, Modifier.weight(1f).testTag("term-heading"), style = AppText.headline.copy(textDirection = direction))
         TermSpeakButton(state, language?.let { LanguageCodes.codeFor(it.name) })
         if (onOpenExamples != null && language != null) {
-            AppIconButton(AppIcons.Page, contentDescription = tr("Examples"), onClick = { onOpenExamples(language.id, state.draft.text.trim()) })
+            AppIconButton(AppIcons.Page, contentDescription = tr("Examples"), onClick = { onOpenExamples(language.id, state.draft.text.trim()) }, tint = MaterialTheme.colorScheme.primary)
         }
-        AppIconButton(Icons.Default.Edit, contentDescription = tr("Edit the word"), onClick = onEdit)
+        AppIconButton(Icons.Default.Edit, contentDescription = tr("Edit the word"), onClick = onEdit, tint = MaterialTheme.colorScheme.primary)
     }
 }
 
