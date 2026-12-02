@@ -283,6 +283,8 @@ internal fun PracticeContent(state: PracticeUiState, actions: PracticeActions, m
         if (exercise == null || exercise.isChoice || state.answered) runCatching { rootFocus.requestFocus() }
     }
     val scroll = rememberScrollState()
+    // Each question, and the result, is seen from its start.
+    LaunchedEffect(state.index, state.finished) { scroll.scrollTo(0) }
     Box(modifier.fillMaxSize()) {
         Box(
             Modifier.fillMaxSize().verticalScroll(scroll)

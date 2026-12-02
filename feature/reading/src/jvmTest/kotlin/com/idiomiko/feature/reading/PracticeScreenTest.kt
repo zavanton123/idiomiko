@@ -339,6 +339,24 @@ class PracticeScreenTest {
         waitUntil(timeoutMillis = 5_000) { onAllNodesWithText("Correct!").fetchSemanticsNodes().isNotEmpty() }
     }
 
+    /** A question scrolled down to answer is followed by the next one from its start, on a screen too short for either. */
+    @Test
+    fun theNextQuestionIsShownFromItsStart() = runDesktopComposeUiTest(width = 400, height = 300) {
+        val viewModel = show(setup = PracticeSetup(types = setOf(ExerciseType.MEANING)))
+        val exercise = viewModel.state.value.exercises.first()
+        fun questionTop() = onNodeWithTag("practice-question").fetchSemanticsNode().positionInRoot.y
+        val start = questionTop()
+        onNodeWithTag("practice-option-${exercise.options.lastIndex}").performScrollTo()
+        waitForIdle()
+        assertTrue(questionTop() < start, "the question was scrolled down to its last option")
+        onNodeWithTag("practice-option-${exercise.options.indexOf(exercise.answer)}").performScrollTo().performClick()
+        waitUntil(timeoutMillis = 5_000) { viewModel.state.value.answered }
+        runOnIdle { viewModel.next() }
+        waitUntil(timeoutMillis = 5_000) { viewModel.state.value.index == 1 }
+        waitForIdle()
+        assertEquals(start, questionTop(), "the next question shows from its start")
+    }
+
     /** A heard sentence is read aloud and hidden; the question gives the meaning and the word is chosen. */
     @Test
     fun aHeardSentenceIsHiddenAndAsksForTheWordWithAMeaning() = runDesktopComposeUiTest(width = 1586, height = 1000) {
