@@ -1,0 +1,629 @@
+{
+  "language": "fi",
+  "books": [
+    {
+      "id": "fi-suomi-artikkeleina",
+      "level": "B1",
+      "title": "Suomi artikkeleina",
+      "author": "Wikipedia",
+      "summary": "Thirty-two short encyclopedia entries on Finland: its cities and lakes, the sauna and the summer cottage, midsummer and Christmas, food, sisu, the Kalevala, Sibelius and the Moomins.",
+      "url": "https://fi.wikipedia.org/",
+      "license": "CC BY-SA 4.0",
+      "tags": [
+        "culture",
+        "travel",
+        "nature",
+        "history"
+      ],
+      "source": "wikipedia",
+      "pages": [
+        "Suomi",
+        "Suomen kieli",
+        "Helsinki",
+        "Turku",
+        "Tampere",
+        "Rovaniemi",
+        "Suomenlinna",
+        "Ahvenanmaa",
+        "Saimaa",
+        "Saimaannorppa",
+        "Kaamos",
+        "Keskiyön aurinko",
+        "Revontulet",
+        "Jokaisenoikeus",
+        "Sauna",
+        "Vapaa-ajan asunto",
+        "Juhannus",
+        "Vappu",
+        "Suomen itsenäisyyspäivä",
+        "Joulu Suomessa",
+        "Ruisleipä",
+        "Karjalanpiirakka",
+        "Kalakukko",
+        "Salmiakki",
+        "Sisu",
+        "Pesäpallo",
+        "Kalevala",
+        "Elias Lönnrot",
+        "Jean Sibelius",
+        "Tove Jansson",
+        "Muumi",
+        "Talvisota"
+      ],
+      "replace": [
+        [
+          "­",
+          ""
+        ],
+        [
+          "(?<=\\w|\\.)(milloin|lähde|tarkenna)\\?",
+          ""
+        ],
+        [
+          " ,",
+          ","
+        ],
+        [
+          " \\(/[^/\\n]*/; ",
+          " ("
+        ],
+        [
+          "; \\[[^\\]\\n]*\\], \\[[^\\]\\n]*\\]\\)",
+          ")"
+        ]
+      ],
+      "append": "Lähde: Wikipedia, vapaa tietosanakirja (https://fi.wikipedia.org/), artikkelien johdannot, lisenssi CC BY-SA 4.0."
+    },
+    {
+      "id": "fi-suomen-luonto",
+      "level": "B1",
+      "title": "Suomen luonto",
+      "author": "Wikipedia",
+      "summary": "Twenty-three short encyclopedia entries on Finnish nature: forests, lakes and national parks, the bear, the wolf and the elk, the whooper swan, pine and spruce, bilberries and lily of the valley.",
+      "url": "https://fi.wikipedia.org/",
+      "license": "CC BY-SA 4.0",
+      "tags": [
+        "nature",
+        "animals",
+        "science"
+      ],
+      "source": "wikipedia",
+      "pages": [
+        "Suomen metsät",
+        "Suomen järvet",
+        "Suomen kansallispuistot",
+        "Nuuksion kansallispuisto",
+        "Koli",
+        "Talvi",
+        "Karhu",
+        "Susi",
+        "Ilves",
+        "Hirvi",
+        "Poro",
+        "Kettu",
+        "Orava",
+        "Siili",
+        "Laulujoutsen",
+        "Metso",
+        "Lohi",
+        "Hauki",
+        "Mänty",
+        "Metsäkuusi",
+        "Mustikka",
+        "Puolukka",
+        "Kielo"
+      ],
+      "drop": [
+        "^Metsämaa jaetaan[^\\n]*\\n?"
+      ],
+      "replace": [
+        [
+          "­",
+          ""
+        ],
+        [
+          "(?<=\\w|\\.)(milloin|lähde|tarkenna)\\?",
+          ""
+        ],
+        [
+          " ,",
+          ","
+        ]
+      ],
+      "append": "Lähde: Wikipedia, vapaa tietosanakirja (https://fi.wikipedia.org/), artikkelien johdannot, lisenssi CC BY-SA 4.0."
+    },
+    {
+      "id": "fi-topelius-sadut",
+      "level": "B2",
+      "title": "Lukemisia lapsille",
+      "author": "Zacharias Topelius",
+      "summary": "Topelius's best-loved fairy tales and children's stories, among them Adalmina's Pearl, Sampo the Lapp boy and little Walter's adventures.",
+      "url": "https://www.gutenberg.org/ebooks/16314",
+      "license": "Public domain",
+      "tags": [
+        "fairy tales",
+        "children",
+        "classic"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 16314,
+      "parts": [
+        {
+          "from": "^KALLIS KYSYMYS\\.$",
+          "to": "^UUDEN VUODEN YÖ\\.$"
+        },
+        {
+          "from": "^LUONNON SALAISUUS\\.$",
+          "to": "^KEVÄÄN SATU\\.$"
+        },
+        {
+          "from": "^AALLOTTAREN JÄLJET\\.$",
+          "to": "^SUOJELUSENKELI\\.$"
+        },
+        {
+          "from": "^VALVAAN KYNÄ\\.$",
+          "to": "^JOULULAULU\\.$"
+        },
+        {
+          "from": "^SATU SEITSEMÄSTÄ SISARUKSESTA\\.$",
+          "to": "^WARPUNEN JOULU-AAMUNA\\.$"
+        },
+        {
+          "from": "^URHOLAN LINNA\\.$",
+          "to": "^LINTU SININEN\\.$"
+        }
+      ],
+      "drop": [
+        "^\\[Kuva[^\\]]*\\]\\n?"
+      ],
+      "replace": [
+        [
+          "^([A-ZÄÖÅ][A-ZÄÖÅ0-9 ,!?'-]+)\\.$",
+          "\\1"
+        ],
+        [
+          "^--\\s*",
+          "— "
+        ],
+        [
+          " ?--+ ?",
+          " — "
+        ],
+        [
+          " — ([,.;:!?])",
+          " —\\1"
+        ],
+        [
+          "  +",
+          " "
+        ]
+      ]
+    },
+    {
+      "id": "fi-kansan-satuja",
+      "level": "B2",
+      "title": "Suomen kansan satuja ja tarinoita",
+      "author": "Eero Salmelainen",
+      "summary": "Finnish folk tales as told in the villages and written down in the 1850s: Lippo and the forest king Tapio, the youngest brother Tuhkimo, and the wondrous birch.",
+      "url": "https://www.gutenberg.org/ebooks/38272",
+      "license": "Public domain",
+      "tags": [
+        "fairy tales",
+        "legends",
+        "classic"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 38272,
+      "from": "^SEPPO ILMARISEN KOSINTA$",
+      "to": "^KOLMET SISARUKSET$",
+      "replace": [
+        [
+          "^--\\s*",
+          "— "
+        ],
+        [
+          " ?--+ ?",
+          " — "
+        ],
+        [
+          " — ([,.;:!?])",
+          " —\\1"
+        ],
+        [
+          "  +",
+          " "
+        ]
+      ]
+    },
+    {
+      "id": "fi-lapsia",
+      "level": "B2",
+      "title": "Lapsia",
+      "author": "Teuvo Pakkala",
+      "summary": "Ten stories of 1895 about children in a small northern town: a spoilt Christmas surprise, a tomboy, a theft and a sickbed.",
+      "url": "https://www.gutenberg.org/ebooks/13338",
+      "license": "Public domain",
+      "tags": [
+        "short stories",
+        "children",
+        "classic"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 13338,
+      "from": "^HÄIRITTY JOULUILO$",
+      "replace": [
+        [
+          "^--\\s*",
+          "— "
+        ],
+        [
+          " ?--+ ?",
+          " — "
+        ],
+        [
+          " — ([,.;:!?])",
+          " —\\1"
+        ],
+        [
+          "  +",
+          " "
+        ]
+      ]
+    },
+    {
+      "id": "fi-canth-kertomuksia",
+      "level": "B2",
+      "title": "Lyhyitä kertomuksia",
+      "author": "Minna Canth",
+      "summary": "Early short stories by Minna Canth, the great realist of the 1880s: a boy's first fair, two old fairy tales, a nursemaid, a dying child and the poor before the law.",
+      "url": "https://www.gutenberg.org/ebooks/12612",
+      "license": "Public domain",
+      "tags": [
+        "short stories",
+        "classic"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 12612,
+      "from": "^HEMMO\\.$",
+      "to": "^KASVINKUMPPANIT\\.$",
+      "drop": [
+        "^\\[[^\\]\\n]*\\]\\n?"
+      ],
+      "replace": [
+        [
+          "([A-ZÄÖ]\\w*)- ([a-zäö])",
+          "\\1-\\2"
+        ],
+        [
+          "(\\w)- (?!ja\\b|tai\\b)([a-zäö])",
+          "\\1\\2"
+        ],
+        [
+          "^([A-ZÄÖÅ][A-ZÄÖÅ0-9 ,!?'-]+)\\.$",
+          "\\1"
+        ],
+        [
+          "^--\\s*",
+          "— "
+        ],
+        [
+          " ?--+ ?",
+          " — "
+        ],
+        [
+          " — ([,.;:!?])",
+          " —\\1"
+        ],
+        [
+          "  +",
+          " "
+        ]
+      ]
+    },
+    {
+      "id": "fi-maamme-kirja",
+      "level": "B2",
+      "title": "Maamme kirja",
+      "author": "Zacharias Topelius",
+      "summary": "The first part of 'The Book of Our Land' (1875), the school reader that taught generations of Finns about their country's seas, lakes, rivers and regions.",
+      "url": "https://www.gutenberg.org/ebooks/49600",
+      "license": "Public domain",
+      "tags": [
+        "nonfiction",
+        "culture",
+        "nature",
+        "classic"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 49600,
+      "from": "^ENSIMMÄINEN LUKU\\.$",
+      "to": "^TOINEN LUKU\\.$",
+      "drop": [
+        " ?\\[[^\\]]*\\]",
+        "^\\(Kanteletar[^\\n]*\\)\\n?",
+        "^[^\\n]+\\n\\n(?:Salom\\.|Sal\\.|Ps\\.|Job\\.)[^\\n]*\\d+: ?[\\dS]+\\.\\n?",
+        "^[^\\n]*\\d+: ?[\\dS]+\\.\\n?"
+      ],
+      "replace": [
+        [
+          "^([A-ZÄÖÅ][A-ZÄÖÅ0-9 ,!?'-]+)\\.$",
+          "\\1"
+        ],
+        [
+          "^--\\s*",
+          "— "
+        ],
+        [
+          " ?--+ ?",
+          " — "
+        ],
+        [
+          " — ([,.;:!?])",
+          " —\\1"
+        ],
+        [
+          "  +",
+          " "
+        ]
+      ]
+    },
+    {
+      "id": "fi-lastuja",
+      "level": "C1",
+      "title": "Lastuja",
+      "author": "Juhani Aho",
+      "summary": "The first collection of Juhani Aho's 'shavings' (1891): short sketches and stories of Finnish country life, hunting, nature and people.",
+      "url": "https://www.gutenberg.org/ebooks/13691",
+      "license": "Public domain",
+      "tags": [
+        "short stories",
+        "nature",
+        "classic"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 13691,
+      "from": "^UUDISASUKAS",
+      "to": "^TOINEN KOKOELMA$",
+      "replace": [
+        [
+          "^([A-ZÄÖÅ][A-ZÄÖÅ0-9 ,!?'-]+)\\.$",
+          "\\1"
+        ],
+        [
+          "^--\\s*",
+          "— "
+        ],
+        [
+          " ?--+ ?",
+          " — "
+        ],
+        [
+          " — ([,.;:!?])",
+          " —\\1"
+        ],
+        [
+          "  +",
+          " "
+        ]
+      ]
+    },
+    {
+      "id": "fi-rautatie",
+      "level": "C1",
+      "title": "Rautatie",
+      "author": "Juhani Aho",
+      "summary": "An old backwoods couple set out to see the new railway for the first time, in Juhani Aho's gentle comic novella of 1884.",
+      "url": "https://www.gutenberg.org/ebooks/10481",
+      "license": "Public domain",
+      "tags": [
+        "novella",
+        "humour",
+        "classic"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 10481,
+      "from": "^I\\.$",
+      "replace": [
+        [
+          "^--\\s*",
+          "— "
+        ],
+        [
+          " ?--+ ?",
+          " — "
+        ],
+        [
+          " — ([,.;:!?])",
+          " —\\1"
+        ],
+        [
+          "  +",
+          " "
+        ]
+      ]
+    },
+    {
+      "id": "fi-tulitikkuja-lainaamassa",
+      "level": "C1",
+      "title": "Tulitikkuja lainaamassa",
+      "author": "Maiju Lassila",
+      "summary": "Antti Ihalainen goes to borrow matches from a neighbour and ends up on a long, absurd trip to town, in the comic classic of 1910.",
+      "url": "https://www.gutenberg.org/ebooks/10927",
+      "license": "Public domain",
+      "tags": [
+        "novel",
+        "humour",
+        "classic"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 10927,
+      "from": "^ENSIMMÄINEN LUKU$",
+      "to": "^End of Project Gutenberg",
+      "drop": [
+        "^(?:\\* *)+'? *\\n"
+      ],
+      "replace": [
+        [
+          "^--\\s*",
+          "— "
+        ],
+        [
+          " ?--+ ?",
+          " — "
+        ],
+        [
+          " — ([,.;:!?])",
+          " —\\1"
+        ],
+        [
+          "  +",
+          " "
+        ]
+      ]
+    },
+    {
+      "id": "fi-jotuni-rakkautta",
+      "level": "C1",
+      "title": "Rakkautta",
+      "author": "Maria Jotuni",
+      "summary": "Maria Jotuni's sharp, spare short stories of 1907 about love, marriage and the everyday lives of women.",
+      "url": "https://www.gutenberg.org/ebooks/46071",
+      "license": "Public domain",
+      "tags": [
+        "short stories",
+        "classic"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 46071,
+      "from": "^AUGUSTA AURELL$",
+      "replace": [
+        [
+          "‰",
+          "ä"
+        ],
+        [
+          "ˆ",
+          "ö"
+        ],
+        [
+          "ƒ",
+          "Ä"
+        ],
+        [
+          "÷",
+          "Ö"
+        ],
+        [
+          "^--\\s*",
+          "— "
+        ],
+        [
+          " ?--+ ?",
+          " — "
+        ],
+        [
+          " — ([,.;:!?])",
+          " —\\1"
+        ],
+        [
+          "  +",
+          " "
+        ]
+      ]
+    },
+    {
+      "id": "fi-laulu-tulipunaisesta-kukasta",
+      "level": "C1",
+      "title": "Laulu tulipunaisesta kukasta",
+      "author": "Johannes Linnankoski",
+      "summary": "The young log-floater Olavi wanders from one love to the next before he finds his own, in the romantic novel of 1905.",
+      "url": "https://www.gutenberg.org/ebooks/12780",
+      "license": "Public domain",
+      "tags": [
+        "novel",
+        "classic"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 12780,
+      "from": "^I$",
+      "replace": [
+        [
+          "^--\\s*",
+          "— "
+        ],
+        [
+          " ?--+ ?",
+          " — "
+        ],
+        [
+          " — ([,.;:!?])",
+          " —\\1"
+        ],
+        [
+          "  +",
+          " "
+        ]
+      ]
+    },
+    {
+      "id": "fi-seitseman-veljesta",
+      "level": "C2",
+      "title": "Seitsemän veljestä",
+      "author": "Aleksis Kivi",
+      "summary": "Seven unruly brothers flee school and the village to live in the forest, in Aleksis Kivi's novel of 1870, the cornerstone of Finnish literature.",
+      "url": "https://www.gutenberg.org/ebooks/11940",
+      "license": "Public domain",
+      "tags": [
+        "novel",
+        "humour",
+        "classic"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 11940,
+      "from": "^ENSIMMÄINEN LUKU$",
+      "replace": [
+        [
+          "^--\\s*",
+          "— "
+        ],
+        [
+          " ?--+ ?",
+          " — "
+        ],
+        [
+          " — ([,.;:!?])",
+          " —\\1"
+        ],
+        [
+          "  +",
+          " "
+        ]
+      ]
+    },
+    {
+      "id": "fi-kalevala",
+      "level": "C2",
+      "title": "Kalevala",
+      "author": "Elias Lönnrot",
+      "summary": "The first ten songs of the Finnish national epic (1849): the creation of the world, the singing contest of Väinämöinen and Joukahainen, Aino, and the forging of the Sampo.",
+      "url": "https://www.gutenberg.org/ebooks/7000",
+      "license": "Public domain",
+      "tags": [
+        "poetry",
+        "legends",
+        "classic"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 7000,
+      "lines": true,
+      "from": "^\\s*Ensimmäinen runo$",
+      "to": "^\\s*Yhdestoista runo$",
+      "replace": [
+        [
+          "^[ \\t]+",
+          ""
+        ]
+      ]
+    }
+  ]
+}

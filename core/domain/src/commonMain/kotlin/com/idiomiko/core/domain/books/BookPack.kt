@@ -78,6 +78,14 @@ object BookPacks {
             downloadSize = 1_027_862,
         ),
         BookPack(
+            id = "books-fi",
+            languageCode = "fi",
+            title = "Finnish",
+            summary = "Authentic texts from B1 to C2: Wikipedia reads on Finland and its nature, Topelius's fairy tales and folk tales, and the classic stories and novels of Aho, Canth, Lassila, Jotuni, Linnankoski and Aleksis Kivi, with the opening songs of the Kalevala.",
+            url = "$BASE_URL/books-fi.sqlite.gzip",
+            downloadSize = 1_131_244,
+        ),
+        BookPack(
             id = "books-fr",
             languageCode = "fr",
             title = "French",
