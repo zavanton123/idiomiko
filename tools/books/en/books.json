@@ -1,0 +1,463 @@
+{
+  "language": "en",
+  "books": [
+    {
+      "id": "en-first-stories",
+      "level": "A1",
+      "title": "First Stories",
+      "author": "StoryWeaver",
+      "summary": "Nineteen very short picture-book stories for first readers: a red raincoat, a yellow ladybird, a lion with a toothache and a hungry sea.",
+      "url": "https://storyweaver.org.in/",
+      "license": "CC BY 4.0",
+      "tags": [
+        "children",
+        "story"
+      ],
+      "source": "storyweaver",
+      "files": [
+        "9692b42b23dc31864891b605be8f13a9",
+        "c8d08b10ffe8fe70591496dfc9d5b0ca",
+        "5479f0e5f2fe56c5ec3508777dd32c38",
+        "37ca38f1c3b0e1173fa35cd185d6dacb",
+        "7554fbde0b1c9e063cb6ee8e101029fb",
+        "1ca0f981b04ab564ac0a0f020c124d8e",
+        "20efd30c0cd0b37e306a6b524d130196",
+        "921599a5975d7799128791318b86de6c",
+        "855ff1a7fe156ff0f3e508824b90478d",
+        "f431dfeb8222ff0a545640bdb28abe19",
+        "9330a78d2f2a5a169bfd9d385f074cd5",
+        "9286726c76b21fcfe078e62f42a83877",
+        "0934c916ef0e798fdc9141fb55fdc3b3",
+        "97668f857fe02895f078f9b75d46d6c5",
+        "6c37e7241c3f2ae045c3ede8c2cadce1",
+        "d96d2816ffa70e1a4e545b12156efb2e",
+        "f2d065ff34664bb3ccb315b9fc9d7b8e",
+        "db599be544bde84210fda55a97a55060",
+        "4de955ae1c12942e4ce8e1be0c7826a5"
+      ],
+      "drop": [
+        "^Story Attribution:[\\s\\S]*?(?=^\\(StoryWeaver, Pratham Books)",
+        "^Other Credits:[\\s\\S]*?(?=^\\(StoryWeaver, Pratham Books)",
+        "^#6FrameStoryChallenge[\\s\\S]*?Child’s Hand\\.”\\n?",
+        "^The Concept India’s diverse[\\s\\S]*?(?=^\\(StoryWeaver, Pratham Books)",
+        "^Re-level: .*\\n?",
+        "^What is a Collage\\?.*\\n?",
+        "^Kalpana fell off the cycle but so what\\?.*\\n?",
+        "^LET US LEARN SOME NEW WORDS.*\\n?",
+        "^Created by .*\\(\\d+ years old\\).*\\n?",
+        "^[^\\n]*, [^\\n]*\\.\\.\\n",
+        "^(Punjab|Maathai|Miriam Makeba|Version\\) Re-level: .*|Motorbike)\\n(?=\\n)",
+        "^[^\\n]*\\(English\\)\\n\\n[^\\n]*\\n\\nThis is a Level \\d[^\\n]*\\n?"
+      ]
+    },
+    {
+      "id": "en-stories-near-and-far",
+      "level": "A2",
+      "title": "Stories Near and Far",
+      "author": "StoryWeaver",
+      "summary": "Sixteen children's stories and folk tales from India and Africa, from a crow who wants to eat a sparrow's eggs to the life of Wangari Maathai.",
+      "url": "https://storyweaver.org.in/",
+      "license": "CC BY 4.0",
+      "tags": [
+        "children",
+        "story",
+        "fables"
+      ],
+      "source": "storyweaver",
+      "files": [
+        "8f5ee1fe067e60905fa8a215c1b0ad93",
+        "e175e309bddfbd2c073e0c34d4231362",
+        "8a60093e275f55398ffcc41d874779aa",
+        "dd3b38cbc43e8907de386b60994d0830",
+        "d1c2ccfb9c71554efde4849658babd96",
+        "e6d04a135379874c61290beb513c5ba0",
+        "a0a6c3bb0cfd9613aa176a6dba0bfa96",
+        "b027312a6d3d0e684dc5008fa52cd935",
+        "050e7850bfb3fd946409a665051b03cc",
+        "6ad3b54e90aa7f17aec97e6d65535cc4",
+        "6f4deafc6369ee06d433974af514f6b7",
+        "07b220dfa9bf990a967009958e59b1de",
+        "4b1ca32294499d7f348fcc27e171ad82",
+        "39d1dc8e4b0b083f3556180f9e803b4d",
+        "b775a9cd361d6e6b105320215947bc03",
+        "3a061b41c4d10500bb87204acd9ea2fb"
+      ],
+      "drop": [
+        "^Story Attribution:[\\s\\S]*?(?=^\\(StoryWeaver, Pratham Books)",
+        "^Other Credits:[\\s\\S]*?(?=^\\(StoryWeaver, Pratham Books)",
+        "^#6FrameStoryChallenge[\\s\\S]*?Child’s Hand\\.”\\n?",
+        "^The Concept India’s diverse[\\s\\S]*?(?=^\\(StoryWeaver, Pratham Books)",
+        "^Re-level: .*\\n?",
+        "^What is a Collage\\?.*\\n?",
+        "^Kalpana fell off the cycle but so what\\?.*\\n?",
+        "^LET US LEARN SOME NEW WORDS.*\\n?",
+        "^Created by .*\\(\\d+ years old\\).*\\n?",
+        "^[^\\n]*, [^\\n]*\\.\\.\\n",
+        "^(Punjab|Maathai|Miriam Makeba|Version\\) Re-level: .*|Motorbike)\\n(?=\\n)",
+        "^[^\\n]*\\(English\\)\\n\\n[^\\n]*\\n\\nThis is a Level \\d[^\\n]*\\n?"
+      ]
+    },
+    {
+      "id": "en-velveteen-rabbit",
+      "level": "A2",
+      "title": "The Velveteen Rabbit",
+      "author": "Margery Williams",
+      "summary": "A toy rabbit longs to become Real through a boy's love, in the much-loved children's story of 1922.",
+      "tags": [
+        "children",
+        "story",
+        "classic"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 11757,
+      "url": "https://www.gutenberg.org/ebooks/11757",
+      "license": "Public domain",
+      "from": "^HERE was once",
+      "replace": [
+        [
+          "^HERE was once",
+          "There was once"
+        ]
+      ],
+      "drop": [
+        "^(Christmas Morning|The Skin Horse Tells His Story|Spring Time|Summer Days|Anxious Times|The Fairy Flower|At Last! At Last!)\\n"
+      ]
+    },
+    {
+      "id": "en-beatrix-potter",
+      "level": "B1",
+      "title": "The Tales of Beatrix Potter",
+      "author": "Beatrix Potter",
+      "summary": "Peter Rabbit, Squirrel Nutkin, Jemima Puddle-Duck and other small animal tales from the English countryside.",
+      "tags": [
+        "children",
+        "story",
+        "animals",
+        "classic"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 572,
+      "url": "https://www.gutenberg.org/ebooks/572",
+      "license": "Public domain",
+      "from": "^THE TALE OF PETER RABBIT$",
+      "drop": [
+        "^\\[[^\\]\\n]*\\]\\n",
+        " ?\\[(grove|side of bacon|game preserve for rabbits|pounds are British money[^\\]]*)\\]"
+      ],
+      "replace": [
+        [
+          "(\\w)- (\\w)",
+          "\\1-\\2"
+        ],
+        [
+          "([^\\n.!?”’\\\"':;])\\n{2,}([a-z])",
+          "\\1 \\2"
+        ]
+      ]
+    },
+    {
+      "id": "en-wizard-of-oz",
+      "level": "B1",
+      "title": "The Wonderful Wizard of Oz",
+      "author": "L. Frank Baum",
+      "summary": "Dorothy is blown from Kansas to the land of Oz and sets off down the yellow brick road, in the American children's classic of 1900.",
+      "tags": [
+        "children",
+        "novel",
+        "adventure",
+        "classic"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 55,
+      "url": "https://www.gutenberg.org/ebooks/55",
+      "license": "Public domain",
+      "from": "^Chapter I The Cyclone$"
+    },
+    {
+      "id": "en-english-fairy-tales",
+      "level": "B1",
+      "title": "English Fairy Tales",
+      "author": "Joseph Jacobs",
+      "summary": "Jack and the Beanstalk, the Three Little Pigs, Dick Whittington and the other folk tales of England, collected in 1890.",
+      "tags": [
+        "fairy tales",
+        "children",
+        "classic"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 7439,
+      "url": "https://www.gutenberg.org/ebooks/7439",
+      "license": "Public domain",
+      "from": "^TOM TIT TOT$",
+      "to": "^OYEZ-OYEZ-OYEZ$",
+      "replace": [
+        [
+          "termed\\n+JACK THE GIANT-KILLER\\n+and presented",
+          "termed Jack the Giant-Killer, and presented"
+        ]
+      ]
+    },
+    {
+      "id": "en-just-so-stories",
+      "level": "B2",
+      "title": "Just So Stories",
+      "author": "Rudyard Kipling",
+      "summary": "How the camel got his hump, how the leopard got his spots and other playful tales of how animals came to be, from 1902.",
+      "tags": [
+        "children",
+        "short stories",
+        "animals",
+        "humour",
+        "classic"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 2781,
+      "url": "https://www.gutenberg.org/ebooks/2781",
+      "license": "Public domain",
+      "from": "^HOW THE WHALE GOT HIS THROAT$",
+      "replace": [
+        [
+          "_",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": "en-happy-prince",
+      "level": "B2",
+      "title": "The Happy Prince and Other Tales",
+      "author": "Oscar Wilde",
+      "summary": "Oscar Wilde's five fairy tales of 1888: a golden statue and a swallow, a nightingale and a rose, and the selfish giant.",
+      "tags": [
+        "fairy tales",
+        "short stories",
+        "classic"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 902,
+      "url": "https://www.gutenberg.org/ebooks/902",
+      "license": "Public domain",
+      "from": "^The Happy Prince\\.$",
+      "to": "^Printed by BALLANTYNE",
+      "drop": [
+        "^\\[Picture[^\\]]*\\]\\n?"
+      ]
+    },
+    {
+      "id": "en-alice",
+      "level": "B2",
+      "title": "Alice's Adventures in Wonderland",
+      "author": "Lewis Carroll",
+      "summary": "Alice follows a white rabbit down a hole into a world of nonsense, in Lewis Carroll's story of 1865.",
+      "tags": [
+        "children",
+        "novel",
+        "humour",
+        "classic"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 11,
+      "url": "https://www.gutenberg.org/ebooks/11",
+      "license": "Public domain",
+      "from": "^CHAPTER I\\. Down the Rabbit-Hole$",
+      "replace": [
+        [
+          "_",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": "en-jungle-book",
+      "level": "B2",
+      "title": "The Jungle Book",
+      "author": "Rudyard Kipling",
+      "summary": "Mowgli is raised by wolves in the Indian jungle, with Rikki-Tikki-Tavi and the white seal, in Kipling's stories of 1894.",
+      "tags": [
+        "short stories",
+        "animals",
+        "adventure",
+        "classic"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 236,
+      "url": "https://www.gutenberg.org/ebooks/236",
+      "license": "Public domain",
+      "from": "^Mowgli’s Brothers$"
+    },
+    {
+      "id": "en-four-million",
+      "level": "C1",
+      "title": "The Four Million",
+      "author": "O. Henry",
+      "summary": "Twenty-five stories of ordinary New Yorkers, among them The Gift of the Magi, from 1906.",
+      "tags": [
+        "short stories",
+        "humour",
+        "classic"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 2776,
+      "url": "https://www.gutenberg.org/ebooks/2776",
+      "license": "Public domain",
+      "from": "^TOBIN’S PALM$",
+      "replace": [
+        [
+          "([^\\n.!?”’\\\"':;])\\n{2,}([a-z])",
+          "\\1 \\2"
+        ]
+      ]
+    },
+    {
+      "id": "en-christmas-carol",
+      "level": "C1",
+      "title": "A Christmas Carol",
+      "author": "Charles Dickens",
+      "summary": "The miser Scrooge is visited by three ghosts on Christmas Eve, in Dickens's story of 1843.",
+      "tags": [
+        "novella",
+        "classic"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 46,
+      "url": "https://www.gutenberg.org/ebooks/46",
+      "license": "Public domain",
+      "from": "^STAVE I:\\s+MARLEY'S GHOST$"
+    },
+    {
+      "id": "en-jekyll-hyde",
+      "level": "C1",
+      "title": "The Strange Case of Dr Jekyll and Mr Hyde",
+      "author": "Robert Louis Stevenson",
+      "summary": "A London lawyer looks into the link between his respected friend Dr Jekyll and the brutal Mr Hyde, in the novella of 1886.",
+      "tags": [
+        "novella",
+        "mystery",
+        "classic"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 43,
+      "url": "https://www.gutenberg.org/ebooks/43",
+      "license": "Public domain",
+      "from": "^STORY OF THE DOOR\\n\\nMr\\. Utterson"
+    },
+    {
+      "id": "en-sherlock-holmes",
+      "level": "C1",
+      "title": "The Adventures of Sherlock Holmes",
+      "author": "Arthur Conan Doyle",
+      "summary": "Twelve cases of the detective Sherlock Holmes and Dr Watson, from A Scandal in Bohemia to The Red-Headed League.",
+      "tags": [
+        "short stories",
+        "mystery",
+        "classic"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 1661,
+      "url": "https://www.gutenberg.org/ebooks/1661",
+      "license": "Public domain",
+      "from": "^I\\. A SCANDAL IN BOHEMIA$",
+      "replace": [
+        [
+          "_",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": "en-tom-sawyer",
+      "level": "C1",
+      "title": "The Adventures of Tom Sawyer",
+      "author": "Mark Twain",
+      "summary": "A boy's adventures on the Mississippi, from painting a fence to hunting for treasure, in Mark Twain's novel of 1876.",
+      "tags": [
+        "novel",
+        "adventure",
+        "humour",
+        "classic"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 74,
+      "url": "https://www.gutenberg.org/ebooks/74",
+      "license": "Public domain",
+      "from": "^CHAPTER I$",
+      "replace": [
+        [
+          "_",
+          ""
+        ]
+      ],
+      "drop": [
+        "^\\[\\*\\] .*\\n?",
+        "\\[\\*\\]"
+      ]
+    },
+    {
+      "id": "en-treasure-island",
+      "level": "C1",
+      "title": "Treasure Island",
+      "author": "Robert Louis Stevenson",
+      "summary": "Young Jim Hawkins sails with Long John Silver in search of buried pirate treasure, in the adventure novel of 1883.",
+      "tags": [
+        "novel",
+        "adventure",
+        "classic"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 120,
+      "url": "https://www.gutenberg.org/ebooks/120",
+      "license": "Public domain",
+      "from": "^PART ONE--The Old Buccaneer$"
+    },
+    {
+      "id": "en-pride-and-prejudice",
+      "level": "C2",
+      "title": "Pride and Prejudice",
+      "author": "Jane Austen",
+      "summary": "Elizabeth Bennet and the proud Mr Darcy misjudge each other, in Jane Austen's novel of 1813.",
+      "tags": [
+        "novel",
+        "classic"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 1342,
+      "url": "https://www.gutenberg.org/ebooks/1342",
+      "license": "Public domain",
+      "from": "^It is a truth universally",
+      "to": "^CHISWICK PRESS",
+      "drop": [
+        "^\\]\\n"
+      ],
+      "replace": [
+        [
+          "\\A",
+          "CHAPTER I.\n\n"
+        ],
+        [
+          "^Chapter XLVI\\.$",
+          "CHAPTER XLVI."
+        ],
+        [
+          "([^\\n.!?”’\\\"':;])\\n{2,}([a-z])",
+          "\\1 \\2"
+        ]
+      ]
+    },
+    {
+      "id": "en-frankenstein",
+      "level": "C2",
+      "title": "Frankenstein",
+      "author": "Mary Shelley",
+      "summary": "A young scientist brings a creature to life and is pursued by what he has made, in the novel of 1818.",
+      "tags": [
+        "novel",
+        "classic"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 84,
+      "url": "https://www.gutenberg.org/ebooks/84",
+      "license": "Public domain",
+      "from": "^Letter 1$"
+    }
+  ]
+}

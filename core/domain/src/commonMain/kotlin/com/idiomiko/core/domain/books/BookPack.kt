@@ -46,6 +46,14 @@ object BookPacks {
 
     val all: List<BookPack> = listOf(
         BookPack(
+            id = "books-en",
+            languageCode = "en",
+            title = "English",
+            summary = "Authentic texts from A1 to C2: picture books, Beatrix Potter, English fairy tales, and the classics of Carroll, Kipling, Dickens, Stevenson, Twain, Conan Doyle and Austen.",
+            url = "$BASE_URL/books-en.sqlite.gzip",
+            downloadSize = 1_601_046,
+        ),
+        BookPack(
             id = "books-fr",
             languageCode = "fr",
             title = "French",
