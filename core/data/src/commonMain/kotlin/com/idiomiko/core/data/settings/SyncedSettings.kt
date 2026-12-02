@@ -5,6 +5,7 @@ import com.idiomiko.core.domain.flashcards.AutoAnswer
 import com.idiomiko.core.domain.flashcards.BacklogOrder
 import com.idiomiko.core.domain.flashcards.NewCardMix
 import com.idiomiko.core.domain.flashcards.NewCardOrder
+import com.idiomiko.core.domain.playlists.PlaylistEnd
 import com.idiomiko.core.domain.settings.Hotkey
 import com.idiomiko.core.domain.settings.HotkeyAction
 import com.idiomiko.core.domain.settings.UserSettings
@@ -14,7 +15,7 @@ data class SyncedValue(val name: String, val value: String, val at: Long)
 
 /**
  * The settings that follow the account: the languages chosen, the interface's among them, how
- * learning is set up, and the keyboard shortcuts. The rest, how the app looks, sounds and reaches its services, belongs to each device.
+ * learning is set up, how playlists play, and the keyboard shortcuts. The rest, how the app looks, sounds and reaches its services, belongs to each device.
  */
 internal object SyncedSettings {
     class Field(val name: String, val read: (UserSettings) -> String, val write: (UserSettings, String) -> UserSettings)
@@ -22,6 +23,8 @@ internal object SyncedSettings {
     private fun text(name: String, read: (UserSettings) -> String, write: (UserSettings, String) -> UserSettings) = Field(name, read, write)
     private fun number(name: String, read: (UserSettings) -> Int, write: (UserSettings, Int) -> UserSettings) =
         Field(name, { read(it).toString() }, { s, v -> v.toIntOrNull()?.let { write(s, it) } ?: s })
+    private fun decimal(name: String, read: (UserSettings) -> Float, write: (UserSettings, Float) -> UserSettings) =
+        Field(name, { read(it).toString() }, { s, v -> v.toFloatOrNull()?.let { write(s, it) } ?: s })
     private fun flag(name: String, read: (UserSettings) -> Boolean, write: (UserSettings, Boolean) -> UserSettings) =
         Field(name, { read(it).toString() }, { s, v -> v.toBooleanStrictOrNull()?.let { write(s, it) } ?: s })
 
@@ -59,6 +62,11 @@ internal object SyncedSettings {
         flag("flashcardLeechSuspend", { it.flashcardLeechSuspend }) { s, v -> s.copy(flashcardLeechSuspend = v) },
         text("practiceSetupReading", { it.practiceSetupReading }) { s, v -> s.copy(practiceSetupReading = v) },
         text("practiceSetupVocabulary", { it.practiceSetupVocabulary }) { s, v -> s.copy(practiceSetupVocabulary = v) },
+        decimal("playlistSpeed", { it.playlistSpeed }) { s, v -> s.copy(playlistSpeed = v.coerceIn(MIN_PLAYLIST_SPEED, MAX_PLAYLIST_SPEED)) },
+        flag("playlistPauseBetweenTracks", { it.playlistPauseBetweenTracks }) { s, v -> s.copy(playlistPauseBetweenTracks = v) },
+        number("playlistPauseSeconds", { it.playlistPauseSeconds }) { s, v -> s.copy(playlistPauseSeconds = v.coerceIn(UserSettings.MIN_PLAYLIST_PAUSE, UserSettings.MAX_PLAYLIST_PAUSE)) },
+        flag("playlistCountsTowardGoal", { it.playlistCountsTowardGoal }) { s, v -> s.copy(playlistCountsTowardGoal = v) },
+        text("playlistEnd", { it.playlistEnd.name }) { s, v -> s.copy(playlistEnd = PlaylistEnd.entries.firstOrNull { it.name == v } ?: s.playlistEnd) },
     ) + hotkeys()
 
     /**
@@ -70,4 +78,8 @@ internal object SyncedSettings {
     }
 
     fun stampKey(name: String) = "sync.setting.$name"
+
+    /** The speeds a playlist can be played at, around the player's own choices. */
+    private const val MIN_PLAYLIST_SPEED = 0.5f
+    private const val MAX_PLAYLIST_SPEED = 3f
 }

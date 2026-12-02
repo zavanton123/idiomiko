@@ -1,5 +1,6 @@
 package com.idiomiko.core.data
 
+import com.idiomiko.core.domain.playlists.PlaylistEnd
 import com.idiomiko.core.domain.settings.HotkeyAction
 import com.idiomiko.core.domain.settings.Hotkey
 import com.idiomiko.core.domain.flashcards.AnswerMode
@@ -285,6 +286,18 @@ class SyncEngineTest {
         assertEquals(10, phone.settings.current.flashcardNewPerDay)
         assertEquals(false, phone.settings.current.flashcardAutoplay)
         assertEquals(AnswerMode.TYPE, phone.settings.current.flashcardAnswerMode)
+
+        Thread.sleep(5)
+        phone.settings.update { it.copy(playlistSpeed = 1.25f, playlistPauseBetweenTracks = false, playlistPauseSeconds = 12, playlistCountsTowardGoal = false, playlistEnd = PlaylistEnd.STOP) }
+        phone.engine.syncNow()
+        desktop.engine.syncNow()
+        with(desktop.settings.current) {
+            assertEquals(1.25f, playlistSpeed)
+            assertEquals(false, playlistPauseBetweenTracks)
+            assertEquals(12, playlistPauseSeconds)
+            assertEquals(false, playlistCountsTowardGoal)
+            assertEquals(PlaylistEnd.STOP, playlistEnd)
+        }
         assertEquals("$pt", phone.settings.current.myLanguages)
     }
 
