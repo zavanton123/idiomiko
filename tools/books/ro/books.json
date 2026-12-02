@@ -1,0 +1,1245 @@
+{
+  "language": "ro",
+  "books": [
+    {
+      "id": "ro-primele-povesti",
+      "level": "A1",
+      "title": "Primele povești",
+      "author": "StoryWeaver",
+      "summary": "Nineteen very short picture-book stories for first readers: a sleepy boy and his animal alarm clocks, a yellow ladybird, a fat king and his thin puppy, and counting thirsty animals.",
+      "url": "https://storyweaver.org.in/",
+      "license": "CC BY 4.0",
+      "tags": [
+        "children",
+        "story"
+      ],
+      "source": "storyweaver",
+      "files": [
+        "3a7cc6c2ba1797d28135cad253ecc2db",
+        "4c87efb760cd3465aeafced2470dcf88",
+        "62b7cd54de91aa662944916316ffc5de",
+        "ef9ee999f15e2df2ae6ebf0c4bd18862",
+        "78c7f41ea5635f3054431c697ef34814",
+        "f2a84c94afa1dc8d1aa7b5a6acf4b06e",
+        "382d75f766bb7b096f0448c8c554b6aa",
+        "45014f9c60f968c49bce38c7a8192097",
+        "dc5f616b21188cd064017c6e1ec0fef8",
+        "c052444adfea159031734cb9cccfeb1d",
+        "00dcd8f0c818e28a083ed116c0c5fc3f",
+        "b4bbdb6daa36ec040e79b099194c038f",
+        "e2affda031acebe517cba219ec9a5b2a",
+        "91bc16fb850770589c984881524e91f6",
+        "b4b46cf377cc0394e86af64b881a5e78",
+        "3ded5228dd31d62ccb80c0d40d0c212f",
+        "d94658b27225224ccf57dca25ce3c3d0",
+        "15cb6394da2f2c82fe6e5cf20489440f",
+        "e2c0ad6b96e9188611cc4c35bd735c47"
+      ],
+      "drop": [
+        "^Disclaimer: .*\\n?",
+        "^This story: .*\\n?",
+        "^(Cover page|Page \\d+): .*\\n?",
+        "^Some rights reserved\\..*\\n?",
+        "^[^\\n]*\\(Romanian\\)\\n\\n[^\\n]*\\n?",
+        "^This is a Level \\d book.*\\n?",
+        "^The (Concept|Project|Partners) .*\\n?",
+        "^(Story|Images?|Illustration) Attributions?:.*\\n?",
+        "^Zainab Tambawalla\\n",
+        "^Created by Sergiu .*\\n?",
+        "^Hai să învăţăm nişte cuvinte noi\\..*\\n?"
+      ],
+      "replace": [
+        [
+          "(\\A|\\)\\n\\n)([^\\n]*?(\\S[^\\n]{0,30}))\\n\\n\\3\\n\\n",
+          "\\1\\2\\n\\n"
+        ],
+        [
+          "ş",
+          "ș"
+        ],
+        [
+          "ţ",
+          "ț"
+        ],
+        [
+          "Ş",
+          "Ș"
+        ],
+        [
+          "Ţ",
+          "Ț"
+        ],
+        [
+          "​",
+          ""
+        ],
+        [
+          "﻿",
+          ""
+        ],
+        [
+          "Crezi că este periculos\\?\\n\\nmănânce\\?\\n\\nCrezi că vrea să ne\\n",
+          "Crezi că este periculos?\n\nCrezi că vrea să ne mănânce?\n"
+        ],
+        [
+          "Î nsa",
+          "Însă"
+        ],
+        [
+          "și eu pot sa citesc",
+          "și eu pot să citesc"
+        ],
+        [
+          "înnota",
+          "înota"
+        ],
+        [
+          "când pun îmi pun",
+          "când îmi pun"
+        ],
+        [
+          "lingânduși",
+          "lingându-și"
+        ],
+        [
+          "își ridică coadă",
+          "își ridică coada"
+        ],
+        [
+          "pictato",
+          "pictat-o"
+        ],
+        [
+          "vorbescu",
+          "vorbesc"
+        ],
+        [
+          "Mă vrei trezi",
+          "Mă vei trezi"
+        ],
+        [
+          "Scârț,scârț,scârț",
+          "Scârț, scârț, scârț"
+        ],
+        [
+          "cațel",
+          "cățel"
+        ],
+        [
+          "Cățelul si regele",
+          "Cățelul și regele"
+        ],
+        [
+          "O fetiță ese",
+          "O fetiță iese"
+        ],
+        [
+          "\\.\\.\\.purceii",
+          "... purceii"
+        ],
+        [
+          "vroia",
+          "voia"
+        ]
+      ]
+    },
+    {
+      "id": "ro-povesti-pentru-copii",
+      "level": "A2",
+      "title": "Povești pentru copii",
+      "author": "StoryWeaver",
+      "summary": "Eleven longer children's books: a shy train, a puppy awake at night, a girl who runs out of books, a fish family's radio and a magic mango stone.",
+      "url": "https://storyweaver.org.in/",
+      "license": "CC BY 4.0",
+      "tags": [
+        "children",
+        "story",
+        "animals"
+      ],
+      "source": "storyweaver",
+      "files": [
+        "cb2cb96b30ed4e4482fd918462693b9a",
+        "9cdfef0d29c3aa4a07f7f951d36b7efc",
+        "dd0f40c3a3a74ed7af180a24e835f309",
+        "41d85d2c6eaa92ca7049ba4fd0b6d93a",
+        "ae98a2492926eba143149e97d069b2f9",
+        "6aa52fcd55ac76e33016a9ce46617477",
+        "fbe9d99992ca634a26f1a443a0229212",
+        "bff1ca4f33fa98adda3405077d5761e0",
+        "2de8c30f4152096f55bdd54cffd21a20",
+        "c71edba91e96c3f0e255050eff1ac04c",
+        "92bad0114225c041d96e13cbec2723d3"
+      ],
+      "drop": [
+        "^Disclaimer: .*\\n?",
+        "^This story: .*\\n?",
+        "^(Cover page|Page \\d+): .*\\n?",
+        "^Some rights reserved\\..*\\n?",
+        "^[^\\n]*\\(Romanian\\)\\n\\n[^\\n]*\\n?",
+        "^This is a Level \\d book.*\\n?",
+        "^The (Concept|Project|Partners) .*\\n?",
+        "^(Story|Images?|Illustration) Attributions?:.*\\n?",
+        "^Colorați această imagine folosindu-vă imaginația proprie\\.\\n?",
+        "^Colorați această imagine.*\\n?",
+        "^Acestă poveste a fost scrisă în colaborare.*\\n?",
+        "^Coloraţi această imagine.*\\n?",
+        "^Acestă poveste a fost scrisă.*\\n?"
+      ],
+      "replace": [
+        [
+          "(\\A|\\)\\n\\n)([^\\n]*?(\\S[^\\n]{0,30}))\\n\\n\\3\\n\\n",
+          "\\1\\2\\n\\n"
+        ],
+        [
+          "ş",
+          "ș"
+        ],
+        [
+          "ţ",
+          "ț"
+        ],
+        [
+          "Ş",
+          "Ș"
+        ],
+        [
+          "Ţ",
+          "Ț"
+        ],
+        [
+          "​",
+          ""
+        ],
+        [
+          "﻿",
+          ""
+        ],
+        [
+          "albaștrii",
+          "albaștri"
+        ],
+        [
+          "culoriile",
+          "culorile"
+        ],
+        [
+          "Ramyey",
+          "Ramyei"
+        ],
+        [
+          "știi ce văzut",
+          "știi ce a văzut"
+        ],
+        [
+          "a raspuns",
+          "a răspuns"
+        ],
+        [
+          "o zâna",
+          "o zână"
+        ],
+        [
+          "Trenul timid",
+          "Trenul timid"
+        ],
+        [
+          " si ",
+          " și "
+        ],
+        [
+          "încat",
+          "încât"
+        ],
+        [
+          "În curand",
+          "În curând"
+        ],
+        [
+          "să mearga",
+          "să meargă"
+        ],
+        [
+          "într-o peștera",
+          "într-o peșteră"
+        ],
+        [
+          "vreodata",
+          "vreodată"
+        ],
+        [
+          " -- ",
+          " – "
+        ],
+        [
+          "Nar fi",
+          "N-ar fi"
+        ],
+        [
+          "celuilat",
+          "celuilalt"
+        ],
+        [
+          "printe dinți",
+          "printre dinți"
+        ],
+        [
+          "print-un",
+          "printr-un"
+        ],
+        [
+          "întrun",
+          "într-un"
+        ],
+        [
+          "râscând",
+          "râs când"
+        ],
+        [
+          "dacătrebuia",
+          "dacă trebuia"
+        ],
+        [
+          "niciul nu",
+          "niciunul nu"
+        ],
+        [
+          "pretrecere",
+          "petrecere"
+        ],
+        [
+          "^ +",
+          ""
+        ],
+        [
+          "iar in 1866",
+          "iar în 1866"
+        ],
+        [
+          " in 15 august",
+          " în 15 august"
+        ],
+        [
+          "(\\d{4})\\*",
+          "\\1"
+        ],
+        [
+          "vroiau",
+          "voiau"
+        ],
+        [
+          "vroia",
+          "voia"
+        ],
+        [
+          "(\\d\\. Pârghia|\\d\\. Roata|\\d\\. Pana|\\d\\. Scripetele)\\n\\n",
+          "\\1\n"
+        ],
+        [
+          "(\\d\\. Șurubul) Puteți",
+          "\\1\n\nPuteți"
+        ],
+        [
+          "(Există șase feluri de mașini simple:) (1\\.)",
+          "\\1\n\n\\2"
+        ],
+        [
+          "(\\d\\. Planul înclinat)\\n\\n",
+          "\\1\n"
+        ],
+        [
+          "“Haide !",
+          "“Haide!"
+        ],
+        [
+          "“Oh !",
+          "“Oh!"
+        ],
+        [
+          "”a șoptit",
+          "” a șoptit"
+        ],
+        [
+          "”au strigat",
+          "” au strigat"
+        ]
+      ]
+    },
+    {
+      "id": "ro-romania-articole",
+      "level": "B1",
+      "title": "România în articole",
+      "author": "Wikipedia",
+      "summary": "Short encyclopedia entries on Romania: Bucharest and other cities, the Carpathians and the Danube delta, castles, food and customs, and famous Romanians.",
+      "url": "https://ro.wikipedia.org/",
+      "license": "CC BY-SA 4.0",
+      "tags": [
+        "culture",
+        "travel",
+        "history"
+      ],
+      "source": "wikipedia",
+      "pages": [
+        "România",
+        "București",
+        "Munții Carpați",
+        "Dunărea",
+        "Delta Dunării",
+        "Marea Neagră",
+        "Transilvania",
+        "Maramureș",
+        "Cimitirul Vesel din Săpânța",
+        "Bucovina",
+        "Castelul Bran",
+        "Castelul Peleș",
+        "Palatul Parlamentului",
+        "Transfăgărășan",
+        "Sibiu",
+        "Brașov",
+        "Iași",
+        "Cluj-Napoca",
+        "Sarma",
+        "Mămăligă",
+        "Cozonac",
+        "Ciorbă",
+        "Mărțișor",
+        "Colind",
+        "Dacia",
+        "Mihai Viteazul",
+        "Vlad Țepeș",
+        "Mihai Eminescu",
+        "Ion Creangă",
+        "Constantin Brâncuși",
+        "George Enescu",
+        "Nadia Comăneci",
+        "Limba română"
+      ],
+      "append": "Sursa: Wikipedia, enciclopedia liberă (https://ro.wikipedia.org/), introducerile articolelor citate, licența CC BY-SA 4.0.",
+      "drop": [
+        "^România este plasată geografic.*\\n?",
+        "^De-a lungul istoriei, diferite porțiuni.*\\n?",
+        "^România este membră a unor organizații.*\\n?",
+        "^Parcul național include rezervațiile.*\\n?",
+        "^Situl Delta Dunării \\(.*\\n?",
+        "^Pe crucea lui Stan Ioan Pătraș.*\\n?",
+        "^Pe o altă piatră scrie:\\n?",
+        "^Marea Neagră are un bilanț.*\\n?",
+        "^Nivelul apei a variat.*\\n?",
+        "^Danemarca și sudul Suediei.*\\n?",
+        "^În regiunile din Ucraina cu populație.*\\n?",
+        "^În Serbia, limba română.*\\n?",
+        "^În Bulgaria, comunitatea românească.*\\n?",
+        "^Conform recensământului din 2021, 1\\.716\\.961.*\\n?",
+        "^Din anul 2009 cimitirul.*\\n?",
+        "^Limitele regiunii se situează.*\\n?",
+        "^În lungime, între Hust.*\\n?",
+        "^Clădirea Palatului Parlamentului este situată.*\\n?"
+      ],
+      "replace": [
+        [
+          "ş",
+          "ș"
+        ],
+        [
+          "ţ",
+          "ț"
+        ],
+        [
+          "Ş",
+          "Ș"
+        ],
+        [
+          "Ţ",
+          "Ț"
+        ],
+        [
+          "​",
+          ""
+        ],
+        [
+          "﻿",
+          ""
+        ],
+        [
+          " \\((?:în (?:latină|germană|maghiară|poloneză)|germană |art\\.|i\\.e\\.|e\\.g\\.)(?:[^()]|\\([^()]*\\))*\\)",
+          ""
+        ],
+        [
+          " \\(singular nearticulat[^)]*\\)",
+          ""
+        ],
+        [
+          " \\(\\[ˈlimba[^)]*\\)",
+          ""
+        ],
+        [
+          "\\u2060\\(d\\)",
+          ""
+        ],
+        [
+          "\\(reședința\\)\\. e\\. , „Orașul lui Hermann”[^\\n]*",
+          "(reședința)."
+        ],
+        [
+          " Aceasta se suprapune[^\\n]*",
+          ""
+        ],
+        [
+          "De-aș avea,a studiat",
+          "De-aș avea, a studiat"
+        ],
+        [
+          "dreptunghiulara",
+          "dreptunghiulară"
+        ],
+        [
+          "  +",
+          " "
+        ],
+        [
+          " ,",
+          ","
+        ]
+      ]
+    },
+    {
+      "id": "ro-garleanu-animale",
+      "level": "B2",
+      "title": "Din lumea celor care nu cuvântă",
+      "author": "Emil Gârleanu",
+      "summary": "Twenty-seven short, tender sketches of 1910 about beetles, flies, birds, dogs, an old horse and a falling leaf, a Romanian school classic.",
+      "url": "https://ro.wikisource.org/wiki/Autor:Emil_Gârleanu",
+      "license": "Public domain",
+      "tags": [
+        "short stories",
+        "animals",
+        "nature",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Cât un fir de neghină",
+        "Gândăcelul",
+        "Sărăcuțul! ...",
+        "Călătoare! ...",
+        "Musculița",
+        "Cântărețul (Emil Gârleanu)",
+        "În curtea mea",
+        "După asemănarea lor!",
+        "Cioc! cioc! cioc!",
+        "Mai sus!",
+        "Nedespărțite! ...",
+        "Pasăre de noapte",
+        "Vulturul (Emil Gârleanu)",
+        "Cocoșul",
+        "Ca soarele!",
+        "Singuraticii",
+        "Filozoful",
+        "Când stăpânul nu-i acasă!",
+        "Grivei",
+        "Fricosul",
+        "Musafirul",
+        "Căprioara",
+        "Voinicul!",
+        "Gâza",
+        "Calul",
+        "Trandafirul (Emil Gârleanu)",
+        "Frunza"
+      ],
+      "append": "Sursa: Wikisource (https://ro.wikisource.org/wiki/Autor:Emil_Gârleanu). Operă în domeniul public.",
+      "replace": [
+        [
+          "ş",
+          "ș"
+        ],
+        [
+          "ţ",
+          "ț"
+        ],
+        [
+          "Ş",
+          "Ș"
+        ],
+        [
+          "Ţ",
+          "Ț"
+        ],
+        [
+          "​",
+          ""
+        ],
+        [
+          "﻿",
+          ""
+        ],
+        [
+          "^(.+) \\(Emil Gârleanu\\)$",
+          "\\1"
+        ]
+      ]
+    },
+    {
+      "id": "ro-ispirescu-basme",
+      "level": "B2",
+      "title": "Legende sau basmele românilor",
+      "author": "Petre Ispirescu",
+      "summary": "Five Romanian fairy tales collected by Petre Ispirescu, among them Youth without Age and Life without Death, and Prâslea and the golden apples.",
+      "url": "https://ro.wikisource.org/wiki/Autor:Petre_Ispirescu",
+      "license": "Public domain",
+      "tags": [
+        "fairy tales",
+        "legends",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Tinerețe fără de bătrânețe și viață fără de moarte",
+        "Prâslea cel voinic și merele de aur",
+        "Greuceanu",
+        "Aleodor împărat",
+        "Fata săracului cea isteață"
+      ],
+      "append": "Sursa: Wikisource (https://ro.wikisource.org/wiki/Autor:Petre_Ispirescu). Operă în domeniul public.",
+      "drop": [
+        "^Note$\\n?"
+      ],
+      "replace": [
+        [
+          "ş",
+          "ș"
+        ],
+        [
+          "ţ",
+          "ț"
+        ],
+        [
+          "Ş",
+          "Ș"
+        ],
+        [
+          "Ţ",
+          "Ț"
+        ],
+        [
+          "​",
+          ""
+        ],
+        [
+          "﻿",
+          ""
+        ],
+        [
+          "\\[de\\] ",
+          "de "
+        ]
+      ]
+    },
+    {
+      "id": "ro-caragiale-schite",
+      "level": "B2",
+      "title": "Momente și schițe",
+      "author": "Ion Luca Caragiale",
+      "summary": "Caragiale's comic sketches of Bucharest life around 1900: spoilt little Mr Goe, a lap dog on a train, a heat wave, an exam and a lost lottery ticket.",
+      "url": "https://ro.wikisource.org/wiki/Autor:Ion_Luca_Caragiale",
+      "license": "Public domain",
+      "tags": [
+        "short stories",
+        "humour",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "D-l Goe",
+        "Vizită...",
+        "Bubico",
+        "Căldură mare",
+        "C.F.R.",
+        "Bacalaureat",
+        "Triumful talentului",
+        "Mici economii...",
+        "Cadou...",
+        "Două loturi"
+      ],
+      "append": "Sursa: Wikisource (https://ro.wikisource.org/wiki/Autor:Ion_Luca_Caragiale). Operă în domeniul public.",
+      "replace": [
+        [
+          "ş",
+          "ș"
+        ],
+        [
+          "ţ",
+          "ț"
+        ],
+        [
+          "Ş",
+          "Ș"
+        ],
+        [
+          "Ţ",
+          "Ț"
+        ],
+        [
+          "​",
+          ""
+        ],
+        [
+          "﻿",
+          ""
+        ],
+        [
+          "(?<=[\\w.…»”\"!?]) +(?=[!?:;])",
+          ""
+        ],
+        [
+          "\\bsînt",
+          "sunt"
+        ],
+        [
+          "\\bmîne\\b",
+          "mâine"
+        ],
+        [
+          "(?<=[a-zăâșțA-Z])(?<!\\bne)(?<!\\bNe)(?<!\\bre)(?<!\\bpre)(?<!rea)(?<!bine)(?<!ori)(?<!mai)î(?=[a-zăâîșț])",
+          "â"
+        ]
+      ]
+    },
+    {
+      "id": "ro-creanga-povesti",
+      "level": "C1",
+      "title": "Povești",
+      "author": "Ion Creangă",
+      "summary": "Six of Creangă's best-loved tales in his rich Moldavian storytelling voice: the goat and her three kids, the purse with two coins, the old woman's daughter, and Ivan who traps Death in his bag.",
+      "url": "https://ro.wikisource.org/wiki/Autor:Ion_Creangă",
+      "license": "Public domain",
+      "tags": [
+        "fairy tales",
+        "classic",
+        "humour"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Capra cu trei iezi",
+        "Punguța cu doi bani",
+        "Ursul păcălit de vulpe",
+        "Fata babei și fata moșneagului",
+        "Soacra cu trei nurori",
+        "Ivan Turbincă"
+      ],
+      "append": "Sursa: Wikisource (https://ro.wikisource.org/wiki/Autor:Ion_Creangă). Operă în domeniul public.",
+      "replace": [
+        [
+          "ş",
+          "ș"
+        ],
+        [
+          "ţ",
+          "ț"
+        ],
+        [
+          "Ş",
+          "Ș"
+        ],
+        [
+          "Ţ",
+          "Ț"
+        ],
+        [
+          "​",
+          ""
+        ],
+        [
+          "﻿",
+          ""
+        ],
+        [
+          "(?<=[\\w.…»”\"!?]) +(?=[!?:;])",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": "ro-harap-alb",
+      "level": "C1",
+      "title": "Povestea lui Harap-Alb",
+      "author": "Ion Creangă",
+      "summary": "A king's youngest son sets out for his uncle's land, is tricked into servitude by a bald man and wins through with five strange companions, in Creangă's great fairy tale of 1877.",
+      "url": "https://ro.wikisource.org/wiki/Povestea_lui_Harap-Alb",
+      "license": "Public domain",
+      "tags": [
+        "fairy tales",
+        "adventure",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Povestea lui Harap-Alb"
+      ],
+      "append": "Sursa: Wikisource (https://ro.wikisource.org/wiki/Povestea_lui_Harap-Alb). Operă în domeniul public.",
+      "replace": [
+        [
+          "ş",
+          "ș"
+        ],
+        [
+          "ţ",
+          "ț"
+        ],
+        [
+          "Ş",
+          "Ș"
+        ],
+        [
+          "Ţ",
+          "Ț"
+        ],
+        [
+          "​",
+          ""
+        ],
+        [
+          "﻿",
+          ""
+        ],
+        [
+          "(?<=[\\w.…»”\"!?]) +(?=[!?:;])",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": "ro-lapusneanul",
+      "level": "C1",
+      "title": "Alexandru Lăpușneanul",
+      "author": "Costache Negruzzi",
+      "summary": "The cruel prince Alexandru Lăpușneanu returns to rule Moldavia and takes bloody revenge on the boyars, in the historical novella of 1840.",
+      "url": "https://ro.wikisource.org/wiki/Alexandru_Lăpușneanul",
+      "license": "Public domain",
+      "tags": [
+        "novella",
+        "history",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Alexandru Lăpușneanul"
+      ],
+      "drop": [
+        "^\\d+ [^\\n]*\\(n\\.a\\.\\)\\n?",
+        " ?\\[\\d+\\]"
+      ],
+      "append": "Sursa: Wikisource (https://ro.wikisource.org/wiki/Alexandru_Lăpușneanul). Operă în domeniul public.",
+      "replace": [
+        [
+          "ş",
+          "ș"
+        ],
+        [
+          "ţ",
+          "ț"
+        ],
+        [
+          "Ş",
+          "Ș"
+        ],
+        [
+          "Ţ",
+          "Ț"
+        ],
+        [
+          "​",
+          ""
+        ],
+        [
+          "﻿",
+          ""
+        ],
+        [
+          "([.?!…\"“”»])\\n(?=[A-ZĂÂÎȘȚ—–„\"«-])",
+          "\\1\\n\\n"
+        ],
+        [
+          "([^\\n])\\n(?=[^\\n])",
+          "\\1 "
+        ],
+        [
+          "(?<=[\\w.…»”\"!?]) +(?=[!?:;])",
+          ""
+        ],
+        [
+          "\\bsînt",
+          "sunt"
+        ],
+        [
+          "\\bmîne\\b",
+          "mâine"
+        ],
+        [
+          "(?<=[a-zăâșțA-Z])(?<!\\bne)(?<!\\bNe)(?<!\\bre)(?<!\\bpre)(?<!rea)(?<!bine)(?<!ori)(?<!mai)î(?=[a-zăâîșț])",
+          "â"
+        ],
+        [
+          "naostre",
+          "noastre"
+        ]
+      ]
+    },
+    {
+      "id": "ro-moara-cu-noroc",
+      "level": "C1",
+      "title": "Moara cu noroc",
+      "author": "Ioan Slavici",
+      "summary": "The cobbler Ghiță takes over a lonely inn on the plain and is drawn, step by step, into the crimes of the swineherd Lică, in Slavici's novella of 1881.",
+      "url": "https://ro.wikisource.org/wiki/Moara_cu_noroc",
+      "license": "Public domain",
+      "tags": [
+        "novella",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Moara cu noroc"
+      ],
+      "append": "Sursa: Wikisource (https://ro.wikisource.org/wiki/Moara_cu_noroc). Operă în domeniul public.",
+      "replace": [
+        [
+          "ş",
+          "ș"
+        ],
+        [
+          "ţ",
+          "ț"
+        ],
+        [
+          "Ş",
+          "Ș"
+        ],
+        [
+          "Ţ",
+          "Ț"
+        ],
+        [
+          "​",
+          ""
+        ],
+        [
+          "﻿",
+          ""
+        ],
+        [
+          "([.?!…\"“”»])\\n(?=[A-ZĂÂÎȘȚ—–„\"«-])",
+          "\\1\\n\\n"
+        ],
+        [
+          "([^\\n])\\n(?=[^\\n])",
+          "\\1 "
+        ]
+      ]
+    },
+    {
+      "id": "ro-eminescu-poezii",
+      "level": "C1",
+      "title": "Poezii",
+      "author": "Mihai Eminescu",
+      "summary": "Twenty-seven poems by Romania's national poet, from the long fairy-tale poem Luceafărul to Floare albastră, Lacul and Mai am un singur dor.",
+      "url": "https://ro.wikisource.org/wiki/Autor:Mihai_Eminescu",
+      "license": "Public domain",
+      "tags": [
+        "poetry",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Luceafărul (Eminescu)",
+        "Floare albastră",
+        "Lacul (Eminescu)",
+        "Dorința (Eminescu)",
+        "Sara pe deal",
+        "Somnoroase păsărele...",
+        "Revedere (Eminescu)",
+        "Ce te legeni...",
+        "Freamăt de codru",
+        "Fiind băiet păduri cutreieram",
+        "Crăiasa din povești",
+        "Lasă-ți lumea ta uitată",
+        "Atât de fragedă...",
+        "Dintre sute de catarge",
+        "La steaua",
+        "Peste vârfuri",
+        "Și dacă... (Eminescu)",
+        "O, rămâi...",
+        "Pe lângă plopii fără soț...",
+        "De câte ori, iubito...",
+        "Departe sunt de tine...",
+        "Te duci...",
+        "Trecut-au anii...",
+        "Melancolie (Eminescu)",
+        "Rugăciune (Eminescu)",
+        "Odă",
+        "Mai am un singur dor"
+      ],
+      "append": "Sursa: Wikisource (https://ro.wikisource.org/wiki/Autor:Mihai_Eminescu). Operă în domeniul public.",
+      "drop": [
+        "^.*varianta audio.*\\n?",
+        "^Această lucrare se află în domeniul public.*\\n?",
+        "^Domeniu public.*\\n?",
+        "^[. ]{5,}\\n?",
+        "^\\(1873, 1 aprilie\\)\\n?",
+        "^\\(Convorbiri Literare[^\\n]*\\)\\n?",
+        "^În formă populară\\n?"
+      ],
+      "replace": [
+        [
+          "ş",
+          "ș"
+        ],
+        [
+          "ţ",
+          "ț"
+        ],
+        [
+          "Ş",
+          "Ș"
+        ],
+        [
+          "Ţ",
+          "Ț"
+        ],
+        [
+          "​",
+          ""
+        ],
+        [
+          "﻿",
+          ""
+        ],
+        [
+          "\\u00ad",
+          ""
+        ],
+        [
+          "^ +",
+          ""
+        ],
+        [
+          "\\n{3,}",
+          "\\n\\n"
+        ],
+        [
+          "^(Fiind\\ băiet\\ păduri\\ cutreieram|Dintre\\ sute\\ de\\ catarge|Mai\\ am\\ un\\ singur\\ dor)$",
+          "@@\\1@@\\n\\n\\1"
+        ],
+        [
+          "^(Luceafărul|Floare\\ albastră|Lacul|Dorința|Sara\\ pe\\ deal|Somnoroase\\ păsărele\\.\\.\\.|Revedere|Ce\\ te\\ legeni\\.\\.\\.|Freamăt\\ de\\ codru|Crăiasa\\ din\\ povești|Lasă\\-ți\\ lumea\\ ta\\ uitată|Atât\\ de\\ fragedă\\.\\.\\.|La\\ steaua|Peste\\ vârfuri|Și\\ dacă\\.\\.\\.|O,\\ rămâi\\.\\.\\.|Pe\\ lângă\\ plopii\\ fără\\ soț\\.\\.\\.|De\\ câte\\ ori,\\ iubito\\.\\.\\.|Departe\\ sunt\\ de\\ tine\\.\\.\\.|Te\\ duci\\.\\.\\.|Trecut\\-au\\ anii\\.\\.\\.|Melancolie|Rugăciune|Odă)(?: \\(Eminescu\\))?$",
+          "@@\\1@@"
+        ],
+        [
+          "\\n\\n(?!@@)",
+          "\\n"
+        ],
+        [
+          "\\n\\*\\n",
+          "\\n\\n*\\n\\n"
+        ],
+        [
+          "\\n(?=(?:Și\\ era\\ una\\ la\\ părinți|Din\\ umbra\\ falnicelor\\ bolți|Privea\\ în\\ zare\\ cum\\ pe\\ mări|Îl\\ vede\\ azi,\\ îl\\ vede\\ mâni,|Cum\\ ea\\ pe\\ coate\\-și\\ răzima|Și\\ cât\\ de\\ viu\\ s\\-aprinde\\ el|Și\\ pas\\ cu\\ pas\\ pe\\ urma\\ ei|Și\\ când\\ în\\ pat\\ se\\-ntinde\\ drept|Și\\ din\\ oglindă\\ luminiș|Ea\\ îl\\ privea\\ cu\\ un\\ surâs,|Iar\\ ea\\ vorbind\\ cu\\ el\\ în\\ somn,|Cobori\\ în\\ jos,\\ luceafăr\\ blând,|El\\ asculta\\ tremurător,|Și\\ apa\\ unde\\-au\\ fost\\ căzut|Ușor\\ el\\ trece\\ ca\\ pe\\ prag|Părea\\ un\\ tânăr\\ voevod|Iar\\ umbra\\ feței\\ străvezii|–\\ „Din\\ sfera\\ mea\\ venii\\ cu\\ greu|Ca\\ în\\ cămara\\ ta\\ să\\ vin,|O,\\ vin'!\\ odorul\\ meu\\ nespus,|Colo\\-n\\ palate\\ de\\ mărgean|–\\ „O,\\ ești\\ frumos,\\ cum\\ numa\\-n\\ vis|Străin\\ la\\ vorbă\\ și\\ la\\ port,|Trecu\\ o\\ zi,\\ trecură\\ trei|Ea\\ trebui\\ de\\ el\\ în\\ somn|–\\ „Cobori\\ în\\ jos,\\ luceafăr\\ blând,|Cum\\ el\\ din\\ cer\\ o\\ auzi,|În\\ aer\\ rumene\\ văpăi|Pe\\ negre\\ vițele\\-i\\ de\\ păr|Din\\ negru\\ giulgi\\ se\\ desfășor|Dar\\ ochii\\ mari\\ și\\ minunați|O,\\ vin',\\ odorul\\ meu\\ nespus,|O,\\ vin',\\ în\\ părul\\ tău\\ bălai|–\\ „O,\\ ești\\ frumos\\ cum\\ numa\\-n\\ vis|Mă\\ dor\\ de\\ crudul\\ tău\\ amor|–\\ „Dar\\ cum\\ ai\\ vrea\\ să\\ mă\\ cobor\\?|–\\ „Nu\\ caut\\ vorbe\\ pe\\ ales,|Dar\\ dacă\\ vrei\\ cu\\ crezământ|–\\ „Tu\\-mi\\ ceri\\ chiar\\ nemurirea\\ mea|Da,\\ mă\\ voi\\ naște\\ din\\ păcat,|Și\\ se\\ tot\\ duce\\.\\.\\.\\ S\\-a\\ tot\\ dus\\.|În\\ vremea\\ asta\\ Cătălin,|Un\\ paj\\ ce\\ poartă\\ pas\\ cu\\ pas|Cu\\ obrăjei\\ ca\\ doi\\ bujori|Dar\\ ce\\ frumoasă\\ se\\ făcu|Și\\-n\\ treacăt\\ o\\ cuprinse\\ lin|–\\ „Ce\\ voi\\?\\ Aș\\ vrea\\ să\\ nu\\ mai\\ stai|–\\ „Dar\\ nici\\ nu\\ știu\\ măcar\\ ce\\-mi\\ ceri,|–\\ „Dacă\\ nu\\ știi,\\ ți\\-aș\\ arăta|Cum\\ vânătoru\\-ntinde\\-n\\ crâng|Și\\ ochii\\ tăi\\ nemișcători|Când\\ fața\\ mea\\ se\\ pleacă\\-n\\ jos,|Și\\ ca\\ să\\-ți\\ fie\\ pe\\ deplin|Ea\\-l\\ asculta\\ pe\\ copilaș|Și\\-i\\ zise\\-ncet:\\ ―\\ \"Încă\\ de\\ mic|Dar\\ un\\ luceafăr,\\ răsărit|Și\\ tainic\\ genele\\ le\\ plec,|Lucește\\ c\\-un\\ amor\\ nespus|Pătrunde\\ trist\\ cu\\ raze\\ reci|De\\-aceea\\ zilele\\ îmi\\ sunt|–\\ „Tu\\ ești\\ copilă,\\ asta\\ e\\.\\.\\.|Căci\\ amândoi\\ vom\\ fi\\ cuminți,|Porni\\ luceafărul\\.\\ Creșteau|Un\\ cer\\ de\\ stele\\ dedesubt,|Și\\ din\\ a\\ chaosului\\ văi,|Cum\\ izvorând\\ îl\\ înconjor|Căci\\ unde\\-ajunge\\ nu\\-i\\ hotar,|Nu\\ e\\ nimic\\ și\\ totuși\\ e|–\\ „De\\ greul\\ negrei\\ vecinicii,|O,\\ cere\\-mi,\\ Doamne,\\ orice\\ preț,|Reia\\-mi\\ al\\ nemuririi\\ nimb|Din\\ chaos,\\ Doamne\\-am\\ apărut|–\\ „Hyperion,\\ ce\\ din\\ genuni|Tu\\ vrei\\ un\\ om\\ să\\ te\\ socoți,|Ei\\ numai\\ doar\\ durează\\-n\\ vânt|Ei\\ doar\\ au\\ stele\\ cu\\ noroc|Din\\ sânul\\ vecinicului\\ ieri|Părând\\ pe\\ veci\\ a\\ răsări,|Iar\\ tu,\\ Hyperion,\\ rămâi|Vrei\\ să\\ dau\\ glas\\ acelei\\ guri,|Vrei\\ poate\\-n\\ faptă\\ să\\ arăți|Îți\\ dau\\ catarg\\ lângă\\ catarg,|Și\\ pentru\\ cine\\ vrei\\ să\\ mori\\?|În\\ locul\\ lui\\ menit\\ din\\ cer|Căci\\ este\\ sara\\-n\\ asfințit|Și\\ împle\\ cu\\-ale\\ ei\\ scântei|–\\ „O,\\ lasă\\-mi\\ capul\\ meu\\ pe\\ sân,|Cu\\ farmecul\\ luminii\\ reci|Și\\ de\\ asupra\\ mea\\ rămâi|Hyperion\\ vedea\\ de\\ sus|Miroase\\ florile\\-argintii|Ea,\\ îmbătată\\ de\\ amor,|El\\ tremură\\ ca\\ alte\\ dăți|Dar\\ nu\\ mai\\ cade\\ ca\\-n\\ trecut|Trăind\\ în\\ cercul\\ vostru\\ strâmt|În\\ zadar\\ râuri\\ de\\ soare|Piramidele\\-nvechite|Astfel\\ zise\\ mititica,|\\-\\ «Hai\\ în\\ codrul\\ cu\\ verdeață,|Acolo\\-n\\ ochi\\ de\\ pădure,|Și\\ mi\\-i\\ spune\\-atunci\\ povești|Și\\ de\\-a\\ soarelui\\ căldură|De\\ mi\\-i\\ da\\ o\\ sărutare,|Când\\ prin\\ crengi\\ s\\-a\\ fi\\ ivit|Pe\\ cărare\\-n\\ bolți\\ de\\ frunze,|Și\\ sosind\\ l\\-al\\ porții\\ prag,|Înc\\-o\\ gură\\ și\\ dispare\\.\\.\\.|Și\\ te\\-ai\\ dus,\\ dulce\\ minune,|\\(1873,\\ 1\\ aprilie\\)|Și\\ eu\\ trec\\ de\\-a\\ lung\\ de\\ maluri,|Să\\ sărim\\ în\\ luntrea\\ mică,|Să\\ plutim\\ cuprinși\\ de\\ farmec|Dar\\ nu\\ vine\\.\\.\\.\\ Singuratic|Și\\ în\\ brațele\\-mi\\ întinse|Pe\\ genunchii\\ mei\\ ședea\\-vei,|Fruntea\\ albă\\-n\\ părul\\ galben|Vom\\ visa\\ un\\ vis\\ ferice,|Adormind\\ de\\ armonia|Luna\\ pe\\ cer\\ trece\\-așa\\ sfîntă\\ și\\ clară,|Nourii\\ curg,\\ raze\\-a\\ lor\\ șiruri\\ despică,|Și\\ osteniți\\ oameni\\ cu\\ coasa\\-n\\ spinare|Ah!\\ în\\ curînd\\ satul\\ în\\ vale\\-amuțește;|Ne\\-om\\ răzima\\ capetele\\-unul\\ de\\ altul,|Doar\\ isvoarele\\ suspină,|Trece\\ lebăda\\ pe\\ ape|Peste\\-a\\ nopții\\ feerie|\\-\\ Ia,\\ eu\\ fac\\ ce\\ fac\\ de\\ mult,|\\-\\ Codrule\\ cu\\ râuri\\ line,|\\-\\ Ce\\ mi\\-i\\ vremea,\\ când\\ de\\ veacuri|–\\ „Ce\\ te\\ legeni,\\ codrule,|Din\\ isvoare\\ și\\ din\\ gârle|Cucul\\ cântă,\\ mierle,\\ presuri\\ —|Cucu\\-ntreabă:\\ —\\ „Unde\\-i\\ sora|Teiul\\ vechi\\ un\\ ram\\ întins\\-a,|Se\\ întreabă\\ trist\\ isvorul|Am\\ răspuns:\\ —\\ „Pădure\\ dragă,|Ce\\ frumos\\ era\\ în\\ crânguri,|Răsare\\ luna,\\-mi\\ bate\\ drept\\ în\\ față:|Alături\\ teiul\\ vechi\\ mi\\ se\\ deschide:|Și\\ ah,\\ era\\ atâta\\ de\\ frumoasă,|S\\-adun\\ flori\\ în\\ șezătoare|Lângă\\ lac,\\ pe\\ care\\ norii|Dându\\-și\\ trestia\\-ntr\\-o\\ parte,|Ca\\ să\\ vad\\-un\\ chip,\\ se\\ uită|Ca\\ să\\ iasă\\ chipu\\-n\\ față,|Ea\\ se\\ uită\\.\\.\\.\\ Păru\\-i\\ galben,|Vin'\\ cu\\ mine,\\ rătăcește|Printre\\ crengi\\ scânteie\\ stele,|Părul\\ tău\\ ți\\ se\\ desprinde|Tânguiosul\\ bucium\\ sună,|Îi\\ răspunde\\ codrul\\ verde|Te\\ desfaci\\ c\\-o\\ dulce\\ silă,|Iată\\ lacul\\.\\ Luna\\ plină,|Tremurând\\ cu\\ unde\\-n\\ spume,|De\\-al\\ tău\\ chip\\ el\\ se\\ pătrunde|Înălțimile\\ albastre|E\\-un\\ miros\\ de\\ tei\\ în\\ crânguri,|Numai\\ luna\\ printre\\ ceață|Abia\\ atingi\\ covorul\\ moale,|Din\\ încrețirea\\ lungii\\ rochii|O,\\ vis\\ ferice\\ de\\ iubire,|Cât\\ poți\\ cu\\-a\\ farmecului\\ noapte|Deodată\\ trece\\-o\\ cugetare,|Te\\ duci,\\ ș\\-am\\ înțeles\\ prea\\ bine|Că\\ te\\-am\\ zărit\\ e\\ a\\ mea\\ vină|Ș\\-o\\ să\\-mi\\ răsai\\ ca\\ o\\ icoană|Dintre\\ pasări\\ călătoare|De\\-i\\ goni\\ fie\\ norocul,|Nențeles\\ rămâne\\ gândul|Poate\\ de\\ mult\\ s\\-a\\ stins\\ în\\ drum|Icoana\\ stelei\\ ce\\-a\\ murit|Tot\\ astfel\\ când\\ al\\ nostru\\ dor|Mai\\ departe,\\ mai\\ departe,|De\\ ce\\ taci,\\ când\\ fermecată|Și\\ dacă\\ stele\\ bat\\ în\\ lac|Și\\ dacă\\ norii\\ deși\\ se\\ duc|În\\ al\\ umbrei\\ întuneric|Și\\ prin\\ vuietul\\ de\\ valuri,|Eu\\ te\\ văd\\ răpit\\ de\\ farmec|Și\\ privind\\ în\\ luna\\ plină|Astfel\\ zise\\ lin\\ pădurea,|Astăzi\\ chiar\\ de\\ m\\-aș\\ întoarce|La\\ geamul\\ tău\\ ce\\ strălucea|De\\ câte\\ ori\\ am\\ așteptat|O\\ oră\\ să\\ fi\\ fost\\ amici,|Dându\\-mi\\ din\\ ochiul\\ tău\\ senin|Ai\\ fi\\ trăit\\ în\\ veci\\ de\\ veci|Un\\ chip\\ de\\-a\\ pururi\\ adorat|Căci\\ te\\ iubeam\\ cu\\ ochi\\ păgâni|Azi\\ nici\\ măcar\\ îmi\\ pare\\ rău|Căci\\ azi\\ le\\ semeni\\ tuturor|Tu\\ trebuia\\ să\\ te\\ cuprinzi|Și\\ nu\\ e\\ blând\\ ca\\ o\\ poveste|În\\ față\\ farmecul\\ palorii|Când\\ mă\\ atingi,\\ eu\\ mă\\ cutremur,|Te\\ duci\\ și\\ rău\\ n\\-o\\ să\\-mi\\ mai\\ pară|C\\-auzu\\-mi\\ n\\-o\\ să\\-l\\ mai\\ întuneci|Puteam\\ numiri\\ defăimătoare|De\\-acum\\ nici\\ asta\\ nu\\-mi\\ rămâne|O\\ toamnă\\ care\\ întârzie|Viața\\-mi\\ pare\\-o\\ nebunie|De\\-atunci,\\ pornind\\ a\\ lui\\ aripe,|Ce\\ fruntea\\-mi\\ de\\ copil\\ o\\-nseninară,|Să\\ smulg\\ un\\ sunet\\ din\\ trecutul\\ vieții,|Pierdut\\ e\\ totu\\-n\\ zarea\\ tinereții|Noi,\\ ce\\ din\\ mila\\ sfântului|Când\\ deodată\\ tu\\ răsăriși\\ în\\ cale\\-mi,|Jalnic\\ ard\\ de\\ viu\\ chinuit\\ ca\\ Nessus,|De\\-al\\ meu\\ propriu\\ vis,\\ mistuit\\ mă\\ vaiet,|Piară\\-mi\\ ochii\\ turburători\\ din\\ cale,|Și\\ nime\\-n\\ urma\\ mea|Cum\\ n\\-oi\\ mai\\ fi\\ pribeag)$)",
+          "\\n\\n"
+        ],
+        [
+          "^@@(.+?)@@\\n+",
+          "\\1\\n\\n"
+        ],
+        [
+          "^- ",
+          "– "
+        ],
+        [
+          "\\bsînt",
+          "sunt"
+        ],
+        [
+          "\\bmîne\\b",
+          "mâine"
+        ],
+        [
+          "(?<=[a-zăâșțA-Z])(?<!\\bne)(?<!\\bNe)(?<!\\bre)(?<!\\bpre)(?<!rea)(?<!bine)(?<!ori)(?<!mai)î(?=[a-zăâîșț])",
+          "â"
+        ]
+      ]
+    },
+    {
+      "id": "ro-romania-pitoreasca",
+      "level": "C1",
+      "title": "România pitorească: Pe Dunăre și pe Marea Neagră",
+      "author": "Alexandru Vlahuță",
+      "summary": "The first part of Vlahuță's travel book of 1901: a journey down the Danube from the Iron Gates to the delta, and on to Snake Island and Constanța.",
+      "url": "https://ro.wikisource.org/wiki/România_pitorească",
+      "license": "Public domain",
+      "tags": [
+        "nonfiction",
+        "travel",
+        "nature",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "România pitorească"
+      ],
+      "to": "^ÎN MUNȚII NOȘTRI$",
+      "append": "Sursa: Wikisource (https://ro.wikisource.org/wiki/România_pitorească). Operă în domeniul public.",
+      "replace": [
+        [
+          "ş",
+          "ș"
+        ],
+        [
+          "ţ",
+          "ț"
+        ],
+        [
+          "Ş",
+          "Ș"
+        ],
+        [
+          "Ţ",
+          "Ț"
+        ],
+        [
+          "​",
+          ""
+        ],
+        [
+          "﻿",
+          ""
+        ],
+        [
+          "(?<=[\\w.…»”\"!?]) +(?=[!?:;])",
+          ""
+        ],
+        [
+          "(\\w)\\n\\n— ai regăsi",
+          "\\1 — ai regăsi"
+        ]
+      ]
+    },
+    {
+      "id": "ro-amintiri-din-copilarie",
+      "level": "C2",
+      "title": "Amintiri din copilărie",
+      "author": "Ion Creangă",
+      "summary": "Creangă's memories of a mischievous village childhood in Humulești, of school, cherries stolen from an aunt and a hard parting from home.",
+      "url": "https://ro.wikisource.org/wiki/Amintiri_din_copilărie",
+      "license": "Public domain",
+      "tags": [
+        "novel",
+        "humour",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Amintiri din copilărie"
+      ],
+      "append": "Sursa: Wikisource (https://ro.wikisource.org/wiki/Amintiri_din_copilărie). Operă în domeniul public.",
+      "drop": [
+        "^Note$\\n?"
+      ],
+      "replace": [
+        [
+          "ş",
+          "ș"
+        ],
+        [
+          "ţ",
+          "ț"
+        ],
+        [
+          "Ş",
+          "Ș"
+        ],
+        [
+          "Ţ",
+          "Ț"
+        ],
+        [
+          "​",
+          ""
+        ],
+        [
+          "﻿",
+          ""
+        ],
+        [
+          "(?<=[\\w.…»”\"!?]) +(?=[!?:;])",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": "ro-ion",
+      "level": "C2",
+      "title": "Ion: Glasul pământului",
+      "author": "Liviu Rebreanu",
+      "summary": "The Voice of the Earth, the first part of Ion (1920): a poor young peasant in a Transylvanian village, torn between the girl he loves and the rich man's daughter whose land he wants.",
+      "url": "https://ro.wikisource.org/wiki/Ion_(Rebreanu)",
+      "license": "Public domain",
+      "tags": [
+        "novel",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Ion (Rebreanu)/1. Glasul pământului"
+      ],
+      "from": "^Capitolul I: Începutul$",
+      "append": "Sursa: Wikisource (https://ro.wikisource.org/wiki/Ion_(Rebreanu)). Operă în domeniul public.",
+      "drop": [
+        "^Note$\\n?"
+      ],
+      "replace": [
+        [
+          "ş",
+          "ș"
+        ],
+        [
+          "ţ",
+          "ț"
+        ],
+        [
+          "Ş",
+          "Ș"
+        ],
+        [
+          "Ţ",
+          "Ț"
+        ],
+        [
+          "​",
+          ""
+        ],
+        [
+          "﻿",
+          ""
+        ],
+        [
+          "([.?!…\"“”»])\\n(?=[A-ZĂÂÎȘȚ—–„\"«-])",
+          "\\1\\n\\n"
+        ],
+        [
+          "([^\\n])\\n(?=[^\\n])",
+          "\\1 "
+        ],
+        [
+          "([a-zăâîșț,])\\n\\n(?=[a-zăâîșț])",
+          "\\1 "
+        ],
+        [
+          "^1\\. (Din șoseaua)",
+          "\\1"
+        ],
+        [
+          "^\\d+\\. (?=[A-ZĂÂÎȘȚ])",
+          ""
+        ]
+      ]
+    }
+  ]
+}

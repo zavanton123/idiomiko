@@ -222,6 +222,14 @@ object BookPacks {
             downloadSize = 1_166_895,
         ),
         BookPack(
+            id = "books-ro",
+            languageCode = "ro",
+            title = "Romanian",
+            summary = "Authentic texts from A1 to C2: children's picture books, Wikipedia reads on Romania, the fairy tales of Ispirescu and Creangă, Caragiale's comic sketches, Eminescu's poems, and classics by Slavici, Vlahuță and Rebreanu.",
+            url = "$BASE_URL/books-ro.sqlite.gzip",
+            downloadSize = 607_520,
+        ),
+        BookPack(
             id = "books-ru",
             languageCode = "ru",
             title = "Russian",
