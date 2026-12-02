@@ -43,6 +43,7 @@ internal val zhBooks: Map<String, String> = mapOf(
     "{0}% known" to "已掌握 {0}%",
     "{0} of {1} pages done" to "已完成 {0}/{1} 页",
     "Continue with page {0}" to "从第 {0} 页继续",
+    "Edit page" to "编辑页面",
     "{0} of {1} stages done" to "已完成 {0}/{1} 个阶段",
     "Book" to "书籍",
     "{0} of {1} selected" to "已选择 {0}/{1}",

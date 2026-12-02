@@ -1,5 +1,6 @@
 package com.idiomiko.feature.books
 
+import androidx.navigation.NavDestination.Companion.hasRoute
 import androidx.navigation.NavController
 import androidx.navigation.NavGraphBuilder
 import androidx.navigation.compose.composable
@@ -53,8 +54,11 @@ fun NavGraphBuilder.booksGraph(navController: NavController) {
             page = route.page,
             onNavigate = navigate,
             onBack = { navController.popBackStack() },
-            // The page edited replaces the reader it was opened from.
-            onSaved = { page -> navController.navigate(Route.Read(route.bookId, page)) { popUpTo<Route.Read> { inclusive = true } } },
+            // From the book's pages the edit goes back to them; from the reader, the page edited replaces it.
+            onSaved = { page ->
+                if (navController.previousBackStackEntry?.destination?.hasRoute<Route.BookPages>() == true) navController.popBackStack()
+                else navController.navigate(Route.Read(route.bookId, page)) { popUpTo<Route.Read> { inclusive = true } }
+            },
         )
     }
 }

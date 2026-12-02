@@ -80,6 +80,8 @@ class BookPagesScreenTest {
 
         onNodeWithTag("page-row-2").performClick()
         onNodeWithTag("continue-page").performClick()
-        assertEquals(listOf<Route>(Route.Read(bookId, 2), Route.Read(bookId, 1)), visited)
+        onNodeWithTag("page-menu-2").performClick()
+        onNodeWithText("Edit page").performClick()
+        assertEquals(listOf<Route>(Route.Read(bookId, 2), Route.Read(bookId, 1), Route.EditPage(bookId, 2)), visited)
     }
 }

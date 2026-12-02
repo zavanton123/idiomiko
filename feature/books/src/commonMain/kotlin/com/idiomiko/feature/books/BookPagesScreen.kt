@@ -41,6 +41,8 @@ import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.idiomiko.core.ui.components.AppIcons
+import com.idiomiko.core.ui.components.AppMenuItem
+import com.idiomiko.core.ui.components.OverflowMenu
 import com.idiomiko.core.ui.components.AppTopBar
 import com.idiomiko.core.ui.components.LoadingIndicator
 import com.idiomiko.core.ui.components.LocalWindowWidth
@@ -107,18 +109,22 @@ fun BookPagesScreen(
                     }
                 }
                 items(state.pages, key = { it.number }) { page ->
-                    PageRow(page, current = page.number == state.currentPage, rightToLeft = state.rightToLeft, modifier = itemMotion()) {
-                        onNavigate(Route.Read(bookId, page.number))
-                    }
+                    PageRow(
+                        page,
+                        current = page.number == state.currentPage,
+                        rightToLeft = state.rightToLeft,
+                        onEdit = { onNavigate(Route.EditPage(bookId, page.number)) },
+                        modifier = itemMotion(),
+                    ) { onNavigate(Route.Read(bookId, page.number)) }
                 }
             }
         }
     }
 }
 
-/** A page as a card: its number, how it begins, its new words and the share known, and its stages done. */
+/** A page as a card: its number, how it begins, its new words and the share known, its stages done, and its actions. */
 @Composable
-private fun PageRow(page: BookPageRow, current: Boolean, rightToLeft: Boolean, modifier: Modifier = Modifier, onOpen: () -> Unit) {
+private fun PageRow(page: BookPageRow, current: Boolean, rightToLeft: Boolean, onEdit: () -> Unit, modifier: Modifier = Modifier, onOpen: () -> Unit) {
     val colors = MaterialTheme.colorScheme
     val shape = AppShapes.card
     val press = remember { MutableInteractionSource() }
@@ -128,7 +134,7 @@ private fun PageRow(page: BookPageRow, current: Boolean, rightToLeft: Boolean, m
             .background(if (current) colors.primary.copy(alpha = AppAlpha.wash) else colors.surface)
             .clickable(press, LocalIndication.current, onClick = onOpen)
             .testTag("page-row-${page.number}")
-            .padding(AppSpacing.m),
+            .padding(start = AppSpacing.m, top = AppSpacing.m, bottom = AppSpacing.m, end = AppSpacing.xs),
         verticalAlignment = Alignment.CenterVertically,
         horizontalArrangement = Arrangement.spacedBy(AppSpacing.m),
     ) {
@@ -154,6 +160,9 @@ private fun PageRow(page: BookPageRow, current: Boolean, rightToLeft: Boolean, m
             PageWords(page)
         }
         StageRing(page)
+        OverflowMenu(tr("Actions"), buttonModifier = Modifier.testTag("page-menu-${page.number}")) { close ->
+            AppMenuItem(text = { Text(tr("Edit page")) }, onClick = { close(); onEdit() })
+        }
     }
 }
 

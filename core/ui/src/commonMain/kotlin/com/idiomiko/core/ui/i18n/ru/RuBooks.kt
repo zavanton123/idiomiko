@@ -43,6 +43,7 @@ internal val ruBooks: Map<String, String> = mapOf(
     "{0}% known" to "{0}% известно",
     "{0} of {1} pages done" to "{0} из {1} страниц пройдено",
     "Continue with page {0}" to "Продолжить со страницы {0}",
+    "Edit page" to "Изменить страницу",
     "{0} of {1} stages done" to "{0} из {1} этапов пройдено",
     "Book" to "Книга",
     "{0} of {1} selected" to "Выбрано {0} из {1}",

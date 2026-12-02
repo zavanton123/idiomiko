@@ -35,11 +35,9 @@ import androidx.compose.ui.text.buildAnnotatedString
 import androidx.compose.ui.unit.sp
 import androidx.compose.ui.graphics.Color
 import com.idiomiko.core.ui.components.inLearnedScript
-import androidx.compose.foundation.LocalIndication
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
-import androidx.compose.foundation.interaction.MutableInteractionSource
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -54,7 +52,6 @@ import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.layout.widthIn
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.List
-import androidx.compose.material.icons.filled.Add
 import androidx.compose.material.icons.filled.Close
 import androidx.compose.material.icons.filled.Refresh
 import androidx.compose.material3.Icon
@@ -75,7 +72,6 @@ import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import com.idiomiko.core.domain.language.LanguageCodes
-import com.idiomiko.core.domain.model.PageBookmark
 import com.idiomiko.core.domain.morphology.ChineseScript
 import com.idiomiko.core.domain.service.SpeechEngine
 import com.idiomiko.core.domain.service.TranslationEngine
@@ -86,11 +82,9 @@ import com.idiomiko.core.ui.components.AppIcons
 import com.idiomiko.core.ui.components.AppMenu
 import com.idiomiko.core.ui.components.AppMenuItem
 import com.idiomiko.core.ui.components.AppSlider
-import com.idiomiko.core.ui.components.ButtonSize
 import com.idiomiko.core.ui.components.Dropdown
 import com.idiomiko.core.ui.components.LinkText
 import com.idiomiko.core.ui.components.LocalWindowWidth
-import com.idiomiko.core.ui.components.OverflowMenu
 import com.idiomiko.core.ui.components.PrimaryButton
 import com.idiomiko.core.ui.components.QuietButton
 import com.idiomiko.core.ui.components.ScrollColumn
@@ -101,11 +95,7 @@ import com.idiomiko.core.ui.components.SelectMenu
 import com.idiomiko.core.ui.components.SettingRow
 import com.idiomiko.core.ui.components.SliderSetting
 import com.idiomiko.core.ui.components.SwitchSetting
-import com.idiomiko.core.ui.components.TextInputDialog
-import com.idiomiko.core.ui.components.pressScale
-import com.idiomiko.core.ui.components.relativeTo
 import com.idiomiko.core.ui.i18n.tr
-import com.idiomiko.core.ui.i18n.trPlural
 import com.idiomiko.core.ui.theme.AppAlpha
 import com.idiomiko.core.ui.theme.AppBorders
 import com.idiomiko.core.ui.theme.AppShapes
@@ -115,18 +105,10 @@ import com.idiomiko.core.ui.theme.AppText
 import com.idiomiko.core.ui.theme.fontFamily
 import kotlin.math.roundToInt
 
-/** What the settings' links and tools open outside them. */
-internal class ReaderPaneActions(
-    val onEditBook: () -> Unit,
-    val onEditPage: () -> Unit,
-    val onTermList: () -> Unit,
-    val onSource: () -> Unit,
-)
-
 internal enum class PaneTab { APPEARANCE, TRANSLATION, AUDIO }
 
 /**
- * The reader's settings in three tabs (appearance, translation, audio), with the reader's tools under them: a
+ * The reader's settings in three tabs (appearance, translation, audio): a
  * large dialog beyond a phone, with the cards in two columns, and a screen of its own on a phone.
  * Every change is saved as it is made; Done only closes them.
  */
@@ -134,7 +116,6 @@ internal enum class PaneTab { APPEARANCE, TRANSLATION, AUDIO }
 internal fun ReaderPane(
     state: ReadingUiState,
     viewModel: ReadingViewModel,
-    actions: ReaderPaneActions,
     onClose: () -> Unit,
 ) {
     var tab by rememberSaveable { mutableStateOf(PaneTab.APPEARANCE) }
@@ -189,8 +170,6 @@ internal fun ReaderPane(
                         )
                     },
                 ),
-                // A lesson has none of the tools: no editing, and its vocabulary is at its end.
-                after = { if (state.lesson == null) ReaderTools(state, actions = actions, onClose = onClose) },
             )
         }
         AppDivider()
@@ -238,26 +217,20 @@ private fun SettingsHeader(title: String, subtitle: String?, phone: Boolean, onC
 }
 
 /**
- * The chosen one of the [tabs] with [after] right under it, as tall as the tallest tab with it: all
- * are measured and only the chosen one placed, so the dialog keeps one height whichever tab is open,
- * its spare room at the bottom rather than between the tab and what follows it.
+ * The chosen one of the [tabs], as tall as the tallest of them: all are measured and only the chosen one
+ * placed, so the dialog keeps one height whichever tab is open.
  */
 @Composable
-private fun TallestTab(chosen: Int, tabs: List<@Composable () -> Unit>, after: @Composable () -> Unit) {
+private fun TallestTab(chosen: Int, tabs: List<@Composable () -> Unit>) {
     // The others are measured only: out of sight, and out of reach of screen readers too.
     val wrapped = tabs.mapIndexed { index, tab -> @Composable { Box(if (index == chosen) Modifier else Modifier.clearAndSetSemantics {}) { tab() } } }
-    Layout(contents = wrapped + listOf(after)) { measurables, constraints ->
+    Layout(contents = wrapped) { measurables, constraints ->
         val free = constraints.copy(minHeight = 0)
-        val placeables = measurables.dropLast(1).map { tab -> tab.map { it.measure(free) } }
-        val footer = measurables.last().map { it.measure(free) }
-        val footerHeight = footer.sumOf { it.height }
-        val gap = if (footerHeight > 0) AppSpacing.l.roundToPx() else 0
-        val height = placeables.maxOf { tab -> tab.sumOf { it.height } } + gap + footerHeight
+        val placeables = measurables.map { tab -> tab.map { it.measure(free) } }
+        val height = placeables.maxOf { tab -> tab.sumOf { it.height } }
         layout(constraints.maxWidth, height) {
             var y = 0
             placeables[chosen].forEach { it.place(0, y); y += it.height }
-            y += gap
-            footer.forEach { it.place(0, y); y += it.height }
         }
     }
 }
@@ -691,55 +664,6 @@ private fun previewSentences(state: ReadingUiState): List<RenderedSentence> {
 
 private const val PREVIEW_CHARACTERS = 220
 private const val PREVIEW_MAX_SENTENCES = 4
-
-// ---- Reader tools
-
-@Composable
-private fun ReaderTools(state: ReadingUiState, actions: ReaderPaneActions, onClose: () -> Unit) {
-    val colors = MaterialTheme.colorScheme
-    // A phone keeps the tools to one short row.
-    val compact = LocalWindowWidth.current.isCompact
-    Column(Modifier.fillMaxWidth(), verticalArrangement = Arrangement.spacedBy(AppSpacing.m)) {
-        if (!compact) Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(AppSpacing.m)) {
-            Text(tr("Reader tools"), style = MaterialTheme.typography.bodyMedium, color = colors.onSurfaceVariant)
-            AppDivider(Modifier.weight(1f))
-        }
-        Row(horizontalArrangement = Arrangement.spacedBy(AppSpacing.s)) {
-            // A lesson's text belongs to its course, so it is not edited here.
-            if (state.lesson == null) {
-                var editing by remember { mutableStateOf(false) }
-                Box(Modifier.weight(1f)) {
-                    ToolTile(AppIcons.MenuBook, tr("Edit"), tr("Book or page"), active = editing, tag = "tool-edit") { editing = true }
-                    AppMenu(expanded = editing, onDismissRequest = { editing = false }) {
-                        AppMenuItem(text = { Text(tr("Edit book")) }, onClick = { editing = false; onClose(); actions.onEditBook() })
-                        AppMenuItem(text = { Text(tr("Edit current page")) }, onClick = { editing = false; onClose(); actions.onEditPage() })
-                        if (!state.book?.sourceUri.isNullOrBlank()) {
-                            AppMenuItem(text = { Text(tr("Show source URL")) }, onClick = { editing = false; onClose(); actions.onSource() })
-                        }
-                    }
-                }
-            }
-            Box(Modifier.weight(1f)) { ToolTile(Icons.AutoMirrored.Filled.List, tr("Vocabulary"), tr("Terms on this page"), active = false, tag = "tool-vocabulary") { onClose(); actions.onTermList() } }
-        }
-    }
-}
-
-@Composable
-private fun ToolTile(icon: ImageVector, label: String, note: String, active: Boolean, tag: String, onClick: () -> Unit) {
-    val colors = MaterialTheme.colorScheme
-    val press = remember { MutableInteractionSource() }
-    Column(
-        Modifier.fillMaxWidth().pressScale(press).clip(AppShapes.panel).background(if (active) colors.primary.copy(alpha = AppAlpha.tint) else colors.surface)
-            .border(AppBorders.hairline(if (active) colors.primary.copy(alpha = AppAlpha.disabled) else colors.outlineVariant), AppShapes.panel)
-            .clickable(press, LocalIndication.current, onClick = onClick).padding(vertical = AppSpacing.m, horizontal = AppSpacing.xs).testTag(tag),
-        horizontalAlignment = Alignment.CenterHorizontally,
-        verticalArrangement = Arrangement.spacedBy(AppSpacing.xs),
-    ) {
-        Icon(icon, contentDescription = null, tint = colors.primary, modifier = Modifier.size(AppSizes.iconMedium))
-        Text(label, style = AppText.labelStrong, maxLines = 1)
-        if (!LocalWindowWidth.current.isCompact) Text(note, style = MaterialTheme.typography.bodySmall, color = colors.onSurfaceVariant, maxLines = 2, overflow = TextOverflow.Ellipsis, textAlign = TextAlign.Center)
-    }
-}
 
 /** Languages whose words get their reading shown above them. */
 private val READING_LANGUAGES = setOf("ja", "zh")

@@ -1189,14 +1189,6 @@ class ReadingViewModel(
 
     // ---- pages, book
 
-    /** Marks the last page read, which completes the book or lesson, and goes back to the library or the course. */
-    fun finishBook() {
-        viewModelScope.launch {
-            readingService.markPageRead(bookId, _state.value.pageNumber, markRestAsKnown = false)
-            bookStats.markStale(bookId)
-            events.send(ReadingEvent.BookFinished)
-        }
-    }
 
     fun pageTermIds(): List<Long> = _state.value.page.words.mapNotNull { it.termId }.distinct()
 

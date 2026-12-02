@@ -43,6 +43,7 @@ internal val frBooks: Map<String, String> = mapOf(
     "{0}% known" to "{0} % connu",
     "{0} of {1} pages done" to "{0} pages terminées sur {1}",
     "Continue with page {0}" to "Continuer à la page {0}",
+    "Edit page" to "Modifier la page",
     "{0} of {1} stages done" to "{0} étapes terminées sur {1}",
     "Book" to "Livre",
     "{0} of {1} selected" to "{0} sur {1} sélectionnés",

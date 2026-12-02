@@ -306,7 +306,7 @@ class ReadingHoverTest {
 
     /**
      * The reading stage counts the page's unknown words; checking it marks them known, which a toast
-     * confirms, and moves on to listening. On the last page "Finish book" goes back to the library.
+     * confirms, and moves on to listening. Nothing under the text finishes the book: its stages do.
      */
     @Test
     fun checkingTheReadingMarksTheUnknownWordsKnown() {
@@ -343,8 +343,8 @@ class ReadingHoverTest {
         rule.onNodeWithTag("stage-listen").assertIsSelected()
         rule.waitUntil(8_000) { rule.onAllNodesWithText("5 words marked as known").fetchSemanticsNodes().isEmpty() }
 
-        rule.onNodeWithContentDescription("Finish book").performScrollTo().performClick()
-        rule.waitUntil(5_000) { home }
+        assertTrue(rule.onAllNodesWithContentDescription("Finish book").fetchSemanticsNodes().isEmpty())
+        assertTrue(!home)
     }
 
     /** On the last page, among the buttons under the text, a round button puts the text in a playlist, or makes one with it. */
@@ -524,27 +524,6 @@ class ReadingHoverTest {
         // Listening needs the player whatever the preference.
         vm.selectStage(ReadingStage.LISTEN)
         rule.waitUntil(5_000) { rule.onAllNodesWithContentDescription("Read the page").fetchSemanticsNodes().isNotEmpty() }
-    }
-
-    /** The menu's Edit section opens the whole book or the current page for editing, and adds or deletes no pages. */
-    @Test
-    fun theMenuEditsTheBookOrThePage() {
-        val vm = runBlocking { reader(mainIsDefault = false) }
-        startKoin { modules(module { single { LocalSpeech(emptyList()) }; single<SettingsRepository> { settings }; single { sentenceAudio } }) }
-        val visited = mutableListOf<com.idiomiko.core.ui.navigation.Route>()
-        rule.setContent { ReadingScreen(bookId = 1, initialPage = null, onNavigate = { visited += it }, onHome = {}, viewModel = vm) }
-        rule.waitUntil(5_000) { rule.onAllNodesWithText("lobo dorme", substring = true).fetchSemanticsNodes().isNotEmpty() }
-        rule.onNodeWithContentDescription("Reader settings").performClick()
-        rule.waitUntil(5_000) { rule.onAllNodesWithTag("tool-edit").fetchSemanticsNodes().isNotEmpty() }
-        rule.onNodeWithTag("tool-edit").performScrollTo().performClick()
-        rule.waitUntil(5_000) { rule.onAllNodesWithText("Edit book").fetchSemanticsNodes().isNotEmpty() }
-        rule.onNodeWithText("Edit current page").assertExists()
-        for (gone in listOf("Add page after", "Add page before", "Delete current page")) {
-            assertTrue(rule.onAllNodesWithText(gone).fetchSemanticsNodes().isEmpty(), "$gone is no longer offered")
-        }
-        rule.onNodeWithText("Edit book").performClick()
-        rule.waitUntil(5_000) { visited.isNotEmpty() }
-        assertEquals(listOf<com.idiomiko.core.ui.navigation.Route>(com.idiomiko.core.ui.navigation.Route.EditBook(1)), visited)
     }
 
     /**
@@ -1185,17 +1164,19 @@ class ReadingHoverTest {
         rule.waitUntil(5_000) { rule.onAllNodesWithText("Lora").fetchSemanticsNodes().isNotEmpty() }
     }
 
-    /** The pane's tools edit the book and list the page's words; books have no bookmarks, as each page opens from the book's pages. */
+    /**
+     * The reader's settings are only its settings: editing is on the book's list and its pages, the page's words are a
+     * stage of their own, and books have no bookmarks.
+     */
     @Test
-    fun thePaneHasNoBookmarks() {
+    fun theSettingsHaveNoReaderTools() {
         val vm = runBlocking { reader(mainIsDefault = false, pages = 3) }
         startKoin { modules(module { single { LocalSpeech(emptyList()) }; single<SettingsRepository> { settings }; single { sentenceAudio } }) }
         rule.setContent { ReadingScreen(bookId = 1, initialPage = null, onNavigate = {}, onHome = {}, viewModel = vm) }
         rule.waitUntil(5_000) { rule.onAllNodesWithText("lobo dorme", substring = true).fetchSemanticsNodes().isNotEmpty() }
         rule.onNodeWithContentDescription("Reader settings").performClick()
-        rule.waitUntil(5_000) { rule.onAllNodesWithTag("tool-vocabulary").fetchSemanticsNodes().isNotEmpty() }
-        rule.onNodeWithTag("tool-edit").assertExists()
-        assertTrue(rule.onAllNodesWithTag("tool-bookmarks").fetchSemanticsNodes().isEmpty())
+        rule.waitUntil(5_000) { rule.onAllNodesWithTag("pane-tab-APPEARANCE").fetchSemanticsNodes().isNotEmpty() }
+        for (tool in listOf("tool-edit", "tool-bookmarks", "tool-vocabulary")) assertTrue(rule.onAllNodesWithTag(tool).fetchSemanticsNodes().isEmpty(), tool)
         for (gone in listOf("LANGUAGE TOOLS", "Translate sentence", "Translate page", "Next theme", "Hotkeys")) {
             assertTrue(rule.onAllNodesWithText(gone).fetchSemanticsNodes().isEmpty(), "$gone is not in the pane")
         }

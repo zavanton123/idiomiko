@@ -366,22 +366,15 @@ fun ReadingScreen(
         return true
     }
 
-    val paneActions = ReaderPaneActions(
-        onEditBook = { onNavigate(Route.EditBook(bookId)) },
-        onEditPage = { onNavigate(Route.EditPage(bookId, state.pageNumber)) },
-        onTermList = { onNavigate(Route.Terms(viewModel.pageTermIds(), bookId, state.pageNumber)) },
-        onSource = { state.book?.sourceUri?.let { uriHandler.openUri(it) } },
-    )
-
     if (paneOpen) {
         val closePane = { paneOpen = false }
         if (phone) {
             AppScreenDialog(onDismissRequest = closePane, modifier = Modifier.testTag("reader-settings")) {
-                ReaderPane(state, viewModel, paneActions, onClose = closePane)
+                ReaderPane(state, viewModel, onClose = closePane)
             }
         } else {
             AppDialogSurface(onDismissRequest = closePane, modifier = Modifier.windowInsetsPadding(WindowInsets.safeDrawing).testTag("reader-settings"), maxWidth = SETTINGS_DIALOG_WIDTH) {
-                ReaderPane(state, viewModel, paneActions, onClose = closePane)
+                ReaderPane(state, viewModel, onClose = closePane)
             }
         }
     }
@@ -1338,14 +1331,13 @@ private fun ReadingFooter(
     // A lesson's words go to Anki from the Vocabulary page; its end has nothing of its own.
     val showAnki = last && viewModel.canExportToAnki && bookWords > 0 && state.lesson == null
     val showPlaylist = compact && playlistBookId != null && last
-    val showFinish = last && state.lesson == null
-    if (!showPracticeAll && !showAnki && !showPlaylist && !showFinish && state.book?.sourceUri.isNullOrBlank()) return
+    if (!showPracticeAll && !showAnki && !showPlaylist && state.book?.sourceUri.isNullOrBlank()) return
     Column(Modifier.fillMaxWidth().padding(top = AppSpacing.xxxl), verticalArrangement = Arrangement.spacedBy(AppSpacing.xxxl)) {
         val source = state.book?.sourceUri
         if (!source.isNullOrBlank()) {
             SourceChip(source) { uriHandler.openUri(source) }
         }
-        if (!showPracticeAll && !showAnki && !showPlaylist && !showFinish) return@Column
+        if (!showPracticeAll && !showAnki && !showPlaylist) return@Column
         // Reaches the page's edges, below the text, a line above it.
         val strip = Modifier.bleed(edgePadding).drawBehind { drawLine(colors.outlineVariant, Offset.Zero, Offset(size.width, 0f), 1.dp.toPx()) }
             .padding(horizontal = edgePadding, vertical = if (compact) AppSpacing.l else AppSpacing.xl)
@@ -1372,9 +1364,6 @@ private fun ReadingFooter(
                     busy = progress != null,
                     onClick = viewModel::exportToAnki,
                 )
-            }
-            when {
-                showFinish -> FooterCircle(if (state.news) tr("Finish article") else tr("Finish book"), Icons.Filled.Check, FooterCircleStyle.Filled, onClick = viewModel::finishBook)
             }
         }
     }
