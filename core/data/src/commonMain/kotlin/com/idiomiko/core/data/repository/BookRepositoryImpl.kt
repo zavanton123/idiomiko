@@ -10,6 +10,7 @@ import app.cash.sqldelight.coroutines.mapToList
 import app.cash.sqldelight.coroutines.mapToOneOrNull
 import com.idiomiko.core.data.db.DatabaseProvider
 import com.idiomiko.core.data.db.ListBooks
+import com.idiomiko.core.data.db.ListNewsArticleBooks
 import com.idiomiko.core.data.db.IdiomikoDatabase
 import com.idiomiko.core.data.db.databaseDispatcher
 import com.idiomiko.core.domain.courses.LessonBook
@@ -71,6 +72,10 @@ class BookRepositoryImpl(private val provider: DatabaseProvider) : BookRepositor
 
     override suspend fun linkLesson(lessonId: String, bookId: Long) {
         withContext(databaseDispatcher) { db().booksQueries.linkLesson(lessonId, bookId) }
+    }
+
+    override fun observeNewsArticles(): Flow<List<BookListItem>> = flow {
+        db().booksQueries.listNewsArticleBooks().asFlow().mapToList(databaseDispatcher).collect { rows -> emit(rows.map { it.toListItem() }) }
     }
 
     override fun observeNewsBooks(): Flow<Map<String, NewsBook>> = flow {
@@ -326,6 +331,26 @@ class BookRepositoryImpl(private val provider: DatabaseProvider) : BookRepositor
     }
 
     private fun ListBooks.toListItem(): BookListItem = BookListItem(
+        id = id,
+        title = title,
+        languageId = language_id,
+        languageName = language_name,
+        tags = tag_list.split("|").filter { it.isNotEmpty() },
+        currentPage = current_page.toInt(),
+        pageCount = page_count.toInt(),
+        wordCount = word_count.toInt(),
+        lastOpened = last_opened?.toInstant(),
+        isCompleted = last_page_read_date != null,
+        isArchived = archived,
+        stats = if (distinct_terms != null && distinct_unknowns != null && unknown_percent != null && status_distribution != null) {
+            BookStats(distinct_terms.toInt(), distinct_unknowns.toInt(), unknown_percent.toInt(), decodeDistribution(status_distribution))
+        } else {
+            null
+        },
+        sourceUri = source_uri,
+    )
+
+    private fun ListNewsArticleBooks.toListItem(): BookListItem = BookListItem(
         id = id,
         title = title,
         languageId = language_id,

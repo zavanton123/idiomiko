@@ -40,6 +40,9 @@ interface BookRepository {
 
     /** The texts made from news articles, by the article's address; they are left out of [observeBooks]. */
     fun observeNewsBooks(): Flow<Map<String, NewsBook>>
+
+    /** The news and wiki articles opened, listed as the books are, the latest opened first. */
+    fun observeNewsArticles(): Flow<List<BookListItem>>
     suspend fun newsBookId(url: String): Long?
     /** The address of the article [bookId] was made from, or null for any other text. */
     suspend fun newsUrl(bookId: Long): String?

@@ -94,10 +94,15 @@ import kotlin.time.Instant
 import org.koin.compose.viewmodel.koinViewModel
 
 /** What the News section shows: the news sites' feeds, or the articles of Wikipedia and the other wikis. */
-enum class NewsTab { NEWS, WIKIPEDIA }
+enum class NewsTab { NEWS, WIKIPEDIA, MINE }
 
 @Composable
-fun NewsScreen(onNavigate: (Route) -> Unit, viewModel: NewsViewModel = koinViewModel(), wiki: WikipediaViewModel = koinViewModel()) {
+fun NewsScreen(
+    onNavigate: (Route) -> Unit,
+    viewModel: NewsViewModel = koinViewModel(),
+    wiki: WikipediaViewModel = koinViewModel(),
+    mine: MyArticlesViewModel = koinViewModel(),
+) {
     val state by viewModel.state.collectAsStateWithLifecycle()
     val wikiState by wiki.state.collectAsStateWithLifecycle()
     CollectEvents(viewModel.events) { event ->
@@ -118,7 +123,7 @@ fun NewsScreen(onNavigate: (Route) -> Unit, viewModel: NewsViewModel = koinViewM
     val tabs: @Composable () -> Unit = { NewsTabs(tab) { chosen = it } }
     val compact = LocalWindowWidth.current.isCompact
     val refresh = if (tab == NewsTab.NEWS) viewModel::refresh else wiki::refresh
-    val loading = if (tab == NewsTab.NEWS) state.loading else wikiState.loading
+    val loading = if (tab == NewsTab.NEWS) state.loading else tab == NewsTab.WIKIPEDIA && wikiState.loading
     Scaffold(
         topBar = {
             AppTopBar(
@@ -132,9 +137,14 @@ fun NewsScreen(onNavigate: (Route) -> Unit, viewModel: NewsViewModel = koinViewM
         // On a phone, pulling the page down fetches the feeds again (a wide window's page has its own Refresh by the
         // title); offline, the page then says the news can't be reached.
         val pull = rememberPullToRefreshState()
-        Box(Modifier.padding(padding).pullToRefresh(isRefreshing = loading, state = pull, enabled = compact, onRefresh = refresh)) {
-            NewsTabContent(tab, state, wikiState, viewModel, wiki, tabs)
-            if (compact) PullToRefreshDefaults.Indicator(pull, isRefreshing = loading, modifier = Modifier.align(Alignment.TopCenter).testTag("news-pull-indicator"))
+        Box(Modifier.padding(padding).pullToRefresh(isRefreshing = loading, state = pull, enabled = compact && tab != NewsTab.MINE, onRefresh = refresh)) {
+            if (tab == NewsTab.MINE) {
+                val mineState by mine.state.collectAsStateWithLifecycle()
+                MyArticlesContent(mineState, onNavigate, onDelete = mine::delete, tabs = tabs)
+            } else {
+                NewsTabContent(tab, state, wikiState, viewModel, wiki, tabs)
+            }
+            if (compact && tab != NewsTab.MINE) PullToRefreshDefaults.Indicator(pull, isRefreshing = loading, modifier = Modifier.align(Alignment.TopCenter).testTag("news-pull-indicator"))
         }
     }
 }
@@ -186,7 +196,14 @@ private fun NewsTabContent(tab: NewsTab, state: NewsUiState, wikiState: WikiUiSt
 internal fun NewsTabs(selected: NewsTab, onSelect: (NewsTab) -> Unit) {
     val compact = LocalWindowWidth.current.isCompact
     SegmentedToggle(
-        NewsTab.entries.map { tab -> Segment(tab, label = if (tab == NewsTab.NEWS) tr("News sites") else tr("Wikis"), testTag = "tab-${tab.name}") },
+        NewsTab.entries.map { tab ->
+            val label = when (tab) {
+                NewsTab.NEWS -> tr("News sites")
+                NewsTab.WIKIPEDIA -> tr("Wikis")
+                NewsTab.MINE -> tr("My articles")
+            }
+            Segment(tab, label = label, testTag = "tab-${tab.name}")
+        },
         selected,
         onSelect,
         style = SegmentStyle.Raised,

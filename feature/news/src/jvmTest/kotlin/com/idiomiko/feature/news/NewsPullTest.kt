@@ -3,7 +3,9 @@ package com.idiomiko.feature.news
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Surface
 import androidx.compose.runtime.CompositionLocalProvider
+import androidx.compose.ui.graphics.toAwtImage
 import androidx.compose.ui.test.ExperimentalTestApi
+import androidx.compose.ui.test.captureToImage
 import androidx.compose.ui.test.hasText
 import androidx.compose.ui.test.onNodeWithTag
 import androidx.compose.ui.test.performTouchInput
@@ -25,6 +27,7 @@ import com.idiomiko.core.domain.news.Wiki
 import com.idiomiko.core.domain.news.WikiPage
 import com.idiomiko.core.domain.news.WikiReader
 import com.idiomiko.core.domain.service.BookService
+import com.idiomiko.core.domain.service.BookStatsService
 import com.idiomiko.core.domain.service.ReadingService
 import com.idiomiko.core.domain.service.TermService
 import com.idiomiko.core.ui.components.LearningLanguageState
@@ -77,16 +80,21 @@ class NewsPullTest {
         val news = NewsService(feed, NoWikis, reading, BookService(books, languages), books, catalog = listOf(source))
         val viewModel = NewsViewModel(news, languages, settings)
         val wiki = WikipediaViewModel(news, languages, settings)
+        val mine = MyArticlesViewModel(books, settings, BookService(books, languages), BookStatsService(books, languages, settings, reading))
         setContent {
             IdiomikoTheme {
                 CompositionLocalProvider(LocalWindowWidth provides WindowWidth.COMPACT, LocalLearningLanguage provides LearningLanguageState(listOf(languageId to "Portuguese"), languageId) {}) {
-                    Surface(color = MaterialTheme.colorScheme.surfaceContainerLow) { NewsScreen(onNavigate = {}, viewModel = viewModel, wiki = wiki) }
+                    Surface(color = MaterialTheme.colorScheme.surfaceContainerLow) { NewsScreen(onNavigate = {}, viewModel = viewModel, wiki = wiki, mine = mine) }
                 }
             }
         }
         waitUntil(timeoutMillis = 10_000) { onAllNodes(hasText("O lobo volta à floresta")).fetchSemanticsNodes().isNotEmpty() }
         assertTrue(onAllNodes(androidx.compose.ui.test.hasContentDescription("Refresh")).fetchSemanticsNodes().isEmpty(), "no refresh button in the bar")
         val before = feed.fetches
+        System.getenv("NEWS_TABS_SCREENSHOT")?.let { path ->
+            waitForIdle()
+            javax.imageio.ImageIO.write(onAllNodes(androidx.compose.ui.test.isRoot())[0].captureToImage().toAwtImage(), "png", File(path))
+        }
 
         feed.offline = true
         onNodeWithTag("news-pull-indicator").assertExists()

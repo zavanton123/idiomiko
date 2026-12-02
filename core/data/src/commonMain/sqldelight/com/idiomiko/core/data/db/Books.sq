@@ -124,6 +124,31 @@ WHERE b.archived = :archived
   AND b.id NOT IN (SELECT book_id FROM videos)
 ORDER BY last_opened DESC, b.title;
 
+-- The news and wiki articles opened, as the books are listed: kept for good, though their feeds move on.
+listNewsArticleBooks:
+SELECT
+    b.id,
+    b.title,
+    b.language_id,
+    l.name AS language_name,
+    b.source_uri,
+    b.archived,
+    COALESCE((SELECT page_order FROM pages WHERE id = b.current_page_id), 1) AS current_page,
+    (SELECT count(*) FROM pages p WHERE p.book_id = b.id) AS page_count,
+    (SELECT COALESCE(sum(word_count), 0) FROM pages p WHERE p.book_id = b.id) AS word_count,
+    (SELECT max(start_date) FROM pages p WHERE p.book_id = b.id) AS last_opened,
+    (SELECT read_date FROM pages p WHERE p.book_id = b.id ORDER BY page_order DESC LIMIT 1) AS last_page_read_date,
+    COALESCE((SELECT group_concat(t.text, '|') FROM (SELECT bt.text FROM book_tag_map m INNER JOIN book_tags bt ON bt.id = m.tag_id WHERE m.book_id = b.id ORDER BY bt.text) t), '') AS tag_list,
+    s.distinct_terms,
+    s.distinct_unknowns,
+    s.unknown_percent,
+    s.status_distribution
+FROM books b
+INNER JOIN languages l ON l.id = b.language_id
+LEFT OUTER JOIN book_stats s ON s.book_id = b.id
+WHERE b.id IN (SELECT book_id FROM news_articles)
+ORDER BY last_opened DESC, b.title;
+
 -- Course lessons
 
 listLessonBooks:
