@@ -927,7 +927,7 @@ class ReadingHoverTest {
         rule.onNodeWithTag("close-terms-dialog").performClick()
         rule.waitUntil(5_000) { rule.onAllNodesWithTag("lesson-vocabulary-dialog").fetchSemanticsNodes().isEmpty() }
 
-        // Nothing is left for the reader's tools: no editing, no bookmarks, and the vocabulary is at the end.
+        // Nothing is left for the reader's tools: no editing, and the vocabulary is at the end.
         rule.onNodeWithContentDescription("Reader settings").performClick()
         rule.waitUntil(5_000) { rule.onAllNodesWithText("Sentence layout").fetchSemanticsNodes().isNotEmpty() }
         for (tool in listOf("tool-edit", "tool-bookmarks", "tool-vocabulary")) {
@@ -1185,26 +1185,17 @@ class ReadingHoverTest {
         rule.waitUntil(5_000) { rule.onAllNodesWithText("Lora").fetchSemanticsNodes().isNotEmpty() }
     }
 
-    /** Bookmarks open inside the pane: the current page is added, listed with its opening words, and opened from the list. */
+    /** The pane's tools edit the book and list the page's words; books have no bookmarks, as each page opens from the book's pages. */
     @Test
-    fun thePaneBookmarksTheCurrentPage() {
+    fun thePaneHasNoBookmarks() {
         val vm = runBlocking { reader(mainIsDefault = false, pages = 3) }
         startKoin { modules(module { single { LocalSpeech(emptyList()) }; single<SettingsRepository> { settings }; single { sentenceAudio } }) }
         rule.setContent { ReadingScreen(bookId = 1, initialPage = null, onNavigate = {}, onHome = {}, viewModel = vm) }
         rule.waitUntil(5_000) { rule.onAllNodesWithText("lobo dorme", substring = true).fetchSemanticsNodes().isNotEmpty() }
         rule.onNodeWithContentDescription("Reader settings").performClick()
-        rule.waitUntil(5_000) { rule.onAllNodesWithTag("tool-bookmarks").fetchSemanticsNodes().isNotEmpty() }
-        rule.onNodeWithTag("tool-bookmarks").performScrollTo().performClick()
-        rule.waitUntil(5_000) { rule.onAllNodesWithText("Add bookmark to page 1").fetchSemanticsNodes().isNotEmpty() }
-        rule.onNodeWithTag("add-bookmark").performClick()
-        rule.waitUntil(5_000) { rule.onAllNodesWithTag("bookmark-1").fetchSemanticsNodes().isNotEmpty() }
-        // The bookmarked page's button now takes its bookmark away.
-        rule.onNodeWithText("Remove bookmark from page 1").assertExists()
-        rule.onNodeWithTag("bookmark-1").assertTextContains("O lobo dorme na floresta.", substring = true)
-        System.getenv("BOOKMARKS_PANE_SCREENSHOT")?.let { path ->
-            rule.waitForIdle()
-            javax.imageio.ImageIO.write(rule.onAllNodes(androidx.compose.ui.test.isRoot())[0].captureToImage().toAwtImage(), "png", File(path))
-        }
+        rule.waitUntil(5_000) { rule.onAllNodesWithTag("tool-vocabulary").fetchSemanticsNodes().isNotEmpty() }
+        rule.onNodeWithTag("tool-edit").assertExists()
+        assertTrue(rule.onAllNodesWithTag("tool-bookmarks").fetchSemanticsNodes().isEmpty())
         for (gone in listOf("LANGUAGE TOOLS", "Translate sentence", "Translate page", "Next theme", "Hotkeys")) {
             assertTrue(rule.onAllNodesWithText(gone).fetchSemanticsNodes().isEmpty(), "$gone is not in the pane")
         }

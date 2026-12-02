@@ -114,7 +114,7 @@ internal val plBooks: Map<String, String> = mapOf(
     "Words per page" to "Słów na stronie",
     "A page ends at the end of a sentence once it passes this many words. Maximum {0}." to "Strona kończy się na końcu zdania, gdy przekroczy tę liczbę słów. Maksymalnie {0}.",
     "Pages will be created automatically when you save." to "Strony zostaną utworzone automatycznie po zapisaniu.",
-    "Saving rebuilds the pages. Your place, bookmarks and read pages carry over." to "Zapisanie podzieli książkę na strony od nowa. Miejsce czytania, zakładki i przeczytane strony zostaną zachowane.",
+    "Saving rebuilds the pages. Your place and read pages carry over." to "Zapisanie przebuduje strony. Twoje miejsce i przeczytane strony zostaną zachowane.",
     "The book has {0} pages. Change the text or the words per page to rebuild them." to "Książka ma {0} stronę. Zmień tekst lub liczbę słów na stronie, aby podzielić ją od nowa.|Książka ma {0} strony. Zmień tekst lub liczbę słów na stronie, aby podzielić ją od nowa.|Książka ma {0} stron. Zmień tekst lub liczbę słów na stronie, aby podzielić ją od nowa.",
     "Cancel" to "Anuluj",
     "Create book" to "Utwórz książkę",

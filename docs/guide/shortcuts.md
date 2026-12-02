@@ -13,8 +13,6 @@ On desktop and in the browser. They can all be changed in **Settings › Hotkeys
 | I | Ignore the word (names, numbers) |
 | T | Translate the sentence |
 | E | Show or hide the word panel |
-| B | Bookmark the page |
-| Shift + ← / → | Previous / next page |
 | Ctrl + Plus / Minus | Larger / smaller text |
 
 | In flashcards | |

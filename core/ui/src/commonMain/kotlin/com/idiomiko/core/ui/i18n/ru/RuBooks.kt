@@ -114,7 +114,7 @@ internal val ruBooks: Map<String, String> = mapOf(
     "Words per page" to "Слов на странице",
     "A page ends at the end of a sentence once it passes this many words. Maximum {0}." to "Страница заканчивается в конце предложения, когда в ней набирается столько слов. Максимум {0}.",
     "Pages will be created automatically when you save." to "Страницы будут созданы автоматически при сохранении.",
-    "Saving rebuilds the pages. Your place, bookmarks and read pages carry over." to "При сохранении книга будет заново разбита на страницы. Место чтения, закладки и прочитанные страницы сохранятся.",
+    "Saving rebuilds the pages. Your place and read pages carry over." to "Сохранение пересоберёт страницы. Ваше место и прочитанные страницы сохранятся.",
     "The book has {0} pages. Change the text or the words per page to rebuild them." to "В книге {0} страница. Измените текст или число слов на странице, чтобы разбить книгу заново.|В книге {0} страницы. Измените текст или число слов на странице, чтобы разбить книгу заново.|В книге {0} страниц. Измените текст или число слов на странице, чтобы разбить книгу заново.",
     "Cancel" to "Отмена",
     "Create book" to "Создать книгу",

@@ -86,7 +86,7 @@ class BookFormScreenTest {
         val viewModel = edit(id) { saved = true }
         viewModel.update { it.copy(wordsPerPage = 15) }
         waitForIdle()
-        onNodeWithText("Saving rebuilds the pages. Your place, bookmarks and read pages carry over.").assertExists()
+        onNodeWithText("Saving rebuilds the pages. Your place and read pages carry over.").assertExists()
         onNodeWithText("Save changes").performClick()
         waitUntil(timeoutMillis = 5_000) { saved }
         assertEquals(3, runBlocking { books.pageCount(id) })

@@ -70,6 +70,5 @@ interface BookRepository {
 
     fun observeBookmarks(bookId: Long): Flow<List<PageBookmark>>
     suspend fun addBookmark(pageId: Long, title: String): Long
-    suspend fun renameBookmark(id: Long, title: String)
     suspend fun deleteBookmark(id: Long)
 }

@@ -24,7 +24,7 @@
 core/domain      pure Kotlin: models, text parsers, page rendering, services, predefined languages
 core/data        SQLDelight database, repositories, settings, secure storage, HTTP, translation providers
 core/ui          theme, navigation routes, shared composables
-feature/books    book listing, create/edit, bookmarks, page editing
+feature/books    book listing, create/edit, a book's pages, page editing
 feature/reading  reading screen, term popups, keyboard shortcuts
 feature/terms    term form, term listing, bulk edit, CSV and Anki export
 feature/languages, feature/settings, feature/stats

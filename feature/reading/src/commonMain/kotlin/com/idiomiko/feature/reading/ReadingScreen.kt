@@ -243,7 +243,6 @@ fun ReadingScreen(
     val phone = LocalWindowWidth.current.isCompact
     var paneOpen by remember { mutableStateOf(false) }
     val openPane: () -> Unit = { paneOpen = true }
-    var bookmarkDialog by remember { mutableStateOf(false) }
     // True while a text field of the term pane is being typed in: the hotkeys then stay out of the typing.
     var typing by remember { mutableStateOf(false) }
     val focusRequester = remember { FocusRequester() }
@@ -348,8 +347,6 @@ fun ReadingScreen(
             HotkeyAction.STATUS_UP -> viewModel.shiftStatus(1)
             HotkeyAction.STATUS_DOWN -> viewModel.shiftStatus(-1)
             HotkeyAction.DELETE_TERM -> viewModel.setStatus(TermStatus.UNKNOWN)
-            // A page is a lesson of its own: the book's other pages open from its list of pages, not from here.
-            HotkeyAction.PREVIOUS_PAGE, HotkeyAction.NEXT_PAGE -> Unit
             HotkeyAction.MARK_READ -> viewModel.markPageRead(false, 0)
             HotkeyAction.MARK_READ_WELL_KNOWN -> viewModel.markPageRead(true, 0)
             HotkeyAction.TRANSLATE_SENTENCE -> viewModel.translate(TextScope.SENTENCE)
@@ -359,7 +356,6 @@ fun ReadingScreen(
             HotkeyAction.COPY_PARAGRAPH -> viewModel.copy(TextScope.PARAGRAPH)
             HotkeyAction.COPY_PAGE -> viewModel.copy(TextScope.PAGE)
             HotkeyAction.PAGE_TERM_LIST -> onNavigate(Route.Terms(viewModel.pageTermIds(), bookId, state.pageNumber))
-            HotkeyAction.BOOKMARK -> if (state.bookmarkable) bookmarkDialog = true else return false
             // A lesson's text belongs to its course, so it is not edited from here.
             HotkeyAction.EDIT_PAGE -> if (state.lesson == null) onNavigate(Route.EditPage(bookId, state.pageNumber)) else return false
             HotkeyAction.NEXT_THEME -> viewModel.nextTheme()
@@ -463,14 +459,6 @@ fun ReadingScreen(
         }
     }
 
-    if (bookmarkDialog) {
-        TextInputDialog(
-            title = tr("Add bookmark"),
-            label = tr("Title"),
-            onConfirm = { viewModel.addBookmark(it.trim()); bookmarkDialog = false },
-            onDismiss = { bookmarkDialog = false },
-        )
-    }
     examplesLanguageId?.let { languageId ->
         // Beyond a phone the examples and their word's dictionary take the whole window, inside the dialog's margin.
         AppDialogSurface(

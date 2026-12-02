@@ -275,7 +275,7 @@ private fun sectionOf(destination: NavDestination): NavSection = when {
     destination.hasRoute<Route.Courses>() || destination.hasRoute<Route.Course>() || destination.hasRoute<Route.NewCourse>() ||
         destination.hasRoute<Route.EditCourse>() || destination.hasRoute<Route.NewLesson>() || destination.hasRoute<Route.EditLesson>() -> NavSection.COURSES
     destination.hasRoute<Route.Books>() || destination.hasRoute<Route.NewBook>() || destination.hasRoute<Route.FindBooks>() || destination.hasRoute<Route.EditBook>() ||
-        destination.hasRoute<Route.Bookmarks>() || destination.hasRoute<Route.EditPage>() -> NavSection.BOOKS
+        destination.hasRoute<Route.EditPage>() || destination.hasRoute<Route.BookPages>() -> NavSection.BOOKS
     destination.hasRoute<Route.Videos>() || destination.hasRoute<Route.NewVideo>() || destination.hasRoute<Route.Watch>() -> NavSection.VIDEOS
     destination.hasRoute<Route.News>() -> NavSection.NEWS
     destination.hasRoute<Route.Playlists>() || destination.hasRoute<Route.Playlist>() ||

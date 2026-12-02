@@ -11,7 +11,6 @@ import org.koin.dsl.module
 val booksModule = module {
     viewModel { (archived: Boolean) -> BooksViewModel(archived, get(), get(), get(), get(), get(), get()) }
     viewModel { (bookId: Long?) -> BookFormViewModel(bookId, get(), get(), get(), get(), get(), getOrNull()) }
-    viewModel { (bookId: Long) -> BookmarksViewModel(bookId, get()) }
     viewModel { (bookId: Long) -> BookPagesViewModel(bookId, get(), get(), get()) }
     viewModel { FindBooksViewModel(get(), get(), get()) }
     viewModel { (bookId: Long, page: Int) -> PageEditViewModel(bookId, page, get(), get(), get()) }
@@ -46,10 +45,6 @@ fun NavGraphBuilder.booksGraph(navController: NavController) {
     }
     composable<Route.BookPages> { entry ->
         BookPagesScreen(bookId = entry.toRoute<Route.BookPages>().bookId, onNavigate = navigate, onBack = { navController.popBackStack() })
-    }
-    composable<Route.Bookmarks> { entry ->
-        val route = entry.toRoute<Route.Bookmarks>()
-        BookmarksScreen(bookId = route.bookId, onNavigate = navigate, onBack = { navController.popBackStack() })
     }
     composable<Route.EditPage> { entry ->
         val route = entry.toRoute<Route.EditPage>()

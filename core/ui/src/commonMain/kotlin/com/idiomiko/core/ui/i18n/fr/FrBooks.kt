@@ -114,7 +114,7 @@ internal val frBooks: Map<String, String> = mapOf(
     "Words per page" to "Mots par page",
     "A page ends at the end of a sentence once it passes this many words. Maximum {0}." to "Une page se termine à la fin d’une phrase dès qu’elle dépasse ce nombre de mots. Maximum {0}.",
     "Pages will be created automatically when you save." to "Les pages seront créées automatiquement à l’enregistrement.",
-    "Saving rebuilds the pages. Your place, bookmarks and read pages carry over." to "L’enregistrement redécoupe les pages. Votre position, vos signets et vos pages lues sont conservés.",
+    "Saving rebuilds the pages. Your place and read pages carry over." to "L’enregistrement reconstruit les pages. Votre position et les pages lues sont conservées.",
     "The book has {0} pages. Change the text or the words per page to rebuild them." to "Le livre compte {0} page. Modifiez le texte ou le nombre de mots par page pour le redécouper.|Le livre compte {0} pages. Modifiez le texte ou le nombre de mots par page pour le redécouper.",
     "Cancel" to "Annuler",
     "Create book" to "Créer le livre",

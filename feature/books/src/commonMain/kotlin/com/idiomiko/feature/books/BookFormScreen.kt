@@ -416,7 +416,7 @@ private fun PageSetupCard(state: BookFormUiState, viewModel: BookFormViewModel) 
         InfoBanner(
             when {
                 state.isNew -> tr("Pages will be created automatically when you save.")
-                state.rebuildsPages -> tr("Saving rebuilds the pages. Your place, bookmarks and read pages carry over.")
+                state.rebuildsPages -> tr("Saving rebuilds the pages. Your place and read pages carry over.")
                 else -> trPlural(
                     state.pageCount,
                     "The book has {0} page. Change the text or the words per page to rebuild them.",

@@ -9,7 +9,6 @@ import com.idiomiko.core.domain.service.LanguageSetupService
 import com.idiomiko.core.domain.courses.LessonSummaries
 import com.idiomiko.core.domain.courses.LessonSummary
 import com.idiomiko.core.domain.model.ReadingStage
-import com.idiomiko.core.domain.model.PageBookmark
 import com.idiomiko.core.domain.courses.LessonReading
 import com.idiomiko.core.domain.stats.BookStatsCalculator
 import kotlin.coroutines.cancellation.CancellationException
@@ -167,8 +166,6 @@ data class ReadingUiState(
     val storyItems: List<TextItem> get() = (storyPage.takeIf { it !== RenderedPage.EMPTY } ?: page).items
     val isLastPage: Boolean get() = pageNumber >= pageCount
     val isFirstPage: Boolean get() = pageNumber <= 1
-    /** Bookmarks are for books; a lesson or an article is short enough to need none. */
-    val bookmarkable: Boolean get() = lesson == null && !news
 
     /** The words that status hotkeys act on: clicked words, or the hovered word. */
     val activeWordIndexes: List<Int>
@@ -1190,24 +1187,7 @@ class ReadingViewModel(
         }
     }
 
-    /** The book's bookmarks, in page order. */
-    val bookmarks: StateFlow<List<PageBookmark>> = books.observeBookmarks(bookId)
-        .stateIn(viewModelScope, SharingStarted.WhileSubscribed(5_000), emptyList())
-
-    fun renameBookmark(id: Long, title: String) = viewModelScope.launch { books.renameBookmark(id, title) }
-    fun deleteBookmark(id: Long) = viewModelScope.launch { books.deleteBookmark(id) }
-
-    // ---- pages, bookmarks, book
-
-    fun addBookmark(title: String) {
-        viewModelScope.launch {
-            val page = books.getPage(bookId, _state.value.pageNumber) ?: return@launch
-            books.addBookmark(page.id, title)
-            _state.update { it.copy(flash = tr("Bookmark \"{0}\" added", title)) }
-            delay(1500)
-            _state.update { it.copy(flash = null) }
-        }
-    }
+    // ---- pages, book
 
     /** Marks the last page read, which completes the book or lesson, and goes back to the library or the course. */
     fun finishBook() {

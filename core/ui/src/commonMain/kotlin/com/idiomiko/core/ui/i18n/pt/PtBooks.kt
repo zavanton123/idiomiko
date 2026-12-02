@@ -114,7 +114,7 @@ internal val ptBooks: Map<String, String> = mapOf(
     "Words per page" to "Palavras por página",
     "A page ends at the end of a sentence once it passes this many words. Maximum {0}." to "A página termina no fim de uma frase quando passa deste número de palavras. Máximo: {0}.",
     "Pages will be created automatically when you save." to "As páginas serão criadas automaticamente quando você salvar.",
-    "Saving rebuilds the pages. Your place, bookmarks and read pages carry over." to "Salvar recria as páginas. Sua posição de leitura, marcadores e páginas lidas são mantidos.",
+    "Saving rebuilds the pages. Your place and read pages carry over." to "Guardar refaz as páginas. O seu lugar e as páginas lidas mantêm-se.",
     "The book has {0} pages. Change the text or the words per page to rebuild them." to "O livro tem {0} página. Altere o texto ou as palavras por página para recriá-las.|O livro tem {0} páginas. Altere o texto ou as palavras por página para recriá-las.",
     "Cancel" to "Cancelar",
     "Create book" to "Criar livro",

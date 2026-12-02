@@ -201,13 +201,12 @@ class SettingsRepositoryImpl(
 
     /**
      * The saved shortcuts. Saving settings stores every shortcut, so defaults added or changed later
-     * are applied once here: an unassigned page shortcut gets its new key, and a word shortcut still
-     * on its old plain arrow, or clashing with another shortcut, moves to its Ctrl arrow.
+     * are applied once here: a word shortcut still on its old plain arrow, or clashing with another
+     * shortcut, moves to its Ctrl arrow.
      */
     private fun loadHotkeys(store: Settings): Map<HotkeyAction, Hotkey?> {
         val stored = HotkeyAction.entries.associateWith { store.getStringOrNull(it.settingKey) }
         val saved = stored.mapValues { (action, value) -> if (value == null) action.default else Hotkey.parse(value) }
-        val laterDefaults = !store.getBoolean(Keys.LATER_HOTKEY_DEFAULTS, false)
         val ctrlWords = !store.getBoolean(Keys.CTRL_WORD_HOTKEYS, false)
         val knownKey = !store.getBoolean(Keys.KNOWN_HOTKEY, false)
         val unknownKey = !store.getBoolean(Keys.UNKNOWN_HOTKEY, false)
@@ -216,7 +215,6 @@ class SettingsRepositoryImpl(
             val oldDefault = HotkeyAction.changedDefaults[action]
             val clashes = key != null && saved.any { (other, otherKey) -> other != action && otherKey == key }
             when {
-                laterDefaults && action in HotkeyAction.laterDefaults && stored[action] == "" -> action.default
                 unknownKey && action in HotkeyAction.unknownKeyDefaults && stored[action] == "" -> action.default
                 ctrlWords && oldDefault != null && stored[action] != null && (key == oldDefault || clashes) -> action.default
                 knownKey && key != null && key == HotkeyAction.knownKeyChange[action] -> action.default
@@ -333,7 +331,6 @@ class SettingsRepositoryImpl(
         for (action in HotkeyAction.entries) {
             store.putString(action.settingKey, s.hotkeys[action]?.serialized ?: "")
         }
-        store.putBoolean(Keys.LATER_HOTKEY_DEFAULTS, true)
         store.putBoolean(Keys.CTRL_WORD_HOTKEYS, true)
         store.putBoolean(Keys.KNOWN_HOTKEY, true)
         store.putBoolean(Keys.UNKNOWN_HOTKEY, true)
@@ -384,7 +381,6 @@ class SettingsRepositoryImpl(
         const val VIDEO_PAUSE_ON_LOOKUP = "video_pause_on_lookup"
         const val VIDEO_TRANSLATIONS = "video_translations"
         const val VIDEO_BLUR = "video_blur"
-        const val LATER_HOTKEY_DEFAULTS = "hotkeys_later_defaults_applied"
         const val CTRL_WORD_HOTKEYS = "hotkeys_ctrl_word_applied_v2"
         const val KNOWN_HOTKEY = "hotkeys_known_on_k_applied"
         const val UNKNOWN_HOTKEY = "hotkeys_unknown_on_u_applied"

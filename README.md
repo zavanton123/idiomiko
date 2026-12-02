@@ -24,8 +24,8 @@ New to the app? The [user guide](https://zavanton123.github.io/tayra-languages/)
   a stop button while it plays. The reader's left pane has the speech engine, the voice for the
   book's language and the speed, so they can be changed without leaving the page.
 - **A reader that adapts to you.** Adjustable font size, line height and text
-  width, several colour themes, keyboard shortcuts on desktop, and bookmarks to pick up
-  where you left off. Screens move gently: a word's colour fades to its new status and a
+  width, several colour themes, keyboard shortcuts on desktop, and books that pick up
+  where you left off, each page a lesson of its own. Screens move gently: a word's colour fades to its new status and a
   flashcard turns over. The system's own reduce-motion setting keeps them still.
 - **Translations under the mouse.** Resting the pointer on any word, in the text, in a term's
   examples or on the examples screen, shows its translation just above it: your saved meaning

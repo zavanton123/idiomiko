@@ -81,9 +81,6 @@ sealed interface Route {
     data class EditPage(val bookId: Long, val page: Int) : Route
 
     @Serializable
-    data class Bookmarks(val bookId: Long) : Route
-
-    @Serializable
     data class Terms(val termIds: List<Long>? = null, val bookId: Long? = null, val page: Int? = null) : Route
 
     @Serializable

@@ -291,8 +291,5 @@ ORDER BY p.page_order, pb.id;
 insertBookmark:
 INSERT INTO page_bookmarks(page_id, title, created_at) VALUES (:pageId, :title, :createdAt);
 
-renameBookmark:
-UPDATE page_bookmarks SET title = :title WHERE id = :id;
-
 deleteBookmark:
 DELETE FROM page_bookmarks WHERE id = :id;

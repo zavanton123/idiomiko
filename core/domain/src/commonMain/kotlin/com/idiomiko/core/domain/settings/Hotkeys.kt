@@ -92,10 +92,8 @@ enum class HotkeyAction(val category: HotkeyCategory, val description: String, v
     STATUS_DOWN(HotkeyCategory.STATUS, "Bump the status down by 1", Hotkey("Down", ctrl = true)),
     DELETE_TERM(HotkeyCategory.STATUS, "Set status to Unknown", Hotkey("U")),
 
-    PREVIOUS_PAGE(HotkeyCategory.PAGING, "Previous page (keep this one unread)", Hotkey("Left", shift = true)),
-    NEXT_PAGE(HotkeyCategory.PAGING, "Next page (keep this one unread)", Hotkey("Right", shift = true)),
-    MARK_READ(HotkeyCategory.PAGING, "Mark page as read, go to next page", null),
-    MARK_READ_WELL_KNOWN(HotkeyCategory.PAGING, "Set remaining unknown words to Known, mark page as read, go to next page", null),
+    MARK_READ(HotkeyCategory.PAGING, "Mark page as read", null),
+    MARK_READ_WELL_KNOWN(HotkeyCategory.PAGING, "Set remaining unknown words to Known, mark page as read", null),
 
     TRANSLATE_SENTENCE(HotkeyCategory.TRANSLATE, "Translate the sentence of the current word", Hotkey("T")),
     TRANSLATE_PARAGRAPH(HotkeyCategory.TRANSLATE, "Translate the paragraph of the current word", Hotkey("T", shift = true)),
@@ -114,7 +112,6 @@ enum class HotkeyAction(val category: HotkeyCategory, val description: String, v
 
     PAGE_TERM_LIST(HotkeyCategory.MISC, "Show the term listing for the current page", null),
     TOGGLE_TERM_PANE(HotkeyCategory.MISC, "Show or hide the term pane of the selected word", Hotkey("E")),
-    BOOKMARK(HotkeyCategory.MISC, "Bookmark the current page", Hotkey("B")),
     EDIT_PAGE(HotkeyCategory.MISC, "Edit the current page", null),
     NEXT_THEME(HotkeyCategory.MISC, "Change to the next theme", Hotkey("M")),
     SAVE_TERM(HotkeyCategory.MISC, "Save term in term form", Hotkey("Enter", ctrl = true)),
@@ -149,9 +146,6 @@ enum class HotkeyAction(val category: HotkeyCategory, val description: String, v
 
         val byCategory: Map<HotkeyCategory, List<HotkeyAction>> =
             HotkeyCategory.entries.associateWith { category -> entries.filter { it.category == category } }
-
-        /** Actions given defaults after people already had saved shortcuts; applied once where still unassigned. */
-        val laterDefaults: List<HotkeyAction> = listOf(PREVIOUS_PAGE, NEXT_PAGE)
 
         /**
          * Defaults that changed after people already had saved shortcuts, with the old key: a shortcut

@@ -74,9 +74,9 @@ class ShortcutsScreenTest {
         waitUntil(timeoutMillis = 5_000) { onAllNodes(hasText("No conflicts", substring = true)).fetchSemanticsNodes().isNotEmpty() }
 
         // Search narrows the list to matching actions.
-        onNodeWithText("Search shortcuts").performScrollTo().performTextInput("bookmark")
+        onNodeWithText("Search shortcuts").performScrollTo().performTextInput("theme")
         waitUntil(timeoutMillis = 5_000) { onAllNodes(hasText("Read the next sentence")).fetchSemanticsNodes().isEmpty() }
-        onNodeWithText("Bookmark the current page").assertExists()
+        onNodeWithText("Change to the next theme").assertExists()
         assertNull(settings.current.hotkeys[HotkeyAction.STATUS_1])
         assertEquals(Hotkey("J", ctrl = true), settings.current.hotkeys[HotkeyAction.PREV_WORD])
     }

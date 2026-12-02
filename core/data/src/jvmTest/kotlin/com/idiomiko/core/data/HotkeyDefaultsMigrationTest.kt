@@ -9,24 +9,8 @@ import kotlin.test.Test
 import kotlin.test.assertEquals
 import kotlin.test.assertNull
 
-/** Saved settings hold every shortcut, so the page shortcuts added later are filled in once. */
+/** Saved settings hold every shortcut, so defaults changed later are applied to them once. */
 class HotkeyDefaultsMigrationTest {
-
-    @Test
-    fun unassignedPageShortcutsGetTheirNewDefaultsOnce() = runTest {
-        val store = MapSettings()
-        // As saved by an older build: every shortcut stored, the page ones unassigned.
-        HotkeyAction.entries.forEach { store.putString(it.settingKey, "") }
-
-        val first = SettingsRepositoryImpl(store)
-        assertEquals(Hotkey("Right", shift = true), first.current.hotkeys[HotkeyAction.NEXT_PAGE])
-        assertEquals(Hotkey("Left", shift = true), first.current.hotkeys[HotkeyAction.PREVIOUS_PAGE])
-        assertNull(first.current.hotkeys[HotkeyAction.LISTEN_PLAY_PAUSE], "a shortcut that was saved unassigned stays so")
-
-        // Clearing one afterwards sticks.
-        first.update { it.copy(hotkeys = it.hotkeys + (HotkeyAction.NEXT_PAGE to null)) }
-        assertNull(SettingsRepositoryImpl(store).current.hotkeys[HotkeyAction.NEXT_PAGE])
-    }
 
     @Test
     fun wordShortcutsStillOnTheOldArrowsMoveToCtrlOnce() = runTest {

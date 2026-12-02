@@ -303,12 +303,6 @@ class BookRepositoryImpl(private val provider: DatabaseProvider) : BookRepositor
         }
     }
 
-    override suspend fun renameBookmark(id: Long, title: String) {
-        withContext(databaseDispatcher) {
-            db().booksQueries.renameBookmark(title = title, id = id)
-        }
-    }
-
     override suspend fun deleteBookmark(id: Long) {
         withContext(databaseDispatcher) {
             db().booksQueries.deleteBookmark(id)

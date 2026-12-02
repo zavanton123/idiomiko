@@ -142,7 +142,6 @@ fun BooksScreen(
                 onEdit = { onNavigate(Route.EditBook(it.id)) },
                 onArchive = { if (it.isArchived) viewModel.unarchive(it.id) else viewModel.archive(it.id) },
                 onDelete = { pendingDelete = it },
-                onBookmarks = { onNavigate(Route.Bookmarks(it.id)) },
                 onNewBook = { onNavigate(Route.NewBook()) },
                 onSearch = viewModel::setSearch,
                 onSort = viewModel::setSort,
@@ -192,7 +191,6 @@ internal class BooksCallbacks(
     val onEdit: (BookListItem) -> Unit = {},
     val onArchive: (BookListItem) -> Unit = {},
     val onDelete: (BookListItem) -> Unit = {},
-    val onBookmarks: (BookListItem) -> Unit = {},
     val onNewBook: () -> Unit = {},
     /** From the archive back to the library. */
     val onBackToBooks: () -> Unit = {},
@@ -489,7 +487,6 @@ internal fun BookMenu(book: BookListItem, callbacks: BooksCallbacks, selecting: 
     OverflowMenu(tr("Actions"), buttonModifier = Modifier.testTag("book-menu-${book.id}")) { close ->
         AppMenuItem(text = { Text(tr("Read")) }, onClick = { close(); callbacks.onOpen(book) })
         AppMenuItem(text = { Text(tr("Edit")) }, onClick = { close(); callbacks.onEdit(book) })
-        AppMenuItem(text = { Text(tr("Bookmarks")) }, onClick = { close(); callbacks.onBookmarks(book) })
         if (!selecting) AppMenuItem(text = { Text(tr("Select")) }, onClick = { close(); callbacks.onToggle(book) })
         AppMenuItem(text = { Text(if (book.isArchived) tr("Unarchive") else tr("Archive")) }, onClick = { close(); callbacks.onArchive(book) })
         AppMenuItem(text = { Text(tr("Delete")) }, onClick = { close(); callbacks.onDelete(book) })

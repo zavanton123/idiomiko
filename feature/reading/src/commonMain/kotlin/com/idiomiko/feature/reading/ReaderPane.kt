@@ -126,7 +126,7 @@ internal class ReaderPaneActions(
 internal enum class PaneTab { APPEARANCE, TRANSLATION, AUDIO }
 
 /**
- * The reader's settings in three tabs (appearance, translation, audio), or the book's bookmarks: a
+ * The reader's settings in three tabs (appearance, translation, audio), with the reader's tools under them: a
  * large dialog beyond a phone, with the cards in two columns, and a screen of its own on a phone.
  * Every change is saved as it is made; Done only closes them.
  */
@@ -137,10 +137,8 @@ internal fun ReaderPane(
     actions: ReaderPaneActions,
     onClose: () -> Unit,
 ) {
-    var showBookmarks by rememberSaveable { mutableStateOf(false) }
     var tab by rememberSaveable { mutableStateOf(PaneTab.APPEARANCE) }
     var confirmReset by remember { mutableStateOf(false) }
-    val bookmarks by viewModel.bookmarks.collectAsState()
     val colors = MaterialTheme.colorScheme
     val phone = LocalWindowWidth.current.isCompact
     val title = state.book?.title.orEmpty().inLearnedScript()
@@ -148,66 +146,59 @@ internal fun ReaderPane(
 
     Column(if (phone) Modifier.fillMaxSize() else Modifier.fillMaxWidth()) {
         SettingsHeader(
-            title = if (showBookmarks) tr("Bookmarks") else tr("Reader settings"),
-            subtitle = if (showBookmarks) trPlural(bookmarks.size, "{1} · {0} saved", "{1} · {0} saved", title) else title.takeIf { !phone && it.isNotEmpty() },
+            title = tr("Reader settings"),
+            subtitle = title.takeIf { !phone && it.isNotEmpty() },
             phone = phone,
-            onBack = if (showBookmarks) ({ showBookmarks = false }) else null,
             onClose = onClose,
             modifier = Modifier.padding(start = gutter, end = gutter, top = if (phone) AppSpacing.m else AppSpacing.xl, bottom = AppSpacing.l),
         )
-        if (!showBookmarks) {
-            SegmentedToggle(
-                listOf(
-                    Segment(PaneTab.APPEARANCE, AppIcons.FormatSize, tr("Appearance"), testTag = "pane-tab-APPEARANCE"),
-                    Segment(PaneTab.TRANSLATION, AppIcons.Translate, tr("Translation"), testTag = "pane-tab-TRANSLATION"),
-                    Segment(PaneTab.AUDIO, AppIcons.VolumeUp, tr("Audio"), testTag = "pane-tab-AUDIO"),
-                ),
-                selected = tab,
-                onSelect = { tab = it },
-                modifier = Modifier.padding(horizontal = gutter),
-                height = TAB_BAR_HEIGHT,
-                fill = true,
-            )
-        }
+        SegmentedToggle(
+            listOf(
+                Segment(PaneTab.APPEARANCE, AppIcons.FormatSize, tr("Appearance"), testTag = "pane-tab-APPEARANCE"),
+                Segment(PaneTab.TRANSLATION, AppIcons.Translate, tr("Translation"), testTag = "pane-tab-TRANSLATION"),
+                Segment(PaneTab.AUDIO, AppIcons.VolumeUp, tr("Audio"), testTag = "pane-tab-AUDIO"),
+            ),
+            selected = tab,
+            onSelect = { tab = it },
+            modifier = Modifier.padding(horizontal = gutter),
+            height = TAB_BAR_HEIGHT,
+            fill = true,
+        )
         ScrollColumn(
             // Up to the window's height, beyond which the tab scrolls; a phone's screen is all of it.
             Modifier.weight(1f, fill = phone).fillMaxWidth(),
             contentModifier = Modifier.padding(start = gutter, end = gutter, top = AppSpacing.l, bottom = AppSpacing.l),
             verticalArrangement = Arrangement.spacedBy(AppSpacing.l),
         ) {
-            if (showBookmarks) {
-                BookmarksView(state, bookmarks, viewModel, onOpen = { viewModel.goToPage(it); onClose() })
-            } else {
-                TallestTab(
-                    PaneTab.entries.indexOf(tab),
-                    listOf(
-                        { Columns(phone, { TypographyCard(state, viewModel); ReadingExperienceCard(state, viewModel, phone); AlignmentCard(state, viewModel, phone) }, { PreviewCard(state) }) },
-                        {
-                            Columns(
-                                phone,
-                                { TranslationsCard(state, viewModel); if (!phone) TranslationDisplayCard(state, viewModel, phone) },
-                                { TranslationEngineCard(state, viewModel) },
-                            )
-                        },
-                        {
-                            Columns(
-                                phone,
-                                { PlaybackCard(state, viewModel); if (!phone) SpeedCard(state, viewModel) },
-                                { VoiceCard(state, viewModel); if (phone) SpeedCard(state, viewModel) },
-                            )
-                        },
-                    ),
-                    // A lesson has none of the tools: no editing, no bookmarks, and its vocabulary is at its end.
-                    after = { if (state.lesson == null) ReaderTools(state, bookmarksOpen = false, onBookmarks = { showBookmarks = true }, actions = actions, onClose = onClose) },
-                )
-            }
+            TallestTab(
+                PaneTab.entries.indexOf(tab),
+                listOf(
+                    { Columns(phone, { TypographyCard(state, viewModel); ReadingExperienceCard(state, viewModel, phone); AlignmentCard(state, viewModel, phone) }, { PreviewCard(state) }) },
+                    {
+                        Columns(
+                            phone,
+                            { TranslationsCard(state, viewModel); if (!phone) TranslationDisplayCard(state, viewModel, phone) },
+                            { TranslationEngineCard(state, viewModel) },
+                        )
+                    },
+                    {
+                        Columns(
+                            phone,
+                            { PlaybackCard(state, viewModel); if (!phone) SpeedCard(state, viewModel) },
+                            { VoiceCard(state, viewModel); if (phone) SpeedCard(state, viewModel) },
+                        )
+                    },
+                ),
+                // A lesson has none of the tools: no editing, and its vocabulary is at its end.
+                after = { if (state.lesson == null) ReaderTools(state, actions = actions, onClose = onClose) },
+            )
         }
         AppDivider()
         Row(
             Modifier.fillMaxWidth().padding(horizontal = gutter, vertical = AppSpacing.l),
             verticalAlignment = Alignment.CenterVertically,
         ) {
-            if (!showBookmarks) LinkText(tr("Reset"), onClick = { confirmReset = true }, modifier = Modifier.testTag("reset-reader"), icon = Icons.Default.Refresh)
+            LinkText(tr("Reset"), onClick = { confirmReset = true }, modifier = Modifier.testTag("reset-reader"), icon = Icons.Default.Refresh)
             Spacer(Modifier.weight(1f))
             PrimaryButton(tr("Done"), onClick = onClose, modifier = Modifier.widthIn(min = DONE_MIN_WIDTH).testTag("reader-settings-done"))
         }
@@ -231,11 +222,10 @@ internal fun ReaderPane(
 
 /** The settings' head: the app's mark, the title and the text's name, and a close button; on a phone a way back and the title. */
 @Composable
-private fun SettingsHeader(title: String, subtitle: String?, phone: Boolean, onBack: (() -> Unit)?, onClose: () -> Unit, modifier: Modifier) {
+private fun SettingsHeader(title: String, subtitle: String?, phone: Boolean, onClose: () -> Unit, modifier: Modifier) {
     val colors = MaterialTheme.colorScheme
     Row(modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(AppSpacing.l)) {
         when {
-            onBack != null -> AppIconButton(Icons.AutoMirrored.Filled.ArrowBack, contentDescription = tr("Back"), onClick = onBack, style = IconButtonStyle.Tonal, tint = colors.onSurface)
             phone -> AppIconButton(Icons.AutoMirrored.Filled.ArrowBack, contentDescription = tr("Close menu"), onClick = onClose, tint = colors.primary)
             else -> IconTile(AppIcons.Logo, size = 56, iconTint = Color.Unspecified)
         }
@@ -702,81 +692,10 @@ private fun previewSentences(state: ReadingUiState): List<RenderedSentence> {
 private const val PREVIEW_CHARACTERS = 220
 private const val PREVIEW_MAX_SENTENCES = 4
 
-// ---- Bookmarks
-
-@Composable
-private fun BookmarksView(state: ReadingUiState, bookmarks: List<PageBookmark>, viewModel: ReadingViewModel, onOpen: (page: Int) -> Unit) {
-    val colors = MaterialTheme.colorScheme
-    val page = state.pageNumber
-    // One button that says what it will do to this page: add its bookmark, or take it away.
-    val marked = bookmarks.firstOrNull { it.pageNumber == page }
-    if (marked == null) {
-        SecondaryButton(
-            tr("Add bookmark to page {0}", page),
-            onClick = { viewModel.addBookmark(tr("Page {0}", page)) },
-            modifier = Modifier.fillMaxWidth().testTag("add-bookmark"),
-            icon = Icons.Default.Add,
-            size = ButtonSize.Large,
-            tint = colors.primary,
-        )
-    } else {
-        SecondaryButton(
-            tr("Remove bookmark from page {0}", page),
-            onClick = { viewModel.deleteBookmark(marked.id) },
-            modifier = Modifier.fillMaxWidth().testTag("remove-bookmark"),
-            icon = Icons.Default.Close,
-            size = ButtonSize.Large,
-        )
-    }
-    if (bookmarks.isEmpty()) {
-        Text(tr("No bookmarks yet. Bookmark a page to come back to it."), style = MaterialTheme.typography.bodyMedium, color = colors.onSurfaceVariant)
-    }
-    bookmarks.forEach { bookmark -> BookmarkCard(bookmark, current = bookmark.pageNumber == page, viewModel, onOpen = { onOpen(bookmark.pageNumber) }) }
-}
-
-@Composable
-private fun BookmarkCard(bookmark: PageBookmark, current: Boolean, viewModel: ReadingViewModel, onOpen: () -> Unit) {
-    val colors = MaterialTheme.colorScheme
-    var renaming by remember { mutableStateOf(false) }
-    Row(
-        Modifier.fillMaxWidth().clip(AppShapes.panel).background(if (current) colors.primary.copy(alpha = AppAlpha.wash) else colors.surface)
-            .border(AppBorders.hairline(if (current) colors.primary.copy(alpha = AppAlpha.disabled) else colors.outlineVariant), AppShapes.panel)
-            .clickable(onClick = onOpen).padding(start = AppSpacing.l, top = AppSpacing.l, bottom = AppSpacing.l, end = AppSpacing.xs).testTag("bookmark-${bookmark.pageNumber}"),
-        verticalAlignment = Alignment.Top,
-        horizontalArrangement = Arrangement.spacedBy(AppSpacing.l),
-    ) {
-        Icon(AppIcons.Bookmark, contentDescription = null, tint = colors.primary, modifier = Modifier.size(AppSizes.iconLarge))
-        Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(AppSpacing.xs)) {
-            Text(bookmark.title.ifBlank { tr("Page {0}", bookmark.pageNumber) }, style = AppText.itemTitle, maxLines = 1, overflow = TextOverflow.Ellipsis)
-            // The page it is on, when the title does not already say so.
-            if (bookmark.title.isNotBlank() && bookmark.title != tr("Page {0}", bookmark.pageNumber)) {
-                Text(tr("Page {0}", bookmark.pageNumber), style = MaterialTheme.typography.bodySmall, color = colors.primary)
-            }
-            if (bookmark.opening.isNotBlank()) {
-                Text(bookmark.opening.replace(Regex("""\s+"""), " ").trim(), style = MaterialTheme.typography.bodyMedium, maxLines = 1, overflow = TextOverflow.Ellipsis)
-            }
-            bookmark.createdAt?.let { Text(tr("Added {0}", it.relativeTo()), style = MaterialTheme.typography.bodySmall, color = colors.onSurfaceVariant) }
-        }
-        OverflowMenu(tr("Bookmark actions")) { close ->
-            AppMenuItem(text = { Text(tr("Rename")) }, onClick = { close(); renaming = true })
-            AppMenuItem(text = { Text(tr("Delete"), color = colors.error) }, onClick = { close(); viewModel.deleteBookmark(bookmark.id) })
-        }
-    }
-    if (renaming) {
-        TextInputDialog(
-            title = tr("Rename bookmark"),
-            label = tr("Title"),
-            initial = bookmark.title,
-            onConfirm = { renaming = false; viewModel.renameBookmark(bookmark.id, it.trim()) },
-            onDismiss = { renaming = false },
-        )
-    }
-}
-
 // ---- Reader tools
 
 @Composable
-private fun ReaderTools(state: ReadingUiState, bookmarksOpen: Boolean, onBookmarks: () -> Unit, actions: ReaderPaneActions, onClose: () -> Unit) {
+private fun ReaderTools(state: ReadingUiState, actions: ReaderPaneActions, onClose: () -> Unit) {
     val colors = MaterialTheme.colorScheme
     // A phone keeps the tools to one short row.
     val compact = LocalWindowWidth.current.isCompact
@@ -799,9 +718,6 @@ private fun ReaderTools(state: ReadingUiState, bookmarksOpen: Boolean, onBookmar
                         }
                     }
                 }
-            }
-            if (state.bookmarkable) {
-                Box(Modifier.weight(1f)) { ToolTile(AppIcons.Bookmark, tr("Bookmarks"), tr("View or add"), active = bookmarksOpen, tag = "tool-bookmarks", onClick = onBookmarks) }
             }
             Box(Modifier.weight(1f)) { ToolTile(Icons.AutoMirrored.Filled.List, tr("Vocabulary"), tr("Terms on this page"), active = false, tag = "tool-vocabulary") { onClose(); actions.onTermList() } }
         }

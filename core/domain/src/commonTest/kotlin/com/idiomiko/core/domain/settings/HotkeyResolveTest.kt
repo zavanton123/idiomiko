@@ -32,7 +32,6 @@ class HotkeyResolveTest {
     fun keysOnlyForListeningWorkEitherWayAndNotWithoutAudio() {
         assertEquals(HotkeyAction.LISTEN_PLAY_PAUSE, resolve(Hotkey("Space"), wordSelected = true))
         assertEquals(HotkeyAction.LISTEN_AUTO_PAUSE, resolve(Hotkey("Q"), wordSelected = false))
-        assertEquals(HotkeyAction.NEXT_PAGE, resolve(Hotkey("Right", shift = true), wordSelected = false))
         assertEquals(null, resolve(Hotkey("Space"), wordSelected = false, listening = false))
         assertEquals(null, resolve(Hotkey("Right"), wordSelected = true, listening = false))
     }

@@ -114,7 +114,7 @@ internal val elBooks: Map<String, String> = mapOf(
     "Words per page" to "Λέξεις ανά σελίδα",
     "A page ends at the end of a sentence once it passes this many words. Maximum {0}." to "Μια σελίδα τελειώνει στο τέλος μιας πρότασης μόλις ξεπεράσει αυτόν τον αριθμό λέξεων. Μέγιστο {0}.",
     "Pages will be created automatically when you save." to "Οι σελίδες θα δημιουργηθούν αυτόματα κατά την αποθήκευση.",
-    "Saving rebuilds the pages. Your place, bookmarks and read pages carry over." to "Η αποθήκευση δημιουργεί ξανά τις σελίδες. Το σημείο ανάγνωσης, οι σελιδοδείκτες και οι διαβασμένες σελίδες διατηρούνται.",
+    "Saving rebuilds the pages. Your place and read pages carry over." to "Η αποθήκευση ξαναφτιάχνει τις σελίδες. Η θέση σας και οι σελίδες που διαβάσατε διατηρούνται.",
     "The book has {0} pages. Change the text or the words per page to rebuild them." to "Το βιβλίο έχει {0} σελίδα. Αλλάξτε το κείμενο ή τις λέξεις ανά σελίδα για να δημιουργηθούν ξανά.|Το βιβλίο έχει {0} σελίδες. Αλλάξτε το κείμενο ή τις λέξεις ανά σελίδα για να δημιουργηθούν ξανά.",
     "Cancel" to "Ακύρωση",
     "Create book" to "Δημιουργία βιβλίου",
