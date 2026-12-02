@@ -80,6 +80,17 @@ class ContinuousReading(private val speaker: Speaker, initialIndex: Int? = null)
         }
     }
 
+    /** Back to before the page's first sentence, its sentence stopped: another stage reads the page from its start. */
+    fun restart() {
+        val held = current
+        if (held != null && (speaker.playing.value == held || speaker.paused.value == held)) speaker.stop()
+        stopReading()
+        pageEnded = false
+        moveOnPlay = false
+        readingAlone = false
+        currentIndex = null
+    }
+
     /** The player's button: it pauses whatever sentence on the page is being heard, read-through or alone. */
     fun toggle() {
         when {

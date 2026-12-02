@@ -1,5 +1,6 @@
 package com.idiomiko.feature.reading
 
+import com.idiomiko.core.domain.model.ReadingStage
 import androidx.compose.ui.test.hasContentDescription
 import androidx.compose.ui.test.hasText
 import androidx.compose.ui.test.junit4.createComposeRule
@@ -179,6 +180,21 @@ class ContinuousReadingTest {
         rule.waitUntil(5_000) { shown("Stop") && shown("Pause reading") }
         rule.onNodeWithContentDescription("Pause reading").performClick()
         rule.waitUntil(5_000) { !shown("Stop") && shown("Read the page") }
+    }
+
+    /** Moving on to the Listen stage reads the page from its first sentence, not from where reading aloud stopped. */
+    @Test
+    fun anotherStageReadsFromTheFirstSentence() {
+        val vm = show(autoPause = true)
+        rule.onNodeWithContentDescription("Read the page").performClick()
+        assertEquals(listOf("O lobo dorme."), readUntilSilent())
+        rule.onNodeWithContentDescription("Read the page").performClick()
+        assertEquals(listOf("A noite é fria."), readUntilSilent())
+
+        rule.runOnIdle { vm.selectStage(ReadingStage.LISTEN) }
+        rule.waitForIdle()
+        rule.onNodeWithContentDescription("Read the page").performClick()
+        assertEquals(listOf("O lobo dorme."), readUntilSilent())
     }
 
     /** Whether the highlighted sentence is [sentence]. */
@@ -362,7 +378,7 @@ class ContinuousReadingTest {
     }
 
     /** [shown], when given, hides and shows the screen through a saveable state holder, as the navigation does with a back-stack entry. */
-    private fun show(autoPause: Boolean, text: String = "O lobo dorme. A noite é fria.\n---\nO dia chega.", sentenceMillis: Int = 400, shown: androidx.compose.runtime.MutableState<Boolean>? = null) {
+    private fun show(autoPause: Boolean, text: String = "O lobo dorme. A noite é fria.\n---\nO dia chega.", sentenceMillis: Int = 400, shown: androidx.compose.runtime.MutableState<Boolean>? = null): ReadingViewModel {
         val vm = runBlocking {
             val provider = DatabaseProvider(DatabaseDriverFactory(File.createTempFile("idiomiko-continuous", ".db").also { it.delete() }))
             val languages = LanguageRepositoryImpl(provider)
@@ -402,6 +418,7 @@ class ContinuousReadingTest {
         rule.waitUntil(10_000) { rule.onAllNodesWithContentDescription("Read the page").fetchSemanticsNodes().isNotEmpty() }
         // Every sentence of the page is ready, so the reading below does not wait on synthesis.
         rule.waitUntil(10_000) { rule.onAllNodesWithContentDescription("Preparing sentence").fetchSemanticsNodes().isEmpty() }
+        return vm
     }
 
     /** A Piper stand-in whose every sentence is [millis] of silence. */

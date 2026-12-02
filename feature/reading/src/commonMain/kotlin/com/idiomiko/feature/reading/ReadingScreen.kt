@@ -829,11 +829,12 @@ private fun ReadingBody(
             scrollState.scrollTo(0)
         }
     }
-    // Another stage starts at the top of the text too.
+    // Another stage starts at the top of the text too, and its reading aloud from the first sentence.
     var scrolledStage by rememberSaveable { mutableStateOf(state.stage.name) }
     LaunchedEffect(state.stage) {
         if (scrolledStage != state.stage.name) {
             scrolledStage = state.stage.name
+            continuous.restart()
             scrollState.scrollTo(0)
         }
     }
