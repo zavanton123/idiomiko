@@ -294,6 +294,14 @@ object BookPacks {
             downloadSize = 836_984,
         ),
         BookPack(
+            id = "books-tl",
+            languageCode = "tl",
+            title = "Tagalog",
+            summary = "Authentic texts from A1 to C2: children's books, Wikipedia reads, and Tagalog classics from the legends of José N. Sevilla to Rizal's two great novels and Balagtas's Florante at Laura.",
+            url = "$BASE_URL/books-tl.sqlite.gzip",
+            downloadSize = 881_666,
+        ),
+        BookPack(
             id = "books-tr",
             languageCode = "tr",
             title = "Turkish",

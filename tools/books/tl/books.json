@@ -1,0 +1,1505 @@
+{
+  "language": "tl",
+  "books": [
+    {
+      "id": "tl-unang-kuwento",
+      "level": "A1",
+      "title": "Mga Unang Kuwento",
+      "author": "StoryWeaver",
+      "summary": "Twenty very short picture-book stories for first readers: a sleepy donkey, a red raincoat, a lost yo-yo and a moon that borrows a hat.",
+      "url": "https://storyweaver.org.in/",
+      "license": "CC BY 4.0",
+      "tags": [
+        "children",
+        "story"
+      ],
+      "source": "storyweaver",
+      "files": [
+        "f7d6196692d81cefd79eaf56436bb792",
+        "d792730e77052eae5ccb0bbf5f777ab4",
+        "4cb1654bd3fa6e535c1bc88f48a753a0",
+        "a59293f780ef156b7137184cb7e72ed9",
+        "3d2fb2db51280754945255565d8978c1",
+        "391d09b98f9fef12ba6e6c48806a02da",
+        "079ffb8279a7fec192fd79560e9351b8",
+        "878e3d866d67b24f4f8664c4c118b559",
+        "462cb37783c6a90514b91f24cd4740a6",
+        "35fc62e694bde6c793bb0a068f5190de",
+        "7eea9f988ee25a00c3bfe5de775c0c7a",
+        "cb1c00c40c645f0cd1ecb37ef4871df8",
+        "f79869ed36785e4d108e0951d8c5bf75",
+        "3d1465cf3c127450ff98423a9e38ebc7",
+        "de77f93f65e95cbbcf54d83e1a2db59c",
+        "fb43864f8d68cb50d6ed64f228363f76",
+        "6efb7b3bcb130183fd326cf5381b6f56",
+        "0ac7740699cff00695dd39fe7720c4df",
+        "613708ca1e857ad8dbd0d9aa5c250655",
+        "04fd2311f1192ead9c0a49ac1341953c"
+      ],
+      "drop": [
+        "^Story Attribution:[\\s\\S]*?(?=^\\(StoryWeaver, Pratham Books)",
+        "​",
+        "^#6FrameStoryChallenge.*\\n?",
+        "^Kapag Gabi\\?\\n"
+      ],
+      "replace": [
+        [
+          "([a-z])\\.([“\\\"A-Z])",
+          "\\1. \\2"
+        ],
+        [
+          "(Naglalakad lamang si Manu[^\\n]*\\n\\n)(?:Naglalakad lamang si Manu[^\\n]*\\n\\n)+",
+          "\\1"
+        ],
+        [
+          "\\blng\\b",
+          "lang"
+        ],
+        [
+          "sadyangmagaslaw",
+          "sadyang magaslaw"
+        ],
+        [
+          "Inay \\.",
+          "Inay."
+        ],
+        [
+          " ,",
+          ","
+        ]
+      ]
+    },
+    {
+      "id": "tl-kuwentong-pambata",
+      "level": "A2",
+      "title": "Mga Kuwentong Pambata",
+      "author": "StoryWeaver",
+      "summary": "Ten longer children's stories: a grumpy girl, a mouse in the house, a monkey who shares his mangoes and a birthday on a space station.",
+      "url": "https://storyweaver.org.in/",
+      "license": "CC BY 4.0",
+      "tags": [
+        "children",
+        "story"
+      ],
+      "source": "storyweaver",
+      "files": [
+        "7b26be83d9300db4c86c1d4824e21961",
+        "7bf30ea1fad9b10770da9d98a630e794",
+        "a5e3a86527f1b084b83a6ce4aa5055cd",
+        "226acc9131c1c603138ef4865ae66734",
+        "d54e090a8f605a8138f8e99169a28915",
+        "5882487b61da110d598d342e4e0fb935",
+        "dbc61345e0f87a6d32ac426b2432ddb6",
+        "fa45f9eaa6ce9e981df156bacbd0e1ac",
+        "e0b49166a414849bb3532df1f4c848ec",
+        "3fe15ae8a71b34fd9955d3e2b62e26cb"
+      ],
+      "drop": [
+        "^Story Attribution:[\\s\\S]*?(?=^\\(StoryWeaver, Pratham Books)",
+        "​",
+        "^#6FrameStoryChallenge.*\\n?",
+        "^Kapag Gabi\\?\\n"
+      ],
+      "replace": [
+        [
+          "([a-z])\\.([“\\\"A-Z])",
+          "\\1. \\2"
+        ],
+        [
+          "(Naglalakad lamang si Manu[^\\n]*\\n\\n)(?:Naglalakad lamang si Manu[^\\n]*\\n\\n)+",
+          "\\1"
+        ],
+        [
+          "\\blng\\b",
+          "lang"
+        ],
+        [
+          "sadyangmagaslaw",
+          "sadyang magaslaw"
+        ],
+        [
+          "Inay \\.",
+          "Inay."
+        ],
+        [
+          " ,",
+          ","
+        ]
+      ]
+    },
+    {
+      "id": "tl-ang-pilipinas",
+      "level": "B1",
+      "title": "Ang Pilipinas",
+      "author": "Wikipedia",
+      "summary": "Thirty-eight short encyclopedia entries on the Philippines: its islands, cities and volcanoes, the tarsier and the carabao, food from adobo to halo-halo, festivals and heroes.",
+      "url": "https://tl.wikipedia.org/wiki/Pilipinas",
+      "license": "CC BY-SA 4.0",
+      "tags": [
+        "culture",
+        "travel",
+        "history",
+        "nature"
+      ],
+      "source": "wikipedia",
+      "pages": [
+        "Pilipinas",
+        "Kasaysayan ng Pilipinas",
+        "Kultura ng Pilipinas",
+        "Wikang Tagalog",
+        "Maynila",
+        "Intramuros",
+        "Ilog Pasig",
+        "Luzon",
+        "Mindanao",
+        "Lungsod ng Dabaw",
+        "Bohol",
+        "Tsokolateng burol",
+        "Boracay",
+        "Pambansang Liwasang Ilog sa Ilalim ng Lupa ng Puerto Princesa",
+        "Bulkang Mayon",
+        "Bulkang Taal",
+        "Bundok Pinatubo",
+        "Mamag",
+        "Kalabaw",
+        "Sampaguita",
+        "Mangga",
+        "Lutuing Pilipino",
+        "Adobo",
+        "Sinigang",
+        "Litsong baboy",
+        "Lumpiya",
+        "Halo-halo",
+        "Balut",
+        "Kubo",
+        "Dyipni",
+        "Barong Tagalog",
+        "Simbang Gabi",
+        "Sinulog",
+        "Arnis",
+        "Malakas at Maganda",
+        "Lapulapu",
+        "José Rizal",
+        "Emilio Aguinaldo"
+      ],
+      "drop": [
+        "^Tungkol (ito|sa) [^\\n]*\\n",
+        "^Tinatawag ding \\\"kalabaw\\\"[^\\n]*\\n",
+        "\\s*\\(\\[[^\\]]*\\][^)]*\\)",
+        "\\s*\\(Baybayin:[^)]*\\)"
+      ],
+      "replace": [
+        [
+          "bansa\\.binubuo",
+          "bansa. Binubuo"
+        ],
+        [
+          "  +",
+          " "
+        ]
+      ],
+      "append": "Pinagmulan: Wikipedia sa wikang Tagalog (https://tl.wikipedia.org/), lisensiyang CC BY-SA 4.0."
+    },
+    {
+      "id": "tl-alamat-ng-ilang-ilang",
+      "level": "B2",
+      "title": "Alamat ng Ilang-Ilang",
+      "author": "José N. Sevilla",
+      "summary": "An old man in the forests of Mindoro tells a lost hunter the legends of the ilang-ilang flower, the betel chew and sugar cane, in José N. Sevilla's little book of 1908.",
+      "url": "https://www.gutenberg.org/ebooks/13156",
+      "license": "Public domain",
+      "tags": [
+        "legends",
+        "story",
+        "classic"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 13156,
+      "from": "^Ilang-Ilang$",
+      "to": "^Mga Talababa:",
+      "drop": [
+        "^\\[\\d+\\] .*\\n?",
+        "\\[\\d+\\]",
+        "^\\[Larawan[^\\]]*\\]\\n?"
+      ],
+      "replace": [
+        [
+          "([mM])~",
+          "\\1"
+        ],
+        [
+          "([nN])~",
+          "\\1"
+        ],
+        [
+          "~g",
+          "ng"
+        ],
+        [
+          "~G",
+          "NG"
+        ],
+        [
+          "ñg",
+          "ng"
+        ],
+        [
+          "Ñg",
+          "Ng"
+        ],
+        [
+          "ÑG",
+          "NG"
+        ],
+        [
+          "([gG])̃",
+          "\\1"
+        ],
+        [
+          "~",
+          ""
+        ],
+        [
+          "=",
+          ""
+        ],
+        [
+          "^--\\s*",
+          "— "
+        ],
+        [
+          " ?--+ ?",
+          " — "
+        ],
+        [
+          " — ([,.;:!?])",
+          " —\\1"
+        ],
+        [
+          "[¿¡]",
+          ""
+        ],
+        [
+          "[áàâ]",
+          "a"
+        ],
+        [
+          "[ÁÀÂ]",
+          "A"
+        ],
+        [
+          "[éèê]",
+          "e"
+        ],
+        [
+          "[ÉÈÊ]",
+          "E"
+        ],
+        [
+          "[íìîï]",
+          "i"
+        ],
+        [
+          "[ÍÌÎÏ]",
+          "I"
+        ],
+        [
+          "[óòô]",
+          "o"
+        ],
+        [
+          "[ÓÒÔ]",
+          "O"
+        ],
+        [
+          "[úùûü]",
+          "u"
+        ],
+        [
+          "[ÚÙÛÜ]",
+          "U"
+        ],
+        [
+          "  +",
+          " "
+        ],
+        [
+          " +$",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": "tl-juan-masili",
+      "level": "B2",
+      "title": "Juan Masili o ang Pinuno ng Tulisan",
+      "author": "Patricio Mariano",
+      "summary": "A bandit chief rides out at midnight to save a young woman from a forced marriage to a rich old man, in Patricio Mariano's short adventure of 1906.",
+      "url": "https://www.gutenberg.org/ebooks/13320",
+      "license": "Public domain",
+      "tags": [
+        "novella",
+        "adventure",
+        "classic"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 13320,
+      "from": "^JUAN MASILI$",
+      "drop": [
+        "^\\[\\d+\\] .*\\n?",
+        "\\[\\d+\\]",
+        "^\\[Larawan[^\\]]*\\]\\n?"
+      ],
+      "replace": [
+        [
+          "([mM])~",
+          "\\1"
+        ],
+        [
+          "([nN])~",
+          "\\1"
+        ],
+        [
+          "~g",
+          "ng"
+        ],
+        [
+          "~G",
+          "NG"
+        ],
+        [
+          "ñg",
+          "ng"
+        ],
+        [
+          "Ñg",
+          "Ng"
+        ],
+        [
+          "ÑG",
+          "NG"
+        ],
+        [
+          "([gG])̃",
+          "\\1"
+        ],
+        [
+          "~",
+          ""
+        ],
+        [
+          "=",
+          ""
+        ],
+        [
+          "^--\\s*",
+          "— "
+        ],
+        [
+          " ?--+ ?",
+          " — "
+        ],
+        [
+          " — ([,.;:!?])",
+          " —\\1"
+        ],
+        [
+          "[¿¡]",
+          ""
+        ],
+        [
+          "[áàâ]",
+          "a"
+        ],
+        [
+          "[ÁÀÂ]",
+          "A"
+        ],
+        [
+          "[éèê]",
+          "e"
+        ],
+        [
+          "[ÉÈÊ]",
+          "E"
+        ],
+        [
+          "[íìîï]",
+          "i"
+        ],
+        [
+          "[ÍÌÎÏ]",
+          "I"
+        ],
+        [
+          "[óòô]",
+          "o"
+        ],
+        [
+          "[ÓÒÔ]",
+          "O"
+        ],
+        [
+          "[úùûü]",
+          "u"
+        ],
+        [
+          "[ÚÙÛÜ]",
+          "U"
+        ],
+        [
+          "  +",
+          " "
+        ],
+        [
+          " +$",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": "tl-ang-mananayaw",
+      "level": "B2",
+      "title": "Ang Mananayaw",
+      "author": "Rosauro Almario",
+      "summary": "A shy student from the provinces loses his heart and his fortune to a Manila dance-hall girl, in Rosauro Almario's short novel of 1910.",
+      "url": "https://www.gutenberg.org/ebooks/14794",
+      "license": "Public domain",
+      "tags": [
+        "novella",
+        "classic"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 14794,
+      "from": "^Ang Mánanayaw\\.$",
+      "to": "^BAGONG PARE$",
+      "drop": [
+        "^Jóvenes qué.*\\n",
+        "^\\[\\d+\\] .*\\n?",
+        "\\[\\d+\\]",
+        "^\\[Larawan[^\\]]*\\]\\n?"
+      ],
+      "replace": [
+        [
+          "([mM])~",
+          "\\1"
+        ],
+        [
+          "([nN])~",
+          "\\1"
+        ],
+        [
+          "~g",
+          "ng"
+        ],
+        [
+          "~G",
+          "NG"
+        ],
+        [
+          "ñg",
+          "ng"
+        ],
+        [
+          "Ñg",
+          "Ng"
+        ],
+        [
+          "ÑG",
+          "NG"
+        ],
+        [
+          "([gG])̃",
+          "\\1"
+        ],
+        [
+          "~",
+          ""
+        ],
+        [
+          "=",
+          ""
+        ],
+        [
+          "^--\\s*",
+          "— "
+        ],
+        [
+          " ?--+ ?",
+          " — "
+        ],
+        [
+          " — ([,.;:!?])",
+          " —\\1"
+        ],
+        [
+          "[¿¡]",
+          ""
+        ],
+        [
+          "[áàâ]",
+          "a"
+        ],
+        [
+          "[ÁÀÂ]",
+          "A"
+        ],
+        [
+          "[éèê]",
+          "e"
+        ],
+        [
+          "[ÉÈÊ]",
+          "E"
+        ],
+        [
+          "[íìîï]",
+          "i"
+        ],
+        [
+          "[ÍÌÎÏ]",
+          "I"
+        ],
+        [
+          "[óòô]",
+          "o"
+        ],
+        [
+          "[ÓÒÔ]",
+          "O"
+        ],
+        [
+          "[úùûü]",
+          "u"
+        ],
+        [
+          "[ÚÙÛÜ]",
+          "U"
+        ],
+        [
+          "  +",
+          " "
+        ],
+        [
+          " +$",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": "tl-maring",
+      "level": "B2",
+      "title": "Maring",
+      "author": "Aurelio Tolentino",
+      "summary": "Maring, the beautiful daughter of a poor fisherman near Manila, is wronged by a rich man and wins back her honour through courage and patience, in Aurelio Tolentino's novel.",
+      "url": "https://www.gutenberg.org/ebooks/43902",
+      "license": "Public domain",
+      "tags": [
+        "novel",
+        "classic"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 43902,
+      "from": "^DANGAL AT LAKAS Ó MARING",
+      "to": "^MAY MAHALAGANG BALITA",
+      "drop": [
+        "^\\[\\d+\\] .*\\n?",
+        "\\[\\d+\\]",
+        "^\\[Larawan[^\\]]*\\]\\n?"
+      ],
+      "replace": [
+        [
+          "([mM])~",
+          "\\1"
+        ],
+        [
+          "([nN])~",
+          "\\1"
+        ],
+        [
+          "~g",
+          "ng"
+        ],
+        [
+          "~G",
+          "NG"
+        ],
+        [
+          "ñg",
+          "ng"
+        ],
+        [
+          "Ñg",
+          "Ng"
+        ],
+        [
+          "ÑG",
+          "NG"
+        ],
+        [
+          "([gG])̃",
+          "\\1"
+        ],
+        [
+          "~",
+          ""
+        ],
+        [
+          "=",
+          ""
+        ],
+        [
+          "^--\\s*",
+          "— "
+        ],
+        [
+          " ?--+ ?",
+          " — "
+        ],
+        [
+          " — ([,.;:!?])",
+          " —\\1"
+        ],
+        [
+          "[¿¡]",
+          ""
+        ],
+        [
+          "[áàâ]",
+          "a"
+        ],
+        [
+          "[ÁÀÂ]",
+          "A"
+        ],
+        [
+          "[éèê]",
+          "e"
+        ],
+        [
+          "[ÉÈÊ]",
+          "E"
+        ],
+        [
+          "[íìîï]",
+          "i"
+        ],
+        [
+          "[ÍÌÎÏ]",
+          "I"
+        ],
+        [
+          "[óòô]",
+          "o"
+        ],
+        [
+          "[ÓÒÔ]",
+          "O"
+        ],
+        [
+          "[úùûü]",
+          "u"
+        ],
+        [
+          "[ÚÙÛÜ]",
+          "U"
+        ],
+        [
+          "  +",
+          " "
+        ],
+        [
+          " +$",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": "tl-kartilyang-makabayan",
+      "level": "B2",
+      "title": "Kartilyang Makabayan",
+      "author": "Hermenegildo Cruz",
+      "summary": "Questions and answers for schoolchildren on Andrés Bonifacio and the Katipunan, the secret society that began the Philippine Revolution of 1896.",
+      "url": "https://www.gutenberg.org/ebooks/14822",
+      "license": "Public domain",
+      "tags": [
+        "nonfiction",
+        "history"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 14822,
+      "from": "^PAUNAWA$",
+      "to": "^=M~GA TALANG MATATAGPUAN",
+      "drop": [
+        "^\\[\\d+\\] .*\\n?",
+        "\\[\\d+\\]",
+        "^\\[Larawan[^\\]]*\\]\\n?",
+        "_"
+      ],
+      "replace": [
+        [
+          "([mM])~",
+          "\\1"
+        ],
+        [
+          "([nN])~",
+          "\\1"
+        ],
+        [
+          "~g",
+          "ng"
+        ],
+        [
+          "~G",
+          "NG"
+        ],
+        [
+          "ñg",
+          "ng"
+        ],
+        [
+          "Ñg",
+          "Ng"
+        ],
+        [
+          "ÑG",
+          "NG"
+        ],
+        [
+          "([gG])̃",
+          "\\1"
+        ],
+        [
+          "~",
+          ""
+        ],
+        [
+          "=",
+          ""
+        ],
+        [
+          "^--\\s*",
+          "— "
+        ],
+        [
+          " ?--+ ?",
+          " — "
+        ],
+        [
+          " — ([,.;:!?])",
+          " —\\1"
+        ],
+        [
+          "[¿¡]",
+          ""
+        ],
+        [
+          "[áàâ]",
+          "a"
+        ],
+        [
+          "[ÁÀÂ]",
+          "A"
+        ],
+        [
+          "[éèê]",
+          "e"
+        ],
+        [
+          "[ÉÈÊ]",
+          "E"
+        ],
+        [
+          "[íìîï]",
+          "i"
+        ],
+        [
+          "[ÍÌÎÏ]",
+          "I"
+        ],
+        [
+          "[óòô]",
+          "o"
+        ],
+        [
+          "[ÓÒÔ]",
+          "O"
+        ],
+        [
+          "[úùûü]",
+          "u"
+        ],
+        [
+          "[ÚÙÛÜ]",
+          "U"
+        ],
+        [
+          "  +",
+          " "
+        ],
+        [
+          " +$",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": "tl-mga-dakilang-pilipino",
+      "level": "B2",
+      "title": "Mga Dakilang Pilipino",
+      "author": "José N. Sevilla",
+      "summary": "Short lives of famous Filipinos, from Sultan Ali Mudin and Raja Soliman to Balagtas, Mabini, Bonifacio and Rizal, written as a school reader in 1922.",
+      "url": "https://www.gutenberg.org/ebooks/17786",
+      "license": "Public domain",
+      "tags": [
+        "nonfiction",
+        "history"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 17786,
+      "from": "^=ALI MUDIN=",
+      "to": "^=TUNTUNAN=",
+      "drop": [
+        "^\\[\\d+\\] .*\\n?",
+        "\\[\\d+\\]",
+        "^\\[Larawan[^\\]]*\\]\\n?"
+      ],
+      "replace": [
+        [
+          "([mM])~",
+          "\\1"
+        ],
+        [
+          "([nN])~",
+          "\\1"
+        ],
+        [
+          "~g",
+          "ng"
+        ],
+        [
+          "~G",
+          "NG"
+        ],
+        [
+          "ñg",
+          "ng"
+        ],
+        [
+          "Ñg",
+          "Ng"
+        ],
+        [
+          "ÑG",
+          "NG"
+        ],
+        [
+          "([gG])̃",
+          "\\1"
+        ],
+        [
+          "~",
+          ""
+        ],
+        [
+          "=",
+          ""
+        ],
+        [
+          "^--\\s*",
+          "— "
+        ],
+        [
+          " ?--+ ?",
+          " — "
+        ],
+        [
+          " — ([,.;:!?])",
+          " —\\1"
+        ],
+        [
+          "[¿¡]",
+          ""
+        ],
+        [
+          "[áàâ]",
+          "a"
+        ],
+        [
+          "[ÁÀÂ]",
+          "A"
+        ],
+        [
+          "[éèê]",
+          "e"
+        ],
+        [
+          "[ÉÈÊ]",
+          "E"
+        ],
+        [
+          "[íìîï]",
+          "i"
+        ],
+        [
+          "[ÍÌÎÏ]",
+          "I"
+        ],
+        [
+          "[óòô]",
+          "o"
+        ],
+        [
+          "[ÓÒÔ]",
+          "O"
+        ],
+        [
+          "[úùûü]",
+          "u"
+        ],
+        [
+          "[ÚÙÛÜ]",
+          "U"
+        ],
+        [
+          "  +",
+          " "
+        ],
+        [
+          " +$",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": "tl-pag-ibig-ng-layas",
+      "level": "C1",
+      "title": "Ang Pag-ibig ng Layas",
+      "author": "José N. Sevilla",
+      "summary": "Maneng, a rich young man of Manila hurt in love, swears revenge on all women and leaves broken hearts behind him, in José N. Sevilla's novel of 1921.",
+      "url": "https://www.gutenberg.org/ebooks/46639",
+      "license": "Public domain",
+      "tags": [
+        "novel",
+        "classic"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 46639,
+      "from": "^I KABANATA$",
+      "to": "^\\[Larawan\\]$",
+      "drop": [
+        "^\\[Duplikadong teksto\\]\\n?",
+        "^\\[\\d+\\] .*\\n?",
+        "\\[\\d+\\]",
+        "^\\[Larawan[^\\]]*\\]\\n?"
+      ],
+      "replace": [
+        [
+          "([mM])~",
+          "\\1"
+        ],
+        [
+          "([nN])~",
+          "\\1"
+        ],
+        [
+          "~g",
+          "ng"
+        ],
+        [
+          "~G",
+          "NG"
+        ],
+        [
+          "ñg",
+          "ng"
+        ],
+        [
+          "Ñg",
+          "Ng"
+        ],
+        [
+          "ÑG",
+          "NG"
+        ],
+        [
+          "([gG])̃",
+          "\\1"
+        ],
+        [
+          "~",
+          ""
+        ],
+        [
+          "=",
+          ""
+        ],
+        [
+          "^--\\s*",
+          "— "
+        ],
+        [
+          " ?--+ ?",
+          " — "
+        ],
+        [
+          " — ([,.;:!?])",
+          " —\\1"
+        ],
+        [
+          "[¿¡]",
+          ""
+        ],
+        [
+          "[áàâ]",
+          "a"
+        ],
+        [
+          "[ÁÀÂ]",
+          "A"
+        ],
+        [
+          "[éèê]",
+          "e"
+        ],
+        [
+          "[ÉÈÊ]",
+          "E"
+        ],
+        [
+          "[íìîï]",
+          "i"
+        ],
+        [
+          "[ÍÌÎÏ]",
+          "I"
+        ],
+        [
+          "[óòô]",
+          "o"
+        ],
+        [
+          "[ÓÒÔ]",
+          "O"
+        ],
+        [
+          "[úùûü]",
+          "u"
+        ],
+        [
+          "[ÚÙÛÜ]",
+          "U"
+        ],
+        [
+          "  +",
+          " "
+        ],
+        [
+          " +$",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": "tl-filibusterismo",
+      "level": "C2",
+      "title": "Ang Filibusterismo",
+      "author": "José Rizal",
+      "summary": "Rizal's sequel to Noli Me Tangere (1891) in Patricio Mariano's Tagalog of 1911: Ibarra returns as the rich jeweller Simoun to stir up a revolution.",
+      "url": "https://www.gutenberg.org/ebooks/47629",
+      "license": "Public domain",
+      "tags": [
+        "novel",
+        "history",
+        "classic"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 47629,
+      "drop": [
+        "^\\[[A-Z*\\d]+\\] .*\\n?",
+        "\\[[A-Z*]\\]",
+        "^\\[\\d+\\] .*\\n?",
+        "\\[\\d+\\]",
+        "^\\[Larawan[^\\]]*\\]\\n?"
+      ],
+      "replace": [
+        [
+          "([mM])~",
+          "\\1"
+        ],
+        [
+          "([nN])~",
+          "\\1"
+        ],
+        [
+          "~g",
+          "ng"
+        ],
+        [
+          "~G",
+          "NG"
+        ],
+        [
+          "ñg",
+          "ng"
+        ],
+        [
+          "Ñg",
+          "Ng"
+        ],
+        [
+          "ÑG",
+          "NG"
+        ],
+        [
+          "([gG])̃",
+          "\\1"
+        ],
+        [
+          "~",
+          ""
+        ],
+        [
+          "=",
+          ""
+        ],
+        [
+          "^--\\s*",
+          "— "
+        ],
+        [
+          " ?--+ ?",
+          " — "
+        ],
+        [
+          " — ([,.;:!?])",
+          " —\\1"
+        ],
+        [
+          "[¿¡]",
+          ""
+        ],
+        [
+          "[áàâ]",
+          "a"
+        ],
+        [
+          "[ÁÀÂ]",
+          "A"
+        ],
+        [
+          "[éèê]",
+          "e"
+        ],
+        [
+          "[ÉÈÊ]",
+          "E"
+        ],
+        [
+          "[íìîï]",
+          "i"
+        ],
+        [
+          "[ÍÌÎÏ]",
+          "I"
+        ],
+        [
+          "[óòô]",
+          "o"
+        ],
+        [
+          "[ÓÒÔ]",
+          "O"
+        ],
+        [
+          "[úùûü]",
+          "u"
+        ],
+        [
+          "[ÚÙÛÜ]",
+          "U"
+        ],
+        [
+          "  +",
+          " "
+        ],
+        [
+          " +$",
+          ""
+        ]
+      ],
+      "parts": [
+        {
+          "from": "^ALAALA$",
+          "to": "^INDICE\\."
+        },
+        {
+          "from": "^I\\n\\nSA CUBIERTA",
+          "to": "^\\[Talâ ng Tagapagsalin"
+        }
+      ]
+    },
+    {
+      "id": "tl-noli-me-tangere",
+      "level": "C2",
+      "title": "Noli Me Tangere",
+      "author": "José Rizal",
+      "summary": "Rizal's novel of 1887 in Pascual Poblete's Tagalog of 1909, in its old spelling: young Crisostomo Ibarra comes home from Europe and clashes with the friars who ruled his country.",
+      "url": "https://www.gutenberg.org/ebooks/20228",
+      "license": "Public domain",
+      "tags": [
+        "novel",
+        "history",
+        "classic"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 20228,
+      "from": "^=SA AKING TINUBUANG LUPA=",
+      "drop": [
+        "^TALABABA:\\n[\\s\\S]*?(?=^=|\\Z)",
+        "^\\[\\d+\\] .*\\n?",
+        "\\[\\d+\\]",
+        "^\\[Larawan[^\\]]*\\]\\n?",
+        "_"
+      ],
+      "replace": [
+        [
+          "([mM])~",
+          "\\1"
+        ],
+        [
+          "([nN])~",
+          "\\1"
+        ],
+        [
+          "~g",
+          "ng"
+        ],
+        [
+          "~G",
+          "NG"
+        ],
+        [
+          "ñg",
+          "ng"
+        ],
+        [
+          "Ñg",
+          "Ng"
+        ],
+        [
+          "ÑG",
+          "NG"
+        ],
+        [
+          "([gG])̃",
+          "\\1"
+        ],
+        [
+          "~",
+          ""
+        ],
+        [
+          "=",
+          ""
+        ],
+        [
+          "^--\\s*",
+          "— "
+        ],
+        [
+          " ?--+ ?",
+          " — "
+        ],
+        [
+          " — ([,.;:!?])",
+          " —\\1"
+        ],
+        [
+          "[¿¡]",
+          ""
+        ],
+        [
+          "[áàâ]",
+          "a"
+        ],
+        [
+          "[ÁÀÂ]",
+          "A"
+        ],
+        [
+          "[éèê]",
+          "e"
+        ],
+        [
+          "[ÉÈÊ]",
+          "E"
+        ],
+        [
+          "[íìîï]",
+          "i"
+        ],
+        [
+          "[ÍÌÎÏ]",
+          "I"
+        ],
+        [
+          "[óòô]",
+          "o"
+        ],
+        [
+          "[ÓÒÔ]",
+          "O"
+        ],
+        [
+          "[úùûü]",
+          "u"
+        ],
+        [
+          "[ÚÙÛÜ]",
+          "U"
+        ],
+        [
+          "  +",
+          " "
+        ],
+        [
+          " +$",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": "tl-florante-at-laura",
+      "level": "C2",
+      "title": "Florante at Laura",
+      "author": "Francisco Balagtas",
+      "summary": "Francisco Balagtas's verse romance of 1838, the classic of Tagalog poetry, about the knight Florante, his beloved Laura and the Moorish prince Aladin, in its old spelling.",
+      "url": "https://www.gutenberg.org/ebooks/15845",
+      "license": "Public domain",
+      "tags": [
+        "poetry",
+        "classic"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 15845,
+      "from": "^Pinagdaanang Buhay$",
+      "to": "^/rop",
+      "drop": [
+        "^Reimpreso-Manila.*\\n",
+        "^Sa dakong huli ay may mga paliwanag.*\\n",
+        "\\[[A-Z]{1,2}\\]",
+        "^\\(Sa cursiva o bastardilla\\)\\n?",
+        "^\\[\\d+\\] .*\\n?",
+        "\\[\\d+\\]",
+        "^\\[Larawan[^\\]]*\\]\\n?"
+      ],
+      "replace": [
+        [
+          "([mM])~",
+          "\\1"
+        ],
+        [
+          "([nN])~",
+          "\\1"
+        ],
+        [
+          "~g",
+          "ng"
+        ],
+        [
+          "~G",
+          "NG"
+        ],
+        [
+          "ñg",
+          "ng"
+        ],
+        [
+          "Ñg",
+          "Ng"
+        ],
+        [
+          "ÑG",
+          "NG"
+        ],
+        [
+          "([gG])̃",
+          "\\1"
+        ],
+        [
+          "~",
+          ""
+        ],
+        [
+          "=",
+          ""
+        ],
+        [
+          "^--\\s*",
+          "— "
+        ],
+        [
+          " ?--+ ?",
+          " — "
+        ],
+        [
+          " — ([,.;:!?])",
+          " —\\1"
+        ],
+        [
+          "[¿¡]",
+          ""
+        ],
+        [
+          "[áàâ]",
+          "a"
+        ],
+        [
+          "[ÁÀÂ]",
+          "A"
+        ],
+        [
+          "[éèê]",
+          "e"
+        ],
+        [
+          "[ÉÈÊ]",
+          "E"
+        ],
+        [
+          "[íìîï]",
+          "i"
+        ],
+        [
+          "[ÍÌÎÏ]",
+          "I"
+        ],
+        [
+          "[óòô]",
+          "o"
+        ],
+        [
+          "[ÓÒÔ]",
+          "O"
+        ],
+        [
+          "[úùûü]",
+          "u"
+        ],
+        [
+          "[ÚÙÛÜ]",
+          "U"
+        ],
+        [
+          "  +",
+          " "
+        ],
+        [
+          " +$",
+          ""
+        ]
+      ]
+    }
+  ]
+}
