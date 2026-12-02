@@ -52,6 +52,9 @@ class ContinuousReading(private val speaker: Speaker, initialIndex: Int? = null)
     /** Set when an auto-pause stopped after the current sentence was read, so the next play reads the one after it. */
     private var moveOnPlay = false
 
+    /** Set while the current sentence is one played with its own button, which [play] resumes without reading on. */
+    private var readingAlone = false
+
     fun setPage(sentences: List<String>, languageCode: String?) {
         val changed = sentences != this.sentences
         val first = !pageSet
@@ -77,14 +80,21 @@ class ContinuousReading(private val speaker: Speaker, initialIndex: Int? = null)
         }
     }
 
-    fun toggle() = if (active) pause() else play()
+    /** The player's button: it pauses whatever sentence on the page is being heard, read-through or alone. */
+    fun toggle() {
+        when {
+            active -> pause()
+            current != null && speaker.playing.value == current -> if (!speaker.pause()) speaker.stop()
+            else -> play()
+        }
+    }
 
     fun play() {
         if (!canSpeak) return
         // A sentence paused part-way goes on from where it was held.
         val held = current
         if (held != null && speaker.paused.value == held && speaker.resume()) {
-            active = true
+            if (!readingAlone) active = true
             return
         }
         if (pageEnded) {
@@ -158,7 +168,10 @@ class ContinuousReading(private val speaker: Speaker, initialIndex: Int? = null)
         when {
             same && sentence == speaker.playing.value -> speaker.stop()
             same && sentence == speaker.paused.value -> speaker.resume()
-            else -> speaker.speak(sentence, languageCode) { if (!active && currentIndex == index) moveOnPlay = true }
+            else -> {
+                readingAlone = true
+                speaker.speak(sentence, languageCode) { if (!active && currentIndex == index) moveOnPlay = true }
+            }
         }
     }
 
@@ -180,6 +193,7 @@ class ContinuousReading(private val speaker: Speaker, initialIndex: Int? = null)
             return
         }
         moveOnPlay = false
+        readingAlone = false
         active = true
         currentIndex = index
         speaker.speak(sentences[index], languageCode) { finished(index) }

@@ -974,7 +974,7 @@ private fun ReadingBody(
                     onPlay = continuous::toggle,
                     playEnabled = canSpeak,
                     playDisabledReason = noVoiceReason(state),
-                    playing = continuous.active,
+                    playing = continuous.active || playingPlace != null,
                     onNextSentence = continuous::next,
                     nextEnabled = canSpeak && continuous.currentIndex != pageSentences.lastIndex,
                 ),
@@ -1011,7 +1011,7 @@ private fun ReadingBody(
             playback = if (state.readsAloud && pageSentences.isNotEmpty() && state.stage !in SPOKEN_STAGES) {
                 {
                     ContinuousControls(
-                        playing = continuous.active,
+                        playing = continuous.active || playingPlace != null,
                         onPlay = continuous::toggle,
                         playEnabled = canSpeak,
                         playDisabledReason = noVoiceReason(state),

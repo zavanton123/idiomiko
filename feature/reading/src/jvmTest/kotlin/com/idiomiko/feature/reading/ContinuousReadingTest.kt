@@ -169,6 +169,18 @@ class ContinuousReadingTest {
         assertTrue(highlighted("A noite é fria."))
     }
 
+    /** A sentence played with its own button shows on the player too, and the player's button stops it. */
+    @Test
+    fun theSentenceButtonAndThePlayerAgree() {
+        show(autoPause = true, sentenceMillis = 3_000)
+        fun shown(description: String) = rule.onAllNodes(hasContentDescription(description)).fetchSemanticsNodes().isNotEmpty()
+
+        rule.onAllNodesWithContentDescription("Play sentence")[0].performClick()
+        rule.waitUntil(5_000) { shown("Stop") && shown("Pause reading") }
+        rule.onNodeWithContentDescription("Pause reading").performClick()
+        rule.waitUntil(5_000) { !shown("Stop") && shown("Read the page") }
+    }
+
     /** Whether the highlighted sentence is [sentence]. */
     private fun highlighted(sentence: String): Boolean {
         rule.waitForIdle()
