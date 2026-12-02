@@ -142,6 +142,14 @@ object BookPacks {
             downloadSize = 1_456_996,
         ),
         BookPack(
+            id = "books-ga",
+            languageCode = "ga",
+            title = "Irish",
+            summary = "Irish from B1 to C1: Wikipedia reads on Ireland's culture, legends and history, Joyce's Dubliners in modern Irish, and the Revival classics of Ua Laoghaire, Pearse, Ó Conaire and Hyde in their original pre-standard spelling.",
+            url = "$BASE_URL/books-ga.sqlite.gzip",
+            downloadSize = 669_397,
+        ),
+        BookPack(
             id = "books-hu",
             languageCode = "hu",
             title = "Hungarian",

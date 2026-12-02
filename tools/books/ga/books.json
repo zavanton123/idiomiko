@@ -1,0 +1,1318 @@
+{
+  "language": "ga",
+  "books": [
+    {
+      "id": "ga-eire-cultur",
+      "level": "B1",
+      "title": "Éire: nósanna agus cultúr",
+      "author": "Vicipéid",
+      "summary": "Irish Wikipedia articles on Ireland's festivals, games, music and dance, the Gaeltacht and famous places such as the Aran Islands and Newgrange.",
+      "url": "https://ga.wikipedia.org/wiki/Éire",
+      "license": "CC BY-SA 4.0",
+      "tags": [
+        "culture",
+        "nonfiction"
+      ],
+      "source": "wikipedia",
+      "full": true,
+      "pages": [
+        "Lá Fhéile Pádraig",
+        "Naomh Pádraig",
+        "Lá Fhéile Bríde",
+        "Oíche Shamhna",
+        "Iomáint",
+        "Peil Ghaelach",
+        "Ceol traidisiúnta na hÉireann",
+        "Damhsa Gaelach",
+        "An Ghaeltacht",
+        "Oileáin Árann",
+        "An Blascaod Mór",
+        "Aillte an Mhothair",
+        "Brú na Bóinne",
+        "Ogham"
+      ],
+      "drop": [
+        "^Catagóir:.*\\n?",
+        "^Príomhalt:.*\\n?",
+        " ?\\[fíoras\\?\\]",
+        "­",
+        "^Unicode\\n\\n[^\\n]*\\n"
+      ],
+      "replace": [
+        [
+          "(^Lá\\ Fhéile\\ Pádraig\\n(?:(?!^Naomh\\ Pádraig\\n\\n[^\\n]{80})[\\s\\S])*?)^(?:== )?(?:Féach freisin|Féach fosta|Naisc [Ss]heachtracha|Tagairtí|Foinsí|Foinse|Leabharliosta|Léitheoireacht bhreise|Leabhair)(?: ==)?\\n[\\s\\S]*?(?=^Naomh\\ Pádraig\\n\\n[^\\n]{80})",
+          "\\1"
+        ],
+        [
+          "(^Naomh\\ Pádraig\\n(?:(?!^Lá\\ Fhéile\\ Bríde\\n\\n[^\\n]{80})[\\s\\S])*?)^(?:== )?(?:Féach freisin|Féach fosta|Naisc [Ss]heachtracha|Tagairtí|Foinsí|Foinse|Leabharliosta|Léitheoireacht bhreise|Leabhair)(?: ==)?\\n[\\s\\S]*?(?=^Lá\\ Fhéile\\ Bríde\\n\\n[^\\n]{80})",
+          "\\1"
+        ],
+        [
+          "(^Lá\\ Fhéile\\ Bríde\\n(?:(?!^Oíche\\ Shamhna\\n\\n[^\\n]{80})[\\s\\S])*?)^(?:== )?(?:Féach freisin|Féach fosta|Naisc [Ss]heachtracha|Tagairtí|Foinsí|Foinse|Leabharliosta|Léitheoireacht bhreise|Leabhair)(?: ==)?\\n[\\s\\S]*?(?=^Oíche\\ Shamhna\\n\\n[^\\n]{80})",
+          "\\1"
+        ],
+        [
+          "(^Oíche\\ Shamhna\\n(?:(?!^Iomáint\\n\\n[^\\n]{80})[\\s\\S])*?)^(?:== )?(?:Féach freisin|Féach fosta|Naisc [Ss]heachtracha|Tagairtí|Foinsí|Foinse|Leabharliosta|Léitheoireacht bhreise|Leabhair)(?: ==)?\\n[\\s\\S]*?(?=^Iomáint\\n\\n[^\\n]{80})",
+          "\\1"
+        ],
+        [
+          "(^Iomáint\\n(?:(?!^Peil\\ Ghaelach\\n\\n[^\\n]{80})[\\s\\S])*?)^Comórtais\\n[\\s\\S]*?(?=^Peil\\ Ghaelach\\n\\n[^\\n]{80})",
+          "\\1"
+        ],
+        [
+          "(^Peil\\ Ghaelach\\n(?:(?!^Ceol\\ traidisiúnta\\ na\\ hÉireann\\n\\n[^\\n]{80})[\\s\\S])*?)^(?:== )?(?:Féach freisin|Féach fosta|Naisc [Ss]heachtracha|Tagairtí|Foinsí|Foinse|Leabharliosta|Léitheoireacht bhreise|Leabhair)(?: ==)?\\n[\\s\\S]*?(?=^Ceol\\ traidisiúnta\\ na\\ hÉireann\\n\\n[^\\n]{80})",
+          "\\1"
+        ],
+        [
+          "(^Ceol\\ traidisiúnta\\ na\\ hÉireann\\n(?:(?!^Damhsa\\ Gaelach\\n\\n[^\\n]{80})[\\s\\S])*?)^(?:== )?(?:Féach freisin|Féach fosta|Naisc [Ss]heachtracha|Tagairtí|Foinsí|Foinse|Leabharliosta|Léitheoireacht bhreise|Leabhair)(?: ==)?\\n[\\s\\S]*?(?=^Damhsa\\ Gaelach\\n\\n[^\\n]{80})",
+          "\\1"
+        ],
+        [
+          "(^Damhsa\\ Gaelach\\n(?:(?!^An\\ Ghaeltacht\\n\\n[^\\n]{80})[\\s\\S])*?)^Eagraíochtaí\\ Éagsúla\\n[\\s\\S]*?(?=^An\\ Ghaeltacht\\n\\n[^\\n]{80})",
+          "\\1"
+        ],
+        [
+          "(^An\\ Ghaeltacht\\n(?:(?!^Oileáin\\ Árann\\n\\n[^\\n]{80})[\\s\\S])*?)^(?:== )?(?:Féach freisin|Féach fosta|Naisc [Ss]heachtracha|Tagairtí|Foinsí|Foinse|Leabharliosta|Léitheoireacht bhreise|Leabhair)(?: ==)?\\n[\\s\\S]*?(?=^Oileáin\\ Árann\\n\\n[^\\n]{80})",
+          "\\1"
+        ],
+        [
+          "(^Oileáin\\ Árann\\n(?:(?!^An\\ Blascaod\\ Mór\\n\\n[^\\n]{80})[\\s\\S])*?)^(?:== )?(?:Féach freisin|Féach fosta|Naisc [Ss]heachtracha|Tagairtí|Foinsí|Foinse|Leabharliosta|Léitheoireacht bhreise|Leabhair)(?: ==)?\\n[\\s\\S]*?(?=^An\\ Blascaod\\ Mór\\n\\n[^\\n]{80})",
+          "\\1"
+        ],
+        [
+          "(^An\\ Blascaod\\ Mór\\n(?:(?!^Aillte\\ an\\ Mhothair\\n\\n[^\\n]{80})[\\s\\S])*?)^(?:== )?(?:Féach freisin|Féach fosta|Naisc [Ss]heachtracha|Tagairtí|Foinsí|Foinse|Leabharliosta|Léitheoireacht bhreise|Leabhair)(?: ==)?\\n[\\s\\S]*?(?=^Aillte\\ an\\ Mhothair\\n\\n[^\\n]{80})",
+          "\\1"
+        ],
+        [
+          "(^Aillte\\ an\\ Mhothair\\n(?:(?!^Brú\\ na\\ Bóinne\\n\\n[^\\n]{80})[\\s\\S])*?)^(?:== )?(?:Féach freisin|Féach fosta|Naisc [Ss]heachtracha|Tagairtí|Foinsí|Foinse|Leabharliosta|Léitheoireacht bhreise|Leabhair)(?: ==)?\\n[\\s\\S]*?(?=^Brú\\ na\\ Bóinne\\n\\n[^\\n]{80})",
+          "\\1"
+        ],
+        [
+          "(^Brú\\ na\\ Bóinne\\n(?:(?!^Ogham\\n\\n[^\\n]{80})[\\s\\S])*?)^(?:== )?(?:Féach freisin|Féach fosta|Naisc [Ss]heachtracha|Tagairtí|Foinsí|Foinse|Leabharliosta|Léitheoireacht bhreise|Leabhair)(?: ==)?\\n[\\s\\S]*?(?=^Ogham\\n\\n[^\\n]{80})",
+          "\\1"
+        ],
+        [
+          "(^Ogham\\n[\\s\\S]*?)^(?:== )?(?:Féach freisin|Féach fosta|Naisc [Ss]heachtracha|Tagairtí|Foinsí|Foinse|Leabharliosta|Léitheoireacht bhreise|Leabhair)(?: ==)?\\n[\\s\\S]*?\\Z",
+          "\\1"
+        ]
+      ],
+      "append": "Foinse: Vicipéid, an chiclipéid shaor (https://ga.wikipedia.org), ceadúnas CC BY-SA 4.0."
+    },
+    {
+      "id": "ga-miotais",
+      "level": "B1",
+      "title": "Miotais agus finscéalta na hÉireann",
+      "author": "Vicipéid",
+      "summary": "Irish Wikipedia articles on the gods, heroes and fairy folk of Irish legend, from Fionn mac Cumhaill and Cú Chulainn to the banshee and the púca.",
+      "url": "https://ga.wikipedia.org/wiki/Fionn_mac_Cumhaill",
+      "license": "CC BY-SA 4.0",
+      "tags": [
+        "legends",
+        "culture",
+        "nonfiction"
+      ],
+      "source": "wikipedia",
+      "full": true,
+      "pages": [
+        "Tuatha Dé Danann",
+        "Fiannaíocht",
+        "Fionn mac Cumhaill",
+        "Oisín mac Finn",
+        "Tír na nÓg",
+        "Tóraíocht Dhiarmada agus Ghráinne",
+        "Cú Chulainn",
+        "Táin Bó Cúailnge",
+        "Oidheadh Chlainne Lir",
+        "Bean sí",
+        "Leipreachán",
+        "Púca"
+      ],
+      "drop": [
+        "^Catagóir:.*\\n?",
+        "^Príomhalt:.*\\n?",
+        " ?\\[fíoras\\?\\]",
+        "­"
+      ],
+      "replace": [
+        [
+          "(^Tuatha\\ Dé\\ Danann\\n(?:(?!^Fiannaíocht\\n\\n[^\\n]{80})[\\s\\S])*?)^Ard\\-Ríthe\\ na\\ Tuath\\ Dé\\ na\\ hÉireann\\n[\\s\\S]*?(?=^Fiannaíocht\\n\\n[^\\n]{80})",
+          "\\1"
+        ],
+        [
+          "(^Fiannaíocht\\n(?:(?!^Fionn\\ mac\\ Cumhaill\\n\\n[^\\n]{80})[\\s\\S])*?)^Scéalta\\ Fiannaíochta\\n[\\s\\S]*?(?=^Fionn\\ mac\\ Cumhaill\\n\\n[^\\n]{80})",
+          "\\1"
+        ],
+        [
+          "(^Fionn\\ mac\\ Cumhaill\\n(?:(?!^Oisín\\ mac\\ Finn\\n\\n[^\\n]{80})[\\s\\S])*?)^(?:== )?(?:Féach freisin|Féach fosta|Naisc [Ss]heachtracha|Tagairtí|Foinsí|Foinse|Leabharliosta|Léitheoireacht bhreise|Leabhair)(?: ==)?\\n[\\s\\S]*?(?=^Oisín\\ mac\\ Finn\\n\\n[^\\n]{80})",
+          "\\1"
+        ],
+        [
+          "(^Oisín\\ mac\\ Finn\\n(?:(?!^Tír\\ na\\ nÓg\\n\\n[^\\n]{80})[\\s\\S])*?)^(?:== )?(?:Féach freisin|Féach fosta|Naisc [Ss]heachtracha|Tagairtí|Foinsí|Foinse|Leabharliosta|Léitheoireacht bhreise|Leabhair)(?: ==)?\\n[\\s\\S]*?(?=^Tír\\ na\\ nÓg\\n\\n[^\\n]{80})",
+          "\\1"
+        ],
+        [
+          "(^Tír\\ na\\ nÓg\\n(?:(?!^Tóraíocht\\ Dhiarmada\\ agus\\ Ghráinne\\n\\n[^\\n]{80})[\\s\\S])*?)^(?:== )?(?:Féach freisin|Féach fosta|Naisc [Ss]heachtracha|Tagairtí|Foinsí|Foinse|Leabharliosta|Léitheoireacht bhreise|Leabhair)(?: ==)?\\n[\\s\\S]*?(?=^Tóraíocht\\ Dhiarmada\\ agus\\ Ghráinne\\n\\n[^\\n]{80})",
+          "\\1"
+        ],
+        [
+          "(^Tóraíocht\\ Dhiarmada\\ agus\\ Ghráinne\\n(?:(?!^Cú\\ Chulainn\\n\\n[^\\n]{80})[\\s\\S])*?)^(?:== )?(?:Féach freisin|Féach fosta|Naisc [Ss]heachtracha|Tagairtí|Foinsí|Foinse|Leabharliosta|Léitheoireacht bhreise|Leabhair)(?: ==)?\\n[\\s\\S]*?(?=^Cú\\ Chulainn\\n\\n[^\\n]{80})",
+          "\\1"
+        ],
+        [
+          "(^Cú\\ Chulainn\\n(?:(?!^Táin\\ Bó\\ Cúailnge\\n\\n[^\\n]{80})[\\s\\S])*?)^(?:== )?(?:Féach freisin|Féach fosta|Naisc [Ss]heachtracha|Tagairtí|Foinsí|Foinse|Leabharliosta|Léitheoireacht bhreise|Leabhair)(?: ==)?\\n[\\s\\S]*?(?=^Táin\\ Bó\\ Cúailnge\\n\\n[^\\n]{80})",
+          "\\1"
+        ],
+        [
+          "(^Táin\\ Bó\\ Cúailnge\\n(?:(?!^Oidheadh\\ Chlainne\\ Lir\\n\\n[^\\n]{80})[\\s\\S])*?)^(?:== )?(?:Féach freisin|Féach fosta|Naisc [Ss]heachtracha|Tagairtí|Foinsí|Foinse|Leabharliosta|Léitheoireacht bhreise|Leabhair)(?: ==)?\\n[\\s\\S]*?(?=^Oidheadh\\ Chlainne\\ Lir\\n\\n[^\\n]{80})",
+          "\\1"
+        ],
+        [
+          "(^Oidheadh\\ Chlainne\\ Lir\\n(?:(?!^Bean\\ sí\\n\\n[^\\n]{80})[\\s\\S])*?)^(?:== )?(?:Féach freisin|Féach fosta|Naisc [Ss]heachtracha|Tagairtí|Foinsí|Foinse|Leabharliosta|Léitheoireacht bhreise|Leabhair)(?: ==)?\\n[\\s\\S]*?(?=^Bean\\ sí\\n\\n[^\\n]{80})",
+          "\\1"
+        ],
+        [
+          "(^Bean\\ sí\\n(?:(?!^Leipreachán\\n\\n[^\\n]{80})[\\s\\S])*?)^(?:== )?(?:Féach freisin|Féach fosta|Naisc [Ss]heachtracha|Tagairtí|Foinsí|Foinse|Leabharliosta|Léitheoireacht bhreise|Leabhair)(?: ==)?\\n[\\s\\S]*?(?=^Leipreachán\\n\\n[^\\n]{80})",
+          "\\1"
+        ],
+        [
+          "(^Leipreachán\\n(?:(?!^Púca\\n\\n[^\\n]{80})[\\s\\S])*?)^(?:== )?(?:Féach freisin|Féach fosta|Naisc [Ss]heachtracha|Tagairtí|Foinsí|Foinse|Leabharliosta|Léitheoireacht bhreise|Leabhair)(?: ==)?\\n[\\s\\S]*?(?=^Púca\\n\\n[^\\n]{80})",
+          "\\1"
+        ],
+        [
+          "(^Púca\\n[\\s\\S]*?)^(?:== )?(?:Féach freisin|Féach fosta|Naisc [Ss]heachtracha|Tagairtí|Foinsí|Foinse|Leabharliosta|Léitheoireacht bhreise|Leabhair)(?: ==)?\\n[\\s\\S]*?\\Z",
+          "\\1"
+        ]
+      ],
+      "append": "Foinse: Vicipéid, an chiclipéid shaor (https://ga.wikipedia.org), ceadúnas CC BY-SA 4.0."
+    },
+    {
+      "id": "ga-stair",
+      "level": "B1",
+      "title": "Stair na hÉireann",
+      "author": "Vicipéid",
+      "summary": "Irish Wikipedia articles on moments and people of Irish history, from the High Kings of Tara and the pirate queen Gráinne Mhaol to the Great Famine and the Easter Rising.",
+      "url": "https://ga.wikipedia.org/wiki/An_Gorta_Mór",
+      "license": "CC BY-SA 4.0",
+      "tags": [
+        "history",
+        "nonfiction"
+      ],
+      "source": "wikipedia",
+      "full": true,
+      "pages": [
+        "Teamhair",
+        "Ardrí na hÉireann",
+        "Brian Bóramha",
+        "Gráinne Ní Mháille",
+        "An Gorta Mór",
+        "Éirí Amach na Cásca"
+      ],
+      "drop": [
+        "^Catagóir:.*\\n?",
+        "^Príomhalt:.*\\n?",
+        " ?\\[fíoras\\?\\]",
+        "­"
+      ],
+      "replace": [
+        [
+          "(^Teamhair\\n(?:(?!^Ardrí\\ na\\ hÉireann\\n\\n[^\\n]{80})[\\s\\S])*?)^(?:== )?(?:Féach freisin|Féach fosta|Naisc [Ss]heachtracha|Tagairtí|Foinsí|Foinse|Leabharliosta|Léitheoireacht bhreise|Leabhair)(?: ==)?\\n[\\s\\S]*?(?=^Ardrí\\ na\\ hÉireann\\n\\n[^\\n]{80})",
+          "\\1"
+        ],
+        [
+          "(^Ardrí\\ na\\ hÉireann\\n(?:(?!^Brian\\ Bóramha\\n\\n[^\\n]{80})[\\s\\S])*?)^(?:== )?(?:Féach freisin|Féach fosta|Naisc [Ss]heachtracha|Tagairtí|Foinsí|Foinse|Leabharliosta|Léitheoireacht bhreise|Leabhair)(?: ==)?\\n[\\s\\S]*?(?=^Brian\\ Bóramha\\n\\n[^\\n]{80})",
+          "\\1"
+        ],
+        [
+          "(^Brian\\ Bóramha\\n(?:(?!^Gráinne\\ Ní\\ Mháille\\n\\n[^\\n]{80})[\\s\\S])*?)^(?:== )?(?:Féach freisin|Féach fosta|Naisc [Ss]heachtracha|Tagairtí|Foinsí|Foinse|Leabharliosta|Léitheoireacht bhreise|Leabhair)(?: ==)?\\n[\\s\\S]*?(?=^Gráinne\\ Ní\\ Mháille\\n\\n[^\\n]{80})",
+          "\\1"
+        ],
+        [
+          "(^Gráinne\\ Ní\\ Mháille\\n(?:(?!^An\\ Gorta\\ Mór\\n\\n[^\\n]{80})[\\s\\S])*?)^(?:== )?(?:Féach freisin|Féach fosta|Naisc [Ss]heachtracha|Tagairtí|Foinsí|Foinse|Leabharliosta|Léitheoireacht bhreise|Leabhair)(?: ==)?\\n[\\s\\S]*?(?=^An\\ Gorta\\ Mór\\n\\n[^\\n]{80})",
+          "\\1"
+        ],
+        [
+          "(^An\\ Gorta\\ Mór\\n(?:(?!^Éirí\\ Amach\\ na\\ Cásca\\n\\n[^\\n]{80})[\\s\\S])*?)^(?:== )?(?:Féach freisin|Féach fosta|Naisc [Ss]heachtracha|Tagairtí|Foinsí|Foinse|Leabharliosta|Léitheoireacht bhreise|Leabhair)(?: ==)?\\n[\\s\\S]*?(?=^Éirí\\ Amach\\ na\\ Cásca\\n\\n[^\\n]{80})",
+          "\\1"
+        ],
+        [
+          "(^Éirí\\ Amach\\ na\\ Cásca\\n[\\s\\S]*?)^Fir\\ a\\ cuireadh\\ chun\\ báis\\ iad\\ i\\ ndiaidh\\ an\\ Éirí\\ Amach\\n[\\s\\S]*?\\Z",
+          "\\1"
+        ]
+      ],
+      "append": "Foinse: Vicipéid, an chiclipéid shaor (https://ga.wikipedia.org), ceadúnas CC BY-SA 4.0."
+    },
+    {
+      "id": "ga-aesop",
+      "level": "B2",
+      "title": "Aesop a tháinig go hÉirinn",
+      "author": "Peadar Ua Laoghaire",
+      "summary": "Fifty of Aesop's fables retold, each with its moral, in the lively Munster Irish of An tAthair Peadar Ua Laoghaire (1900s), in the older spelling.",
+      "url": "https://wikisource.org/wiki/Aesop_a_tháinig_go_h-Éirinn",
+      "license": "Public domain",
+      "tags": [
+        "fables",
+        "animals",
+        "classic"
+      ],
+      "source": "wikisource",
+      "site": "wikisource.org",
+      "headings": false,
+      "pages": [
+        "Aesop a tháinig go h-Éirinn/An Frog agus an Mada Rua",
+        "Aesop a tháinig go h-Éirinn/An Coileach agus an Mada Rua",
+        "Aesop a tháinig go h-Éirinn/An Giorfhiadh agus an Gealún",
+        "Aesop a tháinig go h-Éirinn/An Ḟuiseóg agus a h-Ál",
+        "Aesop a tháinig go h-Éirinn/An t-Asal agus an Bia",
+        "Aesop a tháinig go h-Éirinn/Na Machtírí agus na Caoíre",
+        "Aesop a tháinig go h-Éirinn/An León agus na Cheithre Tairbh",
+        "Aesop a tháinig go h-Éirinn/Na Frogana a’ Lorg Rígh",
+        "Aesop a tháinig go h-Éirinn/An Mac agus a Mháthair",
+        "Aesop a tháinig go h-Éirinn/An Mada Ruadh sa Tobar",
+        "Aesop a tháinig go h-Éirinn/An t-Aṫair Níṁe agus an Portán",
+        "Aesop a tháinig go h-Éirinn/An Sealgaire agus an Colúr",
+        "Aesop a tháinig go h-Éirinn/An Fear agus a Chlann Mhac",
+        "Aesop a tháinig go h-Éirinn/An t-Aodhre agus an Fharge",
+        "Aesop a tháinig go h-Éirinn/An Machtíre i gCroicean na Caorach",
+        "Aesop a tháinig go h-Éirinn/An Machtíre agus an t-Uan agus an Gabhar",
+        "Aesop a tháinig go h-Éirinn/An Luch Tuatha agus Luch an Bhaile Mhóir",
+        "Aesop a tháinig go h-Éirinn/An Fhiolar agus an Mada Ruadh",
+        "Aesop a tháinig go h-Éirinn/An Frog agus an Luch",
+        "Aesop a tháinig go h-Éirinn/An Dá Fhrog",
+        "Aesop a tháinig go h-Éirinn/An León, an Beithir, a’s an Mada Ruadh",
+        "Aesop a tháinig go h-Éirinn/Geallamhna an Fhir Bhreóite",
+        "Aesop a tháinig go h-Éirinn/An Capal agus an t-Asal",
+        "Aesop a tháinig go h-Éirinn/An Cromán agus na Colúra",
+        "Aesop a tháinig go h-Éirinn/Iupiter agus an Bheach",
+        "Aesop a tháinig go h-Éirinn/An Ghráinneóg agus na h-Aithreacha Nimhe",
+        "Aesop a tháinig go h-Éirinn/An Sean Phoc agus an Laogh",
+        "Aesop a tháinig go h-Éirinn/An León agus an Machtíre agus an Mada Ruadh",
+        "Aesop a tháinig go h-Éirinn/An Mada Ruadh agus an Machtíre",
+        "Aesop a tháinig go h-Éirinn/Na Giorfhithe agus na Frogana agus an Ghaoith",
+        "Aesop a tháinig go h-Éirinn/Bean na Circe",
+        "Aesop a tháinig go h-Éirinn/An Áinle agus na h-Éin Eile",
+        "Aesop a tháinig go h-Éirinn/An Sgiathán Leathair agus an Eas",
+        "Aesop a tháinig go h-Éirinn/An Príochán agus an Chaora",
+        "Aesop a tháinig go h-Éirinn/An Sean Duine agus an Bás",
+        "Aesop a tháinig go h-Éirinn/An Corcán agus an Crúsca",
+        "Aesop a tháinig go h-Éirinn/An tSaint agus an Formad",
+        "Aesop a tháinig go h-Éirinn/Fuar agus Teith",
+        "Aesop a tháinig go h-Éirinn/An Cat agus an t-Óigfhear",
+        "Aesop a tháinig go h-Éirinn/An t-Úcaire agus an Gualadóir",
+        "Aesop a tháinig go h-Éirinn/An Gadhar agus an Machtíre",
+        "Aesop a tháinig go h-Éirinn/An Capal agus an Fiadh",
+        "Aesop a tháinig go h-Éirinn/An t-Iasgaire agus an Ceól",
+        "Aesop a tháinig go h-Éirinn/Cogar an Bheithir",
+        "Aesop a tháinig go h-Éirinn/An Mada Ruadh Maol",
+        "Aesop a tháinig go h-Éirinn/Ciall Cheanaig",
+        "Aesop a tháinig go h-Éirinn/An Príochán agus an Crúsca",
+        "Aesop a tháinig go h-Éirinn/An Sliabh i dTeinneas",
+        "Aesop a tháinig go h-Éirinn/An Dórnán Slat",
+        "Aesop a tháinig go h-Éirinn/An tSeilg"
+      ],
+      "drop": [
+        "^(?:[^\\n.!?“”\\\"—–:]{1,45}: ?[A-Za-zÁÉÍÓÚáéíóú’'][^\\n.!?“”\\\"—–:]{0,45}(?: ?//[^\\n]*)?\\n\\n)+"
+      ],
+      "replace": [
+        [
+          "ḃ",
+          "bh"
+        ],
+        [
+          "ċ",
+          "ch"
+        ],
+        [
+          "ḋ",
+          "dh"
+        ],
+        [
+          "ḟ",
+          "fh"
+        ],
+        [
+          "ġ",
+          "gh"
+        ],
+        [
+          "ṁ",
+          "mh"
+        ],
+        [
+          "ṗ",
+          "ph"
+        ],
+        [
+          "ṡ",
+          "sh"
+        ],
+        [
+          "ṫ",
+          "th"
+        ],
+        [
+          "Ḃ",
+          "Bh"
+        ],
+        [
+          "Ċ",
+          "Ch"
+        ],
+        [
+          "Ḋ",
+          "Dh"
+        ],
+        [
+          "Ḟ",
+          "Fh"
+        ],
+        [
+          "Ġ",
+          "Gh"
+        ],
+        [
+          "Ṁ",
+          "Mh"
+        ],
+        [
+          "Ṗ",
+          "Ph"
+        ],
+        [
+          "Ṡ",
+          "Sh"
+        ],
+        [
+          "Ṫ",
+          "Th"
+        ],
+        [
+          "⁊",
+          "agus"
+        ],
+        [
+          "‑",
+          "-"
+        ],
+        [
+          "­",
+          ""
+        ],
+        [
+          "​",
+          ""
+        ],
+        [
+          "(?<=[A-ZÁÉÍÓÚ]{2})h(?=[A-ZÁÉÍÓÚ]|\\b)|(?<=\\b[A-ZÁÉÍÓÚ])h(?=[A-ZÁÉÍÓÚ])",
+          "H"
+        ],
+        [
+          "(?<=[A-ZÁÉÍÓÚ]{2})h(?=[A-ZÁÉÍÓÚ]|\\b)|(?<=\\b[A-ZÁÉÍÓÚ])h(?=[A-ZÁÉÍÓÚ])",
+          "H"
+        ]
+      ]
+    },
+    {
+      "id": "ga-an-mhathair",
+      "level": "B2",
+      "title": "An Mháthair agus Sgéalta Eile",
+      "author": "Pádraig Mac Piarais",
+      "summary": "Patrick Pearse's stories of children, mothers and a travelling keening woman in Connemara (1916), in the older spelling.",
+      "url": "https://wikisource.org/wiki/An_Mháthair_agus_Sgéalta_Eile",
+      "license": "Public domain",
+      "tags": [
+        "short stories",
+        "classic"
+      ],
+      "source": "wikisource",
+      "site": "wikisource.org",
+      "headings": false,
+      "pages": [
+        "An Mháthair agus Sgéalta Eile/An Mháthair",
+        "An Mháthair agus Sgéalta Eile/An Dearg-Daol",
+        "An Mháthair agus Sgéalta Eile/Na Bóithre",
+        "An Mháthair agus Sgéalta Eile/Bríghid na nAmhrán",
+        "An Mháthair agus Sgéalta Eile/An Gadaidhe",
+        "An Mháthair agus Sgéalta Eile/An Bhean Chaointe"
+      ],
+      "drop": [
+        "^(?:[^\\n.!?“”\\\"—–:]{1,45}: ?[A-Za-zÁÉÍÓÚáéíóú’'][^\\n.!?“”\\\"—–:]{0,45}(?: ?//[^\\n]*)?\\n\\n)+",
+        "^\\(A C[HḢ]?R[IÍ]O[CĊ]H?-SAN\\)\\n?"
+      ],
+      "replace": [
+        [
+          "ḃ",
+          "bh"
+        ],
+        [
+          "ċ",
+          "ch"
+        ],
+        [
+          "ḋ",
+          "dh"
+        ],
+        [
+          "ḟ",
+          "fh"
+        ],
+        [
+          "ġ",
+          "gh"
+        ],
+        [
+          "ṁ",
+          "mh"
+        ],
+        [
+          "ṗ",
+          "ph"
+        ],
+        [
+          "ṡ",
+          "sh"
+        ],
+        [
+          "ṫ",
+          "th"
+        ],
+        [
+          "Ḃ",
+          "Bh"
+        ],
+        [
+          "Ċ",
+          "Ch"
+        ],
+        [
+          "Ḋ",
+          "Dh"
+        ],
+        [
+          "Ḟ",
+          "Fh"
+        ],
+        [
+          "Ġ",
+          "Gh"
+        ],
+        [
+          "Ṁ",
+          "Mh"
+        ],
+        [
+          "Ṗ",
+          "Ph"
+        ],
+        [
+          "Ṡ",
+          "Sh"
+        ],
+        [
+          "Ṫ",
+          "Th"
+        ],
+        [
+          "⁊",
+          "agus"
+        ],
+        [
+          "‑",
+          "-"
+        ],
+        [
+          "­",
+          ""
+        ],
+        [
+          "​",
+          ""
+        ],
+        [
+          "(?<=[A-ZÁÉÍÓÚ]{2})h(?=[A-ZÁÉÍÓÚ]|\\b)|(?<=\\b[A-ZÁÉÍÓÚ])h(?=[A-ZÁÉÍÓÚ])",
+          "H"
+        ],
+        [
+          "(?<=[A-ZÁÉÍÓÚ]{2})h(?=[A-ZÁÉÍÓÚ]|\\b)|(?<=\\b[A-ZÁÉÍÓÚ])h(?=[A-ZÁÉÍÓÚ])",
+          "H"
+        ],
+        [
+          "^DO bhí",
+          "Do bhí"
+        ],
+        [
+          "^FEAR siubhail",
+          "Fear siubhail"
+        ],
+        [
+          "^BÉIDH cuimhne",
+          "Béidh cuimhne"
+        ],
+        [
+          "^DOB’ í",
+          "Dob’ í"
+        ],
+        [
+          "^BÁ dár",
+          "Bá dár"
+        ],
+        [
+          "“A CHÓILÍN,”",
+          "“A Chóilín,”"
+        ]
+      ]
+    },
+    {
+      "id": "ga-eachtradh-eibhlis",
+      "level": "B2",
+      "title": "Eachtradh Eibhlís i dTír na nIongantas",
+      "author": "Lewis Carroll (aistr. Pádraig Ó Cadhla)",
+      "summary": "Alice's Adventures in Wonderland in the Munster Irish of Pádraig Ó Cadhla (1922), in the older spelling.",
+      "url": "https://wikisource.org/wiki/Eachtradh_Eibhlís_i_dTír_na_nIongantas",
+      "license": "Public domain",
+      "tags": [
+        "children",
+        "novel",
+        "classic"
+      ],
+      "source": "wikisource",
+      "site": "wikisource.org",
+      "headings": false,
+      "unwrap": true,
+      "from": "^CAIBIDIL A I$",
+      "pages": [
+        "Eachtradh Eibhlís i dTír na nIongantas/I",
+        "Eachtradh Eibhlís i dTír na nIongantas/II",
+        "Eachtradh Eibhlís i dTír na nIongantas/III",
+        "Eachtradh Eibhlís i dTír na nIongantas/IV",
+        "Eachtradh Eibhlís i dTír na nIongantas/V",
+        "Eachtradh Eibhlís i dTír na nIongantas/VI",
+        "Eachtradh Eibhlís i dTír na nIongantas/VII",
+        "Eachtradh Eibhlís i dTír na nIongantas/VIII",
+        "Eachtradh Eibhlís i dTír na nIongantas/IX",
+        "Eachtradh Eibhlís i dTír na nIongantas/X",
+        "Eachtradh Eibhlís i dTír na nIongantas/XI",
+        "Eachtradh Eibhlís i dTír na nIongantas/XII"
+      ],
+      "drop": [
+        "^(?:[^\\n.!?“”\\\"—–:]{1,45}: ?[A-Za-zÁÉÍÓÚáéíóú’'][^\\n.!?“”\\\"—–:]{0,45}(?: ?//[^\\n]*)?\\n\\n)+",
+        "^EACHTRADH EIBHLÍS GO NUIGE SEO\\.$",
+        "^[A-ZÁÉÍÓÚḂĊḊḞĠṀṖṠṪ’'-]{2,}(?: [A-ZÁÉÍÓÚḂĊḊḞĠṀṖṠṪ’'-]{2,})* (?=[A-ZÁÉÍÓÚ“][a-záéíóúḃċḋḟġṁṗṡṫ])"
+      ],
+      "replace": [
+        [
+          "(?<=\\w)- (?=[a-záéíóúḃċḋḟġṁṗṡṫ])",
+          ""
+        ],
+        [
+          "ḃ",
+          "bh"
+        ],
+        [
+          "ċ",
+          "ch"
+        ],
+        [
+          "ḋ",
+          "dh"
+        ],
+        [
+          "ḟ",
+          "fh"
+        ],
+        [
+          "ġ",
+          "gh"
+        ],
+        [
+          "ṁ",
+          "mh"
+        ],
+        [
+          "ṗ",
+          "ph"
+        ],
+        [
+          "ṡ",
+          "sh"
+        ],
+        [
+          "ṫ",
+          "th"
+        ],
+        [
+          "Ḃ",
+          "Bh"
+        ],
+        [
+          "Ċ",
+          "Ch"
+        ],
+        [
+          "Ḋ",
+          "Dh"
+        ],
+        [
+          "Ḟ",
+          "Fh"
+        ],
+        [
+          "Ġ",
+          "Gh"
+        ],
+        [
+          "Ṁ",
+          "Mh"
+        ],
+        [
+          "Ṗ",
+          "Ph"
+        ],
+        [
+          "Ṡ",
+          "Sh"
+        ],
+        [
+          "Ṫ",
+          "Th"
+        ],
+        [
+          "⁊",
+          "agus"
+        ],
+        [
+          "‑",
+          "-"
+        ],
+        [
+          "­",
+          ""
+        ],
+        [
+          "​",
+          ""
+        ],
+        [
+          "(?<=[A-ZÁÉÍÓÚ]{2})h(?=[A-ZÁÉÍÓÚ]|\\b)|(?<=\\b[A-ZÁÉÍÓÚ])h(?=[A-ZÁÉÍÓÚ])",
+          "H"
+        ],
+        [
+          "(?<=[A-ZÁÉÍÓÚ]{2})h(?=[A-ZÁÉÍÓÚ]|\\b)|(?<=\\b[A-ZÁÉÍÓÚ])h(?=[A-ZÁÉÍÓÚ])",
+          "H"
+        ]
+      ]
+    },
+    {
+      "id": "ga-crann-geagach",
+      "level": "C1",
+      "title": "An Crann Géagach",
+      "author": "Pádraic Ó Conaire",
+      "summary": "Short stories and sketches by Pádraic Ó Conaire (1919), among them his best-loved story of the little black donkey, 'M'asal beag dubh', in the older spelling.",
+      "url": "https://wikisource.org/wiki/An_Crann_Géagach",
+      "license": "Public domain",
+      "tags": [
+        "short stories",
+        "classic"
+      ],
+      "source": "wikisource",
+      "site": "wikisource.org",
+      "pages": [
+        "An Crann Géagach/Cuireadh",
+        "An Crann Géagach/M’asal beag dubh",
+        "An Crann Géagach/Croidhe-bhrughadh na Cruinne",
+        "An Crann Géagach/Sa gCoill",
+        "An Crann Géagach/An Dúiseacht",
+        "An Crann Géagach/An bhean bhí ag an bhfuinneóig",
+        "An Crann Géagach/Fleadh aoibhinn",
+        "An Crann Géagach/Beirt faoi chrann",
+        "An Crann Géagach/An Sean-choiléar",
+        "An Crann Géagach/Cnoc mo Chroidhe",
+        "An Crann Géagach/Crann na Croiche",
+        "An Crann Géagach/An Breac atá san Abhainn Mhóir",
+        "An Crann Géagach/Slán agaibh, a Cháirde"
+      ],
+      "drop": [
+        "^(?:[^\\n.!?“”\\\"—–:]{1,45}: ?[A-Za-zÁÉÍÓÚáéíóú’'][^\\n.!?“”\\\"—–:]{0,45}(?: ?//[^\\n]*)?\\n\\n)+"
+      ],
+      "replace": [
+        [
+          "ḃ",
+          "bh"
+        ],
+        [
+          "ċ",
+          "ch"
+        ],
+        [
+          "ḋ",
+          "dh"
+        ],
+        [
+          "ḟ",
+          "fh"
+        ],
+        [
+          "ġ",
+          "gh"
+        ],
+        [
+          "ṁ",
+          "mh"
+        ],
+        [
+          "ṗ",
+          "ph"
+        ],
+        [
+          "ṡ",
+          "sh"
+        ],
+        [
+          "ṫ",
+          "th"
+        ],
+        [
+          "Ḃ",
+          "Bh"
+        ],
+        [
+          "Ċ",
+          "Ch"
+        ],
+        [
+          "Ḋ",
+          "Dh"
+        ],
+        [
+          "Ḟ",
+          "Fh"
+        ],
+        [
+          "Ġ",
+          "Gh"
+        ],
+        [
+          "Ṁ",
+          "Mh"
+        ],
+        [
+          "Ṗ",
+          "Ph"
+        ],
+        [
+          "Ṡ",
+          "Sh"
+        ],
+        [
+          "Ṫ",
+          "Th"
+        ],
+        [
+          "⁊",
+          "agus"
+        ],
+        [
+          "‑",
+          "-"
+        ],
+        [
+          "­",
+          ""
+        ],
+        [
+          "​",
+          ""
+        ],
+        [
+          "(?<=[A-ZÁÉÍÓÚ]{2})h(?=[A-ZÁÉÍÓÚ]|\\b)|(?<=\\b[A-ZÁÉÍÓÚ])h(?=[A-ZÁÉÍÓÚ])",
+          "H"
+        ],
+        [
+          "(?<=[A-ZÁÉÍÓÚ]{2})h(?=[A-ZÁÉÍÓÚ]|\\b)|(?<=\\b[A-ZÁÉÍÓÚ])h(?=[A-ZÁÉÍÓÚ])",
+          "H"
+        ]
+      ]
+    },
+    {
+      "id": "ga-leabhar-sgeulaigheachta",
+      "level": "C1",
+      "title": "Leabhar Sgeulaigheachta",
+      "author": "Dubhghlas de hÍde",
+      "summary": "Folktales Douglas Hyde collected from storytellers in Connacht (1889): the piper and the púca, the long-toothed witches, the headless body and the well at the world's end, in the older spelling.",
+      "url": "https://wikisource.org/wiki/Leabhar_Sgeulaigheachta",
+      "license": "Public domain",
+      "tags": [
+        "fairy tales",
+        "legends",
+        "classic"
+      ],
+      "source": "wikisource",
+      "site": "wikisource.org",
+      "headings": false,
+      "unwrap": true,
+      "pages": [
+        "Leabhar Sgeulaigheachta/Monachar agus Manachar",
+        "Leabhar Sgeulaigheachta/Na Tri Ceistionna",
+        "Leabhar Sgeulaigheachta/An Píobaire agus an Púca",
+        "Leabhar Sgeulaigheachta/Uilliam an Chrainn",
+        "Leabhar Sgeulaigheachta/Och Gan Mé Shiar",
+        "Leabhar Sgeulaigheachta/Tadhg O Catháin agus an Corpán",
+        "Leabhar Sgeulaigheachta/Niall O Cearbhuidh",
+        "Leabhar Sgeulaigheachta/Cailleach na Fiacla Fada agus an Mac Rígh",
+        "Leabhar Sgeulaigheachta/Ridire na Cleasa",
+        "Leabhar Sgeulaigheachta/Minic-a-Thig",
+        "Leabhar Sgeulaigheachta/An Sean-Phréachán agus an Préachán Óg",
+        "Leabhar Sgeulaigheachta/Cailleacha na Fiacla Fada",
+        "Leabhar Sgeulaigheachta/Colann Gan Cheann",
+        "Leabhar Sgeulaigheachta/Cúirt an Chronnáin",
+        "Leabhar Sgeulaigheachta/Tobar Deire-an-Domhain"
+      ],
+      "drop": [
+        "^(?:[^\\n.!?“”\\\"—–:]{1,45}: ?[A-Za-zÁÉÍÓÚáéíóú’'][^\\n.!?“”\\\"—–:]{0,45}(?: ?//[^\\n]*)?\\n\\n)+",
+        "^LEABHAR SGEULAI[GĠ]H?EACHTA\\.\\n",
+        "^CRÍOCH\\.$"
+      ],
+      "replace": [
+        [
+          "(?<=\\w)- (?=[a-záéíóúḃċḋḟġṁṗṡṫ])",
+          ""
+        ],
+        [
+          "ḃ",
+          "bh"
+        ],
+        [
+          "ċ",
+          "ch"
+        ],
+        [
+          "ḋ",
+          "dh"
+        ],
+        [
+          "ḟ",
+          "fh"
+        ],
+        [
+          "ġ",
+          "gh"
+        ],
+        [
+          "ṁ",
+          "mh"
+        ],
+        [
+          "ṗ",
+          "ph"
+        ],
+        [
+          "ṡ",
+          "sh"
+        ],
+        [
+          "ṫ",
+          "th"
+        ],
+        [
+          "Ḃ",
+          "Bh"
+        ],
+        [
+          "Ċ",
+          "Ch"
+        ],
+        [
+          "Ḋ",
+          "Dh"
+        ],
+        [
+          "Ḟ",
+          "Fh"
+        ],
+        [
+          "Ġ",
+          "Gh"
+        ],
+        [
+          "Ṁ",
+          "Mh"
+        ],
+        [
+          "Ṗ",
+          "Ph"
+        ],
+        [
+          "Ṡ",
+          "Sh"
+        ],
+        [
+          "Ṫ",
+          "Th"
+        ],
+        [
+          "⁊",
+          "agus"
+        ],
+        [
+          "‑",
+          "-"
+        ],
+        [
+          "­",
+          ""
+        ],
+        [
+          "​",
+          ""
+        ],
+        [
+          "(?<=[A-ZÁÉÍÓÚ]{2})h(?=[A-ZÁÉÍÓÚ]|\\b)|(?<=\\b[A-ZÁÉÍÓÚ])h(?=[A-ZÁÉÍÓÚ])",
+          "H"
+        ],
+        [
+          "(?<=[A-ZÁÉÍÓÚ]{2})h(?=[A-ZÁÉÍÓÚ]|\\b)|(?<=\\b[A-ZÁÉÍÓÚ])h(?=[A-ZÁÉÍÓÚ])",
+          "H"
+        ]
+      ]
+    },
+    {
+      "id": "ga-muintir-bhaile-atha-cliath",
+      "level": "C1",
+      "title": "Muintir Bhaile Átha Cliath",
+      "author": "James Joyce (aistr. Domhnall Nagreine)",
+      "summary": "James Joyce's Dubliners (1914), fifteen stories of Dublin life from 'The Sisters' to 'The Dead', in a modern standard Irish translation made for Wikisource in 2020.",
+      "url": "https://wikisource.org/wiki/Muintir_Bhaile_Átha_Cliath",
+      "license": "CC BY-SA 3.0",
+      "tags": [
+        "short stories",
+        "classic"
+      ],
+      "source": "wikisource",
+      "site": "wikisource.org",
+      "pages": [
+        "Muintir Bhaile Átha Cliath/Na Deirfiúracha",
+        "Muintir Bhaile Átha Cliath/Teagmháil",
+        "Muintir Bhaile Átha Cliath/Araby",
+        "Muintir Bhaile Átha Cliath/Eveline",
+        "Muintir Bhaile Átha Cliath/I nDiaidh an Rása",
+        "Muintir Bhaile Átha Cliath/Beirt Bhuachaillí Báire",
+        "Muintir Bhaile Átha Cliath/An Teach Lóistín",
+        "Muintir Bhaile Átha Cliath/Scamall Beag",
+        "Muintir Bhaile Átha Cliath/Macasamhla",
+        "Muintir Bhaile Átha Cliath/Cré",
+        "Muintir Bhaile Átha Cliath/Cás Coscrach",
+        "Muintir Bhaile Átha Cliath/Lá an Éidhneáin i Seomra an Choiste",
+        "Muintir Bhaile Átha Cliath/Máthair",
+        "Muintir Bhaile Átha Cliath/Grásta",
+        "Muintir Bhaile Átha Cliath/Na Mairbh"
+      ],
+      "drop": [
+        "^Gluais$"
+      ],
+      "append": "Foinse: Vicífhoinse, «Muintir Bhaile Átha Cliath» le James Joyce, aistrithe ag Domhnall Nagreine (https://wikisource.org/wiki/Muintir_Bhaile_Átha_Cliath), ceadúnas CC BY-SA 3.0."
+    },
+    {
+      "id": "ga-seadna",
+      "level": "C1",
+      "title": "Séadna",
+      "author": "Peadar Ua Laoghaire",
+      "summary": "The shoemaker Séadna sells himself to the Dark Man for a purse of gold, in the folk novel (1904) that set the style of modern Irish prose, in the older spelling.",
+      "url": "https://wikisource.org/wiki/Séadna",
+      "license": "Public domain",
+      "tags": [
+        "novel",
+        "legends",
+        "classic"
+      ],
+      "source": "wikisource",
+      "site": "wikisource.org",
+      "headings": false,
+      "pages": [
+        "Séadna/1",
+        "Séadna/2",
+        "Séadna/3",
+        "Séadna/4",
+        "Séadna/5",
+        "Séadna/6",
+        "Séadna/7",
+        "Séadna/8",
+        "Séadna/9",
+        "Séadna/10",
+        "Séadna/11",
+        "Séadna/12",
+        "Séadna/13",
+        "Séadna/14",
+        "Séadna/15",
+        "Séadna/16",
+        "Séadna/17",
+        "Séadna/18",
+        "Séadna/19",
+        "Séadna/20",
+        "Séadna/21",
+        "Séadna/22",
+        "Séadna/23",
+        "Séadna/24",
+        "Séadna/25",
+        "Séadna/26",
+        "Séadna/27",
+        "Séadna/28",
+        "Séadna/29",
+        "Séadna/30",
+        "Séadna/31",
+        "Séadna/32",
+        "Séadna/33",
+        "Séadna/34"
+      ],
+      "from": "^SÉADNA\\.$",
+      "drop": [
+        "^(?:[^\\n.!?“”\\\"—–:]{1,45}: ?[A-Za-zÁÉÍÓÚáéíóú’'][^\\n.!?“”\\\"—–:]{0,45}(?: ?//[^\\n]*)?\\n\\n)+",
+        "^CRÍOCH\\.$"
+      ],
+      "replace": [
+        [
+          "ḃ",
+          "bh"
+        ],
+        [
+          "ċ",
+          "ch"
+        ],
+        [
+          "ḋ",
+          "dh"
+        ],
+        [
+          "ḟ",
+          "fh"
+        ],
+        [
+          "ġ",
+          "gh"
+        ],
+        [
+          "ṁ",
+          "mh"
+        ],
+        [
+          "ṗ",
+          "ph"
+        ],
+        [
+          "ṡ",
+          "sh"
+        ],
+        [
+          "ṫ",
+          "th"
+        ],
+        [
+          "Ḃ",
+          "Bh"
+        ],
+        [
+          "Ċ",
+          "Ch"
+        ],
+        [
+          "Ḋ",
+          "Dh"
+        ],
+        [
+          "Ḟ",
+          "Fh"
+        ],
+        [
+          "Ġ",
+          "Gh"
+        ],
+        [
+          "Ṁ",
+          "Mh"
+        ],
+        [
+          "Ṗ",
+          "Ph"
+        ],
+        [
+          "Ṡ",
+          "Sh"
+        ],
+        [
+          "Ṫ",
+          "Th"
+        ],
+        [
+          "⁊",
+          "agus"
+        ],
+        [
+          "‑",
+          "-"
+        ],
+        [
+          "­",
+          ""
+        ],
+        [
+          "​",
+          ""
+        ],
+        [
+          "(?<=[A-ZÁÉÍÓÚ]{2})h(?=[A-ZÁÉÍÓÚ]|\\b)|(?<=\\b[A-ZÁÉÍÓÚ])h(?=[A-ZÁÉÍÓÚ])",
+          "H"
+        ],
+        [
+          "(?<=[A-ZÁÉÍÓÚ]{2})h(?=[A-ZÁÉÍÓÚ]|\\b)|(?<=\\b[A-ZÁÉÍÓÚ])h(?=[A-ZÁÉÍÓÚ])",
+          "H"
+        ]
+      ]
+    },
+    {
+      "id": "ga-deoraidheacht",
+      "level": "C1",
+      "title": "Deoraidheacht",
+      "author": "Pádraic Ó Conaire",
+      "summary": "A young Irishman crippled by a car drifts through London as a freak in a travelling show, in the first modern novel in Irish (1910), in the older spelling.",
+      "url": "https://wikisource.org/wiki/Deoraidheacht",
+      "license": "Public domain",
+      "tags": [
+        "novel",
+        "classic"
+      ],
+      "source": "wikisource",
+      "site": "wikisource.org",
+      "headings": false,
+      "pages": [
+        "Deoraidheacht/1",
+        "Deoraidheacht/2",
+        "Deoraidheacht/3",
+        "Deoraidheacht/4",
+        "Deoraidheacht/5",
+        "Deoraidheacht/6",
+        "Deoraidheacht/7",
+        "Deoraidheacht/8",
+        "Deoraidheacht/9",
+        "Deoraidheacht/10",
+        "Deoraidheacht/11",
+        "Deoraidheacht/12",
+        "Deoraidheacht/13",
+        "Deoraidheacht/14",
+        "Deoraidheacht/15",
+        "Deoraidheacht/16",
+        "Deoraidheacht/17",
+        "Deoraidheacht/18",
+        "Deoraidheacht/19",
+        "Deoraidheacht/20",
+        "Deoraidheacht/21",
+        "Deoraidheacht/22",
+        "Deoraidheacht/23",
+        "Deoraidheacht/24",
+        "Deoraidheacht/25",
+        "Deoraidheacht/26",
+        "Deoraidheacht/27",
+        "Deoraidheacht/28"
+      ],
+      "drop": [
+        "^(?:[^\\n.!?“”\\\"—–:]{1,45}: ?[A-Za-zÁÉÍÓÚáéíóú’'][^\\n.!?“”\\\"—–:]{0,45}(?: ?//[^\\n]*)?\\n\\n)+",
+        "^A chríoch\\.$"
+      ],
+      "replace": [
+        [
+          "ḃ",
+          "bh"
+        ],
+        [
+          "ċ",
+          "ch"
+        ],
+        [
+          "ḋ",
+          "dh"
+        ],
+        [
+          "ḟ",
+          "fh"
+        ],
+        [
+          "ġ",
+          "gh"
+        ],
+        [
+          "ṁ",
+          "mh"
+        ],
+        [
+          "ṗ",
+          "ph"
+        ],
+        [
+          "ṡ",
+          "sh"
+        ],
+        [
+          "ṫ",
+          "th"
+        ],
+        [
+          "Ḃ",
+          "Bh"
+        ],
+        [
+          "Ċ",
+          "Ch"
+        ],
+        [
+          "Ḋ",
+          "Dh"
+        ],
+        [
+          "Ḟ",
+          "Fh"
+        ],
+        [
+          "Ġ",
+          "Gh"
+        ],
+        [
+          "Ṁ",
+          "Mh"
+        ],
+        [
+          "Ṗ",
+          "Ph"
+        ],
+        [
+          "Ṡ",
+          "Sh"
+        ],
+        [
+          "Ṫ",
+          "Th"
+        ],
+        [
+          "⁊",
+          "agus"
+        ],
+        [
+          "‑",
+          "-"
+        ],
+        [
+          "­",
+          ""
+        ],
+        [
+          "​",
+          ""
+        ],
+        [
+          "(?<=[A-ZÁÉÍÓÚ]{2})h(?=[A-ZÁÉÍÓÚ]|\\b)|(?<=\\b[A-ZÁÉÍÓÚ])h(?=[A-ZÁÉÍÓÚ])",
+          "H"
+        ],
+        [
+          "(?<=[A-ZÁÉÍÓÚ]{2})h(?=[A-ZÁÉÍÓÚ]|\\b)|(?<=\\b[A-ZÁÉÍÓÚ])h(?=[A-ZÁÉÍÓÚ])",
+          "H"
+        ]
+      ]
+    }
+  ]
+}
