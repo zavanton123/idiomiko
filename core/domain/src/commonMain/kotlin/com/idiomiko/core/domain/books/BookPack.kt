@@ -61,6 +61,14 @@ object BookPacks {
             url = "$BASE_URL/books-pt.sqlite.gzip",
             downloadSize = 1_166_895,
         ),
+        BookPack(
+            id = "books-ru",
+            languageCode = "ru",
+            title = "Russian",
+            summary = "Authentic texts from A1 to C2: picture books, Tolstoy's readers for children, Russian folk and literary fairy tales, and the stories and novels of Pushkin, Gogol, Lermontov, Turgenev, Chekhov and Dostoevsky.",
+            url = "$BASE_URL/books-ru.sqlite.gzip",
+            downloadSize = 946_034,
+        ),
     )
 
     fun forLanguage(code: String): List<BookPack> = all.filter { it.languageCode == code }
