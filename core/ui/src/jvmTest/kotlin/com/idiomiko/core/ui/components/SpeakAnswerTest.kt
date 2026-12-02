@@ -1,5 +1,6 @@
 package com.idiomiko.core.ui.components
 
+import androidx.compose.ui.test.performMouseInput
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
@@ -48,6 +49,21 @@ class SpeakAnswerTest {
         mainClock.advanceTimeBy(100)
         assertEquals(1, stopped)
         onNodeWithTag("microphone-label", useUnmergedTree = true).assertTextEquals("Hold to speak")
+    }
+
+    @Test
+    fun holdingWithTheMouseSpeaksUntilLetGo() = runDesktopComposeUiTest(width = 400, height = 600) {
+        ready.value = true
+        answer()
+        onNodeWithTag("answer-speak").performMouseInput { moveTo(center); press() }
+        waitForIdle()
+        mainClock.advanceTimeBy(1_000)
+        waitForIdle()
+        assertEquals(1, started)
+        assertEquals(0, stopped)
+        onNodeWithTag("answer-speak").performMouseInput { release() }
+        waitForIdle()
+        assertEquals(1, stopped)
     }
 
     /** Tapped, it keeps listening once the finger is up, and a second tap finishes. */

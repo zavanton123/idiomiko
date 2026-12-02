@@ -1,5 +1,6 @@
 package com.idiomiko.feature.flashcards
 
+import androidx.compose.ui.test.performTouchInput
 import androidx.compose.foundation.layout.Column
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Surface
@@ -346,6 +347,59 @@ class FlashcardsScreenTest {
         speech.level.value = 0f
         onNodeWithTag("flashcard-speak").performClick()
         waitUntil(timeoutMillis = 5_000) { onAllNodesWithTag("flashcard-microphone").fetchSemanticsNodes().isEmpty() }
+    }
+
+    /** Held with the mouse, the microphone listens for as long as the button is down, and what was said is checked once it is let go. */
+    @Test
+    fun holdingTheMicrophoneListensUntilLetGo() = runDesktopComposeUiTest(width = 1586, height = 1000) {
+        val speech = HeldSpeech("Quando precisamos comprar alguma coisa passamos no supermercado")
+        val viewModel = show(answerMode = AnswerMode.SPEAK, speech = speech)
+        waitUntil(timeoutMillis = 5_000) { onAllNodesWithTag("flashcard-speak").fetchSemanticsNodes().isNotEmpty() }
+        onNodeWithTag("flashcard-speak").performMouseInput { moveTo(center); press() }
+        waitUntil(timeoutMillis = 5_000) { viewModel.state.value.listening }
+        mainClock.advanceTimeBy(1_000)
+        waitForIdle()
+        assertTrue(viewModel.state.value.listening, "still listening while held")
+        assertEquals(0, speech.stops)
+        onNodeWithTag("flashcard-speak").performMouseInput { release() }
+        waitUntil(timeoutMillis = 5_000) { onAllNodesWithTag("flashcard-answer").fetchSemanticsNodes().isNotEmpty() }
+        assertEquals(1, speech.stops)
+        onNodeWithText("Correct!").assertExists()
+    }
+
+    /** On a phone a finger held on the microphone drifts a little; it still listens until lifted. */
+    @Test
+    fun aFingerHeldOnThePhonesMicrophoneListensUntilLifted() = runDesktopComposeUiTest(width = 400, height = 760) {
+        val speech = HeldSpeech("Quando precisamos comprar alguma coisa passamos no supermercado")
+        val viewModel = show(answerMode = AnswerMode.SPEAK, speech = speech)
+        waitUntil(timeoutMillis = 5_000) { onAllNodesWithTag("flashcard-speak").fetchSemanticsNodes().isNotEmpty() }
+        onNodeWithTag("flashcard-speak").performTouchInput { down(center) }
+        waitUntil(timeoutMillis = 5_000) { viewModel.state.value.listening }
+        mainClock.advanceTimeBy(500)
+        onNodeWithTag("flashcard-speak").performTouchInput { moveBy(Offset(0f, -30f)) }
+        mainClock.advanceTimeBy(500)
+        waitForIdle()
+        assertEquals(0, speech.stops, "still listening while held")
+        onNodeWithTag("flashcard-speak").performTouchInput { up() }
+        waitUntil(timeoutMillis = 5_000) { onAllNodesWithTag("flashcard-answer").fetchSemanticsNodes().isNotEmpty() }
+        assertEquals(1, speech.stops)
+    }
+
+    /** Listens until stopped, then hears [said]. */
+    private class HeldSpeech(private val said: String) : SpeechRecognition {
+        private var stopped = CompletableDeferred<Unit>()
+        var stops = 0
+        override suspend fun isAvailable(languageCode: String) = true
+        override suspend fun listen(languageCode: String, hint: String?, longPauses: Boolean, onRecorded: () -> Unit): Heard {
+            stopped = CompletableDeferred()
+            stopped.await()
+            onRecorded()
+            return Heard.Words(said)
+        }
+        override fun stop() {
+            stops++
+            stopped.complete(Unit)
+        }
     }
 
     /** Listens until stopped, as loud as [level] says. */

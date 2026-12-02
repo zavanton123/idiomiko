@@ -3,11 +3,12 @@ package com.idiomiko.core.ui.components
 import androidx.compose.foundation.hoverable
 import androidx.compose.foundation.gestures.awaitEachGesture
 import androidx.compose.foundation.gestures.awaitFirstDown
-import androidx.compose.foundation.gestures.waitForUpOrCancellation
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.rememberUpdatedState
 import androidx.compose.ui.hapticfeedback.HapticFeedbackType
+import androidx.compose.ui.input.pointer.AwaitPointerEventScope
 import androidx.compose.ui.input.pointer.pointerInput
+import androidx.compose.ui.input.pointer.positionChanged
 import androidx.compose.ui.platform.LocalHapticFeedback
 import androidx.compose.ui.semantics.onClick
 import androidx.compose.ui.semantics.role
@@ -183,23 +184,21 @@ private fun MicrophoneButton(listening: Boolean, ready: Boolean, onListen: () ->
             }
             .pointerInput(Unit) {
                 awaitEachGesture {
-                    awaitFirstDown()
+                    awaitFirstDown().consume()
                     if (isListening) {
-                        if (waitForUpOrCancellation() != null) stop()
+                        awaitLift()
+                        stop()
                         return@awaitEachGesture
                     }
                     pressed = true
                     listen()
                     // Let go at once, it was a tap: listening goes on until the next. Held, it ends with the hold.
-                    var cancelled = false
-                    val up = withTimeoutOrNull(HOLD_MS) { waitForUpOrCancellation().also { cancelled = it == null } }
+                    val tapped = withTimeoutOrNull(HOLD_MS) { awaitLift() } != null
                     pressed = false
-                    if (up == null) {
-                        if (!cancelled) {
-                            holding = true
-                            waitForUpOrCancellation()
-                            holding = false
-                        }
+                    if (!tapped) {
+                        holding = true
+                        awaitLift()
+                        holding = false
                         if (isListening) {
                             haptics.performHapticFeedback(HapticFeedbackType.ToggleOff)
                             stop()
@@ -238,6 +237,18 @@ private fun MicrophoneButton(listening: Boolean, ready: Boolean, onListen: () ->
             }
         }
         Text(label, Modifier.testTag("microphone-label"), style = AppText.itemTitle, color = colors.primary)
+    }
+}
+
+/**
+ * Waits until every pointer on the button is lifted. Moves are kept from the page, so a finger that
+ * drifts while held neither scrolls it nor, by leaving the button, ends the hold.
+ */
+private suspend fun AwaitPointerEventScope.awaitLift() {
+    while (true) {
+        val event = awaitPointerEvent()
+        event.changes.forEach { if (it.positionChanged()) it.consume() }
+        if (event.changes.none { it.pressed }) return
     }
 }
 
