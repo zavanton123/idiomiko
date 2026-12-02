@@ -51,7 +51,7 @@ internal fun MyLanguagesCard(
     Column(
         modifier.clip(AppShapes.card).background(colors.surface).border(AppBorders.hairline(colors.outlineVariant), AppShapes.card).padding(AppSpacing.l).testTag("my-languages"),
     ) {
-        Text(tr("Languages I'm learning"), Modifier.padding(bottom = AppSpacing.m), style = AppText.sectionTitle)
+        Text(tr("I'm learning"), Modifier.padding(bottom = AppSpacing.m), style = AppText.sectionTitle)
         // The language learned now comes first, the others after it by name.
         val mine = learning.myChoices.sortedByDescending { it.id == learning.currentId }
         mine.forEachIndexed { index, choice ->

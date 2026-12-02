@@ -238,7 +238,7 @@ internal val deSettings: Map<String, String> = mapOf(
     "Whisper small: quick, well enough for a phrase" to "Whisper small: schnell, gut genug für eine Wendung",
     "Whisper large turbo: better at an accent, a few seconds a phrase" to "Whisper large turbo: besser bei Akzent, einige Sekunden pro Wendung",
     "Hears your answers when you practise speaking. It runs on this computer, with no network once downloaded." to "Hört deine Antworten, wenn du das Sprechen übst. Läuft auf diesem Computer, nach dem Herunterladen ohne Netzwerk.",
-    "Languages I'm learning" to "Sprachen, die ich lerne",
+    "I'm learning" to "Ich lerne",
     "Learning now" to "Lerne ich gerade",
     "Learn" to "Lernen",
     "{0} was removed" to "{0} wurde entfernt",

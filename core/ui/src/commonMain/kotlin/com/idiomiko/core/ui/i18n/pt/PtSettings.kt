@@ -238,7 +238,7 @@ internal val ptSettings: Map<String, String> = mapOf(
     "Whisper small: quick, well enough for a phrase" to "Whisper small: rápido, suficiente para uma frase",
     "Whisper large turbo: better at an accent, a few seconds a phrase" to "Whisper large turbo: melhor com sotaque, alguns segundos por frase",
     "Hears your answers when you practise speaking. It runs on this computer, with no network once downloaded." to "Ouve as suas respostas quando pratica a fala. Funciona neste computador, sem rede depois de transferido.",
-    "Languages I'm learning" to "Idiomas que estou aprendendo",
+    "I'm learning" to "Estou aprendendo",
     "Learning now" to "Aprendendo agora",
     "Learn" to "Aprender",
     "{0} was removed" to "{0} foi removido",

@@ -238,7 +238,7 @@ internal val plSettings: Map<String, String> = mapOf(
     "Whisper small: quick, well enough for a phrase" to "Whisper small: szybki, wystarczający dla frazy",
     "Whisper large turbo: better at an accent, a few seconds a phrase" to "Whisper large turbo: lepiej radzi sobie z akcentem, kilka sekund na frazę",
     "Hears your answers when you practise speaking. It runs on this computer, with no network once downloaded." to "Słucha Twoich odpowiedzi, gdy ćwiczysz mówienie. Działa na tym komputerze, po pobraniu bez sieci.",
-    "Languages I'm learning" to "Języki, których się uczę",
+    "I'm learning" to "Uczę się",
     "Learning now" to "Uczę się teraz",
     "Learn" to "Ucz się",
     "{0} was removed" to "Usunięto: {0}",

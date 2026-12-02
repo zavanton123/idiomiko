@@ -238,7 +238,7 @@ internal val elSettings: Map<String, String> = mapOf(
     "Whisper small: quick, well enough for a phrase" to "Whisper small: γρήγορο, αρκετό για μια φράση",
     "Whisper large turbo: better at an accent, a few seconds a phrase" to "Whisper large turbo: καλύτερο με την προφορά, λίγα δευτερόλεπτα ανά φράση",
     "Hears your answers when you practise speaking. It runs on this computer, with no network once downloaded." to "Ακούει τις απαντήσεις σου όταν εξασκείσαι στην ομιλία. Τρέχει σε αυτόν τον υπολογιστή, χωρίς δίκτυο μετά τη λήψη.",
-    "Languages I'm learning" to "Γλώσσες που μαθαίνω",
+    "I'm learning" to "Μαθαίνω",
     "Learning now" to "Τη μαθαίνω τώρα",
     "Learn" to "Μάθετε",
     "{0} was removed" to "Αφαιρέθηκε: {0}",

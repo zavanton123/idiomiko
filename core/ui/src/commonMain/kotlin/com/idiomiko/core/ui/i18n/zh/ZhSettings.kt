@@ -238,7 +238,7 @@ internal val zhSettings: Map<String, String> = mapOf(
     "Whisper small: quick, well enough for a phrase" to "Whisper small：速度快，识别短语足够",
     "Whisper large turbo: better at an accent, a few seconds a phrase" to "Whisper large turbo：更能听懂口音，每个短语需几秒",
     "Hears your answers when you practise speaking. It runs on this computer, with no network once downloaded." to "在你练习口语时听取你的回答。它在这台电脑上运行，下载后无需网络。",
-    "Languages I'm learning" to "我在学的语言",
+    "I'm learning" to "我在学",
     "Learning now" to "正在学习",
     "Learn" to "学习",
     "{0} was removed" to "已移除{0}",

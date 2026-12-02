@@ -238,7 +238,7 @@ internal val ruSettings: Map<String, String> = mapOf(
     "Whisper small: quick, well enough for a phrase" to "Whisper small: быстрая, хватает для фразы",
     "Whisper large turbo: better at an accent, a few seconds a phrase" to "Whisper large turbo: лучше справляется с акцентом, несколько секунд на фразу",
     "Hears your answers when you practise speaking. It runs on this computer, with no network once downloaded." to "Слушает ваши ответы, когда вы тренируете говорение. Работает на этом компьютере, после загрузки без сети.",
-    "Languages I'm learning" to "Языки, которые я учу",
+    "I'm learning" to "Я учу",
     "Learning now" to "Учу сейчас",
     "Learn" to "Учить",
     "{0} was removed" to "Удалено: {0}",

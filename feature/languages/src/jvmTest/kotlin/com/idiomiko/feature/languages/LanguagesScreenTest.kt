@@ -61,7 +61,7 @@ class LanguagesScreenTest {
                 }
             }
         }
-        waitUntil(timeoutMillis = 5_000) { onAllNodes(hasText("Languages I'm learning")).fetchSemanticsNodes().isNotEmpty() }
+        waitUntil(timeoutMillis = 5_000) { onAllNodes(hasText("I'm learning")).fetchSemanticsNodes().isNotEmpty() }
         assertInOrder("my-languages", "add-language-button", "native-language")
         onNodeWithTag("learning-language").assertDoesNotExist()
         System.getenv("LANGUAGES_SCREENSHOT")?.let { path ->
@@ -147,7 +147,7 @@ class LanguagesScreenTest {
                 }
             }
         }
-        waitUntil(timeoutMillis = 5_000) { onAllNodes(hasText("Languages I'm learning")).fetchSemanticsNodes().isNotEmpty() }
+        waitUntil(timeoutMillis = 5_000) { onAllNodes(hasText("I'm learning")).fetchSemanticsNodes().isNotEmpty() }
         onNodeWithTag("learn-language-pt").assertDoesNotExist()
         onNodeWithTag("learn-language-de").performClick()
         assertEquals(listOf(2L), chosen)
@@ -172,7 +172,7 @@ class LanguagesScreenTest {
                 }
             }
         }
-        waitUntil(timeoutMillis = 5_000) { onAllNodes(hasText("Languages I'm learning")).fetchSemanticsNodes().isNotEmpty() }
+        waitUntil(timeoutMillis = 5_000) { onAllNodes(hasText("I'm learning")).fetchSemanticsNodes().isNotEmpty() }
         onNodeWithText("586 words · Learning now").assertExists()
         onNodeWithText("12 words").assertExists()
         // Portuguese, learned now, comes before German.
