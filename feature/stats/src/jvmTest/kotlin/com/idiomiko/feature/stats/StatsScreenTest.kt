@@ -41,6 +41,7 @@ import java.sql.DriverManager
 import javax.imageio.ImageIO
 import kotlin.test.Test
 import kotlin.test.assertEquals
+import kotlin.test.assertTrue
 import kotlin.time.Clock
 import kotlin.time.Duration.Companion.hours
 import kotlin.time.Instant
@@ -106,6 +107,28 @@ class StatsScreenTest {
         }
         onNodeWithTag("stats-start").performClick()
         assertEquals(listOf<Route>(Route.Books), visited)
+    }
+
+    /** On a phone the bar holds the title, so the figures start right under it, with no empty heading's gap above them. */
+    @Test
+    fun aPhoneStartsWithTheFigures() = runDesktopComposeUiTest(width = 400, height = 900) {
+        val overview = runBlocking { stats.overview(portuguese, "Portuguese") }
+        setContent {
+            IdiomikoTheme {
+                androidx.compose.runtime.CompositionLocalProvider(com.idiomiko.core.ui.components.LocalWindowWidth provides com.idiomiko.core.ui.components.WindowWidth.COMPACT) {
+                    Surface(color = MaterialTheme.colorScheme.surfaceContainerLow) {
+                        PageColumn(PaddingValues()) { StatsContent(StatsUiState(loading = false, overview = overview)) }
+                    }
+                }
+            }
+        }
+        waitUntil(timeoutMillis = 5_000) { onAllNodes(hasText("Words read")).fetchSemanticsNodes().isNotEmpty() }
+        System.getenv("STATS_PHONE_SCREENSHOT")?.let { path ->
+            waitForIdle()
+            ImageIO.write(onRoot().captureToImage().toAwtImage(), "png", File(path))
+        }
+        val top = onAllNodes(hasText("Words read")).fetchSemanticsNodes().first().positionInRoot.y
+        assertTrue(top < 45f, "the first figure starts under the bar, not after an empty heading: $top")
     }
 
     @Test

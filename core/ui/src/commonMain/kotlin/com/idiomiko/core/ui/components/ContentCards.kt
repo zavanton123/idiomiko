@@ -80,10 +80,12 @@ fun ScreenHeader(
     crumbs: List<Crumb> = emptyList(),
     titleOnCompact: Boolean = false,
     onBack: (() -> Unit)? = null,
-    actions: @Composable RowScope.() -> Unit = {},
+    actions: @Composable RowScope.() -> Unit = NoHeaderActions,
 ) {
     val compact = LocalWindowWidth.current.isCompact
     val colors = MaterialTheme.colorScheme
+    // A phone's bar holds the title: with nothing else to show, the header takes no room, not even the page's gap after it.
+    if (compact && !titleOnCompact && subtitle == null && crumbs.isEmpty() && actions === NoHeaderActions) return
     // A phone's bar holds the title; a subtitle alone moves up under it, so it reads as the title's and not the content's.
     val underBar = compact && !titleOnCompact && crumbs.isEmpty() && subtitle != null
     Column(Modifier.fillMaxWidth().then(if (underBar) Modifier.pullUp(AppSpacing.l) else Modifier)) {
@@ -126,6 +128,9 @@ fun ScreenHeader(
         }
     }
 }
+
+/** A [ScreenHeader] with no actions of its own. */
+private val NoHeaderActions: @Composable RowScope.() -> Unit = {}
 
 /** How big a [CardHeader] is: [Dense] on phone cards, [Card] on cards, [Large] heading a column or a page's summary. */
 enum class CardHeaderSize(internal val tile: Int, internal val gap: Int) { Dense(44, 14), Card(48, 16), Large(56, 16) }
