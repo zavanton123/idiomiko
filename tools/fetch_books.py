@@ -33,6 +33,7 @@ Usage: python3 tools/fetch_books.py --language pt [--only id,id...]
 """
 import argparse
 import hashlib
+import html
 import io
 import json
 import os
@@ -56,7 +57,7 @@ LANGUAGE = "pt"  # the pack's language, set by main() from the manifest
 def fetch(url, retries=4):
     """Through curl, whose certificate store is the system's; the Wikimedia sites want a User-Agent."""
     for attempt in range(retries):
-        result = subprocess.run(["curl", "-sS", "-L", "-m", "90", "-A", USER_AGENT, url], capture_output=True)
+        result = subprocess.run(["curl", "-sS", "-f", "-L", "-m", "90", "-A", USER_AGENT, url], capture_output=True)
         if result.returncode == 0 and result.stdout:
             return result.stdout
         if attempt == retries - 1:
@@ -154,7 +155,7 @@ def wiki_page_text(site, page, heading=True):
     text = parser.text()
     if not heading:
         return text
-    title = re.sub(r"<[^>]+>", "", reply["parse"].get("displaytitle") or page).split("/")[-1].strip()
+    title = html.unescape(re.sub(r"<[^>]+>", "", reply["parse"].get("displaytitle") or page)).split("/")[-1].strip()
     if text.split("\n", 1)[0].strip().casefold() == title.casefold():
         return text
     return f"{title}\n\n{text}"
