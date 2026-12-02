@@ -197,18 +197,6 @@ class BackupTest {
         assertEquals("cat", kot.translation)
     }
 
-    @Test
-    fun backupsMadeBeforeTheRenameAreRestored() = runBlocking<Unit> {
-        val env = Env()
-        val language = env.languages.save(Language(name = "Polish"))
-        env.service.save(env.service.findOrNew(language, "pies").copy(status = TermStatus.NEW_1, statusExplicitlySet = true, translation = "dog"))
-        val file = env.backups.read(env.backups.create().name)
-
-        val former = edited(file, "UPDATE backup_info SET value = 'tayra-languages-backup-1' WHERE key = 'format'")
-        env.backups.restore(env.backups.import(former).name)
-        assertEquals("dog", env.terms.findByTextLc(language, "pies")?.translation)
-    }
-
     private fun edited(file: ByteArray, vararg statements: String): ByteArray {
         val copy = File.createTempFile("idiomiko-edited", ".sqlite")
         copy.writeBytes(file)

@@ -152,7 +152,7 @@ class BackupRepositoryImpl(
             ) + dataTables.map { SqliteQuery("PRAGMA table_info(${quoted(it)})", 2) },
         )
         val info = results[0].associate { it[0]!! to it[1]!! }
-        if (info[INFO_FORMAT] !in FORMATS) throw BackupException(notABackup)
+        if (info[INFO_FORMAT] != FORMAT) throw BackupException(notABackup)
         val schema = info[INFO_SCHEMA]?.toLongOrNull() ?: throw BackupException(notABackup)
         if (schema > IdiomikoDatabase.Schema.version) throw BackupException("This backup was made by a newer version of Idiomiko; update the app to restore it")
         val createdAt = info[INFO_CREATED_AT]?.toLongOrNull()?.let(Instant::fromEpochMilliseconds) ?: throw BackupException(notABackup)
@@ -197,11 +197,9 @@ class BackupRepositoryImpl(
     private companion object {
         const val PREFIX = "idiomiko-backup-"
         const val EXTENSION = ".sqlite"
-        // Backups made under the app's former name, Tayra Languages, are still listed and restored.
-        val NAME = Regex("""(?:idiomiko|tayra)-backup-(\d{4})-(\d{2})-(\d{2})_(\d{2})-(\d{2})-(\d{2})\.sqlite""")
+        val NAME = Regex("""idiomiko-backup-(\d{4})-(\d{2})-(\d{2})_(\d{2})-(\d{2})-(\d{2})\.sqlite""")
         const val SQLITE_HEADER = "SQLite format 3"
         const val FORMAT = "idiomiko-backup-1"
-        val FORMATS = setOf(FORMAT, "tayra-languages-backup-1")
         const val INFO_TABLE = "backup_info"
         const val SETTINGS_TABLE = "backup_settings"
         const val INFO_FORMAT = "format"
