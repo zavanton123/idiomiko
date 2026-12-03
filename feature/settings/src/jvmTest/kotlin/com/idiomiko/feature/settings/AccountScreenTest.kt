@@ -129,10 +129,11 @@ class AccountScreenTest {
     private lateinit var runner: SyncRunner
 
     /** A library that holds changes not sent yet while [unsent], until it syncs. */
-    private class FakeSync(var combining: Boolean = false, unsent: Boolean = false, private val synced: Instant? = null) : LibrarySync {
+    private class FakeSync(var combining: Boolean = false, unsent: Boolean = false, private val synced: Instant? = null, var refusal: AccountProblem? = null) : LibrarySync {
         var syncs = 0
         val unsentNow = MutableStateFlow(unsent)
         override suspend fun syncNow(progress: (SyncProgress) -> Unit): SyncSummary {
+            refusal?.let { throw AccountException(it, "Sync needs an active subscription") }
             syncs++; combining = false; unsentNow.value = false; return SyncSummary(sent = 3, received = 5, changed = 2)
         }
         override suspend fun needsCombining() = combining
@@ -670,6 +671,20 @@ class AccountScreenTest {
         assertEquals(1, sync.syncs)
         onNodeWithText("Last synced just now").assertExists()
         onNodeWithText("This device is in sync").assertExists()
+    }
+
+    /** The account refusing to sync without a subscription pauses sync: no failure, and the way to sync again. */
+    @Test
+    fun aSyncRefusedForWantOfASubscriptionPauses() = runDesktopComposeUiTest(width = 1586, height = 1150) {
+        val accounts = FakeAccounts(active = false, checkoutUrl = "https://idiomiko.com/checkout?account=u1").apply { signedIn.value = "reader@example.com"; confirmed = true }
+        val sync = FakeSync(refusal = AccountProblem.SUBSCRIPTION_REQUIRED)
+        show(accounts, sync = sync)
+        waitUntil(timeoutMillis = 5_000) { onAllNodesWithTag("account-sync-now").fetchSemanticsNodes().isNotEmpty() }
+        onNodeWithTag("account-sync-now").performClick()
+        waitUntil(timeoutMillis = 5_000) { onAllNodesWithText("Sync paused: needs a subscription").fetchSemanticsNodes().isNotEmpty() }
+        onNodeWithText("Sync is for Idiomiko Sync subscribers. Choose a plan below to sync again.").assertExists()
+        onNodeWithText("Sync failed").assertDoesNotExist()
+        save("ACCOUNT_SCREENSHOT", "-paused")
     }
 
     @Test

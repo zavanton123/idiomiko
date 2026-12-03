@@ -36,7 +36,12 @@ class SyncRunnerTest {
             syncs++
             return SyncSummary(0, 0, 0)
         }
-        override suspend fun needsCombining() = combining
+        /** The account refuses even to say whether the libraries would combine, as one without a subscription does. */
+        var checkFailsWith: AccountProblem? = null
+        override suspend fun needsCombining(): Boolean {
+            checkFailsWith?.let { throw AccountException(it, "No") }
+            return combining
+        }
         var before: Instant? = null
         override fun lastSynced() = before
     }
@@ -139,5 +144,17 @@ class SyncRunnerTest {
         assertTrue(env.runner.syncNow() is SyncResult.Done, "the next sync runs afresh")
         assertEquals(2, env.sync.started)
         assertNull(env.runner.status.value.problem)
+    }
+
+    /** A refusal before the sync starts, while checking for another library, is the sync's problem as one during it is. */
+    @Test
+    fun aRefusalWhileCheckingForAnotherLibraryIsSaid() = runTest {
+        val env = Env(this)
+        env.sync.checkFailsWith = AccountProblem.SUBSCRIPTION_REQUIRED
+        val failed = runCatching { env.runner.syncNow() }.exceptionOrNull() as AccountException
+        assertEquals(AccountProblem.SUBSCRIPTION_REQUIRED, failed.problem)
+        assertEquals(AccountProblem.SUBSCRIPTION_REQUIRED, env.runner.status.value.problem)
+        assertFalse(env.runner.status.value.running)
+        assertEquals(0, env.sync.started)
     }
 }

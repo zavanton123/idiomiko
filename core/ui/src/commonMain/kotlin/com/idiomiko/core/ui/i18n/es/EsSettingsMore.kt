@@ -420,4 +420,7 @@ internal val esSettingsMore: Map<String, String> = mapOf(
     "Cancel any time" to "Cancela cuando quieras",
     "Current plan" to "Plan actual",
     "Sync is available to Idiomiko Sync subscribers. Your subscription is managed on the Idiomiko website." to "La sincronización está disponible para los suscriptores de Idiomiko Sync. Tu suscripción se gestiona en el sitio web de Idiomiko.",
+    // Sync paused for want of a subscription (SignedInCards.kt, SyncEntry.kt)
+    "Sync paused: needs a subscription" to "Sincronización en pausa: necesita una suscripción",
+    "Sync is for Idiomiko Sync subscribers. Choose a plan below to sync again." to "La sincronización es para los suscriptores de Idiomiko Sync. Elige un plan abajo para volver a sincronizar.",
 )

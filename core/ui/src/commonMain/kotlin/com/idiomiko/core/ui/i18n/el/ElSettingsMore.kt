@@ -420,4 +420,7 @@ internal val elSettingsMore: Map<String, String> = mapOf(
     "Cancel any time" to "Ακύρωση οποιαδήποτε στιγμή",
     "Current plan" to "Τρέχον πρόγραμμα",
     "Sync is available to Idiomiko Sync subscribers. Your subscription is managed on the Idiomiko website." to "Ο συγχρονισμός είναι διαθέσιμος για τους συνδρομητές του Idiomiko Sync. Τη συνδρομή σας τη διαχειρίζεστε στον ιστότοπο του Idiomiko.",
+    // Sync paused for want of a subscription (SignedInCards.kt, SyncEntry.kt)
+    "Sync paused: needs a subscription" to "Ο συγχρονισμός σε παύση: χρειάζεται συνδρομή",
+    "Sync is for Idiomiko Sync subscribers. Choose a plan below to sync again." to "Ο συγχρονισμός είναι για τους συνδρομητές του Idiomiko Sync. Επιλέξτε ένα πρόγραμμα παρακάτω για να συγχρονίσετε ξανά.",
 )

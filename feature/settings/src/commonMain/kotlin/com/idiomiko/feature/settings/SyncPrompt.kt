@@ -21,6 +21,7 @@ import com.idiomiko.core.domain.account.SyncPhase
 import com.idiomiko.core.domain.account.SyncProgress
 import com.idiomiko.core.domain.account.SyncResult
 import com.idiomiko.core.domain.account.SyncRunner
+import com.idiomiko.core.domain.account.SyncStatus
 import com.idiomiko.core.domain.account.SyncSummary
 import com.idiomiko.core.ui.components.AppDialog
 import com.idiomiko.core.ui.components.AppSpinner
@@ -57,6 +58,8 @@ data class SyncPromptState(
     val lastSynced: Instant? = null,
     /** The last sync did not finish. */
     val lastFailed: Boolean = false,
+    /** The account refused the last sync for want of a subscription. */
+    val paused: Boolean = false,
     /** This device holds changes not sent yet; taken as so until it is known. */
     val unsent: Boolean = true,
     val summary: SyncSummary? = null,
@@ -77,7 +80,7 @@ class SyncPromptViewModel(private val sync: SyncRunner, private val accounts: Ac
 
     init {
         viewModelScope.launch {
-            sync.status.collect { s -> _state.update { it.copy(running = s.running, progress = s.progress, lastSynced = s.lastSynced ?: it.lastSynced, lastFailed = s.problem != null) } }
+            sync.status.collect { s -> _state.update { it.copy(running = s.running, progress = s.progress, lastSynced = s.lastSynced ?: it.lastSynced, lastFailed = s.problem != null && !s.paused, paused = s.paused) } }
         }
         viewModelScope.launch { accounts.signedIn.collect { email -> _state.update { it.copy(signedIn = email != null) } } }
         viewModelScope.launch { sync.combined.collect { done -> _state.update { it.copy(combinedUnseen = done) } } }
@@ -203,6 +206,9 @@ internal fun SyncDialog(state: SyncPromptState, actions: SyncPromptViewModel?, o
         },
     )
 }
+
+/** The account refused the last sync for want of a subscription: sync waits for one rather than failing. */
+internal val SyncStatus.paused: Boolean get() = problem == AccountProblem.SUBSCRIPTION_REQUIRED
 
 /** Problems the account page explains and solves, rather than trying again. */
 private val ACCOUNT_PROBLEMS = setOf(AccountProblem.SIGNED_OUT, AccountProblem.SUBSCRIPTION_REQUIRED, AccountProblem.NOT_SET_UP)

@@ -35,9 +35,10 @@ import kotlin.time.Instant
 
 /**
  * Syncing from anywhere in the app: whether a sync is under way, when this device last synced, whether
- * the last sync failed, whether it holds changes not sent yet, and asking whether to sync now.
+ * the last sync failed, whether it holds changes not sent yet, and asking whether to sync now. [paused]:
+ * the account refused the last sync for want of a subscription, which is no failure to retry.
  */
-class SyncEntry(val running: Boolean, val lastSynced: Instant? = null, val failed: Boolean = false, val unsent: Boolean = false, val open: () -> Unit)
+class SyncEntry(val running: Boolean, val lastSynced: Instant? = null, val failed: Boolean = false, val unsent: Boolean = false, val paused: Boolean = false, val open: () -> Unit)
 
 /** Provided at the root of the app; null where the build has no account service. */
 val LocalSyncEntry = compositionLocalOf<SyncEntry?> { null }
@@ -45,7 +46,8 @@ val LocalSyncEntry = compositionLocalOf<SyncEntry?> { null }
 /**
  * The wide bar's sync status as a single cloud: green while this device has synced and has nothing left to
  * send; grey while it syncs, before its first sync, after one failed, and as soon as anything changed here is
- * not sent yet. What it means ("Synced 2 minutes ago", "Changes not synced yet", "Syncing…", "Sync failed")
+ * not sent yet, and while the account refuses to sync without a subscription. What it means ("Synced 2 minutes
+ * ago", "Changes not synced yet", "Syncing…", "Sync failed", "Sync paused: needs a subscription")
  * is its tooltip and its description; a click asks whether to sync now.
  */
 @Composable
@@ -61,12 +63,13 @@ internal fun SyncStatusButton(entry: SyncEntry) {
     val synced = entry.lastSynced
     val label = when {
         entry.running -> tr("Syncing…")
+        entry.paused -> tr("Sync paused: needs a subscription")
         entry.failed -> tr("Sync failed")
         synced == null -> tr("Sync")
         entry.unsent -> tr("Changes not synced yet")
         else -> tr("Synced {0}", synced.relativeTo(now))
     }
-    val good = synced != null && !entry.unsent && !entry.running && !entry.failed
+    val good = synced != null && !entry.unsent && !entry.running && !entry.failed && !entry.paused
     AppTooltip(label) {
         Box(
             Modifier.clip(AppShapes.control).clickable(onClickLabel = tr("Sync now"), role = Role.Button, onClick = entry.open)
@@ -77,7 +80,7 @@ internal fun SyncStatusButton(entry: SyncEntry) {
             if (entry.running) AppSpinner(size = SpinnerSize.Small, color = colors.onSurfaceVariant)
             else Icon(
                 when {
-                    entry.failed -> AppIcons.CloudOff
+                    entry.failed || entry.paused -> AppIcons.CloudOff
                     good -> AppIcons.CloudDone
                     else -> AppIcons.Cloud
                 },

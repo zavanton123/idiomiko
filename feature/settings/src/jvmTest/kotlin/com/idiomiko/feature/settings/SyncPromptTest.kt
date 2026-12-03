@@ -75,7 +75,7 @@ class SyncPromptTest {
         override suspend fun signInWith(provider: SignInProvider, idToken: String): AccountInfo = error("not here")
     }
 
-    private class Sync(var combining: Boolean = false, var failing: Boolean = false, val hold: CompletableDeferred<Unit>? = null) : LibrarySync {
+    private class Sync(var combining: Boolean = false, var failing: Boolean = false, val hold: CompletableDeferred<Unit>? = null, var refusal: AccountProblem? = null) : LibrarySync {
         var syncs = 0
         /** What this device holds unsent; a sync that finishes sends it all. */
         val pending = MutableStateFlow(false)
@@ -87,6 +87,7 @@ class SyncPromptTest {
             progress(SyncProgress(SyncPhase.SENDING, 12_000, 47_480))
             hold?.await()
             if (failing) throw AccountException(AccountProblem.OFFLINE, "No connection")
+            refusal?.let { throw AccountException(it, "Sync needs an active subscription") }
             syncs++
             pending.value = false
             return SyncSummary(sent = 3, received = 5, changed = 2)
@@ -103,7 +104,7 @@ class SyncPromptTest {
         setContent {
             val state by viewModel.state.collectAsStateWithLifecycle()
             IdiomikoTheme {
-                CompositionLocalProvider(LocalSyncEntry provides SyncEntry(state.running, state.lastSynced, state.lastFailed, state.unsent, viewModel::open)) {
+                CompositionLocalProvider(LocalSyncEntry provides SyncEntry(state.running, state.lastSynced, state.lastFailed, state.unsent, state.paused, viewModel::open)) {
                     AppTopBar(title = "Home", onNavigate = {})
                 }
                 SyncPrompt(viewModel, onOpenAccount = { accountOpened++ })
@@ -217,6 +218,22 @@ class SyncPromptTest {
         onNodeWithText("Try again").performClick()
         waitUntil(timeoutMillis = 5_000) { onAllNodesWithTag("sync-summary").fetchSemanticsNodes().isNotEmpty() }
         assertEquals(1, sync.syncs)
+    }
+
+    /** A sync refused for want of a subscription is no failure: the bar says sync is paused, until a sync goes through. */
+    @Test
+    fun theBarSaysSyncIsPausedWithoutASubscription() = runDesktopComposeUiTest(width = 1600, height = 900) {
+        val sync = Sync(refusal = AccountProblem.SUBSCRIPTION_REQUIRED)
+        val viewModel = showBar(Accounts("reader@example.com"), sync)
+        onNodeWithTag("sync-button").performClick()
+        onNodeWithTag("sync-confirm").performClick()
+        waitUntil(timeoutMillis = 5_000) { onAllNodesWithContentDescription("Sync paused: needs a subscription").fetchSemanticsNodes().isNotEmpty() }
+        assertEquals(0, onAllNodesWithContentDescription("Sync failed").fetchSemanticsNodes().size)
+        viewModel.close()
+        sync.refusal = null
+        viewModel.open()
+        onNodeWithTag("sync-confirm").performClick()
+        waitUntil(timeoutMillis = 5_000) { onAllNodesWithContentDescription("Synced just now").fetchSemanticsNodes().isNotEmpty() }
     }
 
     @Test

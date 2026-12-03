@@ -90,7 +90,7 @@ class SyncRunner(
             current.value = pass
             try {
                 pass.complete(
-                    if (!combine && sync.needsCombining()) {
+                    if (!combine && needsCombining()) {
                         _status.update { it.copy(waitingToCombine = true) }
                         SyncResult.NeedsCombining
                     } else SyncResult.Done(run()),
@@ -102,6 +102,14 @@ class SyncRunner(
             }
         }
         return pass.await()
+    }
+
+    /** Whether the sync would combine two libraries; the account refusing to say, as one without a subscription, is the sync's problem too. */
+    private suspend fun needsCombining(): Boolean = try {
+        sync.needsCombining()
+    } catch (e: AccountException) {
+        _status.update { it.copy(problem = e.problem) }
+        throw e
     }
 
     private suspend fun run(): SyncSummary {

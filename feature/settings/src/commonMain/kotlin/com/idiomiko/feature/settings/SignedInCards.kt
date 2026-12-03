@@ -143,10 +143,11 @@ private fun signInMethods(account: AccountInfo?): String? {
 }
 
 /** What the sync card says, the most pressing first. */
-private enum class SyncShown { SYNCING, FAILED, UNSENT, SYNCED }
+private enum class SyncShown { SYNCING, PAUSED, FAILED, UNSENT, SYNCED }
 
 private fun AccountUiState.syncShown(): SyncShown = when {
     sync.running || busy == AccountTask.SYNCING -> SyncShown.SYNCING
+    sync.paused -> SyncShown.PAUSED
     sync.problem != null -> SyncShown.FAILED
     unsent -> SyncShown.UNSENT
     else -> SyncShown.SYNCED
@@ -172,13 +173,16 @@ private fun SyncCard(state: AccountUiState, actions: AccountViewModel?, modifier
     }
 }
 
-/** Whether everything is synced, what is not sent yet, the sync under way or why the last one failed, and when it last synced. */
+/**
+ * Whether everything is synced, what is not sent yet, the sync under way, that sync waits for a subscription
+ * or why the last one failed, and when it last synced.
+ */
 @Composable
 private fun SyncStatusPanel(state: AccountUiState, shown: SyncShown) {
     val colors = MaterialTheme.colorScheme
     val tint = when (shown) {
         SyncShown.SYNCED -> StatusTints.ok
-        SyncShown.UNSENT -> StatusTints.warning
+        SyncShown.UNSENT, SyncShown.PAUSED -> StatusTints.warning
         SyncShown.FAILED -> colors.error
         SyncShown.SYNCING -> colors.primary
     }
@@ -186,6 +190,8 @@ private fun SyncStatusPanel(state: AccountUiState, shown: SyncShown) {
         SyncShown.SYNCED -> tr("Everything is synced") to null
         SyncShown.UNSENT -> tr("Changes not sent yet") to tr("Sync to send what changed on this device.")
         SyncShown.SYNCING -> tr("Syncing…") to (state.sync.progress?.let(::progressLine) ?: tr("Bringing your library up to date."))
+        SyncShown.PAUSED -> tr("Sync paused: needs a subscription") to
+            if (state.storeBuild) storeNote() else tr("Sync is for Idiomiko Sync subscribers. Choose a plan below to sync again.")
         SyncShown.FAILED -> {
             val problem = state.sync.problem!!
             tr("Sync failed") to listOfNotNull(problemTitle(problem, null), problemMessage(problem, null)).joinToString("\n")
