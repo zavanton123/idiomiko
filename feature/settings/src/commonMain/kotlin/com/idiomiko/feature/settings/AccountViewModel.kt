@@ -259,6 +259,7 @@ class AccountViewModel(
     }
 
     private fun subscribed() {
+        sync.subscriptionActive()
         requests.checkoutDone()
         _state.update { it.copy(done = AccountDone.SUBSCRIBED) }
     }
@@ -297,6 +298,7 @@ class AccountViewModel(
             it.copy(signedIn = accounts.signedIn.value, account = account, storeAvailable = subscriptions != null)
         }
         if (requests.awaitingCheckout) if (account.plan.active) subscribed() else watchCheckout()
+        else if (account.plan.active) sync.subscriptionActive()
         // The store answers in its own time, and one that cannot be reached leaves the page without plans to buy.
         val store = subscriptions ?: return
         if (account.plan.active) return _state.update { it.copy(products = emptyList()) }

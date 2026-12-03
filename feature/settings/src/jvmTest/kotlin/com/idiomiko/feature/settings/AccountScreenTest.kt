@@ -587,6 +587,26 @@ class AccountScreenTest {
         onNodeWithTag("account-subscribe").assertDoesNotExist()
     }
 
+    /** A lapsed subscription renewed: the sync the account refused runs again by itself once the page reads the plan, and nothing stays paused. */
+    @Test
+    fun aRefusedSyncResumesOnceThePlanIsActiveAgain() = runDesktopComposeUiTest(width = 1586, height = 1150) {
+        val accounts = FakeAccounts(active = false).apply { signedIn.value = "reader@example.com"; confirmed = true }
+        val sync = FakeSync(unsent = true, refusal = AccountProblem.SUBSCRIPTION_REQUIRED)
+        val viewModel = show(accounts, sync = sync)
+        waitUntil(timeoutMillis = 5_000) { onAllNodesWithTag("account-sync-now").fetchSemanticsNodes().isNotEmpty() }
+        onNodeWithTag("account-sync-now").performClick()
+        waitUntil(timeoutMillis = 5_000) { onAllNodesWithTag("subscription-needed").fetchSemanticsNodes().isNotEmpty() }
+        onNodeWithText("Not now").performClick()
+        onNodeWithText("Sync paused: needs a subscription").assertExists()
+
+        accounts.active = true
+        sync.refusal = null
+        viewModel.reload()
+        waitUntil(timeoutMillis = 5_000) { onAllNodesWithText("Everything is synced").fetchSemanticsNodes().isNotEmpty() }
+        assertEquals(1, sync.syncs)
+        onNodeWithText("Sync paused: needs a subscription").assertDoesNotExist()
+    }
+
     /** A subscriber sees their plan marked, until when it runs, and where to manage it. */
     @Test
     fun aSubscribersPlanSaysUntilWhenItRuns() = runDesktopComposeUiTest(width = 1586, height = 1900) {

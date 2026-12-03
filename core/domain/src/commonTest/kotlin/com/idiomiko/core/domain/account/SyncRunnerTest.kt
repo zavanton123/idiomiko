@@ -157,4 +157,26 @@ class SyncRunnerTest {
         assertFalse(env.runner.status.value.running)
         assertEquals(0, env.sync.started)
     }
+
+    /** Once the account has a subscription again, a sync it refused for want of one runs again by itself; nothing else does. */
+    @Test
+    fun aSyncRefusedForWantOfASubscriptionResumesOnceTheAccountHasOne() = runTest {
+        val sync = Sync()
+        val runner = SyncRunner(sync, scope = backgroundScope)
+        runner.subscriptionActive()
+        runCurrent()
+        assertEquals(0, sync.started, "nothing was refused")
+
+        sync.failWith = AccountProblem.SUBSCRIPTION_REQUIRED
+        runCatching { runner.syncNow() }
+        assertEquals(AccountProblem.SUBSCRIPTION_REQUIRED, runner.status.value.problem)
+        sync.failWith = null
+        runner.subscriptionActive()
+        runCurrent()
+        assertEquals(1, sync.syncs)
+        assertNull(runner.status.value.problem)
+        runner.subscriptionActive()
+        runCurrent()
+        assertEquals(2, sync.started, "once")
+    }
 }
