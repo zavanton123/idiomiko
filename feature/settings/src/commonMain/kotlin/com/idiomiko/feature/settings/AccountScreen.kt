@@ -115,7 +115,7 @@ private fun SubscriptionQuestion(state: AccountUiState, actions: AccountViewMode
     SubscriptionNeededDialog(
         state.storeBuild,
         onSeePlans = { actions?.seePlans() },
-        onSubscribe = checkout?.let { url -> { actions?.subscriptionSeen(); uri.openUri(url) } },
+        onSubscribe = checkout?.let { url -> { actions?.subscriptionSeen(); actions?.checkoutOpened(); uri.openUri(url) } },
         onDismiss = { actions?.subscriptionSeen() },
     )
 }

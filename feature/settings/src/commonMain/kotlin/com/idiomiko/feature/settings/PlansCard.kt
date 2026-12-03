@@ -104,7 +104,7 @@ internal fun PlansCard(state: AccountUiState, actions: AccountViewModel?) {
                 }
             }
         }
-        if (state.storeBuild) StorePlanNote(state, actions) else WebPlanActions(state)
+        if (state.storeBuild) StorePlanNote(state, actions) else WebPlanActions(state, actions)
     }
 }
 
@@ -117,14 +117,14 @@ private fun StorePlanNote(state: AccountUiState, actions: AccountViewModel?) {
 
 /** Subscribing in the browser while the account has no subscription, and managing one bought on the web or in a store. */
 @Composable
-private fun WebPlanActions(state: AccountUiState) {
+private fun WebPlanActions(state: AccountUiState, actions: AccountViewModel?) {
     val plan = state.account?.plan ?: return
     val checkout = plan.checkoutUrl.takeIf { !plan.active }
     if (checkout == null && plan.manageUrl == null) return
     val uri = LocalUriHandler.current
     Column(verticalArrangement = Arrangement.spacedBy(AppSpacing.s)) {
         Row(horizontalArrangement = Arrangement.spacedBy(AppSpacing.m), verticalAlignment = Alignment.CenterVertically) {
-            checkout?.let { url -> PrimaryButton(tr("Subscribe"), onClick = { uri.openUri(url) }, modifier = Modifier.testTag("account-subscribe")) }
+            checkout?.let { url -> PrimaryButton(tr("Subscribe"), onClick = { actions?.checkoutOpened(); uri.openUri(url) }, modifier = Modifier.testTag("account-subscribe")) }
             plan.manageUrl?.let { url -> SecondaryButton(tr("Manage subscription"), onClick = { uri.openUri(url) }, modifier = Modifier.testTag("account-manage")) }
         }
         if (checkout != null) {

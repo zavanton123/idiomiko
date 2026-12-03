@@ -13,6 +13,11 @@ import com.idiomiko.core.ui.theme.AppSpacing
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
+import kotlin.time.Clock
+import kotlin.time.Duration
+import kotlin.time.Duration.Companion.minutes
+import kotlin.time.Duration.Companion.seconds
+import kotlin.time.Instant
 
 /**
  * Said once for each sync the reader asked for that the account refused for want of a subscription. The
@@ -51,8 +56,11 @@ internal fun SubscriptionNeededDialog(storeBuild: Boolean, onSeePlans: () -> Uni
     )
 }
 
-/** What the rest of the app asks of the account page: to show its plans once it opens. */
-class AccountRequests {
+/**
+ * What the rest of the app asks of the account page: to show its plans once it opens, and to read the plan
+ * again every [checkPlanEvery] after the web checkout was opened, until it is active or [CHECKOUT_WAIT] has passed.
+ */
+class AccountRequests(private val clock: Clock = Clock.System, val checkPlanEvery: Duration = 5.seconds) {
     private val _showPlans = MutableStateFlow(false)
     val showPlans: StateFlow<Boolean> = _showPlans.asStateFlow()
 
@@ -63,4 +71,20 @@ class AccountRequests {
     fun plansShown() {
         _showPlans.value = false
     }
+
+    private var checkoutOpenedAt: Instant? = null
+
+    fun checkoutOpened() {
+        checkoutOpenedAt = clock.now()
+    }
+
+    /** The checkout was opened a short while ago, and the plan has not turned active since. */
+    val awaitingCheckout: Boolean get() = checkoutOpenedAt?.let { clock.now() - it < CHECKOUT_WAIT } == true
+
+    fun checkoutDone() {
+        checkoutOpenedAt = null
+    }
 }
+
+/** Long enough to fill in the checkout and for the payment to reach the account service. */
+private val CHECKOUT_WAIT = 20.minutes

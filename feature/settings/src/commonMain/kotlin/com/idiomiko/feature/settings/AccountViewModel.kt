@@ -29,6 +29,8 @@ import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.flow.distinctUntilChanged
 import kotlinx.coroutines.flow.map
 import kotlinx.coroutines.flow.update
+import kotlinx.coroutines.Job
+import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
 
 /** What the account page shows. */
@@ -229,6 +231,38 @@ class AccountViewModel(
         _state.update { it.copy(showPlans = false) }
     }
 
+    /** The checkout opened in the browser: the plan is read again until the subscription arrives, so sync works at once. */
+    fun checkoutOpened() {
+        requests.checkoutOpened()
+        watchCheckout()
+    }
+
+    private var checkout: Job? = null
+
+    private fun watchCheckout() {
+        if (checkout?.isActive == true) return
+        checkout = viewModelScope.launch {
+            while (requests.awaitingCheckout) {
+                delay(requests.checkPlanEvery)
+                val account = try {
+                    accounts.account()
+                } catch (e: CancellationException) {
+                    throw e
+                } catch (_: Exception) {
+                    // Offline for a moment, or signed out meanwhile: the next look tells.
+                    continue
+                }
+                _state.update { it.copy(account = account) }
+                if (account.plan.active) return@launch subscribed()
+            }
+        }
+    }
+
+    private fun subscribed() {
+        requests.checkoutDone()
+        _state.update { it.copy(done = AccountDone.SUBSCRIBED) }
+    }
+
     fun deleteAccount() = work(AccountTask.DELETING) {
         accounts.deleteAccount()
         _state.update { it.signedOut().copy(done = AccountDone.ACCOUNT_DELETED) }
@@ -262,6 +296,7 @@ class AccountViewModel(
         _state.update {
             it.copy(signedIn = accounts.signedIn.value, account = account, storeAvailable = subscriptions != null)
         }
+        if (requests.awaitingCheckout) if (account.plan.active) subscribed() else watchCheckout()
         // The store answers in its own time, and one that cannot be reached leaves the page without plans to buy.
         val store = subscriptions ?: return
         if (account.plan.active) return _state.update { it.copy(products = emptyList()) }

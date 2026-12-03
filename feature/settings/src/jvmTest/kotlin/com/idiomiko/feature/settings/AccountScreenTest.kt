@@ -64,6 +64,7 @@ import androidx.compose.ui.test.assertTextContains
 import androidx.compose.ui.test.assertTextEquals
 import kotlin.test.assertEquals
 import kotlin.test.assertTrue
+import kotlin.time.Duration.Companion.milliseconds
 import kotlin.time.Duration.Companion.minutes
 import kotlin.time.Instant
 
@@ -74,7 +75,7 @@ class AccountScreenTest {
     /** One account with this password, its email not confirmed until the code 123456 is given. */
     private class FakeAccounts(
         override val available: Boolean = true,
-        val active: Boolean = true,
+        var active: Boolean = true,
         val checkoutUrl: String? = null,
         val manageUrl: String? = null,
         val activeUntil: Instant? = Instant.parse("2027-01-31T12:00:00Z"),
@@ -156,10 +157,12 @@ class AccountScreenTest {
 
     private fun ComposeUiTest.show(
         accounts: FakeAccounts, sync: LibrarySync = FakeSync(), store: StorePurchases? = null, identity: IdentitySignIn? = null, knownWords: Int? = null,
-        storeBuild: Boolean = false,
+        storeBuild: Boolean = false, requests: AccountRequests = AccountRequests(),
     ): AccountViewModel {
         runner = SyncRunner(sync)
-        val viewModel = AccountViewModel(accounts, runner, store?.let { Subscriptions(it, accounts) }, identity, knownWords?.let { flowOf(it) } ?: emptyFlow(), storeBuild = storeBuild)
+        val viewModel = AccountViewModel(
+            accounts, runner, store?.let { Subscriptions(it, accounts) }, identity, knownWords?.let { flowOf(it) } ?: emptyFlow(), storeBuild = storeBuild, requests = requests,
+        )
         setContent {
             CompositionLocalProvider(LocalUriHandler provides object : UriHandler { override fun openUri(uri: String) { opened += uri } }) {
                 IdiomikoTheme { ProvideWindowWidth { AccountScreen(onNavigate = {}, onBack = {}, viewModel = viewModel) } }
@@ -565,6 +568,23 @@ class AccountScreenTest {
         onNodeWithTag("account-subscribe").performScrollTo().performClick()
         assertEquals(listOf("https://idiomiko.com/checkout?account=u1"), opened)
         save("ACCOUNT_SCREENSHOT", "-plans")
+    }
+
+    /** Back from the checkout, the plan is read again until the subscription arrives, which may take a while: sync is on without a restart. */
+    @Test
+    fun afterTheCheckoutThePlanIsReadAgainUntilItIsActive() = runDesktopComposeUiTest(width = 1586, height = 1900) {
+        val accounts = FakeAccounts(active = false, checkoutUrl = "https://idiomiko.com/checkout?account=u1").apply { signedIn.value = "reader@example.com"; confirmed = true }
+        show(accounts, requests = AccountRequests(checkPlanEvery = 100.milliseconds))
+        waitUntil(timeoutMillis = 5_000) { onAllNodesWithTag("account-subscribe").fetchSemanticsNodes().isNotEmpty() }
+        onNodeWithTag("account-subscribe").performScrollTo().performClick()
+        assertEquals(listOf("https://idiomiko.com/checkout?account=u1"), opened)
+        Thread.sleep(300)
+        onNode(hasTestTag("plan-current") and hasAnyAncestor(hasTestTag("plan-free"))).assertExists()
+        // The payment reaches the account service a little later.
+        accounts.active = true
+        waitUntil(timeoutMillis = 5_000) { onAllNodesWithText("Thank you: sync is on").fetchSemanticsNodes().isNotEmpty() }
+        onNode(hasTestTag("plan-current") and hasAnyAncestor(hasTestTag("plan-sync"))).assertExists()
+        onNodeWithTag("account-subscribe").assertDoesNotExist()
     }
 
     /** A subscriber sees their plan marked, until when it runs, and where to manage it. */

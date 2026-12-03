@@ -144,6 +144,12 @@ class SyncPromptViewModel(
         }
     }
 
+    /** The checkout opened in the browser: the account page beneath it reads the plan again until the subscription arrives. */
+    fun checkoutOpened() {
+        requests.checkoutOpened()
+        close()
+    }
+
     /** Leads to the plans on the account page, which shows them once it opens. */
     fun seePlans() {
         requests.showPlans()
@@ -186,8 +192,7 @@ fun SyncPrompt(viewModel: SyncPromptViewModel, onOpenAccount: () -> Unit) {
         state.subscriptionNeeded -> SubscriptionNeededDialog(
             state.storeBuild,
             onSeePlans = { viewModel.seePlans(); onOpenAccount() },
-            // The account page, under the browser, reads the plan again when the reader comes back.
-            onSubscribe = state.checkoutUrl?.let { url -> { viewModel.close(); onOpenAccount(); uri.openUri(url) } },
+            onSubscribe = state.checkoutUrl?.let { url -> { viewModel.checkoutOpened(); onOpenAccount(); uri.openUri(url) } },
             onDismiss = viewModel::close,
         )
         else -> SyncDialog(state, viewModel, onOpenAccount = { viewModel.close(); onOpenAccount() })
