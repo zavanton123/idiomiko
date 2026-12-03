@@ -413,7 +413,6 @@ internal val ruSettingsMore: Map<String, String> = mapOf(
     "On each of your devices" to "На каждом вашем устройстве",
     "Each device keeps its own library" to "У каждого устройства своя библиотека",
     "{0} a month" to "{0} в месяц",
-    "or {0} a year" to "или {0} в год",
     "Monthly or yearly" to "Помесячно или на год",
     "Everything in Free" to "Всё из бесплатного тарифа",
     "Words, flashcards, progress, texts, playlists and settings the same on all your devices" to "Слова, карточки, прогресс, тексты, плейлисты и настройки одинаковы на всех ваших устройствах",
@@ -430,4 +429,12 @@ internal val ruSettingsMore: Map<String, String> = mapOf(
     "See plans" to "Посмотреть тарифы",
     // Sync given without paying (AccountScreen.kt)
     "Sync is included with this account at no cost." to "Синхронизация входит в этот аккаунт бесплатно.",
+    // Plans with their prices (PlansCard.kt)
+    "Monthly" to "На месяц",
+    "Yearly" to "На год",
+    "{0} a year" to "{0} в год",
+    "Idiomiko Sync, paid monthly" to "Idiomiko Sync с оплатой помесячно",
+    "Idiomiko Sync, paid yearly: save {0}%" to "Idiomiko Sync с оплатой за год: экономия {0} %",
+    "Subscribe monthly" to "Оформить на месяц",
+    "Subscribe yearly" to "Оформить на год",
 )

@@ -413,7 +413,6 @@ internal val frSettingsMore: Map<String, String> = mapOf(
     "On each of your devices" to "Sur chacun de vos appareils",
     "Each device keeps its own library" to "Chaque appareil garde sa propre bibliothèque",
     "{0} a month" to "{0} par mois",
-    "or {0} a year" to "ou {0} par an",
     "Monthly or yearly" to "Mensuel ou annuel",
     "Everything in Free" to "Tout ce qu’offre la formule gratuite",
     "Words, flashcards, progress, texts, playlists and settings the same on all your devices" to "Mots, cartes, progrès, textes, playlists et réglages identiques sur tous vos appareils",
@@ -430,4 +429,12 @@ internal val frSettingsMore: Map<String, String> = mapOf(
     "See plans" to "Voir les formules",
     // Sync given without paying (AccountScreen.kt)
     "Sync is included with this account at no cost." to "La synchronisation est incluse gratuitement avec ce compte.",
+    // Plans with their prices (PlansCard.kt)
+    "Monthly" to "Mensuel",
+    "Yearly" to "Annuel",
+    "{0} a year" to "{0} par an",
+    "Idiomiko Sync, paid monthly" to "Idiomiko Sync, payé chaque mois",
+    "Idiomiko Sync, paid yearly: save {0}%" to "Idiomiko Sync, payé chaque année : {0} % d’économie",
+    "Subscribe monthly" to "S’abonner au mois",
+    "Subscribe yearly" to "S’abonner à l’année",
 )

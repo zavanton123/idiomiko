@@ -413,7 +413,6 @@ internal val elSettingsMore: Map<String, String> = mapOf(
     "On each of your devices" to "Σε καθεμία από τις συσκευές σας",
     "Each device keeps its own library" to "Κάθε συσκευή κρατά τη δική της βιβλιοθήκη",
     "{0} a month" to "{0} τον μήνα",
-    "or {0} a year" to "ή {0} τον χρόνο",
     "Monthly or yearly" to "Μηνιαία ή ετήσια",
     "Everything in Free" to "Όλα όσα έχει το δωρεάν πρόγραμμα",
     "Words, flashcards, progress, texts, playlists and settings the same on all your devices" to "Λέξεις, κάρτες, πρόοδος, κείμενα, λίστες αναπαραγωγής και ρυθμίσεις ίδια σε όλες τις συσκευές σας",
@@ -430,4 +429,12 @@ internal val elSettingsMore: Map<String, String> = mapOf(
     "See plans" to "Δείτε τα προγράμματα",
     // Sync given without paying (AccountScreen.kt)
     "Sync is included with this account at no cost." to "Ο συγχρονισμός περιλαμβάνεται δωρεάν σε αυτόν τον λογαριασμό.",
+    // Plans with their prices (PlansCard.kt)
+    "Monthly" to "Μηνιαίο",
+    "Yearly" to "Ετήσιο",
+    "{0} a year" to "{0} τον χρόνο",
+    "Idiomiko Sync, paid monthly" to "Idiomiko Sync, με μηνιαία πληρωμή",
+    "Idiomiko Sync, paid yearly: save {0}%" to "Idiomiko Sync, με ετήσια πληρωμή: εξοικονομείτε {0}%",
+    "Subscribe monthly" to "Μηνιαία συνδρομή",
+    "Subscribe yearly" to "Ετήσια συνδρομή",
 )

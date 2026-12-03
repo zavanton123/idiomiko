@@ -1,19 +1,20 @@
 package com.idiomiko.feature.settings
 
 import androidx.compose.foundation.background
-import androidx.compose.foundation.relocation.BringIntoViewRequester
-import androidx.compose.foundation.relocation.bringIntoViewRequester
 import androidx.compose.foundation.border
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.IntrinsicSize
 import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.relocation.BringIntoViewRequester
+import androidx.compose.foundation.relocation.bringIntoViewRequester
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Check
 import androidx.compose.material.icons.filled.Star
@@ -32,7 +33,9 @@ import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.semantics.clearAndSetSemantics
 import androidx.compose.ui.semantics.selected
 import androidx.compose.ui.semantics.semantics
+import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
+import com.idiomiko.core.domain.account.PlanPeriod
 import com.idiomiko.core.ui.components.LocalWindowWidth
 import com.idiomiko.core.ui.components.PrimaryButton
 import com.idiomiko.core.ui.components.SecondaryButton
@@ -47,21 +50,32 @@ import com.idiomiko.core.ui.theme.AppSizes
 import com.idiomiko.core.ui.theme.AppSpacing
 import com.idiomiko.core.ui.theme.AppText
 
-/** Idiomiko Sync's prices, said in the desktop and web apps only. They must match Paddle's and https://idiomiko.com/pricing. */
+/**
+ * Idiomiko Sync's prices in US cents, said in the desktop and web apps only. They must match Paddle's and
+ * https://idiomiko.com/pricing.
+ */
 internal object SyncPrices {
-    const val MONTHLY = "$4.99"
-    const val YEARLY = "$39.99"
+    const val MONTHLY_CENTS = 499
+    const val YEARLY_CENTS = 3999
+
+    val monthly: String get() = dollars(MONTHLY_CENTS)
+    val yearly: String get() = dollars(YEARLY_CENTS)
+
+    /** How much a year paid at once saves over twelve months, in whole percent. */
+    val yearlySaving: Int get() = 100 - (YEARLY_CENTS * 100 + MONTHLY_CENTS * 6) / (MONTHLY_CENTS * 12)
+
+    private fun dollars(cents: Int) = "$" + (cents / 100) + "." + (cents % 100).toString().padStart(2, '0')
 }
 
 /**
- * Free beside Idiomiko Sync, monthly or yearly: what each gives, the account's own marked. The desktop and
- * web apps add the prices, subscribing in the browser and managing a subscription bought there; the phone
- * apps, whose stores forbid pointing to another way to pay, only say that sync is for subscribers.
+ * Free beside Idiomiko Sync: what each plan gives, the account's own marked. The desktop and web apps show
+ * Free, Monthly and Yearly with their prices, subscribing in the browser and managing a subscription bought
+ * there; the phone apps, whose stores forbid pointing to another way to pay, show Free beside Idiomiko Sync
+ * and only say that sync is for subscribers.
  */
 @Composable
 internal fun PlansCard(state: AccountUiState, actions: AccountViewModel?) {
     val plan = state.account?.plan
-    val prices = !state.storeBuild
     val view = remember { BringIntoViewRequester() }
     // Asked for once the account is read, as the cards above grow then.
     LaunchedEffect(state.showPlans, plan != null) {
@@ -70,73 +84,97 @@ internal fun PlansCard(state: AccountUiState, actions: AccountViewModel?) {
         actions?.plansShown()
     }
     AccountPart(tr("Plans"), Icons.Default.Star, Modifier.bringIntoViewRequester(view).testTag("account-plans")) {
-        BoxWithConstraints(Modifier.fillMaxWidth()) {
-            val sideBySide = !LocalWindowWidth.current.isCompact && maxWidth >= TILES_SIDE_BY_SIDE
-            val free: @Composable (Modifier) -> Unit = { modifier ->
-                PlanTile(
-                    tr("Free"), current = plan?.active == false, modifier.testTag("plan-free"), alignHeads = sideBySide,
-                    price = if (prices) "$0" to tr("No subscription") else null,
-                    features = listOf(tr("Everything in the app"), tr("On each of your devices"), tr("Each device keeps its own library")),
-                )
-            }
-            val sync: @Composable (Modifier) -> Unit = { modifier ->
-                PlanTile(
-                    SYNC_PLAN, current = plan?.active == true, modifier.testTag("plan-sync"), alignHeads = sideBySide,
-                    price = if (prices) tr("{0} a month", SyncPrices.MONTHLY) to tr("or {0} a year", SyncPrices.YEARLY) else null,
-                    subtitle = tr("Monthly or yearly").takeIf { !prices },
-                    features = listOf(
-                        tr("Everything in Free"),
-                        tr("Words, flashcards, progress, texts, playlists and settings the same on all your devices"),
-                        tr("Cancel any time"),
-                    ),
-                    note = planText(state).takeIf { plan?.active == true },
-                )
-            }
-            if (!sideBySide) {
-                Column(verticalArrangement = Arrangement.spacedBy(AppSpacing.m)) {
-                    free(Modifier)
-                    sync(Modifier)
-                }
-            } else {
-                Row(Modifier.fillMaxWidth().height(IntrinsicSize.Min), horizontalArrangement = Arrangement.spacedBy(AppSpacing.l)) {
-                    free(Modifier.weight(1f).fillMaxHeight())
-                    sync(Modifier.weight(1f).fillMaxHeight())
-                }
-            }
-        }
-        if (state.storeBuild) StorePlanNote(state, actions) else WebPlanActions(state, actions)
+        if (state.storeBuild) StorePlanTiles(state, actions) else WebPlanTiles(state, actions)
     }
 }
 
-/** The phone apps' only word on buying, which names no price, place or way to pay; or the store's own plans, where the app sells them. */
+/** What the free plan gives, and what Idiomiko Sync gives besides. */
+private val freeFeatures: List<String> get() = listOf(tr("Everything in the app"), tr("On each of your devices"), tr("Each device keeps its own library"))
+
+private val syncFeatures: List<String>
+    get() = listOf(tr("Everything in Free"), tr("Words, flashcards, progress, texts, playlists and settings the same on all your devices"), tr("Cancel any time"))
+
+/** Free, Monthly and Yearly with their prices, each paid plan with its way to the checkout while the account has none. */
 @Composable
-private fun StorePlanNote(state: AccountUiState, actions: AccountViewModel?) {
-    if (state.storeAvailable && state.account?.plan?.active == false) return StorePlans(state, actions)
+private fun WebPlanTiles(state: AccountUiState, actions: AccountViewModel?) {
+    val plan = state.account?.plan
+    val uri = LocalUriHandler.current
+    val checkout = plan?.checkoutUrl?.takeIf { !plan.active }
+    val current = when {
+        plan == null -> null
+        !plan.active -> PlanTileKind.FREE
+        plan.period == PlanPeriod.MONTHLY -> PlanTileKind.MONTHLY
+        plan.period == PlanPeriod.YEARLY -> PlanTileKind.YEARLY
+        else -> null
+    }
+    val note = planText(state)
+    val subscribe: (String) -> Unit = { url -> actions?.checkoutOpened(); uri.openUri(url) }
+    PlanTiles(THREE_TILES_SIDE_BY_SIDE) { modifier, alignHeads ->
+        PlanTile(
+            tr("Free"), current == PlanTileKind.FREE, modifier.testTag("plan-free"), alignHeads,
+            price = "$0" to tr("No subscription"), features = freeFeatures,
+        )
+        PlanTile(
+            tr("Monthly"), current == PlanTileKind.MONTHLY, modifier.testTag("plan-monthly"), alignHeads,
+            price = tr("{0} a month", SyncPrices.monthly) to tr("Idiomiko Sync, paid monthly"), features = syncFeatures,
+            note = note.takeIf { current == PlanTileKind.MONTHLY },
+            action = checkout?.let { url -> { SecondaryButton(tr("Subscribe monthly"), onClick = { subscribe(url) }, modifier = Modifier.fillMaxWidth().testTag("account-subscribe-monthly")) } },
+        )
+        PlanTile(
+            tr("Yearly"), current == PlanTileKind.YEARLY, modifier.testTag("plan-yearly"), alignHeads,
+            price = tr("{0} a year", SyncPrices.yearly) to tr("Idiomiko Sync, paid yearly: save {0}%", SyncPrices.yearlySaving), features = syncFeatures,
+            note = note.takeIf { current == PlanTileKind.YEARLY },
+            action = checkout?.let { url -> { PrimaryButton(tr("Subscribe yearly"), onClick = { subscribe(url) }, modifier = Modifier.fillMaxWidth().testTag("account-subscribe-yearly")) } },
+        )
+    }
+    // Sync given at no cost, or a subscription of no known period, belongs to neither paid plan.
+    if (note != null && current == null) PlanNote(note)
+    if (checkout != null) {
+        Text(tr("The checkout opens in your browser. Come back here when it is done."), style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+    }
+    plan?.manageUrl?.let { url -> SecondaryButton(tr("Manage subscription"), onClick = { uri.openUri(url) }, modifier = Modifier.testTag("account-manage")) }
+}
+
+/** Free beside Idiomiko Sync without prices, and the phone apps' only word on buying; or the store's own plans, where the app sells them. */
+@Composable
+private fun StorePlanTiles(state: AccountUiState, actions: AccountViewModel?) {
+    val plan = state.account?.plan
+    PlanTiles(TWO_TILES_SIDE_BY_SIDE) { modifier, alignHeads ->
+        PlanTile(tr("Free"), plan?.active == false, modifier.testTag("plan-free"), alignHeads, price = null, features = freeFeatures)
+        PlanTile(
+            SYNC_PLAN, plan?.active == true, modifier.testTag("plan-sync"), alignHeads, price = null, features = syncFeatures,
+            subtitle = tr("Monthly or yearly"), note = planText(state).takeIf { plan?.active == true },
+        )
+    }
+    if (state.storeAvailable && plan?.active == false) return StorePlans(state, actions)
     Text(storeNote(), style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant, modifier = Modifier.testTag("account-plans-note"))
 }
 
-/** Subscribing in the browser while the account has no subscription, and managing one bought on the web or in a store. */
+private enum class PlanTileKind { FREE, MONTHLY, YEARLY }
+
+/** The plans side by side from [sideBySideFrom] wide, of equal height; stacked on a phone or a narrower card. */
 @Composable
-private fun WebPlanActions(state: AccountUiState, actions: AccountViewModel?) {
-    val plan = state.account?.plan ?: return
-    val checkout = plan.checkoutUrl.takeIf { !plan.active }
-    if (checkout == null && plan.manageUrl == null) return
-    val uri = LocalUriHandler.current
-    Column(verticalArrangement = Arrangement.spacedBy(AppSpacing.s)) {
-        Row(horizontalArrangement = Arrangement.spacedBy(AppSpacing.m), verticalAlignment = Alignment.CenterVertically) {
-            checkout?.let { url -> PrimaryButton(tr("Subscribe"), onClick = { actions?.checkoutOpened(); uri.openUri(url) }, modifier = Modifier.testTag("account-subscribe")) }
-            plan.manageUrl?.let { url -> SecondaryButton(tr("Manage subscription"), onClick = { uri.openUri(url) }, modifier = Modifier.testTag("account-manage")) }
-        }
-        if (checkout != null) {
-            Text(tr("The checkout opens in your browser. Come back here when it is done."), style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+private fun PlanTiles(sideBySideFrom: Dp, tiles: @Composable (modifier: Modifier, alignHeads: Boolean) -> Unit) {
+    BoxWithConstraints(Modifier.fillMaxWidth()) {
+        if (LocalWindowWidth.current.isCompact || maxWidth < sideBySideFrom) {
+            Column(verticalArrangement = Arrangement.spacedBy(AppSpacing.m)) { tiles(Modifier, false) }
+        } else {
+            Row(Modifier.fillMaxWidth().height(IntrinsicSize.Min), horizontalArrangement = Arrangement.spacedBy(AppSpacing.l)) {
+                tiles(Modifier.weight(1f).fillMaxHeight(), true)
+            }
         }
     }
 }
 
+@Composable
+private fun PlanNote(text: String) {
+    Text(text, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant, modifier = Modifier.testTag("plan-until"))
+}
+
 /**
- * One plan: its name, its [price] (the amount and a line under it) where the app may say it, and what it gives;
- * ringed when it is the account's. [alignHeads]: beside another plan, whose name may carry the current plan's
- * label, the name's line keeps the label's height either way, so the two plans' lines stay level.
+ * One plan: its name, its [price] (the amount and a line under it) where the app may say it, what it gives,
+ * and its [action] at its foot; ringed when it is the account's. [alignHeads]: beside other plans, whose names
+ * may carry the current plan's label, the name's line keeps the label's height either way, so their lines stay level.
  */
 @Composable
 private fun PlanTile(
@@ -148,6 +186,7 @@ private fun PlanTile(
     features: List<String>,
     subtitle: String? = null,
     note: String? = null,
+    action: (@Composable () -> Unit)? = null,
 ) {
     val colors = MaterialTheme.colorScheme
     val shape = AppShapes.panel
@@ -179,7 +218,11 @@ private fun PlanTile(
                 }
             }
         }
-        if (note != null) Text(note, style = MaterialTheme.typography.bodySmall, color = colors.onSurfaceVariant, modifier = Modifier.testTag("plan-until"))
+        if (note != null) PlanNote(note)
+        if (action != null) {
+            Spacer(Modifier.weight(1f))
+            action()
+        }
     }
 }
 
@@ -189,5 +232,6 @@ internal fun storeNote(): String = tr("Sync is available to Idiomiko Sync subscr
 /** The product's name, the same in every language. */
 internal const val SYNC_PLAN = "Idiomiko Sync"
 
-/** The plans card's width from which the two plans stand side by side. */
-private val TILES_SIDE_BY_SIDE = 560.dp
+/** The plans card's width from which its plans stand side by side, two of them or three. */
+private val TWO_TILES_SIDE_BY_SIDE = 560.dp
+private val THREE_TILES_SIDE_BY_SIDE = 760.dp

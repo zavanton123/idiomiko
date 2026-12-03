@@ -413,7 +413,6 @@ internal val zhSettingsMore: Map<String, String> = mapOf(
     "On each of your devices" to "可在你的每台设备上使用",
     "Each device keeps its own library" to "每台设备各自保存自己的资料库",
     "{0} a month" to "每月 {0}",
-    "or {0} a year" to "或每年 {0}",
     "Monthly or yearly" to "按月或按年",
     "Everything in Free" to "包含免费方案的全部内容",
     "Words, flashcards, progress, texts, playlists and settings the same on all your devices" to "单词、闪卡、进度、文本、播放列表和设置在你的所有设备上保持一致",
@@ -430,4 +429,12 @@ internal val zhSettingsMore: Map<String, String> = mapOf(
     "See plans" to "查看方案",
     // Sync given without paying (AccountScreen.kt)
     "Sync is included with this account at no cost." to "此账户可免费使用同步功能。",
+    // Plans with their prices (PlansCard.kt)
+    "Monthly" to "按月",
+    "Yearly" to "按年",
+    "{0} a year" to "每年 {0}",
+    "Idiomiko Sync, paid monthly" to "Idiomiko Sync，按月付费",
+    "Idiomiko Sync, paid yearly: save {0}%" to "Idiomiko Sync，按年付费：节省 {0}%",
+    "Subscribe monthly" to "按月订阅",
+    "Subscribe yearly" to "按年订阅",
 )
