@@ -76,6 +76,8 @@ data class Subscription(
     val checkoutUrl: String? = null,
     /** Where the store the subscription was bought in lets it be changed or cancelled. */
     val manageUrl: String? = null,
+    /** "monthly" or "yearly" for a subscription bought with one of those prices; null when free, unknown or not subscribed. */
+    val plan: String? = null,
 )
 
 @Serializable

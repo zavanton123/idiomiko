@@ -8,6 +8,7 @@ import com.idiomiko.core.domain.account.AccountProfile
 import com.idiomiko.core.domain.account.AccountProblem
 import com.idiomiko.core.domain.account.AccountRepository
 import com.idiomiko.core.domain.account.Plan
+import com.idiomiko.core.domain.account.PlanPeriod
 import com.idiomiko.core.domain.account.SignInClients
 import com.idiomiko.core.domain.account.SignInProvider
 import com.idiomiko.core.domain.account.SignedInDevice
@@ -140,8 +141,15 @@ class AccountClient(
         val checkout = sub.checkoutUrl.takeIf { device().platform !in STORE_PLATFORMS }
         AccountInfo(
             me.email, me.emailVerified, me.hasPassword, me.providers,
-            Plan(sub.active, sub.activeUntil?.let(Instant::fromEpochMilliseconds), sub.source, checkout, sub.manageUrl), me.id, me.name, me.picture, me.ownPicture,
+            Plan(sub.active, sub.activeUntil?.let(Instant::fromEpochMilliseconds), sub.source, checkout, sub.manageUrl, period(sub.plan)),
+            me.id, me.name, me.picture, me.ownPicture,
         )
+    }
+
+    private fun period(plan: String?): PlanPeriod? = when (plan) {
+        "monthly" -> PlanPeriod.MONTHLY
+        "yearly" -> PlanPeriod.YEARLY
+        else -> null
     }
 
     override suspend fun uploadPicture(image: ByteArray) {

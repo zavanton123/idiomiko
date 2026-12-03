@@ -5,6 +5,7 @@ import com.idiomiko.core.data.account.AccountServer
 import com.idiomiko.core.data.settings.InMemorySecureStore
 import com.idiomiko.core.domain.account.AccountException
 import com.idiomiko.core.domain.account.AccountProblem
+import com.idiomiko.core.domain.account.PlanPeriod
 import com.idiomiko.core.domain.account.SignInClients
 import com.idiomiko.core.domain.account.SignInProvider
 import com.idiomiko.core.domain.account.StoreReceipt
@@ -251,6 +252,21 @@ class AccountClientTest {
         assertEquals("http://service.test/checkout?account=u1", answer("web").account().plan.checkoutUrl)
         assertNull(answer("android").account().plan.checkoutUrl)
         assertNull(answer("ios").account().plan.checkoutUrl)
+    }
+
+    /** A subscription says whether it is paid monthly or yearly; one the service does not name, or a free one, says neither. */
+    @Test
+    fun aSubscriptionSaysItsPeriod() = runTest {
+        secure.put("account.http://service.test.refresh_token", "refresh-1")
+        secure.put("account.http://service.test.email", "reader@example.com")
+        fun answer(subscription: String) = client { request ->
+            if (request.url.encodedPath == "/api/v1/auth/refresh") json(tokens("access-1", "refresh-1"))
+            else json("""{"id":"u1","email":"reader@example.com","emailVerified":true,"hasPassword":true,"providers":[],"subscription":$subscription}""")
+        }
+        assertEquals(PlanPeriod.MONTHLY, answer("""{"active":true,"source":"paddle","plan":"monthly"}""").account().plan.period)
+        assertEquals(PlanPeriod.YEARLY, answer("""{"active":true,"source":"google","plan":"yearly"}""").account().plan.period)
+        assertNull(answer("""{"active":true,"source":"free"}""").account().plan.period)
+        assertNull(answer("""{"active":true,"source":"paddle","plan":"weekly"}""").account().plan.period)
     }
 
     /** The web app's refresh token is a cookie: the service hands an empty one, and takes an empty one back. */

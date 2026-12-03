@@ -44,7 +44,11 @@ data class Plan(
     val checkoutUrl: String? = null,
     /** Where the store the subscription was bought in lets it be changed or cancelled. */
     val manageUrl: String? = null,
+    /** How often the subscription is paid for; null when sync is free for the account, not known, or not subscribed to. */
+    val period: PlanPeriod? = null,
 )
+
+enum class PlanPeriod { MONTHLY, YEARLY }
 
 /** A device signed in to the account; [current] is this one. */
 data class SignedInDevice(val id: String, val name: String, val platform: String, val lastUsedAt: Instant, val current: Boolean)
