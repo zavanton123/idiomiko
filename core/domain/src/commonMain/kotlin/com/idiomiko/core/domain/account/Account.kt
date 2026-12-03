@@ -131,6 +131,9 @@ interface AccountRepository {
     /** Hands the account service a purchase the store just made, or one made before, for it to check and take. */
     suspend fun reportPurchase(receipt: StoreReceipt)
 
+    /** Paddle's checkout for the web app to open in place; null where the service does not sell on the web, or cannot be asked. */
+    suspend fun webCheckout(): WebCheckoutSetup? = null
+
     /** How the service lets apps sign in besides a password; none when it cannot be asked. */
     suspend fun signInClients(): SignInClients
 

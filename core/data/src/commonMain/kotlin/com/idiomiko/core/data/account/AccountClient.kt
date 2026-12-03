@@ -13,6 +13,7 @@ import com.idiomiko.core.domain.account.SignInClients
 import com.idiomiko.core.domain.account.SignInProvider
 import com.idiomiko.core.domain.account.SignedInDevice
 import com.idiomiko.core.domain.account.StoreReceipt
+import com.idiomiko.core.domain.account.WebCheckoutSetup
 import com.idiomiko.sync.ApiError
 import com.idiomiko.sync.ApiErrors
 import com.idiomiko.sync.AppStorePurchase
@@ -125,6 +126,14 @@ class AccountClient(
         }
     } catch (_: AccountException) {
         SignInClients()
+    }
+
+    override suspend fun webCheckout(): WebCheckoutSetup? = try {
+        call(HttpMethod.Get, "/info", null, Info.serializer(), signedIn = false).webCheckout?.let {
+            WebCheckoutSetup(it.environment == "sandbox", it.clientToken, it.monthlyPrice, it.yearlyPrice)
+        }
+    } catch (_: AccountException) {
+        null
     }
 
     override suspend fun signOut() {

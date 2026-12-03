@@ -9,6 +9,7 @@ import com.idiomiko.core.domain.account.PlanPeriod
 import com.idiomiko.core.domain.account.SignInClients
 import com.idiomiko.core.domain.account.SignInProvider
 import com.idiomiko.core.domain.account.StoreReceipt
+import com.idiomiko.core.domain.account.WebCheckoutSetup
 import com.idiomiko.sync.DeviceInfo
 import io.ktor.client.HttpClient
 import io.ktor.client.engine.mock.MockEngine
@@ -216,6 +217,22 @@ class AccountClientTest {
         client.signInWith(SignInProvider.GOOGLE, "id-token-1")
         assertEquals("reader@example.com", client.signedIn.value)
         assertEquals(SignInClients(), client(server = "http://down.test") { throw java.io.IOException("Connection refused") }.signInClients())
+    }
+
+    /** The service says how the web app opens Paddle's checkout in place; without it, or unreachable, there is none. */
+    @Test
+    fun theServiceSaysHowTheWebCheckoutOpens() = runTest {
+        fun answer(info: String) = client { json(info) }
+        assertEquals(
+            WebCheckoutSetup(sandbox = true, clientToken = "test_abc", monthlyPrice = "pri_m", yearlyPrice = "pri_y"),
+            answer("""{"service":"idiomiko","apiVersion":1,"serverTime":1,"webCheckout":{"environment":"sandbox","clientToken":"test_abc","monthlyPrice":"pri_m","yearlyPrice":"pri_y"}}""").webCheckout(),
+        )
+        assertEquals(
+            WebCheckoutSetup(sandbox = false, clientToken = "live_abc", yearlyPrice = "pri_y"),
+            answer("""{"service":"idiomiko","apiVersion":1,"serverTime":1,"webCheckout":{"environment":"production","clientToken":"live_abc","yearlyPrice":"pri_y"}}""").webCheckout(),
+        )
+        assertNull(answer("""{"service":"idiomiko","apiVersion":1,"serverTime":1}""").webCheckout())
+        assertNull(client(server = "http://down.test") { throw java.io.IOException("Connection refused") }.webCheckout())
     }
 
     /** A store's purchase goes to the service as the store gave it, for the service to check with the store. */

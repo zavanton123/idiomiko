@@ -36,6 +36,23 @@ interface StorePurchases {
     suspend fun owned(): List<StoreReceipt>
 }
 
+/** Paddle's checkout as the service sets it up for the web app to open over its own page; a price id for each period sold. */
+data class WebCheckoutSetup(val sandbox: Boolean, val clientToken: String, val monthlyPrice: String? = null, val yearlyPrice: String? = null) {
+    fun price(period: PlanPeriod): String? = if (period == PlanPeriod.MONTHLY) monthlyPrice else yearlyPrice
+}
+
+/** Thrown when the checkout could not be opened in place, as when its script does not load; [message] says why. */
+class CheckoutException(message: String) : Exception(message)
+
+/** The web app's checkout over its own page, as Paddle.js opens it. */
+interface InPlaceCheckout {
+    /**
+     * Opens the checkout of [priceId] for the account [accountId], whose [email] it fills in; true once the
+     * payment went through, false when the buyer closed it first. Throws [CheckoutException].
+     */
+    suspend fun open(setup: WebCheckoutSetup, priceId: String, email: String, accountId: String): Boolean
+}
+
 /** Buying the subscription in the phone apps: the store sells it, and the account service is told. */
 class Subscriptions(private val store: StorePurchases, private val accounts: AccountRepository) {
 

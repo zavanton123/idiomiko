@@ -6,7 +6,20 @@ import kotlinx.serialization.Serializable
 
 /** What the service is and its clock, which the apps compare their own with before stamping changes. */
 @Serializable
-data class Info(val service: String, val apiVersion: Int, val serverTime: Long, val signIn: SignInOptions = SignInOptions())
+data class Info(
+    val service: String,
+    val apiVersion: Int,
+    val serverTime: Long,
+    val signIn: SignInOptions = SignInOptions(),
+    val webCheckout: WebCheckout? = null,
+)
+
+/**
+ * Paddle's checkout, for the web app to open in place (Paddle.js overlay); null where the service does not sell on the web.
+ * [environment] is "sandbox" or "production"; the prices are Paddle price ids, null when that period is not sold.
+ */
+@Serializable
+data class WebCheckout(val environment: String, val clientToken: String, val monthlyPrice: String? = null, val yearlyPrice: String? = null)
 
 /**
  * How the apps may sign in besides a password: the Google client each app asks Google with (the web
