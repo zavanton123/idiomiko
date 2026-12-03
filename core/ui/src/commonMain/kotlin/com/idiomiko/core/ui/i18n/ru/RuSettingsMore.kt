@@ -406,4 +406,18 @@ internal val ruSettingsMore: Map<String, String> = mapOf(
     "Privacy" to "Конфиденциальность",
     "Share anonymous usage statistics" to "Отправлять анонимную статистику использования",
     "Counts of the screens you open and the steps you finish, without your account, words or texts, to show what to improve." to "Считает открытые экраны и пройденные шаги без вашего аккаунта, слов и текстов, чтобы было видно, что улучшить.",
+    // Plans (PlansCard.kt)
+    "Plans" to "Тарифы",
+    "No subscription" to "Без подписки",
+    "Everything in the app" to "Всё, что есть в приложении",
+    "On each of your devices" to "На каждом вашем устройстве",
+    "Each device keeps its own library" to "У каждого устройства своя библиотека",
+    "{0} a month" to "{0} в месяц",
+    "or {0} a year" to "или {0} в год",
+    "Monthly or yearly" to "Помесячно или на год",
+    "Everything in Free" to "Всё из бесплатного тарифа",
+    "Words, flashcards, progress, texts, playlists and settings the same on all your devices" to "Слова, карточки, прогресс, тексты, плейлисты и настройки одинаковы на всех ваших устройствах",
+    "Cancel any time" to "Можно отменить в любой момент",
+    "Current plan" to "Текущий тариф",
+    "Sync is available to Idiomiko Sync subscribers. Your subscription is managed on the Idiomiko website." to "Синхронизация доступна подписчикам Idiomiko Sync. Подписка управляется на сайте Idiomiko.",
 )

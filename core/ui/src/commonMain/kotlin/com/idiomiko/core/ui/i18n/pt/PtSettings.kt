@@ -268,7 +268,6 @@ internal val ptSettings: Map<String, String> = mapOf(
     "Account and settings" to "Conta e configurações",
     "Not signed in" to "Sem sessão iniciada",
     "Loading…" to "Carregando…",
-    "Sync is not active on this account." to "A sincronização não está ativa nesta conta.",
     "Sync is active until {0}." to "A sincronização está ativa até {0}.",
     "Confirm your email" to "Confirme seu e-mail",
     "Enter the code we sent to your email." to "Digite o código que enviamos para seu e-mail.",

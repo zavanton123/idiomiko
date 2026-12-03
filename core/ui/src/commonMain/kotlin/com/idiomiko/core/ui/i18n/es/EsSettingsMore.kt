@@ -406,4 +406,18 @@ internal val esSettingsMore: Map<String, String> = mapOf(
     "Privacy" to "Privacidad",
     "Share anonymous usage statistics" to "Compartir estadísticas de uso anónimas",
     "Counts of the screens you open and the steps you finish, without your account, words or texts, to show what to improve." to "Cuenta las pantallas que abres y los pasos que terminas, sin tu cuenta, tus palabras ni tus textos, para ver qué mejorar.",
+    // Plans (PlansCard.kt)
+    "Plans" to "Planes",
+    "No subscription" to "Sin suscripción",
+    "Everything in the app" to "Todo lo que ofrece la app",
+    "On each of your devices" to "En cada uno de tus dispositivos",
+    "Each device keeps its own library" to "Cada dispositivo guarda su propia biblioteca",
+    "{0} a month" to "{0} al mes",
+    "or {0} a year" to "o {0} al año",
+    "Monthly or yearly" to "Mensual o anual",
+    "Everything in Free" to "Todo lo del plan gratuito",
+    "Words, flashcards, progress, texts, playlists and settings the same on all your devices" to "Palabras, tarjetas, progreso, textos, listas de reproducción y ajustes iguales en todos tus dispositivos",
+    "Cancel any time" to "Cancela cuando quieras",
+    "Current plan" to "Plan actual",
+    "Sync is available to Idiomiko Sync subscribers. Your subscription is managed on the Idiomiko website." to "La sincronización está disponible para los suscriptores de Idiomiko Sync. Tu suscripción se gestiona en el sitio web de Idiomiko.",
 )

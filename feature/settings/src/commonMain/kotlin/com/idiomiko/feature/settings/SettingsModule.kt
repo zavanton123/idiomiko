@@ -6,6 +6,7 @@ import androidx.navigation.NavGraphBuilder
 import androidx.navigation.compose.composable
 import com.idiomiko.core.ui.components.SettingsMenuScreen
 import com.idiomiko.core.ui.navigation.Route
+import com.idiomiko.core.ui.storeBuild
 import com.idiomiko.core.domain.account.IdentitySignIn
 import com.idiomiko.core.domain.account.StorePurchases
 import com.idiomiko.core.domain.account.Subscriptions
@@ -29,6 +30,7 @@ val settingsModule = module {
             get(), get(), getOrNull<StorePurchases>()?.takeIf { SELL_IN_STORES }?.let { Subscriptions(it, get()) }, getOrNull<IdentitySignIn>(),
             knownWords = get<LearningLanguageService>().observeKnownWordCounts().map { it.values.sum() },
             analytics = get(),
+            storeBuild = storeBuild,
         )
     }
     viewModel { SyncPromptViewModel(get(), get()) }

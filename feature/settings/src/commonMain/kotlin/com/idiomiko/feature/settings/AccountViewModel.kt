@@ -61,9 +61,11 @@ data class AccountUiState(
     val unsent: Boolean = true,
     /** The words known across the languages being learned, as last counted; null where not counted. */
     val knownWords: Int? = null,
+    /** The app comes from Google Play or the App Store, whose rules allow no price or link to pay elsewhere. */
+    val storeBuild: Boolean = false,
 ) {
     /** Signed out again: what is about the account goes, what is about this device stays. */
-    fun signedOut(): AccountUiState = AccountUiState(available = available, sync = sync, unsent = unsent, knownWords = knownWords)
+    fun signedOut(): AccountUiState = AccountUiState(available = available, sync = sync, unsent = unsent, knownWords = knownWords, storeBuild = storeBuild)
 }
 
 enum class AccountTask { SIGNING_IN, LOADING, SENDING_CODE, CONFIRMING, SUBSCRIBING, SYNCING, DELETING, PICTURE }
@@ -83,10 +85,12 @@ class AccountViewModel(
     knownWords: Flow<Int> = emptyFlow(),
     /** Anonymous usage counts: an account made or signed in to, and how, which also turns sync on. */
     private val analytics: Analytics = NoAnalytics,
+    /** Whether the app comes from a store whose rules allow no price or link to pay elsewhere. */
+    storeBuild: Boolean = false,
 ) : ViewModel() {
     private var clients = SignInClients()
 
-    private val _state = MutableStateFlow(AccountUiState())
+    private val _state = MutableStateFlow(AccountUiState(storeBuild = storeBuild))
     val state: StateFlow<AccountUiState> = _state.asStateFlow()
 
     init {

@@ -14,6 +14,7 @@ import androidx.compose.ui.test.onNodeWithContentDescription
 import androidx.compose.ui.test.captureToImage
 import androidx.compose.ui.test.hasAnyAncestor
 import androidx.compose.ui.test.hasClickAction
+import androidx.compose.ui.test.hasTestTag
 import androidx.compose.ui.test.hasText
 import androidx.compose.ui.test.isDialog
 import androidx.compose.ui.test.isRoot
@@ -154,9 +155,10 @@ class AccountScreenTest {
 
     private fun ComposeUiTest.show(
         accounts: FakeAccounts, sync: LibrarySync = FakeSync(), store: StorePurchases? = null, identity: IdentitySignIn? = null, knownWords: Int? = null,
+        storeBuild: Boolean = false,
     ): AccountViewModel {
         runner = SyncRunner(sync)
-        val viewModel = AccountViewModel(accounts, runner, store?.let { Subscriptions(it, accounts) }, identity, knownWords?.let { flowOf(it) } ?: emptyFlow())
+        val viewModel = AccountViewModel(accounts, runner, store?.let { Subscriptions(it, accounts) }, identity, knownWords?.let { flowOf(it) } ?: emptyFlow(), storeBuild = storeBuild)
         setContent {
             CompositionLocalProvider(LocalUriHandler provides object : UriHandler { override fun openUri(uri: String) { opened += uri } }) {
                 IdiomikoTheme { ProvideWindowWidth { AccountScreen(onNavigate = {}, onBack = {}, viewModel = viewModel) } }
@@ -481,7 +483,7 @@ class AccountScreenTest {
         val accounts = FakeAccounts(active = false, checkoutUrl = "https://api.example.com/checkout?account=u1").apply { signedIn.value = "reader@example.com" }
         show(accounts)
         waitUntil(timeoutMillis = 5_000) { onAllNodesWithTag("account-subscribe").fetchSemanticsNodes().isNotEmpty() }
-        onNodeWithTag("account-subscribe").performClick()
+        onNodeWithTag("account-subscribe").performScrollTo().performClick()
         assertEquals(listOf("https://api.example.com/checkout?account=u1"), opened)
         onNodeWithText("The checkout opens in your browser. Come back here when it is done.").assertExists()
         assertEquals(0, onAllNodesWithTag("account-manage").fetchSemanticsNodes().size)
@@ -492,12 +494,12 @@ class AccountScreenTest {
     fun inThePhoneAppsTheStoresPlansAreBoughtThere() = runDesktopComposeUiTest(width = 400, height = 1600) {
         val accounts = FakeAccounts(active = false).apply { signedIn.value = "reader@example.com" }
         val store = FakeStore()
-        show(accounts, store = store)
+        show(accounts, store = store, storeBuild = true)
         waitUntil(timeoutMillis = 5_000) { onAllNodesWithTag("account-buy-${StoreProducts.YEARLY}").fetchSemanticsNodes().isNotEmpty() }
         onNodeWithText("Yearly · €29.99").assertExists()
         onNodeWithText("Renews automatically until you cancel it in the store's subscriptions.").assertExists()
         save("ACCOUNT_SCREENSHOT", "-store")
-        onNodeWithTag("account-buy-${StoreProducts.YEARLY}").performClick()
+        onNodeWithTag("account-buy-${StoreProducts.YEARLY}").performScrollTo().performClick()
         waitUntil(timeoutMillis = 5_000) { onAllNodesWithText("Thank you: sync is on").fetchSemanticsNodes().isNotEmpty() }
         assertEquals(listOf(StoreProducts.YEARLY to "u1"), store.bought)
         assertEquals(listOf<StoreReceipt>(StoreReceipt.GooglePlay(StoreProducts.YEARLY, "token-1")), accounts.reported)
@@ -512,7 +514,7 @@ class AccountScreenTest {
         val accounts = FakeAccounts(manageUrl = "https://apps.apple.com/account/subscriptions").apply { signedIn.value = "reader@example.com" }
         show(accounts)
         waitUntil(timeoutMillis = 5_000) { onAllNodesWithTag("account-manage").fetchSemanticsNodes().isNotEmpty() }
-        onNodeWithTag("account-manage").performClick()
+        onNodeWithTag("account-manage").performScrollTo().performClick()
         assertEquals(listOf("https://apps.apple.com/account/subscriptions"), opened)
         assertEquals(0, onAllNodesWithTag("account-subscribe").fetchSemanticsNodes().size)
     }
@@ -533,12 +535,68 @@ class AccountScreenTest {
     }
 
     @Test
-    fun withoutASubscriptionThePlanSaysSyncIsNotActive() = runDesktopComposeUiTest(width = 400, height = 1600) {
+    fun withoutASubscriptionFreeIsTheCurrentPlan() = runDesktopComposeUiTest(width = 400, height = 1600) {
         val accounts = FakeAccounts(active = false).apply { signedIn.value = "reader@example.com" }
         show(accounts)
-        waitUntil(timeoutMillis = 5_000) { onAllNodesWithTag("account-card").fetchSemanticsNodes().isNotEmpty() }
-        onNodeWithText("Sync is not active on this account.").assertExists()
+        waitUntil(timeoutMillis = 5_000) { onAllNodesWithTag("plan-current").fetchSemanticsNodes().isNotEmpty() }
+        onNode(hasTestTag("plan-current") and hasAnyAncestor(hasTestTag("plan-free"))).assertExists()
+        onNodeWithTag("plan-free").assertIsSelected()
         save("ACCOUNT_SCREENSHOT", "-signed-in-phone")
+    }
+
+    /** The desktop and web apps compare the plans with their prices, and subscribe in the browser. */
+    @Test
+    fun theDesktopComparesThePlansWithTheirPrices() = runDesktopComposeUiTest(width = 1586, height = 1900) {
+        val accounts = FakeAccounts(active = false, checkoutUrl = "https://idiomiko.com/checkout?account=u1").apply { signedIn.value = "reader@example.com"; confirmed = true }
+        show(accounts)
+        waitUntil(timeoutMillis = 5_000) { onAllNodesWithTag("plan-current").fetchSemanticsNodes().isNotEmpty() }
+        onNodeWithText("Free").assertExists()
+        onNodeWithText("Idiomiko Sync").assertExists()
+        onNodeWithText("\$4.99 a month").assertExists()
+        onNodeWithText("or \$39.99 a year").assertExists()
+        onNodeWithText("Cancel any time").assertExists()
+        onNode(hasTestTag("plan-current") and hasAnyAncestor(hasTestTag("plan-free"))).assertExists()
+        val free = onNodeWithTag("plan-free").fetchSemanticsNode().boundsInRoot
+        val sync = onNodeWithTag("plan-sync").fetchSemanticsNode().boundsInRoot
+        assertTrue(free.right <= sync.left, "the plans stand side by side")
+        assertEquals(free.height, sync.height, "of equal height")
+        onNodeWithTag("account-plans-note").assertDoesNotExist()
+        onNodeWithTag("account-subscribe").performScrollTo().performClick()
+        assertEquals(listOf("https://idiomiko.com/checkout?account=u1"), opened)
+        save("ACCOUNT_SCREENSHOT", "-plans")
+    }
+
+    /** A subscriber sees their plan marked, until when it runs, and where to manage it. */
+    @Test
+    fun aSubscribersPlanSaysUntilWhenItRuns() = runDesktopComposeUiTest(width = 1586, height = 1900) {
+        val accounts = FakeAccounts(manageUrl = "https://customer-portal.paddle.com/cpl_1").apply { signedIn.value = "reader@example.com"; confirmed = true }
+        show(accounts)
+        waitUntil(timeoutMillis = 5_000) { onAllNodesWithTag("plan-current").fetchSemanticsNodes().isNotEmpty() }
+        onNode(hasTestTag("plan-current") and hasAnyAncestor(hasTestTag("plan-sync"))).assertExists()
+        onNodeWithTag("plan-until").assertTextEquals("Sync is active until 2027-01-31.")
+        onNodeWithTag("account-subscribe").assertDoesNotExist()
+        onNodeWithTag("account-manage").performScrollTo().performClick()
+        assertEquals(listOf("https://customer-portal.paddle.com/cpl_1"), opened)
+        save("ACCOUNT_SCREENSHOT", "-plans-subscribed")
+    }
+
+    /** The phone apps' stores allow no price, link or button to pay elsewhere: the plans are compared, and one line says where sync comes from. */
+    @Test
+    fun thePhoneAppsComparePlansWithoutPricesOrWaysToPay() = runDesktopComposeUiTest(width = 400, height = 2200) {
+        val accounts = FakeAccounts(active = false, checkoutUrl = "https://idiomiko.com/checkout?account=u1", manageUrl = "https://customer-portal.paddle.com/cpl_1")
+            .apply { signedIn.value = "reader@example.com"; confirmed = true }
+        show(accounts, storeBuild = true)
+        waitUntil(timeoutMillis = 5_000) { onAllNodesWithTag("plan-current").fetchSemanticsNodes().isNotEmpty() }
+        onNodeWithText("Idiomiko Sync").assertExists()
+        onNodeWithText("Monthly or yearly").assertExists()
+        assertEquals(0, onAllNodesWithText("\$", substring = true).fetchSemanticsNodes().size, "no price")
+        onNodeWithTag("account-subscribe").assertDoesNotExist()
+        onNodeWithTag("account-manage").assertDoesNotExist()
+        onNodeWithTag("account-buy-${StoreProducts.YEARLY}").assertDoesNotExist()
+        onNodeWithTag("account-plans-note").assertTextEquals("Sync is available to Idiomiko Sync subscribers. Your subscription is managed on the Idiomiko website.")
+        assertTrue(onNodeWithTag("account-plans-note").fetchSemanticsNode().config.contains(SemanticsActions.OnClick).not(), "the line is no link")
+        onNodeWithTag("account-plans").performScrollTo()
+        save("ACCOUNT_SCREENSHOT", "-plans-phone")
     }
 
     @Test
@@ -631,12 +689,12 @@ class AccountScreenTest {
         waitUntil(timeoutMillis = 5_000) { onAllNodesWithTag("account-card").fetchSemanticsNodes().isNotEmpty() }
         onNodeWithText("This action cannot be undone.").assertExists()
         onNodeWithTag("account-delete").assertTextEquals("Delete")
-        onNodeWithTag("account-delete").performClick()
+        onNodeWithTag("account-delete").performScrollTo().performClick()
         onNodeWithText("Delete your account?").assertExists()
         onNode(hasText("Cancel") and hasAnyAncestor(isDialog())).performClick()
         assertEquals("reader@example.com", accounts.signedIn.value, "kept when not confirmed")
 
-        onNodeWithTag("account-delete").performClick()
+        onNodeWithTag("account-delete").performScrollTo().performClick()
         onNode(hasText("Delete account") and hasClickAction() and hasAnyAncestor(isDialog())).performClick()
         waitUntil(timeoutMillis = 5_000) { onAllNodesWithText("Your account is deleted").fetchSemanticsNodes().isNotEmpty() }
         assertEquals(null, accounts.signedIn.value)

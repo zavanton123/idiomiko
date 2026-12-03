@@ -131,15 +131,10 @@ internal fun StorePlans(state: AccountUiState, actions: AccountViewModel?) {
     }
 }
 
-/** How the account's plan stands, in a line; null for one active with no end, which needs no saying. */
-@Composable
+/** Until when the account's subscription runs, renewing or ending then; null without one or for one with no end. */
 internal fun planText(state: AccountUiState): String? {
-    val plan = state.account?.plan ?: return tr("Loading…")
-    return when {
-        !plan.active -> tr("Sync is not active on this account.")
-        plan.activeUntil != null -> tr("Sync is active until {0}.", day(plan.activeUntil!!))
-        else -> null
-    }
+    val plan = state.account?.plan?.takeIf { it.active } ?: return null
+    return plan.activeUntil?.let { tr("Sync is active until {0}.", day(it)) }
 }
 
 @Composable

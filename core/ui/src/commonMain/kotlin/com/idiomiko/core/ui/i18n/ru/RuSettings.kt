@@ -268,7 +268,6 @@ internal val ruSettings: Map<String, String> = mapOf(
     "Account and settings" to "Аккаунт и настройки",
     "Not signed in" to "Вход не выполнен",
     "Loading…" to "Загрузка…",
-    "Sync is not active on this account." to "Синхронизация не активна для этого аккаунта.",
     "Sync is active until {0}." to "Синхронизация активна до {0}.",
     "Confirm your email" to "Подтвердите адрес почты",
     "Enter the code we sent to your email." to "Введите код, который мы отправили на вашу почту.",

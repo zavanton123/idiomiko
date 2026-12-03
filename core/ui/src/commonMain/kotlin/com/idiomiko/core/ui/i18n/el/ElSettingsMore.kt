@@ -406,4 +406,18 @@ internal val elSettingsMore: Map<String, String> = mapOf(
     "Privacy" to "Απόρρητο",
     "Share anonymous usage statistics" to "Κοινοποίηση ανώνυμων στατιστικών χρήσης",
     "Counts of the screens you open and the steps you finish, without your account, words or texts, to show what to improve." to "Μετρά τις οθόνες που ανοίγετε και τα βήματα που ολοκληρώνετε, χωρίς τον λογαριασμό, τις λέξεις ή τα κείμενά σας, ώστε να φαίνεται τι χρειάζεται βελτίωση.",
+    // Plans (PlansCard.kt)
+    "Plans" to "Προγράμματα",
+    "No subscription" to "Χωρίς συνδρομή",
+    "Everything in the app" to "Όλα όσα έχει η εφαρμογή",
+    "On each of your devices" to "Σε καθεμία από τις συσκευές σας",
+    "Each device keeps its own library" to "Κάθε συσκευή κρατά τη δική της βιβλιοθήκη",
+    "{0} a month" to "{0} τον μήνα",
+    "or {0} a year" to "ή {0} τον χρόνο",
+    "Monthly or yearly" to "Μηνιαία ή ετήσια",
+    "Everything in Free" to "Όλα όσα έχει το δωρεάν πρόγραμμα",
+    "Words, flashcards, progress, texts, playlists and settings the same on all your devices" to "Λέξεις, κάρτες, πρόοδος, κείμενα, λίστες αναπαραγωγής και ρυθμίσεις ίδια σε όλες τις συσκευές σας",
+    "Cancel any time" to "Ακύρωση οποιαδήποτε στιγμή",
+    "Current plan" to "Τρέχον πρόγραμμα",
+    "Sync is available to Idiomiko Sync subscribers. Your subscription is managed on the Idiomiko website." to "Ο συγχρονισμός είναι διαθέσιμος για τους συνδρομητές του Idiomiko Sync. Τη συνδρομή σας τη διαχειρίζεστε στον ιστότοπο του Idiomiko.",
 )

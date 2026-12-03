@@ -406,4 +406,18 @@ internal val zhSettingsMore: Map<String, String> = mapOf(
     "Privacy" to "隐私",
     "Share anonymous usage statistics" to "分享匿名使用统计",
     "Counts of the screens you open and the steps you finish, without your account, words or texts, to show what to improve." to "统计你打开的页面和完成的步骤，不含你的账号、单词或文本，用于了解需要改进的地方。",
+    // Plans (PlansCard.kt)
+    "Plans" to "方案",
+    "No subscription" to "无需订阅",
+    "Everything in the app" to "应用的全部功能",
+    "On each of your devices" to "可在你的每台设备上使用",
+    "Each device keeps its own library" to "每台设备各自保存自己的资料库",
+    "{0} a month" to "每月 {0}",
+    "or {0} a year" to "或每年 {0}",
+    "Monthly or yearly" to "按月或按年",
+    "Everything in Free" to "包含免费方案的全部内容",
+    "Words, flashcards, progress, texts, playlists and settings the same on all your devices" to "单词、闪卡、进度、文本、播放列表和设置在你的所有设备上保持一致",
+    "Cancel any time" to "可随时取消",
+    "Current plan" to "当前方案",
+    "Sync is available to Idiomiko Sync subscribers. Your subscription is managed on the Idiomiko website." to "同步功能仅向 Idiomiko Sync 订阅用户开放。你的订阅在 Idiomiko 网站上管理。",
 )

@@ -268,7 +268,6 @@ internal val deSettings: Map<String, String> = mapOf(
     "Account and settings" to "Konto und Einstellungen",
     "Not signed in" to "Nicht angemeldet",
     "Loading…" to "Wird geladen…",
-    "Sync is not active on this account." to "Die Synchronisierung ist für dieses Konto nicht aktiv.",
     "Sync is active until {0}." to "Die Synchronisierung ist bis {0} aktiv.",
     "Confirm your email" to "Bestätige deine E-Mail",
     "Enter the code we sent to your email." to "Gib den Code ein, den wir an deine E-Mail geschickt haben.",

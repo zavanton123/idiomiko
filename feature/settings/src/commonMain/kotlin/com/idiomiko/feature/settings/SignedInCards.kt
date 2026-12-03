@@ -35,7 +35,6 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.vector.ImageVector
-import androidx.compose.ui.platform.LocalUriHandler
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
@@ -51,7 +50,6 @@ import com.idiomiko.core.ui.components.IconTile
 import com.idiomiko.core.ui.components.KeyValueRow
 import com.idiomiko.core.ui.components.LocalAccountBadge
 import com.idiomiko.core.ui.components.LocalWindowWidth
-import com.idiomiko.core.ui.components.PrimaryButton
 import com.idiomiko.core.ui.components.SecondaryButton
 import com.idiomiko.core.ui.components.SpinnerSize
 import com.idiomiko.core.ui.components.StatusDot
@@ -74,8 +72,8 @@ import kotlin.time.Clock
 import kotlin.time.Duration.Companion.seconds
 
 /**
- * Signed in: the profile beside how syncing stands, of equal height, with deleting the account
- * below them. A phone, or a window too narrow for two cards, stacks them.
+ * Signed in: the profile beside how syncing stands, of equal height, with the plans and deleting the
+ * account below them. A phone, or a window too narrow for two cards, stacks them.
  */
 @Composable
 internal fun SignedInCards(state: AccountUiState, actions: AccountViewModel?) {
@@ -93,12 +91,13 @@ internal fun SignedInCards(state: AccountUiState, actions: AccountViewModel?) {
             }
         }
     }
+    PlansCard(state, actions)
     DeleteAccountCard(state, actions)
 }
 
 /** A card of the signed-in page: the card surface with the cards' padding, its header and [content] under it. */
 @Composable
-private fun AccountPart(title: String?, icon: ImageVector?, modifier: Modifier, content: @Composable ColumnScope.() -> Unit) {
+internal fun AccountPart(title: String?, icon: ImageVector?, modifier: Modifier, content: @Composable ColumnScope.() -> Unit) {
     val compact = LocalWindowWidth.current.isCompact
     Column(modifier.fillMaxWidth().cardSurface().padding(if (compact) AppSpacing.l else AppSpacing.xl), verticalArrangement = Arrangement.spacedBy(AppSpacing.l)) {
         if (title != null) CardHeader(title, icon = icon, size = if (compact) CardHeaderSize.Dense else CardHeaderSize.Card)
@@ -126,20 +125,7 @@ private fun ProfileCard(state: AccountUiState, actions: AccountViewModel?, modif
         }
         AppDivider()
         signInMethods(account)?.let { KeyValueRow(tr("Signed in with"), it, Modifier.testTag("account-sign-in-methods")) }
-        planText(state)?.let { Text(it, style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant) }
         if (account != null && !account.emailVerified) ConfirmEmail(state, actions)
-        val plan = account?.plan
-        if (state.storeAvailable && plan?.active == false) StorePlans(state, actions)
-        val uri = LocalUriHandler.current
-        if (plan?.checkoutUrl != null || plan?.manageUrl != null) {
-            Row(horizontalArrangement = Arrangement.spacedBy(AppSpacing.m), verticalAlignment = Alignment.CenterVertically) {
-                plan.checkoutUrl?.let { url -> PrimaryButton(tr("Subscribe"), onClick = { uri.openUri(url) }, modifier = Modifier.testTag("account-subscribe")) }
-                plan.manageUrl?.let { url -> SecondaryButton(tr("Manage subscription"), onClick = { uri.openUri(url) }, modifier = Modifier.testTag("account-manage")) }
-            }
-        }
-        if (plan?.checkoutUrl != null) {
-            Text(tr("The checkout opens in your browser. Come back here when it is done."), style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
-        }
         Spacer(Modifier.weight(1f))
         SecondaryButton(
             tr("Sign out"), onClick = { actions?.signOut() }, icon = Icons.AutoMirrored.Filled.ExitToApp, enabled = state.busy == null,
