@@ -319,7 +319,6 @@ internal val elSettings: Map<String, String> = mapOf(
     "Continue with Google" to "Συνέχεια με Google",
     "Continue with Apple" to "Συνέχεια με Apple",
     "Your learning, everywhere" to "Η μάθησή σας, παντού",
-    "Sign in to keep your books, vocabulary, progress and settings in sync." to "Συνδεθείτε για να συγχρονίζονται τα βιβλία, το λεξιλόγιο, η πρόοδος και οι ρυθμίσεις σας.",
     "Continue on any device" to "Συνεχίστε σε οποιαδήποτε συσκευή",
     "Keep your vocabulary backed up" to "Το λεξιλόγιό σας πάντα με αντίγραφο ασφαλείας",
     "Pick up exactly where you left off" to "Συνεχίστε ακριβώς από εκεί που σταματήσατε",

@@ -437,4 +437,7 @@ internal val elSettingsMore: Map<String, String> = mapOf(
     "Idiomiko Sync, paid yearly: save {0}%" to "Idiomiko Sync, με ετήσια πληρωμή: εξοικονομείτε {0}%",
     "Subscribe monthly" to "Μηνιαία συνδρομή",
     "Subscribe yearly" to "Ετήσια συνδρομή",
+    // Signing in, sync being for subscribers (SignInCard.kt)
+    "Sign in to use your Idiomiko account. Sync is available to Idiomiko Sync subscribers." to "Συνδεθείτε για να χρησιμοποιήσετε τον λογαριασμό σας στο Idiomiko. Ο συγχρονισμός είναι διαθέσιμος για τους συνδρομητές του Idiomiko Sync.",
+    "Sign in, and subscribe to Idiomiko Sync to keep your books, vocabulary, progress and settings the same on all your devices." to "Συνδεθείτε και γίνετε συνδρομητές του Idiomiko Sync για να μένουν τα βιβλία, το λεξιλόγιο, η πρόοδος και οι ρυθμίσεις σας ίδια σε όλες τις συσκευές σας.",
 )

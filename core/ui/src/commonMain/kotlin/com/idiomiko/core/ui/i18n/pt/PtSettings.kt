@@ -319,7 +319,6 @@ internal val ptSettings: Map<String, String> = mapOf(
     "Continue with Google" to "Continuar com o Google",
     "Continue with Apple" to "Continuar com a Apple",
     "Your learning, everywhere" to "Seu aprendizado, em qualquer lugar",
-    "Sign in to keep your books, vocabulary, progress and settings in sync." to "Entre para manter seus livros, vocabulário, progresso e configurações sincronizados.",
     "Continue on any device" to "Continue em qualquer dispositivo",
     "Keep your vocabulary backed up" to "Seu vocabulário sempre com backup",
     "Pick up exactly where you left off" to "Retome exatamente de onde parou",

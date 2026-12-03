@@ -319,7 +319,6 @@ internal val deSettings: Map<String, String> = mapOf(
     "Continue with Google" to "Weiter mit Google",
     "Continue with Apple" to "Weiter mit Apple",
     "Your learning, everywhere" to "Dein Lernen, überall",
-    "Sign in to keep your books, vocabulary, progress and settings in sync." to "Melde dich an, um deine Bücher, Vokabeln, Fortschritte und Einstellungen synchron zu halten.",
     "Continue on any device" to "Auf jedem Gerät weitermachen",
     "Keep your vocabulary backed up" to "Deine Vokabeln immer gesichert",
     "Pick up exactly where you left off" to "Genau dort weitermachen, wo du aufgehört hast",

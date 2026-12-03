@@ -319,7 +319,6 @@ internal val ruSettings: Map<String, String> = mapOf(
     "Continue with Google" to "Продолжить с Google",
     "Continue with Apple" to "Продолжить с Apple",
     "Your learning, everywhere" to "Ваше обучение — везде",
-    "Sign in to keep your books, vocabulary, progress and settings in sync." to "Войдите, чтобы книги, словарь, прогресс и настройки были синхронизированы.",
     "Continue on any device" to "Продолжайте на любом устройстве",
     "Keep your vocabulary backed up" to "Словарь всегда в резервной копии",
     "Pick up exactly where you left off" to "Возвращайтесь точно туда, где остановились",

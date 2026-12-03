@@ -262,6 +262,7 @@ class AccountScreenTest {
         show(FakeAccounts(), identity = FakeIdentity())
         waitUntil(timeoutMillis = 5_000) { onAllNodesWithTag("account-google").fetchSemanticsNodes().isNotEmpty() }
         onNodeWithText("Your learning, everywhere").assertExists()
+        onNodeWithText("Sign in, and subscribe to Idiomiko Sync to keep your books, vocabulary, progress and settings the same on all your devices.").assertExists()
         onNodeWithText("Pick up exactly where you left off").assertExists()
         onNodeWithTag("account-mascot").assertExists()
         onNodeWithText("Welcome back").assertExists()
@@ -294,9 +295,11 @@ class AccountScreenTest {
 
     @Test
     fun signedOutAPhoneHasTheHeadlineAboveTheForm() = runDesktopComposeUiTest(width = 400, height = 1100) {
-        show(FakeAccounts(), identity = FakeIdentity())
+        show(FakeAccounts(), identity = FakeIdentity(), storeBuild = true)
         waitUntil(timeoutMillis = 5_000) { onAllNodesWithTag("account-google").fetchSemanticsNodes().isNotEmpty() }
         onNodeWithText("Your learning, everywhere").assertExists()
+        // The phone apps' stores allow no word on buying elsewhere.
+        onNodeWithText("Sign in to use your Idiomiko account. Sync is available to Idiomiko Sync subscribers.").assertExists()
         assertEquals(0, onAllNodesWithText("Continue on any device").fetchSemanticsNodes().size, "the phone keeps only the headline")
         val pitch = onNodeWithTag("account-pitch").fetchSemanticsNode().boundsInRoot
         val email = onNodeWithTag("account-email").fetchSemanticsNode().boundsInRoot

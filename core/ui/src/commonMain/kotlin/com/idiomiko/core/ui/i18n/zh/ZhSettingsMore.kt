@@ -437,4 +437,7 @@ internal val zhSettingsMore: Map<String, String> = mapOf(
     "Idiomiko Sync, paid yearly: save {0}%" to "Idiomiko Sync，按年付费：节省 {0}%",
     "Subscribe monthly" to "按月订阅",
     "Subscribe yearly" to "按年订阅",
+    // Signing in, sync being for subscribers (SignInCard.kt)
+    "Sign in to use your Idiomiko account. Sync is available to Idiomiko Sync subscribers." to "登录以使用你的 Idiomiko 账户。同步功能仅向 Idiomiko Sync 订阅用户开放。",
+    "Sign in, and subscribe to Idiomiko Sync to keep your books, vocabulary, progress and settings the same on all your devices." to "登录并订阅 Idiomiko Sync，让你的书籍、词汇、进度和设置在所有设备上保持一致。",
 )

@@ -319,7 +319,6 @@ internal val esSettings: Map<String, String> = mapOf(
     "Continue with Google" to "Continuar con Google",
     "Continue with Apple" to "Continuar con Apple",
     "Your learning, everywhere" to "Tu aprendizaje, en todas partes",
-    "Sign in to keep your books, vocabulary, progress and settings in sync." to "Inicia sesión para mantener sincronizados tus libros, vocabulario, progreso y ajustes.",
     "Continue on any device" to "Continúa en cualquier dispositivo",
     "Keep your vocabulary backed up" to "Tu vocabulario, siempre respaldado",
     "Pick up exactly where you left off" to "Retoma justo donde lo dejaste",

@@ -437,4 +437,7 @@ internal val ptSettingsMore: Map<String, String> = mapOf(
     "Idiomiko Sync, paid yearly: save {0}%" to "Idiomiko Sync, pagamento anual: economize {0}%",
     "Subscribe monthly" to "Assinar mensalmente",
     "Subscribe yearly" to "Assinar anualmente",
+    // Signing in, sync being for subscribers (SignInCard.kt)
+    "Sign in to use your Idiomiko account. Sync is available to Idiomiko Sync subscribers." to "Entre para usar sua conta Idiomiko. A sincronização está disponível para os assinantes do Idiomiko Sync.",
+    "Sign in, and subscribe to Idiomiko Sync to keep your books, vocabulary, progress and settings the same on all your devices." to "Entre e assine o Idiomiko Sync para manter seus livros, vocabulário, progresso e configurações iguais em todos os seus dispositivos.",
 )

@@ -78,7 +78,7 @@ internal fun SignedOutCard(state: AccountUiState, actions: AccountViewModel?) {
     }
     if (LocalWindowWidth.current.isCompact) {
         Column(verticalArrangement = Arrangement.spacedBy(AppSpacing.l)) {
-            PitchBanner()
+            PitchBanner(state.storeBuild)
             AppCard(padding = PaddingValues(AppSpacing.l)) { form() }
         }
         return
@@ -93,12 +93,12 @@ internal fun SignedOutCard(state: AccountUiState, actions: AccountViewModel?) {
                 val mascot = minOf(MASCOT_SIZE, panelWidth * MASCOT_SHARE).takeIf { panelWidth >= MASCOT_PANEL_WIDTH }
                 PanelBesideForm(
                     panelWidth,
-                    panel = { PitchPanel(mascot) },
+                    panel = { PitchPanel(mascot, state.storeBuild) },
                     form = { Box(Modifier.padding(horizontal = AppSpacing.huge, vertical = AppSpacing.xxxl)) { form() } },
                 )
             } else {
                 Column {
-                    PitchBanner()
+                    PitchBanner(state.storeBuild)
                     Box(Modifier.padding(horizontal = AppSpacing.xxl, vertical = AppSpacing.xxl)) { form() }
                 }
             }
@@ -130,7 +130,7 @@ private fun pitchWash(): Brush = Brush.linearGradient(
 
 /** The wide card's left half: the headline, what an account gives, and the mascot at the foot when [mascot] gives its size. */
 @Composable
-private fun PitchPanel(mascot: Dp?) {
+private fun PitchPanel(mascot: Dp?, storeBuild: Boolean) {
     Column(
         Modifier.clip(AppShapes.card).background(pitchWash()).testTag("account-pitch"),
         verticalArrangement = Arrangement.SpaceBetween,
@@ -138,7 +138,7 @@ private fun PitchPanel(mascot: Dp?) {
         Column(Modifier.padding(AppSpacing.xxxl), verticalArrangement = Arrangement.spacedBy(AppSpacing.xxl)) {
             Column(verticalArrangement = Arrangement.spacedBy(AppSpacing.s)) {
                 Text(tr("Your learning, everywhere"), style = AppText.screenTitle)
-                Text(tr("Sign in to keep your books, vocabulary, progress and settings in sync."), style = MaterialTheme.typography.bodyLarge, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                Text(pitchLine(storeBuild), style = MaterialTheme.typography.bodyLarge, color = MaterialTheme.colorScheme.onSurfaceVariant)
             }
             Column(verticalArrangement = Arrangement.spacedBy(AppSpacing.l)) {
                 Feature(AppIcons.Devices, tr("Continue on any device"))
@@ -154,7 +154,7 @@ private fun PitchPanel(mascot: Dp?) {
 
 /** The narrow card's and the phone's head: the headline beside a small mascot. */
 @Composable
-private fun PitchBanner() {
+private fun PitchBanner(storeBuild: Boolean) {
     Row(
         Modifier.fillMaxWidth().clip(AppShapes.card).background(pitchWash()).padding(AppSpacing.l).testTag("account-pitch"),
         verticalAlignment = Alignment.CenterVertically,
@@ -162,11 +162,16 @@ private fun PitchBanner() {
     ) {
         Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(AppSpacing.xs)) {
             Text(tr("Your learning, everywhere"), style = AppText.headline)
-            Text(tr("Sign in to keep your books, vocabulary, progress and settings in sync."), style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
+            Text(pitchLine(storeBuild), style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
         }
         AccountSyncIllustration(Modifier.size(BANNER_MASCOT_SIZE).testTag("account-mascot"))
     }
 }
+
+/** What signing in gives, sync being for subscribers; the phone apps name no way to buy it, as their stores require. */
+private fun pitchLine(storeBuild: Boolean): String =
+    if (storeBuild) tr("Sign in to use your Idiomiko account. Sync is available to Idiomiko Sync subscribers.")
+    else tr("Sign in, and subscribe to Idiomiko Sync to keep your books, vocabulary, progress and settings the same on all your devices.")
 
 /** One thing an account gives: its icon on a small white tile, and a line. */
 @Composable

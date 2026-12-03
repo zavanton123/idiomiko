@@ -319,7 +319,6 @@ internal val zhSettings: Map<String, String> = mapOf(
     "Continue with Google" to "使用 Google 继续",
     "Continue with Apple" to "使用 Apple 继续",
     "Your learning, everywhere" to "你的学习，随处继续",
-    "Sign in to keep your books, vocabulary, progress and settings in sync." to "登录以同步你的书籍、词汇、进度和设置。",
     "Continue on any device" to "在任何设备上继续",
     "Keep your vocabulary backed up" to "词汇始终有备份",
     "Pick up exactly where you left off" to "从上次停下的地方继续",
