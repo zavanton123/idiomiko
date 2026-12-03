@@ -9,11 +9,13 @@ import com.idiomiko.core.data.db.DatabaseDriverFactory
 import com.idiomiko.core.data.dictionary.DictionaryPackStorage
 import com.idiomiko.core.data.account.AccountPlatform
 import com.idiomiko.core.data.account.WebAccountStore
+import com.idiomiko.core.data.account.PaddleCheckout
 import com.idiomiko.core.data.account.WebIdentitySignIn
 import com.idiomiko.core.data.account.webAccountHttpClient
 import com.idiomiko.core.data.settings.BrowserSecureStore
 import com.idiomiko.core.data.settings.SecureStore
 import com.idiomiko.core.domain.account.IdentitySignIn
+import com.idiomiko.core.domain.account.InPlaceCheckout
 import com.idiomiko.core.data.speech.WebKokoroEngine
 import com.idiomiko.core.data.speech.WebPiperEngine
 import com.idiomiko.core.domain.ocr.NoTextRecognizer
@@ -37,6 +39,7 @@ actual val platformDataModule: Module = module {
     single<SecureStore> { BrowserSecureStore() }
     single { AccountPlatform(webAccountHttpClient(), WebAccountStore(), sharedSignIn = true) }
     single<IdentitySignIn> { WebIdentitySignIn() }
+    single<InPlaceCheckout> { PaddleCheckout() }
     single<TextRecognizer> { NoTextRecognizer }
     single { LocalSpeech(listOf(WebPiperEngine(), WebKokoroEngine())) }
 }

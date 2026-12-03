@@ -108,7 +108,15 @@ private fun WebPlanTiles(state: AccountUiState, actions: AccountViewModel?) {
         else -> null
     }
     val note = planText(state)
-    val subscribe: (String) -> Unit = { url -> actions?.checkoutOpened(); uri.openUri(url) }
+    val inPlace = state.webCheckout?.takeIf { plan?.active == false }
+    // Over the page where the web app can, each period its own price; else the service's checkout page, which asks for the period.
+    val subscribe: (PlanPeriod) -> (() -> Unit)? = { period ->
+        when {
+            inPlace?.price(period) != null -> { { actions?.subscribeInPlace(period) } }
+            checkout != null -> { { actions?.checkoutOpened(); uri.openUri(checkout) } }
+            else -> null
+        }
+    }
     PlanTiles(THREE_TILES_SIDE_BY_SIDE) { modifier, alignHeads ->
         PlanTile(
             tr("Free"), current == PlanTileKind.FREE, modifier.testTag("plan-free"), alignHeads,
@@ -118,18 +126,18 @@ private fun WebPlanTiles(state: AccountUiState, actions: AccountViewModel?) {
             tr("Monthly"), current == PlanTileKind.MONTHLY, modifier.testTag("plan-monthly"), alignHeads,
             price = tr("{0} a month", SyncPrices.monthly) to tr("Idiomiko Sync, paid monthly"), features = syncFeatures,
             note = note.takeIf { current == PlanTileKind.MONTHLY },
-            action = checkout?.let { url -> { SecondaryButton(tr("Subscribe monthly"), onClick = { subscribe(url) }, modifier = Modifier.fillMaxWidth().testTag("account-subscribe-monthly")) } },
+            action = subscribe(PlanPeriod.MONTHLY)?.let { open -> { SecondaryButton(tr("Subscribe monthly"), onClick = open, modifier = Modifier.fillMaxWidth().testTag("account-subscribe-monthly")) } },
         )
         PlanTile(
             tr("Yearly"), current == PlanTileKind.YEARLY, modifier.testTag("plan-yearly"), alignHeads,
             price = tr("{0} a year", SyncPrices.yearly) to tr("Idiomiko Sync, paid yearly: save {0}%", SyncPrices.yearlySaving), features = syncFeatures,
             note = note.takeIf { current == PlanTileKind.YEARLY },
-            action = checkout?.let { url -> { PrimaryButton(tr("Subscribe yearly"), onClick = { subscribe(url) }, modifier = Modifier.fillMaxWidth().testTag("account-subscribe-yearly")) } },
+            action = subscribe(PlanPeriod.YEARLY)?.let { open -> { PrimaryButton(tr("Subscribe yearly"), onClick = open, modifier = Modifier.fillMaxWidth().testTag("account-subscribe-yearly")) } },
         )
     }
     // Sync given at no cost, or a subscription of no known period, belongs to neither paid plan.
     if (note != null && current == null) PlanNote(note)
-    if (checkout != null) {
+    if (checkout != null && inPlace == null) {
         Text(tr("The checkout opens in your browser. Come back here when it is done."), style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
     }
     plan?.manageUrl?.let { url -> SecondaryButton(tr("Manage subscription"), onClick = { uri.openUri(url) }, modifier = Modifier.testTag("account-manage")) }

@@ -440,4 +440,7 @@ internal val zhSettingsMore: Map<String, String> = mapOf(
     // Signing in, sync being for subscribers (SignInCard.kt)
     "Sign in to use your Idiomiko account. Sync is available to Idiomiko Sync subscribers." to "登录以使用你的 Idiomiko 账户。同步功能仅向 Idiomiko Sync 订阅用户开放。",
     "Sign in, and subscribe to Idiomiko Sync to keep your books, vocabulary, progress and settings the same on all your devices." to "登录并订阅 Idiomiko Sync，让你的书籍、词汇、进度和设置在所有设备上保持一致。",
+    // Checkout over the web app (AccountScreen.kt)
+    "The checkout could not be opened; try again later." to "无法打开结账页面，请稍后重试。",
+    "The checkout could not be opened here, so it opened in a new tab." to "无法在此处打开结账页面，已在新标签页中打开。",
 )

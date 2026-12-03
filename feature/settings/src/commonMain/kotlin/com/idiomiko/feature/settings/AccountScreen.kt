@@ -72,6 +72,16 @@ fun AccountScreen(onNavigate: (Route) -> Unit, onBack: () -> Unit, viewModel: Ac
         toast.show(doneMessage(done))
         viewModel.doneSeen()
     }
+    val uri = LocalUriHandler.current
+    LaunchedEffect(state.checkoutFailed) {
+        if (!state.checkoutFailed) return@LaunchedEffect
+        viewModel.checkoutFailureSeen()
+        val url = state.account?.plan?.checkoutUrl
+        if (url == null) return@LaunchedEffect toast.showProblem(tr("The checkout could not be opened; try again later."))
+        viewModel.checkoutOpened()
+        uri.openUri(url)
+        toast.showProblem(tr("The checkout could not be opened here, so it opened in a new tab."))
+    }
     Scaffold(
         topBar = { AppTopBar(title = if (compact) tr("Account") else APP_NAME, onNavigate = onNavigate, onBack = onBack.takeIf { compact }, section = NavSection.ACCOUNT) },
         containerColor = MaterialTheme.colorScheme.surfaceContainerLow,

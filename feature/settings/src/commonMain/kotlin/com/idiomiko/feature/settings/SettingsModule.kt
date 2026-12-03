@@ -8,6 +8,7 @@ import com.idiomiko.core.ui.components.SettingsMenuScreen
 import com.idiomiko.core.ui.navigation.Route
 import com.idiomiko.core.ui.storeBuild
 import com.idiomiko.core.domain.account.IdentitySignIn
+import com.idiomiko.core.domain.account.InPlaceCheckout
 import com.idiomiko.core.domain.account.StorePurchases
 import com.idiomiko.core.domain.account.Subscriptions
 import com.idiomiko.core.domain.service.LearningLanguageService
@@ -32,6 +33,7 @@ val settingsModule = module {
             analytics = get(),
             storeBuild = storeBuild,
             requests = get(),
+            inPlaceCheckout = getOrNull<InPlaceCheckout>(),
         )
     }
     viewModel { SyncPromptViewModel(get(), get(), storeBuild, get()) }

@@ -35,7 +35,10 @@ import com.idiomiko.core.domain.account.SyncRunner
 import com.idiomiko.core.domain.account.LibrarySync
 import com.idiomiko.core.domain.account.Plan
 import com.idiomiko.core.domain.account.PlanPeriod
+import com.idiomiko.core.domain.account.CheckoutException
 import com.idiomiko.core.domain.account.IdentitySignIn
+import com.idiomiko.core.domain.account.InPlaceCheckout
+import com.idiomiko.core.domain.account.WebCheckoutSetup
 import com.idiomiko.core.domain.account.SignInClients
 import com.idiomiko.core.domain.account.SignInProvider
 import com.idiomiko.core.domain.account.SignedInDevice
@@ -82,7 +85,9 @@ class AccountScreenTest {
         val activeUntil: Instant? = Instant.parse("2027-01-31T12:00:00Z"),
         val source: String = "paddle",
         var period: PlanPeriod? = null,
+        val webCheckout: WebCheckoutSetup? = null,
     ) : AccountRepository {
+        override suspend fun webCheckout() = webCheckout
         override val signedIn = MutableStateFlow<String?>(null)
         var confirmed = false
         val reported = mutableListOf<StoreReceipt>()
@@ -152,6 +157,16 @@ class AccountScreenTest {
         override suspend fun owned() = listOf<StoreReceipt>(StoreReceipt.GooglePlay(StoreProducts.YEARLY, "token-0"))
     }
 
+    /** Paddle's overlay as the web app opens it: the checkouts asked for, each paid unless [fails] or [closes]. */
+    private class FakeOverlay(var fails: Boolean = false, var closes: Boolean = false) : InPlaceCheckout {
+        val opened = mutableListOf<List<String>>()
+        override suspend fun open(setup: WebCheckoutSetup, priceId: String, email: String, accountId: String): Boolean {
+            if (fails) throw CheckoutException("The checkout could not be loaded")
+            opened += listOf(priceId, email, accountId)
+            return !closes
+        }
+    }
+
     /** Google, as the desktop reaches it: the person signs in, or [cancels]. */
     private class FakeIdentity(var cancels: Boolean = false) : IdentitySignIn {
         override fun offers(clients: SignInClients) = listOfNotNull(SignInProvider.GOOGLE.takeIf { clients.googleDesktop != null })
@@ -160,11 +175,12 @@ class AccountScreenTest {
 
     private fun ComposeUiTest.show(
         accounts: FakeAccounts, sync: LibrarySync = FakeSync(), store: StorePurchases? = null, identity: IdentitySignIn? = null, knownWords: Int? = null,
-        storeBuild: Boolean = false, requests: AccountRequests = AccountRequests(),
+        storeBuild: Boolean = false, requests: AccountRequests = AccountRequests(), overlay: InPlaceCheckout? = null,
     ): AccountViewModel {
         runner = SyncRunner(sync)
         val viewModel = AccountViewModel(
-            accounts, runner, store?.let { Subscriptions(it, accounts) }, identity, knownWords?.let { flowOf(it) } ?: emptyFlow(), storeBuild = storeBuild, requests = requests,
+            accounts, runner, store?.let { Subscriptions(it, accounts) }, identity, knownWords?.let { flowOf(it) } ?: emptyFlow(), storeBuild = storeBuild,
+            requests = requests, inPlaceCheckout = overlay,
         )
         setContent {
             CompositionLocalProvider(LocalUriHandler provides object : UriHandler { override fun openUri(uri: String) { opened += uri } }) {
@@ -596,6 +612,54 @@ class AccountScreenTest {
         waitUntil(timeoutMillis = 5_000) { onAllNodesWithText("Thank you: sync is on").fetchSemanticsNodes().isNotEmpty() }
         onNode(hasTestTag("plan-current") and hasAnyAncestor(hasTestTag("plan-yearly"))).assertExists()
         onNodeWithTag("account-subscribe-yearly").assertDoesNotExist()
+    }
+
+    /** The web app opens each paid plan's own price over the page, for this account; once paid, the plan is read again until it is active. */
+    @Test
+    fun theWebAppOpensTheCheckoutOverThePage() = runDesktopComposeUiTest(width = 1586, height = 1900) {
+        val accounts = FakeAccounts(active = false, checkoutUrl = "https://idiomiko.com/checkout?account=u1", webCheckout = WebCheckoutSetup(true, "test_abc", "pri_m", "pri_y"))
+            .apply { signedIn.value = "reader@example.com"; confirmed = true }
+        val overlay = FakeOverlay(closes = true)
+        show(accounts, overlay = overlay, requests = AccountRequests(checkPlanEvery = 100.milliseconds))
+        waitUntil(timeoutMillis = 5_000) { onAllNodesWithTag("account-subscribe-monthly").fetchSemanticsNodes().isNotEmpty() }
+        onNodeWithText("The checkout opens in your browser. Come back here when it is done.").assertDoesNotExist()
+        onNodeWithTag("account-subscribe-monthly").performScrollTo().performClick()
+        waitUntil(timeoutMillis = 5_000) { overlay.opened.isNotEmpty() }
+        assertEquals(listOf("pri_m", "reader@example.com", "u1"), overlay.opened.single())
+        assertTrue(opened.isEmpty(), "nothing opens in the browser")
+
+        overlay.closes = false
+        onNodeWithTag("account-subscribe-yearly").performScrollTo().performClick()
+        waitUntil(timeoutMillis = 5_000) { overlay.opened.size == 2 }
+        assertEquals("pri_y", overlay.opened.last().first())
+        accounts.period = PlanPeriod.YEARLY
+        accounts.active = true
+        waitUntil(timeoutMillis = 5_000) { onAllNodesWithText("Thank you: sync is on").fetchSemanticsNodes().isNotEmpty() }
+        onNode(hasTestTag("plan-current") and hasAnyAncestor(hasTestTag("plan-yearly"))).assertExists()
+    }
+
+    /** Without the service's web checkout, the web app opens the checkout page in a new tab as the desktop does. */
+    @Test
+    fun withoutAWebCheckoutTheWebAppOpensTheCheckoutPage() = runDesktopComposeUiTest(width = 1586, height = 1900) {
+        val accounts = FakeAccounts(active = false, checkoutUrl = "https://idiomiko.com/checkout?account=u1").apply { signedIn.value = "reader@example.com"; confirmed = true }
+        val overlay = FakeOverlay()
+        show(accounts, overlay = overlay)
+        waitUntil(timeoutMillis = 5_000) { onAllNodesWithTag("account-subscribe-monthly").fetchSemanticsNodes().isNotEmpty() }
+        onNodeWithTag("account-subscribe-monthly").performScrollTo().performClick()
+        assertEquals(listOf("https://idiomiko.com/checkout?account=u1"), opened)
+        assertTrue(overlay.opened.isEmpty())
+    }
+
+    /** A checkout script that does not load is said, and the checkout page opens in a new tab instead. */
+    @Test
+    fun aCheckoutThatCannotOpenOverThePageOpensInANewTab() = runDesktopComposeUiTest(width = 1586, height = 1900) {
+        val accounts = FakeAccounts(active = false, checkoutUrl = "https://idiomiko.com/checkout?account=u1", webCheckout = WebCheckoutSetup(false, "live_abc", "pri_m", "pri_y"))
+            .apply { signedIn.value = "reader@example.com"; confirmed = true }
+        show(accounts, overlay = FakeOverlay(fails = true))
+        waitUntil(timeoutMillis = 5_000) { onAllNodesWithTag("account-subscribe-yearly").fetchSemanticsNodes().isNotEmpty() }
+        onNodeWithTag("account-subscribe-yearly").performScrollTo().performClick()
+        waitUntil(timeoutMillis = 5_000) { onAllNodesWithText("The checkout could not be opened here, so it opened in a new tab.").fetchSemanticsNodes().isNotEmpty() }
+        assertEquals(listOf("https://idiomiko.com/checkout?account=u1"), opened)
     }
 
     /** A lapsed subscription renewed: the sync the account refused runs again by itself once the page reads the plan, and nothing stays paused. */

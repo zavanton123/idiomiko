@@ -10,7 +10,11 @@ import com.idiomiko.core.domain.account.AccountProblem
 import com.idiomiko.core.domain.account.AccountRepository
 import com.idiomiko.core.domain.account.SyncRunner
 import com.idiomiko.core.domain.account.SyncResult
+import com.idiomiko.core.domain.account.CheckoutException
 import com.idiomiko.core.domain.account.IdentityException
+import com.idiomiko.core.domain.account.InPlaceCheckout
+import com.idiomiko.core.domain.account.PlanPeriod
+import com.idiomiko.core.domain.account.WebCheckoutSetup
 import com.idiomiko.core.domain.account.IdentitySignIn
 import com.idiomiko.core.domain.account.SignInClients
 import com.idiomiko.core.domain.account.SignInProvider
@@ -69,6 +73,10 @@ data class AccountUiState(
     val subscriptionNeeded: Boolean = false,
     /** The plans are to be scrolled into view, once the account is read. */
     val showPlans: Boolean = false,
+    /** Paddle's checkout to open over the web app, while the account has no subscription; null elsewhere. */
+    val webCheckout: WebCheckoutSetup? = null,
+    /** The checkout could not be opened over the page: the page says so and opens the browser's instead. */
+    val checkoutFailed: Boolean = false,
 ) {
     /** Signed out again: what is about the account goes, what is about this device stays. */
     fun signedOut(): AccountUiState = AccountUiState(available = available, sync = sync, unsent = unsent, knownWords = knownWords, storeBuild = storeBuild)
@@ -94,6 +102,8 @@ class AccountViewModel(
     /** Whether the app comes from a store whose rules allow no price or link to pay elsewhere. */
     storeBuild: Boolean = false,
     private val requests: AccountRequests = AccountRequests(),
+    /** Opening the checkout over the page, in the web app; null elsewhere. */
+    private val inPlaceCheckout: InPlaceCheckout? = null,
 ) : ViewModel() {
     private var clients = SignInClients()
 
@@ -237,6 +247,26 @@ class AccountViewModel(
         watchCheckout()
     }
 
+    /** Opens the checkout of [period]'s price over the page; once paid, the plan is read again until the subscription arrives. */
+    fun subscribeInPlace(period: PlanPeriod) {
+        val state = _state.value
+        val checkout = inPlaceCheckout ?: return
+        val setup = state.webCheckout ?: return
+        val account = state.account ?: return
+        val price = setup.price(period) ?: return
+        viewModelScope.launch {
+            try {
+                if (checkout.open(setup, price, account.email, account.id)) checkoutOpened()
+            } catch (e: CancellationException) {
+                throw e
+            } catch (_: CheckoutException) {
+                _state.update { it.copy(checkoutFailed = true) }
+            }
+        }
+    }
+
+    fun checkoutFailureSeen() = _state.update { it.copy(checkoutFailed = false) }
+
     private var checkout: Job? = null
 
     private fun watchCheckout() {
@@ -296,6 +326,9 @@ class AccountViewModel(
         val account = accounts.account()
         _state.update {
             it.copy(signedIn = accounts.signedIn.value, account = account, storeAvailable = subscriptions != null)
+        }
+        if (inPlaceCheckout != null && !account.plan.active && _state.value.webCheckout == null) {
+            viewModelScope.launch { accounts.webCheckout()?.let { setup -> _state.update { it.copy(webCheckout = setup) } } }
         }
         if (requests.awaitingCheckout) if (account.plan.active) subscribed() else watchCheckout()
         else if (account.plan.active) sync.subscriptionActive()

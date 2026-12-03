@@ -440,4 +440,7 @@ internal val deSettingsMore: Map<String, String> = mapOf(
     // Signing in, sync being for subscribers (SignInCard.kt)
     "Sign in to use your Idiomiko account. Sync is available to Idiomiko Sync subscribers." to "Melde dich an, um dein Idiomiko-Konto zu nutzen. Die Synchronisierung steht Abonnenten von Idiomiko Sync zur Verfügung.",
     "Sign in, and subscribe to Idiomiko Sync to keep your books, vocabulary, progress and settings the same on all your devices." to "Melde dich an und abonniere Idiomiko Sync, damit deine Bücher, dein Wortschatz, dein Fortschritt und deine Einstellungen auf allen deinen Geräten gleich bleiben.",
+    // Checkout over the web app (AccountScreen.kt)
+    "The checkout could not be opened; try again later." to "Der Bezahlvorgang konnte nicht geöffnet werden; versuche es später erneut.",
+    "The checkout could not be opened here, so it opened in a new tab." to "Der Bezahlvorgang ließ sich hier nicht öffnen und wurde deshalb in einem neuen Tab geöffnet.",
 )
