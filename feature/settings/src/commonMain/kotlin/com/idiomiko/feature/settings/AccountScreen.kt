@@ -146,11 +146,18 @@ internal fun StorePlans(state: AccountUiState, actions: AccountViewModel?) {
     }
 }
 
-/** Until when the account's subscription runs, renewing or ending then; null without one or for one with no end. */
+/**
+ * Until when the account's subscription runs, renewing or ending then, or that the service gives the account
+ * sync without one; null without a subscription or for one with no end.
+ */
 internal fun planText(state: AccountUiState): String? {
     val plan = state.account?.plan?.takeIf { it.active } ?: return null
+    if (plan.source == FREE_SOURCE) return tr("Sync is included with this account at no cost.")
     return plan.activeUntil?.let { tr("Sync is active until {0}.", day(it)) }
 }
+
+/** The plan's source when the service lets the account sync without paying. */
+private const val FREE_SOURCE = "free"
 
 @Composable
 internal fun ConfirmEmail(state: AccountUiState, actions: AccountViewModel?) {

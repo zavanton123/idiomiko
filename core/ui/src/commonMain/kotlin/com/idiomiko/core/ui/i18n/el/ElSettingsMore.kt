@@ -428,4 +428,6 @@ internal val elSettingsMore: Map<String, String> = mapOf(
     "Sync is part of Idiomiko Sync: your words, flashcards, progress, texts, playlists and settings the same on all your devices. Everything else stays free on this device." to "Ο συγχρονισμός είναι μέρος του Idiomiko Sync: οι λέξεις, οι κάρτες, η πρόοδος, τα κείμενα, οι λίστες αναπαραγωγής και οι ρυθμίσεις σας ίδια σε όλες τις συσκευές σας. Όλα τα άλλα μένουν δωρεάν σε αυτή τη συσκευή.",
     "Not now" to "Όχι τώρα",
     "See plans" to "Δείτε τα προγράμματα",
+    // Sync given without paying (AccountScreen.kt)
+    "Sync is included with this account at no cost." to "Ο συγχρονισμός περιλαμβάνεται δωρεάν σε αυτόν τον λογαριασμό.",
 )

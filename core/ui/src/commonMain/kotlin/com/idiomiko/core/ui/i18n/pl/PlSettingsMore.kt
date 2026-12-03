@@ -428,4 +428,6 @@ internal val plSettingsMore: Map<String, String> = mapOf(
     "Sync is part of Idiomiko Sync: your words, flashcards, progress, texts, playlists and settings the same on all your devices. Everything else stays free on this device." to "Synchronizacja jest częścią Idiomiko Sync: twoje słowa, fiszki, postępy, teksty, playlisty i ustawienia takie same na wszystkich twoich urządzeniach. Cała reszta pozostaje darmowa na tym urządzeniu.",
     "Not now" to "Nie teraz",
     "See plans" to "Zobacz plany",
+    // Sync given without paying (AccountScreen.kt)
+    "Sync is included with this account at no cost." to "Synchronizacja jest bezpłatnie dostępna na tym koncie.",
 )

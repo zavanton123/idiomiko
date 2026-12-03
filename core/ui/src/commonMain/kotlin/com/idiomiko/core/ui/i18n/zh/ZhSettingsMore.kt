@@ -428,4 +428,6 @@ internal val zhSettingsMore: Map<String, String> = mapOf(
     "Sync is part of Idiomiko Sync: your words, flashcards, progress, texts, playlists and settings the same on all your devices. Everything else stays free on this device." to "同步是 Idiomiko Sync 的一部分：你的单词、闪卡、进度、文本、播放列表和设置在你的所有设备上保持一致。其他所有功能在这台设备上依然免费。",
     "Not now" to "暂不",
     "See plans" to "查看方案",
+    // Sync given without paying (AccountScreen.kt)
+    "Sync is included with this account at no cost." to "此账户可免费使用同步功能。",
 )

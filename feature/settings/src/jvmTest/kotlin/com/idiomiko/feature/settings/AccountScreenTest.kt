@@ -79,6 +79,7 @@ class AccountScreenTest {
         val checkoutUrl: String? = null,
         val manageUrl: String? = null,
         val activeUntil: Instant? = Instant.parse("2027-01-31T12:00:00Z"),
+        val source: String = "paddle",
     ) : AccountRepository {
         override val signedIn = MutableStateFlow<String?>(null)
         var confirmed = false
@@ -86,7 +87,7 @@ class AccountScreenTest {
         var uploaded: ByteArray? = null
 
         private fun info() = AccountInfo(
-            "reader@example.com", confirmed, true, emptyList(), Plan(active, activeUntil.takeIf { active }, "paddle".takeIf { active }, checkoutUrl, manageUrl), id = "u1",
+            "reader@example.com", confirmed, true, emptyList(), Plan(active, activeUntil.takeIf { active }, source.takeIf { active }, checkoutUrl, manageUrl), id = "u1",
             picture = uploaded?.let { "u1" }, ownPicture = uploaded != null,
         )
         override suspend fun uploadPicture(image: ByteArray) { uploaded = image }
@@ -605,6 +606,17 @@ class AccountScreenTest {
         waitUntil(timeoutMillis = 5_000) { onAllNodesWithText("Everything is synced").fetchSemanticsNodes().isNotEmpty() }
         assertEquals(1, sync.syncs)
         onNodeWithText("Sync paused: needs a subscription").assertDoesNotExist()
+    }
+
+    /** An account the service lets sync without paying has sync as its plan, and is told it costs nothing. */
+    @Test
+    fun anAccountGivenSyncIsToldItCostsNothing() = runDesktopComposeUiTest(width = 1586, height = 1900) {
+        val accounts = FakeAccounts(activeUntil = null, source = "free").apply { signedIn.value = "reader@example.com"; confirmed = true }
+        show(accounts)
+        waitUntil(timeoutMillis = 5_000) { onAllNodesWithTag("plan-current").fetchSemanticsNodes().isNotEmpty() }
+        onNode(hasTestTag("plan-current") and hasAnyAncestor(hasTestTag("plan-sync"))).assertExists()
+        onNodeWithTag("plan-until").assertTextEquals("Sync is included with this account at no cost.")
+        onNodeWithTag("account-subscribe").assertDoesNotExist()
     }
 
     /** A subscriber sees their plan marked, until when it runs, and where to manage it. */
