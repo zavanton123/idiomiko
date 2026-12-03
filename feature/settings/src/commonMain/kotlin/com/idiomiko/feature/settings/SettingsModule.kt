@@ -26,7 +26,7 @@ val settingsModule = module {
     viewModel { ClearDataViewModel(get(), get()) }
     viewModel {
         AccountViewModel(
-            get(), get(), getOrNull<StorePurchases>()?.let { Subscriptions(it, get()) }, getOrNull<IdentitySignIn>(),
+            get(), get(), getOrNull<StorePurchases>()?.takeIf { SELL_IN_STORES }?.let { Subscriptions(it, get()) }, getOrNull<IdentitySignIn>(),
             knownWords = get<LearningLanguageService>().observeKnownWordCounts().map { it.values.sum() },
             analytics = get(),
         )
@@ -34,6 +34,12 @@ val settingsModule = module {
     viewModel { SyncPromptViewModel(get(), get()) }
     viewModel { AccountBadgeViewModel(get()) }
 }
+
+/**
+ * Whether the phone apps sell Idiomiko Sync through Google Play and the App Store. Off: it is sold on the
+ * website only, and the stores' products are not set up; the purchase code stays for when they are.
+ */
+private const val SELL_IN_STORES = false
 
 fun NavGraphBuilder.settingsGraph(navController: NavController) {
     val navigate: (Route) -> Unit = { navController.navigate(it) }
