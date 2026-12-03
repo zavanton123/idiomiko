@@ -10,6 +10,7 @@ import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.LocalUriHandler
 import androidx.compose.ui.platform.testTag
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
@@ -71,11 +72,23 @@ data class SyncPromptState(
     val doneUnseen: Boolean = false,
     /** How a combining of two libraries, done in the background, ended (true when they are one), to be said once. */
     val combinedUnseen: Boolean? = null,
-)
+    /** The app comes from Google Play or the App Store, whose rules allow no link to pay elsewhere. */
+    val storeBuild: Boolean = false,
+    /** Where the account can subscribe in the browser, once a sync was refused for want of a subscription; null without one. */
+    val checkoutUrl: String? = null,
+) {
+    /** The sync asked for was refused for want of a subscription. */
+    val subscriptionNeeded: Boolean get() = step == SyncStep.FAILED && problem == AccountProblem.SUBSCRIPTION_REQUIRED
+}
 
 @OptIn(ExperimentalCoroutinesApi::class)
-class SyncPromptViewModel(private val sync: SyncRunner, private val accounts: AccountRepository) : ViewModel() {
-    private val _state = MutableStateFlow(SyncPromptState(available = accounts.available, signedIn = accounts.signedIn.value != null))
+class SyncPromptViewModel(
+    private val sync: SyncRunner,
+    private val accounts: AccountRepository,
+    storeBuild: Boolean = false,
+    private val requests: AccountRequests = AccountRequests(),
+) : ViewModel() {
+    private val _state = MutableStateFlow(SyncPromptState(available = accounts.available, signedIn = accounts.signedIn.value != null, storeBuild = storeBuild))
     val state: StateFlow<SyncPromptState> = _state.asStateFlow()
 
     init {
@@ -110,11 +123,31 @@ class SyncPromptViewModel(private val sync: SyncRunner, private val accounts: Ac
             } catch (e: CancellationException) {
                 throw e
             } catch (e: AccountException) {
-                _state.update { it.copy(step = SyncStep.FAILED, problem = e.problem, problemText = e.message) }
+                val checkout = if (e.problem == AccountProblem.SUBSCRIPTION_REQUIRED) checkout() else null
+                _state.update { it.copy(step = SyncStep.FAILED, problem = e.problem, problemText = e.message, checkoutUrl = checkout) }
             } catch (e: Exception) {
                 _state.update { it.copy(step = SyncStep.FAILED, problem = AccountProblem.SERVER, problemText = e.message) }
             }
         }
+    }
+
+    /** Where the account can subscribe, for the dialog's Subscribe; none in the phone apps. */
+    private suspend fun checkout(): String? {
+        if (_state.value.storeBuild) return null
+        return try {
+            accounts.account().plan.checkoutUrl
+        } catch (e: CancellationException) {
+            throw e
+        } catch (_: Exception) {
+            // Without it the dialog still leads to the plans.
+            null
+        }
+    }
+
+    /** Leads to the plans on the account page, which shows them once it opens. */
+    fun seePlans() {
+        requests.showPlans()
+        close()
     }
 
     fun combineSeen() = _state.update { it.copy(combine = false) }
@@ -147,7 +180,18 @@ fun SyncPrompt(viewModel: SyncPromptViewModel, onOpenAccount: () -> Unit) {
         viewModel.combinedSeen()
     }
     ToastHost(toast)
-    if (state.open) SyncDialog(state, viewModel, onOpenAccount = { viewModel.close(); onOpenAccount() })
+    val uri = LocalUriHandler.current
+    when {
+        !state.open -> {}
+        state.subscriptionNeeded -> SubscriptionNeededDialog(
+            state.storeBuild,
+            onSeePlans = { viewModel.seePlans(); onOpenAccount() },
+            // The account page, under the browser, reads the plan again when the reader comes back.
+            onSubscribe = state.checkoutUrl?.let { url -> { viewModel.close(); onOpenAccount(); uri.openUri(url) } },
+            onDismiss = viewModel::close,
+        )
+        else -> SyncDialog(state, viewModel, onOpenAccount = { viewModel.close(); onOpenAccount() })
+    }
 }
 
 @Composable
@@ -211,7 +255,7 @@ internal fun SyncDialog(state: SyncPromptState, actions: SyncPromptViewModel?, o
 internal val SyncStatus.paused: Boolean get() = problem == AccountProblem.SUBSCRIPTION_REQUIRED
 
 /** Problems the account page explains and solves, rather than trying again. */
-private val ACCOUNT_PROBLEMS = setOf(AccountProblem.SIGNED_OUT, AccountProblem.SUBSCRIPTION_REQUIRED, AccountProblem.NOT_SET_UP)
+private val ACCOUNT_PROBLEMS = setOf(AccountProblem.SIGNED_OUT, AccountProblem.NOT_SET_UP)
 
 /** What the sync under way is doing, in a line; null while it has nothing to send. */
 internal fun progressLine(progress: SyncProgress): String? = when (progress.phase) {

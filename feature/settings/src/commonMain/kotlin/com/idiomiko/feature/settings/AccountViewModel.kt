@@ -63,6 +63,10 @@ data class AccountUiState(
     val knownWords: Int? = null,
     /** The app comes from Google Play or the App Store, whose rules allow no price or link to pay elsewhere. */
     val storeBuild: Boolean = false,
+    /** The reader tried to sync, or signed in to, and the account has no subscription: the page says so once. */
+    val subscriptionNeeded: Boolean = false,
+    /** The plans are to be scrolled into view, once the account is read. */
+    val showPlans: Boolean = false,
 ) {
     /** Signed out again: what is about the account goes, what is about this device stays. */
     fun signedOut(): AccountUiState = AccountUiState(available = available, sync = sync, unsent = unsent, knownWords = knownWords, storeBuild = storeBuild)
@@ -87,6 +91,7 @@ class AccountViewModel(
     private val analytics: Analytics = NoAnalytics,
     /** Whether the app comes from a store whose rules allow no price or link to pay elsewhere. */
     storeBuild: Boolean = false,
+    private val requests: AccountRequests = AccountRequests(),
 ) : ViewModel() {
     private var clients = SignInClients()
 
@@ -101,6 +106,7 @@ class AccountViewModel(
         // Signing in to another account makes everything here unsent to it.
         viewModelScope.launch { accounts.signedIn.flatMapLatest { sync.unsent() }.collect { unsent -> _state.update { it.copy(unsent = unsent) } } }
         viewModelScope.launch { knownWords.collect { words -> _state.update { it.copy(knownWords = words) } } }
+        viewModelScope.launch { requests.showPlans.collect { show -> if (show) _state.update { it.copy(showPlans = true) } } }
         // Signed out from the bar's account menu, the page shows the sign-in again.
         viewModelScope.launch {
             accounts.signedIn.collect { email ->
@@ -133,19 +139,19 @@ class AccountViewModel(
         val token = identity?.idToken(provider, clients) ?: return@work
         accounts.signInWith(provider, token)
         analytics.event("signed_in", mapOf("with" to provider.name.lowercase()))
-        load()
+        loadSignedIn()
     }
 
     fun signIn(email: String, password: String) = work(AccountTask.SIGNING_IN) {
         accounts.signIn(email.trim(), password)
         analytics.event("signed_in", mapOf("with" to "email"))
-        load()
+        loadSignedIn()
     }
 
     fun register(email: String, password: String) = work(AccountTask.SIGNING_IN) {
         accounts.register(email.trim(), password)
         analytics.event("signed_up", mapOf("with" to "email"))
-        load()
+        loadSignedIn()
     }
 
     fun signOut() = work(AccountTask.LOADING) {
@@ -175,7 +181,7 @@ class AccountViewModel(
         accounts.resetPassword(email, code.trim(), password)
         accounts.signIn(email, password)
         _state.update { it.copy(resetSentTo = null, done = AccountDone.PASSWORD_RESET) }
-        load()
+        loadSignedIn()
     }
 
     fun cancelReset() = _state.update { it.copy(resetSentTo = null, problem = null, problemText = null) }
@@ -183,9 +189,23 @@ class AccountViewModel(
     /** Moving to another form, or away from the page, leaves the last problem behind. */
     fun problemSeen() = _state.update { it.copy(problem = null, problemText = null) }
 
-    /** Syncs. A failure is said by the sync card, from the sync's own status, rather than again above it. */
+    /**
+     * Syncs. A failure is said by the sync card, from the sync's own status, rather than again above it; a sync
+     * the account refuses for want of a subscription is also said once, with the plan read again for its checkout.
+     */
     fun syncNow() = work(AccountTask.SYNCING, sayProblem = false) {
-        when (sync.syncNow()) {
+        val result = try {
+            sync.syncNow()
+        } catch (e: AccountException) {
+            if (e.problem != AccountProblem.SUBSCRIPTION_REQUIRED) throw e
+            try {
+                load()
+            } finally {
+                _state.update { it.copy(subscriptionNeeded = true) }
+            }
+            return@work
+        }
+        when (result) {
             SyncResult.NeedsCombining -> _state.update { it.copy(confirmCombine = true) }
             is SyncResult.Done -> _state.update { it.copy(confirmCombine = false, done = AccountDone.SYNCED) }
         }
@@ -198,6 +218,16 @@ class AccountViewModel(
     }
 
     fun cancelCombine() = _state.update { it.copy(confirmCombine = false) }
+
+    fun subscriptionSeen() = _state.update { it.copy(subscriptionNeeded = false) }
+
+    /** Leaves the question for the plans on this page. */
+    fun seePlans() = _state.update { it.copy(subscriptionNeeded = false, showPlans = true) }
+
+    fun plansShown() {
+        requests.plansShown()
+        _state.update { it.copy(showPlans = false) }
+    }
 
     fun deleteAccount() = work(AccountTask.DELETING) {
         accounts.deleteAccount()
@@ -219,6 +249,12 @@ class AccountViewModel(
         accounts.removePicture()
         load()
         _state.update { it.copy(done = AccountDone.PICTURE_REMOVED) }
+    }
+
+    /** Signing in is asking to sync: an account without a subscription is told at once that sync needs one. */
+    private suspend fun loadSignedIn() {
+        load()
+        if (_state.value.account?.plan?.active == false) _state.update { it.copy(subscriptionNeeded = true) }
     }
 
     private suspend fun load() {

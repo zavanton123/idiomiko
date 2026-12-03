@@ -681,10 +681,59 @@ class AccountScreenTest {
         show(accounts, sync = sync)
         waitUntil(timeoutMillis = 5_000) { onAllNodesWithTag("account-sync-now").fetchSemanticsNodes().isNotEmpty() }
         onNodeWithTag("account-sync-now").performClick()
-        waitUntil(timeoutMillis = 5_000) { onAllNodesWithText("Sync paused: needs a subscription").fetchSemanticsNodes().isNotEmpty() }
+        // Said once, for the sync asked for, leading to the plans or the checkout.
+        waitUntil(timeoutMillis = 5_000) { onAllNodesWithTag("subscription-needed").fetchSemanticsNodes().isNotEmpty() }
+        onNodeWithText("Sync is for subscribers").assertExists()
+        onNodeWithTag("subscription-subscribe").assertExists()
+        shot("ACCOUNT_SCREENSHOT", "-subscription-needed")
+        onNodeWithTag("subscription-plans").performClick()
+        onNodeWithTag("subscription-needed").assertDoesNotExist()
+        waitForIdle()
+        val plans = onNodeWithTag("account-plans").fetchSemanticsNode().boundsInRoot
+        assertTrue(plans.top >= 0f && plans.top < 1150f, "the plans are scrolled into view")
+        // Then calmly, where sync's status is shown.
+        onNodeWithText("Sync paused: needs a subscription").assertExists()
         onNodeWithText("Sync is for Idiomiko Sync subscribers. Choose a plan below to sync again.").assertExists()
         onNodeWithText("Sync failed").assertDoesNotExist()
         save("ACCOUNT_SCREENSHOT", "-paused")
+
+        // Asked again, it is said again; the checkout opens in the browser.
+        onNodeWithTag("account-sync-now").performScrollTo().performClick()
+        waitUntil(timeoutMillis = 5_000) { onAllNodesWithTag("subscription-needed").fetchSemanticsNodes().isNotEmpty() }
+        onNodeWithTag("subscription-subscribe").performClick()
+        assertEquals(listOf("https://idiomiko.com/checkout?account=u1"), opened)
+        onNodeWithTag("subscription-needed").assertDoesNotExist()
+    }
+
+    /** The phone apps say only that sync is for subscribers: no link, no button to subscribe. */
+    @Test
+    fun thePhoneAppsSayOnlyThatSyncIsForSubscribers() = runDesktopComposeUiTest(width = 400, height = 900) {
+        val accounts = FakeAccounts(active = false).apply { signedIn.value = "reader@example.com"; confirmed = true }
+        show(accounts, sync = FakeSync(refusal = AccountProblem.SUBSCRIPTION_REQUIRED), storeBuild = true)
+        waitUntil(timeoutMillis = 5_000) { onAllNodesWithTag("account-sync-now").fetchSemanticsNodes().isNotEmpty() }
+        onNodeWithTag("account-sync-now").performScrollTo().performClick()
+        waitUntil(timeoutMillis = 5_000) { onAllNodesWithTag("subscription-needed").fetchSemanticsNodes().isNotEmpty() }
+        onNode(hasText("Sync is available to Idiomiko Sync subscribers. Your subscription is managed on the Idiomiko website.") and hasAnyAncestor(isDialog())).assertExists()
+        onNodeWithTag("subscription-subscribe").assertDoesNotExist()
+        onNodeWithTag("subscription-plans").assertDoesNotExist()
+        shot("ACCOUNT_SCREENSHOT", "-subscription-needed-phone")
+        onNodeWithText("OK").performClick()
+        onNodeWithTag("subscription-needed").assertDoesNotExist()
+        onNodeWithText("Sync paused: needs a subscription").assertExists()
+    }
+
+    /** Signing in is asking to sync: an account without a subscription is told so once. */
+    @Test
+    fun signingInWithoutASubscriptionSaysSyncIsForSubscribers() = runDesktopComposeUiTest(width = 1400, height = 1150) {
+        val accounts = FakeAccounts(active = false, checkoutUrl = "https://idiomiko.com/checkout?account=u1")
+        show(accounts)
+        onNodeWithTag("account-email").performTextInput("reader@example.com")
+        onNodeWithTag("account-password").performTextInput("correct horse")
+        onNodeWithTag("account-submit").performClick()
+        waitUntil(timeoutMillis = 5_000) { onAllNodesWithTag("subscription-needed").fetchSemanticsNodes().isNotEmpty() }
+        onNodeWithText("Not now").performClick()
+        onNodeWithTag("subscription-needed").assertDoesNotExist()
+        onNodeWithTag("account-card").assertExists()
     }
 
     @Test

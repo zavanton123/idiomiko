@@ -1,6 +1,8 @@
 package com.idiomiko.feature.settings
 
 import androidx.compose.foundation.background
+import androidx.compose.foundation.relocation.BringIntoViewRequester
+import androidx.compose.foundation.relocation.bringIntoViewRequester
 import androidx.compose.foundation.border
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.BoxWithConstraints
@@ -19,6 +21,8 @@ import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.alpha
@@ -58,7 +62,14 @@ internal object SyncPrices {
 internal fun PlansCard(state: AccountUiState, actions: AccountViewModel?) {
     val plan = state.account?.plan
     val prices = !state.storeBuild
-    AccountPart(tr("Plans"), Icons.Default.Star, Modifier.testTag("account-plans")) {
+    val view = remember { BringIntoViewRequester() }
+    // Asked for once the account is read, as the cards above grow then.
+    LaunchedEffect(state.showPlans, plan != null) {
+        if (!state.showPlans || plan == null) return@LaunchedEffect
+        view.bringIntoView()
+        actions?.plansShown()
+    }
+    AccountPart(tr("Plans"), Icons.Default.Star, Modifier.bringIntoViewRequester(view).testTag("account-plans")) {
         BoxWithConstraints(Modifier.fillMaxWidth()) {
             val sideBySide = !LocalWindowWidth.current.isCompact && maxWidth >= TILES_SIDE_BY_SIDE
             val free: @Composable (Modifier) -> Unit = { modifier ->

@@ -10,11 +10,14 @@ import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.getValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.toAwtImage
+import androidx.compose.ui.platform.LocalUriHandler
+import androidx.compose.ui.platform.UriHandler
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.test.ComposeUiTest
 import androidx.compose.ui.test.ExperimentalTestApi
 import androidx.compose.ui.test.captureToImage
 import androidx.compose.ui.test.isRoot
+import androidx.compose.ui.test.onLast
 import androidx.compose.ui.test.onAllNodesWithContentDescription
 import androidx.compose.ui.test.onAllNodesWithTag
 import androidx.compose.ui.test.onAllNodesWithText
@@ -57,12 +60,13 @@ import kotlinx.coroutines.flow.MutableStateFlow
 @OptIn(ExperimentalTestApi::class)
 class SyncPromptTest {
 
-    private class Accounts(email: String?, override val available: Boolean = true) : AccountRepository {
+    private class Accounts(email: String?, override val available: Boolean = true, val checkout: String? = null) : AccountRepository {
         override val signedIn = MutableStateFlow(email)
         override suspend fun register(email: String, password: String): AccountInfo = error("not here")
         override suspend fun signIn(email: String, password: String): AccountInfo = error("not here")
         override suspend fun signOut() { signedIn.value = null }
-        override suspend fun account(): AccountInfo = error("not here")
+        override suspend fun account(): AccountInfo =
+            checkout?.let { AccountInfo("reader@example.com", true, true, emptyList(), com.idiomiko.core.domain.account.Plan(false, checkoutUrl = it)) } ?: error("not here")
         override suspend fun sendConfirmationCode() {}
         override suspend fun confirmEmail(code: String) {}
         override suspend fun forgotPassword(email: String) {}
@@ -98,17 +102,22 @@ class SyncPromptTest {
     /** The account pages opened. */
     private var accountOpened = 0
 
+    /** The addresses opened in the browser. */
+    private val opened = mutableListOf<String>()
+
+    private val requests = AccountRequests()
+
     /** The wide bar over a page, with the dialog hosted as the app hosts it. */
-    private fun ComposeUiTest.showBar(accounts: AccountRepository, sync: LibrarySync, runner: SyncRunner = SyncRunner(sync)): SyncPromptViewModel {
-        val viewModel = SyncPromptViewModel(runner, accounts)
+    private fun ComposeUiTest.showBar(accounts: AccountRepository, sync: LibrarySync, runner: SyncRunner = SyncRunner(sync), storeBuild: Boolean = false): SyncPromptViewModel {
+        val viewModel = SyncPromptViewModel(runner, accounts, storeBuild, requests)
         setContent {
             val state by viewModel.state.collectAsStateWithLifecycle()
-            IdiomikoTheme {
+            CompositionLocalProvider(LocalUriHandler provides object : UriHandler { override fun openUri(uri: String) { opened += uri } }) { IdiomikoTheme {
                 CompositionLocalProvider(LocalSyncEntry provides SyncEntry(state.running, state.lastSynced, state.lastFailed, state.unsent, state.paused, viewModel::open)) {
                     AppTopBar(title = "Home", onNavigate = {})
                 }
                 SyncPrompt(viewModel, onOpenAccount = { accountOpened++ })
-            }
+            } }
         }
         return viewModel
     }
@@ -229,11 +238,50 @@ class SyncPromptTest {
         onNodeWithTag("sync-confirm").performClick()
         waitUntil(timeoutMillis = 5_000) { onAllNodesWithContentDescription("Sync paused: needs a subscription").fetchSemanticsNodes().isNotEmpty() }
         assertEquals(0, onAllNodesWithContentDescription("Sync failed").fetchSemanticsNodes().size)
-        viewModel.close()
+        // Without a checkout to hand, the question leads to the plans on the account page.
+        onNodeWithText("Sync is for subscribers").assertExists()
+        onNodeWithTag("subscription-subscribe").assertDoesNotExist()
+        onNodeWithTag("subscription-plans").performClick()
+        assertEquals(1, accountOpened)
+        assertTrue(requests.showPlans.value, "the account page is asked to show its plans")
+        onNodeWithTag("subscription-needed").assertDoesNotExist()
         sync.refusal = null
         viewModel.open()
         onNodeWithTag("sync-confirm").performClick()
         waitUntil(timeoutMillis = 5_000) { onAllNodesWithContentDescription("Synced just now").fetchSemanticsNodes().isNotEmpty() }
+    }
+
+    /** Subscribe opens the account's checkout in the browser, and the account page beneath it, which reads the plan again on the way back. */
+    @Test
+    fun aRefusedSyncLeadsToTheCheckout() = runDesktopComposeUiTest(width = 1600, height = 900) {
+        showBar(Accounts("reader@example.com", checkout = "https://idiomiko.com/checkout?account=u1"), Sync(refusal = AccountProblem.SUBSCRIPTION_REQUIRED))
+        onNodeWithTag("sync-button").performClick()
+        onNodeWithTag("sync-confirm").performClick()
+        waitUntil(timeoutMillis = 5_000) { onAllNodesWithTag("subscription-needed").fetchSemanticsNodes().isNotEmpty() }
+        onNodeWithText("Sync is part of Idiomiko Sync", substring = true).assertExists()
+        System.getenv("SYNC_SCREENSHOT")?.let { waitForIdle(); ImageIO.write(onAllNodes(isRoot()).onLast().captureToImage().toAwtImage(), "png", File(it.replace(".png", "-subscription.png"))) }
+        onNodeWithTag("subscription-subscribe").performClick()
+        assertEquals(listOf("https://idiomiko.com/checkout?account=u1"), opened)
+        assertEquals(1, accountOpened)
+        onNodeWithTag("subscription-needed").assertDoesNotExist()
+    }
+
+    /** The phone apps' question names no price, link or way to pay, and has no button but OK. */
+    @Test
+    fun thePhoneAppsSayOnlyThatSyncIsForSubscribers() = runDesktopComposeUiTest(width = 400, height = 800) {
+        val viewModel = showBar(Accounts("reader@example.com", checkout = "https://idiomiko.com/checkout?account=u1"), Sync(refusal = AccountProblem.SUBSCRIPTION_REQUIRED), storeBuild = true)
+        viewModel.open()
+        waitUntil(timeoutMillis = 5_000) { onAllNodesWithTag("sync-confirm").fetchSemanticsNodes().isNotEmpty() }
+        onNodeWithTag("sync-confirm").performClick()
+        waitUntil(timeoutMillis = 5_000) { onAllNodesWithTag("subscription-needed").fetchSemanticsNodes().isNotEmpty() }
+        onNodeWithText("Sync is available to Idiomiko Sync subscribers. Your subscription is managed on the Idiomiko website.").assertExists()
+        onNodeWithTag("subscription-subscribe").assertDoesNotExist()
+        onNodeWithTag("subscription-plans").assertDoesNotExist()
+        System.getenv("SYNC_SCREENSHOT")?.let { waitForIdle(); ImageIO.write(onAllNodes(isRoot()).onLast().captureToImage().toAwtImage(), "png", File(it.replace(".png", "-subscription-phone.png"))) }
+        onNodeWithText("OK").performClick()
+        onNodeWithTag("subscription-needed").assertDoesNotExist()
+        assertEquals(0, accountOpened)
+        assertTrue(opened.isEmpty())
     }
 
     @Test

@@ -22,6 +22,7 @@ import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.LocalUriHandler
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.unit.dp
@@ -101,8 +102,22 @@ internal fun AccountContent(state: AccountUiState, actions: AccountViewModel?, o
         else -> {
             SignedInCards(state, actions)
             CombineQuestion(state, actions)
+            SubscriptionQuestion(state, actions)
         }
     }
+}
+
+@Composable
+private fun SubscriptionQuestion(state: AccountUiState, actions: AccountViewModel?) {
+    if (!state.subscriptionNeeded) return
+    val uri = LocalUriHandler.current
+    val checkout = state.account?.plan?.checkoutUrl
+    SubscriptionNeededDialog(
+        state.storeBuild,
+        onSeePlans = { actions?.seePlans() },
+        onSubscribe = checkout?.let { url -> { actions?.subscriptionSeen(); uri.openUri(url) } },
+        onDismiss = { actions?.subscriptionSeen() },
+    )
 }
 
 @Composable

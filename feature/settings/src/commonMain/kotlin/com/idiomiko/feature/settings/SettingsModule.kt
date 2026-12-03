@@ -31,9 +31,11 @@ val settingsModule = module {
             knownWords = get<LearningLanguageService>().observeKnownWordCounts().map { it.values.sum() },
             analytics = get(),
             storeBuild = storeBuild,
+            requests = get(),
         )
     }
-    viewModel { SyncPromptViewModel(get(), get()) }
+    viewModel { SyncPromptViewModel(get(), get(), storeBuild, get()) }
+    single { AccountRequests() }
     viewModel { AccountBadgeViewModel(get()) }
 }
 

@@ -423,4 +423,9 @@ internal val zhSettingsMore: Map<String, String> = mapOf(
     // Sync paused for want of a subscription (SignedInCards.kt, SyncEntry.kt)
     "Sync paused: needs a subscription" to "同步已暂停：需要订阅",
     "Sync is for Idiomiko Sync subscribers. Choose a plan below to sync again." to "同步功能仅供 Idiomiko Sync 订阅用户使用。请在下方选择一个方案以恢复同步。",
+    // Sync for subscribers only (SubscriptionNeeded.kt)
+    "Sync is for subscribers" to "同步功能仅限订阅用户",
+    "Sync is part of Idiomiko Sync: your words, flashcards, progress, texts, playlists and settings the same on all your devices. Everything else stays free on this device." to "同步是 Idiomiko Sync 的一部分：你的单词、闪卡、进度、文本、播放列表和设置在你的所有设备上保持一致。其他所有功能在这台设备上依然免费。",
+    "Not now" to "暂不",
+    "See plans" to "查看方案",
 )

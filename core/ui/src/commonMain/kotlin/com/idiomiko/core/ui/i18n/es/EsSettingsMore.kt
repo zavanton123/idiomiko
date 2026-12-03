@@ -423,4 +423,9 @@ internal val esSettingsMore: Map<String, String> = mapOf(
     // Sync paused for want of a subscription (SignedInCards.kt, SyncEntry.kt)
     "Sync paused: needs a subscription" to "Sincronización en pausa: necesita una suscripción",
     "Sync is for Idiomiko Sync subscribers. Choose a plan below to sync again." to "La sincronización es para los suscriptores de Idiomiko Sync. Elige un plan abajo para volver a sincronizar.",
+    // Sync for subscribers only (SubscriptionNeeded.kt)
+    "Sync is for subscribers" to "La sincronización es para suscriptores",
+    "Sync is part of Idiomiko Sync: your words, flashcards, progress, texts, playlists and settings the same on all your devices. Everything else stays free on this device." to "La sincronización forma parte de Idiomiko Sync: tus palabras, tarjetas, progreso, textos, listas de reproducción y ajustes iguales en todos tus dispositivos. Todo lo demás sigue siendo gratis en este dispositivo.",
+    "Not now" to "Ahora no",
+    "See plans" to "Ver planes",
 )
