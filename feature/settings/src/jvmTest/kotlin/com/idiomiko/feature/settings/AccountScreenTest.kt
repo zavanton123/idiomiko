@@ -539,7 +539,7 @@ class AccountScreenTest {
         waitUntil(timeoutMillis = 5_000) { onAllNodesWithTag("account-subscribe-yearly").fetchSemanticsNodes().isNotEmpty() }
         onNodeWithTag("account-subscribe-yearly").performScrollTo().performClick()
         assertEquals(listOf("https://api.example.com/checkout?account=u1"), opened)
-        onNodeWithText("The checkout opens in your browser. Come back here when it is done.").assertExists()
+        onNodeWithText("The checkout opens in your browser. Come back here when it is done.").assertDoesNotExist()
         assertEquals(0, onAllNodesWithTag("account-manage").fetchSemanticsNodes().size)
         save("ACCOUNT_SCREENSHOT", "-subscribe")
     }

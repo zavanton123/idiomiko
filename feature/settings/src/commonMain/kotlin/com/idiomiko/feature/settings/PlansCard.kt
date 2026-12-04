@@ -79,10 +79,26 @@ internal fun PlansCard(state: AccountUiState, actions: AccountViewModel?) {
 }
 
 /** What the free plan gives, and what Idiomiko Sync gives besides. */
-private val freeFeatures: List<String> get() = listOf(tr("Everything in the app"), tr("On each of your devices"), tr("Each device keeps its own library"))
+private val freeFeatures: List<String>
+    get() = listOf(
+        tr("Everything in the app"),
+        tr("Courses, books and news to read"),
+        tr("Flashcards with spaced repetition"),
+        tr("Every text read aloud"),
+        tr("Words and sentences translated"),
+        tr("On each of your devices"),
+        tr("Each device keeps its own library"),
+    )
 
 private val syncFeatures: List<String>
-    get() = listOf(tr("Everything in Free"), tr("Words, flashcards, progress, texts, playlists and settings the same on all your devices"), tr("Cancel any time"))
+    get() = listOf(
+        tr("Everything in Free"),
+        tr("Words, flashcards, progress, texts, playlists and settings the same on all your devices"),
+        tr("Pick up on any device where you left off"),
+        tr("Your library comes back when you sign in on a new device"),
+        tr("Supports the making of Idiomiko"),
+        tr("Cancel any time"),
+    )
 
 /** Free, Monthly and Yearly with their prices, each paid plan with its way to the checkout while the account has none. */
 @Composable
@@ -127,9 +143,6 @@ private fun WebPlanTiles(state: AccountUiState, actions: AccountViewModel?) {
     }
     // Sync given at no cost, or a subscription of no known period, belongs to neither paid plan.
     if (note != null && current == null) PlanNote(note)
-    if (checkout != null && inPlace == null) {
-        Text(tr("The checkout opens in your browser. Come back here when it is done."), style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
-    }
     plan?.manageUrl?.let { url -> SecondaryButton(tr("Manage subscription"), onClick = { uri.openUri(url) }, modifier = Modifier.testTag("account-manage")) }
 }
 

@@ -311,7 +311,6 @@ internal val plSettings: Map<String, String> = mapOf(
     "Applying…" to "Wprowadzanie zmian…",
     "Subscribe" to "Subskrybuj",
     "Manage subscription" to "Zarządzaj subskrypcją",
-    "The checkout opens in your browser. Come back here when it is done." to "Płatność otworzy się w przeglądarce. Wróć tutaj, gdy się zakończy.",
     "Renews automatically until you cancel it in the store's subscriptions." to "Odnawia się automatycznie, dopóki nie anulujesz jej w subskrypcjach sklepu.",
     "Restore purchases" to "Przywróć zakupy",
     "Thank you: sync is on" to "Dziękujemy: synchronizacja jest włączona",

@@ -311,7 +311,6 @@ internal val deSettings: Map<String, String> = mapOf(
     "Applying…" to "Wird übernommen…",
     "Subscribe" to "Abonnieren",
     "Manage subscription" to "Abo verwalten",
-    "The checkout opens in your browser. Come back here when it is done." to "Der Bezahlvorgang öffnet sich im Browser. Komm danach hierher zurück.",
     "Renews automatically until you cancel it in the store's subscriptions." to "Verlängert sich automatisch, bis du es in den Abos des Stores kündigst.",
     "Restore purchases" to "Käufe wiederherstellen",
     "Thank you: sync is on" to "Danke: Die Synchronisierung ist aktiv",
