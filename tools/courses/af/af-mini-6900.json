@@ -1,0 +1,204 @@
+{
+  "id": "af-mini-6900",
+  "rankUpTo": 6900,
+  "level": "C1",
+  "title": "Getalle en redenering",
+  "description": "Ten texts about numbers and reasoning: a retired maths teacher's Sunday puzzles, a quiz round on atomic numbers, the odds of double-yolked eggs, a forester's fire-danger number, how ecologists count animals, the Mohs hardness scale, a doctor on the numbers of the body, how to read figures in the news, a history teacher who calculates with the past and a film about a girl who sees angles at the billiards table.",
+  "topic": "Numbers and reasoning",
+  "names": [
+    "Sakkie",
+    "Kleynhans",
+    "Euklides",
+    "Neels",
+    "Odendaal",
+    "Ilana",
+    "Rabie",
+    "Skandinawië",
+    "Swede",
+    "Ytterby",
+    "Europa",
+    "Amerika",
+    "Berkeley",
+    "Alfred",
+    "Nobel",
+    "Zirk",
+    "Dalia",
+    "Wolraad",
+    "Tshepo",
+    "Radebe",
+    "Skotland",
+    "Annalie",
+    "Nienaber",
+    "Andes",
+    "Andile",
+    "Ngubane",
+    "Mohs",
+    "Thandeka",
+    "Riekie",
+    "Steenberg",
+    "Frankryk",
+    "Duitsland",
+    "Jerusalem",
+    "Oostenryk",
+    "Sarajevo",
+    "Parys",
+    "Tertia",
+    "Marike",
+    "Ruan",
+    "Kaapstad"
+  ],
+  "lessons": [
+    {
+      "title": "Oupa se priemgetalle",
+      "summary": "A student writes about her grandfather, a retired mathematics teacher, who gives her a puzzle every Sunday when she phones him: Euclid's proof that the prime numbers never end, the midpoints of any quadrilateral, and exponential growth on a chessboard.",
+      "newWords": [
+        "aftreding",
+        "telefoneer",
+        "priemgetal",
+        "abstraheer",
+        "vierhoek",
+        "aanneembaar",
+        "ewewel",
+        "eksponensiaal"
+      ],
+      "text": "Ná sy aftreding het almal gedink my oupa, Sakkie Kleynhans, sou meer tyd in die tuin deurbring. Hy was veertig jaar lank onderwyser in wiskunde, en ons het verwag dat hy die getalle agter hom sou los. Dit het nie gebeur nie. Die eerste week ná sy aftreding het hy 'n groot swart bord gekoop, en nou staan hy elke oggend met 'n stukkie kryt daarvoor.\n\nElke Sondag telefoneer ek hom. Ek kan net sê dat ek hom bel, maar Oupa hou van die deftige woord. \"Telefoneer my as jy 'n probleem het,\" het hy altyd gesê toe ek nog op skool was. Nou telefoneer ek hom sonder 'n probleem, en dan gee hy vir my een.\n\nVerlede Sondag was dit die priemgetal. 'n Priemgetal is 'n getal groter as een wat net deur een en deur homself gedeel kan word: twee, drie, vyf, sewe, elf, dertien. \"Hoeveel is daar?\" het Oupa gevra. Toe vertel hy my van die bewys van Euklides, wat meer as 2 000 jaar oud is. Maal elke priemgetal wat jy ken met al die ander, en tel een by. Die nuwe getal kan nie deur enige priemgetal op jou lys gedeel word nie, want daar bly altyd een oor. Dus moet daar 'n priemgetal wees wat nie op die lys is nie. Watter lys jy ook al maak, dit is nooit volledig nie.\n\n\"Dit is die krag van abstraheer,\" het Oupa gesê. \"Jy kyk nie na twee of sewe of dertien nie. Jy abstraheer: jy dink aan enige lys, en dan geld die bewys vir almal.\"\n\nDie volgende Sondag was dit 'n vierhoek. Ek moes enige vierhoek teken, so skeef as ek wou, en dan die middel van elke sy met die middel van die volgende sy verbind. Wat ek kry, is altyd 'n netjiese vierhoek waarvan die oorkantste sye ewe lank is, hoe lelik die eerste een ook al is. \"'n Paar tekeninge is nog nie 'n bewys nie,\" het Oupa gewaarsku. \"Dit maak die stelling aanneembaar, maar 'n wiskundige wil meer hê as iets wat aanneembaar is.\" Ewewel het hy erken dat hy self ook eers teken voordat hy na 'n bewys soek.\n\nGisteraand het ons oor eksponensiale groei gepraat. Oupa het die ou storie vertel van die 64 blokkies waarop 'n mens skaak speel: een sent op die eerste blokkie, twee op die tweede, vier op die derde, en elke keer dubbel soveel. Op die laaste blokkie lê meer geld as wat die hele wêreld besit. Toe vra hy: as die plante in 'n dam elke dag dubbel soveel word en die dam ná dertig dae vol is, wanneer is dit half vol? Die antwoord is nie dag 15 nie, maar dag 29. Dit is die vreemde van eksponensiale groei: lank gebeur daar amper niks, en dan skielik alles.\n\nOupa se aftreding is eintlik net 'n ander soort skool, met een leerling. Ewewel kla ek nie.\n\nVrae:\nWaarom sê die kleindogter dat sy haar oupa telefoneer?\nOupa hou van die deftige woord telefoneer.\nHoe bewys Euklides dat daar geen laaste priemgetal is nie?\nHy maal elke bekende priemgetal met die ander en tel een by, sodat daar altyd een oorbly wanneer 'n mens deel.\nWat is volgens Oupa die krag van abstraheer?\nJy dink aan enige lys, en dan geld die bewys vir almal.\nWaarom is 'n paar tekeninge van 'n vierhoek nog nie genoeg nie?\nDit maak die stelling net aanneembaar; 'n wiskundige wil 'n bewys hê.\nWanneer is die dam half vol?\nDie dam is op dag 29 half vol, omdat die plante eksponensiaal groei."
+    },
+    {
+      "title": "Die ronde van die elemente",
+      "summary": "A report on a school quiz evening where one round is about the periodic table: every answer is an atomic number, and a team led by a science teacher reasons its way from elements it knows to scandium, yttrium, osmium, bismuth, berkelium and the rest.",
+      "newWords": [
+        "skandium",
+        "yttrium",
+        "praseodimium",
+        "osmium",
+        "tallium",
+        "bismut",
+        "amerikium",
+        "berkelium",
+        "nobelium"
+      ],
+      "text": "Die aand van vrae in die saal van die laerskool is elke jaar die skool se grootste insameling van geld. Vanjaar was daar vyftien spanne van vier, en die man wat die vrae stel, Neels Odendaal, het 'n nuwe ronde bedink: die periodieke tabel. Die antwoord op elke vraag was 'n getal, naamlik die aantal protone in die kern van 'n element.\n\nIn die span van die onderwysers was Ilana Rabie, wat wetenskap gee. Sy weet hoe die tabel werk, en sy het haar span gewys hoe ver 'n mens kom as jy logies dink.\n\nDie eerste vraag was skandium. Ilana het geweet dat kalsium 20 is, en dat skandium direk ná kalsium kom. Skandium is dus 21. Die naam kom van Skandinawië, waar dit in 1879 ontdek is. Die tweede vraag was yttrium, wat reg onder skandium in die tabel staan. Net soos skandium een plek ná kalsium staan, staan yttrium een plek ná strontium, wat 38 is. Yttrium is dus 39. Yttrium is na Ytterby genoem, 'n dorpie in Swede wat aan vier elemente sy naam gegee het.\n\nMet praseodimium het die span gesukkel. Die naam beteken \"groen tweeling\", want die soute van praseodimium is groen, en lank het wetenskaplikes gedink dat dit en 'n ander element een enkele stof is. Ilana het onthou dat praseodimium een van die eerste is in die lang ry van vyftien elemente onderaan die tabel, en die span het 59 geskryf. Dit was reg.\n\nToe kom osmium. \"Osmium is die digste element,\" het Ilana saggies gesê, \"'n blokkie osmium is twee keer so swaar as lood.\" Sy het geweet dat goud 79 is, en dat osmium drie plekke voor goud staan. Osmium is dus 76. Tallium staan twee plekke ná goud, op 81, en bismut twee plekke ná tallium, op 83. Tallium is baie giftig. Bismut is weer so veilig dat dit in medisyne vir die maag gebruik word, en sy kristalle het die kleure van 'n reënboog.\n\nDie laaste drie vrae was elemente wat nie in die natuur voorkom nie, maar deur wetenskaplikes gemaak is. Europium is na Europa genoem; amerikium, wat reg onder europium staan, is na Amerika genoem. Daar is presies 32 plekke tussen die twee rye, dus is amerikium 63 plus 32, dit is 95. Amerikium is die enigste van die drie wat 'n mens in 'n huis kan kry, want 'n klein bietjie daarvan sit in baie toestelle wat rook in die huis opspoor. Berkelium is in 1949 in die stad Berkeley gemaak en staan twee plekke ná amerikium, op 97. Van berkelium is daar in die hele wêreld nog skaars een gram gemaak. En nobelium, wat na Alfred Nobel genoem is, was die maklikste: Neels het self die wenk gegee dat dit 'n honderd en twee is. 'n Atoom nobelium bestaan selde langer as 'n uur voordat dit in ander stowwe verval.\n\nDie span van die onderwysers het die ronde met nege uit nege gewen.\n\nVrae:\nWat was die antwoord op elke vraag in die ronde?\nDie antwoord was die aantal protone in die kern van 'n element.\nHoe het Ilana die getal van skandium gevind?\nSy het geweet dat kalsium 20 is en dat skandium direk daarna kom, dus is skandium 21.\nWaarna is yttrium genoem?\nYttrium is na die dorpie Ytterby in Swede genoem.\nWat beteken die naam praseodimium?\nDit beteken \"groen tweeling\", want die soute van praseodimium is groen.\nHoe het die span die getalle van osmium, tallium en bismut gevind?\nHulle het van goud, wat 79 is, af getel: osmium is 76, tallium 81 en bismut 83.\nWaar kry 'n mens amerikium in 'n huis?\n'n Klein bietjie amerikium sit in baie toestelle wat rook opspoor."
+    },
+    {
+      "title": "Drie dubbeldooiers in een week",
+      "summary": "A farm woman tells of a dinner party in the week her hens laid three double-yolked eggs: lettuce from the garden, beef fillet and pork ribs, a greedy guest, tart wine, hertzoggies, and her husband's reasoning about how likely three double yolks really are.",
+      "newWords": [
+        "dubbeldooier",
+        "afoes",
+        "kropslaai",
+        "beesfilet",
+        "varkrib",
+        "inskep",
+        "veelvraat",
+        "beleefdheidshalwe",
+        "vrank",
+        "hertzoggie"
+      ],
+      "text": "Dit was die week van die dubbeldooiers. Op Maandag het ek 'n eier vir my man, Zirk, in die pan gebreek, en daar was twee geel dooiers in. Op Woensdag het dit weer gebeur, en op Vrydag 'n derde keer. Drie dubbeldooiers in een week, van twaalf henne! Op Saterdag sou ons vriende vir ete kom, en ek het geweet waaroor ons aan tafel sou praat.\n\nSaterdagoggend moes ek eers die tuin afoes. Die laaste kropslaai van die seisoen het groot en groen in die beddings gestaan, en daar was nog wortels. Ek wou alles afoes voordat die ryp kom. Uit vier koppe kropslaai het ek 'n groot bak slaai gemaak, met eiers wat ek gekook het. In een van die eiers was, glo dit of nie, weer 'n dubbeldooier.\n\nVir die hoofgereg het Zirk 'n beesfilet op die kole gebraai, en ek het 'n varkrib in die oond gaar gemaak, met heuning en mosterd. Ons gaste was ons bure, Dalia en Wolraad, en Wolraad se broer, wat by hulle kuier. Die broer is 'n veelvraat. Hy het drie keer opgeskep. Elke keer het ek gesien hoe hy nog 'n stuk varkrib en 'n dik sny beesfilet op sy bord inskep. Ek het nie omgegee nie: 'n gas wat soos 'n veelvraat eet, is die grootste lof vir die kok.\n\nWolraad het 'n bottel wyn van 'n jong boer uit die omgewing gebring. Die wyn was vrank, so vrank dat dit my mond laat saamtrek het. Beleefdheidshalwe het ek gesê dat dit interessant smaak, en beleefdheidshalwe het ek my glas leeggedrink. Zirk was eerliker. \"Hierdie wyn is te vrank vir my,\" het hy gesê, en vir hom 'n glas water ingeskink.\n\nToe vertel ek van die dubbeldooiers. Zirk werk as statistikus vir die landbou-unie, en hy het dadelik begin reken. \"Een eier uit duisend is 'n dubbeldooier,\" het hy gesê. \"Twaalf henne lê in 'n week sowat tagtig eiers. Die kans op drie dubbeldooiers is dus amper nul.\" Dalia het gevra of ons henne dan betower is. Zirk het gelag en gesê dat 'n mens versigtig moet redeneer. Die kans van een uit duisend geld vir alle henne saam. Jong henne wat pas begin lê, lê baie meer dubbeldooiers, en ons henne is almal vyf maande oud. Boonop herhaal een hen dikwels dieselfde fout. Die drie eiers was dus heel moontlik van een jong hen. \"Die gebeure is nie onafhanklik nie,\" het hy gesê. \"Dan werk die eenvoudige som nie.\"\n\nVir nagereg het ek hertzoggies gebak, met konfyt en klapper bo-op. Die veelvraat het vyf hertzoggies geëet. Toe hy die laaste een uit die bak wou inskep, het Dalia hom op die hand getik. Ek het vir hom 'n paar hertzoggies in 'n bakkie saamgegee.\n\nVrae:\nHoeveel dubbeldooiers het die henne in een week gelê?\nHulle het drie dubbeldooiers gelê, op Maandag, Woensdag en Vrydag.\nWaarom wou die vrou die tuin Saterdagoggend afoes?\nSy wou alles afoes voordat die ryp kom.\nWat het Zirk en sy vrou vir die hoofgereg gemaak?\nZirk het 'n beesfilet op die kole gebraai, en sy vrou het 'n varkrib in die oond gemaak.\nHoekom was die vrou nie kwaad vir die veelvraat nie?\n'n Gas wat soos 'n veelvraat eet, is die grootste lof vir die kok.\nWat het sy beleefdheidshalwe oor die vrank wyn gesê?\nSy het gesê dat dit interessant smaak.\nWaarom is drie dubbeldooiers volgens Zirk nie so vreemd nie?\nJong henne lê meer dubbeldooiers, en die eiers was waarskynlik van een hen, dus is die gebeure nie onafhanklik nie."
+    },
+    {
+      "title": "Die getal van die brandgevaar",
+      "summary": "A profile of a forester in a mountain plantation who turns the morning weather report into a fire-danger number: dry berg winds from the interior, moist trade winds from the sea, larches he once saw abroad, people who collect firewood and the dry grass on the middle ridge of forest roads.",
+      "newWords": [
+        "boswagter",
+        "bosbedryf",
+        "weerberig",
+        "agterland",
+        "passaat",
+        "bergkam",
+        "middelmannetjie",
+        "vuurhout",
+        "lork"
+      ],
+      "text": "Tshepo Radebe is al sewentien jaar boswagter op 'n groot plantasie teen die berge. Sy dag begin elke oggend om halfses met die weerberig. Hy luister nie net daarna nie; hy skryf die syfers in 'n boek: die hoogste temperatuur, die vog in die lug, die spoed van die wind en hoeveel dae dit laas gereën het. Uit daardie syfers bereken hy 'n getal tussen nul en honderd. Dit is die brandgevaar van die dag.\n\n\"Die weerberig vertel jou hoe warm dit gaan wees,\" sê hy. \"My getal vertel jou of die bos gaan brand.\" Onder 20 is die gevaar laag. Bo 75 mag niemand 'n vuur in die plantasie maak nie, en dan staan die span van die boswagter heeldag gereed.\n\nDie gevaarlikste wind kom uit die agterland. Wanneer die bergwind waai, stroom droë, warm lug van die hoë agterland af na die kus. Die lug word warmer terwyl dit daal, en die vog in die lug val tot onder tien persent. Op so 'n dag spring Tshepo se getal maklik van 30 na 90. Die beste vriend van die boswagter is weer die passaat, die wind wat uit die suidooste oor die warm see waai. Die passaat bring vog van die see na die berge, en dikwels lê daar dan soggens mis tussen die bome.\n\nOp die hoogste bergkam staan 'n toring van staal. Van September tot Maart sit daar elke dag iemand wat met 'n verkyker na rook soek. Vanaf die bergkam kan 'n mens drie valleie oorsien. \"Die mense in die toring is my oë,\" sê Tshepo.\n\nHy het bosbedryf aan die universiteit gestudeer, en daarna 'n jaar lank in Skotland gewerk. Daar het hy die lork leer ken, 'n naaldboom wat in die herfs geel word en sy naalde laat val, anders as die denne by die huis. \"'n Bos van lork in Oktober is die mooiste ding wat ek nog gesien het,\" sê hy. Maar die bosbedryf hier is anders: die denne en bloekoms groei vinniger, en die gevaar van vuur is baie groter. In Skotland het hy nooit aan brand gedink nie.\n\nElke Saterdag kom mense uit die dorp om vuurhout te maak. Hulle mag net hout wat op die grond lê, optel, en hulle moet 'n permit hê. Tshepo is bly daaroor. \"Droë vuurhout op die grond is brandstof,\" sê hy. \"Hoe minder vuurhout daar lê, hoe stadiger brand 'n vuur.\"\n\nEen van die dinge waarvoor hy die meeste waarsku, is die middelmannetjie. Op die grondpaaie deur die plantasie groei daar gras op die middelmannetjie, die smal strook tussen die twee spore van die wiele. In die winter word daardie gras kurkdroog. 'n Bakkie se uitlaatpyp word baie warm, en as 'n mens oor 'n hoë middelmannetjie ry, kan die gras aan die brand slaan. Daarom sny sy span elke Augustus die gras op elke middelmannetjie kort.\n\nVrae:\nWat doen Tshepo elke oggend met die syfers van die weerberig?\nHy bereken daaruit 'n getal tussen nul en honderd vir die brandgevaar.\nWaarom is die bergwind uit die agterland so gevaarlik?\nDie lug uit die agterland is droog en word warmer terwyl dit daal.\nWat bring die passaat na die berge?\nDie passaat bring vog van die see, en soms lê daar mis tussen die bome.\nWat doen die mense in die toring op die bergkam?\nHulle soek met 'n verkyker na rook.\nHoe verskil die lork van die denne?\nDie lork word in die herfs geel en laat sy naalde val.\nWaarom sny die span die gras op die middelmannetjie kort?\nDie droë gras kan aan die brand slaan as 'n warm uitlaatpyp daaroor ry."
+    },
+    {
+      "title": "Hoe tel 'n mens aasvoëls?",
+      "summary": "An interview with an ecologist about how scientists count animals: nests of the bearded vulture on cliffs, the vicuña that recovered in the Andes, antelope counted from the air, hyrax droppings, oxpeckers on buffalo, jacanas on lilies, and the mistletoe, coral trees and cancer bush in her own garden.",
+      "newWords": [
+        "baardaasvoël",
+        "vikoenja",
+        "antiloop",
+        "klipdas",
+        "renostervoël",
+        "langtoon",
+        "voëlent",
+        "koraalboom",
+        "kankerbos"
+      ],
+      "text": "Annalie Nienaber is 'n ekoloog wat al twintig jaar lank diere tel. Ons het met haar gesels oor 'n vraag wat eenvoudiger klink as wat dit is: hoe weet 'n mens hoeveel diere daar is?\n\nHoe tel u 'n voël wat so skaars is soos die baardaasvoël?\n\n\"Die baardaasvoël broei op hoë kranse in die berge, en elke paar gebruik jaar ná jaar dieselfde nes. Ons tel dus nie die voëls nie, maar die neste. Ons weet van sowat honderd pare. Vyftig jaar gelede was daar meer as twee keer soveel. As die baardaasvoël so aanhou, is hy oor dertig jaar weg.\"\n\nIs daar enige hoop?\n\n\"Ek dink altyd aan die vikoenja, 'n wilde familielid van die lama wat hoog in die Andes leef. Die vikoenja het die fynste wol op aarde, en daarom is hy amper uitgeroei. Teen die sestigerjare was daar minder as tienduisend oor. Toe het die lande van die Andes saamgewerk, en vandag is daar weer meer as 'n driekwart miljoen. 'n Getal kan dus ook weer opgaan.\"\n\nHoe tel u 'n antiloop op die oop vlakte?\n\n\"Van 'n helikopter af. Ons vlieg in reguit stroke oor die veld en tel elke antiloop wat ons sien. Maar ons weet ons mis 'n deel. Niemand sien 'n antiloop wat onder 'n boom staan nie. Daarom vermenigvuldig ons die getal met 'n faktor wat ons uit ander tellings ken.\"\n\nEn die klipdas?\n\n\"Die klipdas is moeilik, want hy verdwyn tussen die klippe sodra hy jou sien. Gelukkig het hy 'n gewoonte wat ons help: 'n groep klipdasse gebruik altyd dieselfde plek as toilet. Uit die grootte van daardie hope kan ons redelik goed bereken hoeveel klipdasse daar woon.\"\n\nU het ook oor renostervoëls geskryf.\n\n\"Die renostervoël eet bosluise van die rug van groot diere, soos buffels en kameelperde. Ons tel hoeveel renostervoëls op elke dier sit. As daar te min is, weet ons dat boere te veel gif teen bosluise gebruik, want die gif maak die renostervoël dood.\"\n\nEn die langtoon?\n\n\"Die langtoon is my gunsteling. Met sy lang tone loop hy oor die blare van waterlelies, asof hy op die water loop. Die langtoon tel ons elke somer op dieselfde damme. Dit is maklik, want hy is nie skaam nie.\"\n\nWatter plante hou u self dop?\n\n\"By die huis het ek 'n koraalboom, en in die winter sit die suikerbekkies vol in sy rooi blomme. Langs die koraalboom groei 'n kankerbos. Die kankerbos het ook rooi blomme, en dieselfde suikerbekkies besoek die kankerbos. In die akasias agter my huis groei voëlent. Voëls eet die bessies van die voëlent en dra die sade na ander bome. Wanneer ek meer voëlent op my bome sien, weet ek dat daar meer voëls is.\"\n\nVrae:\nHoe tel Annalie die baardaasvoël?\nSy tel nie die voëls nie, maar die neste op die kranse.\nWaarom gee die vikoenja haar hoop?\nDie vikoenja was amper uitgeroei, maar vandag is daar weer meer as 'n driekwart miljoen.\nWaarom vermenigvuldig hulle die getal van elke antiloop met 'n faktor?\nHulle mis 'n deel van die diere, byvoorbeeld 'n antiloop wat onder 'n boom staan.\nHoe weet hulle hoeveel klipdasse daar is?\nHulle bereken dit uit die grootte van die hope by die plek wat die klipdasse as toilet gebruik.\nWat vertel die getal renostervoëls op 'n dier?\nAs daar te min is, gebruik boere te veel gif teen bosluise.\nWat vertel die voëlent vir Annalie?\nMeer voëlent op haar bome beteken dat daar meer voëls is."
+    },
+    {
+      "title": "Die skaal van Mohs",
+      "summary": "A geology lecturer takes first-year students to a dry river to test the hardness of stones: a fingernail, a coin and a safety pin, pebbles worn smooth by water, rock crystal and obsidian, an emerald-green ring, granite as an aggregate, and why the scale counts in order, not in equal steps.",
+      "newWords": [
+        "kiesel",
+        "afslyt",
+        "haakspeld",
+        "bergkristal",
+        "lawaglas",
+        "smaraggroen",
+        "aggregaat",
+        "beruik"
+      ],
+      "text": "Professor Andile Ngubane neem elke jaar sy nuwe studente na 'n droë rivier buite die stad. Elkeen kry 'n klein sakkie met drie dinge in: 'n muntstuk van koper, 'n haakspeld en 'n stukkie glas.\n\n\"Vandag leer julle die skaal van Mohs,\" sê hy. Die skaal gee aan elke mineraal 'n getal van een tot tien. Die sagste mineraal, wat 'n mens met jou vingernael kan krap, is een. Diamant, wat deur niks gekrap kan word nie, is tien. Die reël is eenvoudig: 'n harder stof krap 'n sagter stof, maar 'n sagter stof krap nooit 'n harder een nie.\n\nDie bedding van die rivier lê vol kiesel. Elke klip is rond en glad. \"Kyk mooi na hierdie kiesel,\" sê Andile. \"Elke klip het eers skerp hoeke gehad. Die water en die ander klippe het die hoeke laat afslyt. Omdat sagte klippe vinniger afslyt as harde klippe, bly die harde kiesel hier agter.\"\n\nDie vingernael is omtrent 2,5 op die skaal, die muntstuk 3,5 en die haakspeld sowat 5,5. 'n Student, Thandeka, krap 'n wit klip met die haakspeld, en daar bly 'n merk agter. Die klip is dus sagter as die haakspeld. Sy krap 'n ander klip, wat helder soos glas is, en die haakspeld gly net oor. \"Dit is bergkristal,\" sê Andile, \"suiwer kwarts. Bergkristal is sewe op die skaal, en dit krap glas.\"\n\nDaarna haal hy 'n swart, blink stuk klip uit sy tas. \"Dit is lawaglas,\" sê hy. \"Lawaglas ontstaan wanneer die warm rots uit 'n vulkaan so vinnig koud word dat geen kristalle kan vorm nie. Duisende jare gelede het mense messe van lawaglas gemaak.\" Lawaglas is ongeveer 5,5: die haakspeld krap dit skaars.\n\nThandeka dra 'n ring met 'n smaraggroen steen. \"Is dit 'n regte smarag?\" vra Andile. Sy weet nie. 'n Smarag is sowat 7,5 tot 8 op die skaal. \"Moet asseblief nie jou ring met 'n haakspeld toets nie,\" lag hy. \"Daar is baie smaraggroen glas in die winkels, en glas is net 5,5.\"\n\nLangs die rivier staan 'n groot rots graniet. \"Graniet is nie een mineraal nie,\" sê Andile. \"Dit is 'n aggregaat van kwarts en ander minerale. In 'n aggregaat het elke deeltjie sy eie getal op die skaal.\" Hy buk, blaas op die rots en beruik dit. \"Ons beruik klippe,\" sê hy ernstig. \"As 'n klip na klei ruik wanneer jy daarop blaas, is daar klei in. Beton is trouens ook 'n aggregaat, van sand en klip.\"\n\nDie belangrikste les kom aan die einde. Die skaal van Mohs is 'n ry, nie 'n maat nie. Tien is nie twee keer so hard as vyf nie. Die stap van nege na tien is groter as die hele skaal van een tot nege. \"Die getalle sê net wat krap wat,\" sê Andile. \"Moenie daarmee reken nie.\"\n\nVrae:\nWat is in die sakkie wat elke student kry?\nDaar is 'n muntstuk van koper, 'n haakspeld en 'n stukkie glas.\nWaarom is die kiesel in die rivier rond en glad?\nDie water en die ander klippe het die skerp hoeke laat afslyt.\nHoe weet Thandeka dat die helder klip bergkristal is?\nDie haakspeld gly oor die klip, want bergkristal is sewe op die skaal.\nHoe ontstaan lawaglas?\nLawaglas ontstaan wanneer warm rots uit 'n vulkaan so vinnig koud word dat geen kristalle kan vorm nie.\nWaarom beruik Andile die rots?\nAs 'n klip na klei ruik wanneer hy daarop blaas, is daar klei in.\nWaarom moet 'n mens nie met die getalle van die skaal reken nie?\nDie skaal is 'n ry en nie 'n maat nie; tien is nie twee keer so hard as vyf nie."
+    },
+    {
+      "title": "Die liggaam in getalle",
+      "summary": "A family doctor writes a column about the numbers of the body: the three ossicles of the ear, a temperature taken under the armpit, a patient in a neck brace and the seven bones of the neck, a boy teased about his ears, a blind patient, the exoskeleton of insects and a worried man and his cholesterol.",
+      "newWords": [
+        "gehoorbeentjie",
+        "kieliebak",
+        "nekstut",
+        "bakoor",
+        "gesiggestremde",
+        "huidskelet",
+        "bedug"
+      ],
+      "text": "Ek is al vyf-en-twintig jaar huisdokter, en ek is lief vir die getalle van die liggaam. 'n Volwassene het 206 bene. Die kleinste been is 'n gehoorbeentjie in die middeloor, skaars drie millimeter lank. Daar is drie van hulle in elke oor, en saam stuur hulle die klank van die trommelvlies na die binneoor. Elke keer as jy 'n voël hoor sing, beweeg elke gehoorbeentjie in jou oor.\n\nOuers vra my dikwels hoe hulle 'n kind se temperatuur moet meet. Die maklikste plek is onder die kieliebak. Die termometer moet 'n paar minute lank styf in die kieliebak sit. Onthou net dat die temperatuur onder die kieliebak sowat 'n halwe graad laer is as in die mond. 'n Kind met 37,5 grade onder die kieliebak het dus waarskynlik koors.\n\nVerlede week het 'n jong man met 'n nekstut in my spreekkamer gesit. Sy motor is van agter getref. Ek het vir hom gesê dat sy nek, net soos dié van 'n kameelperd, uit sewe werwels bestaan. Die kameelperd se werwels is net baie langer. Hy moet die nekstut 'n week lank dra, en daarna moet hy sy nek stadig weer begin beweeg. 'n Nekstut wat te lank gedra word, maak die spiere swak.\n\n'n Ma het haar seun van agt na my gebring omdat die kinders by die skool hom spot oor sy bakore. Ek het vir hom vertel dat ore 'n mens se hele lewe lank 'n bietjie bly groei, ongeveer 'n kwart millimeter per jaar. \"Teen die tyd dat jy tagtig is, het almal groot ore,\" het ek gesê. \"Jy is net vroeg.\" Hy het gelag. Bakore is onskadelik, en ek het vir die ma gesê dat sy nie aan 'n operasie hoef te dink voordat die seun self daarvoor vra nie.\n\nEen van my gereelde pasiënte is 'n gesiggestremde vrou van sestig. Sy lees haar voorskrifte in braille en herken my aan my stem. Sy het my geleer dat 'n gesiggestremde mens nie altyd heeltemal blind is nie. Sy sien lig en skaduwees, en sy wil eerder self vra as dat mense haar aan die arm gryp.\n\nMy kleinseun het my gevra of insekte ook bene het. Nee, het ek gesê, 'n insek het 'n huidskelet: die harde dop aan die buitekant is sy skelet. Omdat 'n huidskelet nie kan groei nie, moet die insek sy dop van tyd tot tyd afwerp en 'n nuwe een maak.\n\nDie laaste pasiënt van die week was 'n man wat baie bedug was oor sy cholesterol. Hy het die getal op die internet opgesoek en was seker dat hy siek is. Sy waarde was net 'n bietjie bo die normale. Ek het verduidelik dat een getal nooit die hele storie vertel nie: sy bloeddruk, sy gewig en sy familie tel ook. Hy was steeds bedug, maar ten minste het hy belowe om meer te stap.\n\nVrae:\nWaar is die kleinste been in die liggaam?\nDit is 'n gehoorbeentjie in die middeloor.\nWat moet ouers onthou as hulle die temperatuur onder die kieliebak meet?\nDie temperatuur onder die kieliebak is sowat 'n halwe graad laer as in die mond.\nHoeveel werwels het die jong man in die nekstut in sy nek?\nHy het sewe werwels, net soos 'n kameelperd.\nWat het die dokter vir die seun met die bakore gesê?\nOre bly die hele lewe lank groei, dus het almal teen tagtig groot ore.\nWat het die gesiggestremde vrou die dokter geleer?\n'n Gesiggestremde mens is nie altyd heeltemal blind nie.\nWaarom moet 'n insek sy dop afwerp?\n'n Huidskelet kan nie groei nie."
+    },
+    {
+      "title": "Moenie die syfers vrees nie",
+      "summary": "A columnist explains how to read the numbers in the news: estimates of the cost of state capture, why one scandal does not make a banana republic, assault figures per hundred thousand, working capital in a company's boardroom and a survey on resignations.",
+      "newWords": [
+        "antipatie",
+        "staatskaping",
+        "piesangrepubliek",
+        "aanrander",
+        "raadskamer",
+        "bedryfskapitaal",
+        "opsegging",
+        "alwaar",
+        "bemoontlik"
+      ],
+      "text": "Baie lesers het 'n antipatie teen syfers. Sodra 'n berig met persentasies begin, blaai hulle verder. Ek verstaan daardie antipatie. Maar syfers in die nuus is nie wiskunde nie. Dit is bewerings, en 'n bewering kan 'n mens toets. Hier is vier vrae wat ek elke keer vra.\n\nEerstens: hoe weet hulle dit? Ons lees gereeld dat staatskaping die land meer as vyfhonderd miljard rand gekos het. Dit is 'n skatting, nie 'n telling nie. Die getal kom uit 'n verslag wat sekere aannames maak, en ander kenners kom met ander syfers. Dit beteken nie dat staatskaping nie gebeur het nie, net dat 'n mens die getal versigtig moet lees.\n\nTweedens: in vergelyking met wat? Na elke skandaal sê iemand dat ons land 'n piesangrepubliek geword het. Maar in 'n regte piesangrepubliek is daar geen howe wat die magtiges kan stuit nie, en geen koerante wat oor hulle kan skryf nie. 'n Land waar 'n kommissie maande lank in die openbaar getuienis aanhoor, is juis nie 'n piesangrepubliek nie, al is die getuienis lelik.\n\nDerdens: hoeveel per hoeveel? 'n Berig sê dat die aantal aanrandings in 'n dorp met twintig persent gestyg het. Maar as daar verlede jaar tien was en nou twaalf, is dit twee gevalle. 'n Statistikus sal eerder sê hoeveel daar per honderdduisend mense is. Die syfers wys ook iets wat min mense weet: in die meeste gevalle ken die slagoffer die aanrander. Die aanrander is dikwels 'n kennis of familielid, en nie 'n vreemdeling in die straat nie.\n\nVierdens: wie het die syfers gemaak? Ek was eenkeer by 'n vergadering in die hoofkantoor van 'n maatskappy, alwaar die direkteure in die raadskamer oor die wins gespog het. Eers later, op bladsy veertig van die jaarverslag, het ek gesien dat die bedryfskapitaal amper op was. Bedryfskapitaal is die geld waarmee 'n maatskappy sy daaglikse rekeninge betaal. Wins op papier help nie as daar nie bedryfskapitaal in die bank is nie. In die raadskamer het niemand dit genoem nie.\n\nOf neem die opname wat verlede maand gesê het dat een uit drie werkers hierdie jaar hul opsegging wil indien. Let wel: hulle wil dit indien; hulle het dit nog nie gedoen nie. Om oor 'n opsegging te dink, is iets heel anders as om dit op die baas se tafel te sit. Die opname is gedoen deur 'n firma wat mense help om nuwe werk te kry, en die vrae is gestel by 'n groot skou, alwaar almal juis na nuwe werk gesoek het.\n\nGoeie syfers bemoontlik goeie besluite. Hulle bemoontlik dit vir ons om die regering, maatskappye en onsself te meet. Maar dit werk net as ons hulle lees soos ons 'n mens se woorde lees: met belangstelling, en met 'n gesonde twyfel.\n\nVrae:\nWaarom het baie lesers 'n antipatie teen syfers?\nHulle dink syfers is wiskunde.\nIs die koste van staatskaping 'n telling of 'n skatting?\nDit is 'n skatting wat uit 'n verslag met sekere aannames kom.\nWaarom is die land volgens die skrywer nie 'n piesangrepubliek nie?\nDaar is howe en koerante, en 'n kommissie kan in die openbaar getuienis aanhoor.\nWie is in die meeste gevalle die aanrander?\nDie aanrander is dikwels 'n kennis of familielid van die slagoffer.\nWat het die skrywer later op bladsy veertig van die jaarverslag gesien?\nHy het gesien dat die bedryfskapitaal amper op was.\nWaarom moet 'n mens die opname oor opsegging versigtig lees?\nDit sê net dat mense hul opsegging wil indien, en die vrae is gestel aan mense wat juis na nuwe werk gesoek het."
+    },
+    {
+      "title": "Reken met die geskiedenis",
+      "summary": "A history teacher shows her pupils how numbers make the past real: the distance a crusader walked, the archduke's car taking a wrong turn, the first use of mustard gas, a sentry's hours on the barricades, war orphans counted after 1918, and the human urge to remember.",
+      "newWords": [
+        "kruisvaart",
+        "aartshertog",
+        "mosterdgas",
+        "skildwag",
+        "barrikade",
+        "ouerloos",
+        "aandrif"
+      ],
+      "text": "Juffrou Riekie Steenberg gee al dertig jaar lank geskiedenis, en sy het een reël: elke jaartal moet 'n getal kry wat 'n mens kan voel. \"Datums alleen is dood,\" sê sy vir haar klas. \"Ons moet met hulle reken.\"\n\nSy begin met die eerste kruisvaart. In 1096 het duisende mense uit Frankryk en Duitsland te voet na Jerusalem vertrek. Die afstand is sowat vierduisend kilometer. As 'n mens twintig kilometer per dag loop, duur die reis tweehonderd dae, sonder 'n enkele dag rus. In werklikheid het die kruisvaart drie jaar geduur, en minder as die helfte van die mense wat vertrek het, het Jerusalem gesien. \"Dink aan julle skoene,\" sê sy, \"en dan aan hulle s'n.\"\n\nDaarna die Eerste Wêreldoorlog. Op 28 Junie 1914 het 'n aartshertog, die erfgenaam van die troon van Oostenryk, in 'n oop motor deur die strate van Sarajevo gery. Die bestuurder van die aartshertog het 'n verkeerde draai geneem en stilgehou, presies waar 'n jong man met 'n pistool gestaan het. \"Een verkeerde draai,\" sê Juffrou Steenberg. \"En binne vier jaar was sowat sewentien miljoen mense dood.\" Sy wil hê die klas moet sien hoe klein 'n oorsaak kan lyk, maar sy waarsku ook: die oorlog het nie net weens die aartshertog begin nie. Die lande van Europa was lank reeds gereed vir oorlog.\n\nIn daardie oorlog is mosterdgas in 1917 vir die eerste keer gebruik. Mosterdgas het 'n reuk soos mosterd of knoffel, en dit brand die vel, die oë en die longe. Dit het nie die meeste soldate doodgemaak nie, maar die getal mense wat deur mosterdgas beseer is, was groot, en baie was hul hele lewe siek. Ná die oorlog het die lande van die wêreld ooreengekom om nooit weer gas te gebruik nie.\n\nSy vertel ook van 'n gewone soldaat se dag. 'n Skildwag het in die loopgrawe twee uur lank wag gestaan en dan vier uur gerus, dag en nag. 'n Skildwag wat op sy pos aan die slaap raak, kon gestraf word. Die klas bereken dat so 'n man in 'n week sowat sestig uur lank wag gestaan het. Juffrou Steenberg vertel van 'n ander soort skildwag ook: in Parys het burgers in 1848 'n barrikade van klippe uit die strate en ou meubels gebou, en elke barrikade het sy eie skildwag gehad. Daar was meer as duisend barrikades in die stad.\n\nDie stilste getal kom laaste. Ná die oorlog was miljoene kinders ouerloos of het hulle net een ouer gehad. Sommige kinders wat ouerloos was, is selfs na lande oorkant die see gestuur. Die klas is 'n oomblik stil.\n\n\"Waarom leer ons dit alles?\" vra 'n seun. Juffrou Steenberg dink lank. \"Omdat die mens 'n diep aandrif het om te onthou,\" sê sy. \"Daardie aandrif is ouer as skrif. Die getalle help ons net om reg te onthou.\"\n\nVrae:\nWat is Juffrou Steenberg se reël?\nElke jaartal moet 'n getal kry wat 'n mens kan voel.\nHoe lank sou die kruisvaart te voet geduur het sonder rus?\nTeen twintig kilometer per dag sou die reis van vierduisend kilometer tweehonderd dae duur.\nWat het met die motor van die aartshertog gebeur?\nDie bestuurder het 'n verkeerde draai geneem en stilgehou waar 'n man met 'n pistool gestaan het.\nWat doen mosterdgas aan 'n mens?\nMosterdgas brand die vel, die oë en die longe.\nHoe lank het 'n skildwag op 'n slag wag gestaan?\nHy het twee uur wag gestaan en dan vier uur gerus.\nWaarom leer ons volgens Juffrou Steenberg geskiedenis?\nDie mens het 'n diep aandrif om te onthou, en die getalle help ons om reg te onthou."
+    },
+    {
+      "title": "Die meisie wat hoeke sien",
+      "summary": "A film critic reviews a film about a girl from a mining town who calculates angles at the billiards table: her puppy love for a boy who dreams of aerodynamics, her sister the ballet dancer, and a voice-over that is far too adjectival.",
+      "newWords": [
+        "rolprentresensent",
+        "biljart",
+        "kalwerliefde",
+        "aërodinamika",
+        "balletdanseres",
+        "adjektiwies"
+      ],
+      "text": "As rolprentresensent sien ek elke jaar meer as tweehonderd rolprente. Die meeste vergeet ek binne 'n week. Hierdie een sal ek onthou, al is dit nie volmaak nie.\n\nDie hoofkarakter is Tertia, 'n meisie van vyftien in 'n klein myndorp in die dorre noorde van die land. Haar pa het 'n kroeg, en agter in die kroeg staan 'n ou tafel vir biljart. Tertia speel elke middag ná skool biljart, en sy is goed, want sy sien die hoeke. Die regisseur wys haar gedagtes met dun wit lyne oor die groen tafel: die bal tref die kant teen 'n hoek, en kom teen dieselfde hoek terug, soos lig in 'n spieël. 'n Rolprentresensent moet versigtig wees met lof, maar hierdie tonele is pragtig. Vir die eerste keer verstaan ek hoekom wiskundiges van biljart hou.\n\nTertia se suster, Marike, is 'n balletdanseres in Kaapstad, en sy kom vir die Kersvakansie huis toe. Die twee susters lyk heel verskillend, maar die rolprent laat ons sien dat hulle eintlik dieselfde ding doen. Die balletdanseres reken ook met hoeke, met spoed en met balans, net met haar liggaam in plaas van met 'n stok. Die toneel waar Marike in die stofstraat dans terwyl Tertia die hoeke van haar voete op 'n servet teken, is die beste in die rolprent.\n\nDan is daar die kalwerliefde. Ruan, 'n seun uit Tertia se klas, wil vlieënier word en lees elke boek oor aërodinamika wat hy in die biblioteek kan kry. Hy verduidelik vir Tertia hoe die lug oor 'n vlerk vloei, en sy verduidelik vir hom die hoeke op die groen tafel. Dit is kalwerliefde soos dit moet wees: skaam, vol ernstige gesprekke en sonder een soen. Die akteurs is albei jonk en natuurlik. Ek het geglo dat hulle regtig oor aërodinamika en biljart sou praat.\n\nMy groot probleem is die stem van die verteller. Die volwasse Tertia vertel die storie, en haar teks is so adjektiwies dat ek later moeg was. Geen lug is net blou nie: dit is \"eindeloos, helder, onverbiddelik blou\". Geen stof is net stof nie. 'n Goeie teks wys; 'n adjektiwiese teks beskryf, en beskryf, en beskryf. Die beelde sê alles klaar. Die verteller sê dit dan nog een keer, met drie byvoeglike naamwoorde.\n\nDie einde is eenvoudig. Tertia wen 'n kompetisie op die dorp, Ruan vertrek na die lugmag, en die balletdanseres keer terug na die stad. Niemand huil te veel nie. Daarvoor is ek dankbaar.\n\nEk gee dié rolprent drie en 'n half sterre uit vyf. Sonder die verteller sou dit vier gewees het.\n\nVrae:\nWaarom is Tertia goed met biljart?\nSy sien die hoeke: die bal kom teen dieselfde hoek terug as waarmee dit die kant tref.\nWat het die balletdanseres en Tertia in gemeen?\nAlbei reken met hoeke, die balletdanseres net met haar liggaam.\nWaaroor lees Ruan?\nHy lees elke boek oor aërodinamika wat hy in die biblioteek kan kry.\nHoe beskryf die rolprentresensent die kalwerliefde?\nDit is skaam, vol ernstige gesprekke en sonder een soen.\nWat is die resensent se groot probleem met die rolprent?\nDie verteller se teks is te adjektiwies.\nHoeveel sterre gee die resensent?\nHy gee drie en 'n half sterre uit vyf."
+    }
+  ]
+}
