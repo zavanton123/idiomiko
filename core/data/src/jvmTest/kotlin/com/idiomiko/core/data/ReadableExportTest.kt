@@ -1,0 +1,158 @@
+package com.idiomiko.core.data
+
+import com.idiomiko.core.data.db.DatabaseDriverFactory
+import com.idiomiko.core.data.db.DatabaseProvider
+import com.idiomiko.core.data.export.readable.Csv
+import com.idiomiko.core.data.export.readable.ExportFiles
+import com.idiomiko.core.data.export.readable.Markdown
+import com.idiomiko.core.data.export.readable.ReadableExportRepositoryImpl
+import com.idiomiko.core.data.export.readable.UniqueNames
+import com.idiomiko.core.data.repository.BookRepositoryImpl
+import com.idiomiko.core.data.repository.FlashcardRepositoryImpl
+import com.idiomiko.core.data.repository.LanguageRepositoryImpl
+import com.idiomiko.core.data.repository.TermRepositoryImpl
+import com.idiomiko.core.data.settings.SettingsRepositoryImpl
+import com.idiomiko.core.domain.flashcards.FlashcardService
+import com.idiomiko.core.domain.flashcards.Rating
+import com.idiomiko.core.domain.model.BookDraft
+import com.idiomiko.core.domain.model.Language
+import com.idiomiko.core.domain.model.TermStatus
+import com.idiomiko.core.domain.service.BookService
+import com.idiomiko.core.domain.service.TermService
+import com.russhwolf.settings.MapSettings
+import kotlinx.coroutines.runBlocking
+import kotlinx.datetime.TimeZone
+import java.io.ByteArrayInputStream
+import java.io.File
+import java.util.zip.ZipInputStream
+import kotlin.test.Test
+import kotlin.test.assertEquals
+import kotlin.test.assertFalse
+import kotlin.test.assertTrue
+import kotlin.time.Clock
+import kotlin.time.Instant
+
+/** The readable export: a folder per language of CSV tables and Markdown notes that open without Idiomiko. */
+class ReadableExportTest {
+
+    private class Fixed(val at: Instant) : Clock {
+        override fun now(): Instant = at
+    }
+
+    private class Env {
+        val provider = DatabaseProvider(DatabaseDriverFactory(File.createTempFile("idiomiko-export", ".db").also { it.delete() }))
+        val languages = LanguageRepositoryImpl(provider)
+        val books = BookRepositoryImpl(provider)
+        val terms = TermRepositoryImpl(provider)
+        val service = TermService(terms, languages)
+        val settings = SettingsRepositoryImpl(MapSettings())
+        val export = ReadableExportRepositoryImpl(provider, Fixed(Instant.parse("2026-12-04T14:03:00Z")), timeZone = { TimeZone.UTC })
+    }
+
+    private fun unzip(bytes: ByteArray): Map<String, String> = buildMap {
+        ZipInputStream(ByteArrayInputStream(bytes)).use { zip ->
+            while (true) {
+                val entry = zip.nextEntry ?: break
+                put(entry.name, zip.readBytes().decodeToString())
+            }
+        }
+    }
+
+    @Test
+    fun theExportHasAFolderPerLanguageWithItsWordsBooksAndFlashcards() = runBlocking<Unit> {
+        val env = Env()
+        val portuguese = env.languages.save(Language(name = "Portuguese"))
+        env.languages.save(Language(name = "Spanish"))
+        BookService(env.books, env.languages).create(BookDraft(languageId = portuguese, title = "Lobo: parte 1/2", text = "O lobo d'água dorme.\n\n# Não é um título."))
+        val lobo = env.service.save(
+            env.service.findOrNew(portuguese, "lobo").copy(status = TermStatus.NEW_1, statusExplicitlySet = true, translation = "wolf, the animal"),
+            sentence = "O lobo d'água dorme.",
+        )
+        env.service.save(env.service.findOrNew(portuguese, "água").copy(status = TermStatus.WELL_KNOWN, statusExplicitlySet = true))
+        val flashcards = FlashcardService(FlashcardRepositoryImpl(env.provider), env.terms, env.settings)
+        flashcards.answer(flashcards.next(portuguese).card!!, Rating.GOOD)
+
+        val export = env.export.create()
+        assertEquals("idiomiko-export-2026-12-04_14-03", export.name)
+        val files = unzip(export.bytes)
+        val root = "Idiomiko export 2026-12-04"
+        assertEquals(
+            setOf(
+                "$root/README.md", "$root/Summary.md",
+                "$root/Portuguese/words.csv", "$root/Portuguese/flashcards.csv", "$root/Portuguese/flashcard-reviews.csv",
+                "$root/Portuguese/practice.csv", "$root/Portuguese/daily-activity.csv", "$root/Portuguese/course-progress.csv",
+                "$root/Portuguese/playlists.csv", "$root/Portuguese/Books/Lobo parte 1 2.md",
+            ),
+            files.keys,
+            "Spanish has no data, so it has no folder",
+        )
+
+        val words = files.getValue("$root/Portuguese/words.csv")
+        assertTrue(words.startsWith("﻿word,status,status number,translation,"), words)
+        val lines = words.removePrefix("﻿").split("\r\n")
+        assertTrue(lines.any { it.startsWith("água,Known,99,") }, words)
+        assertTrue(lines.any { Regex("""lobo,Learning \d,\d,"wolf, the animal",.*""").matches(it) }, words)
+        assertTrue(lobo > 0)
+
+        val reviews = files.getValue("$root/Portuguese/flashcard-reviews.csv")
+        assertTrue(reviews.contains(",lobo,Good,"), reviews)
+        assertTrue(files.getValue("$root/Portuguese/flashcards.csv").contains("lobo,"))
+        assertTrue(files.getValue("$root/Portuguese/daily-activity.csv").contains("\r\n2026-"))
+
+        val book = files.getValue("$root/Portuguese/Books/Lobo parte 1 2.md")
+        assertTrue(book.startsWith("---\ntitle: \"Lobo: parte 1/2\"\nlanguage: \"Portuguese\"\n"), book)
+        assertTrue(book.contains("# Lobo: parte 1/2\n\nO lobo d'água dorme.\n\n\\# Não é um título.\n"), book)
+
+        val summary = files.getValue("$root/Summary.md")
+        assertTrue(summary.contains("| Portuguese | 1 | 1 | 0 | 1 | 0 | 0 |"), summary)
+        assertFalse(summary.contains("Spanish"))
+        assertTrue(files.getValue("$root/README.md").contains("Exported 2026-12-04 14:03"))
+    }
+
+    @Test
+    fun nothingToExportStillMakesTheReadmeAndSummary() = runBlocking<Unit> {
+        val files = unzip(Env().export.create().bytes)
+        assertEquals(setOf("Idiomiko export 2026-12-04/README.md", "Idiomiko export 2026-12-04/Summary.md"), files.keys)
+    }
+
+    @Test
+    fun csvCellsAreQuotedAndFormulasDisarmed() {
+        assertEquals("plain", Csv.field("plain"))
+        assertEquals("\"a, b\"", Csv.field("a, b"))
+        assertEquals("\"say \"\"hi\"\"\"", Csv.field("say \"hi\""))
+        assertEquals("\"two\nlines\"", Csv.field("two\nlines"))
+        assertEquals("'=SUM(A1)", Csv.field("=SUM(A1)"))
+        assertEquals("'+1", Csv.field("+1"))
+        assertEquals("'-5", Csv.field("-5"))
+        assertEquals("-ing", Csv.field("-ing"), "a suffix is a word, not a formula")
+    }
+
+    @Test
+    fun fileNamesWorkEverywhereAndAreUsedOnce() {
+        val names = UniqueNames()
+        assertEquals("Lobo parte 1 2", names.next("Lobo: parte 1/2"))
+        assertEquals("lobo PARTE 1 2 (2)", names.next("lobo: PARTE 1/2"), "names differing only in case clash on macOS and Windows")
+        assertEquals("Untitled", names.next("..."))
+        assertEquals("CON_", names.next("CON"))
+        assertEquals("Hello", UniqueNames.safe("Hello."))
+        assertTrue(UniqueNames.safe("x".repeat(200)).length <= 80)
+    }
+
+    @Test
+    fun markdownShowsTextAsWritten() {
+        assertEquals("\\# not a heading", Markdown.line("# not a heading"))
+        assertEquals("\\- Hola, dijo.", Markdown.line("- Hola, dijo."))
+        assertEquals("1\\. Not a list", Markdown.line("1. Not a list"))
+        assertEquals("2 \\* 3 \\<b>", Markdown.line("2 * 3 <b>"))
+        assertEquals("\"say \\\"hi\\\"\"", Markdown.yaml("say \"hi\""))
+    }
+
+    @Test
+    fun timesAreWrittenForPeopleAndPlayers() {
+        assertEquals("1:02:03", ExportFiles.clock(3_723_000, millis = false))
+        assertEquals("2:03", ExportFiles.clock(123_000, millis = false))
+        assertEquals("00:02:03.450", ExportFiles.clock(123_450, millis = true))
+        assertEquals("1.5", ExportFiles.decimal(1.5))
+        assertEquals("2", ExportFiles.decimal(2.0))
+    }
+}

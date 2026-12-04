@@ -1,0 +1,167 @@
+package com.idiomiko.core.data.export.readable
+
+import app.cash.sqldelight.async.coroutines.await
+import app.cash.sqldelight.db.QueryResult
+import app.cash.sqldelight.db.SqlDriver
+import com.idiomiko.core.data.db.DatabaseProvider
+import com.idiomiko.core.data.db.databaseDispatcher
+import com.idiomiko.core.domain.export.ReadableExport
+import com.idiomiko.core.domain.export.ReadableExportRepository
+import com.idiomiko.core.domain.export.ZipWriter
+import com.idiomiko.core.domain.model.ReadingStage
+import kotlinx.coroutines.withContext
+import kotlinx.datetime.TimeZone
+import kotlinx.datetime.toLocalDateTime
+import kotlin.time.Clock
+import kotlin.time.Instant
+
+/**
+ * Reads everything a readable export holds in one transaction, so its files agree with each other the way a
+ * backup's tables do, and zips the files [ExportFiles] makes of it. Course lessons count as progress, not as
+ * the user's own books: their texts come from the course packs.
+ */
+class ReadableExportRepositoryImpl(
+    private val provider: DatabaseProvider,
+    private val clock: Clock = Clock.System,
+    private val timeZone: () -> TimeZone = { TimeZone.currentSystemDefault() },
+) : ReadableExportRepository {
+
+    override suspend fun create(): ReadableExport {
+        val now = clock.now()
+        val zone = timeZone()
+        val data = read()
+        val files = ExportFiles(data, now, zone).all()
+        check(files.size <= MAX_ZIP_ENTRIES) { "Too many files for one export: ${files.size}" }
+        return ReadableExport(ExportFiles.archiveName(now, zone), ZipWriter.write(files, now.toLocalDateTime(zone)))
+    }
+
+    internal suspend fun read(): ExportData = withContext(databaseDispatcher) {
+        val database = provider.database()
+        val driver = provider.driver()
+        database.transactionWithResult {
+            val languages = driver.rows(3, "SELECT CAST(id AS TEXT), name, CAST(right_to_left AS TEXT) FROM languages ORDER BY name COLLATE NOCASE")
+            ExportData(
+                languages.map { (id, name, rtl) -> language(driver, id!!.toLong(), name!!, rtl == "1") }.filterNot { it.isEmpty },
+            )
+        }
+    }
+
+    private suspend fun language(driver: SqlDriver, id: Long, name: String, rightToLeft: Boolean): LanguageData {
+        val lessonBooks = "SELECT book_id FROM course_lessons"
+        val videoBooks = "SELECT book_id FROM videos"
+        val parents = driver.rows(2, 
+            "SELECT CAST(tp.term_id AS TEXT), p.text FROM term_parents tp JOIN terms p ON p.id = tp.parent_id " +
+                "JOIN terms t ON t.id = tp.term_id WHERE t.language_id = $id ORDER BY p.text_lc",
+        ).groupBy({ it[0]!! }, { it[1]!! })
+        val words = driver.rows(10, 
+            "SELECT CAST(id AS TEXT), text, CAST(status AS TEXT), translation, romanization, sentence, sentence_translation, " +
+                "translation_language, CAST(created_at AS TEXT), CAST(status_changed_at AS TEXT) " +
+                "FROM terms WHERE language_id = $id ORDER BY text_lc",
+        ).map {
+            ExportWord(
+                text = it[1]!!, status = it[2]!!.toInt(), translation = it[3].blankToNull(), romanization = it[4].blankToNull(),
+                parents = parents[it[0]!!].orEmpty(), sentence = it[5].blankToNull(), sentenceTranslation = it[6].blankToNull(),
+                translationLanguage = it[7].blankToNull(), addedAt = instant(it[8])!!, statusChangedAt = instant(it[9])!!,
+            )
+        }
+        val tags = driver.rows(2, 
+            "SELECT CAST(m.book_id AS TEXT), t.text FROM book_tag_map m JOIN book_tags t ON t.id = m.tag_id ORDER BY t.text COLLATE NOCASE",
+        ).groupBy({ it[0]!! }, { it[1]!! })
+        val pages = driver.rows(5, 
+            "SELECT CAST(p.book_id AS TEXT), CAST(p.id AS TEXT), p.text, CAST(p.start_date AS TEXT), CAST(p.read_date AS TEXT) " +
+                "FROM pages p JOIN books b ON b.id = p.book_id WHERE b.language_id = $id ORDER BY p.book_id, p.page_order",
+        ).groupBy { it[0]!! }
+        val bookmarks = driver.rows(2, 
+            "SELECT CAST(m.page_id AS TEXT), m.title FROM page_bookmarks m JOIN pages p ON p.id = m.page_id " +
+                "JOIN books b ON b.id = p.book_id WHERE b.language_id = $id ORDER BY m.id",
+        )
+        val books = driver.rows(4, 
+            "SELECT CAST(id AS TEXT), title, source_uri, CAST(archived AS TEXT) FROM books WHERE language_id = $id " +
+                "AND id NOT IN ($lessonBooks) AND id NOT IN ($videoBooks) ORDER BY title COLLATE NOCASE",
+        ).map { (bookId, title, source, archived) ->
+            val bookPages = pages[bookId].orEmpty()
+            val pageIndex = bookPages.withIndex().associate { (i, page) -> page[1]!! to i }
+            ExportBook(
+                title = title!!, source = source.blankToNull(), archived = archived == "1", tags = tags[bookId].orEmpty(),
+                pages = bookPages.map { ExportPage(pageText(it[2]!!), instant(it[3]), instant(it[4])) },
+                bookmarks = bookmarks.mapNotNull { (pageId, mark) -> pageIndex[pageId]?.let { it to mark!! } },
+            )
+        }
+        val cues = driver.rows(5, 
+            "SELECT CAST(c.book_id AS TEXT), CAST(c.begin_ms AS TEXT), CAST(c.end_ms AS TEXT), c.text, c.translation " +
+                "FROM video_cues c JOIN books b ON b.id = c.book_id WHERE b.language_id = $id ORDER BY c.book_id, c.cue_order",
+        ).groupBy({ it[0]!! }, { ExportCue(it[1]!!.toLong(), it[2]!!.toLong(), it[3]!!, it[4].blankToNull()) })
+        val videos = driver.rows(8, 
+            "SELECT CAST(v.book_id AS TEXT), b.title, v.kind, v.media, v.channel, CAST(v.duration_ms AS TEXT), " +
+                "CAST(v.position_ms AS TEXT), CAST(v.created_at AS TEXT) FROM videos v JOIN books b ON b.id = v.book_id " +
+                "WHERE b.language_id = $id ORDER BY b.title COLLATE NOCASE",
+        ).map {
+            ExportVideo(
+                title = it[1]!!, url = videoUrl(it[2]!!, it[3]!!), channel = it[4].blankToNull(), durationMs = it[5]!!.toLong(),
+                positionMs = it[6]!!.toLong(), addedAt = instant(it[7])!!, cues = cues[it[0]!!].orEmpty(),
+            )
+        }
+        // Every lesson of a course with at least one lesson opened; a lesson's progress is that of its book's pages.
+        val lessons = driver.rows(8, 
+            "SELECT c.title, c.level, CAST(l.position AS TEXT), l.title, CAST(MIN(p.start_date) AS TEXT), " +
+                "CAST(CASE WHEN COUNT(p.id) > 0 AND COUNT(p.id) = COUNT(p.read_date) THEN MAX(p.read_date) END AS TEXT), " +
+                "CAST(MIN(p.stages) AS TEXT), CAST(l.questions IS NOT NULL AND l.questions <> '' AS TEXT) " +
+                "FROM courses c JOIN lessons l ON l.course_id = c.id " +
+                "LEFT JOIN course_lessons cl ON cl.lesson_id = l.id LEFT JOIN pages p ON p.book_id = cl.book_id " +
+                "WHERE c.language_id = $id AND c.id IN (SELECT l2.course_id FROM lessons l2 JOIN course_lessons cl2 ON cl2.lesson_id = l2.id) " +
+                "GROUP BY l.id ORDER BY c.level, c.title COLLATE NOCASE, l.position",
+        ).map {
+            val stages = ReadingStage.of(hasQuestions = it[7] == "1")
+            val done = it[6]?.toInt()?.let { bits -> stages.count { stage -> bits and stage.bit != 0 } } ?: 0
+            ExportLesson(it[0]!!, it[1]!!, it[2]!!.toInt(), it[3]!!, instant(it[4]), instant(it[5]), done, stages.size)
+        }
+        val flashcards = driver.rows(8, 
+            "SELECT t.text, CAST(f.state AS TEXT), CAST(f.due AS TEXT), CAST(f.interval_days AS TEXT), CAST(f.reps AS TEXT), " +
+                "CAST(f.lapses AS TEXT), CAST(f.last_review AS TEXT), CAST(f.suspended AS TEXT) FROM flashcards f " +
+                "JOIN terms t ON t.id = f.term_id WHERE t.language_id = $id ORDER BY f.due",
+        ).map {
+            ExportFlashcard(it[0]!!, it[1]!!.toInt(), instant(it[2])!!, it[3]!!.toInt(), it[4]!!.toInt(), it[5]!!.toInt(), instant(it[6]), it[7] == "1")
+        }
+        val reviews = driver.rows(5, 
+            "SELECT t.text, CAST(r.reviewed_at AS TEXT), CAST(r.rating AS TEXT), CAST(r.interval_days AS TEXT), CAST(r.taken_ms AS TEXT) " +
+                "FROM flashcard_reviews r JOIN terms t ON t.id = r.term_id WHERE t.language_id = $id ORDER BY r.reviewed_at",
+        ).map { ExportReview(it[0]!!, instant(it[1])!!, it[2]!!.toInt(), it[3]!!.toInt(), it[4]?.toLong()) }
+        val practice = driver.rows(6, 
+            "SELECT t.text, CAST(p.level AS TEXT), CAST(p.streak AS TEXT), CAST(p.asked AS TEXT), CAST(p.right_answers AS TEXT), " +
+                "CAST(p.last_practised AS TEXT) FROM practice_progress p JOIN terms t ON t.id = p.term_id " +
+                "WHERE t.language_id = $id AND p.asked > 0 ORDER BY t.text_lc",
+        ).map { ExportPractice(it[0]!!, it[1]!!.toInt(), it[2]!!.toInt(), it[3]!!.toInt(), it[4]!!.toInt(), instant(it[5])) }
+        val wordsRead = driver.rows(2, "SELECT CAST(read_at AS TEXT), CAST(word_count AS TEXT) FROM words_read WHERE language_id = $id ORDER BY read_at")
+            .map { instant(it[0])!! to it[1]!!.toInt() }
+        val listening = driver.rows(2, "SELECT CAST(listened_at AS TEXT), CAST(duration_ms AS TEXT) FROM listening_time WHERE language_id = $id ORDER BY listened_at")
+            .map { instant(it[0])!! to it[1]!!.toLong() }
+        val items = driver.rows(4, 
+            "SELECT CAST(i.playlist_id AS TEXT), b.title, CAST(b.id IN ($videoBooks) AS TEXT), CAST(i.finished_at AS TEXT) " +
+                "FROM playlist_items i JOIN books b ON b.id = i.book_id ORDER BY i.playlist_id, i.position",
+        ).groupBy({ it[0]!! }, { ExportPlaylistItem(it[1]!!, it[2] == "1", instant(it[3])) })
+        val playlists = driver.rows(3, 
+            "SELECT CAST(id AS TEXT), name, description FROM playlists WHERE language_id = $id ORDER BY name COLLATE NOCASE",
+        ).map { (playlistId, playlist, description) -> ExportPlaylist(playlist!!, description.orEmpty(), items[playlistId].orEmpty()) }
+        return LanguageData(name, rightToLeft, words, books, videos, lessons, flashcards, reviews, practice, wordsRead, listening, playlists)
+    }
+
+    private companion object {
+        /** The most entries [ZipWriter] can count without ZIP64. */
+        const val MAX_ZIP_ENTRIES = 65_535
+
+        fun instant(millis: String?): Instant? = millis?.toLongOrNull()?.let(Instant::fromEpochMilliseconds)
+
+        fun String?.blankToNull(): String? = this?.takeIf { it.isNotBlank() }
+
+        /** A page's text without the marks the reader keeps in it: zero-width spaces and paragraph signs. */
+        fun pageText(text: String): String = text.replace("​", "").replace("¶", "").replace("\r\n", "\n").trim()
+
+        fun videoUrl(kind: String, media: String): String = if (kind == "YOUTUBE") "https://www.youtube.com/watch?v=$media" else media
+
+        /** The first [columns] columns of every row as text; the web driver cannot read other types, so queries cast to text. */
+        suspend fun SqlDriver.rows(columns: Int, sql: String): List<List<String?>> =
+            executeQuery(null, sql, { cursor ->
+                QueryResult.Value(buildList { while (cursor.next().value) add((0 until columns).map { cursor.getString(it) }) })
+            }, 0).await()
+    }
+}

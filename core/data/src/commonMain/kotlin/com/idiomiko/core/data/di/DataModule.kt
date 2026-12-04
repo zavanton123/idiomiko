@@ -32,6 +32,7 @@ import com.idiomiko.core.domain.playlists.PlaylistService
 import com.idiomiko.core.domain.service.ChineseScriptExamples
 import com.russhwolf.settings.Settings
 import com.idiomiko.core.data.backup.BackupRepositoryImpl
+import com.idiomiko.core.data.export.readable.ReadableExportRepositoryImpl
 import com.idiomiko.core.data.bookpack.BookPackRepository
 import com.idiomiko.core.data.coursepack.CoursePackRepository
 import com.idiomiko.core.data.db.DatabaseProvider
@@ -97,6 +98,7 @@ import com.idiomiko.core.data.web.HttpWebPageReader
 import com.idiomiko.core.data.web.HttpWebPictures
 import com.idiomiko.core.data.web.webPagesSupported
 import com.idiomiko.core.domain.backup.BackupRepository
+import com.idiomiko.core.domain.export.ReadableExportRepository
 import com.idiomiko.core.domain.books.BookPackService
 import com.idiomiko.core.domain.books.BookPackStore
 import com.idiomiko.core.domain.books.discover.BookDiscoveryService
@@ -200,6 +202,7 @@ val dataModule: Module = module {
     single { SettingsRepositoryImpl(get<Settings>(), get<SecureStore>()) }
     single<SettingsRepository> { get<SettingsRepositoryImpl>() }
     single<BackupRepository> { BackupRepositoryImpl(get(), get(), get()) }
+    single<ReadableExportRepository> { ReadableExportRepositoryImpl(get()) }
     single {
         val provider = get<DatabaseProvider>()
         val platform = getOrNull<AccountPlatform>()
