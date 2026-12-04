@@ -1,5 +1,6 @@
 package com.idiomiko.feature.settings
 
+import com.idiomiko.core.domain.export.ReadableExport
 import androidx.compose.ui.graphics.toAwtImage
 import androidx.compose.ui.test.ComposeUiTest
 import androidx.compose.ui.test.ExperimentalTestApi
@@ -59,7 +60,7 @@ class BackupScreenTest {
         }
         val repository = BackupRepositoryImpl(provider, settings, BackupFiles(Files.createTempDirectory("idiomiko-backup-screen").toFile()), Ticking(), timeZone = { TimeZone.UTC })
         var restored = false
-        val viewModel = BackupViewModel(repository)
+        val viewModel = BackupViewModel(repository, { ReadableExport("export", ByteArray(0)) })
         setContent { Hosted(settings) { BackupScreen(onNavigate = {}, onBack = {}, onRestored = { restored = true }, viewModel = viewModel) } }
 
         waitUntil(timeoutMillis = 5_000) { onAllNodes(hasText("Create a backup to keep a copy of your data.")).fetchSemanticsNodes().isNotEmpty() }
@@ -95,7 +96,7 @@ class BackupScreenTest {
         val settings = SettingsRepositoryImpl(MapSettings())
         val repository = BackupRepositoryImpl(provider, settings, BackupFiles(Files.createTempDirectory("idiomiko-backup-more").toFile()), Ticking(), timeZone = { TimeZone.UTC })
         runBlocking { repeat(7) { repository.create() } }
-        val viewModel = BackupViewModel(repository)
+        val viewModel = BackupViewModel(repository, { ReadableExport("export", ByteArray(0)) })
         setContent { Hosted(settings) { BackupScreen(onNavigate = {}, onBack = {}, onRestored = {}, viewModel = viewModel) } }
 
         waitUntil(timeoutMillis = 5_000) { onAllNodes(hasText("Oct 3, 2026, 12:30:00")).fetchSemanticsNodes().isNotEmpty() }
@@ -121,7 +122,7 @@ class BackupScreenTest {
         // A file exported earlier: made here, then forgotten by the device.
         val exported = runBlocking { repository.create().let { backup -> repository.read(backup.name).also { repository.delete(backup.name) } } }
         runBlocking { books.deleteBook(book) }
-        val viewModel = BackupViewModel(repository)
+        val viewModel = BackupViewModel(repository, { ReadableExport("export", ByteArray(0)) })
         setContent { Hosted(settings) { BackupScreen(onNavigate = {}, onBack = {}, onRestored = {}, viewModel = viewModel) } }
         waitUntil(timeoutMillis = 5_000) { onAllNodes(hasText("Create a backup to keep a copy of your data.")).fetchSemanticsNodes().isNotEmpty() }
 
@@ -148,7 +149,7 @@ class BackupScreenTest {
         val settings = SettingsRepositoryImpl(MapSettings())
         runBlocking { LanguageRepositoryImpl(provider).save(Language(name = "Portuguese")) }
         val repository = BackupRepositoryImpl(provider, settings, BackupFiles(Files.createTempDirectory("idiomiko-backup-phone").toFile()), Ticking(), timeZone = { TimeZone.UTC })
-        val viewModel = BackupViewModel(repository)
+        val viewModel = BackupViewModel(repository, { ReadableExport("export", ByteArray(0)) })
         setContent { Hosted(settings) { BackupScreen(onNavigate = {}, onBack = {}, onRestored = {}, viewModel = viewModel) } }
 
         waitUntil(timeoutMillis = 5_000) { onAllNodes(hasText("Protect your data")).fetchSemanticsNodes().isNotEmpty() }
@@ -186,7 +187,7 @@ class BackupScreenTest {
         val settings = SettingsRepositoryImpl(MapSettings())
         val repository = BackupRepositoryImpl(provider, settings, BackupFiles(Files.createTempDirectory(name).toFile()), Ticking(), timeZone = { TimeZone.UTC })
         runBlocking { repository.create() }
-        setContent { Hosted(settings) { BackupScreen(onNavigate = {}, onBack = {}, onRestored = {}, viewModel = BackupViewModel(repository)) } }
+        setContent { Hosted(settings) { BackupScreen(onNavigate = {}, onBack = {}, onRestored = {}, viewModel = BackupViewModel(repository, { ReadableExport("export", ByteArray(0)) })) } }
         waitUntil(timeoutMillis = 5_000) { onAllNodes(hasText(time)).fetchSemanticsNodes().isNotEmpty() }
         // The page's title, apart from the settings sidebar's row of the same name.
         onNode(hasText("Backups") and !hasTestTag("settings-section-BACKUPS")).assertExists()

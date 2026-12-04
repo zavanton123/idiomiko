@@ -24,7 +24,7 @@ val settingsModule = module {
     viewModel { DictionaryImportViewModel(get()) }
     viewModel { SpeechViewModel(get(), get(), get(), getOrNull(), get(), get()) }
     viewModel { OfflineTranslationViewModel(get(), get(), get(), get()) }
-    viewModel { BackupViewModel(get()) }
+    viewModel { BackupViewModel(get(), get()) }
     viewModel { ClearDataViewModel(get(), get()) }
     viewModel {
         AccountViewModel(

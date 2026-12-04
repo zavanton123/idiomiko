@@ -74,6 +74,7 @@ import co.touchlab.kermit.Logger
 import com.idiomiko.core.domain.backup.Backup
 import com.idiomiko.core.domain.backup.BackupException
 import com.idiomiko.core.domain.backup.BackupRepository
+import com.idiomiko.core.domain.export.ReadableExportRepository
 import com.idiomiko.core.ui.components.AppIcons
 import com.idiomiko.core.ui.components.AppMenu
 import com.idiomiko.core.ui.components.AppMenuItem
@@ -117,7 +118,7 @@ data class BackupState(
     val idle: Boolean get() = working == null
 }
 
-class BackupViewModel(private val backups: BackupRepository) : ViewModel() {
+class BackupViewModel(private val backups: BackupRepository, private val readable: ReadableExportRepository) : ViewModel() {
     private val _state = MutableStateFlow(BackupState())
     val state: StateFlow<BackupState> = _state.asStateFlow()
 
@@ -138,6 +139,12 @@ class BackupViewModel(private val backups: BackupRepository) : ViewModel() {
     fun export(backup: Backup) = run(tr("Exporting the backup"), { tr("Could not export the backup: {0}", it) }) {
         val bytes = backups.read(backup.name)
         if (saveBinaryFile(backup.name.removeSuffix(".sqlite"), "sqlite", bytes)) tr("Backup exported") else null
+    }
+
+    /** Saves the readable export (CSV tables and Markdown notes in a zip) where the user picks. */
+    fun exportReadable() = run(tr("Exporting your data"), { tr("Could not export your data: {0}", it) }) {
+        val export = readable.create()
+        if (saveBinaryFile(export.name, "zip", export.bytes)) tr("Data exported") else null
     }
 
     fun import(bytes: ByteArray) = run(tr("Importing the backup"), { tr("Could not import the backup: {0}", it) }) {
@@ -252,6 +259,11 @@ fun BackupScreen(onNavigate: (Route) -> Unit, onBack: () -> Unit, onRestored: ()
                         import(Modifier.weight(1f).fillMaxHeight())
                     }
                 }
+                ActionCard(
+                    tr("Export readable files"),
+                    tr("Your words, texts and progress as spreadsheets (CSV) and notes (Markdown) that open without Idiomiko. To move your data to another device, use a backup."),
+                    AppIcons.TableChart,
+                ) { SecondaryButton(onClick = viewModel::exportReadable, enabled = idle) { Text(tr("Export files"), Modifier.padding(horizontal = AppSpacing.xxl)) } }
                 Progress(state)
                 HistoryCard(state, idle, viewModel, onRestore = { restoring = it }, onDelete = { deleting = it })
             }

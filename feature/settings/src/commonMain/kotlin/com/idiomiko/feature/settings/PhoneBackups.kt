@@ -96,6 +96,23 @@ internal fun PhoneBackupsScreen(
                 Spacer(Modifier.height(AppSpacing.m))
                 SecondaryButton(tr("Import backup"), onClick = onImport, modifier = Modifier.fillMaxWidth(), icon = AppIcons.UploadFile, enabled = idle, size = ButtonSize.Large)
             }
+            AppCard {
+                CardHeader(
+                    tr("Export readable files"),
+                    tr("Your words, texts and progress as spreadsheets (CSV) and notes (Markdown) that open without Idiomiko. To move your data to another device, use a backup."),
+                    icon = AppIcons.TableChart,
+                    size = CardHeaderSize.Dense,
+                )
+                Spacer(Modifier.height(AppSpacing.l))
+                SecondaryButton(
+                    tr("Export files"),
+                    onClick = viewModel::exportReadable,
+                    modifier = Modifier.fillMaxWidth().testTag("phone-export-readable"),
+                    icon = AppIcons.Download,
+                    enabled = idle,
+                    size = ButtonSize.Large,
+                )
+            }
             Progress(state)
             Text(tr("Backup history"), style = AppText.headline)
             if (state.loaded && state.backups.isEmpty()) {

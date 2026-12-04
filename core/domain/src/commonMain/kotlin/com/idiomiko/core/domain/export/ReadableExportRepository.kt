@@ -9,6 +9,6 @@ class ReadableExport(val name: String, val bytes: ByteArray)
  * the transcripts of their videos), a README that explains them, and a page that shows them in a browser.
  * It is made to be read, not restored; backups are what restore.
  */
-interface ReadableExportRepository {
+fun interface ReadableExportRepository {
     suspend fun create(): ReadableExport
 }
