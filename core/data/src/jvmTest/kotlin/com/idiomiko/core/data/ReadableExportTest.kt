@@ -78,7 +78,7 @@ class ReadableExportTest {
         val root = "Idiomiko export 2026-12-04"
         assertEquals(
             setOf(
-                "$root/README.md", "$root/Summary.md",
+                "$root/README.md", "$root/Summary.md", "$root/Open me.html",
                 "$root/Portuguese/words.csv", "$root/Portuguese/flashcards.csv", "$root/Portuguese/flashcard-reviews.csv",
                 "$root/Portuguese/practice.csv", "$root/Portuguese/daily-activity.csv", "$root/Portuguese/course-progress.csv",
                 "$root/Portuguese/playlists.csv", "$root/Portuguese/Books/Lobo parte 1 2.md",
@@ -110,9 +110,28 @@ class ReadableExportTest {
     }
 
     @Test
+    fun theViewerCarriesTheDataWithoutLettingTextOutOfItsScript() = runBlocking<Unit> {
+        val env = Env()
+        val portuguese = env.languages.save(Language(name = "Portuguese"))
+        val title = "</script><script>alert(1)</script>"
+        BookService(env.books, env.languages).create(BookDraft(languageId = portuguese, title = title, text = "Um <b>texto</b> com o lobo."))
+        env.service.save(env.service.findOrNew(portuguese, "lobo").copy(status = TermStatus.NEW_1, statusExplicitlySet = true, translation = "wolf"))
+        val html = unzip(env.export.create().bytes).getValue("Idiomiko export 2026-12-04/Open me.html")
+        System.getenv("READABLE_EXPORT_SAMPLE")?.let { File(it).writeText(html) }
+        assertEquals(2, html.split("</script>").size - 1, "only the page's own two scripts close")
+        assertFalse(html.contains("<b>texto"), "text from books goes in as data, never as markup")
+        assertTrue(html.contains("\\u003c/script>\\u003cscript>alert(1)"), "the title is kept, escaped")
+        assertTrue(html.contains("\"words\":[[\"lobo\",\"Learning 1\",1,\"wolf\""), html.substringAfter("application/json\">").take(300))
+        assertTrue(html.contains("\"file\":\"Books/script script alert(1) script.md\""))
+    }
+
+    @Test
     fun nothingToExportStillMakesTheReadmeAndSummary() = runBlocking<Unit> {
         val files = unzip(Env().export.create().bytes)
-        assertEquals(setOf("Idiomiko export 2026-12-04/README.md", "Idiomiko export 2026-12-04/Summary.md"), files.keys)
+        assertEquals(
+            setOf("Idiomiko export 2026-12-04/README.md", "Idiomiko export 2026-12-04/Summary.md", "Idiomiko export 2026-12-04/Open me.html"),
+            files.keys,
+        )
     }
 
     @Test

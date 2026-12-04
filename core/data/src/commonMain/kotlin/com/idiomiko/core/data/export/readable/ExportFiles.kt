@@ -18,14 +18,27 @@ internal class ExportFiles(private val data: ExportData, private val now: Instan
 
     private val root = "Idiomiko export ${date(now)}"
 
+    /** A language with the names its folder, book notes and video notes have in the export. */
+    internal class Placed(val language: LanguageData, val folder: String, val books: List<String>, val videos: List<String>)
+
+    internal val placed: List<Placed> = UniqueNames().let { folders ->
+        data.languages.map { language ->
+            val books = UniqueNames()
+            val videos = UniqueNames()
+            Placed(language, folders.next(language.name), language.books.map { books.next(it.title) }, language.videos.map { videos.next(it.title) })
+        }
+    }
+
     fun all(): List<Pair<String, ByteArray>> = buildList {
         add("$root/README.md" to readme().encodeToByteArray())
         add("$root/Summary.md" to summary().encodeToByteArray())
-        val folders = UniqueNames()
-        for (language in data.languages) addAll(languageFiles(language, "$root/${folders.next(language.name)}"))
+        add("$root/$VIEWER" to ExportViewer(this@ExportFiles).html().encodeToByteArray())
+        for (place in placed) addAll(languageFiles(place))
     }
 
-    private fun languageFiles(language: LanguageData, folder: String): List<Pair<String, ByteArray>> = buildList {
+    private fun languageFiles(place: Placed): List<Pair<String, ByteArray>> = buildList {
+        val language = place.language
+        val folder = "$root/${place.folder}"
         add("$folder/words.csv" to Csv.write(WORD_COLUMNS, language.words.map(::wordRow)))
         add("$folder/flashcards.csv" to Csv.write(FLASHCARD_COLUMNS, language.flashcards.map(::flashcardRow)))
         add("$folder/flashcard-reviews.csv" to Csv.write(REVIEW_COLUMNS, language.reviews.map(::reviewRow)))
@@ -33,11 +46,9 @@ internal class ExportFiles(private val data: ExportData, private val now: Instan
         add("$folder/daily-activity.csv" to Csv.write(ACTIVITY_COLUMNS, activity(language).map(::activityRow)))
         add("$folder/course-progress.csv" to Csv.write(LESSON_COLUMNS, language.lessons.map(::lessonRow)))
         add("$folder/playlists.csv" to Csv.write(PLAYLIST_COLUMNS, language.playlists.flatMap(::playlistRows)))
-        val books = UniqueNames()
-        for (book in language.books) add("$folder/Books/${books.next(book.title)}.md" to bookNote(book, language.name).encodeToByteArray())
-        val videos = UniqueNames()
-        for (video in language.videos) {
-            val name = videos.next(video.title)
+        language.books.forEachIndexed { i, book -> add("$folder/Books/${place.books[i]}.md" to bookNote(book, language.name).encodeToByteArray()) }
+        language.videos.forEachIndexed { i, video ->
+            val name = place.videos[i]
             add("$folder/Videos/$name.md" to videoNote(video, language.name).encodeToByteArray())
             add("$folder/Videos/$name.vtt" to subtitles(video).encodeToByteArray())
         }
@@ -142,6 +153,8 @@ internal class ExportFiles(private val data: ExportData, private val now: Instan
         }
     }
 
+    internal val exportedAt: String get() = time(now)
+
     private fun summary(): String = buildString {
         append("# Idiomiko summary\n\nExported ${time(now)}.\n\n")
         if (data.languages.isEmpty()) {
@@ -185,11 +198,19 @@ internal class ExportFiles(private val data: ExportData, private val now: Instan
         append("---\n\n")
     }
 
-    private fun time(at: Instant): String = format(at.toLocalDateTime(zone))
+    internal fun time(at: Instant): String = format(at.toLocalDateTime(zone))
 
     private fun date(at: Instant): String = at.toLocalDateTime(zone).date.toString()
 
     companion object {
+        /** The page that shows the export in a browser. */
+        const val VIEWER = "Open me.html"
+
+        /** The CSV tables of each language folder, in the order the README lists them. */
+        val TABLES = listOf(
+            "words.csv", "flashcards.csv", "flashcard-reviews.csv", "practice.csv", "daily-activity.csv", "course-progress.csv", "playlists.csv",
+        )
+
         /** The archive's file name, without ".zip": idiomiko-export-2026-12-04_14-03. */
         fun archiveName(now: Instant, zone: TimeZone): String {
             val t = now.toLocalDateTime(zone)
@@ -253,6 +274,8 @@ internal class ExportFiles(private val data: ExportData, private val now: Instan
 
             ## What is where
 
+            - `Open me.html`: open it in your browser to look through everything below. It works offline and
+              sends nothing anywhere.
             - `Summary.md`: every language at a glance.
             - A folder for each language you study, with:
               - `words.csv`: your words, their status, translation, reading, parent words and example sentence.
