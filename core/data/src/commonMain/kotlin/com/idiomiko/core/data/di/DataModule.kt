@@ -205,7 +205,7 @@ val dataModule: Module = module {
     single<BackupRepository> { BackupRepositoryImpl(get(), get(), get()) }
     single<ReadableExportRepository> {
         val decks = get<AnkiDeckExportService>()
-        ReadableExportRepositoryImpl(get(), ExportDecks { id, progress -> decks.export(id, progress)?.bytes })
+        ReadableExportRepositoryImpl(get(), ExportDecks { id, open, progress -> decks.exportTo(id, open, progress) })
     }
     single {
         val provider = get<DatabaseProvider>()

@@ -5,10 +5,12 @@ import app.cash.sqldelight.db.QueryResult
 import app.cash.sqldelight.db.SqlDriver
 import com.idiomiko.core.data.db.DatabaseProvider
 import com.idiomiko.core.data.db.databaseDispatcher
+import com.idiomiko.core.data.export.platformDeflater
+import com.idiomiko.core.domain.export.ByteSink
+import com.idiomiko.core.domain.export.Deflater
 import com.idiomiko.core.domain.export.ExportProgress
-import com.idiomiko.core.domain.export.ReadableExport
+import com.idiomiko.core.domain.export.ZipStream
 import com.idiomiko.core.domain.export.ReadableExportRepository
-import com.idiomiko.core.domain.export.ZipWriter
 import com.idiomiko.core.domain.model.ReadingStage
 import com.idiomiko.core.domain.courses.LessonQuestions
 import com.idiomiko.core.data.repository.questionsOf
@@ -28,20 +30,28 @@ class ReadableExportRepositoryImpl(
     private val decks: ExportDecks? = null,
     private val clock: Clock = Clock.System,
     private val timeZone: () -> TimeZone = { TimeZone.currentSystemDefault() },
+    private val deflater: Deflater? = platformDeflater(),
 ) : ReadableExportRepository {
 
-    override suspend fun create(onProgress: (ExportProgress) -> Unit): ReadableExport {
+    override fun fileName(): String = ExportFiles.archiveName(clock.now(), timeZone())
+
+    override suspend fun write(out: ByteSink, onProgress: (ExportProgress) -> Unit) {
         val now = clock.now()
         val zone = timeZone()
+        val modified = now.toLocalDateTime(zone)
         val data = read()
-        // The decks read the database through the app's repositories, so they are made once the snapshot's transaction is over.
-        val made = data.languages.filter { it.flashcards.isNotEmpty() }.mapNotNull { language ->
-            val deck = decks?.deck(language.id) { done, total -> onProgress(ExportProgress(language.name, done, total)) }
-            deck?.let { language.id to it }
-        }.toMap()
-        val files = ExportFiles(data, now, zone, made).all()
-        check(files.size <= MAX_ZIP_ENTRIES) { "Too many files for one export: ${files.size}" }
-        return ReadableExport(ExportFiles.archiveName(now, zone), ZipWriter.write(files, now.toLocalDateTime(zone)))
+        val zip = ZipStream(out, modified, deflater)
+        ExportFiles(data, now, zone).write(add = zip::add) { language, path ->
+            // The decks read the database through the app's repositories, so they are made once the snapshot's transaction is over.
+            var entry: ZipStream.EntrySink? = null
+            val made = decks?.deck(
+                language.id,
+                open = { ZipStream(zip.entry(path).also { entry = it }, modified, deflater) },
+            ) { done, total -> onProgress(ExportProgress(language.name, done, total)) } ?: false
+            entry?.close()
+            made
+        }
+        zip.finish()
     }
 
     internal suspend fun read(): ExportData = withContext(databaseDispatcher) {
@@ -160,9 +170,6 @@ class ReadableExportRepositoryImpl(
     }
 
     private companion object {
-        /** The most entries [ZipWriter] can count without ZIP64. */
-        const val MAX_ZIP_ENTRIES = 65_535
-
         /**
          * A lesson as the export shows it. Its questions are stored once the lesson is opened; until then they end
          * its text, and are split off the way the app does.
@@ -205,7 +212,10 @@ class ReadableExportRepositoryImpl(
     }
 }
 
-/** A language's flashcards as an Anki package, with audio and progress; null when it has no cards. */
+/**
+ * A language's flashcards as an Anki package, with audio and progress, written into the zip [open] starts as its
+ * cards are made; [open] is not called for a language without cards, and then false is the answer.
+ */
 fun interface ExportDecks {
-    suspend fun deck(languageId: Long, onProgress: (done: Int, total: Int) -> Unit): ByteArray?
+    suspend fun deck(languageId: Long, open: () -> ZipStream, onProgress: (done: Int, total: Int) -> Unit): Boolean
 }

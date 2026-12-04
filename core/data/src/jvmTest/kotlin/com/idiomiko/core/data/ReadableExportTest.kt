@@ -24,9 +24,11 @@ import com.idiomiko.core.domain.service.TermService
 import com.russhwolf.settings.MapSettings
 import kotlinx.coroutines.runBlocking
 import kotlinx.datetime.TimeZone
-import java.io.ByteArrayInputStream
 import java.io.File
-import java.util.zip.ZipInputStream
+import java.util.zip.ZipFile
+import java.io.ByteArrayOutputStream
+import com.idiomiko.core.domain.export.ExportProgress
+import com.idiomiko.core.domain.export.ReadableExportRepository
 import kotlin.test.Test
 import kotlin.test.assertEquals
 import kotlin.test.assertFalse
@@ -51,14 +53,20 @@ class ReadableExportTest {
         val export = ReadableExportRepositoryImpl(provider, clock = Fixed(Instant.parse("2026-12-04T14:03:00Z")), timeZone = { TimeZone.UTC })
     }
 
-    private fun unzip(bytes: ByteArray): Map<String, String> = buildMap {
-        ZipInputStream(ByteArrayInputStream(bytes)).use { zip ->
-            while (true) {
-                val entry = zip.nextEntry ?: break
-                put(entry.name, zip.readBytes().decodeToString())
-            }
-        }
+    /** The export as it is written into a file. */
+    private suspend fun ReadableExportRepository.bytes(onProgress: (ExportProgress) -> Unit = {}): ByteArray {
+        val out = ByteArrayOutputStream()
+        write({ bytes, offset, length -> out.write(bytes, offset, length) }, onProgress)
+        return out.toByteArray()
     }
+
+    /** The files of a zip, read through its central directory as unzip tools read it. */
+    private fun entries(bytes: ByteArray): Map<String, ByteArray> {
+        val file = File.createTempFile("idiomiko-export", ".zip").apply { writeBytes(bytes); deleteOnExit() }
+        return ZipFile(file).use { zip -> zip.entries().toList().associate { it.name to zip.getInputStream(it).readBytes() } }
+    }
+
+    private fun unzip(bytes: ByteArray): Map<String, String> = entries(bytes).mapValues { it.value.decodeToString() }
 
     @Test
     fun theExportHasAFolderPerLanguageWithItsWordsBooksAndFlashcards() = runBlocking<Unit> {
@@ -74,9 +82,10 @@ class ReadableExportTest {
         val flashcards = FlashcardService(FlashcardRepositoryImpl(env.provider), env.terms, env.settings)
         flashcards.answer(flashcards.next(portuguese).card!!, Rating.GOOD)
 
-        val export = env.export.create {}
-        assertEquals("idiomiko-export-2026-12-04_14-03", export.name)
-        val files = unzip(export.bytes)
+        assertEquals("idiomiko-export-2026-12-04_14-03", env.export.fileName())
+        val zipped = env.export.bytes()
+        val files = unzip(zipped)
+        assertTrue(zipped.size < files.values.sumOf { it.length }, "the text files are compressed")
         val root = "Idiomiko export 2026-12-04"
         assertEquals(
             setOf(
@@ -124,7 +133,7 @@ class ReadableExportTest {
             0,
         ).await()
 
-        val files = unzip(env.export.create {}.bytes)
+        val files = unzip(env.export.bytes())
         val root = "Idiomiko export 2026-12-04/Portuguese"
         assertEquals(
             setOf("$root/Courses/Primeiros passos.md", "$root/Courses/A vida na cidade.md", "$root/Courses/Histórias curtas.md"),
@@ -157,7 +166,7 @@ class ReadableExportTest {
         val title = "</script><script>alert(1)</script>"
         BookService(env.books, env.languages).create(BookDraft(languageId = portuguese, title = title, text = "Um <b>texto</b> com o lobo."))
         env.service.save(env.service.findOrNew(portuguese, "lobo").copy(status = TermStatus.NEW_1, statusExplicitlySet = true, translation = "wolf"))
-        val html = unzip(env.export.create {}.bytes).getValue("Idiomiko export 2026-12-04/Open me.html")
+        val html = unzip(env.export.bytes()).getValue("Idiomiko export 2026-12-04/Open me.html")
         System.getenv("READABLE_EXPORT_SAMPLE")?.let { File(it).writeText(html) }
         assertEquals(2, html.split("</script>").size - 1, "only the page's own two scripts close")
         assertFalse(html.contains("<b>texto"), "text from books goes in as data, never as markup")
@@ -178,15 +187,22 @@ class ReadableExportTest {
         val asked = mutableListOf<Long>()
         val export = ReadableExportRepositoryImpl(
             env.provider,
-            decks = { id, progress -> asked += id; progress(1, 1); "APKG $id".encodeToByteArray() },
+            decks = { id, open, progress ->
+                asked += id
+                progress(1, 1)
+                open().apply { add("deck.txt", "APKG $id".encodeToByteArray()); finish() }
+                true
+            },
             clock = Fixed(Instant.parse("2026-12-04T14:03:00Z")),
             timeZone = { TimeZone.UTC },
         )
         val seen = mutableListOf<String>()
-        val files = unzip(export.create { seen += "${it.language} ${it.done}/${it.total}" }.bytes)
+        val zipped = export.bytes { seen += "${it.language} ${it.done}/${it.total}" }
+        val files = unzip(zipped)
         assertEquals(listOf(portuguese), asked, "German has words but no flashcards")
         assertEquals(listOf("Portuguese 1/1"), seen)
-        assertEquals("APKG $portuguese", files.getValue("Idiomiko export 2026-12-04/Portuguese/flashcards.apkg"))
+        val deck = entries(entries(zipped).getValue("Idiomiko export 2026-12-04/Portuguese/flashcards.apkg"))
+        assertEquals("APKG $portuguese", deck.getValue("deck.txt").decodeToString(), "the deck is a zip of its own, inside the export")
         assertFalse("Idiomiko export 2026-12-04/German/flashcards.apkg" in files)
         assertTrue(files.getValue("Idiomiko export 2026-12-04/Open me.html").contains("\"deck\":true"))
         assertTrue(files.getValue("Idiomiko export 2026-12-04/README.md").contains("`flashcards.apkg`"))
@@ -194,7 +210,7 @@ class ReadableExportTest {
 
     @Test
     fun nothingToExportStillMakesTheReadmeAndSummary() = runBlocking<Unit> {
-        val files = unzip(Env().export.create {}.bytes)
+        val files = unzip(Env().export.bytes())
         assertEquals(
             setOf("Idiomiko export 2026-12-04/README.md", "Idiomiko export 2026-12-04/Summary.md", "Idiomiko export 2026-12-04/Open me.html"),
             files.keys,

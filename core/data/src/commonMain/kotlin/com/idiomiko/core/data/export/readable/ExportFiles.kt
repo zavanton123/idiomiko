@@ -18,9 +18,9 @@ internal class ExportFiles(
     private val data: ExportData,
     private val now: Instant,
     private val zone: TimeZone,
-    /** Each language's Anki deck, by language id. */
-    private val decks: Map<Long, ByteArray> = emptyMap(),
 ) {
+    /** The languages whose Anki deck went into the export. */
+    private val decks = mutableSetOf<Long>()
 
     private val root = "Idiomiko export ${date(now)}"
 
@@ -48,32 +48,38 @@ internal class ExportFiles(
         }
     }
 
-    fun all(): List<Pair<String, ByteArray>> = buildList {
-        add("$root/README.md" to readme().encodeToByteArray())
-        add("$root/Summary.md" to summary().encodeToByteArray())
-        add("$root/$VIEWER" to ExportViewer(this@ExportFiles).html().encodeToByteArray())
-        for (place in placed) addAll(languageFiles(place))
+    /**
+     * Hands each file to [add] as it is made, so that one is held at a time; [deck] writes a language's Anki deck at
+     * the path it is given, and answers whether there was one. The viewer comes last, to show the decks made.
+     */
+    suspend fun write(add: suspend (path: String, bytes: ByteArray) -> Unit, deck: suspend (LanguageData, path: String) -> Boolean) {
+        add("$root/README.md", readme().encodeToByteArray())
+        add("$root/Summary.md", summary().encodeToByteArray())
+        for (place in placed) {
+            languageFiles(place, add)
+            if (place.language.flashcards.isNotEmpty() && deck(place.language, "$root/${place.folder}/$DECK")) decks += place.language.id
+        }
+        add("$root/$VIEWER", ExportViewer(this).html().encodeToByteArray())
     }
 
-    private fun languageFiles(place: Placed): List<Pair<String, ByteArray>> = buildList {
+    private suspend fun languageFiles(place: Placed, add: suspend (path: String, bytes: ByteArray) -> Unit) {
         val language = place.language
         val folder = "$root/${place.folder}"
-        add("$folder/words.csv" to Csv.write(WORD_COLUMNS, language.words.map(::wordRow)))
-        add("$folder/flashcards.csv" to Csv.write(FLASHCARD_COLUMNS, language.flashcards.map(::flashcardRow)))
-        add("$folder/flashcard-reviews.csv" to Csv.write(REVIEW_COLUMNS, language.reviews.map(::reviewRow)))
-        add("$folder/practice.csv" to Csv.write(PRACTICE_COLUMNS, language.practice.map(::practiceRow)))
-        add("$folder/daily-activity.csv" to Csv.write(ACTIVITY_COLUMNS, activity(language).map(::activityRow)))
-        add("$folder/course-progress.csv" to Csv.write(LESSON_COLUMNS, language.courses.flatMap { c -> c.lessons.map { lessonRow(c, it) } }))
-        add("$folder/playlists.csv" to Csv.write(PLAYLIST_COLUMNS, language.playlists.flatMap(::playlistRows)))
-        decks[language.id]?.let { add("$folder/$DECK" to it) }
+        add("$folder/words.csv", Csv.write(WORD_COLUMNS, language.words.map(::wordRow)))
+        add("$folder/flashcards.csv", Csv.write(FLASHCARD_COLUMNS, language.flashcards.map(::flashcardRow)))
+        add("$folder/flashcard-reviews.csv", Csv.write(REVIEW_COLUMNS, language.reviews.map(::reviewRow)))
+        add("$folder/practice.csv", Csv.write(PRACTICE_COLUMNS, language.practice.map(::practiceRow)))
+        add("$folder/daily-activity.csv", Csv.write(ACTIVITY_COLUMNS, activity(language).map(::activityRow)))
+        add("$folder/course-progress.csv", Csv.write(LESSON_COLUMNS, language.courses.flatMap { c -> c.lessons.map { lessonRow(c, it) } }))
+        add("$folder/playlists.csv", Csv.write(PLAYLIST_COLUMNS, language.playlists.flatMap(::playlistRows)))
         language.courses.forEachIndexed { i, course ->
-            add("$folder/Courses/${place.courses[i]}.md" to courseNote(course, language.name).encodeToByteArray())
+            add("$folder/Courses/${place.courses[i]}.md", courseNote(course, language.name).encodeToByteArray())
         }
-        language.books.forEachIndexed { i, book -> add("$folder/Books/${place.books[i]}.md" to bookNote(book, language.name).encodeToByteArray()) }
+        language.books.forEachIndexed { i, book -> add("$folder/Books/${place.books[i]}.md", bookNote(book, language.name).encodeToByteArray()) }
         language.videos.forEachIndexed { i, video ->
             val name = place.videos[i]
-            add("$folder/Videos/$name.md" to videoNote(video, language.name).encodeToByteArray())
-            add("$folder/Videos/$name.vtt" to subtitles(video).encodeToByteArray())
+            add("$folder/Videos/$name.md", videoNote(video, language.name).encodeToByteArray())
+            add("$folder/Videos/$name.vtt", subtitles(video).encodeToByteArray())
         }
     }
 

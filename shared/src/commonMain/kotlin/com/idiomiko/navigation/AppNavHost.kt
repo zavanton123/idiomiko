@@ -1,5 +1,6 @@
 package com.idiomiko.navigation
 
+import com.idiomiko.feature.settings.ExportDataNotice
 import com.idiomiko.core.ui.navigation.analyticsPath
 import com.idiomiko.core.ui.navigation.LocalAnalytics
 import com.idiomiko.core.ui.navigation.LocalFlashcardsDialog
@@ -220,6 +221,7 @@ fun AppNavHost(openHome: Int = 0) {
     PlaybackNotificationsPermission()
     SyncPrompt(syncPrompt, onOpenAccount = { navController.navigate(Route.Account) { launchSingleTop = true } })
     TranslationBackupNotice(onBackups = { navController.navigate(Route.Backups) { launchSingleTop = true } })
+    ExportDataNotice(onOpen = { navController.navigate(Route.ExportData) { launchSingleTop = true } })
     LanguageRemovedNotice()
 }
 
