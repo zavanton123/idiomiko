@@ -120,7 +120,6 @@ internal class ExportViewer(private val files: ExportFiles) {
 <title>Your Idiomiko data</title>
 <style>
 :root { --bg: #f6f7f9; --card: #ffffff; --fg: #1d2330; --muted: #5d6677; --line: #e3e6ec; --accent: #1a66d9; --accent-soft: #e6eefc; --good: #1f8a4c; --warn: #b26b00; color-scheme: light; }
-@media (prefers-color-scheme: dark) { :root { --bg: #14171c; --card: #1d2128; --fg: #e8ebf0; --muted: #a0a8b6; --line: #2e333c; --accent: #6ea4ff; --accent-soft: #233350; --good: #5fcf8d; --warn: #f0b45a; color-scheme: dark; } }
 * { box-sizing: border-box; }
 body { margin: 0; background: var(--bg); color: var(--fg); font: 15px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans", sans-serif; }
 header { background: var(--card); border-bottom: 1px solid var(--line); padding: 20px max(16px, 4vw) 0; }
@@ -217,15 +216,18 @@ svg rect { fill: var(--accent); }
 
   function stat(value, label) { return el('div', { cls: 'card stat' }, [el('b', { text: value }), el('span', { text: label })]); }
 
+  function readingDays(l) { return l.activity.filter(function (d) { return d[1] > 0; }); }
+
   function chart(rows) {
     var last = rows.slice(-90), max = 1;
     last.forEach(function (r) { if (r[1] > max) max = r[1]; });
     var ns = 'http://www.w3.org/2000/svg', svg = document.createElementNS(ns, 'svg');
-    svg.setAttribute('viewBox', '0 0 900 140'); svg.setAttribute('preserveAspectRatio', 'none');
-    var w = 900 / Math.max(last.length, 1);
+    svg.setAttribute('viewBox', '0 0 900 140'); svg.setAttribute('preserveAspectRatio', 'xMinYMax meet');
+    // A bar is at most 24 units wide, so a few days make a few bars, not a wall of colour.
+    var w = Math.min(24, 900 / Math.max(last.length, 1));
     last.forEach(function (r, i) {
       var h = Math.max(1, 130 * r[1] / max), rect = document.createElementNS(ns, 'rect');
-      rect.setAttribute('x', i * w + 1); rect.setAttribute('y', 140 - h); rect.setAttribute('width', Math.max(w - 2, 1)); rect.setAttribute('height', h);
+      rect.setAttribute('x', i * w + 1); rect.setAttribute('y', 140 - h); rect.setAttribute('width', Math.max(w - 3, 1)); rect.setAttribute('height', h); rect.setAttribute('rx', 2);
       var tip = document.createElementNS(ns, 'title'); tip.textContent = r[0] + ': ' + fmt(r[1]) + ' words read'; rect.appendChild(tip);
       svg.appendChild(rect);
     });
@@ -240,9 +242,11 @@ svg rect { fill: var(--accent); }
     m.appendChild(el('div', { cls: 'stats' }, [
       stat(fmt(known), 'known words'), stat(fmt(learning), 'words being learned'), stat(fmt(l.books.length), 'books'),
       stat(fmt(l.videos.length), 'videos'), stat(fmt(l.courses.length), 'courses'), stat(fmt(finished), 'lessons finished'), stat(fmt(active), 'days active'),
-      stat(fmt(sum(l.activity, 1)), 'words read'), stat((sum(l.activity, 2) / 60).toFixed(1), 'hours listened')
+      stat(fmt(sum(l.activity, 1)), 'words read'), stat(String(Math.round(sum(l.activity, 2) / 6) / 10), 'hours listened')
     ]));
-    if (l.activity.length) m.appendChild(el('div', { cls: 'card' }, [el('h2', { text: 'Words read per day' }), el('p', { cls: 'muted', text: 'The last ' + Math.min(90, l.activity.length) + ' days you were active.' }), chart(l.activity)]));
+    var reading = readingDays(l);
+    if (reading.length) m.appendChild(el('div', { cls: 'card' }, [el('h2', { text: 'Words read per day' }),
+      el('p', { cls: 'muted', text: reading.length === 1 ? 'The one day you read.' : 'The last ' + Math.min(90, reading.length) + ' days you read.' }), chart(reading)]));
     m.appendChild(el('div', { cls: 'card' }, [el('h2', { text: 'What you can take with you' }),
       el('p', { text: 'Your words, flashcards, reviews, daily activity, course progress and playlists are spreadsheets (CSV) in the ' + l.folder + ' folder. Your courses, books and video transcripts are Markdown notes you can open in any text editor or in Obsidian. The Files tab lists them all.' })]));
   }
@@ -432,7 +436,7 @@ svg rect { fill: var(--accent); }
     l.activity.slice().reverse().forEach(function (d) {
       body.appendChild(el('tr', null, [el('td', { text: d[0] }), el('td', { text: fmt(d[1]) }), el('td', { text: String(d[2]) }), el('td', { text: fmt(d[3]) }), el('td', { text: fmt(d[4]) })]));
     });
-    m.appendChild(el('div', { cls: 'card' }, [el('h2', { text: 'Words read per day' }), chart(l.activity)]));
+    if (readingDays(l).length) m.appendChild(el('div', { cls: 'card' }, [el('h2', { text: 'Words read per day' }), chart(readingDays(l))]));
     m.appendChild(el('div', { cls: 'card' }, [el('div', { cls: 'scroll' }, [el('table', null, [el('thead', null, [el('tr', null,
       ['Date', 'Words read', 'Minutes listened', 'Words added', 'Flashcard reviews'].map(function (h) { return el('th', { text: h }); }))]), body])]), where('daily-activity.csv')]));
     if (l.playlists.length) {
