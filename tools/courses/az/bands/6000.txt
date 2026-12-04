@@ -1,100 +1,100 @@
-1	5901	ümum	ümumu
-2	5902	asta	
-3	5903	ayaqyalın	yalınayaq
-4	5904	kişmiş	kişmişdən kişmişi kişmişin kişmişlər kişmişə
-5	5905	epidemioloji	
-6	5906	həngamə	həngamədə həngamədən həngamələr həngamələrdən həngamələrin həngamənin həngaməyə
-7	5907	könülsüz	
-8	5908	udlaq	udlaqda udlaqdan udlağa udlağı udlağın udlağına udlağının
-9	5909	bayraqdar	bayraqdardan bayraqdarlar bayraqdarları bayraqdarlarının bayraqdarı bayraqdarına bayraqdarının
-10	5910	toxucu	toxucudan toxucular toxuculara toxuculardan toxucuları toxucuların toxucularına toxucularının toxucunun toxucusu toxucusuna toxucusunun toxucuya
-11	5911	ilhaq	ilhaqdan ilhaqlara
-12	5912	nisbilik	nisbiliyi nisbiliyin nisbiliyini nisbiliyinin nisbiliyə
-13	5913	porsuq	porsuqlar porsuqları porsuqlarından porsuqlarının porsuğa porsuğu porsuğun porsuğuna porsuğunu porsuğunun
-14	5914	kürk	kürkdən kürklər kürkləri kürklərinin kürklərinə kürklərə kürkü
-15	5915	taqım	taqımda taqımdan taqımlar taqımlara taqımlardan taqımları taqımı taqımımız taqımımızda taqımın taqımına taqımında taqımından taqımını taqımının
-16	5916	aftafa	aftafadan aftafalar aftafalarımızı aftafalarınızdan aftafam aftafanı aftafanın aftafası aftafasına aftafasını aftafaya
-17	5917	əta	ətalarına
-18	5918	yanğı	yanğıları yanğıların yanğılarını yanğını
-19	5919	qaneedici	
-20	5920	şıdırğı	
-21	5921	qovurmaq	qovur qovuram qovuran qovurardı qovurardılar qovurarkən qovurdu qovurdular qovurdum qovurduq qovurma qovurmaya qovurmuş qovurmuşdu qovursa qovursan qovurub qovurun qovurur qovururlar qovururuq
-22	5922	ardıc	ardıca ardıcdan ardıclar ardıclarda ardıclardan ardıcların ardıcı ardıcın ardıcını ardıcının
-23	5923	avarçəkən	avarçəkəndən avarçəkəni avarçəkənimiz avarçəkənlər avarçəkənlərdən avarçəkənləri avarçəkənlərimiz avarçəkənlərimizin avarçəkənlərin avarçəkənlərinin avarçəkənlərə
-24	5924	urbanizasiya	urbanizasiyada urbanizasiyanı urbanizasiyanın urbanizasiyası urbanizasiyasına urbanizasiyaya
-25	5925	poçtalyon	poçtalyona poçtalyonlar poçtalyonlarımızdan poçtalyonların poçtalyonu poçtalyonun
-26	5926	hindistanlı	hindistanlılar hindistanlılara hindistanlılarda hindistanlıların hindistanlının hindistanlıya
-27	5927	səyyarə	səyyarələri səyyarəni səyyarənin
-28	5928	atəşpərəst	atəşpərəstlər atəşpərəstlərdən atəşpərəstləri atəşpərəstlərin atəşpərəstlərə
-29	5929	əyyam	əyyamda əyyamdan əyyamlar əyyamlara əyyamlarda əyyamları əyyamların əyyamı əyyamın əyyamına əyyamında əyyamından əyyamını əyyamının
-30	5930	məzhəkə	məzhəkədə məzhəkələr məzhəkələrdən məzhəkələri məzhəkələrin məzhəkələrə məzhəkənin məzhəkəsi məzhəkəsindən məzhəkəsini məzhəkəsinin məzhəkəsinə məzhəkəyə
-31	5931	mixi	
-32	5932	xuliqan	xuliqanlar
-33	5933	hin	hində hindən hini hinim hinin hinində hinindən hininin hininə hinləri hinlərin hinlərində hinlərinə hinə
-34	5934	sümürmək	sümürdü sümürmüşdü sümürməyə sümürsünlər sümürüb sümürüblər sümürün sümürür sümürürdü sümürə sümürə-sümürə sümürən sümürər sümürərək
-35	5935	böylə	
-36	5936	asiman	asimana asimanda asimandan asimanıma asimanın
-37	5937	suvaq	suvaqda suvaqdan suvaqlar suvaqlarda suvaqları suvaqların suvağa suvağı suvağın suvağında suvağından suvağını
-38	5938	hipotez	hipotezdə hipotezdən hipotezi hipotezin hipotezində hipotezini hipotezinin hipotezinə hipotezlər hipotezlərdən hipotezləri hipotezlərin hipotezlərinə hipotezlərə hipotezə
-39	5939	darlıq	darlıqda darlıqlar darlıqların darlığa darlığı darlığın darlığına darlığında darlığından darlığını darlığının
-40	5940	bazarkom	bazarkoma bazarkomlar bazarkomun
-41	5941	əliyalın	
-42	5942	buxov	buxova buxovdan buxovlara buxovlardan buxovları buxovlarından buxovlarını buxovu buxovun buxovunda buxovundan
-43	5943	qaban	qabanda qabanlar qabanlardan qabanları qabanların qabanı qabanın
-44	5944	nimdaş	
-45	5945	otlamaq	otla otlasın otlaya otlaya-otlaya otlayan otlayanda otlayıb otlayır otlayırdı otlayırdılar otlayırlar
-46	5946	mim	mimi mimini miminin
-47	5947	təmayül	təmayüllər təmayülü
-48	5948	aqronom	aqronomdan aqronomlar aqronomlara aqronomları aqronomlarından aqronomu aqronomun aqronomunun
-49	5949	koronavirus	koronavirusa koronavirusdan koronaviruslar koronaviruslara koronavirusları koronavirusların koronavirusu koronavirusun koronavirusuna koronavirusunun
-50	5950	pinqvin	pinqvini pinqvinini pinqvininin pinqvinlər pinqvinlərdən pinqvinləri pinqvinlərin pinqvinlərini pinqvinlərinin pinqvinlərinə pinqvinlərə
-51	5951	daş-qaş	daş-qaşa daş-qaşdan daş-qaşlar daş-qaşlarda daş-qaşlardan daş-qaşları daş-qaşların daş-qaşı daş-qaşın daş-qaşına daş-qaşının
-52	5952	revanş	revanşı
-53	5953	yovşan	yovşandan yovşanları yovşanların yovşanı yovşanın
-54	5954	əlif	əlifin əlifini
-55	5955	görk	görkü görkün görkünü görkə
-56	5956	sığallamaq	sığalladı sığalladılar sığalladım sığalladıqca sığallama sığallamalıyıq sığallamazlar sığallamırlar sığallasın sığallaya-sığallaya sığallayan sığallayıb sığallayıbmış sığallayır sığallayıram sığallayırdım sığallayırlar
-57	5957	yuxa	yuxadan yuxalar yuxalarda yuxaların yuxalarında yuxan yuxanda yuxanı yuxanın yuxası yuxaya
-58	5958	metodist	metodisti metodistini metodistlər metodistləri metodistlərin metodistə
-59	5959	hərləmək	hərlə hərlədim hərləmir hərləmirdilər hərləmirik hərləmirlər hərləmirəm hərləmədən hərləməyib hərləməyən hərləməzsən hərləyib hərləyirdi hərləyirlər hərləyirsiniz hərləyə-hərləyə hərləyən hərləyərək
-60	5960	girdə	gipgirdə
-61	5961	çərəz	çərəzdən çərəzi çərəzlər çərəzlərdə çərəzləri çərəzlərin çərəzlərinin
-62	5962	ali təhsil	ali təhsil
-63	5963	qumluq	qumluqda qumluqdan qumluqlar qumluqlara qumluqlarda qumluqlardan qumluqları qumluqların qumluqlarında qumluğa qumluğu qumluğunda qumluğunu
-64	5964	nöyüt	nöyütdən nöyütləri nöyütü nöyütümü nöyütümüzü nöyütün
-65	5965	faizsiz	
-66	5966	fors-major	fors-majorlar
-67	5967	bəm	bəmdə bəmdən bəmi bəminə bəmə
-68	5968	kirvə	kirvədən kirvələr kirvəm kirvənin kirvəsi kirvəsini kirvəsinin
-69	5969	qarovulçu	qarovulçular qarovulçuları qarovulçuların qarovulçularına qarovulçularını qarovulçularının qarovulçunu qarovulçusu qarovulçusuna qarovulçuya
-70	5970	trolleybus	trolleybusa trolleybuslar trolleybuslara trolleybuslarda trolleybuslardan trolleybusları trolleybusların trolleybusu trolleybusun
-71	5971	çe	
-72	5972	külliyyat	külliyyata külliyyatda külliyyatlar külliyyatları külliyyatlarının külliyyatı külliyyatın külliyyatına külliyyatında külliyyatından külliyyatını külliyyatının
-73	5973	dağıstanlı	dağıstanlılar dağıstanlılara dağıstanlılardan dağıstanlıların dağıstanlının
-74	5974	cilov	cilova cilovda cilovdan cilovlar cilovları cilovu cilovun cilovundan cilovunu
-75	5975	xəsis	
-76	5976	qaşımaq	qaşı qaşıdı qaşıdım qaşıdıq qaşıma qaşımayıblar qaşımır qaşımış qaşısın qaşıyan qaşıyaraq qaşıyardım qaşıyıb qaşıyın qaşıyır qaşıyırlar
-77	5977	məchul	məchula məchullar məchulu məchulun məchulunda
-78	5978	yengə	yengədən yengələr yengəmi yengən yengəni yengəsi yengəsinin yengəsinə yengəyə
-79	5979	çəyirtkə	çəyirtkədən çəyirtkələr çəyirtkələrdə çəyirtkələri çəyirtkələrin çəyirtkələrinin çəyirtkələrə çəyirtkəmiz çəyirtkəni çəyirtkənin çəyirtkəsi
-80	5980	təhqiq	
-81	5981	necəlik	necəliyi necəliyindən necəliyini necəliyinin
-82	5982	müsəlmançılıq	müsəlmançılıqdan müsəlmançılığa müsəlmançılığı müsəlmançılığımız müsəlmançılığımıza müsəlmançılığın
-83	5983	əldəqayırma	
-84	5984	yaba	yabalar yaban yabanın yabası yabaya
-85	5985	ostan	ostana ostanda ostandan ostanlar ostanlara ostanları ostanların ostanlarından ostanlarının ostanı ostanın ostanında ostanının
-86	5986	qumbaraatan	qumbaraatandan qumbaraatanlar qumbaraatanlardan qumbaraatanları qumbaraatanların qumbaraatanlarından qumbaraatanlarının qumbaraatanı qumbaraatanın qumbaraatanını qumbaraatanının
-87	5987	böyründə	
-88	5988	calaq	calaqlar calaqları calağı
-89	5989	zoğal	zoğala zoğaldan zoğalı zoğalın
-90	5990	tozanaq	tozanaqda tozanağa tozanağı tozanağın
-91	5991	kvars	kvarsa kvarsdan kvarslardan kvarsı kvarsın kvarsının
-92	5992	çətənə	çətənədən çətənəni çətənənin çətənəsindən
-93	5993	böyür	böyürdə böyürdən böyürlərdə böyürlərdən böyürləri böyürlərin böyürlərində böyürlərə böyüründə böyürə
-94	5994	övrət	övrəti övrətim övrətimi övrətimin övrətin övrətini övrətinin övrətlər övrətlərdən övrətləri övrətlərimizin övrətlərində övrətlərindən övrətlərini övrətlərinə
-95	5995	xali	
-96	5996	moruq	moruqda moruqdan moruqları moruğu moruğun moruğunun
-97	5997	arxalıq	arxalıqdan arxalıqlar arxalıqlarda arxalıqları arxalıqların arxalıqlarının arxalığa arxalığı arxalığın arxalığını
-98	5998	al-əlvan	
-99	5999	vaza	vazada vazalar vazalara vazalarda vazaları vazaların vazalarının vazanı vazanın vazası vazasında vazaya
-100	6000	körükləmək	körüklə körüklədi körükləmə körükləmədi körükləməyə körükləyib körükləyir körükləyən körükləyərək
+1	5901	idarəçi	idarəçidir idarəçilər idarəçiləri idarəçilərin idarəçilərinin idarəçilərinə idarəçilərlə idarəçilərə idarəçinin idarəçisi idarəçisidir
+2	5902	detektiv	detektivdir detektivi detektivlə detektivlər detektivləri detektivsən
+3	5903	sarkofaq	sarkofaqdır sarkofaqla sarkofaqı sarkofaqın sarkofaqını
+4	5904	inqilabçı	inqilabçıdır inqilabçılar inqilabçılara inqilabçılarla inqilabçıları inqilabçıların inqilabçılarının inqilabçılarıyla inqilabçısı inqilabçıydı
+5	5905	müasirlik	müasirlikdir müasirlikdən müasirliklə müasirliyi müasirliyidir müasirliyin müasirliyinin müasirliyinə müasirliyə
+6	5906	areal	areala arealda arealdakı arealdan arealdır areallarda arealları areallarına areallarını areallarının arealı arealıdır arealın arealına arealında arealındakı arealını arealının
+7	5907	sadələşmək	sadələşdi sadələşdirdi sadələşdirdik sadələşdirdikdə sadələşdirdiyi sadələşdirdiyini sadələşdirib sadələşdirildi sadələşdirildiyini sadələşdirilib sadələşdirilir sadələşdirilmiş sadələşdirilmişdi sadələşdirilmişdir sadələşdirilmə sadələşdirilməli sadələşdirilməlidir sadələşdirilməsi sadələşdirilməsidir sadələşdirilməsində sadələşdirilməsindən sadələşdirilməsini sadələşdirilməsinin sadələşdirilməsinə sadələşdirilsə sadələşdiriləcək sadələşdiriləcəkdir sadələşdiriləcəyini sadələşdirilən sadələşdirilərkən sadələşdirilərək sadələşdirin sadələşdirir sadələşdirirdi sadələşdirmir sadələşdirmiş sadələşdirmişdir sadələşdirmə sadələşdirmədən sadələşdirməkdə sadələşdirməkdən sadələşdirməklə sadələşdirməyi sadələşdirməyin sadələşdirməyə sadələşdirməyəcəkləri sadələşdirsək sadələşdirə sadələşdirək sadələşdirən sadələşdirəndə sadələşdirənlər sadələşdirərək sadələşdiyi sadələşir sadələşmiş sadələşmişdi sadələşmişdir sadələşmə sadələşmədir sadələşməsi sadələşməsinə sadələşməyə sadələşməyən sadələşsə sadələşə sadələşəcək sadələşən sadələşərək
+8	5908	bunker	bunkerdə bunkeri bunkerin bunkerində bunkerindəki bunkerlə bunkerlərdə bunkerlərdədir bunkerlərindən bunkerlərinə bunkerə
+9	5909	elf	elfdir elflər elflərlə
+10	5910	azərbaycançılıq	azərbaycançılıqdan azərbaycançılıqdır azərbaycançılığa azərbaycançılığı azərbaycançılığın
+11	5911	mikrofon	mikrofona mikrofonda mikrofondan mikrofonla mikrofonlar mikrofonları mikrofonların mikrofonu mikrofonun mikrofonunu
+12	5912	duet	duetdir dueti duetidir duetin duetini duetinin duetinə duetlə duetlər duetləri duetlərin duetlərlə duetə
+13	5913	konserv	konservdən konservi konservlər konservlərdən konservləri konservlərin konservlərini
+14	5914	veto	vetolar vetosu vetosunu vetosunun
+15	5915	favorit	favoritdir favoriti favoritidir favoritik favoritin favoritinin favoritlər favoritlərdən favoritlərdəndir favoritləri favoritləridir favoritlərim favoritlərimdir favoritlərin favoritlərindən favoritlərini
+16	5916	neytrallaşdırmaq	neytrallaşdıra neytrallaşdıracağını neytrallaşdıran neytrallaşdıraraq neytrallaşdırdı neytrallaşdırdıqdan neytrallaşdırdıqlarını neytrallaşdırma neytrallaşdırmalıdırlar neytrallaşdırmaqdan neytrallaşdırmaqdır neytrallaşdırmaqla neytrallaşdırmağa neytrallaşdırmağın neytrallaşdırmış neytrallaşdırsın neytrallaşdırıb neytrallaşdırıblar neytrallaşdırıla neytrallaşdırılacağına neytrallaşdırılan neytrallaşdırıldı neytrallaşdırıldılar neytrallaşdırıldığı neytrallaşdırılmalı neytrallaşdırılmalıdır neytrallaşdırılması neytrallaşdırılmasıdır neytrallaşdırılmasına neytrallaşdırılmasında neytrallaşdırılmasından neytrallaşdırılmasını neytrallaşdırılmış neytrallaşdırılsa neytrallaşdırılır neytrallaşdırır neytrallaşdırırlar
+17	5917	effektivlik	effektivliklə effektivliyi effektivliyin effektivliyindən effektivliyini effektivliyinin effektivliyinə
+18	5918	əlac	əlacları əlacı əlacıdır əlacım əlacımız əlacın
+19	5919	suşi	suşinin
+20	5920	fərqlilik	fərqlilikdir fərqlilikdən fərqliliklə fərqliliklər fərqliliklərdir fərqlilikləri fərqlilikləridir fərqliliklərin fərqliliklərini fərqlilikləriylə fərqliliklərlə fərqliliklərə fərqliliyi fərqliliyin fərqliliyini fərqliliyinə fərqliliyə
+21	5921	şüuraltı	şüuraltımıza şüuraltına şüuraltında şüuraltındadır şüuraltından
+22	5922	başladılmaq	başladılacaq başladılan başladıldı başladıldıqda başladıldıqdan başladıldığı başladıldığına başladıldığını başladılmalı başladılmalıdır başladılmasa başladılması başladılmasına başladılmasından başladılmasını başladılmasının başladılmış başladılmışdı başladılmışdır başladılmışsa başladılsın başladılıb başladılır başladılırdı
+23	5923	sunami	sunamidən sunamilər sunamiləri sunaminin sunamisi sunamiyə
+24	5924	soyğunçuluq	soyğunçuluqda soyğunçuluqdur soyğunçuluqdurmu soyğunçuluqla soyğunçuluğa soyğunçuluğu soyğunçuluğun
+25	5925	maşınqayırma	maşınqayırmada maşınqayırmadır maşınqayırmanın maşınqayırması
+26	5926	sayıqlamaq	sayıqlama sayıqlamadan sayıqlamalar sayıqlamalara sayıqlamalardan sayıqlamalarla sayıqlamaları sayıqlamalarına sayıqlamalarını sayıqlamasından sayıqlamasını sayıqlamağa sayıqlaya sayıqlayan sayıqlayaraq sayıqlayıb sayıqlayır sayıqlayıram sayıqlayırdı sayıqlayırdın
+27	5927	millimetr	millimetrdir millimetrdən millimetrik millimetrin millimetrlə millimetrə
+28	5928	realist	realistdir realistdirsə realistik realistikdir realistikdirlər realistlər realistlərin
+29	5929	kurqan	kurqanda kurqandan kurqandı kurqandır kurqanla kurqanlar kurqanlara kurqanlardan kurqanlarla kurqanları kurqanlarıdır kurqanların kurqanlarından kurqanlarının kurqanı kurqanıdır kurqanın kurqanında kurqanındakı
+30	5930	magiya	magiyadan magiyanı magiyanın magiyası magiyasıdır magiyaya
+31	5931	salat	salata salatdır salatla salatlar salatlara salatlarda salatlardan salatlarla salatları salatlarıdır salatların salatı salatıdır salatın salatından salatını salatının
+32	5932	mərhələli	mərhələlidir
+33	5933	azğınlaşmaq	azğınlaşa azğınlaşan azğınlaşdı azğınlaşdılar azğınlaşdın azğınlaşdıran azğınlaşdırdı azğınlaşdırır azğınlaşması azğınlaşmasına azğınlaşmasının azğınlaşmağa azğınlaşmış azğınlaşmışdı azğınlaşmışdılar azğınlaşsınlar azğınlaşıb azğınlaşıblar azğınlaşır azğınlaşırlar
+34	5934	savadsızlıq	savadsızlıqda savadsızlıqdan savadsızlıqdır savadsızlıqlarını savadsızlığa savadsızlığı savadsızlığıdır savadsızlığın savadsızlığına savadsızlığından savadsızlığını savadsızlığının
+35	5935	manşet	manşetdə manşetdəki manşetdən manşeti manşetimiz manşetin manşetində manşetini manşetinə manşetlə manşetlər manşetlərdə manşetlərdən manşetləri manşetləridir manşetlərində manşetlərini manşetlərə manşetə
+36	5936	narkomaniya	narkomaniyadan narkomaniyanı narkomaniyanın narkomaniyaya
+37	5937	asanlaşdırmaq	asanlaşdırmaqdır
+38	5938	aralı	aralıdır aralıya aralıymış
+39	5939	arxeoloq	arxeoloqdu arxeoloqdur arxeoloqla arxeoloqlar arxeoloqlara arxeoloqlarla arxeoloqları arxeoloqlarımız arxeoloqlarımızın arxeoloqların arxeoloqu arxeoloqudur arxeoloqun
+40	5940	treninq	treninqdə treninqi treninqlə treninqlər treninqlərdə treninqlərdən treninqləri treninqlərin treninqlərə treninqə
+41	5941	gerçəkləşdirmək	gerçəkləşdirdin gerçəkləşdirildikdən gerçəkləşdirilirsə gerçəkləşdirilmişdi gerçəkləşdirilmədiyindən gerçəkləşdirilməkdə gerçəkləşdirilməli gerçəkləşdirilməmiş gerçəkləşdirilməmişdir gerçəkləşdirilməsindədir gerçəkləşdirilməyib gerçəkləşdirilməyən gerçəkləşdirilsin gerçəkləşdiriləcəyinə gerçəkləşdiriləndən gerçəkləşdirilərkən gerçəkləşdirilərək gerçəkləşdirirdi gerçəkləşdirirsiniz gerçəkləşdirmirdi gerçəkləşdirmirlər gerçəkləşdirmişik gerçəkləşdirmişəm gerçəkləşdirmə gerçəkləşdirməkdir gerçəkləşdirməkdədir gerçəkləşdirməkdəyik gerçəkləşdirmələri gerçəkləşdirməməsi gerçəkləşdirməsini gerçəkləşdirməyib gerçəkləşdirməyinə gerçəkləşdirməyəcəyik gerçəkləşdirsin gerçəkləşdirəcəkdir gerçəkləşdirəcəksiniz gerçəkləşdirəcəyinə gerçəkləşdirəndə gerçəkləşdirəndən gerçəkləşdirənlər gerçəkləşdirənlərin gerçəkləşdirənə gerçəkləşdirər gerçəkləşdirərdi gerçəkləşdirərik gerçəkləşdirəydilər gerçəkləşdrilir
+42	5942	uzaqgörən	uzaqgörəndir uzaqgörəndirlər
+43	5943	vakant	vakantdır
+44	5944	sensasion	sensasiondur sensasionu
+45	5945	əməkhaqları	əməkhaqlarımızdan əməkhaqlarına əməkhaqlarında əməkhaqlarındakı əməkhaqlarından əməkhaqlarını əməkhaqlarının
+46	5946	əleyhdarları	əleyhdarlarına əleyhdarlarından əleyhdarlarını əleyhdarlarının
+47	5947	kazak	kazakla kazaklar kazaklara kazaklardan kazaklardır kazaklarla kazakları kazakların kazaklarının kazakı kazakın
+48	5948	manyak	manyaka manyakdımı manyakdır manyakdırsa manyakla manyaklar manyaklarla manyakların manyakı manyakın
+49	5949	təmənnasız	təmənnasızdır
+50	5950	şaxələndirmək	şaxələndirdiyi şaxələndirib şaxələndirildiyini şaxələndirilib şaxələndirilir şaxələndirilmiş şaxələndirilmişdir şaxələndirilmə şaxələndirilməsi şaxələndirilməsidir şaxələndirilməsində şaxələndirilməsini şaxələndirilməsinin şaxələndirilməsinə şaxələndiririk şaxələndirmişik şaxələndirmə şaxələndirməkdir şaxələndirməkdə şaxələndirmənin şaxələndirməyin şaxələndirməyə şaxələndirə
+51	5951	quldurluq	quldurluqda quldurluqdur quldurluqla quldurluğa quldurluğu quldurluğun quldurluğuna
+52	5952	inamsızlıq	inamsızlıqdan inamsızlıqdır inamsızlıqla inamsızlığa inamsızlığı inamsızlığıdır inamsızlığın inamsızlığından inamsızlığını inamsızlığının
+53	5953	kub	kubdan kubdur kubla kubu kubun
+54	5954	fətva	fətvada fətvadan fətvalar fətvalarla fətvaları fətvalarına fətvalarında fətvalarını fətvanı fətvanın fətvası fətvasıdır fətvasına fətvasını fətvasının fətvasıyla fətvaya fətvayla
+55	5955	inad	inaddan inadla inadlarından inadlarını inadı inadımdan inadın inadına inadında inadından inadını inadının inadıyla
+56	5956	çörəkpulu	çörəkpulumu çörəkpulumuzu çörəkpuluna çörəkpulundan çörəkpulunu çörəkpulunun
+57	5957	seqment	seqmentdə seqmentdəki seqmentdən seqmenti seqmentidir seqmentin seqmentində seqmentindəki seqmentindən seqmentinin seqmentinə seqmentlər seqmentlərdə seqmentləri seqmentlərin seqmentlərində seqmentlərindən seqmentlərini seqmentlərinin seqmentlərinə seqmentlərə seqmentə
+58	5958	ləyaqətli	ləyaqətlidir ləyaqətlidirsə ləyaqətliyəm
+59	5959	kontor	kontora kontorda kontordan kontorlar kontorları kontorların kontorlarına kontorlarında kontorlarından kontorlarını kontorlarının kontoru kontorudur kontorun kontoruna kontorunda kontorundan kontorunun
+60	5960	qazlaşdırılmaq	qazlaşdırılacaq qazlaşdırılacaqdır qazlaşdırılacağı qazlaşdırılacağına qazlaşdırılacağını qazlaşdırılan qazlaşdırılaraq qazlaşdırıldı qazlaşdırıldığını qazlaşdırılma qazlaşdırılmalı qazlaşdırılmalıdır qazlaşdırılmaması qazlaşdırılmamasına qazlaşdırılmamasını qazlaşdırılmamasının qazlaşdırılmamış qazlaşdırılması qazlaşdırılmasıdır qazlaşdırılmasına qazlaşdırılmasında qazlaşdırılmasını qazlaşdırılmasının qazlaşdırılmaya qazlaşdırılmayan qazlaşdırılmır qazlaşdırılmış qazlaşdırılmışdır qazlaşdırılsın qazlaşdırılıb qazlaşdırılır
+61	5961	tamah	tamaha tamahdan tamahla tamahlar tamahları tamahlarının tamahı tamahımı tamahın tamahına tamahından tamahını tamahının
+62	5962	dirilmək	dirildi dirildik dirildikcə dirildikdən dirildikləri dirildilər dirildirilərək dirildiyini dirildiyinin dirildiyinə dirilib dirilik dirilir dirilirdi dirilirlər dirilirəm dirilmiş dirilmişdi dirilmişdir dirilmə dirilmədi dirilmədiyini dirilmədə dirilmədən dirilməkdir dirilmələri dirilmələrinə dirilməməyə dirilməni dirilmənin dirilməsi dirilməsidir dirilməsindən dirilməsini dirilməsinin dirilməsinə dirilməyi dirilməyinə dirilməyə dirilməyəcəyini dirilməz dirilsin dirilə diriləcək diriləcəklər diriləcəklərinə diriləcəm diriləcəyi diriləcəyinə diriləcəyəm dirilən diriləndə diriləndən dirilənə dirilərkən dirilərək
+63	5963	kinostudiya	kinostudiyada kinostudiyadakı kinostudiyadakılardan kinostudiyadan kinostudiyadayam kinostudiyaları kinostudiyamız kinostudiyanın kinostudiyası kinostudiyasıdır kinostudiyasına kinostudiyasında kinostudiyasının kinostudiyaya
+64	5964	deviz	devizdir devizi devizidir devizim devizimi devizimiz devizimizdir devizini devizinə devizlə
+65	5965	doktorantura	doktoranturada doktoranturalara doktoranturalarda doktoranturaların doktoranturanı doktoranturanın doktoranturasına doktoranturaya
+66	5966	qrafika	qrafikanın qrafikası qrafikasına qrafikasında qrafikasından qrafikasını qrafikasının qrafikasıyla
+67	5967	təbir	təbirdir təbirdə təbiri təbirimizcə təbirincə təbirində təbirini təbirinin təbirinizcə təbirinizlə təbirinə təbiriylə təbirlə təbirlər təbirlərdir təbirləri təbirlərimiz təbirlərin təbirləriylə təbirlərə təbirə
+68	5968	panel	paneldə paneldədir paneldəki paneldən paneli panelin panelində panelindəki panelindən panelinin panelinə panellə panellər panellərdə panellərdən panelləri panelləridir panellərin panellərindən panellərinin panellərlə panelə
+69	5969	xarizmatik	xarizmatikdir
+70	5970	sanatoriya	sanatoriyada sanatoriyadakı sanatoriyalar sanatoriyalara sanatoriyalarda sanatoriyaları sanatoriyaların sanatoriyalarında sanatoriyanın sanatoriyası sanatoriyasıdır sanatoriyasına sanatoriyasında sanatoriyasındakı sanatoriyasının sanatoriyaya
+71	5971	səltənət	səltənətdə səltənətdəki səltənətdən səltənəti səltənətidir səltənətimizə səltənətin səltənətində səltənətini səltənətinin səltənətinə səltənətləri səltənətə
+72	5972	stend	stenddə stendində stendini stendinin stendinə stendlə stendlər stendlərdə stendləri stendlərin stendlərində stendlərini stendlərinin stendlərlə stendlərə
+73	5973	embarqo	embarqoda embarqolar embarqolara embarqolardır embarqolarla embarqoları embarqoların embarqonu embarqonun embarqosu embarqosudur embarqosuna embarqosunu embarqosunun embarqoya
+74	5974	cinsiyyət	cinsiyyətcə cinsiyyəti cinsiyyətindən cinsiyyətini cinsiyyətinin cinsiyyətlə cinsiyyətə
+75	5975	məhrəm	məhrəmdir məhrəmini məhrəminin məhrəmsən
+76	5976	yekdillik	yekdilliklə
+77	5977	ixracat	ixracata ixracatda ixracatdakı ixracatla ixracatı ixracatın ixracatına ixracatında ixracatındakı ixracatından ixracatını ixracatının
+78	5978	makler	maklerdi maklerdir maklerin maklerlə maklerlər maklerlərdən maklerləri maklerlərin maklerlərlə maklerlərə maklerə
+79	5979	balanslaşdırmaq	balanslaşdıracaq balanslaşdıran balanslaşdıraraq balanslaşdırma balanslaşdırmanı balanslaşdırmanın balanslaşdırmaqda balanslaşdırmaya balanslaşdırmağa balanslaşdırılan balanslaşdırıldıqda balanslaşdırılmalıdırlar balanslaşdırılmamış balanslaşdırılmamışdır balanslaşdırılması balanslaşdırılmasına balanslaşdırılmasında balanslaşdırılmasını balanslaşdırılmış balanslaşdırılmışdır balanslaşdırılır balanslaşdırır balanslaşdırırlar balanslaşdırırsınız
+80	5980	personal	personala personalla personallar personalı personalıdır personalın personalına personalından personalını personalının personalıyla
+81	5981	xəyanətkar	xəyanətkardır xəyanətkarlar xəyanətkarları
+82	5982	porno	pornoya
+83	5983	populyasiya	populyasiyada populyasiyadakı populyasiyadan populyasiyadır populyasiyalar populyasiyalarda populyasiyalarla populyasiyaları populyasiyaların populyasiyalarında populyasiyalarındakı populyasiyalarının populyasiyanın populyasiyası populyasiyasıdır populyasiyasında populyasiyasını populyasiyasının populyasiyaya
+84	5984	avtoritet	avtoritetdir avtoriteti avtoritetin avtoritetini avtoritetlə avtoritetlər avtoritetlərdən avtoritetləri avtoritetlərin avtoritetlərindən avtoritetlərlə avtoritetlərə avtoritetə
+85	5985	qəbuledici	qəbuledicidir qəbuledicilər qəbulediciləri qəbuledicilərin qəbuledicilərlə qəbuledicini qəbuledicisi
+86	5986	rütubətli	rütubətlidir
+87	5987	dizayner	dizaynerdir dizayneri dizayneridir dizaynerin dizaynerlər dizaynerlərdir dizaynerlərdən dizaynerləri dizaynerlərin dizaynerlərinin dizaynerlərlə
+88	5988	haray	harayı harayıdır harayımı harayımıza harayına harayını
+89	5989	aspirantura	aspiranturada aspiranturadan aspiranturadır aspiranturanı aspiranturasına aspiranturasında aspiranturasını aspiranturaya
+90	5990	tropik	tropikdir tropiki tropiklər tropiklərdə tropiklərdəki
+91	5991	reabilitasiya	reabilitasiyası reabilitasiyasına reabilitasiyaya
+92	5992	müəlliflik	müəllifliklə müəllifliyi müəllifliyini müəllifliyinin müəllifliyinə
+93	5993	materik	materikdir materikdə materikdəki materikdəkilərdən materikdən materikin materiklə materiklərdə materiklərin materikə
+94	5994	cəngavər	cəngavəri cəngavərin cəngavərlə cəngavərlər cəngavərləri cəngavərləridir cəngavərlərin cəngavərlərinin cəngavərlərinə cəngavərləriylə cəngavərlərlə cəngavərlərə cəngavərə
+95	5995	yaxta	yaxtada yaxtadakı yaxtadır yaxtalar yaxtalara yaxtalardı yaxtalarla yaxtaların yaxtanı yaxtanın yaxtası yaxtasına yaxtasında yaxtaya
+96	5996	buxta	buxtada buxtadadır buxtalar buxtalarla buxtaları buxtanı buxtanın buxtası buxtasıdır buxtasına buxtasında buxtasındakı buxtasının buxtaya
+97	5997	mayalamaq	mayalama mayalamanın mayalana mayalanan mayalanandan mayalandıqdan mayalandığı mayalanma mayalanmada mayalanmadan mayalanmalıdır mayalanmamış mayalanmamışdı mayalanmanı mayalanmanın mayalanması mayalanmasıdır mayalanmasına mayalanmasından mayalanmasının mayalanmaya mayalanmayan mayalanmağa mayalanmır mayalanmış mayalanmışdır mayalanır mayalanırlar mayalaya mayalayır mayalayırlar
+98	5998	fərəh	fərəhdir fərəhdən fərəhi fərəhin fərəhini fərəhinin fərəhinə fərəhlə fərəhə
+99	5999	ritorika	ritorikadan ritorikadır ritorikanı ritorikanın ritorikası ritorikasına ritorikasında ritorikasından ritorikasını ritorikasının ritorikasıyla ritorikaya
+100	6000	oykonim	oykonimdir oykonimi oykonimidir oykonimin oykonimini oykoniminin oykonimlə oykonimlər oykonimləri

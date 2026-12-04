@@ -1,100 +1,100 @@
-1	8001	qatırquyruğukimilər	
-2	8002	qüvvətsiz	
-3	8003	qəlyanaltıxana	qəlyanaltıxanaya
-4	8004	çıxışlıq hal	hal çıxışlıq
-5	8005	çoxarvadlı	
-6	8006	çəndan	
-7	8007	çərən	
-8	8008	üvəz	
-9	8009	iyirmi səkkiz	iyirmi səkkiz
-10	8010	güdük	
-11	8011	prenses	
-12	8012	psixrometr	
-13	8013	abi-həyat	
-14	8014	kuir	kvir
-15	8015	kündür	
-16	8016	pinə	
-17	8017	yapondilli	
-18	8018	ürgə	
-19	8019	çapağan	
-20	8020	ikiarvadlılıq	
-21	8021	ikiatomlu	
-22	8022	şəklən	
-23	8023	elektrofiziologiya	elektrofiziologiyanın
-24	8024	avtorizasiya	avtorizasiyası
-25	8025	dondurmaçı	dondurmaçısı
-26	8026	elektrum	elektrumdan
-27	8027	mətbəəçi	mətbəəçilər
-28	8028	ovalamaq	ovala ovalayaraq
-29	8029	silgi	silginə
-30	8030	sümsü	sümsünü
-31	8031	tağar	tağarın
-32	8032	çinşünas	çinşünaslar çinşünası
-33	8033	geymer	geymerlər
-34	8034	kuf	kufda
-35	8035	müzayidə	müzayidəsində müzayidəsinin
-36	8036	qalpaq	qalpaqdan qalpağı
-37	8037	yaraq-əsləhə	yaraq-əsləhələrə yaraq-əsləhəni
-38	8038	adlıq hal	adlıq hal
-39	8039	ailə hüququ	ailə hüququ
-40	8040	avropamərkəzçilik	
-41	8041	heyter	
-42	8042	koordinat başlanğıcı	başlanğıcı koordinat
-43	8043	mühyi	
-44	8044	məlumat bazası	bazası məlumat
-45	8045	nikaraqualı	nikaraqualılar
-46	8046	nəma	nəman
-47	8047	otuz dörd	dörd otuz
-48	8048	otuz üç	otuz üç
-49	8049	qırx beş	beş qırx
-50	8050	söz birləşməsi	birləşməsi söz
-51	8051	səmiz	
-52	8052	tikanlı məftil	məftil tikanlı
-53	8053	torbalı	
-54	8054	təsirlik hal	hal təsirlik
-55	8055	uçan xalça	uçan xalça
-56	8056	yamçı	
-57	8057	aerofotoqrafiya	
-58	8058	aptekçə	aptekçədə
-59	8059	başsındıran	
-60	8060	bibioğlu	
-61	8061	binəzir	
-62	8062	camaşırçı	
-63	8063	dalandar	
-64	8064	eyniölçülü	
-65	8065	fatehlik	
-66	8066	gözədəyən	
-67	8067	itibucaqlı	
-68	8068	mizah	
-69	8069	mövhum	
-70	8070	mükəmməliyyətçi	
-71	8071	n-ölçülü	
-72	8072	qalxanvarı	
-73	8073	qoltuqağacı	
-74	8074	rəfaqət	
-75	8075	soluq	
-76	8076	suyadavamlı	
-77	8077	sözdüzəltmə	
-78	8078	səngin	
-79	8079	səpələmək	
-80	8080	təktanrılı	
-81	8081	təsrif	
-82	8082	uzadıcı	
-83	8083	vaskulyarizasiya	
-84	8084	yarıköçəri	
-85	8085	yarımasılı	
-86	8086	yekşənbə	
-87	8087	yüyənləmək	yüyənlə
-88	8088	ötkün	
-89	8089	iyirmi doqquz	doqquz iyirmi
-90	8090	iyirmi dörd	dörd iyirmi
-91	8091	iyirmi yeddi	iyirmi yeddi
-92	8092	şirbit	
-93	8093	əbhar	
-94	8094	əmək mühaciri	mühaciri əmək
-95	8095	almanpərəst	
-96	8096	basmaxana	
-97	8097	dövrəvi	
-98	8098	güncəl	
-99	8099	oksitan	
-100	8100	qaca	
+1	8001	külfət	külfəti külfətim külfətimi külfətimiz külfətin külfətini külfətinin külfətinizin külfətinə külfətlə külfətləri külfətə
+2	8002	liberallaşma	liberallaşmanı liberallaşması liberallaşmasıdır liberallaşmasına liberallaşmaya
+3	8003	reytinqli	reytinqlidir
+4	8004	jüri	jüridə jüridən jürilərin jürinin jürisi jüriyə
+5	8005	faks	faksla faksı faksın
+6	8006	təhqiq	təhqiqdə təhqiqi təhqiqində təhqiqini təhqiqinə
+7	8007	iştrak	iştrakı
+8	8008	epoxa	epoxaları epoxanın epoxası epoxasıdır epoxasında epoxasının
+9	8009	simmetriya	simmetriyanı simmetriyası simmetriyaya
+10	8010	nigarançılıq	nigarançılıqdan nigarançılıqla nigarançılığı nigarançılığıdır
+11	8011	toyxana	toyxanada toyxanadakı toyxanadayıq toyxanalar toyxanalarda toyxanalardakı toyxanalardan toyxanaları toyxanalarımızın toyxanalarına toyxananın toyxanasında toyxanaya
+12	8012	irsən	
+13	8013	idealist	idealistdi idealistdir idealistdirlər idealistik idealistikdir idealistlər
+14	8014	samuray	samuraydır samuraylar samurayların samurayın
+15	8015	nihilizm	nihilizmdir nihilizmi nihilizmin nihilizmlə nihilizmə
+16	8016	nanə	nanədən nanəni nanənin nanəsi
+17	8017	minbər	minbərdir minbərdə minbərdəkilər minbərdən minbəri minbərin minbərində minbərindən minbərlər minbərlərdə minbərlərdən minbərə
+18	8018	təsiredici	
+19	8019	ümum	ümumda ümumu ümumudur ümumun ümumunda
+20	8020	nişasta	nişastada nişastadan nişastadır nişastalar nişastanı nişastanın nişastası nişastasından nişastasını nişastasıyla nişastaya
+21	8021	hərləmək	hərlə hərlədikdən hərlədim hərləmir hərləmirdilər hərləmirik hərləmirlər hərləmirmiş hərləmirəm hərləmədiklərini hərləmədən hərləməsiylə hərləməyib hərləməyən hərləməzsən hərlətdiyi hərləyib hərləyirdi hərləyirlər hərləyirsiniz hərləyirsə hərləyən hərləyənlər hərləyərək
+22	8022	qırıqlıq	qırıqlığı qırıqlığına qırıqlığını qırıqlığının
+23	8023	reper	reperdir reperi reperidir reperin reperlərlə repersən
+24	8024	valilik	valiliyi valiliyindən valiliyini valiliyinin valiliyinə
+25	8025	alaçıq	alaçıqda alaçıqdakı alaçıqdan alaçıqdır alaçıqlar alaçıqlara alaçıqlarda alaçıqlarla alaçıqları alaçıqların alaçığa alaçığı alaçığın alaçığına alaçığında
+26	8026	bərabərləşmək	bərabərləşdi bərabərləşdikcə bərabərləşdikdə bərabərləşdilər bərabərləşdiyi bərabərləşdiyini bərabərləşib bərabərləşir bərabərləşmiş bərabərləşmə bərabərləşməli bərabərləşməsi bərabərləşməsində bərabərləşməsindən bərabərləşməsini bərabərləşməsinə bərabərləşməyə bərabərləşsin bərabərləşəcək bərabərləşək bərabərləşəndə bərabərləşəndən bərabərləşənə
+27	8027	göydəndüşmə	göydəndüşmədir
+28	8028	canan	canana canandan cananları cananı cananım cananıma cananın cananına
+29	8029	qraflıq	qraflıqla qraflığı qraflığın qraflığında qraflığındakı qraflığının
+30	8030	kandar	kandarda kandardakı kandarkı kandarına kandarında kandarındaca kandarındadır kandarındakı kandarından
+31	8031	reforma	reformalar reformalara reformaları reformaların reformalarının
+32	8032	qətiləşdirmək	qətiləşdirdi qətiləşdirdilər qətiləşdirdim qətiləşdirdiyi qətiləşdirib qətiləşdirilməsini qətiləşdirir qətiləşdirirlər qətiləşdirmişdi qətiləşdirməlidir qətiləşdirməmişəm qətiləşdirməsi qətiləşdirməyib qətiləşdirməyiblər qətiləşdirməyiniz qətiləşdirsin qətiləşdirəcək qətiləşdirəcəklər qətiləşdirərək
+33	8033	porsuq	porsuqa porsuqla porsuqlar porsuqlarla porsuqları porsuqlarından porsuqlarının porsuqu porsuqun porsuğa porsuğu porsuğudur porsuğun porsuğuna porsuğunu porsuğunun
+34	8034	terakt	terakta teraktda teraktlar teraktlara teraktlardan teraktları teraktların teraktı teraktın teraktında teraktından teraktının
+35	8035	ləziz	ləzizdir
+36	8036	aksessuar	aksessuarlar aksessuarlardan aksessuarlardır aksessuarlarla aksessuarları aksessuarların aksessuarı
+37	8037	yarpaqlı	yarpaqlıdır yarpaqlıdırlar
+38	8038	videoyazı	videoyazıda videoyazılar videoyazını videoyazısı videoyazısına videoyazısını
+39	8039	aforizm	aforizmdir aforizmdə aforizmi aforizmini aforizmlə aforizmlər aforizmləri aforizmlərindən aforizmlərlə aforizmə
+40	8040	qüsl	qüsllə qüslü
+41	8041	gitarist	gitaristi gitaristlə
+42	8042	borclanma	borclanmanı borclanmasına borclanmasının borclanmaya
+43	8043	istəkli	istəklidir istəklisi istəklisidir
+44	8044	xəsis	xəsisdir xəsislər xəsislərin xəsissiniz xəsisə
+45	8045	vandal	vandallar vandalları vandalların vandallarının
+46	8046	nəqletmə	nəqletmənin nəqletməyə
+47	8047	qumbaraatan	qumbaraatandan qumbaraatanla qumbaraatanlar qumbaraatanlardan qumbaraatanlarla qumbaraatanları qumbaraatanların qumbaraatanlarından qumbaraatanlarının qumbaraatanı qumbaraatanın qumbaraatanını qumbaraatanının
+48	8048	dövür	dövürdü dövürdür dövürdə dövürlərdə
+49	8049	suvaq	suvaqa suvaqda suvaqdan suvaqla suvaqlar suvaqlarda suvaqları suvaqların suvağa suvağı suvağın suvağında suvağından suvağını
+50	8050	hesabatlılıq	hesabatlılığı hesabatlılığın hesabatlılığını hesabatlılığının
+51	8051	dünyagörüşlü	dünyagörüşlüdürlər
+52	8052	manqal	manqala manqalda manqaldan manqaldır manqallar manqallarda manqallardan manqallarla manqalların manqalı manqalın
+53	8053	interpretasiya	interpretasiyası interpretasiyasıdır interpretasiyasını
+54	8054	sertifikasiya	sertifikasiyadan sertifikasiyası sertifikasiyaya
+55	8055	şoumen	şoumendir şoumeni şoumenin şoumenlər
+56	8056	rişxənd	rişxəndlə rişxəndlərinə rişxəndə
+57	8057	kolxozçu	kolxozçudur kolxozçular kolxozçulara kolxozçuların kolxozçuya
+58	8058	atlanmaq	atlan atlana atlanacaq atlanan atlananda atlananların atlanar atlanaraq atlanarkən atlanarlar atlandı atlandılar atlandın atlandıqdan atlandıqları atlandıqlarını atlandırma atlanma atlanmadan atlanmaları atlanmalısan atlanmaqdı atlanmaqla atlanmağa atlanmağı atlanmağın atlanıb atlanıblar atlanın atlanır atlanırlar atlanırıq
+59	8059	konstruktor	konstruktorlar konstruktorları konstruktoru
+60	8060	şovinizm	şovinizmindən şovinizmini şovinizminin şovinizminə şovinizmlə şovinizmə
+61	8061	turp	turpa turpdan turplardan turpu turpun
+62	8062	identiklik	identiklikdir identikliyi identikliyidir identikliyin identikliyinin identikliyinə
+63	8063	romantizm	romantizmi romantizmin romantizminin
+64	8064	fotostend	fotostendlə fotostendlər fotostendlərə fotostendə
+65	8065	bərbərxana	bərbərxanada bərbərxanadan bərbərxanadır bərbərxanalar bərbərxanalarda bərbərxanaları bərbərxanaların bərbərxanamı bərbərxananın bərbərxanası bərbərxanasında bərbərxanaya
+66	8066	bankçılıq	bankçılıqdır bankçılığı bankçılığında bankçılığını bankçılığının
+67	8067	immiqrasiya	immiqrasiyanın
+68	8068	saymazyana	
+69	8069	zorən	
+70	8070	ipəkçilik	ipəkçiliklə ipəkçiliyin
+71	8071	çuvaş	çuvaşca çuvaşlar çuvaşların
+72	8072	yoxlanış	yoxlanışdan yoxlanışı yoxlanışıdır yoxlanışından yoxlanışının
+73	8073	bütövləşmək	bütövləşdi bütövləşdikdən bütövləşdirilməsi bütövləşdirir bütövləşdirmiş bütövləşdirmişdir bütövləşdirmək bütövləşdirməklə bütövləşdirməyə bütövləşdirə bütövləşdiyi bütövləşdiyini bütövləşib bütövləşir bütövləşmiş bütövləşmə bütövləşməni bütövləşmənin bütövləşməsi bütövləşməsinin bütövləşməsələr bütövləşəcəyinə bütövləşər
+74	8074	sac	saca sacda sacdan saclar saclarda saclardan sacları saclarını saclarının sacı sacım sacın sacında
+75	8075	sonar	sonara sonarkı sonarla
+76	8076	period	periodda perioddur periodla periodu periodunun
+77	8077	inikas	inikasdır inikası inikasıdır inikasından
+78	8078	nemes	nemesik nemeslər nemeslərdən nemeslərdəndilər nemeslərlə
+79	8079	özəlləşmə	özəlləşmədən özəlləşməni özəlləşməsindən özəlləşməyə
+80	8080	xiffət	xiffəti xiffətini
+81	8081	mediya	mediyada mediyadakı mediyanın mediyasını mediyaya mediyayla
+82	8082	layihələşdirmək	layihələşdirdi layihələşdirdiyi layihələşdirib layihələşdirildi layihələşdirildiyi layihələşdirildiyini layihələşdirilib layihələşdirilmiş layihələşdirilmişdir layihələşdirilməsi layihələşdirilməsində layihələşdirilməsinin layihələşdirilməsinə layihələşdirilən layihələşdiriləndə layihələşdirilərək layihələşdirir layihələşdirirdi layihələşdirirdilər layihələşdirmişdir layihələşdirmə layihələşdirmədən layihələşdirməklə layihələşdirmənin layihələşdirməyi layihələşdirməyə layihələşdirən layihələşdirərkən
+83	8083	morq	morqa morqda morqdan morqdaydın morquna morqunda
+84	8084	utancverici	utancvericidir
+85	8085	giliz	gilizi gilizləri gilizlərin gilizə
+86	8086	qarlamaq	qarla qarlandın qarlayasan
+87	8087	gücsüzlük	gücsüzlükdən gücsüzlüklə gücsüzlükləri gücsüzlüklərini gücsüzlüklərinin gücsüzlüyü gücsüzlüyüdür gücsüzlüyümüzdən gücsüzlüyün gücsüzlüyünü gücsüzlüyünün gücsüzlüyünüzdür gücsüzlüyünə
+88	8088	elektrotexnika	elektrotexnikada elektrotexnikanın elektrotexnikaya
+89	8089	benzol	benzola benzolda benzoldur benzolla benzolun
+90	8090	biclik	bicliklər bicliklərdən biclikləri bicliklərini bicliklərə bicliyi bicliyin bicliyindən bicliyini bicliyinin bicliyiylə bicliyə
+91	8091	demokratiklik	demokratikliyi demokratikliyini demokratikliyinin demokratikliyinə
+92	8092	publika	publikanın publikaya
+93	8093	malalamaq	malala malaladıqca malalama malalamalar malalamanı malalamaqdan malalamaqla malalamağa malalanmalıdır malalanmaqla malalanması malalanmış malalanın malalanır malalayam malalayan malalayıb malalayım malalayır malalayırlar
+94	8094	tədric	tədrici tədricidir tədriclə
+95	8095	fəqih	fəqihi fəqihlə fəqihlər fəqihlərdən fəqihlərindən fəqihlərlə fəqihə
+96	8096	ucluq	ucluqdan ucluqla ucluqlar ucluqlardan ucluqlarla ucluqları ucluqların ucluqlarına ucluqlarından ucluqlarının ucluqu ucluğa ucluğu ucluğudur ucluğun ucluğuna ucluğunu
+97	8097	standartlaşdırmaq	standartlaşdıran standartlaşdırdı standartlaşdırma standartlaşdırmalarının standartlaşdırmanı standartlaşdırmanın standartlaşdırmaya standartlaşdırılan standartlaşdırılar standartlaşdırıldı standartlaşdırıldığı standartlaşdırılmamış standartlaşdırılması standartlaşdırılmasının standartlaşdırılmış standartlaşdırılmışdı standartlaşdırılmışdır standartlaşdırılıb standartlaşdırılır
+98	8098	mənsubluq	mənsubluğu mənsubluğudur mənsubluğundan mənsubluğunu
+99	8099	rübai	rübaidə rübaidən rübailər rübailərdə rübailərdən rübailəri rübailərin rübailərində rübailərindən rübailərini rübailərinin rübailərinə rübailərlə rübailərə rübaini rübainin rübaisi rübaisində rübaisini rübaisinə rübaiyə
+100	8100	elastiklik	elastikliklə elastikliyi elastikliyidir elastikliyini

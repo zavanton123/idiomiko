@@ -1,100 +1,100 @@
-1	7401	görüb-götürmək	görüb-götürən görüb-götürərsən
-2	7402	müxatib	müxatibi müxatiblər müxatibə
-3	7403	tanış-tunuş	tanış-tunuşu tanış-tunuşun tanış-tunuşunun
-4	7404	tıncıxmaq	tıncıxan tıncıxır tıncıxırdı
-5	7405	çeçəmək	çeçə çeçəyib çeçəyirmiş
-6	7406	əmcək	əmcəklərdən əmcəkləri əmcəyini əmcəyinin
-7	7407	konum	konumu konumuna konumunda konumundan
-8	7408	köylü	köylüləri köylüsü
-9	7409	arıqıran	
-10	7410	sırıq	sırıqlara sırığa
-11	7411	həmdərd	
-12	7412	məxmərək	məxmərəyi
-13	7413	ruznamə	ruznaməsi ruznaməsində ruznaməsinin
-14	7414	tanrıçı	
-15	7415	durulaşdırmaq	durulaşdırma durulaşdırıb durulaşdırır durulaşdırırlar
-16	7416	duzsuzlaşdırmaq	duzsuzlaşdırma duzsuzlaşdırıb
-17	7417	qoxulamaq	qoxula qoxulama qoxulayanda
-18	7418	rozetka	rozetkanın rozetkası
-19	7419	əhli-əyal	əhli-əyalı əhli-əyalına əhli-əyalını
-20	7420	hulu	hulun hulusu
-21	7421	cəngəl	cəngəli cəngəllər cəngəllərinin
-22	7422	döşlük	döşlüklər döşlüyü döşlüyünü
-23	7423	qırxayaq	qırxayaqlar qırxayaqların qırxayağın
-24	7424	ənis	ənisin ənisə
-25	7425	əzvay	əzvayın
-26	7426	orfoepiya	orfoepiyasına orfoepiyasının
-27	7427	rəndə	rəndədən rəndən rəndənin rəndəsi rəndəsinə
-28	7428	rəvənd	rəvənddən rəvəndi rəvəndin
-29	7429	tökük	töküklər töküklərin töküyün
-30	7430	hüquqi dövlət	dövlət hüquqi
-31	7431	mürtədlik	mürtədlikdə mürtədliyi
-32	7432	çoxərlilik	çoxərlilikdə çoxərliliyə
-33	7433	kürəkçi	
-34	7434	kürddilli	
-35	7435	müttəsil	
-36	7436	çoxişlənən	
-37	7437	özüboşaldan	
-38	7438	üstələmək	
-39	7439	əhli-kitab	əhli-kitabdan əhli-kitabın
-40	7440	əkinəyararlı	
-41	7441	ermənidilli	
-42	7442	spidometr	spidometrin spidometrinə spidometrlər
-43	7443	əyal	əyalı əyalına əyalını
-44	7444	gurluq	gurluqda gurluqdan gurluğu gurluğunun
-45	7445	tərcüməşünaslıq	tərcüməşünaslıqda tərcüməşünaslığa tərcüməşünaslığın tərcüməşünaslığının
-46	7446	ayar	ayarlar ayarları ayarı ayarında
-47	7447	bitik	bitiklər bitiklərə bitiyinə bitiyə
-48	7448	damğalı	
-49	7449	doluluq	doluluqda doluluğu doluluğunun
-50	7450	izafət	izafətlər
-51	7451	külliyyə	külliyyəsi külliyyəsində
-52	7452	məcusi	məcusilər məcusilərin
-53	7453	qaradinməz	
-54	7454	qatışdırmaq	qatışdıraraq qatışdırıb qatışdırır qatışdırırlar
-55	7455	sarp	
-56	7456	sehrkar	
-57	7457	örkən	örkənin
-58	7458	övladsız	
-59	7459	əmgək	əmgəklər əmgəyi əmgəyinə əmgəyə
-60	7460	məxdum	məxduma məxdumun
-61	7461	buxur	buxurdanlar buxurdanı buxurun
-62	7462	kahinlik	kahinlikdə kahinliyi kahinliyin kahinliyə
-63	7463	hidrologiya	hidrologiyası hidrologiyasına
-64	7464	poru	poruların porun porunun porusu
-65	7465	göy qurşağı	göy qurşağı
-66	7466	süysün	süysününün
-67	7467	çəkisizlik	
-68	7468	ədəbi dil	dil ədəbi
-69	7469	boyaqotu	boyaqotundan
-70	7470	efiop	efioplar
-71	7471	təğyir	təğyirə
-72	7472	ötkəmlik	ötkəmliyi ötkəmliyin
-73	7473	korbağırsaq	korbağırsağın korbağırsağından korbağırsağının
-74	7474	qorxuluq	qorxuluğu qorxuluğunu
-75	7475	çimdikləmək	çimdikləmə çimdikləməsən çimdikləməyə çimdikləyən
-76	7476	hoş	
-77	7477	zəban	
-78	7478	birər-birər	
-79	7479	şırran	
-80	7480	badyan	badyanı
-81	7481	rəsmilik	rəsmilikdən
-82	7482	təslis	təslisin
-83	7483	dəlləkxana	dəlləkxanaya
-84	7484	pinəçilik	pinəçiliyi
-85	7485	sağçılıq	sağçılıqdan sağçılığa
-86	7486	səhn	səhndə səhni səhninin səhninə səhnləri səhnlərinin səhnlərinə
-87	7487	güyüm	güyümün
-88	7488	qafqazşünaslıq	qafqazşünaslıqda
-89	7489	rəvayətçi	rəvayətçilərdən rəvayətçiləri
-90	7490	sərtib	sərtibin sərtibə
-91	7491	tuğay	
-92	7492	daşınabilən	
-93	7493	dəxil	dəxildən dəxili dəxilin
-94	7494	fəsih	
-95	7495	qeyri-bədii	
-96	7496	rəbiüləvvəl	
-97	7497	çahar	
-98	7498	qeyr	əğyar əğyara
-99	7499	ovurd	ord ovurdları ovurdlarının ovurdu
-100	7500	eşşəkarısı	eşşəkarısının
+1	7401	tənzim	tənzimi tənzimidir tənzimin tənzimində tənzimindən tənzimini tənziminin tənziminə tənzimə
+2	7402	qəlbən	qəlbəni
+3	7403	şəhərlərarası	
+4	7404	modelyer	modelyeri modelyerin modelyerlər modelyerlərin modelyerlərlə
+5	7405	elçilik	elçilikdə elçilikdən elçiliklə elçiliklər elçilikləri elçiliklərin elçiliklərini elçiliklərinin elçiliyi elçiliyimi elçiliyimizdə elçiliyin elçiliyində elçiliyini elçiliyinin elçiliyinə elçiliyə
+6	7406	qıcıqlanmaq	qıcıqlana qıcıqlanacaqsan qıcıqlanam qıcıqlanan qıcıqlananları qıcıqlanaraq qıcıqlandıqda qıcıqlandıqları qıcıqlandığı qıcıqlandığını qıcıqlanma qıcıqlanmadan qıcıqlanmalar qıcıqlanmalarda qıcıqlanmanı qıcıqlanmanın qıcıqlanması qıcıqlanmasın qıcıqlanmasına qıcıqlanmasından qıcıqlanmasının qıcıqlanmaya qıcıqlanmağa qıcıqlanmağına qıcıqlanmır qıcıqlanmırlar qıcıqlanmış qıcıqlanıb qıcıqlanır qıcıqlanıram qıcıqlanırdı qıcıqlanırlar
+7	7407	operativlik	operativlikdən operativliklə operativliyi operativliyin operativliyini operativliyinə
+8	7408	tərgitmək	tərgidib tərgidiblər tərgidibmiş tərgidildiyini tərgidir tərgidə tərgidəcək tərgidəcəyini tərgidən tərgidəndə tərgidənlər tərgidərək tərgit tərgitdi tərgitdik tərgitdikdən tərgitdirin tərgitdirmək tərgitdiyini tərgitib tərgitmir tərgitmiş tərgitmişdi tərgitmişik tərgitmişəm tərgitmə tərgitməkdir tərgitməlidir tərgitməsini tərgitməsə tərgitməyi tərgitməyib tərgitməyin tərgitməyə tərgitməyəcəklər tərgitsəniz
+9	7409	ananas	ananasa ananası ananasın
+10	7410	fanatik	fanatikcə fanatiklər fanatiklərik fanatiklərin
+11	7411	mövhumat	mövhumata mövhumatdan mövhumatdı mövhumatla mövhumatlar mövhumatlara mövhumatlardan mövhumatlarla mövhumatların mövhumatlarından mövhumatı mövhumatın mövhumatına
+12	7412	gəmiqayırma	gəmiqayırmada gəmiqayırmadır
+13	7413	intəhası	
+14	7414	antisanitariya	antisanitariyanı antisanitariyanın
+15	7415	vəcd	vəcdi vəcdlə vəcdə
+16	7416	cəbr	cəbrdə cəbrdəki cəbrdən cəbri cəbrilər cəbrilərin cəbrilərə cəbrin cəbrində cəbrindən cəbrinin cəbrinə cəbrlə cəbrlər cəbrləri cəbrə
+17	7417	bonus	bonusla bonuslar bonuslarla bonusları bonusların
+18	7418	vergül	vergüldən vergüllə vergüllər vergülləri vergüllərin vergülləriniz vergülü vergülün vergülünə vergülə
+19	7419	tarixşünaslıq	tarixşünaslıqda tarixşünaslığı tarixşünaslığın tarixşünaslığına tarixşünaslığında tarixşünaslığının
+20	7420	sivri	sivricə sivridir
+21	7421	menşevik	menşeviklər menşeviklərdən menşevikləri menşeviklərin menşeviklərinin menşeviklərlə
+22	7422	bəylərbəyi	bəylərbəyidir bəylərbəyisi
+23	7423	kəfən	kəfəndən kəfəni kəfənim kəfənimdir kəfənimi kəfənin kəfəninin kəfənlə kəfənlədir kəfənlər kəfənlərin kəfənlərinin kəfənə kəfənəm
+24	7424	nətər	nətəri nətərsən
+25	7425	rupi	rupidir rupisi
+26	7426	əbədilik	əbədilikdə əbədiliyi əbədiliyin əbədiliyindən əbədiliyini əbədiliyinin əbədiliyinə əbədiliyə
+27	7427	tutuşdurmaq	tutuşduracaq tutuşduranda tutuşduraq tutuşduraraq tutuşdurarkən tutuşdurarlar tutuşdurdular tutuşdurduqda tutuşdurduqları tutuşdurma tutuşdurmada tutuşdurmalar tutuşdurmalıdır tutuşdurmamışıq tutuşdurmaqla tutuşdurması tutuşdurmaya tutuşdurmağa tutuşdurmuş tutuşdurmuşdur tutuşdurmuşdurlar tutuşdursaydıq tutuşdurub tutuşdurula tutuşdurulan tutuşdurulduqda tutuşdurulmalıdır tutuşdurulması tutuşdurulmasıdır tutuşdurulmasına tutuşdurulmasını tutuşdurulmuş tutuşdurulmuşdu tutuşdurulmuşdur tutuşdurulub tutuşdurulur tutuşdurun tutuşdurur tutuşdururlar tutuşdurursan
+28	7428	cəzasızlıq	cəzasızlıqdan cəzasızlıqdır cəzasızlığa
+29	7429	səhnəcik	səhnəcikdir səhnəciklə səhnəciklər səhnəciklərdir səhnəciklərdə səhnəcikləri səhnəciklərin səhnəciklərlə səhnəciyini səhnəciyə
+30	7430	ariya	ariyada ariyadır ariyalar ariyaların ariyan ariyanı ariyanın ariyası ariyasıdır ariyasını
+31	7431	dominantlıq	dominantlığa dominantlığı
+32	7432	indikator	indikatordur indikatorla indikatorlar indikatorlardan indikatorlardır indikatorlarla indikatorları indikatorlarıdır indikatorlarına indikatorlarının indikatoru indikatorudur
+33	7433	çeviklik	çeviklikdir çevikliklə çevikliyi çevikliyindən çevikliyini çevikliyinin çevikliyə
+34	7434	kobudcasına	
+35	7435	komplektləşdirmək	komplektləşdirdi komplektləşdirib komplektləşdirildi komplektləşdirilib komplektləşdirilir komplektləşdirilmiş komplektləşdirilmişdi komplektləşdirilmişdir komplektləşdirilmə komplektləşdirilməli komplektləşdirilməmişdi komplektləşdirilməsi komplektləşdirilməsində komplektləşdirilməsini komplektləşdirilməsinin komplektləşdirilməsinə komplektləşdirilən komplektləşdirilərkən komplektləşdirilərək komplektləşdirmə komplektləşdirmədə komplektləşdirməklə komplektləşdirməsinə komplektləşdirəcəyik komplektləşdirən
+36	7436	reqlament	reqlamentdə reqlamenti reqlamentin reqlamentinin reqlamentinə reqlamentlə reqlamentə
+37	7437	dəlmək	dəl dəldi dəldikləri dəldiyini dəlib dəlim dəlindiyinə dəlinir dəlinmiş dəlinmə dəlinməni dəlinməsi dəlinməsində dəlir dəlirdin dəllər dəlmə dəlməyin dələcəyimizi dələnlər dələnləri dələr dələrək
+38	7438	hərəkətlilik	hərəkətlilikdir hərəkətliliyi hərəkətliliyin hərəkətliliyini hərəkətliliyə
+39	7439	siyahıyaalınma	siyahıyaalınmada siyahıyaalınmadan siyahıyaalınmalara siyahıyaalınmalarda siyahıyaalınmaları siyahıyaalınmanın siyahıyaalınması siyahıyaalınmasına siyahıyaalınmasında siyahıyaalınmasından siyahıyaalınmasını siyahıyaalınmasının siyahıyaalınmaya
+40	7440	oduncaq	oduncaqda oduncaqdan oduncaqla oduncaqlara oduncaqların oduncaqlarında oduncağa oduncağı oduncağın oduncağına oduncağında oduncağından oduncağını oduncağının
+41	7441	dirijorluq	dirijorluqla dirijorluğu
+42	7442	qiraət	qiraətdən qiraəti qiraətin qiraətində qiraətindəki qiraətindən qiraətini qiraətlə qiraətləri qiraətlərin qiraətlərlə qiraətə
+43	7443	təpikləmək	təpiklədiyi təpiklədiyinə təpikləmişdi təpikləmişdilər təpikləmə təpikləməklə təpikləməyə təpikləndiyini təpiklənmək təpiklənməsi təpiklənənlərin təpikləyib təpikləyiblər təpikləyir təpikləyirdi təpikləyirdilər təpikləyirlər təpikləyən təpikləyəndə təpikləyəndən təpikləyərək
+44	7444	hüzr	hüzrdə hüzrü hüzründə hüzrünə hüzrə
+45	7445	talançılıq	talançılıqdan talançılıqdır talançılıqla talançılığa talançılığı talançılığının
+46	7446	köndələn	köndələndir köndələninə
+47	7447	qəlsəmə	qəlsəmələr qəlsəmələrdir qəlsəmələrdə qəlsəmələrdəki qəlsəmələrdən qəlsəmələri qəlsəmələrin qəlsəmələrində qəlsəmələrindən qəlsəmələrinin qəlsəmələrinə qəlsəmələrlə qəlsəmələrə qəlsəməsinə qəlsəməyə
+48	7448	telekanalizasiya	telekanalizasiyada telekanalizasiyadan telekanalizasiyalar telekanalizasiyalara telekanalizasiyalarda telekanalizasiyaları telekanalizasiyalarımız telekanalizasiyalarımızda telekanalizasiyaların telekanalizasiyalarında telekanalizasiyamızı telekanalizasiyanın telekanalizasiyası telekanalizasiyasında telekanalizasiyaya
+49	7449	nankor	nankordu nankordurlar nankorlar nankorların nankorsan nankorun
+50	7450	sinoptik	sinoptiklər sinoptikləri sinoptiklərin
+51	7451	dərdli	dərdlidir dərdlinin dərdlisən
+52	7452	palaz	palaza palazda palazdan palazla palazlar palazlardan palazlarla palazların palazı palazımız palazın palazını
+53	7453	kinofestival	kinofestivalda kinofestivallarda kinofestivalların kinofestivalı kinofestivalın kinofestivalında kinofestivalının
+54	7454	pas	pasa pasam pasdan pasla paslar pasları pasların pası pasından pasını
+55	7455	ekosistem	ekosistemdir ekosistemdə ekosistemdəki ekosistemi ekosistemidir ekosistemik ekosistemin ekosisteminin ekosisteminə ekosistemlə ekosistemlər ekosistemlərdir ekosistemlərdə ekosistemləri ekosistemlərin ekosistemlərinin ekosistemlərlə
+56	7456	böyründə	böyründəcə böyründəki böyründəymiş
+57	7457	statik	statikdir
+58	7458	qaçqınlıq	qaçqınlığa qaçqınlığın
+59	7459	qəsbkar	qəsbkarlar qəsbkarları qəsbkarlarına qəsbkarlarından qəsbkarlarının
+60	7460	sionizm	sionizmi sionizmin sionizmlə sionizmə
+61	7461	pilləli	pilləlidir
+62	7462	assistent	assistenti assistentidir
+63	7463	darısqal	darısqaldı darısqaldır
+64	7464	qatqı	qatqıdır qatqılar qatqılardan qatqılarla qatqıların qatqımız qatqısı qatqısıdır qatqısıyla
+65	7465	məxfilik	məxfiliklə məxfiliyi məxfiliyin məxfiliyini məxfiliyinin məxfiliyə
+66	7466	yüyürmək	yüyürdü yüyürdük yüyürdülər yüyürdüm yüyürmür yüyürmə yüyürmədi yüyürməsi yüyürsün yüyürsə yüyürüb yüyürüblər yüyürür yüyürürdü yüyürürlər yüyürəcək yüyürək yüyürən yüyürərək yüyürərəm
+67	7467	terras	terrasda terrasdır terrasla terraslar terraslarda terraslardakı terraslarla terrasları terrasların terrassa terrasın
+68	7468	çərtmək	çərt çərtdi çərtdikdən çərtilib çərtilməsi çərtilərək çərtir çərtmiş çərtmə çərtməli çərtmələrdən çərtmələrlə çərtərək
+69	7469	xəttat	xəttatdan xəttatlar xəttatlara xəttatlardan xəttatlarla xəttatları xəttatların xəttatlarına xəttatlarından xəttatlarının xəttatı xəttatın
+70	7470	izhar	izharı
+71	7471	sauna	saunada saunadan saunalar saunalara saunalarda saunaların saunanın saunası saunasında saunasındayıq saunasının saunaya
+72	7472	fıstıq	fıstıqda fıstıqdan fıstıqdır fıstıqlar fıstıqlarda fıstıqları fıstıqların fıstığa fıstığı fıstığıdır fıstığın fıstığını
+73	7473	rəngkarlıq	rəngkarlıqda rəngkarlıqdır rəngkarlıqla rəngkarlığı rəngkarlığın rəngkarlığında rəngkarlığının
+74	7474	döyüşkən	döyüşkəndir döyüşkəndirlər döyüşkəni
+75	7475	ikona	ikonada ikonadan ikonalar ikonalara ikonalarda ikonalardan ikonalardır ikonaları ikonaların ikonalarına ikonalarında ikonalarından ikonalarını ikonalarının ikonanı ikonanın ikonası ikonasıdır ikonasına ikonasında ikonasından ikonasını ikonasının ikonaya
+76	7476	konstruktivlik	konstruktivlikdir konstruktivliyi konstruktivliyə
+77	7477	taxça	taxçada taxçadakı taxçadan taxçalar taxçalara taxçalarda taxçalardakı taxçalardan taxçalardır taxçalarla taxçaları taxçaların taxçalarında taxçalarındakı taxçalarından taxçalarının taxçanı taxçanın taxçası taxçasında taxçasından taxçasını taxçaya
+78	7478	german	germanam germandan germanlar germanlara germanlarda germanların germanın
+79	7479	etimologiya	etimologiyada etimologiyadan etimologiyaları etimologiyanı etimologiyanın etimologiyası etimologiyasına etimologiyasında etimologiyasından etimologiyasını etimologiyasının etimologiyaya
+80	7480	tükcük	tükcüklə tükcüklər tükcükləri tükcüklərlə
+81	7481	funikulyor	funikulyorda funikulyorla funikulyoru funikulyorudur funikulyorun funikulyorunun
+82	7482	yapçı	yapçılar yapçılardan yapçıları yapçıların yapçının yapçısan
+83	7483	əcr	əcrdə əcri əcrindən əcrini əcrinə əcrəm
+84	7484	məhlə	məhlədə məhlədəki məhlədən məhlələrdə məhlənin məhləsinin məhləyə
+85	7485	bio	biomu bion
+86	7486	parodiya	parodiyadır parodiyalar parodiyaları parodiyası parodiyaya
+87	7487	dəstəmaz	dəstəmaza dəstəmazda dəstəmazdan dəstəmazı dəstəmazın
+88	7488	motoatıcı	
+89	7489	bölünən	bölünəndir bölünəndə bölünəndən bölünəni bölünəninin bölünənlər bölünənə
+90	7490	humanistlik	humanistlikdir humanistliyi humanistliyin humanistliyindəndir humanistliyinə humanistliyə
+91	7491	qoyunçuluq	qoyunçuluqda qoyunçuluqdur qoyunçuluqla qoyunçuluğa qoyunçuluğun
+92	7492	mötədil	mötədildir mötədildirlər mötədillər mötədilləri mötədillərlə
+93	7493	qoxumaq	qoxuduğu qoxuduğunu qoxumamaq qoxumaması qoxumağa qoxumurdu qoxur qoxurdu qoxusa qoxusalar qoxutmağa qoxutmuşdu qoxuyan qoxuyaram qoxuyur qoxuyurdu qoxuyurlar
+94	7494	xalta	xaltan
+95	7495	minaatan	minaatanla minaatanlar minaatanlardan minaatanlarla minaatanların minaatanı
+96	7496	çəltik	çəltikdən çəltikində çəltikləri çəltiyi çəltiyin çəltiyə
+97	7497	təlimçi	təlimçidir təlimçilər təlimçiləri təlimçilərin təlimçilərlə təlimçilərə təlimçisi təlimçisidir
+98	7498	abi	abilər abilərimizin abinin
+99	7499	doğrulda	doğruldan
+100	7500	mərkəzçi	mərkəzçidir mərkəzçilər mərkəzçilərin mərkəzçilərlə mərkəzçilərə mərkəzçiyə

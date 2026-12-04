@@ -1,0 +1,100 @@
+1	8801	kobalt	kobaltla kobaltın
+2	8802	bekarçılıq	bekarçılıqda bekarçılıqdan bekarçılıqdır bekarçılığa
+3	8803	mərkəzdənqaçma	mərkəzdənqaçmanı mərkəzdənqaçmanın
+4	8804	xaçpərəst	xaçpərəstlər xaçpərəstlərdir xaçpərəstlərin xaçpərəstsən
+5	8805	kiçiklik	kiçiklikdə kiçiklikdən kiçikliyi kiçikliyidir kiçikliyindən kiçikliyini kiçikliyinə kiçikliyə
+6	8806	moment	momenti momentidir momentin momentlə
+7	8807	nankorluq	nankorluqda nankorluqdur nankorluqlarını nankorluğa nankorluğu nankorluğumuzu nankorluğun nankorluğuna nankorluğunu
+8	8808	əyinti	əyintilər əyintilərdir əyintilərdən əyintiləri əyintilərin əyintilərinin əyintilərlə əyintilərə əyintiyə
+9	8809	bəlağətli	
+10	8810	mənfilik	mənfilikdən mənfiliklər mənfiliklərdən mənfilikləri mənfiliklərin mənfiliklərlə mənfiliklərə
+11	8811	yetərsiz	yetərsizdi yetərsizdir
+12	8812	demoqrafiya	demoqrafiyada demoqrafiyaları demoqrafiyanın demoqrafiyası demoqrafiyasına demoqrafiyasının demoqrafiyaya
+13	8813	mənalandırmaq	mənalandıra mənalandıran mənalandıranda mənalandıraraq mənalandırdığımız mənalandırma mənalandırmalarından mənalandırmasına mənalandırmağa mənalandırmağı mənalandırmış mənalandırmışdır mənalandırsalar mənalandırıb mənalandırıldıqca mənalandırılmalıdır mənalandırılması mənalandırılmasına mənalandırılmasının mənalandırılmışdır mənalandırılıb mənalandırılır mənalandırır mənalandırırdı mənalandırırdılar mənalandırırlar
+14	8814	toplayıcı	toplayıcıdır toplayıcıları toplayıcısı toplayıcısıdır
+15	8815	kəsr	kəsri kəsrin kəsrini kəsrinin kəsrlə kəsrlər kəsrlərdə kəsrlərdən kəsrləri kəsrlərin kəsrlərindən kəsrlərinin kəsrlərlə kəsrə
+16	8816	sədrəzəm	sədrəzəmdir sədrəzəmin sədrəzəmlə
+17	8817	getto	gettoda gettodakı gettodan gettolara gettonun gettoya
+18	8818	inişil	inişildən inişilin inişilə
+19	8819	qanqaraçılıq	qanqaraçılıqla qanqaraçılığa qanqaraçılığı
+20	8820	qəmgin	qəmgindi qəmginlərin
+21	8821	konyuktura	konyukturanı konyukturası konyukturaya
+22	8822	heysiyyat	heysiyyatı heysiyyatına heysiyyatını heysiyyatıyla
+23	8823	hamsı	hamsımı hamsını hamsının
+24	8824	öncəlik	öncəliklə öncəliklər öncəliyi
+25	8825	novator	novatorlar
+26	8826	maqma	maqmadan maqmadır maqmanın maqmasının
+27	8827	biblioqrafik	
+28	8828	xislətli	xislətlidirlər xislətliləri xislətlilərin
+29	8829	imansız	imansızdılar imansızdır imansızlar
+30	8830	güşə	güşədə güşələr güşələri güşələridir güşələrin güşələrindən güşələrindəndi güşələrini güşələrinin güşənin güşəsi güşəsində güşəsindən güşəsini güşəsinin güşəsinə
+31	8831	tərcüməçilik	tərcüməçiliklə
+32	8832	ruslaşdırmaq	ruslaşdırma ruslaşdırmanın ruslaşdırmasına ruslaşdırmağa ruslaşdırmağı ruslaşdırıldı ruslaşdırılması ruslaşdırılır ruslaşdırır
+33	8833	dərmanlamaq	dərmanlama dərmanlamalar dərmanlamalı dərmanlamasını dərmanlamağa dərmanlamışıq dərmanlanma dərmanlanması dərmanlanmayan dərmanlanmış dərmanlanır dərmanlayar dərmanlayırlar
+34	8834	atışmaq	atışan atışanda atışandan atışanlar atışaq atışaraq atışdı atışdıq atışdırandan atışdırmalar atışdırılan atışdığını atışmalı atışmaqdan atışmağa atışmış atışıb atışır atışırdı atışırdılar atışırlar
+35	8835	estakada	estakadalar estakadalarla estakadaların
+36	8836	şassi	şassiləri şassisi şassisinə şassiyə
+37	8837	istiqamətləndirmək	istiqamətləndirdilər istiqamətləndirilmişdi istiqamətləndirilməli istiqamətləndirilməsindən istiqamətləndirilə istiqamətləndiriləcəyi istiqamətləndirilərək istiqamətləndirmiş istiqamətləndirməkdir istiqamətləndirməli istiqamətləndirmənin istiqamətləndirəndən
+38	8838	örpək	örpəkdir örpəklə örpəklər örpəkləri örpəklərini örpəyi örpəyin örpəyində örpəyindən örpəyini örpəyə
+39	8839	fəhm	fəhmdə fəhmi fəhmidir fəhmidən fəhmimə fəhmin fəhmində fəhmini fəhminin fəhminlə fəhminə fəhmiylə fəhmlə fəhmə fəhmən
+40	8840	gəlirlik	gəlirliklə gəlirliyi gəlirliyin
+41	8841	fotomüxbir	fotomüxbiri fotomüxbirin fotomüxbirlər
+42	8842	evakuator	evakuatora evakuatorla evakuatorlara evakuatorları evakuatorun
+43	8843	başgicəllənmə	başgicəllənmələr başgicəllənmələri başgicəllənmələrlə başgicəllənmənin başgicəllənməsi başgicəllənməsidir başgicəllənməsindən başgicəllənməsini başgicəllənməsinin başgicəllənməsinə başgicəllənməyə
+44	8844	mənəviyyatsız	mənəviyyatsızdırlar mənəviyyatsızlar
+45	8845	namərdlik	namərdlikdir namərdliklər namərdliklərini namərdliyi namərdliyin namərdliyindən namərdliyinin namərdliyə
+46	8846	debütant	debütantdır debütantı debütantıdır
+47	8847	qürrələnmək	qürrələndi qürrələndiyi qürrələnib qürrələnir qürrələnirdi qürrələnirdik qürrələnirdilər qürrələnirdim qürrələnirik qürrələnirlər qürrələnmir qürrələnmə qürrələnməmək qürrələnməməyiniz qürrələnməsi qürrələnməyin qürrələnməyiniz qürrələnməyə qürrələnsinlər qürrələnə
+48	8848	ilğım	ilğımdan ilğımdı ilğımdır ilğımlar ilğımları ilğımların ilğımı ilğımına
+49	8849	priz	prizi prizlə prizlər prizlərlə
+50	8850	avtobioqrafiya	avtobioqrafiyası avtobioqrafiyasıdır avtobioqrafiyasına avtobioqrafiyasında avtobioqrafiyasındakı avtobioqrafiyasını
+51	8851	vahə	vahədə vahədəki vahələr vahələrdə vahələrdəki vahələrdən vahələridir vahələrin vahələrində vahələrindən vahələrini vahələrə vahəni vahənin vahəsi vahəsində vahəsindən vahəsinin vahəsinə vahəyə
+52	8852	perspektivsiz	perspektivsizdir
+53	8853	halsızlıq	halsızlıqla
+54	8854	registr	registrdə registrdəki registrdən registrin registrinə registrlə
+55	8855	şoranlıq	şoranlıqdır şoranlıqla şoranlıqlar şoranlıqlardır şoranlıqlarla şoranlığa
+56	8856	salnaməçi	salnaməçilər salnaməçiləri salnaməçilərin salnaməçilərisiniz salnaməçisi
+57	8857	kəniz	kənizdən kənizi kənizin kənizindən kənizinin kənizinə kənizlə kənizlər kənizlərdən kənizləri kənizlərindən kənizlərini kənizlərlə kənizlərə kənizə
+58	8858	matris	matrisdir matrisi matrisidir matrisin matrisinin matrislə
+59	8859	qobu	qobuda qobudakı qobudan qobular qobulara qobularda qobulardan qobularla qobuları qobuların qobularından qobunu qobunun qobusu qobusundan qobusunun qobuya
+60	8860	istilah	istilahda istilahdan istilahlar istilahlara istilahlardan istilahlardır istilahlarla istilahları istilahlarımızı istilahların istilahlarının istilahı istilahına istilahınca istilahında istilahını istilahının
+61	8861	üçölçülü	üçölçülüdür
+62	8862	piqment	piqmentdir piqmenti piqmentlə piqmentlər piqmentlərdir piqmentlərin piqmentlərlə
+63	8863	fotoguşə	fotoguşələr
+64	8864	xəvaric	xəvariclər xəvariclərin xəvariclərə
+65	8865	həcv	həcvdə həcvlə həcvlər həcvlərdir həcvlərlə həcvə
+66	8866	leytmotiv	leytmotivi leytmotividir leytmotivini leytmotivlər leytmotivlərlə
+67	8867	üzümlük	üzümlükdə üzümlüklə üzümlüklər üzümlüklərdir üzümlüklərdə üzümlüklərdəki üzümlüklərin
+68	8868	meduza	meduzadır meduzalar meduzalardır meduzalarla meduzanın
+69	8869	borucuq	borucuqla borucuqlar borucuqlardır borucuqlarla borucuqları borucuğu borucuğun borucuğunun
+70	8870	tamamlıq	tamamlıqdır tamamlıqla tamamlıqlar tamamlıqlarda tamamlıqlardan tamamlıqların tamamlığa tamamlığı tamamlığın tamamlığında tamamlığını
+71	8871	təhlükəlilik	təhlükəliliyi təhlükəliliyin təhlükəliliyindən təhlükəliliyini təhlükəliliyinə təhlükəliliyə
+72	8872	çariça	çariçanın çariçası çariçayla
+73	8873	şibyə	şibyələr şibyələrin şibyələrlə
+74	8874	fotosessiya	fotosessiyada
+75	8875	qısır	qısırdı qısırdır qısırların qısırın
+76	8876	kollaj	kollajdır kollajla kollajlar kollajlarla kollajı kollajın
+77	8877	örtünmək	örtün örtüncə örtündü örtünmüş örtünmə örtünmədir örtünməlidir örtünmələrlə örtünməmək örtünmənin örtünməsi örtünməyin örtünməyə örtünməzdilər örtünün örtünərək
+78	8878	hiyləgərlik	hiyləgərlikdir hiyləgərliklə hiyləgərliyi hiyləgərliyə
+79	8879	cəsarətləndirmək	cəsarətləndirdi cəsarətləndirdilər cəsarətləndirdiyi cəsarətləndirib cəsarətləndirilir cəsarətləndirilən cəsarətləndirir cəsarətləndirirdi cəsarətləndirirdim cəsarətləndirirmi cəsarətləndirmə cəsarətləndirməkdir cəsarətləndirməsi cəsarətləndirməyə cəsarətləndirsə cəsarətləndirə cəsarətləndirəcək cəsarətləndirən cəsarətləndirərək
+80	8880	aristokratiya	aristokratiyanın aristokratiyası aristokratiyaya
+81	8881	hüznlü	hüznlünü
+82	8882	yedirtmək	yedirtdiklərinə yedirtdirdikdən yedirtmirdilər yedirtmişdi yedirtmişdir yedirtməkdir yedirtməkdə yedirtməkdən yedirtməkdənsə yedirtməli yedirtməmək yedirtməməliyik yedirtməsini yedirtməsə yedirtməyə yedirtməyəcəyik yedirtsə yedirtsələr
+83	8883	ilgək	ilgəkdə ilgəklə ilgəklər ilgəklərdən ilgəkləri ilgəklərini ilgəyi ilgəyini ilgəyinin ilgəyinə ilgəyə
+84	8884	vicdansızlıq	vicdansızlıqdı vicdansızlıqdır vicdansızlığa vicdansızlığı
+85	8885	bahaçılıq	bahaçılıqda bahaçılıqdan bahaçılıqdı bahaçılıqdır bahaçılığı bahaçılığın bahaçılığına
+86	8886	bukmeker	bukmekerlər bukmekerlərin
+87	8887	cılızlaşmaq	cılızlaşan cılızlaşdırar cılızlaşdıraraq cılızlaşdırarmış cılızlaşdırdığı cılızlaşdırıldığının cılızlaşdırılması cılızlaşdırılmasının cılızlaşdırılmış cılızlaşdırır cılızlaşdırırlar cılızlaşmanı cılızlaşması cılızlaşıb cılızlaşıbsa cılızlaşır cılızlaşırıq
+88	8888	qızılca	qızılcada qızılcadan qızılcaya
+89	8889	kulturologiya	kulturologiyanın
+90	8890	arzuedilməz	arzuedilməzdir
+91	8891	özünəqəsd	özünəqəsddir özünəqəsdi özünəqəsdlə
+92	8892	ciddiyyət	ciddiyyətdən ciddiyyəti ciddiyyətini ciddiyyətlə
+93	8893	bədiilik	bədiilikdir bədiiliklə bədiiliyi bədiiliyin
+94	8894	toxtamaq	toxta toxtadım toxtadıq toxtamış toxtamışdı toxtamışla toxtanın toxtar toxtasın toxtayar toxtayıb toxtayıbmış toxtayırdı
+95	8895	inyeksiya	inyeksiyadan inyeksiyadır inyeksiyası
+96	8896	ellipsvari	ellipsvaridir
+97	8897	genişləmək	genişləmişdir genişləmə genişləmədə genişləmələri genişləməni genişləmənin genişləməsi genişləməsini genişləməsinin genişləməsinə genişləməyi genişləməyə genişləməyərək genişlətdi genişlətdikləri genişlətdilər genişlətdiyi genişlətib genişlətmiş genişlətmişdi genişlətmişdir genişlətmə genişlətməkdə genişlətməkdədir genişlətmənizi genişlətməsi genişlətməyə genişləyib genişləyir genişləyirdi genişləyirsə genişləyən genişləyər genişləyərək
+98	8898	nalbənd	nalbənddən nalbəndi nalbəndin nalbəndlər nalbəndə
+99	8899	canlılıq	canlılıqla canlılığı canlılığını
+100	8900	buğumlu	buğumludur buğumludursa

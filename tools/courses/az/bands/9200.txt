@@ -1,0 +1,100 @@
+1	9101	imzalatdırmaq	imzalatdıra imzalatdıran imzalatdıraraq imzalatdırmağa imzalatdırıb imzalatdırıblar imzalatdırılaraq imzalatdırılıb imzalatdırır
+2	9102	zəngləşmək	zəngləşdik zəngləşdilər zəngləşib zəngləşir zəngləşirdik zəngləşirdilər zəngləşirdim zəngləşirik zəngləşirlər zəngləşirəm zəngləşmiş zəngləşmişdik zəngləşməyə zəngləşsək zəngləşək zəngləşərək
+3	9103	şıltaq	şıltaqdır şıltağın
+4	9104	avans	avansdan avansdır avanslar avanslara avansları avansı avansın avansını
+5	9105	kinematoqraf	kinematoqrafdır kinematoqrafla kinematoqrafları kinematoqrafın kinematoqrafında kinematoqrafının
+6	9106	ideallaşdırmaq	ideallaşdıran ideallaşdıraraq ideallaşdırdıqları ideallaşdırdığı ideallaşdırdığın ideallaşdırdığınız ideallaşdırma ideallaşdırmadan ideallaşdırmamış ideallaşdırmanın ideallaşdırmaqda ideallaşdırmasına ideallaşdırmağa ideallaşdırmır ideallaşdırmırdı ideallaşdırmışlar ideallaşdırıb ideallaşdırılaraq ideallaşdırılması ideallaşdırılmış ideallaşdırılır ideallaşdırılırdı ideallaşdırır ideallaşdırırdı ideallaşdırırlar
+7	9107	dulus	
+8	9108	hicran	hicrana hicrandan hicrandır hicranı hicranın hicranına
+9	9109	qalstuklu	qalstuklulara
+10	9110	agentura	agenturasının
+11	9111	xasiyyətnamə	xasiyyətnamədə xasiyyətnamədən xasiyyətnamələr xasiyyətnamələrdə xasiyyətnamələri xasiyyətnamələrinə xasiyyətnaməni xasiyyətnaməsi xasiyyətnaməsində xasiyyətnaməsini xasiyyətnaməyə
+12	9112	müjdələmək	müjdələdik müjdələdiyi müjdələmişdi müjdələmişdir müjdələmə müjdələnmiş müjdələnmişdilər müjdələnmə müjdələnməsi müjdələnməsidir müjdələnməsindən müjdələnən müjdələyib müjdələyir müjdələyirdi müjdələyirlər müjdələyən müjdələyənləri müjdələyər müjdələyərdi müjdələyərək
+13	9113	əmniyyət	əmniyyəti
+14	9114	adamlıq	adamlıqdan adamlığa adamlığını
+15	9115	məlumatlılıq	məlumatlılıqla məlumatlılığı məlumatlılığın məlumatlılığını
+16	9116	modernizasiya	modernizasiyası
+17	9117	torf	torfla torfun
+18	9118	barbarlıq	barbarlıqdır barbarlıqla barbarlığı barbarlığın
+19	9119	kaftar	kaftara kaftardan kaftarlar kaftarları kaftarların kaftarı kaftarın
+20	9120	dəlisov	dəlisovdan dəlisovdur dəlisovla dəlisovun
+21	9121	hersoqluq	hersoqluğu hersoqluğun hersoqluğundakı hersoqluğunun
+22	9122	katalikos	katalikosu
+23	9123	virtuoz	virtuozları
+24	9124	patronajlıq	patronajlığı
+25	9125	xırdavat	xırdavata xırdavatdı
+26	9126	reketlik	reketlikdən reketliklə reketliyi
+27	9127	havasızlıq	havasızlıqdan
+28	9128	kətil	kətildə kətilin kətilə
+29	9129	bişirtdirmək	bişirtdirib bişirtdiriblər bişirtdirim bişirtdirin bişirtdirir bişirtdirmişdi bişirtdirməsi bişirtdirməyə bişirtdirsin bişirtdirəcək bişirtdirəcəkmi bişirtdirərək
+30	9130	yolötürücü	yolötürücünün yolötürücüsü yolötürücüsüdür
+31	9131	şəraitsizlik	şəraitsizlikdir şəraitsizlikdən şəraitsizliklə şəraitsizliyin
+32	9132	sifilis	sifilisin sifilisə
+33	9133	kilkə	kilkədir kilkələr kilkəyə
+34	9134	təbiətşünaslıq	təbiətşünaslıqda təbiətşünaslıqdakı təbiətşünaslıqla təbiətşünaslığın
+35	9135	adacıq	adacıqdan adacıqlar adacıqlardır adacıqlarsa adacıqları adacığı adacığıdır
+36	9136	sözəbaxan	
+37	9137	fəxarət	fəxarətdir fəxarətlə
+38	9138	yetərsay	yetərsaylar yetərsayın yetərsayına yetərsayının
+39	9139	vakansiya	vakansiyalar vakansiyalara vakansiyaların vakansiyaya
+40	9140	pərçimləmək	pərçimləmiş pərçimləmişdilər pərçimləmişlər pərçimləmə pərçimləmələr pərçimləməsi pərçimlənir pərçimlənirdilər pərçimlənmiş pərçimlənmişdi pərçimlənməyib pərçimləyib pərçimləyiblər pərçimləyir pərçimləyənlər
+41	9141	duyurmaq	duyura duyuracaq duyuran duyuraq duyurduğundan duyurduğunu duyurması duyurmaya duyurmağa duyurmağı duyuruldu duyurulub duyurur duyururlar
+42	9142	çöllük	çöllükdü çöllükdür çöllükdə çöllükdəki çöllüyə
+43	9143	haça	haçalar haçalara haçaların haçalarında haçana haçandan haçasına
+44	9144	dekret	dekreti dekretinə dekretlə
+45	9145	həndbol	həndbolda həndbolla həndbolu
+46	9146	psixoterapiya	psixoterapiyada psixoterapiyadan psixoterapiyadır psixoterapiyalarda psixoterapiyaların psixoterapiyanın psixoterapiyası psixoterapiyaya
+47	9147	kaskad	kaskaddır kaskadı kaskadın kaskadının
+48	9148	çıxıntılı	çıxıntılıdır
+49	9149	lək	ləkdən ləki ləkidə ləkin ləkində ləkinin ləkinə ləklər ləklərdə ləklərdəki ləkləri ləklərin ləklərində ləklərinin ləklərinə ləklərə
+50	9150	cəmləşdirmək	cəmləşdiriblər cəmləşdirilməsindən cəmləşdirmirdi cəmləşdirmişlər cəmləşdirməkdir cəmləşdirməsidir cəmləşdirməsini cəmləşdirsə cəmləşdirəcəkdir cəmləşdirəndən cəmləşdirənlərə cəmləşdirərkən cəmləşdirəsiniz
+51	9151	turşumaq	turşumasına turşumağa turşumuş turşusa turşusun turşutdu turşutdun turşutması turşutmasın turşutmaz turşutmazdı turşutmuş turşuyana turşuyar turşuyub turşuyur turşuyurlar
+52	9152	partladıcı	partladıcılar partladıcılarla
+53	9153	məhəccər	məhəccərdən məhəccəri məhəccərin məhəccərinin məhəccərlə məhəccərlər məhəccərlərdə məhəccərləri məhəccərlərin məhəccərlərindən məhəccərlərini məhəccərlərinin məhəccərlərlə məhəccərə
+54	9154	peysər	peysərdə peysərdən peysəri peysərin peysərində peysərindədir peysərindəki peysərindən peysərini peysərinə peysərə
+55	9155	latış	latışdır latışlar latışların
+56	9156	suayrıcı	suayrıcıdır suayrıcında suayrıcındadır suayrıcısı suayrıcısıdır
+57	9157	ikitirəlik	ikitirəlikdir ikitirəlikdən ikitirəliyin
+58	9158	saxlanc	saxlancı saxlancından saxlancını
+59	9159	dielektrik	dielektrikdir dielektrikdirlər dielektrikin dielektriklər dielektriklərlə
+60	9160	bayağılıq	bayağılıqdan bayağılıqla bayağılığa bayağılığı bayağılığın
+61	9161	prefekt	prefekti prefektin prefektinin prefektlə
+62	9162	talvar	talvara talvarda talvardan talvarlar talvarları talvarlarının talvarı talvarın talvarına talvarını
+63	9163	xətkeş	xətkeşdir xətkeşdən xətkeşi xətkeşin xətkeşlə xətkeşlər xətkeşlərdən
+64	9164	təhkimçilik	təhkimçiliklə təhkimçiliyin
+65	9165	xardal	xardala xardalda xardaldan xardaldır xardalla xardalı xardalın
+66	9166	effektsiz	effektsizdir
+67	9167	ağsaqqallıq	ağsaqqallığı
+68	9168	gözmuncuğu	gözmuncuğundan gözmuncuğunu gözmuncuğunun
+69	9169	külqabı	külqabıdadır külqabıdan külqabılar külqabımızı külqabın külqabına külqabını külqabının külqabısı külqabıya
+70	9170	gözəçarpan	gözəçarpandır
+71	9171	sədarət	sədarətdə sədarətdən sədarətin sədarətlə sədarətə
+72	9172	çalışqanlıq	çalışqanlıqla çalışqanlığı çalışqanlığıdır çalışqanlığıyla
+73	9173	davakar	davakardır davakarları davakarlarının
+74	9174	özünüifadə	özünüifadəsi özünüifadəsidir özünüifadəsinə
+75	9175	əng	əngin əngini ənginə əngə
+76	9176	vəhşiləşmək	vəhşiləşdi vəhşiləşdirir vəhşiləşdirmək vəhşiləşdiyini vəhşiləşiblər vəhşiləşir vəhşiləşmiş vəhşiləşmişdilər vəhşiləşmişlər vəhşiləşmə vəhşiləşməklə vəhşiləşən
+77	9177	sülhpərvər	sülhpərvərdir sülhpərvərsiniz
+78	9178	piltə	piltələr piltələrdən piltələrlə
+79	9179	klarnet	klarnetdə klarneti klarnetin klarnetinin klarnetlər klarnetlərin klarnetə
+80	9180	valideynlik	valideynlikdə valideynliklə valideynliyi
+81	9181	natürmort	natürmorta natürmortda natürmortdur natürmortlar natürmortlara natürmortları natürmortların natürmortlarında natürmortu natürmortun
+82	9182	bəhr	bəhrdə bəhri bəhrin bəhrində bəhrindədir bəhrindəki bəhrindən bəhrini bəhrinin bəhrinə bəhrlərdə bəhrləri bəhrlərin bəhrlərində bəhrlərindən
+83	9183	aorta	aortanın
+84	9184	toxumluq	toxumluqdan toxumluqdur toxumluqla toxumluqlar toxumluğun
+85	9185	bostançılıq	bostançılıqla
+86	9186	karniz	karnizdir karnizin karnizlə karnizlər karnizlərlə
+87	9187	qəbahətli	qəbahətlidir qəbahətlisən
+88	9188	səksəninci	səksənincilər
+89	9189	mülayimlik	mülayimliklə mülayimliyi
+90	9190	sənduqə	sənduqələr sənduqələri sənduqələridir sənduqənin
+91	9191	antropoloq	antropoloqdur antropoloqlar antropoloqların antropoloqu antropoloqudur
+92	9192	çoxbilmiş	çoxbilmişi çoxbilmişlər çoxbilmişlərimiz
+93	9193	badalaq	badalağa
+94	9194	məqsədəmüvafiq	məqsədəmüvafiqdir
+95	9195	dublikat	dublikatı dublikatını dublikatının
+96	9196	futbolsevər	futbolsevərlər futbolsevərləri futbolsevərlərin futbolsevərlərinin futbolsevərlərinə futbolsevərlərə
+97	9197	çətən	çətəndən çətəni çətənin çətəninin çətənlə çətənlər çətənlərin
+98	9198	dahilik	dahiliklə dahiliyi dahiliyidir dahiliyini
+99	9199	piti	pitidən pitin pitini pitinin pitisi pitiyə
+100	9200	iksir	iksirdir iksiri iksirlə

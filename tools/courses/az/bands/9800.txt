@@ -1,0 +1,100 @@
+1	9701	çoxmənalı	çoxmənalıdır
+2	9702	otuzuncu	
+3	9703	yemişan	yemişana yemişanda yemişandan yemişanı yemişanın yemişanının
+4	9704	şortik	şortikdə şortiki şortikini şortiklə şortiklər
+5	9705	naxoş	naxoşa naxoşam naxoşdur naxoşlar naxoşlarımızı naxoşun
+6	9706	çobanlıq	çobanlıqla
+7	9707	ekoturizm	ekoturizmin
+8	9708	eskadra	eskadrası eskadrasının
+9	9709	spektroskopiya	spektroskopiyanın spektroskopiyası
+10	9710	həsrətli	həsrətlisi
+11	9711	düyə	düyələr düyələrdir düyələrdə düyələri düyələrin düyələrini düyələrlə düyən düyənin
+12	9712	samanlıq	samanlıqda samanlıqdakı samanlıqdan samanlıqlar samanlıqlarda samanlıqlardan samanlıqların samanlığa samanlığın
+13	9713	plankton	planktonda planktonların
+14	9714	pərvərdigar	pərvərdigara
+15	9715	gözüaçıq	
+16	9716	kulturoloq	kulturoloqların
+17	9717	pərvazlanmaq	pərvazlana pərvazlanar pərvazlandırıb pərvazlandığını pərvazlanmamış pərvazlanması pərvazlanmasına pərvazlanmış pərvazlanmışdır pərvazlansın pərvazlanıb pərvazlanır pərvazlanırlar
+18	9718	tükətmək	tükətdi tükətdim tükətdiyimiz tükətdiyini tükətildiyi tükətmir tükətmiş tükətmişdi tükətmişdilər tükətmədən tükətməklə tükətməli tükətməyə
+19	9719	butik	butiki butiklə butiklər
+20	9720	boyakarlıq	boyakarlıqla boyakarlığı boyakarlığının
+21	9721	qılaf	qılafa qılafla qılafı qılafın
+22	9722	reagent	reagentlər reagentlərin
+23	9723	qrafit	qrafitdir qrafitin qrafitlə
+24	9724	tuf	tufla tuflar tuflarla tufları
+25	9725	qumuq	qumuqlar qumuqlara qumuqlarda qumuqların qumuqlarından qumuqlarının qumuqun qumuquq
+26	9726	qiymətsiz	qiymətsizdir qiymətsizdirlər
+27	9727	utancaqlıq	utancaqlıqdan utancaqlıqdır utancaqlıqla utancaqlığı utancaqlığını
+28	9728	pusmaq	pusa pusacaq pusan pusanda pusanın pusarlar pusdu pusku pusma pusmaqdan pusmaqla pusmağa pusmuşdu pusula pusur
+29	9729	markiz	markiza markizi markizlərinə markizə
+30	9730	kalmık	kalmıklar kalmıklarla kalmıkların
+31	9731	metlax	metlaxla metlaxlar metlaxı
+32	9732	üzərlik	
+33	9733	pampers	pampersin pampersini pamperslərdən pamperslərin pampersə
+34	9734	altmışıncı	altmışıncılar altmışıncılara altmışıncıların altmışıncılarından
+35	9735	demarkasiya	demarkasiyası demarkasiyasından
+36	9736	reyhan	reyhana reyhandan reyhanlar reyhanların reyhanlarının reyhanı reyhanım reyhanımı reyhanın reyhanına
+37	9737	komando	komandodur komandolar komandosu
+38	9738	cazibədarlıq	cazibədarlıqla cazibədarlığı cazibədarlığını
+39	9739	epopeya	epopeyada epopeyadan epopeyaları epopeyaların epopeyanın epopeyası epopeyasında epopeyasından epopeyasını epopeyasının
+40	9740	mikrosxem	mikrosxemlər mikrosxemlərin
+41	9741	irsiyyət	irsiyyətcə irsiyyətdə irsiyyəti irsiyyətin irsiyyətini irsiyyətlə irsiyyətlərin irsiyyətə
+42	9742	vzvod	vzvoda vzvoddakı vzvodlar vzvodlardan vzvodların vzvodu vzvodumuzun vzvodun vzvoduna vzvodunda vzvodunun
+43	9743	təxribatçılıq	təxribatçılıqda təxribatçılıqla təxribatçılığa təxribatçılığı təxribatçılığına
+44	9744	lağım	lağıma lağımdan lağımlar lağımlara lağımlardan lağımları lağımların lağımı lağımın
+45	9745	təhcizat	təhcizatdır təhcizatla təhcizatı təhcizatında təhcizatını
+46	9746	əriştə	əriştədən əriştələrdən əriştəni əriştənin əriştəsi əriştəyə
+47	9747	qiymə	qiymədir qiyməsi qiyməyə
+48	9748	ayaqcıq	ayaqcıqla ayaqcıqlar ayaqcıqlarla ayaqcıqları
+49	9749	amplitud	amplitudu
+50	9750	düzbucaq	düzbucaqdakı düzbucaqdan düzbucaqlar düzbucaqlardan düzbucaqların düzbucağa düzbucağın
+51	9751	durultmaq	durulda duruldacaq duruldan duruldub duruldular duruldulmuş duruldur durulduruq durultduqda durultduğumuz durultma durultmalıdır durultmaqla durultmağa
+52	9752	erotika	erotikadır erotikaya
+53	9753	malgöndərən	malgöndərənin malgöndərənlərdən malgöndərənlərin
+54	9754	kövrəklik	kövrəkliyi
+55	9755	kinoşünas	kinoşünaslar kinoşünaslarla kinoşünasın
+56	9756	aerozol	aerozolla aerozollar aerozollardır aerozollarla aerozolların
+57	9757	biosenoz	biosenozlar biosenozlarda biosenozlardakı biosenozun
+58	9758	yumşaqlıq	yumşaqlıqla yumşaqlığı
+59	9759	homoseksualizm	homoseksualizmin homoseksualizmlə
+60	9760	konslager	konslagerdir konslagerdə konslagerin konslagerə
+61	9761	satanist	satanistik satanistlərin satanistlərə
+62	9762	mətinlik	mətinliklə mətinliyini
+63	9763	çoxcildlik	çoxcildliyin çoxcildliyinin
+64	9764	kuman	kumanca kumanla kumanların
+65	9765	qurbangah	qurbangahı qurbangahın
+66	9766	mürdəşir	mürdəşirdən mürdəşiri mürdəşirin mürdəşirlər mürdəşirlərin mürdəşirlərə mürdəşirə
+67	9767	sazaq	sazaqdan sazağa sazağı sazağın sazağına sazağında
+68	9768	dağınıqlıq	dağınıqlığı dağınıqlığıdır
+69	9769	məbud	məbudam məbudu
+70	9770	toxmaq	toxmaqla toxmaqlar toxmaqlarda toxmaqlardakı toxmaqların toxmağı toxmağın toxmağına
+71	9771	partitura	partituraları partituranın partiturası partiturasının
+72	9772	bioqraf	bioqraflar bioqrafı
+73	9773	panno	pannolar pannon pannonun pannosu
+74	9774	sidr	sidri sidrin sidrində sidrinin sidrlər
+75	9775	mixək	mixəklə mixəyi mixəyidir
+76	9776	düşmənlik	düşmənlikdir düşmənliyi
+77	9777	bakirəlik	bakirəlikdən bakirəliyi bakirəliyimi bakirəliyin bakirəliyindən bakirəliyini bakirəliyinin
+78	9778	şoranlaşma	şoranlaşması şoranlaşmasıdır şoranlaşmasına şoranlaşmasıyla şoranlaşmaya
+79	9779	öndərlik	öndərliyi öndərliyində öndərliyindəki
+80	9780	qurluş	qurluşca qurluşu qurluşudur qurluşuna qurluşunun
+81	9781	tozağacı	tozağaclarının tozağacılar tozağacılarını tozağacına tozağacından tozağacının
+82	9782	neofaşist	neofaşistlər neofaşistlərin
+83	9783	məcməyi	məcməyidə məcməyidəki məcməyilər məcməyiləri məcməyilərin məcməyimiz məcməyini məcməyinin məcməyisinə məcməyiyə
+84	9784	mükalimə	mükaliməsini mükaliməyə
+85	9785	nadinc	nadincdir nadinci nadincin nadinciydim nadincləri
+86	9786	cəbbəxana	cəbbəxanası cəbbəxanasında
+87	9787	kantata	kantatanın kantatası
+88	9788	pilyastr	pilyastrla pilyastrlar pilyastrlarla pilyastrları pilyastrlarıdır
+89	9789	hidronim	hidronimdir hidronimi hidronimik
+90	9790	krossover	krossoverdə krossoverin krossoverlə
+91	9791	pərçim	pərçimlər pərçimləri
+92	9792	şüyüd	şüyüdləri şüyüdü
+93	9793	him	himini himlə himə
+94	9794	tezbazar	
+95	9795	uje	
+96	9796	yarımfabrikat	yarımfabrikatlar yarımfabrikatları yarımfabrikatların
+97	9797	sok	soka sokların soku sokun sokunun
+98	9798	transportyor	transportyordur transportyorlar transportyorlardır transportyoru transportyorun
+99	9799	topoqrafiya	topoqrafiyası
+100	9800	hekayəçi	hekayəçidir hekayəçilərinin hekayəçimiz hekayəçini hekayəçinin hekayəçisi hekayəçiyə

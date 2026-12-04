@@ -1,100 +1,100 @@
-1	7301	mürəttib	mürəttiblərin
-2	7302	rebrendinq	rebrendinqi
-3	7303	intiqal	intiqallarda intiqallarına intiqallarında intiqallarının intiqalı
-4	7304	vətəndaş cəmiyyəti	cəmiyyəti vətəndaş
-5	7305	bəlğəmgətirici	
-6	7306	şalğam	şalğamda
-7	7307	örən	örənin örənlərin
-8	7308	xab	xablar
-9	7309	hürgüc	hürgücü hürgücünü hürgücünün
-10	7310	bağışlanılmaz	
-11	7311	fərar	
-12	7312	kiçikçaplı	
-13	7313	yavanlıq	
-14	7314	əhli-kef	
-15	7315	güzəm	
-16	7316	italyandilli	italyandillilər italyandillilərin
-17	7317	idillik	
-18	7318	qaynaqlamaq	qaynaqla qaynaqlayıblar
-19	7319	qibti	qibtilər
-20	7320	yapalaq	yapalaqlar yapalağı
-21	7321	bıçaqlaşmaq	bıçaqlaşmaya bıçaqlaşıb bıçaqlaşır
-22	7322	biblioqraf	biblioqrafa biblioqrafdan biblioqraflar biblioqrafların biblioqrafı
-23	7323	dofin	dofini dofinin
-24	7324	korona	koronanın koronasının
-25	7325	akkordeon	akkordeonda akkordeonlara akkordeonu
-26	7326	icbar	icbarı
-27	7327	elektrodinamika	elektrodinamikada elektrodinamikanın elektrodinamikası elektrodinamikasının
-28	7328	ad günü	ad günü
-29	7329	bazar ertəsi	bazar ertəsi
-30	7330	cinayət hüququ	cinayət hüququ
-31	7331	on yeddi	on yeddi
-32	7332	qida borusu	borusu qida
-33	7333	əməliyyat sistemi	sistemi əməliyyat
-34	7334	tasma	tasman
-35	7335	saksaul	saksaula saksaullar saksaulun
-36	7336	lüğətçilik	lüğətçiliyinin lüğətçiliyinə
-37	7337	donluq	
-38	7338	feyzyab	
-39	7339	gəldi-gedər	
-40	7340	havaxt	
-41	7341	ikişər	
-42	7342	kətmən	
-43	7343	məğrur-məğrur	
-44	7344	qətrə	
-45	7345	sərvaxt	
-46	7346	toppuzlamaq	toppuzla
-47	7347	təkəmseyrək	
-48	7348	qadası	
-49	7349	mədar	mədarım
-50	7350	fərə	fərəsi
-51	7351	aralaşdırmaq	aralaşdırdı aralaşdırıb aralaşdırıblar
-52	7352	lampoçka	lampoçkada lampoçkadan
-53	7353	hıçqırtı	hıçqırtıları hıçqırtılarım hıçqırtısı
-54	7354	əyləmək	əylədi əyləmişdilər əyləsən əyləyib
-55	7355	yallamaq	yalla yallama yallayıb
-56	7356	huşsuzluq	huşsuzluğa
-57	7357	cütçü	cütçüləri cütçüsünü
-58	7358	bacılıq	bacılığı bacılığının
-59	7359	fantast	fantastlar fantastların fantastı
-60	7360	iqlimşünas	iqlimşünaslar iqlimşünasların iqlimşünası
-61	7361	minalamaq	minaladı minaladılar minalamır minalamışdılar minalayaraq minalayır
-62	7362	noxta	noxtanı noxtası noxtasından noxtasını
-63	7363	soldış	soldışı soldışın soldışının
-64	7364	özünənəzarət	özünənəzarəti özünənəzarətin
-65	7365	başaq	
-66	7366	gizlənpaç	
-67	7367	ördəkburun	ördəkburunun
-68	7368	duxovka	duxovkada duxovkanın duxovkaya
-69	7369	intiqamçı	intiqamçılar intiqamçıları intiqamçılarına intiqamçılarının
-70	7370	şüvül	şüvüllər şüvüllərdən şüvülləri şüvüllərində şüvülün
-71	7371	əvəlik	əvəlikdə
-72	7372	lök	
-73	7373	kobudca	
-74	7374	muğ	muğlar muğların
-75	7375	yereşən	yereşənlər
-76	7376	qadaq	qadağa qadağını qadağının
-77	7377	açılışmaq	açılışa açılışaraq açılışmırdı açılışıb açılışın
-78	7378	hidrodinamika	hidrodinamikada hidrodinamikanı hidrodinamikanın hidrodinamikası hidrodinamikasında hidrodinamikasının
-79	7379	dayça	dayçalar dayçalara dayçaları dayçaların dayçalarında dayçanı dayçası
-80	7380	on səkkiz	on səkkiz
-81	7381	dağsiçanı	dağsiçanları dağsiçanına dağsiçanının
-82	7382	ətmək	ətməyə
-83	7383	birhədli	birhədlilərin birhədlini birhədlinin birhədliyə
-84	7384	azik	
-85	7385	azarlı	
-86	7386	badımcanlıq	badımcanlığa
-87	7387	ikiarvadlı	
-88	7388	qartımaq	qartımış
-89	7389	çerez	
-90	7390	ölüyuyan	
-91	7391	kərəci	kərəcin
-92	7392	qeydiyyatlı	
-93	7393	zato	
-94	7394	cib-cib	cip-cip
-95	7395	məcburilik	məcburiliyi məcburiliyə
-96	7396	pullanmaq	pullanır
-97	7397	anqırtı	anqırtıya
-98	7398	yarğılamaq	yarğılasın yarğılayan
-99	7399	şap-şap	şap-şapları
-100	7400	narkotacir	narkotacirin narkotacirlər narkotacirlərin
+1	7301	immiqrant	immiqrantdır immiqrantlar immiqrantlara immiqrantlardır immiqrantlarla immiqrantları immiqrantların immiqrantın
+2	7302	müstəmləkəçi	müstəmləkəçidir müstəmləkəçidən müstəmləkəçilər müstəmləkəçilərdə müstəmləkəçilərdən müstəmləkəçiləri müstəmləkəçilərin müstəmləkəçilərini müstəmləkəçilərinin müstəmləkəçilərinə müstəmləkəçiləriylə müstəmləkəçilərlə müstəmləkəçilərə müstəmləkəçinin müstəmləkəçisi müstəmləkəçiylə
+3	7303	bufet	bufetdə bufetimiz bufetin bufetində bufetindən bufetlərdə bufetləri bufetə
+4	7304	mədhiyyə	mədhiyyədir mədhiyyələr mədhiyyələrdən mədhiyyələrlə mədhiyyənin mədhiyyəyə
+5	7305	nadanlıq	nadanlıqdan nadanlıqdı nadanlıqdır nadanlıqla nadanlığı nadanlığıdır nadanlığın
+6	7306	şəhərli	şəhərlilər şəhərlilərin şəhərlilərlə şəhərlilərə
+7	7307	ittihamnamə	ittihamnamədə ittihamnamədəki ittihamnamələr ittihamnaməni ittihamnamənin ittihamnaməyə
+8	7308	isbatlamaq	isbatladıq isbatlama isbatlamalı isbatlamalıdır isbatlamalıdırlar isbatlamaqda isbatlaması isbatlamağa isbatlamış isbatlamışdı isbatlamışdır isbatlamışıq isbatlanma isbatlanmasına isbatlanıb isbatlanır isbatlar isbatlaya isbatlayacaq isbatlayacaqlar isbatlayan isbatlayıblar isbatlayır isbatlayırdı
+9	7309	kulminasiya	kulminasiyadır kulminasiyası kulminasiyasıdır kulminasiyasını
+10	7310	gömmək	göm gömdü gömdülər gömdürdü gömdürür gömdüyüm gömdüyümüz gömmüşdülər gömməyə gömsün gömsən gömüldü gömüldüyü gömüldüyündən gömülmüş gömülmüşdür gömülmə gömülməmək gömülməsi gömülməsinə gömülməyə gömülsə gömülüb gömülür gömülə gömüləcək gömülən gömülərək gömün gömür gömürdülər göməcəkdilər gömək gömən gömənlər gömənlərdən
+11	7311	separatçılıq	separatçılıqla separatçılığa separatçılığı separatçılığın separatçılığına
+12	7312	qiblə	qiblədir qiblədə qiblədən qibləmizə qibləndə qibləni qiblənin qiblənizi qibləsi qibləsidir qibləsini qibləsinə qibləyə
+13	7313	arxayınçılıq	arxayınçılıqdan arxayınçılıqdır arxayınçılıqla arxayınçılığa arxayınçılığı arxayınçılığın
+14	7314	vax	vaxda vaxdan vaxdı vaxdıdır vaxsa
+15	7315	çoxuşaqlı	çoxuşaqlıları
+16	7316	pozucu	pozucuları pozucularına pozucularının pozucusu pozucusunu pozucusunun
+17	7317	sulfat	sulfatdır sulfatlar
+18	7318	latınca	latıncada latıncadan latıncadır
+19	7319	xuliqan	xuliqanam xuliqandır xuliqandırlar xuliqanlar xuliqanlara xuliqanlardan xuliqanlardır xuliqanlarla xuliqanları xuliqanların xuliqansan xuliqanın xuliqanına xuliqanıq
+20	7320	vızıltı	vızıltısı vızıltısına vızıltısından
+21	7321	təşəbbüskarlıq	təşəbbüskarlıqdan təşəbbüskarlıqla təşəbbüskarlıqlarını təşəbbüskarlığa təşəbbüskarlığı təşəbbüskarlığımız təşəbbüskarlığını təşəbbüskarlığının təşəbbüskarlığınızı
+22	7322	iyirminci	
+23	7323	qıdıqlamaq	qıdıqlama qıdıqlamaqdır qıdıqlamasaq qıdıqlaması qıdıqlamağa qıdıqlandığı qıdıqlanma qıdıqlarlar qıdıqlasan qıdıqlayan qıdıqlayar qıdıqlayıb qıdıqlayır
+24	7324	samit	samitdir samitdən samiti samitidir samitidirsə samitin samitində samitindən samitini samitinin samitinə samitlə samitlər samitlərdən samitləri samitlərin samitlərində samitlərindən samitlərinin samitlərlə samitlərə samitə
+25	7325	çəkicləmək	çəkiclə
+26	7326	vibrasiya	vibrasiyalar vibrasiyalarla
+27	7327	kirəmit	kirəmitlə kirəmitləri
+28	7328	müctəhid	müctəhiddir müctəhidi müctəhidin müctəhidlər müctəhidləri müctəhidlərin müctəhidlərindən müctəhidlərinin
+29	7329	rüşeym	rüşeymi rüşeymin rüşeymlə rüşeymlər rüşeymləri
+30	7330	gilas	gilasa gilasdan gilasla gilaslar gilası gilasın
+31	7331	feil	feildəki feildən feili feilin feilindən feilinin feillər feillərdə feillərdən feilləri feillərin feillərində feillərindən feillərini feillərlə feillərə
+32	7332	doğmalaşmaq	doğmalaşan doğmalaşanlar doğmalaşdı doğmalaşdıracaq doğmalaşdıran doğmalaşdırdı doğmalaşdırmaq doğmalaşdırmağa doğmalaşdırmışdı doğmalaşdırmışdır doğmalaşdırıb doğmalaşdırır doğmalaşdığın doğmalaşdığınız doğmalaşma doğmalaşmadığı doğmalaşmaqdır doğmalaşmasına doğmalaşmaya doğmalaşmağa doğmalaşmısan doğmalaşmış doğmalaşmışdı doğmalaşmışdıq doğmalaşıb doğmalaşır doğmalaşırdı doğmalaşırlar doğmalaşırsan
+33	7333	palitra	palitrada palitradakı palitranı palitrası palitrasıdır palitrasında palitrasındakı palitrasından palitrasını palitrasının
+34	7334	çəp	çəpdir çəpi çəpik çəpinə çəpəki
+35	7335	axsamaq	axsadıqları axsadığı axsadığını axsadığının axsama axsamadığını axsamalar axsamaları axsamalarını axsamaması axsamamışdır axsaması axsamasıdır axsamasına axsamaz axsamağa axsamağı axsamağınız axsatan axsatdı axsatdığımı axsatmasa axsatmayan axsatmır axsatmırdılar axsayacaqdı axsayacağını axsayan axsayaraq axsayıb axsayıbsa axsayır axsayırdı axsayırsa axsayırıq
+36	7336	keks	keksdir keksi keksidir keksləri
+37	7337	planetli	planetlilər planetlilərin planetlilərlə
+38	7338	qruplaşdırmaq	qruplaşdıran qruplaşdıraraq qruplaşdırdı qruplaşdırma qruplaşdırmalıdır qruplaşdırmaqda qruplaşdırmaqla qruplaşdırması qruplaşdırmağa qruplaşdırmağın qruplaşdırmış qruplaşdırmışdı qruplaşdırmışdır qruplaşdırmışlar qruplaşdırsaq qruplaşdırıb qruplaşdırıla qruplaşdırılacaq qruplaşdırılacağını qruplaşdırılan qruplaşdırılaraq qruplaşdırıldı qruplaşdırıldıqdan qruplaşdırılmalarının qruplaşdırılmanın qruplaşdırılmaqla qruplaşdırılması qruplaşdırılmasıdır qruplaşdırılmasına qruplaşdırılmasında qruplaşdırılmasını qruplaşdırılmış qruplaşdırılmışdı qruplaşdırılmışdılar qruplaşdırılmışdır qruplaşdırılıb qruplaşdırılır qruplaşdırılırlar qruplaşdırır qruplaşdırırdı qruplaşdırırdılar qruplaşdırırlar
+39	7339	keçiricilik	keçiriciliyi keçiriciliyidir keçiriciliyin keçiriciliyini keçiriciliyinin keçiriciliyinə keçiriciliyə
+40	7340	heçlik	heçlikdir heçliyin heçliyə
+41	7341	şifer	şiferin şiferlə şiferlər şiferlərdən şiferləri şiferlərin şiferlərinin şiferlərlə
+42	7342	ekskavator	ekskavatorla ekskavatorlar ekskavatorlarla ekskavatorları ekskavatorlarıyla ekskavatoru ekskavatorun
+43	7343	düşərli	düşərlidir
+44	7344	sait	saitdir saitdən saiti saitin saitini saitinin saitlə saitlər saitlərdir saitləri saitlərin saitlərinin saitlərlə saitlərə saitə
+45	7345	qəbirüstü	qəbirüstünə
+46	7346	barışdırmaq	barışdıra barışdıran barışdıraq barışdıraraq barışdırdı barışdırma barışdırmaqdı barışdırmaqdır barışdırmaqla barışdırmasına barışdırmağa barışdırmağı barışdırmağın barışdırmışdı barışdırmışdılar barışdırsanız barışdırsın barışdırıb barışdırılar barışdırıldı barışdırılmış barışdırım barışdırın barışdırır barışdırırlar
+47	7347	nisyə	nisyəyə
+48	7348	kompromat	kompromatlar kompromatlardan kompromatları kompromatlarımız kompromatların kompromatlarını kompromatı
+49	7349	karma	karman karmasan
+50	7350	musiqişünas	musiqişünaslar musiqişünaslardan musiqişünaslardandır musiqişünaslarla musiqişünasları musiqişünaslarımız musiqişünaslarımızın musiqişünasların musiqişünaslarından musiqişünası musiqişünasın
+51	7351	bərkimək	bərkidikdə bərkidikdən bərkidiyi bərkimiş bərkimişdir bərkimədən bərkiməkdə bərkiməmiş bərkiməsi bərkiməsindən bərkiməsini bərkiməsinə bərkiməyə bərkiməyən bərkisin bərkiyib bərkiyir bərkiyirdi bərkiyə bərkiyən bərkiyəndən bərkiyərək
+52	7352	tələskənlik	tələskənlikdən tələskənliklə tələskənlikləri tələskənlikmiş tələskənliyi tələskənliyin tələskənliyinə tələskənliyə
+53	7353	inzibatçı	inzibatçılar inzibatçılardan inzibatçıları inzibatçıların inzibatçılarından inzibatçının inzibatçısı inzibatçıya
+54	7354	arxaik	arxaikdir arxaiklərinə
+55	7355	fırıldaqçılıq	fırıldaqçılıqda fırıldaqçılıqla fırıldaqçılıqlar fırıldaqçılıqlardan fırıldaqçılığa fırıldaqçılığı fırıldaqçılığın fırıldaqçılığına fırıldaqçılığında fırıldaqçılığını fırıldaqçılığının
+56	7356	lad	lada ladları ladı ladın ladında ladındadır ladının
+57	7357	teorem	teoremdir teoremi teoremidir teoremin teoremini teoreminin teoremlə teoremlər teoremləri
+58	7358	şirnikləndirmək	şirnikləndirdi şirnikləndirib şirnikləndiriblər şirnikləndirilir şirnikləndirilməsinə şirnikləndirilə şirnikləndirilən şirnikləndirir şirnikləndirirdi şirnikləndirirdilər şirnikləndiririk şirnikləndirirlər şirnikləndirmiş şirnikləndirmə şirnikləndirməli şirnikləndirmələrə şirnikləndirməməli şirnikləndirməyə şirnikləndirə şirnikləndirəcək şirnikləndirən şirnikləndirərək
+59	7359	vals	valsı
+60	7360	şuluq	şuluqdu
+61	7361	avtonəqliyyat	avtonəqliyyatın
+62	7362	estafet	estafetdirmi estafetdə estafeti estafetin estafetində estafetini estafetinin estafetləri
+63	7363	yeznə	yeznəm yeznəmdir yeznəmiz yeznəmizin yeznəmlə yeznəni yeznəsi yeznəsidir yeznəsini yeznəsinin yeznəsinə
+64	7364	qeydiyyatsız	qeydiyyatsızdır
+65	7365	ərk	ərki ərkim ərkimiz ərkin ərkini ərkinin ərklə ərkləri ərkə əryi əryində əryə
+66	7366	bütpərəstlik	bütpərəstlikdir bütpərəstlikdən bütpərəstliklə bütpərəstliyi bütpərəstliyin bütpərəstliyindən bütpərəstliyini bütpərəstliyinin bütpərəstliyə
+67	7367	qəhqəhə	qəhqəhədən qəhqəhələr qəhqəhələrdən qəhqəhələri qəhqəhələrlə qəhqəhələrə qəhqəhənin qəhqəhəsi qəhqəhəsindən qəhqəhəylə
+68	7368	aborigen	aborigendir aborigenlər aborigenləri aborigenlərin aborigenlərinin aborigenlərlə aborigenlərə
+69	7369	ilhaq	ilhaqa ilhaqdan ilhaqlara ilhaqı ilhaqın ilhaqına ilhaqında ilhaqından ilhaqını ilhaqının
+70	7370	xora	xorada xoralar xoralara xoralarda xoraları xoraların xoralarında xoralarının xoran xoranı xoranın xorasan xorasana xorasanda xorasandakı xorasandan xorasanla xorasanı xorasanın xorası xorasına xorasında xorasından xorasını xorasının xoraya
+71	7371	yazıçılıq	yazıçılıqdan yazıçılıqla yazıçılığa yazıçılığı
+72	7372	başmaq	başmaqdan başmaqla başmaqlar başmaqları başmaqlarıdır başmaqların başmaqlarını başmaqlarının başmağa başmağı başmağına başmağını
+73	7373	yedizdirmək	yedizdir yedizdirdikdən yedizdirdiyi yedizdirib yedizdiriblər yedizdiribmiş yedizdirildi yedizdirilir yedizdirilirdi yedizdirilmişdi yedizdirilməsi yedizdirilməsinin yedizdirilən yedizdirim yedizdirir yedizdirirdi yedizdiririk yedizdirirlər yedizdirmə yedizdirməlidir yedizdirməsən yedizdirməyi yedizdirməyə yedizdirsin yedizdirə yedizdirən yedizdirənlər yedizdirənlərin yedizdirərdi
+74	7374	müsəlmanlıq	müsəlmanlıqla müsəlmanlığa müsəlmanlığı müsəlmanlığın müsəlmanlığını
+75	7375	fitrə	fitrəni fitrəsi fitrəsini
+76	7376	tərəkəmə	tərəkəmələr tərəkəmələrdir tərəkəmələrin tərəkəmələrlə tərəkəməsən
+77	7377	kolorit	koloritdən koloriti koloritində koloritini koloritinə koloritlə
+78	7378	asteroid	asteroiddir asteroidi asteroidin asteroidlər asteroidlərdir asteroidlərin asteroidlərinkinə
+79	7379	tərbiyəvi	
+80	7380	xanədan	xanədana xanədandır xanədanla xanədanlar xanədanı xanədanıdır xanədanın xanədanına xanədanından xanədanının
+81	7381	sakitçilik	sakitçilikdir sakitçiliklə sakitçiliyə
+82	7382	qidalandırmaq	qidalandıra qidalandıracaq qidalandıran qidalandıranı qidalandırdıqda qidalandırdığı qidalandırdığına qidalandırma qidalandırmadan qidalandırmaları qidalandırmanın qidalandırmaqda qidalandırmaqdır qidalandırmaqla qidalandırmaya qidalandırmağa qidalandırmıram qidalandırmırdı qidalandırmış qidalandırıb qidalandırıldıqda qidalandırılmaqla qidalandırılmış qidalandırır qidalandırırdılar qidalandırırlar qidalandırırsa
+83	7383	almanca	almancada almancadan almancanın almancası almancasıdır almancasını almancaya
+84	7384	pərişan	pərişandır pərişandırlar
+85	7385	manifest	manifestdir manifestdə manifesti manifestidir manifestin manifestində manifestini manifestinə
+86	7386	samovar	samovara samovardan samovarlar samovarlardır samovarları samovarların samovarı samovarıdır samovarın samovarında samovarından samovarının
+87	7387	steril	sterildir sterilə
+88	7388	steroid	steroidlər steroidlərlə
+89	7389	atıcılıq	atıcılığı atıcılığında
+90	7390	şedevr	şedevrdir şedevri şedevridir şedevrin şedevrindən şedevrini şedevrinizi şedevrinə şedevrlər şedevrləri şedevrləridir şedevrlərindən şedevrlərini şedevrə
+91	7391	ozon	ozona ozonla ozonu ozonun ozonunun
+92	7392	delimitasiya	delimitasiyası delimitasiyasına delimitasiyasını delimitasiyasının
+93	7393	ortabab	ortababdan ortababdırlar ortabablar ortabablara ortababları ortababların ortabablarından
+94	7394	mama	mamalar mamam mamama maman mamanı mamanın maması mamasının mamaya
+95	7395	axış	axışda axışdı axışdılar axışdıq axışlar axışları axışların axışlarını axışlarının axışmış axışmışdır axışı axışın axışına axışında axışından axışını axışının
+96	7396	giləmeyvə	giləmeyvədir giləmeyvələr giləmeyvələri giləmeyvələrin giləmeyvələrlə
+97	7397	cücü	cücüdür cücülər cücülərdir cücülərdə cücülərdən cücüləri cücülərin cücülərindən cücülərini cücülərinin cücülərlə cücülərə cücünü cücünün cücüsü cücüsünün
+98	7398	patriot	patriotam patriotdur patriotlar patriotun patriotuq
+99	7399	millətlərarası	
+100	7400	peyğəmbərlik	peyğəmbərlikdən peyğəmbərliklə peyğəmbərliklər peyğəmbərlikləri peyğəmbərliklərini peyğəmbərliyi peyğəmbərliyimə peyğəmbərliyin peyğəmbərliyində peyğəmbərliyindən peyğəmbərliyini peyğəmbərliyinin peyğəmbərliyinə peyğəmbərliyə

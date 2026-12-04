@@ -1,100 +1,100 @@
-1	7001	vetçina	vetçinadan vetçinanı vetçinanın vetçinası
-2	7002	quşlamaq	quşla quşlaya quşlayan quşlayardı quşlayıb
-3	7003	toppuz	toppuzlar toppuzu
-4	7004	müşkür	müşkürdə müşkürə
-5	7005	apostrof	apostrofa apostrofdan apostrofu
-6	7006	qızılquş	qızılquşa qızılquşların qızılquşu qızılquşun
-7	7007	elektrostansiya	elektrostansiyalarda elektrostansiyaları elektrostansiyaların elektrostansiyalarında elektrostansiyanın elektrostansiyası
-8	7008	ətraf mühit	mühit ətraf
-9	7009	yarımdairə	yarımdairələrdən yarımdairənin yarımdairəsinə
-10	7010	ovunmaq	ovun ovuna ovunmurdu ovunub ovunun ovunurlar ovunursan
-11	7011	yam	yama yamlar yamı
-12	7012	düşkün	
-13	7013	rutul	rutullar
-14	7014	kökləmək	köklə
-15	7015	qafqazşünas	qafqazşünaslar qafqazşünasların qafqazşünası
-16	7016	aşxana	aşxanada aşxanalar aşxanasına aşxanasında aşxanasını aşxanaya
-17	7017	fotojurnalistika	fotojurnalistikamızda fotojurnalistikanın fotojurnalistikaya
-18	7018	gübrələmək	gübrələdilər gübrələmə gübrələmədən gübrələməyə gübrələyir gübrələyə
-19	7019	ala-bula	
-20	7020	çırpışdırmaq	
-21	7021	zapı	
-22	7022	sınıxmaq	sınıx sınıxmısan sınıxmışdı sınıxıb
-23	7023	kağız-kuğuz	kağız-kuğuza kağız-kuğuzlarını kağız-kuğuzu
-24	7024	sinifsiz	
-25	7025	duvaq	duvaqdan duvaqlarını duvağı duvağın
-26	7026	təngnəfəslik	təngnəfəslikdə təngnəfəsliyi təngnəfəsliyə
-27	7027	təmizkar	
-28	7028	ölümsaçan	
-29	7029	əzgin	
-30	7030	qusuntu	qusuntuda
-31	7031	quşi	quşilər
-32	7032	meyitxana	meyitxanada meyitxanalar meyitxanalarda meyitxanasına meyitxanasında meyitxanaya
-33	7033	zəruriyyət	zəruriyyətdən zəruriyyəti zəruriyyətində zəruriyyətindən zəruriyyətinin zəruriyyətə
-34	7034	on bir	bir on
-35	7035	həvəng	həvəngdə həvənglər
-36	7036	davul	davulda davulların davulu davulun davulunda
-37	7037	ütmək	üt ütüb ütün ütən
-38	7038	planetlərarası	
-39	7039	meymunabənzər	
-40	7040	quşluq	quşluğu quşluğunda
-41	7041	yalman	yalmanına yalmanından yalmanının
-42	7042	fotoreportaj	fotoreportajlar fotoreportajları fotoreportajı
-43	7043	tələsiklik	tələsiklikdən tələsikliyini tələsikliyə
-44	7044	qondarmaq	qondar qondara qondarmadı qondarıblar qondarın
-45	7045	honduraslı	honduraslılar honduraslıların
-46	7046	hidrogeologiya	hidrogeologiyası
-47	7047	beynəlxalq hüquq	beynəlxalq hüquq
-48	7048	on altı	altı on
-49	7049	mikroskopiya	mikroskopiyada mikroskopiyası mikroskopiyasında
-50	7050	çoxdilli	
-51	7051	girvənkə	girvənkənin girvənkəsi girvənkəyə
-52	7052	kargüzar	kargüzarlar kargüzarlardan kargüzarların kargüzarı
-53	7053	birər	
-54	7054	fövqəlinsan	fövqəlinsana fövqəlinsanın
-55	7055	istilənmək	istiləndikcə istiləndikləri istilənir istilənmiş istilənmişdim istilənən istilənər istilənərək
-56	7056	qeybətcil	
-57	7057	bürüşmək	bürüşmüş bürüşüb bürüşür bürüşən
-58	7058	mırıldamaq	mırıldadı mırıldayan mırıldayaraq mırıldayır mırıldayırlar
-59	7059	ləhzə	ləhzədə
-60	7060	kravat	kravatda kravatdan kravatlar kravatları kravatının
-61	7061	qımız	qımızdan qımızı
-62	7062	mizraq	mizraqları mizraqlarımız mizrağı mizrağım
-63	7063	sapan	sapanda sapanlardan sapanların
-64	7064	ikimənalı	
-65	7065	sabitsizlik	sabitsizlikdən sabitsizliyin sabitsizliyindən
-66	7066	xozeyin	xozeyini xozeyinlər xozeyinləri
-67	7067	on dörd	dörd on
-68	7068	özlü	
-69	7069	çökük	
-70	7070	qoboy	qoboyda qoboylar qoboyların qoboyun
-71	7071	sumaq	sumaqda sumağı sumağın
-72	7072	cəzalandırıcı	cəzalandırıcını cəzalandırıcının cəzalandırıcısı cəzalandırıcıya
-73	7073	kəhanət	kəhanətdə kəhanətdən kəhanəti kəhanətin kəhanətlər kəhanətləri kəhanətlərin
-74	7074	racə	racələr racələri racələrin racələrinin racəni racəsi racəsinin
-75	7075	sarğac	sarğaca sarğacda sarğacdan sarğaclar sarğacı sarğacın sarğacını sarğacının
-76	7076	uruq	uruqda uruqlar uruqları uruqlarının uruğa uruğu uruğun uruğuna uruğundan uruğunu
-77	7077	ümumiyyətcə	
-78	7078	aftab	aftaba
-79	7079	tire	tiren tireni tiresinin
-80	7080	əlçatmazlıq	əlçatmazlığı əlçatmazlığın əlçatmazlığından əlçatmazlığını
-81	7081	bərabərtərəfli	
-82	7082	şəhərləşmə	şəhərləşmənin şəhərləşməsi şəhərləşməyə
-83	7083	lovğa-lovğa	
-84	7084	mərdiməzar	
-85	7085	tapdalamaq	
-86	7086	toxtaq	
-87	7087	tupoy	
-88	7088	abdəst	abdəsti
-89	7089	çımxırmaq	çımxıran çımxırdı çımxırıb
-90	7090	asilik	asilikdən asiliklər
-91	7091	mızıldamaq	mızıldadı mızıldaya-mızıldaya mızıldayır mızıldayırdım mızıldayırlar
-92	7092	topalamaq	topalamasınlar topalaya topalayarkən topalayıb topalayırlar
-93	7093	ərp	ərpi ərpin ərpini ərpinin ərpləri
-94	7094	içrə	
-95	7095	busə	busənin busəsi
-96	7096	döşəkağı	döşəkağıları döşəkağının
-97	7097	haitili	haitililər
-98	7098	aşsüzən	aşsüzəndə aşsüzəndən aşsüzənin aşsüzənə
-99	7099	ifratçı	ifratçılar
-100	7100	qurşun	qurşuna qurşundan qurşunlara qurşunu
+1	7001	çovğun	çovğuna çovğunda çovğundan çovğundur çovğunla çovğunlar çovğunlara çovğunları çovğunların çovğunu çovğunumla çovğunun çovğununda çovğunundan
+2	7002	xonça	xonçada xonçadakı xonçadan xonçalar xonçalarda xonçalardakıları xonçalardan xonçalarla xonçaları xonçalarımızın xonçaların xonçalarına xonçalarının xonçanı xonçanın xonçası xonçasına xonçasında xonçasını xonçasının xonçaya xonçayla
+3	7003	pandemiya	pandemiyadan pandemiyadır pandemiyalar pandemiyalarından pandemiyanın pandemiyası pandemiyasına pandemiyasını pandemiyasının pandemiyaya
+4	7004	xlor	xlordan xlordur xlorla xloru xlorun
+5	7005	bahalanmaq	bahalana bahalanacaq bahalanandan bahalandı bahalandırır bahalandığı bahalandığını bahalanma bahalanmanın bahalanması bahalanmasına bahalanmasını bahalanmasının bahalanmışdı bahalanıb bahalanır
+6	7006	kəbin	kəbinini kəbinlə kəbinlərin
+7	7007	xırdalamaq	xırdaladı xırdaladıqca xırdaladıqda xırdaladıqdan xırdalamadığı xırdalamaqda xırdalamaqdan xırdalamaqla xırdalamayıb xırdalamağa xırdalamağımı xırdalamağın xırdalamırlar xırdalanacaq xırdalananda xırdalanaraq xırdalandı xırdalandıqda xırdalanma xırdalanmamış xırdalanması xırdalanmasıdır xırdalanmasına xırdalanmasında xırdalanmış xırdalanıb xırdalanır xırdalanırdı xırdalasaq xırdalasın xırdalaya xırdalayan xırdalayaq xırdalayar xırdalayaram xırdalayardım xırdalayıb xırdalayım xırdalayın xırdalayır xırdalayıram xırdalayırdılar xırdalayırlar xırdalayırsan
+8	7008	assimilyasiya	assimilyasiyada assimilyasiyadan assimilyasiyanı assimilyasiyanın assimilyasiyası assimilyasiyasıdır assimilyasiyasına assimilyasiyasında assimilyasiyasından assimilyasiyasını assimilyasiyasının assimilyasiyaya
+9	7009	ləkəli	ləkəlidir ləkəlidirlər
+10	7010	tərbiyəçi	tərbiyəçidir tərbiyəçidə tərbiyəçidən tərbiyəçilər tərbiyəçiləri tərbiyəçilərin tərbiyəçilərini tərbiyəçilərinin tərbiyəçilərə tərbiyəçisi tərbiyəçisidir tərbiyəçisindən tərbiyəçisini tərbiyəçisinin tərbiyəçiyə
+11	7011	əzilən	əziləndə əziləndən əziləni əzilənlərlə əzilənə
+12	7012	lirika	lirikadan lirikadır lirikanı lirikanın lirikası lirikasından lirikasının lirikaya
+13	7013	yarımnöv	yarımnövdür yarımnövlə yarımnövlər yarımnövlərdən yarımnövləri yarımnövü yarımnövüdür yarımnövün yarımnövünə yarımnövə
+14	7014	ismarıc	ismarıca ismarıcda ismarıcdı ismarıcdır ismarıcla ismarıclar ismarıclarla ismarıcları ismarıcların ismarıclarına ismarıclarını ismarıclarının ismarıcı ismarıcımı ismarıcın ismarıcından ismarıcını ismarıcının
+15	7015	bulanıq	bulanlıq bulanlıqdır bulanıqdı bulanıqdır bulanıqlar bulanığı
+16	7016	deqradasiya	deqradasiyadan deqradasiyanın deqradasiyası deqradasiyasına deqradasiyasının deqradasiyaya
+17	7017	rekonstruksiya	rekonstruksiyası
+18	7018	izdivac	izdivaca izdivacdan izdivacdandır izdivacdır izdivacla izdivaclar izdivacların izdivaclarından izdivaclarının izdivacı izdivacın izdivacına izdivacında izdivacından izdivacını izdivacının
+19	7019	konsentrasiya	konsentrasiyaları konsentrasiyanın konsentrasiyası konsentrasiyasına konsentrasiyasından konsentrasiyasını konsentrasiyasının
+20	7020	xurafat	xurafata xurafatda xurafatdan xurafatdır xurafatla xurafatlar xurafatlara xurafatlardan xurafatları xurafatların xurafatlarının xurafatı xurafatın xurafatına xurafatından
+21	7021	şablon	şablondan şablondur şablonla şablonlar şablonlardır şablonları
+22	7022	zəncirvari	
+23	7023	təlimatçı	təlimatçılar təlimatçıları təlimatçıların təlimatçısı təlimatçısıdır
+24	7024	qanunçuluq	qanunçuluqla qanunçuluğa qanunçuluğu qanunçuluğun
+25	7025	mikroorqanizm	mikroorqanizmi mikroorqanizmin mikroorqanizminə mikroorqanizmlə mikroorqanizmlər mikroorqanizmlərdir mikroorqanizmlərdə mikroorqanizmlərdən mikroorqanizmləri mikroorqanizmlərin mikroorqanizmlərinin mikroorqanizmlərlə mikroorqanizmlərə
+26	7026	afişa	afişada afişalar afişalarda afişaları afişalarına afişalarında afişalarını afişalarıydı afişanın afişası afişasında afişasını
+27	7027	müdavim	müdavimi müdavimlər müdavimləri müdavimləridir müdavimlərin müdavimlərinin müdavimlərinə müdavimlərlə müdavimlərə
+28	7028	abxaz	abxazca abxazlar abxazlarla abxazların abxazın
+29	7029	bərkdən	
+30	7030	pıçıltı	pıçıltıdan pıçıltılar pıçıltıları pıçıltılarıdır pıçıltılarına pıçıltılarını pıçıltını pıçıltınızı pıçıltısı pıçıltısına pıçıltısını pıçıltısıyla pıçıltıya pıçıltıyla
+31	7031	modelləşdirmək	modelləşdirdiyi modelləşdirib modelləşdirildi modelləşdirilib modelləşdirilir modelləşdirilmiş modelləşdirilmişdir modelləşdirilmə modelləşdirilməlidir modelləşdirilməsi modelləşdirilməsidir modelləşdirilməsində modelləşdirilməsindən modelləşdirilməsini modelləşdirilməsinin modelləşdirilməsinə modelləşdirilə modelləşdiriləcək modelləşdirilən modelləşdirir modelləşdirmiş modelləşdirmişdir modelləşdirmişlər modelləşdirmə modelləşdirmədə modelləşdirməli modelləşdirməni modelləşdirmənin modelləşdirməsi modelləşdirməsini modelləşdirməsinin modelləşdirməyi modelləşdirməyə modelləşdirən modelləşdirərkən modelləşdirərək
+32	7032	prinsipiallıq	prinsipiallıqdır prinsipiallıqla prinsipiallığı prinsipiallığına prinsipiallığından prinsipiallığını
+33	7033	düşkünlük	düşkünlükdən düşkünlüyü düşkünlüyüdür düşkünlüyün düşkünlüyündə düşkünlüyündən düşkünlüyünü düşkünlüyünün düşkünlüyünə düşkünlüyə
+34	7034	psixika	psixikada psixikanın psixikası psixikasına psixikasında psixikasını psixikasının psixikasıyla psixikaya
+35	7035	saqqallı	saqqallıdır saqqallılar saqqallılara saqqallılardan saqqallıları saqqallıların
+36	7036	işgüzarlıq	işgüzarlıqla işgüzarlığı işgüzarlığına işgüzarlığını işgüzarlığınıza işgüzarlığınızı
+37	7037	aparıcılıq	aparıcılığı aparıcılığın aparıcılığına aparıcılığını
+38	7038	barokko	barokkonun barokkosunun
+39	7039	izolyasiya	izolyasiyada izolyasiyadan izolyasiyanın izolyasiyası izolyasiyasıdır izolyasiyaya
+40	7040	səriştə	səriştədən səriştələri səriştələrini səriştələrə səriştəm səriştəni səriştənin səriştəniz səriştəsi səriştəsindən səriştəsini səriştəsinin səriştəsinə səriştəyə
+41	7041	göndəriş	göndərişdə göndərişi göndərişidir göndərişinə göndərişlə göndərişləri
+42	7042	simli	simlidir simlilər simlilərin
+43	7043	kult	kultla kultları kultu kultudur kultun kultuna kultunu kultunun
+44	7044	gənə	gənədir gənədən gənələr gənələrdir gənələrdə gənələrdən gənələri gənələridə gənələrin gənələrindən gənələrini gənələrinin gənələrinə gənələrlə gənələrə gənənin gənəsi gənəsində gənəsindən gənəsinin gənəsinə gənəyə
+45	7045	büdrəmək	büdrədik büdrədiyi büdrədiyini büdrəmişdi büdrəmişəm büdrəmədik büdrəmədən büdrəməkdə büdrəmələr büdrəmələri büdrəmələrindən büdrəmələrinin büdrəmələrinə büdrəməmişəm büdrəməmək büdrəməsi büdrəməsidir büdrəməsin büdrəməsindən büdrəməsini büdrəməsinə büdrəməsə büdrəməsək büdrəməyib büdrəməyəcək büdrəməyəsən büdrəsə büdrəsək büdrətdiyi büdrətməklə büdrəyib büdrəyir büdrəyirdi büdrəyəcək büdrəyəcəksən büdrəyəcəyinə büdrəyən büdrəyəndə büdrəyəni
+46	7046	kürk	kürkdür kürkdən kürklər kürkləri kürklərinin kürklərinə kürklərlə kürklərə kürkü kürkümü kürkümə kürkün kürkünü kürkünün kürkünə kürkə kürkəndi
+47	7047	rezidentura	rezidenturada rezidenturası rezidenturaya
+48	7048	neytrallıq	neytrallıqla neytrallığı neytrallığına neytrallığını neytrallığının
+49	7049	dislokasiya	dislokasiyası dislokasiyaya
+50	7050	söyüd	söyüddə söyüddən söyüdlər söyüdləri söyüdlərinin söyüdlərlə söyüdlərə söyüdü söyüdün söyüdünün söyüdə
+51	7051	ictimailəşmək	ictimailəşdi ictimailəşdikcə ictimailəşdikdən ictimailəşib ictimailəşir ictimailəşirsə ictimailəşmişdi ictimailəşmə ictimailəşməli ictimailəşməlidir ictimailəşməmiş ictimailəşməməlidir ictimailəşməməsi ictimailəşməməsinə ictimailəşməməyə ictimailəşməsi ictimailəşməsində ictimailəşməsindən ictimailəşməsini ictimailəşməsinin ictimailəşməsinə ictimailəşməyi ictimailəşməyə ictimailəşsin ictimailəşəcəyindən ictimailəşən ictimailəşəndə ictimailəşəndən ictimailəşənə
+52	7052	təmtəraq	təmtəraqdır təmtəraqla təmtərağı təmtərağın
+53	7053	dividend	dividendlər dividendləri dividendlərin dividendlərini
+54	7054	karser	karserdə karserin karserlə karserə
+55	7055	iməcilik	iməcilikdə iməciliklə iməciliklər iməciliklərdə iməcilikləri iməciliklərin iməciliklərə iməciliyi iməciliyə
+56	7056	dinsiz	dinsizdir dinsizdirsə dinsizin dinsizlər dinsizlərdir dinsizlərin dinsizlərlə dinsizəm
+57	7057	siyahıyaalma	siyahıyaalmada siyahıyaalmadadır siyahıyaalmanı siyahıyaalmanın siyahıyaalması siyahıyaalmasına siyahıyaalmaya
+58	7058	pedaqogika	pedaqogikada pedaqogikadan pedaqogikadır pedaqogikamızın pedaqogikanı pedaqogikanın pedaqogikası pedaqogikasında pedaqogikasından pedaqogikasının pedaqogikaya
+59	7059	piyləmək	piyləmişdi piyləməyə piyləndiyi piylənib piylənmiş piylənmişlər piylənmə piylənmədə piylənmədən piylənməni piylənmənin piylənməsi piylənməsinin piylənməsinə piylənməyə piyləyib piyləyim piyləyir piyləyən piyləyənlərlə
+60	7060	aktor	aktora aktordur aktorlar aktorlardan aktorlarla aktorları aktorların aktorlarından aktorlarının aktoru aktorudur aktoruna
+61	7061	sarsılmaq	sarsılmaqdır
+62	7062	düha	dühalar dühalara dühalardan dühaları dühaların dühalarından dühalarının dühanı dühası dühasına dühasında dühasından dühasını dühasının dühasıyla dühaya
+63	7063	ifrazat	ifrazata ifrazatdakı ifrazatdan ifrazatdır ifrazatla ifrazatlar ifrazatlarda ifrazatlardır ifrazatlarla ifrazatları ifrazatlarında ifrazatlarını ifrazatı ifrazatın ifrazatına ifrazatından ifrazatını ifrazatının
+64	7064	sosialyönümlü	sosialyönümlüdür
+65	7065	soyuqqanlılıq	soyuqqanlılıqla soyuqqanlılığımı
+66	7066	endemik	endemikdir endemikdirlər
+67	7067	dərdləşmək	dərdləşdik dərdləşdikləri dərdləşdiyimiz dərdləşdiyini dərdləşib dərdləşim dərdləşir dərdləşirdi dərdləşirdik dərdləşirik dərdləşirlər dərdləşirsən dərdləşirəm dərdləşmişdi dərdləşmişəm dərdləşmə dərdləşmədin dərdləşməkdir dərdləşməklə dərdləşmələrinə dərdləşməsi dərdləşməsidir dərdləşməyi dərdləşməyimdir dərdləşməyə dərdləşə dərdləşək dərdləşən dərdləşəndə dərdləşər dərdləşərdik dərdləşərdilər dərdləşərkən
+68	7068	gəmirici	gəmiricidir gəmiricilər gəmiricilərdir gəmiricilərdə gəmiricilərdən gəmiriciləri gəmiricilərin gəmiricilərindən gəmiricilərlə gəmiricilərə gəmiricinin gəmiriciyə
+69	7069	çılğınlıq	çılğınlıqdır çılğınlıqla çılğınlıqları çılğınlığından
+70	7070	buyruq	buyruqla buyruqlar buyruqlara buyruqlarda buyruqları buyruqlarıdır buyruqlarına buyruqlarından buyruqlarını buyruğu buyruğudur buyruğun buyruğuna buyruğunda buyruğunu buyruğuydu buyruğuyla
+71	7071	gömrükçü	gömrükçülər gömrükçülərdir gömrükçülərdən gömrükçüləri gömrükçülərin gömrükçülərini gömrükçülərə
+72	7072	hədər	hədərdir hədərmi hədərə
+73	7073	incik	incikdi incikdir
+74	7074	vicdansız	vicdansızca vicdansızcasına vicdansızdır vicdansızlar vicdansızlara vicdansızlardan vicdansızlarla vicdansızları vicdansızın
+75	7075	dəvətli	dəvətlidir dəvətlidirlər dəvətlilər dəvətliləri dəvətlilərlə dəvətlisən dəvətliydi dəvətliyəm
+76	7076	salxım	salxıma salxımda salxımdadır salxımdan salxımdır salxımlar salxımlara salxımlarda salxımlardan salxımlardır salxımları salxımların salxımlarında salxımlarını salxımlarının salxımmı salxımı salxımın salxımına salxımında salxımının
+77	7077	alçalmaq	alçal alçala alçalacaqlar alçalan alçalandır alçalaraq alçaldı alçaldıqları alçaldıqlarını alçaldığı alçaldığımızın alçaldığını alçaldığının alçalma alçalmadan alçalmadıqca alçalmadığı alçalmalara alçalmalardan alçalmaları alçalmamaq alçalmamışam alçalmanı alçalmaqdan alçalması alçalmasına alçalmasını alçalmağa alçalmağın alçalmış alçalmışdır alçalıb alçalıblar alçalır alçalırlar alçalırsan
+78	7078	medalyon	medalyonda medalyondakı medalyondan medalyonla medalyonlar medalyonlarda medalyonlardakı medalyonlardır medalyonlarla medalyonların medalyonu medalyonumu medalyonun
+79	7079	xromosom	xromosomda xromosomdakı xromosomla xromosomlar xromosomlarda xromosomlardakı xromosomlardır xromosomların xromosomu xromosomun
+80	7080	vahidlik	vahidliyi vahidliyidir vahidliyində vahidliyindədir vahidliyini vahidliyinin vahidliyinə
+81	7081	qurdalamaq	qurdaladım qurdalamaqla qurdalamasından qurdalamayaq qurdalamağa qurdalamırlar qurdalamırıq qurdalan qurdalandı qurdalandım qurdalanmaqdan qurdalanmağa qurdalanmağımı qurdalanmağımıza qurdalanmağının qurdalanmır qurdalanıb qurdalanırdılar qurdalasalar qurdalasan qurdalasın qurdalayanda qurdalayandan qurdalayaraq qurdalayıb qurdalayın qurdalayırlar
+82	7082	kalium	kaliumla kaliumun
+83	7083	arbitraj	arbitraja arbitrajdır arbitrajla arbitrajlardan arbitrajı arbitrajın arbitrajına
+84	7084	yağlamaq	yağla yağladıqdan yağladıqları yağladığımız yağlama yağlamadır yağlamanın yağlamaqda yağlamaya yağlamayın yağlamağa yağlamağı yağlandıqdan yağlandığı yağlanma yağlanmalıdır yağlanmanı yağlanmanın yağlanması yağlanmasında yağlanmasını yağlanmasının yağlanmaya yağlanmağı yağlanmış yağlanıb yağlanılmaması yağlanılır yağlanır yağlanırdı yağlasan yağlasınlar yağlayıb yağlayın yağlayır yağlayırlar yağlayırsınız yağlayırıq
+85	7085	intonasiya	intonasiyadır intonasiyalar intonasiyalarla intonasiyaları intonasiyanı intonasiyanın intonasiyası intonasiyasına
+86	7086	qanqaraldıcı	qanqaraldıcıdır
+87	7087	həmmüəllif	həmmüəllifi həmmüəllifidir həmmüəllifiyəm həmmüəlliflə həmmüəlliflər həmmüəllifləri həmmüəlliflərindən həmmüəlliflərindəndi həmmüəlliflərindəndir həmmüəlliflərlə
+88	7088	qəbirstanlıq	qəbirstanlıqda qəbirstanlıqdakı qəbirstanlıqdır qəbirstanlıqla qəbirstanlığa qəbirstanlığı qəbirstanlığıdır qəbirstanlığın qəbirstanlığına qəbirstanlığında qəbirstanlığındadır qəbirstanlığındakı
+89	7089	gümrah	gümrahdır gümrahdırlar
+90	7090	embrion	embrionduq embrionlar embrionları embrionun embrionunun
+91	7091	onuncu	onuncudur onuncun onuncusu onuncusudur onuncuya
+92	7092	ucuzluq	ucuzluqdu ucuzluqdur ucuzluğa ucuzluğu ucuzluğuna
+93	7093	leqallaşmaq	leqallaşanda leqallaşaraq leqallaşdıqdan leqallaşdıra leqallaşdıracaq leqallaşdıracaqdı leqallaşdıran leqallaşdırdı leqallaşdırdılar leqallaşdırma leqallaşdırmağa leqallaşdırıb leqallaşdırıblar leqallaşdırıla leqallaşdırılandan leqallaşdırıldı leqallaşdırıldığını leqallaşdırılmalıdır leqallaşdırılmalıdırmı leqallaşdırılmamış leqallaşdırılması leqallaşdırılmasına leqallaşdırılmasında leqallaşdırılmasından leqallaşdırılmasını leqallaşdırılmasının leqallaşdırılmış leqallaşdırılsa leqallaşdırılıb leqallaşdırılır leqallaşdırır leqallaşdırırlar leqallaşdığı leqallaşma leqallaşması leqallaşmasıdır leqallaşmasına leqallaşmasında leqallaşmağa leqallaşıb
+94	7094	kaman	kamana kamanda kamandan kamandası kamandır kamanla kamanlarda kamanlardan kamanlarla kamanların kamanı kamanın kamanına kamanını kamanının
+95	7095	neytron	neytronla neytronlar neytronlardan neytronlardır neytronlarla neytronları neytronların neytronun
+96	7096	bağçılıq	bağçılıqda bağçılıqdır bağçılıqla
+97	7097	xəfiyyə	xəfiyyədir xəfiyyədən xəfiyyələr xəfiyyələrdən xəfiyyələri xəfiyyələrin xəfiyyələrindən xəfiyyələrinin xəfiyyələrinə xəfiyyələrə xəfiyyəni xəfiyyənin xəfiyyəsi xəfiyyəsidir xəfiyyəsinə xəfiyyəyə
+98	7098	düzülüş	düzülüşdə düzülüşdən düzülüşlə düzülüşləri düzülüşlərin düzülüşlərində düzülüşlərindəki düzülüşlərini düzülüşlərlə düzülüşü düzülüşün düzülüşündə düzülüşündəki düzülüşündən düzülüşünü düzülüşünün düzülüşünə düzülüşə
+99	7099	sink	sinkdir sinkdən sinki sinkin sinklə sinkləmə
+100	7100	rəiyyət	rəiyyətdir rəiyyəti rəiyyətik rəiyyətin rəiyyətiyik rəiyyətlə rəiyyətə

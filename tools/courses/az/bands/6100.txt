@@ -1,100 +1,100 @@
-1	6001	hikmətli	
-2	6002	gəmirmək	gəmir gəmirib gəmirir gəmirirdi gəmirirdilər gəmirirlər gəmirmirlər gəmirmişdir gəmirməyə gəmirə gəmirə-gəmirə gəmirən gəmirərək
-3	6003	arxayınlıq	arxayınlıqları arxayınlığa arxayınlığı arxayınlığımızdan arxayınlığın arxayınlığında arxayınlığının
-4	6004	mütəəssir	
-5	6005	morfologiya	morfologiyada morfologiyalarında morfologiyanın morfologiyası morfologiyasına morfologiyasında morfologiyasını morfologiyasının morfologiyaya
-6	6006	xurafat	xurafatlar xurafatı
-7	6007	şirk	şirkdən şirki şirkin şirkə
-8	6008	klaviş	klavişdə klavişdən klavişi klavişin klavişindən klavişini klavişinin klavişlər klavişlərdə klavişləri klavişlərin klavişlərində klavişlərinin klavişlərinə klavişlərə klavişə
-9	6009	havadarlıq	havadarlıqda havadarlığı havadarlığın havadarlığını
-10	6010	antigen	antigeni antigenin antigenini antigeninin antigeninə antigenlər antigenləri antigenlərin antigenlərini antigenlərinin antigenlərə antigenə
-11	6011	qızlıq	qızlıqda qızlığa qızlığı qızlığında qızlığını qızlığının
-12	6012	eyn	eynim eynimi eynimizi eynimə eynin eynində eynini eyninin eyninə eynə
-13	6013	baldır	baldıra baldırda baldırdan baldırlar baldırlarda baldırları baldırlarında baldırlarının baldırı baldırın baldırına baldırında baldırını baldırının baldırınıza
-14	6014	çuqun	çuquna çuqundan çuqunlar çuqunlardan çuqunların çuqunu çuqunun
-15	6015	farsdilli	farsdillilərin
-16	6016	tuğ	tuğa tuğda tuğdan tuğları tuğu tuğun tuğunu
-17	6017	şu	şuma şumda şumdan şumu şumun şun şuna şunu şunun şuya
-18	6018	əlcəzairli	əlcəzairlilər əlcəzairliləri əlcəzairlilərin əlcəzairlilərə əlcəzairlini əlcəzairlinin
-19	6019	yuvarlaq	
-20	6020	qaynaqçı	qaynaqçılar qaynaqçılardan qaynaqçıları qaynaqçıların qaynaqçını qaynaqçısı
-21	6021	axsamaq	axsa axsadıqları axsama axsamaz axsaya-axsaya axsayacaqdı axsayan axsayaraq axsayıb axsayır axsayırdı axsayırıq
-22	6022	individual	
-23	6023	bozumtul	
-24	6024	qalay	qalaya qalaydan qalaylara qalayı qalayın
-25	6025	qitələrarası	
-26	6026	süita	süitada süitalar süitaları süitaların süitalarında süitalarının süitanı süitanın süitası süitasında süitasını süitasının süitaya
-27	6027	kal	
-28	6028	qeyri-mümkünlük	qeyri-mümkünlüyü qeyri-mümkünlüyünü qeyri-mümkünlüyünün qeyri-mümkünlüyünə
-29	6029	bələmək	bələ bələdi bələdik bələməyə bələyib bələyərək
-30	6030	qaraqalpaq	qaraqalpaqlar qaraqalpaqlara qaraqalpaqlarda qaraqalpaqlardan qaraqalpaqların
-31	6031	doğmalaşmaq	doğmalaşan doğmalaşdı doğmalaşma doğmalaşmaya doğmalaşmısan doğmalaşmış doğmalaşmışdı doğmalaşmışdıq doğmalaşıb doğmalaşır doğmalaşırdı doğmalaşırlar doğmalaşırsan
-32	6032	azman	azmanlarını azmanı
-33	6033	ovsunlamaq	ovsunla ovsunladı ovsunlama ovsunlamalıydı ovsunlamışdı ovsunlasınlar ovsunlaya ovsunlayacaq ovsunlayacaqsınız ovsunlayan ovsunlayaraq ovsunlayıb ovsunlayır ovsunlayırdı
-34	6034	yoğurmaq	yoğuran yoğurar yoğuraraq yoğurdu yoğurdum yoğurduqca yoğurma yoğurmamalıyıq yoğurmaya yoğurub yoğurun yoğururam yoğururdu yoğururdular yoğururlar yoğururmuş yoğurursan
-35	6035	çomaq	çomaqdan çomaqlarını çomağı çomağım çomağımı çomağın çomağına çomağından çomağını çomağının
-36	6036	çömçə	çömçədən çömçələr çömçələrinin çömçəni çömçənin çömçəsi çömçəsini çömçəsinə çömçəyə
-37	6037	mühafizəkarlıq	mühafizəkarlıqda mühafizəkarlıqdan mühafizəkarlığa mühafizəkarlığı mühafizəkarlığın mühafizəkarlığına mühafizəkarlığını mühafizəkarlığının
-38	6038	oraq	oraqda oraqdan oraqlar oraqlara oraqlardan oraqları oraqların orağa orağı orağın orağını
-39	6039	neyçün	
-40	6040	mütəşəkkillik	mütəşəkkillikdə mütəşəkkillikləri mütəşəkkilliyi mütəşəkkilliyin mütəşəkkilliyini mütəşəkkilliyinin mütəşəkkilliyinə mütəşəkkilliyə
-41	6041	axtaçı	axtaçıda axtaçılar axtaçıların axtaçısı
-42	6042	qırtlaq	qırtlaqda qırtlaqdan qırtlağa qırtlağı qırtlağın qırtlağında qırtlağından qırtlağınızı
-43	6043	prestij	prestiji prestijini prestijinə prestijləri prestijə
-44	6044	qari	qarilər qarilərdən qarilərindən qarin qarini qarinin
-45	6045	altun	altuna altunun
-46	6046	iffət	iffəti iffətin iffətini iffətlərini
-47	6047	ortancıl	ortancıla ortancılı ortancılın
-48	6048	sıyıq	sıyıqda sıyıqdan sıyıqlar sıyıqlara sıyıqları sıyıqların sıyığa sıyığı sıyığın sıyığına
-49	6049	şimal-şərqi	
-50	6050	qıcqırmaq	qıcqıra qıcqıran qıcqırma qıcqırmış qıcqırsa qıcqırıb qıcqırır qıcqırırdı
-51	6051	epilepsiya	epilepsiyada epilepsiyadan epilepsiyaları epilepsiyanı epilepsiyanın epilepsiyası epilepsiyaya
-52	6052	cökə	cökədən cökəni cökənin cökəsi cökəsini cökəyə
-53	6053	rişxənd	rişxəndlərinə rişxəndə
-54	6054	fərasətli	
-55	6055	tərbiyələndirmək	tərbiyələndirdi tərbiyələndirib tərbiyələndirir tərbiyələndirirdi tərbiyələndirmişdir tərbiyələndirmə tərbiyələndirməlidir tərbiyələndirməliyik tərbiyələndirməyin tərbiyələndirməyə tərbiyələndirsin tərbiyələndirsə tərbiyələndirə
-56	6056	ərən	ərəni ərənin ərənlər ərənləri ərənlərin ərənlərini ərənlərinin ərənlərə ərənə
-57	6057	səksəkə	səksəkədə səksəkəyə
-58	6058	ana-bacı	ana-bacılar ana-bacıları ana-bacılarımın ana-bacılarımız ana-bacılarımızdan ana-bacılarımızı ana-bacılarımızın ana-bacılarını ana-bacımız ana-bacısı ana-bacısına ana-bacısından ana-bacısını ana-bacısının
-59	6059	qayış	qayışa qayışdan qayışlar qayışlarda qayışları qayışların qayışı qayışımın qayışın qayışına qayışının
-60	6060	cismən	
-61	6061	xələc	xələcdə xələci xələclər xələclərin
-62	6062	amfiteatr	amfiteatrda amfiteatrdan amfiteatrlar amfiteatrlarda amfiteatrlardan amfiteatrları amfiteatrların amfiteatrlarından amfiteatrı amfiteatrın amfiteatrında amfiteatrını amfiteatrının
-63	6063	it-bat	it-bata
-64	6064	rüblük	
-65	6065	yerkökü	yerköküdən yerkökülər yerkökündən yerkökünü yerkökünün
-66	6066	vaqe	
-67	6067	atəşpərəstlik	atəşpərəstlikdə atəşpərəstlikdən atəşpərəstliyi atəşpərəstliyin atəşpərəstliyə
-68	6068	sallaq	
-69	6069	uvertüra	uvertürada uvertüralar uvertüraları uvertüralarının uvertüranın uvertürası uvertürasında uvertürasını uvertürasının
-70	6070	vəftiz	vəftizdən vəftizi vəftizin vəftizində vəftizindən vəftizə
-71	6071	plaş	plaşa plaşda plaşlar plaşların plaşlarının plaşı plaşımda plaşımı plaşımızın plaşın plaşına plaşını plaşının
-72	6072	şəkərbura	şəkərburada şəkərburaların şəkərburanın şəkərburası şəkərburaya
-73	6073	bozarmaq	bozara-bozara bozaran bozararaq bozardı bozarmış bozarsa bozarıb bozarır bozarırdı
-74	6074	qoxumaq	qoxumamaq qoxusa qoxusalar qoxuya qoxuyan qoxuyaram
-75	6075	yüngülvari	
-76	6076	mehtər	mehtərdən mehtəri mehtərin mehtərinə mehtərlər mehtərlərin mehtərlərinə mehtərlərə mehtərə
-77	6077	hidroliz	hidrolizdən hidrolizi hidrolizin hidrolizində hidrolizindən hidrolizini hidrolizinə hidrolizə
-78	6078	tövhid	tövhiddə tövhidi tövhidin tövhidə
-79	6079	lağlağı	lağlağıdan lağlağılara lağlağıları lağlağını lağlağıya
-80	6080	papiros	papirosa papirosdan papiroslar papirosları papirosu papirosun papirosuna papirosunun
-81	6081	üzgüçü	üzgüçülər üzgüçüləri üzgüçülərindən üzgüçünün üzgüçüsü üzgüçüsündən
-82	6082	oğulluq	oğulluqdan oğulluqları oğulluğa oğulluğu oğulluğuna oğulluğunun
-83	6083	məhşər	
-84	6084	sonbeşik	sonbeşikləri sonbeşiyi sonbeşiyin sonbeşiyə
-85	6085	el-oba	el-obanı
-86	6086	qundaq	qundaqda qundaqları qundaqlarının qundağa qundağı qundağın qundağına qundağını
-87	6087	qaloş	qaloşa qaloşda qaloşdan qaloşları qaloşlarını qaloşu
-88	6088	mıx	mıxa mıxda mıxdan mıxlar mıxları mıxlarından mıxı mıxın
-89	6089	kardioloq	kardioloqa kardioloqlar kardioloqları kardioloqların kardioloqlarının kardioloqu kardioloqun
-90	6090	alagöz	
-91	6091	yavan	
-92	6092	mamır	mamırda mamırdan mamırlar mamırlara mamırlarda mamırlardan mamırları mamırların mamırlarının mamırı mamırın
-93	6093	uluslararası	
-94	6094	natamamlıq	natamamlığı natamamlığına natamamlığında natamamlığını natamamlığının
-95	6095	qarabasma	qarabasmalar qarabasmalara qarabasmalardan qarabasmaları qarabasmaların qarabasmalarında qarabasmalarından qarabasmalarının qarabasmanı qarabasmanın qarabasmasını qarabasmaya
-96	6096	qaçağan	qaçağanda qaçağanlar qaçağanların qaçağanlarını qaçağanı qaçağanın
-97	6097	qənaətcil	
-98	6098	qarağac	qarağacdan qarağaclar qarağacların qarağacı qarağacın
-99	6099	cücərti	cücərtilər cücərtilərdə cücərtilərdən cücərtiləri cücərtilərin cücərtilərindən cücərtilərini cücərtilərinin cücərtilərinə cücərtini cücərtisini
-100	6100	təkzibedilməz	
+1	6001	elektorat	elektorata elektoratdan elektoratla elektoratı elektoratıdır elektoratın elektoratına elektoratını elektoratının
+2	6002	şücaət	şücaətdir şücaəti şücaətidir şücaətin şücaətindən şücaətini şücaətinə şücaətlə şücaətlər şücaətlərdən şücaətləri şücaətlərə şücaətə
+3	6003	düzlük	düzlükdür düzlüklə düzlüyü düzlüyün düzlüyünə düzlüyə
+4	6004	imperialist	imperialistik imperialistlər imperialistləri imperialistlərin imperialistlərinin imperialistlərlə
+5	6005	krater	kraterdir kraterdə kraterdən krateri krateridir kraterin kraterində kraterindən kraterini kraterinin kraterinə kraterlə kraterlər kraterləri kraterlərin kraterlərinin kraterlərlə kraterə
+6	6006	presedent	presedentdir presedentdən presedenti presedentin presedentindən presedentini presedentlə presedentlər presedentləri presedentlərini presedentlərinə presedentlərə presedentə
+7	6007	raund	raundda raunddaca raunddakı raunddan raundla raundlar raundlarda raunduna raundunda raundundan raundunu raundunun
+8	6008	növbətçi	növbətçiləri növbətçinin növbətçisi növbətçisimi
+9	6009	intriqa	intriqalar intriqalara intriqalarda intriqalardan intriqalarla intriqaları intriqaların intriqanı intriqanın intriqası intriqaya
+10	6010	planlı	planlıdır
+11	6011	intensivlik	intensivlikdə intensivlikdəki intensivliklə intensivliyi intensivliyidir intensivliyin intensivliyində intensivliyindən intensivliyini intensivliyinin intensivliyinə
+12	6012	kvota	kvotadan kvotalar kvotaları kvotalarının kvotanı kvotanın kvotası kvotasına kvotasını kvotasının kvotaya kvotayla
+13	6013	əhatəli	əhatəlidir
+14	6014	qabartmaq	qabarta qabartdı qabartdıqlarına qabartdığı qabartdığına qabartma qabartmada qabartmadıq qabartmadığını qabartmalar qabartmalarda qabartmalarla qabartmaları qabartmaların qabartmalarından qabartmalı qabartmalıdır qabartmalıdırlar qabartmamalı qabartmamalıyıq qabartmamaq qabartmaması qabartmamışam qabartmanın qabartmaqda qabartmaqdadır qabartmaqdan qabartmaqdansa qabartmaqdır qabartmaqla qabartması qabartmasıdır qabartmasında qabartmasındakı qabartmasından qabartmasını qabartmasının qabartmayan qabartmazdı qabartmağa qabartmağı qabartmağımızın qabartmır qabartmırdı qabartmırdım qabartmırıq qabartmış qabartmışam qabartmışdı qabartmışdılar qabartmışdıq qabartmışdır qabartsa qabartsaydınız qabartsın
+15	6015	dispanser	dispanserdə dispanserdəki dispanserdən dispanseri dispanserin dispanserində dispanserinin dispanserinə dispanserlərə dispanserə
+16	6016	kafedral	kafedrala kafedralda kafedraldakı kafedraldır kafedralı kafedralıdır kafedralın kafedralında kafedralındakı kafedralının
+17	6017	buxarlanmaq	buxarlana buxarlanacaq buxarlanan buxarlanana buxarlanar buxarlanaraq buxarlandı buxarlandıqda buxarlandıqdan buxarlandıraraq buxarlandırma buxarlandırmaqla buxarlandırmasının buxarlandırıldığı buxarlandırılması buxarlandırılmasına buxarlandırılmasından buxarlandırılıb buxarlandırılır buxarlandırır buxarlandırırlar buxarlandığı buxarlandığından buxarlanma buxarlanmadan buxarlanmadır buxarlanmalardan buxarlanmaları buxarlanmalı buxarlanmanı buxarlanmanın buxarlanmaqla buxarlanması buxarlanmasıdır buxarlanmasına buxarlanmasını buxarlanmasının buxarlanmaya buxarlanmayacaq buxarlanmağa buxarlanmağına buxarlanmır buxarlanmış buxarlanmışdır buxarlanıb buxarlanır buxarlanırdı buxarlanırlar
+18	6018	inamlı	inamlıdır inamlıdırlar inamlısınız inamlıyam
+19	6019	qrunt	qruntda qruntdakı qruntdan qruntla qruntlar qruntun
+20	6020	əmanətçi	əmanətçilər əmanətçiləri əmanətçilərin əmanətçilərinin əmanətçilərinə əmanətçilərlə əmanətçilərə əmanətçinin əmanətçisi əmanətçiyə
+21	6021	rıçaq	rıçaqdır rıçaqla rıçaqlar rıçaqlara rıçaqlardan rıçaqları rıçaqların rıçaqlarına rıçaqlarından rıçaqlarını rıçaqlarının rıçaqı rıçağı rıçağıdır
+22	6022	yasaqlamaq	yasaqladı yasaqladılar yasaqladıq yasaqladıqlarından yasaqladığı yasaqladığını yasaqlama yasaqlamalarının yasaqlamaqla yasaqlaması yasaqlamasına yasaqlamasından yasaqlamağa yasaqlamır yasaqlamış yasaqlamışdı yasaqlamışsa yasaqlanacaq yasaqlanan yasaqlananda yasaqlanandan yasaqlandı yasaqlandığı yasaqlandığından yasaqlandığını yasaqlanmalı yasaqlanmaması yasaqlanması yasaqlanmasına yasaqlanmasını yasaqlanmış yasaqlanmışam yasaqlanmışdı yasaqlanmışdır yasaqlansa yasaqlansın yasaqlanıb yasaqlanır yasaqlanırdı yasaqlasın yasaqlasınlar yasaqlayan yasaqlayanda yasaqlayardılar yasaqlayıb yasaqlayıblar yasaqlayır yasaqlayırdı yasaqlayırlar yasaqlayırsansa yasaqlayırsınız
+23	6023	teleskop	teleskopda teleskopdan teleskopdur teleskopla teleskoplar teleskoplarda teleskoplardır teleskoplarla teleskopları teleskopların teleskoplarını teleskoplarıyla teleskopu teleskopun teleskopundan teleskopunu teleskopunun
+24	6024	təhlilçi	təhlilçilər təhlilçilərdən təhlilçiləri təhlilçilərin təhlilçilərə təhlilçinin təhlilçisi təhlilçisinin
+25	6025	küp	küpdə küpdəcə küpdəkilər küpdən küplər küplərdə küpləri küplərin küplərini küplərinin küplərə küpü küpün küpünün küpə küpədən küpələr küpələrlə küpənin
+26	6026	qarant	qarantdır qarantlar qarantlarından qarantı qarantıdır qarantına
+27	6027	lyuk	lyukdur lyukla lyuklar lyukun
+28	6028	keyf	keyfimi keyfini
+29	6029	şüalanma	şüalanmadan şüalanmadır şüalanmanın şüalanması şüalanmasıdır şüalanmasına şüalanmasının şüalanmaya
+30	6030	tərpətmək	tərpət tərpətdi tərpətdikdə tərpətdilər tərpətdim tərpətdiyi tərpətmir tərpətmirik tərpətmişdi tərpətmə tərpətmədən tərpətməkdir tərpətməklə tərpətməli tərpətməlidir tərpətməməlidir tərpətməsi tərpətməsinə tərpətməyib tərpətməyin tərpətməyə tərpətməyəcək tərpətməyəcəyini tərpətməyən tərpətsin tərpətsə tərpətsək tərpətsələr
+31	6031	əzbər	əzbərdi əzbərdir əzbərdən əzbəri əzbəridir əzbərinə əzbəriydi əzbərləri əzbərə
+32	6032	sulamaq	sula suladı suladım suladıq suladıqca suladıqdan suladığı suladığını sulama sulamada sulamadan sulamadığı sulamalarının sulamanın sulaması sulamasın sulamasında sulamağa sulamağı sulamağından sulamırlar sulamısan sulamış sulan sulana sulanacaq sulanan sulananlara sulanardı sulandı sulandıqdan sulanmadığından sulanmalı sulanmalıdır sulanmaq sulanması sulanmasın sulanmasında sulanmasını sulanmasının sulanmaya sulanmayıb sulanmayıbsa sulanmış sulansın sulanır sulasın sulat sulaya sulayacaq sulayacaqlar sulayacaqsa sulayan sulayanı sulayar sulayarıq sulayıb sulayıblar sulayın sulayır sulayırdı sulayırdılar sulayırdım sulayırlar sulayırmış sulayırıq
+33	6033	aktuallaşmaq	aktuallaşa aktuallaşacaq aktuallaşacağını aktuallaşan aktuallaşanda aktuallaşandan aktuallaşar aktuallaşaraq aktuallaşardı aktuallaşdı aktuallaşdıqca aktuallaşdıra aktuallaşdıracaq aktuallaşdıran aktuallaşdıraq aktuallaşdıraraq aktuallaşdırdı aktuallaşdırma aktuallaşdırmanı aktuallaşdırması aktuallaşdırmışdı aktuallaşdırsaq aktuallaşdırıb aktuallaşdırılan aktuallaşdırılması aktuallaşdırılır aktuallaşdırılırdı aktuallaşdırır aktuallaşdırırdı aktuallaşdığı aktuallaşma aktuallaşmaması aktuallaşmaqda aktuallaşmaqdadır aktuallaşması aktuallaşmasın aktuallaşmasına aktuallaşmasında aktuallaşmasından aktuallaşmasını aktuallaşmasının aktuallaşmış aktuallaşmışdı aktuallaşmışdır aktuallaşıb aktuallaşır
+34	6034	məğz	məğzi məğzin məğzində məğzindəki məğzindən məğzini məğzinin məğzinə
+35	6035	brifinq	brifinqdə brifinqdəki brifinqi brifinqlər brifinqləri
+36	6036	kooperativ	kooperativi kooperativin kooperativində kooperativinin kooperativinə kooperativlər kooperativləri kooperativləridir kooperativlərin kooperativlərinin kooperativə
+37	6037	qastrol	qastrola qastrolda qastroldan qastrollar qastrollara qastrollarda qastrollarla qastrolları qastrolu
+38	6038	kontingent	kontingentdi kontingentdə kontingentdən kontingenti kontingentidir kontingentin kontingentini kontingentinin kontingentinə kontingentlə kontingentə
+39	6039	makiyaj	makiyaja makiyajdan makiyajla makiyajlar
+40	6040	kansler	kansleri kansleridir kanslerin kanslerinin kanslerlə
+41	6041	profilaktik	profilaktiki
+42	6042	konsorsium	konsorsiuma konsorsiumda konsorsiumdakı konsorsiumdur konsorsiumla konsorsiumu konsorsiumun konsorsiumuna konsorsiumunun konsorsiumunundur
+43	6043	penalti	penaltidən penaltilər penaltilərdə penaltilərlə penaltilərə penaltini penaltinin penaltiylə penaltiyə
+44	6044	lovğalanmaq	lovğalana lovğalanan lovğalananda lovğalanaraq lovğalanardı lovğalanardıq lovğalandın lovğalandığı lovğalanmamalı lovğalanması lovğalanmaz lovğalanmağa lovğalanmağı lovğalanmağın lovğalanıb lovğalanın lovğalanır lovğalanırdı
+45	6045	plüralizm	plüralizmdir plüralizmdən plüralizmi plüralizmin plüralizmini plüralizminin plüralizminə plüralizmə
+46	6046	hakimlik	hakimlikdi hakimlikdən hakimliklə hakimliyi hakimliyidir hakimliyim hakimliyin hakimliyindən hakimliyini hakimliyinin hakimliyinə hakimliyə
+47	6047	əbədiləşdirmək	əbədiləşdirdi əbədiləşdirdik əbədiləşdirdilər əbədiləşdirdiyi əbədiləşdirib əbədiləşdiriblər əbədiləşdirildi əbədiləşdirildiyini əbədiləşdirilib əbədiləşdiriliblər əbədiləşdirilir əbədiləşdirilmiş əbədiləşdirilmişdi əbədiləşdirilmişdir əbədiləşdirilməlidir əbədiləşdirilməməsindən əbədiləşdirilməsi əbədiləşdirilməsindən əbədiləşdirilməsini əbədiləşdirilməsinin əbədiləşdirilməsinə əbədiləşdirilməyib əbədiləşdirilsin əbədiləşdiriləcək əbədiləşdiriləcəyini əbədiləşdirilərək əbədiləşdirir əbədiləşdirirdi əbədiləşdirirlər əbədiləşdirmiş əbədiləşdirmişdi əbədiləşdirmişdir əbədiləşdirmişik əbədiləşdirmişlər əbədiləşdirməkdə əbədiləşdirməklə əbədiləşdirməli əbədiləşdirməliyik əbədiləşdirməmişik əbədiləşdirməsi əbədiləşdirməsini əbədiləşdirməyib əbədiləşdirməyə əbədiləşdirməyək əbədiləşdirə əbədiləşdirəcək əbədiləşdirən əbədiləşdirənlər
+48	6048	dürmək	dürməkdə dürməklər dürməklərinin dürməyi dürməyin dürməyində dürüb dürüm dürür dürən
+49	6049	jilet	jileti jiletin jiletləri jiletlərə
+50	6050	sintetik	sintetikdir
+51	6051	faktura	fakturadır fakturanı fakturanın fakturası fakturasını fakturaya
+52	6052	legitim	legitimdir
+53	6053	lif	lifdir lifdən lifi lifin lifindən lifiylə liflə liflər liflərdir liflərdən lifləri liflərin liflərindən liflərini liflərinin liflərlə
+54	6054	sənədləşmə	sənədləşmədə sənədləşmədəki sənədləşmələr sənədləşmələri sənədləşməni sənədləşmənin sənədləşməsi sənədləşməsində sənədləşməyə
+55	6055	əsəbləşir	əsəbləşirdi əsəbləşirdilər əsəbləşirdim əsəbləşirəm
+56	6056	təbil	təbili təbilidir təbilindən təbilinin təbilinə
+57	6057	xülasə	xülasədə xülasələr xülasələrlə xülasəsi xülasəsidir xülasəsini xülasəsinə
+58	6058	melodiya	melodiyada melodiyadakı melodiyadır melodiyalar melodiyalardan melodiyalardır melodiyalarla melodiyaları melodiyaların melodiyalarını melodiyalarıyla melodiyanı melodiyanın melodiyası melodiyasıdır melodiyasında melodiyasındadır melodiyasındakı melodiyasından melodiyasını melodiyasının melodiyaya melodiyayla
+59	6059	kapitalist	kapitalistdir kapitalistik kapitalistin kapitalistlər kapitalistlərdi kapitalistlərdir kapitalistləri kapitalistlərin
+60	6060	gəmiçilik	gəmiçilikdir gəmiçilikdə gəmiçiliklə gəmiçiliyi gəmiçiliyin gəmiçiliyinin gəmiçiliyinə gəmiçiliyə
+61	6061	qəzetçi	qəzetçidir qəzetçilər qəzetçilərdən qəzetçiləri qəzetçilərik qəzetçilərin qəzetçilərinin qəzetçilərlə qəzetçilərə qəzetçini qəzetçinin qəzetçiyə
+62	6062	tanker	tankerdə tankerdəki tankeri tankerin tankerini tankerinin tankerinə tankerlə tankerlər tankerlərdən tankerləri tankerləridir tankerlərin tankerlərindən tankerlərini tankerlərinin tankerlərlə tankerlərə tankerə
+63	6063	maariflənmək	maariflən maarifləndikcə maarifləndilər maarifləniblər maariflənin maariflənir maariflənmiş maariflənmə maariflənmədə maariflənmədən maariflənməlisən maariflənmələr maariflənməmiş maariflənməni maariflənmənin maariflənməsi maariflənməsidir maariflənməsində maariflənməsindən maariflənməsini maariflənməsinin maariflənməsinə maariflənməyin maariflənməyə maariflənsin maariflənək maariflənən
+64	6064	tələbəlik	tələbəlikdən tələbəliklə tələbəliyin
+65	6065	adaptasiya	adaptasiyanın adaptasiyası adaptasiyasıdır adaptasiyasına adaptasiyasında adaptasiyasını adaptasiyasının adaptasiyayla
+66	6066	ticarətçi	ticarətçilər ticarətçilərdir ticarətçilərdən ticarətçiləri ticarətçilərin ticarətçilərlə ticarətçilərə ticarətçinin ticarətçiyə ticarətçiyəm
+67	6067	məcmu	məcmudur məcmusu məcmusudur məcmusuna məcmusundan məcmusunu
+68	6068	ikimərtəbəli	ikimərtəbəlidir
+69	6069	patriarx	patriarxla patriarxları patriarxların patriarxı patriarxıdır patriarxın patriarxına patriarxının
+70	6070	qəbahət	qəbahətdir qəbahətdirmi qəbahəti qəbahətim qəbahətindən qəbahətləri qəbahətmi qəbahətə
+71	6071	fontan	fontana fontandır fontanlar fontanlara fontanlardan fontanları fontanların fontanlarının fontanı fontanım fontanın
+72	6072	vəqf	vəqfi vəqfidir vəqfin vəqfindən vəqfini vəqfinin vəqfinə vəqflər vəqflərin vəqflərinin vəqfə
+73	6073	əziyyətli	əziyyətlidir
+74	6074	sahiblənmək	sahibləndi sahibləndik sahibləndikləri sahibləndilər sahibləndiyi sahibləndiyini sahiblənib sahibləniblər sahiblənilmişdir sahiblənilə sahiblənir sahiblənirik sahiblənirlər sahiblənmiş sahiblənmişdi sahiblənmişdir sahiblənmişik sahiblənmişlər sahiblənmə sahiblənməkdən sahiblənməliyik sahiblənmələri sahiblənməmiş sahiblənməmişik sahiblənmənin sahiblənməsi sahiblənməsindən sahiblənməsini sahiblənməsinin sahiblənməsinə sahiblənməyin sahiblənməyə sahiblənsə sahiblənə sahiblənəcək sahiblənəcəklər sahiblənəcəyi sahiblənəcəyik sahiblənən sahiblənəndən sahiblənənlər sahiblənərək
+75	6075	aşqar	aşqardır aşqarla aşqarlar aşqarlardan aşqarlarla aşqarları aşqarların aşqarlarının aşqarı aşqarıdır aşqarın aşqarının
+76	6076	ehtiyatsızlıq	ehtiyatsızlıqdan ehtiyatsızlıqdır ehtiyatsızlığa ehtiyatsızlığı ehtiyatsızlığın ehtiyatsızlığından
+77	6077	interyer	interyerdə interyerdəki interyeri interyeridir interyerin interyerində interyerindəki interyerini interyerinin interyerinə interyerlə interyerlərdə interyerləri interyerlərin interyerlərinin interyerlərinə interyerə
+78	6078	bəd	bəddi
+79	6079	əsəbləşdirmək	əsəbləşdirdi əsəbləşdirdiyi əsəbləşdirdiyini əsəbləşdirib əsəbləşdirir əsəbləşdirirdi əsəbləşdirirlər əsəbləşdirmişdilər əsəbləşdirmə əsəbləşdirməsinə əsəbləşdirməyi əsəbləşdirməyib əsəbləşdirməyə əsəbləşdirsəniz əsəbləşdirən
+80	6080	əməliyyatçı	əməliyyatçılar əməliyyatçılara əməliyyatçılardan əməliyyatçılardır əməliyyatçılarla əməliyyatçıları əməliyyatçıların əməliyyatçılarının əməliyyatçının əməliyyatçısı əməliyyatçısıdır
+81	6081	dişli	dişlidir
+82	6082	işarələmək	işarələdiyi işarələdiyiniz işarələmirlər işarələmə işarələmədə işarələmələr işarələmələrdən işarələmələrindən işarələmələrlə işarələmənin işarələməsi işarələməsini işarələməsinə işarələməyə işarələndikdən işarələndiyi işarələnib işarələnibmiş işarələnir işarələnirdi işarələnirlər işarələnmiş işarələnmişdi işarələnmişdilər işarələnmişdir işarələnmə işarələnmədən işarələnməmiş işarələnməni işarələnməsi işarələnməsində işarələnməsinə işarələnməyib işarələnə işarələnən işarələnərək işarələyib işarələyin işarələyir işarələyirdilər işarələyirlər işarələyə işarələyək işarələyən işarələyəndə işarələyərək
+83	6083	dirijor	dirijora dirijordur dirijorla dirijorlar dirijorlardan dirijorların dirijoru dirijorudur dirijorun
+84	6084	zərb	zərbi zərbindən zərblə
+85	6085	psixopat	psixopatdır psixopatlar psixopatlarla
+86	6086	tablet	tableti tabletlər tabletlərdə tabletlərdəki tabletləri
+87	6087	qarnizon	qarnizona qarnizonda qarnizondakı qarnizonla qarnizonlar qarnizonları qarnizonlarını qarnizonu qarnizonun qarnizonuna qarnizonunda qarnizonundakı qarnizonunu qarnizonunun
+88	6088	mundial	mundiala mundialda mundialdakı mundialdan mundialsa mundialı mundialın mundialında mundialının
+89	6089	sovxoz	sovxoza sovxozda sovxozdakı sovxozla sovxozlar sovxozların sovxozu sovxozun sovxozuna sovxozunda sovxozundakı sovxozunun
+90	6090	cəzbedici	cəzbedicidir
+91	6091	əsginas	əsginasa əsginasda əsginasdakı əsginasdır əsginaslar əsginaslara əsginaslarda əsginaslardan əsginaslardır əsginaslarla əsginasları əsginasların əsginaslarının əsginası əsginasın əsginasında əsginasının əskinas əskinasdan əskinasla əskinaslar əskinaslarda əskinaslardakı əskinaslardan əskinaslardır əskinaslarla əskinasları əskinasların əskinaslarının əskinası əskinasın
+92	6092	çıxıntı	çıxıntıdır çıxıntılar çıxıntılara çıxıntılardır çıxıntılarla çıxıntıları çıxıntılarıdır çıxıntıların çıxıntılarından çıxıntılarının çıxıntının çıxıntısı çıxıntısıdır çıxıntısının çıxıntıya
+93	6093	xeyirxahlıq	xeyirxahlıqdır xeyirxahlıqla xeyirxahlığa xeyirxahlığı xeyirxahlığın xeyirxahlığına xeyirxahlığından xeyirxahlığını xeyirxahlığının
+94	6094	animasiya	animasiyada animasiyadan animasiyadır animasiyalar animasiyaları animasiyanın animasiyası animasiyasını animasiyasının
+95	6095	ensiz	ensizdir ensizdirlər
+96	6096	ongünlük	ongünlükdə ongünlükdəki ongünlüyü ongünlüyün ongünlüyündə ongünlüyündəki ongünlüyündən ongünlüyünün ongünlüyünə
+97	6097	dirəniş	dirənişdən dirənişi dirənişidir dirənişin dirənişindən dirənişini dirənişiylə dirənişlə
+98	6098	hərbiçi	hərbiçidir hərbiçilər hərbiçiləri hərbiçilərimiz hərbiçilərimizin hərbiçilərin hərbiçilərinin hərbiçilərlə hərbiçilərə hərbiçinin hərbiçisi hərbiçisidir hərbiçiyə hərbiçiyəm
+99	6099	avtomatlaşdırmaq	avtomatlaşdıran avtomatlaşdırdı avtomatlaşdırdığını avtomatlaşdırma avtomatlaşdırmanın avtomatlaşdırmaqla avtomatlaşdırması avtomatlaşdırmasına avtomatlaşdırmasının avtomatlaşdırmaya avtomatlaşdırmağa avtomatlaşdırılacaq avtomatlaşdırılacaqdır avtomatlaşdırılan avtomatlaşdırıldı avtomatlaşdırıldıqdan avtomatlaşdırıldığından avtomatlaşdırılma avtomatlaşdırılması avtomatlaşdırılmasıdır avtomatlaşdırılmasına avtomatlaşdırılmasında avtomatlaşdırılmasından avtomatlaşdırılmasını avtomatlaşdırılmasının avtomatlaşdırılmayıb avtomatlaşdırılmış avtomatlaşdırılmışdır avtomatlaşdırılıb avtomatlaşdırılıbdır avtomatlaşdırılır avtomatlaşdırır
+100	6100	mənfur	mənfurdur mənfurdurlar

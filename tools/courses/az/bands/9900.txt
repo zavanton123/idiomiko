@@ -1,0 +1,100 @@
+1	9801	folklorşünaslıq	folklorşünaslıqda folklorşünaslıqla folklorşünaslığı folklorşünaslığında
+2	9802	kapilyar	kapilyarlar kapilyarlarla kapilyarların
+3	9803	balacalaşmaq	balacalaşan balacalaşdı balacalaşdıqca balacalaşdırıb balacalaşdırılmış balacalaşdığımı balacalaşmış balacalaşmışdır balacalaşıb balacalaşır
+4	9804	təfriq	təfriqə təfriqədir
+5	9805	mümükün	mümükündür mümükünsə
+6	9806	biopsiya	biopsiyası biopsiyasıdır
+7	9807	davamsız	davamsızdır davamsızdırlar
+8	9808	yaquar	yaquara yaquarlar yaquarlara yaquarlardır yaquarlarla yaquarların yaquarı yaquarın
+9	9809	proloq	proloqa proloqda proloqdan proloqla proloqlar proloqu proloquna proloqunda proloqundan proloqunu
+10	9810	soğanaq	soğanaqdır soğanaqla soğanaqları soğanağı
+11	9811	çaydaşı	çaydaşılarından çaydaşından
+12	9812	barışmazlıq	barışmazlığı
+13	9813	krossvord	krossvordu
+14	9814	intizamsızlıq	intizamsızlığa intizamsızlığı
+15	9815	rəngsaz	rəngsazlar rəngsazlardan rəngsazı
+16	9816	subyektivlik	subyektivliyin subyektivliyə
+17	9817	əriş	ərişdən ərişi ərişin ərişlər ərişləri ərişlərin ərişə
+18	9818	sintaksis	sintaksisi sintaksisini sintaksislə
+19	9819	oxuyucu	oxuyucular oxuyucularla oxuyucuların oxuyucusu
+20	9820	möhrə	möhrədən möhrədəndir
+21	9821	polimerləşmə	polimerləşməsi polimerləşməsidir
+22	9822	termodinamika	termodinamikanın
+23	9823	bıçaqlaşma	bıçaqlaşmalar bıçaqlaşmaların bıçaqlaşmanın bıçaqlaşmaya
+24	9824	iştə	
+25	9825	çinovnik	çinovnikdir çinovnikin çinovniklər çinovnikləri çinovnikləridir çinovniklərinin çinovniklərlə
+26	9826	qırxıncı	
+27	9827	xortdan	xortdanla xortdanın
+28	9828	gəmiçi	gəmiçilər gəmiçinin
+29	9829	inandırıcılıq	inandırıcılıqla inandırıcılığı inandırıcılığını
+30	9830	spesifikası	spesifikasına spesifikasını
+31	9831	mesenat	mesenatlar
+32	9832	provaslav	provaslavdır provaslavlar
+33	9833	əncümən	əncüməni əncümənin
+34	9834	təzkirə	təzkirəsi təzkirəsində təzkirəsindəki
+35	9835	kam	kama kamda kamla kamlar kamı kamımıza kamın kamına kamını
+36	9836	dübarə	
+37	9837	gözəlləşdirilmək	gözəlləşdirildi gözəlləşdirilir gözəlləşdirilməsi gözəlləşdirilməsinə
+38	9838	təpəcik	təpəciklər təpəcikləri təpəciklərlə təpəciyinin
+39	9839	zınqırov	zınqırovla zınqırovlar zınqırovun
+40	9840	keçiş	keçişdilər keçişi keçişiylə keçişlə
+41	9841	təfsilatlı	
+42	9842	əzgil	əzgildən əzgili əzgilidir əzgilin əzgilinin
+43	9843	poruçik	poruçiki
+44	9844	neştərvari	neştərvaridir
+45	9845	friz	frizcə frizin frizlə
+46	9846	gövhər	gövhərdi gövhəri gövhərin gövhərindən gövhərinin gövhərlə gövhərlər gövhərləri gövhərlərin
+47	9847	məhf	məhfə
+48	9848	tamahkarlıq	tamahkarlıqla tamahkarlığı tamahkarlığının
+49	9849	rabitəçi	rabitəçilərin
+50	9850	inkvizisiya	inkvizisiyanın inkvizisiyası
+51	9851	mühafiz	mühafizi mühafizlər mühafizlərdən mühafizləri mühafizlərindən mühafizlərinin
+52	9852	qafil	qafildirlər qafilin qafillərə qafilsiniz qafilsən
+53	9853	barometr	barometrdir barometri barometridir barometrik barometrin barometrini barometrinin barometrinə barometrlər barometrlərdən barometrləri barometrləridir barometrlərin barometrlərə barometrə
+54	9854	metropol	metropolu
+55	9855	osminoq	osminoqa osminoqlar osminoqların osminoqu osminoqun osminoqunun
+56	9856	haşiyələnmiş	haşiyələnmişdi haşiyələnmişdir
+57	9857	massaget	massagetlər massagetlərin massagetlərlə
+58	9858	düymək	düymü düyməli düyüldüyünü düyülmüş düyülün düyür düyürlər düyər düyərlər düyəsən
+59	9859	teoloq	teoloqlar
+60	9860	paçka	paçkada paçkadan paçkalar paçkaların paçkalarının paçkanı paçkanın
+61	9861	qulaqlıq	qulaqlıqdan qulaqlıqla qulaqlıqlar qulaqlıqlara qulaqlıqlardan qulaqlıqların qulaqlıqı qulaqlığı qulaqlığın
+62	9862	canişinlik	canişinliyi canişinliyin canişinliyində canişinliyinin canişinliyinə
+63	9863	adlıq	adlığı
+64	9864	izomer	izomeri izomerlə izomerləri izomerlərin
+65	9865	anesteziya	anesteziyanın
+66	9866	nukleotid	nukleotidlər nukleotidlərdir nukleotidlərin
+67	9867	ruzigar	ruzigarlar ruzigarların ruzigarı ruzigarımı ruzigarın ruzigarını ruzigarının
+68	9868	yarımfinalçı	yarımfinalçıdan yarımfinalçılar yarımfinalçılara yarımfinalçıları yarımfinalçıların yarımfinalçılarından yarımfinalçısı
+69	9869	heybə	heybədə heybədən heybələr heybələrində heybələrini heybələrə heybəni heybənin heybəsi heybəsində heybəsini heybəsinə heybəyə
+70	9870	damba	dambalar dambalarda dambaları dambaların dambanı dambanın dambası dambasında dambasını dambaya
+71	9871	hil	hildəki hili hilin hilinin hillə hilmi hilə
+72	9872	porsiya	porsiyalara porsiyalarla porsiyası
+73	9873	projektor	projektorlar projektorlarla projektorun
+74	9874	kəlbətin	kəlbətini kəlbətinin kəlbətinlə kəlbətinlər kəlbətinlərdən kəlbətinləri
+75	9875	xaçkar	xaçkarda xaçkarlar xaçkarlardan xaçkarlarla xaçkarları xaçkarların xaçkarlarından xaçkarlarının xaçkarı
+76	9876	pəstah	pəstaha pəstahla pəstahın
+77	9877	veksel	vekseli vekselləri
+78	9878	gəbərmək	gəbərdi gəbərib gəbərim gəbərir gəbərmiş gəbərmişdi gəbərməsi gəbərə gəbərəcək gəbərəcəm
+79	9879	üşütmə	üşütmədən üşütməsi
+80	9880	kostyumlu	
+81	9881	konsultasiya	konsultasiyalar konsultasiyalara konsultasiyalardan konsultasiyaları konsultasiyaların konsultasiyalarının konsultasiyası konsultasiyasına
+82	9882	remiks	remiksi remiksidir
+83	9883	dekabrist	dekabristlər dekabristlərin
+84	9884	sətəlcəm	sətəlcəmdə sətəlcəmdən sətəlcəmi sətəlcəmin sətəlcəminə sətəlcəmlə sətəlcəmə
+85	9885	xaçdaş	xaçdaşla xaçdaşlar xaçdaşlarla
+86	9886	zirinc	zirincdən zirinci zirincin zirincləri
+87	9887	qaib	qaibdə qaibdən qaibin qaiblər qaiblərə
+88	9888	ətirşah	ətirşaha ətirşahlar ətirşahları ətirşahı ətirşahın
+89	9889	mücrü	mücrünü mücrüylə
+90	9890	meyillilik	meyilliliklə meyilliliyi
+91	9891	vatt	vatlar vatta vattdan vattdır vattla vattın
+92	9892	sinqllar	sinqlları sinqllarını
+93	9893	kinayəli	
+94	9894	hazırlatdırmaq	hazırlatdıra hazırlatdırdı hazırlatdırdığı hazırlatdırmalı hazırlatdırmağa hazırlatdırmışam hazırlatdırmışdı hazırlatdırmışdılar hazırlatdırmışdır hazırlatdırıb hazırlatdırır hazırlatdırırdı hazırlatdırırdılar
+95	9895	filtrasiya	filtrasiyadan
+96	9896	qarağat	qarağata qarağatda qarağatdan qarağatdır qarağatla qarağatı qarağatın
+97	9897	truba	trubadır trubaların
+98	9898	etrusk	etrusklar etrusklarla etruskların
+99	9899	fraza	frazalar frazalarla frazanı
+100	9900	quldar	quldarla quldarlar quldarlardı quldarlarla

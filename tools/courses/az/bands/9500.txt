@@ -1,0 +1,100 @@
+1	9401	məsləhətxanası	məsləhətxanasında məsləhətxanasının
+2	9402	iğtişaşçı	iğtişaşçılar iğtişaşçılara iğtişaşçılarla iğtişaşçıları iğtişaşçıların iğtişaşçını
+3	9403	itiləmək	itilə itilədi itiləmə itiləmədi itiləməliyik itiləndi itilənib itilənir itilənmiş itilənməlisiniz itilənməsi itilənməsində itilənən itiləyib
+4	9404	məqsədəuyğunluq	məqsədəuyğunluqla məqsədəuyğunluğa məqsədəuyğunluğu məqsədəuyğunluğuna məqsədəuyğunluğunu
+5	9405	mərz	mərzi mərzin mərzində mərziyə mərzlər mərzləri mərzlərlə mərzə mərzədən mərzələrlə mərzənin mərzəsi
+6	9406	krekinq	krekinqi
+7	9407	priyom	priyomdur priyomla priyomlarından priyomu priyomudur
+8	9408	çekist	çekistlər çekistlərimiz
+9	9409	fara	faralar faraları faralarını faranın
+10	9410	cəldlik	cəldliklə cəldliyi
+11	9411	modem	modemlə modemlər modemlərlə
+12	9412	etimoloji	
+13	9413	imperativ	imperativi imperativlərə
+14	9414	qarabaşaq	qarabaşaqda qarabaşağın
+15	9415	slayd	slaydla slaydlarda slaydların
+16	9416	muğamat	muğamatla muğamatı
+17	9417	cariyə	cariyədir cariyələr cariyələrdir cariyələrdən cariyələrin cariyələrini cariyələrə cariyəni cariyənin cariyəsi cariyəsindən cariyəsinin
+18	9418	violonçel	violonçeldə violonçeli violonçelin violonçellə violonçellər violonçellərin violonçelə
+19	9419	qımışmaq	qımışar qımışaraq qımışdı qımışdım qımışma qımışmaqdan qımışmağımı qımışmağında qımışmırlar qımışır qımışırlar qımışırıq
+20	9420	ermənilik	erməniliyi erməniliyin erməniliyinin
+21	9421	ürfan	ürfandan ürfanı
+22	9422	transparant	transparantlar transparantlarla transparantları
+23	9423	şırıltı	şırıltısı şırıltısının şırıltıyla
+24	9424	islamçılıq	islamçılığa islamçılığı
+25	9425	ümman	ümmandır ümmanına ümmanında
+26	9426	şizofreniya	şizofreniyanın
+27	9427	kamilləşmə	kamilləşməsi kamilləşməsində kamilləşməsinə kamilləşməyə
+28	9428	bardaq	bardaqda bardaqdan bardaqlar bardaqlara bardaqlarda bardaqlardan bardaqların bardağa bardağı bardağın bardağını
+29	9429	desyatin	desyatindir desyatindən
+30	9430	kreyser	kreyseri kreyserini kreyserlə
+31	9431	xış	xışa xışdan xışla xışlar xışlardan xışların xışın
+32	9432	kəsiliş	kəsilişdə kəsilişi kəsilişin kəsilişində kəsilişlərdə kəsilişlərdəki
+33	9433	pirsinq	pirsinqi pirsinqin pirsinqlə
+34	9434	qutucuq	qutucuqdur qutucuğu
+35	9435	lipid	lipidlər lipidlərin lipidlərlə
+36	9436	uzaqvuran	
+37	9437	püre	püresi püresinin
+38	9438	balalamaq	balala balaladıqdan balaladığı balaladığını balalama balalaması balalamaya balalamayan balalamışdı balalamışdır balalayan balalayır balalayırdı balalayırlar
+39	9439	funksionallıq	funksionallıqdır funksionallığı funksionallığıdır funksionallığını
+40	9440	müstəhəb	müstəhəbdir
+41	9441	ilxı	ilxıda ilxılar ilxılarda ilxılarla ilxıları ilxıların ilxılarına ilxılarında ilxılarından ilxılarının ilxını ilxının ilxısı ilxısına ilxısında ilxısındakı ilxısını ilxısının ilxıya
+42	9442	eksport	eksporta eksportla eksportlarının eksportu eksportuna eksportundan eksportunu eksportunun
+43	9443	yazarlıq	yazarlıqla yazarlığı yazarlığıdır yazarlığına yazarlığını
+44	9444	təriqətçi	təriqətçilər təriqətçilərlə təriqətçilərə
+45	9445	balış	balışa balışlar balışları balışı balışım balışın balışında balışının
+46	9446	şpris	şprisdən şprisi şprisin şprislə şprislər şprisləri şprislərin şprislərinin şprislərlə şprisə
+47	9447	təziq	təziqi təziqiylə təziqlə təziqlər təziqləri
+48	9448	bərzəx	bərzəxdə bərzəxdəki bərzəxin bərzəxlə
+49	9449	taekvondoçu	taekvondoçular taekvondoçuları taekvondoçularımız taekvondoçumuz taekvondoçusu
+50	9450	xoreoqraf	xoreoqraflar xoreoqrafı xoreoqrafıdır
+51	9451	xətvari	xətvaridir
+52	9452	yamanlıq	yamanlıqdır yamanlığa
+53	9453	təbəddülat	təbəddülata təbəddülatlar təbəddülatlardan təbəddülatlarla təbəddülatları təbəddülatlarından təbəddülatında təbəddülatını
+54	9454	zarımaq	zarı zarımağa zarın zarıya zarıyan zarıyanın zarıyaraq zarıyır zarıyırdı zarıyırdın zarıyırmış
+55	9455	hürkmək	hürkdü hürkdülər hürkmüş hürkmüşdü hürkməkdə hürkməməsi hürküb hürkür hürkürdü hürkürlər hürkək hürkən hürkəndə hürkər hürkərək
+56	9456	million	milliondan millionla millionlarla
+57	9457	makro	makron makronla
+58	9458	dördbucaq	dördbucaqda dördbucaqdır dördbucaqla dördbucaqlardan dördbucaqları dördbucaqı dördbucağa dördbucağın dördbucağına dördbucağının
+59	9459	dəvəquşu	dəvəquşular dəvəquşulardan dəvəquşuların dəvəquşuna dəvəquşunu dəvəquşunun dəvəquşusu
+60	9460	darülfünun	darülfünuna darülfünunda darülfünundakı darülfünundan darülfünunu darülfünunun darülfünununun
+61	9461	səngitmək	səngitməkdir
+62	9462	bildirçin	bildirçini bildirçinin bildirçinlər bildirçinlərdə bildirçinə
+63	9463	artıqlıq	artıqlıqdan artıqlığı artıqlığıdır
+64	9464	astrologiya	astrologiyanın
+65	9465	dizenteriya	dizenteriyada dizenteriyadan dizenteriyanı dizenteriyanın dizenteriyası dizenteriyasına dizenteriyaya
+66	9466	biotexnologiya	biotexnologiyalar biotexnologiyanın
+67	9467	şəhristan	şəhristanı şəhristanıdır şəhristanın şəhristanının
+68	9468	mitoxondri	mitoxondridə mitoxondridəki mitoxondrilər mitoxondrilərdə mitoxondrilərdən mitoxondriləri mitoxondrilərin mitoxondrilərində mitoxondrilərinin mitoxondrilərə mitoxondrini mitoxondrinin mitoxondriyə
+69	9469	yuvalamaq	yuvaladığı yuvalama yuvalaması yuvalamayan yuvalamır yuvalanmasına yuvalanır yuvalayan yuvalayandır yuvalayaraq yuvalayıb yuvalayır yuvalayırlar
+70	9470	qıfıllı	qıfıllıca qıfıllıdır
+71	9471	qamçılamaq	qamçıla qamçıladı qamçıladığımız qamçılamaqdan qamçılamasını qamçılamağa qamçılamış qamçılamışdılar qamçılamışdır qamçılandı qamçılandıqdan qamçılanmaq qamçılanması qamçılanır qamçılasınlar qamçılayan qamçılayıb qamçılayır qamçılayırdı
+72	9472	özlülük	özlülükdür özlülüklə özlülüyü
+73	9473	us	usa usama usaydın usda uslar ussa usu usun
+74	9474	səbirsiz	
+75	9475	inkarçı	inkarçılar
+76	9476	nostalgiya	nostalgiyadan nostalgiyadır nostalgiyası nostalgiyasını nostalgiyaya
+77	9477	şaqqalamaq	şaqqalama şaqqalamaqlarını şaqqalamazlar şaqqalamış şaqqalanan şaqqalanaraq şaqqalandı şaqqalanmaq şaqqalanmış şaqqalanıb şaqqalanır şaqqalayalar şaqqalayan şaqqalayıb şaqqalayır şaqqalayırdı şaqqalayırlar
+78	9478	bakalavriat	bakalavriatın
+79	9479	vergitutma	vergitutmanın
+80	9480	bəlğəm	bəlğəmdə bəlğəmdən bəlğəmi bəlğəmin bəlğəmini bəlğəmlə bəlğəmə
+81	9481	məğrurluq	məğrurluqla məğrurluğu məğrurluğun məğrurluğuna məğrurluğundan məğrurluğunu
+82	9482	misgər	misgərlər misgərləri misgərlərin
+83	9483	uğraşmaq	uğraşan uğraşaraq uğraşdı uğraşdığı uğraşmadım uğraşmasa uğraşmayanın uğraşmayın uğraşmağa uğraşmır uğraşsınlar uğraşıb uğraşır uğraşırlar uğraşırıq
+84	9484	çertyoj	çertyoja çertyojlar çertyojlarla çertyojları
+85	9485	lokallaşdırmaq	lokallaşdıran lokallaşdırma lokallaşdırması lokallaşdırmasını lokallaşdırmağa lokallaşdırsınlar lokallaşdırılandan lokallaşdırıldığı lokallaşdırılması lokallaşdırılmasına lokallaşdırılmış lokallaşdırılmışdır lokallaşdırılıb lokallaşdırılır
+86	9486	yaqut	yaquta yaqutdan yaqutdandır yaqutla yaqutlar yaqutlara yaqutları yaqutu yaqutun
+87	9487	yaşıllaşmaq	yaşıllaşa yaşıllaşan yaşıllaşandır yaşıllaşdı yaşıllaşdığını yaşıllaşma yaşıllaşmada yaşıllaşmanın yaşıllaşması yaşıllaşmasını yaşıllaşmayacaq yaşıllaşmağa yaşıllaşmış yaşıllaşıb yaşıllaşır
+88	9488	urus	urusca
+89	9489	stabilləşmə	stabilləşmənin stabilləşməsi stabilləşməsinə stabilləşməyə
+90	9490	dağlamaq	dağlama dağlamanı dağlamaqla dağlamışdı dağlan dağlana dağlanması dağlanmış dağlanır dağlayan dağlayanda dağlayır dağlayırdı dağlayırlar dağlayırsa
+91	9491	tryuk	tryukdur tryukla tryuklar tryukları tryuklarına
+92	9492	aşındırmaq	aşındıracaq aşındıran aşındıraraq aşındırdığı aşındırma aşındırması aşındırmağa aşındırmır aşındırmışdır aşındırıb aşındırılması aşındırılmasına aşındırılmışdır aşındırır
+93	9493	kanon	kanondur kanonlar
+94	9494	institu	institun instituna institunda institundan institunu institunun
+95	9495	obsidian	obsidiandan obsidianla
+96	9496	riya	riyada riyadan riyadır riyaya
+97	9497	çapalamaq	çapala çapaladı çapaladıqca çapalasa çapalayan çapalayarkən çapalayıb çapalayır
+98	9498	kayf	kayfı kayfın kayfını kayfınızı
+99	9499	yek	yekdir yekik yekin yeksə yeksən
+100	9500	əksinqilabçı	əksinqilabçıları

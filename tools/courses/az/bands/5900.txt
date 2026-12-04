@@ -1,100 +1,100 @@
-1	5801	azdanışan	
-2	5802	vasvası	vasvasın
-3	5803	dəllək	dəlləkdə dəlləklər dəlləkləri dəlləyi dəlləyimdə dəlləyin dəlləyə
-4	5804	peç	peçdə peçdən peçi peçin peçini peçinin peçinə peçlər peçlərdə peçləri peçlərin peçlərində peçlərindən peçə
-5	5805	iylənmək	iylənib iylənir iylənmiş iylənmə iylənmədən iylənməlidir iylənməsin iylənsin iylənə-iylənə iylənən iylənəndə iylənər iylənərək
-6	5806	medalçı	medalçılar medalçılara medalçılarımız medalçılarımızın medalçılarına medalçılarından medalçının medalçısı
-7	5807	təsbeh	təsbehdə təsbehdən təsbehi təsbehin təsbehini təsbehlər təsbehlərdən təsbehləri təsbehlərin təsbehlərində təsbehlərinin
-8	5808	zən	zənan zəndə
-9	5809	qeyri-ixtiyari	
-10	5810	hökmran	hökmrandan hökmranlar hökmranların hökmranlarına hökmranı hökmranın hökmranına
-11	5811	acıqlandırmaq	acıqlandırdı acıqlandırmışdı acıqlandırır
-12	5812	həri	
-13	5813	arxivləşdirmək	arxivləşdir arxivləşdirmə arxivləşdirməyə arxivləşdirən
-14	5814	güləşmək	güləşib güləşim güləşin güləşir güləşirdi güləşirdilər güləşirlər güləşirsən güləşirəm güləşmiş güləşmişdir güləşmişəm güləşmə güləşmədən güləşməmişdim güləşməyim güləşməyə güləşsinlər güləşsən güləşə güləşəcək güləşən güləşərdik güləşərik güləşərək
-15	5815	dəcəl	
-16	5816	kam	kama kamda kamlar kamı kamımıza kamın kamına kamını
-17	5817	danışqan	
-18	5818	kababçı	kababçıların kababçılarından
-19	5819	jüri	jüridə jüridən jürilərin jürinin jürisi jüriyə
-20	5820	ağlağan	
-21	5821	ur	ura urdan uru urum urumu urun urunda urunu
-22	5822	proqramçı	proqramçılar proqramçılara proqramçılardan proqramçıları proqramçılarımız proqramçıların proqramçılarının
-23	5823	yiyəsiz	
-24	5824	irsən	
-25	5825	külfət	külfəti külfətim külfətimi külfətimiz külfətin külfətini külfətinin külfətinizin külfətinə külfətləri külfətə
-26	5826	agahlıq	agahlığın
-27	5827	geosiyasət	geosiyasətdə geosiyasətdən geosiyasəti geosiyasətin geosiyasətində geosiyasətini geosiyasətinə geosiyasətə
-28	5828	təkləmək	təklə təkləmişdilər təkləmə təkləsinlər təkləyib təkləyiblər təkləyirlər təkləyərək
-29	5829	nanə	nanədən nanəni nanənin nanəsi
-30	5830	təsiredici	
-31	5831	lakros	
-32	5832	qırov	qırovu
-33	5833	süs	
-34	5834	bulantı	bulantıları bulantılarından bulantısı bulantısını
-35	5835	gündönümü	gündönümlərinə gündönümündən gündönümünü
-36	5836	sürəc	sürəcdə sürəcdən sürəci sürəcin sürəcində sürəcinin sürəcə
-37	5837	canan	canana canandan cananları cananı cananım cananıma cananın cananına
-38	5838	pərakəndəlik	pərakəndəlikdə pərakəndəlikdən pərakəndəliyi pərakəndəliyin pərakəndəliyindən pərakəndəliyini pərakəndəliyinin pərakəndəliyinə pərakəndəliyə
-39	5839	barkod	barkodlar barkodu
-40	5840	sıcaq	
-41	5841	bəkləmək	bəklə bəkləmə bəkləməyə bəkləyirdi
-42	5842	vasit	vasiti vasitlər
-43	5843	zəncirbənd	zəncirbəndi zəncirbəndim zəncirbəndin
-44	5844	dözümsüz	
-45	5845	gavalı	gavalıdan gavalılar gavalını gavalının gavalısı gavalısını gavalısının
-46	5846	ləziz	
-47	5847	qaçaqmal	qaçaqmaldan qaçaqmalı qaçaqmalın qaçaqmalını qaçaqmalının
-48	5848	panamalı	panamalıların panamalının
-49	5849	validə	validən validəsi validəsinin
-50	5850	nişasta	nişastada nişastadan nişastalar nişastanı nişastanın nişastası nişastasından nişastasını nişastaya
-51	5851	işcil	
-52	5852	turp	turpa turpdan turplardan turpu turpun
-53	5853	saymazyana	
-54	5854	zorən	
-55	5855	fırtıq	fırtıqların fırtığını
-56	5856	götəş	
-57	5857	ponçik	
-58	5858	sikdir	
-59	5859	boran	borana borandan boranlar boranı boranın boranına boranında boranını
-60	5860	sac	saca sacda sacdan saclar saclarda saclardan sacları saclarını saclarının sacı sacım sacın sacında
-61	5861	subtitr	subtitrlər
-62	5862	donatmaq	donat donata donatın
-63	5863	qohum-qardaş	qohum-qardaşa qohum-qardaşdan qohum-qardaşları qohum-qardaşlarına qohum-qardaşlarını qohum-qardaşlarının qohum-qardaşı qohum-qardaşımın qohum-qardaşın qohum-qardaşına qohum-qardaşını qohum-qardaşının
-64	5864	asqırıq	
-65	5865	stetoskop	
-66	5866	saniyəölçən	saniyəölçəni
-67	5867	axşamüstü	
-68	5868	təvəllüd	təvəllüdlər təvəllüdləri təvəllüdü təvəllüdümü təvəllüdün təvəllüdünü təvəllüdünə
-69	5869	alaçıq	alaçıqda alaçıqdan alaçıqlar alaçıqlara alaçıqlarda alaçıqları alaçıqların alaçığa alaçığı alaçığın alaçığına alaçığında
-70	5870	elektrotexnika	elektrotexnikada elektrotexnikanın elektrotexnikaya
-71	5871	dəyər-dəyməzinə	
-72	5872	qərardad	qərardadı
-73	5873	zövcə	zövcələr zövcələri zövcələrindən zövcələrinə zövcəm zövcəmiz zövcəndən zövcəsi zövcəsini zövcəsinin zövcəsinə
-74	5874	qarlamaq	qarla qarlayasan
-75	5875	irlandiyalı	irlandiyalılar irlandiyalılara irlandiyalıların irlandiyalının irlandiyalıya
-76	5876	dibçək	dibçəkdə dibçəklər dibçəklərdə dibçəkləri dibçəklərindən dibçəklərini dibçəklərə dibçəyi dibçəyin dibçəyində dibçəyini dibçəyinin dibçəyə
-77	5877	əlqərəz	
-78	5878	əzmkar	
-79	5879	dərindüşüncəli	
-80	5880	məməş	məməşləri
-81	5881	əmişmək	əmişə
-82	5882	genişzolaqlı	
-83	5883	bədbinlik	bədbinlikdən bədbinliyi bədbinliyin bədbinliyə
-84	5884	bərbərxana	bərbərxanada bərbərxanadan bərbərxanalar bərbərxanalarda bərbərxanaları bərbərxanaların bərbərxanamı bərbərxananın bərbərxanası bərbərxanasında bərbərxanaya
-85	5885	sərlövhə	sərlövhədən sərlövhələr sərlövhələrdən sərlövhələri sərlövhələrin sərlövhələrində sərlövhələrinə sərlövhəni sərlövhənin sərlövhəsi sərlövhəsində sərlövhəsindən sərlövhəsini sərlövhəyə
-86	5886	yağlamaq	yağla yağladıqları yağlama yağlamaya yağlamayın yağlasan yağlasınlar yağlayıb yağlayın yağlayır yağlayırlar yağlayırsınız yağlayırıq
-87	5887	hissizləşmək	hissizləşib
-88	5888	püsür	püsürünü
-89	5889	dindoş	
-90	5890	duduş	duduşunu
-91	5891	hidroakustika	
-92	5892	kit	kitdən kiti kitin kitləri kitlərin kitlərində kitlərinin kitlərə kitə
-93	5893	toyxana	toyxanada toyxanalar toyxanalarda toyxanalardan toyxanaları toyxanalarımızın toyxanalarına toyxananın toyxanasında toyxanaya
-94	5894	həlim	
-95	5895	calamaq	cala caladıq calama calamadılar calamalısan calamısan calamısınız calamış calamışdı calasan calasın calaya calaya-calaya calayan calayaraq calayasan calayıb calayır calayıram calayırdı calayırdılar calayırlar calayırsan
-96	5896	şedevr	şedevri şedevrin şedevrindən şedevrini şedevrinizi şedevrinə şedevrlər şedevrə
-97	5897	ucsuz-bucaqsız	
-98	5898	maşa	maşalar maşalarda maşaları maşanı maşanın maşası maşaya
-99	5899	qızartı	qızartıda qızartılar qızartılara qızartıları qızartıların qızartını qızartının qızartısı qızartıya
-100	5900	gücsüzlük	gücsüzlükdən gücsüzlükləri gücsüzlüklərini gücsüzlüklərinin gücsüzlüyü gücsüzlüyümüzdən gücsüzlüyün gücsüzlüyünü gücsüzlüyünün gücsüzlüyünə
+1	5801	nüans	nüansa nüansdır nüansla nüanslar nüanslara nüanslarda nüanslardan nüanslardır nüanslarla nüansları nüanslarıdır nüanslarına nüanslarını nüansı nüansıdır nüansın
+2	5802	piar	piara piardan piardır piarla piarı piarın piarına piarını
+3	5803	dramaturq	dramaturqam dramaturqdur dramaturqla dramaturqlar dramaturqlara dramaturqlarla dramaturqlarımız dramaturqların dramaturqlarının dramaturqsan dramaturqu dramaturqudur dramaturqumuz dramaturqun
+4	5804	anime	animedə animedəki animelər animelərdir animelərin animelərlə animeni animenin animesi animesidir animesində animesindəkindən animesinin animeyə
+5	5805	misli	mislidir mislindən mislini mislinə misliylə
+6	5806	düzənləmək	düzənlədikləri düzənlədiklərini düzənlədiyi düzənləmişdi düzənləmişdilər düzənləmə düzənləmədir düzənləmədən düzənləməklə düzənləmələr düzənləmələrə düzənləməni düzənləməsi düzənləməsini düzənləməyi düzənləməyə düzənləndi düzənləndiyini düzənlənib düzənlənir düzənlənirdi düzənlənmirdi düzənlənmiş düzənlənmişdi düzənlənmişdir düzənlənməsi düzənlənməsində düzənlənməsinin düzənlənməsiylə düzənlənməyə düzənlənsin düzənlənsə düzənlənə düzənlənəcək düzənlənəcəyi düzənlənən düzənlənər düzənlənərək düzənləyib düzənləyiblər düzənləyir düzənləyirlər düzənləyirsə düzənləyəcəyim düzənləyək düzənləyən düzənləyənlər düzənləyərək
+7	5807	araşdırmaçı	araşdırmaçıdır araşdırmaçılar araşdırmaçılara araşdırmaçıları araşdırmaçıların araşdırmaçılarından araşdırmaçılarının araşdırmaçının araşdırmaçısı araşdırmaçısıdır
+8	5808	rahatlaşmaq	rahatlaş rahatlaşa rahatlaşardıq rahatlaşarıq rahatlaşdı rahatlaşdılar rahatlaşdıq rahatlaşdıra rahatlaşdıracaq rahatlaşdıran rahatlaşdırdı rahatlaşdırdığını rahatlaşdırmaqdan rahatlaşdırmır rahatlaşdırıla rahatlaşdırır rahatlaşma rahatlaşması rahatlaşmasına rahatlaşmağa rahatlaşmış rahatlaşmışdır rahatlaşsın rahatlaşıb rahatlaşır rahatlaşırdı rahatlaşırdılar rahatlaşırsan
+9	5809	əsirlik	əsirlikdə əsirlikdədir əsirlikdəki əsirlikdən əsirliyində əsirliyindədir əsirliyindəki əsirliyindən əsirliyindəyik əsirliyinin əsirliyinə əsirliyə
+10	5810	amansızlıq	amansızlıqdır amansızlıqla amansızlıqlar amansızlığı amansızlığın amansızlığına amansızlığının
+11	5811	sot	sota sotdur sotu sotuna sotundan sotunu sotunun sotuq
+12	5812	dilxor	dilxordur dilxorsunuz
+13	5813	depozit	depoziti depozitin depozitlə depozitlər depozitləri depozitlərin depozitlərinin depozitlərə depozitə
+14	5814	axıdılmaq	axıdıla axıdılacaq axıdılacaqdır axıdılacağını axıdılan axıdılanların axıdılaraq axıdıldı axıdıldıqdan axıdıldığı axıdıldığına axıdıldığından axıdıldığını axıdılma axıdılmadan axıdılmalıdır axıdılmaqda axıdılmaqla axıdılması axıdılmasıdır axıdılmasına axıdılmasında axıdılmasından axıdılmasını axıdılmasının axıdılmasıyla axıdılmayıb axıdılmağa axıdılmır axıdılmış axıdılmışdı axıdılmışdır axıdılsa axıdılsın axıdılıb axıdılır axıdılırdı
+15	5815	kataloq	kataloqa kataloqda kataloqdakı kataloqdan kataloqdur kataloqla kataloqlar kataloqlarda kataloqlarla kataloqları kataloqların kataloqlarında kataloqlarının kataloqu kataloqudur kataloqun kataloquna kataloqunda kataloqundakı kataloqunu kataloqunun
+16	5816	audit	auditdən auditi auditin auditini auditlə auditlər auditlərlə auditə
+17	5817	spektr	spektrdə spektrdədir spektrdəki spektri spektridir spektrin spektrində spektrindəki spektrini spektrinin spektrinə spektrləri spektrlərin spektrlərində spektrlərindəki spektrlərini spektrlərinin spektrlərinə spektrə
+18	5818	qabiliyyətli	qabiliyyətlidir qabiliyyətlidirlər qabiliyyətlidirsə qabiliyyətlilər qabiliyyətliydi
+19	5819	məhrumetmə	məhrumetməni məhrumetmənin məhrumetməyə
+20	5820	danılmaz	danılmazdır danılmazıdır
+21	5821	pik	piki pikidir pikin piklə pikə
+22	5822	delta	deltada deltadakı deltadır deltanı deltanın deltası deltasıdır deltasına deltasında deltasından deltasını deltasının deltaya
+23	5823	impuls	impulsdur impulsla impulslar impulslardır impulslarla impulsları impulsların impulslarının impulsu impulsudur impulsun impulsunun
+24	5824	müttəhim	müttəhimdən müttəhimin müttəhimlər müttəhimlərdən müttəhimlərin müttəhimlərlə müttəhimlərə müttəhimə
+25	5825	verici	vericidir vericiləri vericinin vericisi vericisidir
+26	5826	tüğyan	tüğyana tüğyanla tüğyanını
+27	5827	saflaşmaq	saflaşa saflaşan saflaşandan saflaşaraq saflaşdım saflaşdıra saflaşdıracağını saflaşdıralım saflaşdıran saflaşdırdı saflaşdırma saflaşdırmağa saflaşdırmağın saflaşdırılacaq saflaşdırılan saflaşdırıldı saflaşdırıldıqdan saflaşdırılma saflaşdırılmamış saflaşdırılması saflaşdırılmasına saflaşdırılmış saflaşdırılır saflaşdırır saflaşma saflaşması saflaşmasına saflaşmasında saflaşmasını saflaşmağa saflaşır saflaşırdı
+28	5828	haker	hakeri hakerin hakerlər hakerlərdir hakerləri hakerlərin hakerlərinin hakerlərə
+29	5829	ləng	ləngdir ləngdirlər ləngəm
+30	5830	astroloq	astroloqlar astroloqlara astroloqlarla astroloqları astroloqların astroloqu astroloqun
+31	5831	sufi	sufilər sufilərdir sufilərdən sufiləri sufiləridir sufilərin sufilərinin sufilərlə sufilərə sufinin
+32	5832	çaşqınlıq	çaşqınlıqdan çaşqınlıqla çaşqınlıqlar çaşqınlığa çaşqınlığı çaşqınlığın çaşqınlığını
+33	5833	möhtac	möhtacam möhtacdı möhtacdır möhtacdırlar möhtacdırsa möhtacsınız möhtacıq
+34	5834	traktor	traktora traktorda traktordur traktorla traktorlar traktorlarla traktorları traktorların traktorlarını traktorlarının traktoru traktorun traktorunun
+35	5835	mülkiyyətçi	mülkiyyətçilər mülkiyyətçiləri mülkiyyətçilərin mülkiyyətçilərindən mülkiyyətçilərini mülkiyyətçilərinin mülkiyyətçilərinə mülkiyyətçilərlə mülkiyyətçilərə mülkiyyətçinin mülkiyyətçisi mülkiyyətçisidir mülkiyyətçisindən mülkiyyətçisinə mülkiyyətçiylə mülkiyyətçiyə
+36	5836	vokal	vokalda vokaldır vokalla vokallar vokalı vokalıdır vokalın vokalıyla
+37	5837	şifrələmək	şifrələmə şifrələmənin şifrələməsi şifrələməyə şifrələndiyinə şifrələnib şifrələnir şifrələnmir şifrələnmiş şifrələnmişdir şifrələnmə şifrələnmədə şifrələnməlidir şifrələnməmiş şifrələnməsi şifrələnməsidir şifrələnməsini şifrələnməyənlər şifrələnən şifrələr şifrələrlə şifrələyir şifrələyə
+38	5838	inhisarçılıq	inhisarçılıqdan inhisarçılıqdı inhisarçılıqdır inhisarçılıqla inhisarçılığa inhisarçılığı inhisarçılığıdır inhisarçılığın inhisarçılığının
+39	5839	zümrə	zümrədir zümrədə zümrədən zümrələr zümrələrdə zümrələrdən zümrələri zümrələrin zümrələrindən zümrələrini zümrələrinin zümrələrinə zümrələrə zümrəni zümrənin zümrəsi zümrəsidir zümrəsində zümrəsindəki zümrəsindən zümrəsini zümrəsinin zümrəsinə zümrəyə
+40	5840	patrul	patrula patrullar patrullarla patrulu patruluna
+41	5841	aktivləşmək	aktivləşdi aktivləşdikdə aktivləşdikdən aktivləşdilər aktivləşdiyi aktivləşdiyindən aktivləşdiyini aktivləşib aktivləşiblər aktivləşibsə aktivləşir aktivləşirlər aktivləşmir aktivləşmiş aktivləşmişdi aktivləşmişdir aktivləşmə aktivləşməklə aktivləşmələrinə aktivləşməməsi aktivləşmənin aktivləşməsi aktivləşməsində aktivləşməsindən aktivləşməsini aktivləşməsinin aktivləşməsinə aktivləşməyi aktivləşməyin aktivləşməyə aktivləşsə aktivləşə aktivləşəcək aktivləşəcəyi aktivləşəcəyini aktivləşən aktivləşəndən aktivləşərək
+42	5842	videokamera	videokameralar videokameralarla videokameraların videokameranı videokameranın videokameraya
+43	5843	ölümsüzlük	ölümsüzlüklə ölümsüzlüyü ölümsüzlüyün ölümsüzlüyə
+44	5844	suveren	suverendir
+45	5845	ovalıq	ovalıqda ovalıqdan ovalıqdır ovalıqlar ovalıqlarda ovalıqlardakı ovalıqlardır ovalıqları ovalıqlarında ovalığı ovalığıdır ovalığın ovalığına ovalığında ovalığındadır ovalığındakı ovalığından ovalığınsa ovalığını ovalığının
+46	5846	islahatçı	islahatçıdır islahatçıdırsa islahatçılar islahatçılara islahatçılardan islahatçılarla islahatçıları islahatçıların islahatçısı
+47	5847	səmərəlilik	səmərəlilikdir səmərəliliklə səmərəliliyi səmərəliliyidir səmərəliliyin səmərəliliyindən səmərəliliyini səmərəliliyinin səmərəliliyinə
+48	5848	təhər	təhərdi təhərdir təhəri təhərini təhərsə təhərsən
+49	5849	lağ	lağa lağla
+50	5850	helium	heliuma heliumla heliumun
+51	5851	komissarlıq	komissarlıqda komissarlıqdakı komissarlıqdan komissarlıqdayam komissarlıqdır komissarlıqlar komissarlıqlara komissarlıqlarda komissarlıqlarla komissarlıqları komissarlıqların komissarlıqlarında komissarlıqlarından komissarlıqlarının komissarlığa komissarlığı komissarlığın komissarlığına komissarlığında komissarlığındakı komissarlığından komissarlığını komissarlığının
+52	5852	seminariya	seminariyada seminariyadakı seminariyadan seminariyaların seminariyanı seminariyanın seminariyası seminariyasına seminariyasında seminariyasındakı seminariyasını seminariyasının seminariyaya
+53	5853	bloqqer	bloqqerin bloqqerlər bloqqerlərdən bloqqerləri bloqqerlərin bloqqerlərlə bloqqerlərə bloqqerə
+54	5854	bizlik	bizlikdir
+55	5855	təbabət	təbabətdir təbabətdə təbabətdən təbabəti təbabətidir təbabətin təbabətində təbabətindəki təbabətinin təbabətlə təbabətə
+56	5856	azsaylı	azsaylıdır azsaylıdırlar
+57	5857	primitiv	primitivdir
+58	5858	dağətəyi	dağətəyində
+59	5859	yaşadan	yaşadanlar yaşadanlardan yaşadanlardır yaşadanlarla
+60	5860	çökəklik	çökəklikdir çökəklikdə çökəklikdədir çökəkliklə çökəkliklər çökəkliklərdir çökəkliklərdə çökəkliklərdəki çökəkliklərdən çökəkliklərdəndir çökəklikləri çökəkliklərin çökəkliklərində çökəkliklərlə çökəkliklərə çökəkliyi çökəkliyidir çökəkliyin çökəkliyində çökəkliyindədir çökəkliyindəki çökəkliyindən çökəkliyini çökəkliyinin çökəkliyinə çökəkliyə
+61	5861	xalçaçılıq	xalçaçılıqda xalçaçılıqdan xalçaçılıqdır xalçaçılıqla xalçaçılığa xalçaçılığı xalçaçılığın xalçaçılığında xalçaçılığının
+62	5862	humanizm	humanizmdir humanizmdən humanizmi humanizmidir humanizmidirsə humanizmin humanizmindən humanizmini humanizminə humanizmlə humanizmə
+63	5863	şəkilli	şəkillidir şəkillidirlər
+64	5864	qayalıq	qayalıqda qayalıqdakı qayalıqdan qayalıqdır qayalıqla qayalıqlar qayalıqlara qayalıqlarda qayalıqlardakı qayalıqlardan qayalıqlarla qayalıqları qayalıqlarıdır qayalıqların qayalıqlarında qayalıqlarındakı qayalıqsan qayalığa qayalığın
+65	5865	ion	iona iondur ionla ionlar ionlara ionlardır ionlarla ionları ionların ionlarına ionlarının ionlarınınkı ionu ionudur ionun ionunkundan ionunun
+66	5866	valehedici	valehedicidir valehedicidirlər
+67	5867	əzələli	əzələlidir əzələliyəm
+68	5868	kontrakt	kontrakta kontraktdan kontraktla kontraktlar kontraktlara kontraktlarda kontraktları kontraktların kontraktı kontraktın kontraktını kontraktının
+69	5869	qapadılmaq	qapadılacaq qapadılacağı qapadılacağına qapadılacağını qapadılan qapadılandan qapadılaraq qapadıldı qapadıldıqdan qapadıldığı qapadıldığından qapadıldığını qapadılma qapadılmadığı qapadılmalar qapadılmalıdır qapadılması qapadılmasıdır qapadılmasına qapadılmasında qapadılmasından qapadılmasını qapadılmasının qapadılmayacağını qapadılmayan qapadılmayıb qapadılmağa qapadılmır qapadılmış qapadılmışdı qapadılmışdır qapadılsa qapadılsın qapadılıb qapadılır qapadılırdı
+70	5870	opponent	opponenti opponentim opponentimi opponentindən opponentinə opponentlə opponentlər opponentləri opponentlərim opponentlərimiz opponentlərimlə opponentlərin opponentlərindən opponentlərini opponentlərinin opponentlərinə opponentlərlə opponentlərə
+71	5871	şotland	şotlanddır şotlandlar şotlandlarla şotlandların şotlandı
+72	5872	səhifəlik	səhifəlikdir
+73	5873	lənətlənmiş	lənətlənmişlərin
+74	5874	uzaqgörənlik	uzaqgörənlikdir uzaqgörənliklə uzaqgörənliyi uzaqgörənliyindən uzaqgörənliyinin uzaqgörənliyinə
+75	5875	etinasızlıq	etinasızlıqdır etinasızlıqla etinasızlığı etinasızlığımızın etinasızlığın etinasızlığının
+76	5876	maldarlıq	maldarlıqda maldarlıqdan maldarlıqdandır maldarlıqdı maldarlıqdır maldarlıqla maldarlığa maldarlığı maldarlığıdır maldarlığın
+77	5877	sitayiş	sitayişdir sitayişi sitayişin sitayişlə sitayişə
+78	5878	tərkibli	tərkiblidir
+79	5879	iftira	iftiradan iftiradır iftiradırsa iftiralar iftiralara iftiralardan iftiralarla iftiraları iftiralarına iftiralarını iftiraya
+80	5880	soyuqluq	soyuqluqdan soyuqluqla soyuqluğa soyuqluğu soyuqluğun soyuqluğuna soyuqluğundan
+81	5881	arxipelaq	arxipelaqa arxipelaqda arxipelaqdakı arxipelaqdan arxipelaqdır arxipelaqlar arxipelaqları arxipelaqlarında arxipelaqlarındadır arxipelaqlarından arxipelaqlarının arxipelaqı arxipelaqıdır arxipelaqın arxipelaqına arxipelaqında arxipelaqındakı arxipelaqından arxipelaqını arxipelaqının arxipelağı arxipelağın arxipelağına arxipelağında arxipelağından arxipelağını arxipelağının
+82	5882	fut	futa futdur futla
+83	5883	tərənnüm	tərənnümlə tərənnümü tərənnümüdür tərənnümünə
+84	5884	kampus	kampusa kampusda kampusdadır kampusdakı kampusdan kampusdur kampuslar kampuslarla kampusları kampuslarıdır kampuslarında kampusu kampusudur kampusun kampusunda kampusundadır kampusundakı kampusunun
+85	5885	diqqətsizlik	diqqətsizlikdir diqqətsizlikdən diqqətsizliyi diqqətsizliyin diqqətsizliyə
+86	5886	siyasiləşmək	siyasiləşdi siyasiləşdikcə siyasiləşdirdi siyasiləşdirib siyasiləşdiriblər siyasiləşdirildiyini siyasiləşdirilib siyasiləşdirilir siyasiləşdirilmiş siyasiləşdirilmişdir siyasiləşdirilməməli siyasiləşdirilməməlidir siyasiləşdirilməməsi siyasiləşdirilməməsini siyasiləşdirilməsi siyasiləşdirilməsindən siyasiləşdirilməsini siyasiləşdirilməsinin siyasiləşdirilməsinə siyasiləşdirilən siyasiləşdirir siyasiləşdirirsiniz siyasiləşdirmir siyasiləşdirmə siyasiləşdirmədən siyasiləşdirməkdə siyasiləşdirməklə siyasiləşdirməmək siyasiləşdirməməyə siyasiləşdirmərik siyasiləşdirməsi siyasiləşdirməsin siyasiləşdirməsinə siyasiləşdirməyin siyasiləşdirməyinin siyasiləşdirməyə siyasiləşdirməzdim siyasiləşdirəcək siyasiləşdirəndə siyasiləşdirərək siyasiləşdirəsən siyasiləşdiyini siyasiləşib siyasiləşibsə siyasiləşir siyasiləşirlər siyasiləşmiş siyasiləşmişdi siyasiləşmə siyasiləşməkdən siyasiləşməmiş siyasiləşməməsi siyasiləşməməsinin siyasiləşmənin siyasiləşməsi siyasiləşməsin siyasiləşməsindən siyasiləşməsini siyasiləşməsinin siyasiləşməsinə siyasiləşməsəydi siyasiləşməyi siyasiləşməyib siyasiləşməyə siyasiləşməyən siyasiləşən siyasiləşəndə siyasiləşər
+87	5887	susuz	susuzam susuzdu susuzdur
+88	5888	təzələmək	təzələdikdə təzələmişdilər təzələmişdir təzələmə təzələmədən təzələməklə təzələməli təzələməsi təzələməsək təzələməyi təzələməyini təzələməyə təzələməz təzələndi təzələndikcə təzələnib təzələnir təzələnirlər təzələnmir təzələnmiş təzələnmişdi təzələnmişdir təzələnmə təzələnməklə təzələnməlidir təzələnmənin təzələnməsi təzələnməsindən təzələnməsini təzələnməsinin təzələnməsinə təzələnməyə təzələnməyəcək təzələnsin təzələnə təzələnəcək təzələnəcəyini təzələnən təzələnəndə təzələnər təzələnərək təzələyib təzələyir təzələyirdi təzələyirlər təzələyirsən təzələyə təzələyəcək təzələyəcəkdir təzələyək təzələyən təzələyər təzələyərək
+89	5889	barrel	barreldir barreldən barreli barrelini barrelinin barrelə
+90	5890	qanunauyğunluq	qanunauyğunluqdu qanunauyğunluqdur qanunauyğunluqla qanunauyğunluqlar qanunauyğunluqlara qanunauyğunluqlardır qanunauyğunluqlarla qanunauyğunluqları qanunauyğunluqlarıdır qanunauyğunluqların qanunauyğunluqlarına qanunauyğunluqlarını qanunauyğunluqlarının qanunauyğunluğa qanunauyğunluğu qanunauyğunluğudur qanunauyğunluğun qanunauyğunluğuna qanunauyğunluğunu
+91	5891	hüzn	hüzndür hüznlə hüznlərimi hüznü hüznümüz hüznümüzdür hüznün hüznündə hüznünə hüznə
+92	5892	aldadıcı	aldadıcıdır aldadıcıdırmı
+93	5893	fauna	faunada faunadan faunanı faunanın faunası faunasıdır faunasına faunasında faunasından faunasını faunasının faunaya
+94	5894	acgözlük	acgözlüklə acgözlüyü acgözlüyünün acgözlüyünə acgözlüyə
+95	5895	diabet	diabetdən diabeti diabetik diabetin diabetlə diabetə
+96	5896	cəngəllik	cəngəllikdir cəngəllikdə cəngəlliklə cəngəlliklər cəngəlliklərdə cəngəlliklərdəki cəngəllikləri cəngəlliklərində cəngəlliklərinə cəngəlliklərlə cəngəlliyi cəngəlliyində cəngəlliyə
+97	5897	skelet	skeleti skeletidir skeletin skeletini skeletinin skeletinə skeletlə skeletlər skeletləri skeletlərin skeletlərinin skeletlərlə skeletə
+98	5898	hiddətlənmək	hiddətləndi hiddətləndikləri hiddətləndiklərini hiddətləndilər hiddətləndirdi hiddətləndirdiyindən hiddətləndirdiyini hiddətləndirib hiddətləndirilən hiddətləndirir hiddətləndirirdi hiddətləndirmiş hiddətləndirmişdi hiddətləndirməsi hiddətləndirə hiddətləndirəcək hiddətləndirən hiddətləndiyini hiddətlənib hiddətləniblər hiddətlənin hiddətlənir hiddətlənirdi hiddətlənirdik hiddətlənirdilər hiddətlənirdim hiddətlənirik hiddətlənirsiniz hiddətlənmiş hiddətlənmişdi hiddətlənmişdir hiddətlənmişəm hiddətlənməsinə hiddətlənməyən hiddətlənməz hiddətlənən hiddətlənərək
+99	5899	aralamaq	arala araladı araladıq araladıqdan araladığı aralamadığından aralamaqda aralamayanlar aralamayıb aralamağa aralamış aralamışdı aralamışdılar aralan aralana aralanacaq aralanan aralananda aralanandan aralanandır aralananlar aralanaraq aralandı aralandılar aralandım aralandıq aralandıqca aralandıqda aralandıqdan aralandığını aralanma aralanmadan aralanmalı aralanmamış aralanmaq aralanmasa aralanması aralanmasına aralanmasını aralanmayıb aralanmağa aralanmağım aralanmağın aralanmır aralanmış aralanmışdı aralanmışdım aralanmışdır aralansa aralansaydı aralansın aralanıb aralanıblar aralanıbmış aralanım aralanın aralanır aralanıram aralanırdı aralanırlar aralanırsan aralasaq aralaya aralayacaqsınız aralayan aralayana aralayaraq aralayasan aralayıb aralayıblar aralayır
+100	5900	dekorasiya	dekorasiyada dekorasiyalar dekorasiyalardır dekorasiyalarla dekorasiyaları dekorasiyaların dekorasiyanı dekorasiyası dekorasiyasına dekorasiyasında dekorasiyasını dekorasiyasının dekorasiyaya

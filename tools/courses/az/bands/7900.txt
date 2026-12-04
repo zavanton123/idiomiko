@@ -1,100 +1,100 @@
-1	7801	yöndəm	yöndəmindən yöndəmə
-2	7802	çayan	
-3	7803	çoxallahlı	
-4	7804	çoşqa	çoşqaların çoşqası
-5	7805	çərən-pərən	
-6	7806	çərənləmək	çərənləyir
-7	7807	özünüzünkü	
-8	7808	şamçı	şamçıya
-9	7809	şeş	
-10	7810	şirəçəkən	
-11	7811	əgərçi	
-12	7812	əkinəyararsız	
-13	7813	əqəliyyət	əqəliyyətinin
-14	7814	əzbərçi	əzbərçisi
-15	7815	qatranlamaq	qatranla qatranlamışdılar
-16	7816	vərasət	vərasətində
-17	7817	çoxsəslilik	çoxsəslilikdən
-18	7818	qarquşu	qarquşunun
-19	7819	duzqabı	duzqabısını
-20	7820	tənbölən	tənböləni tənbölənləri
-21	7821	hidrobiologiya	hidrobiologiyanın
-22	7822	sürvə	sürvənin sürvəsi
-23	7823	kartofəzən	kartofəzəndən kartofəzənlərin
-24	7824	vav	vava
-25	7825	vallon	vallona vallonlar vallonun
-26	7826	burğac	burğaclarda burğaclardan burğacların burğacın
-27	7827	ahəng qanunu	ahəng qanunu
-28	7828	ağ ayı	ayı ağ
-29	7829	budaq cümlə	budaq cümlə
-30	7830	nüvə silahı	nüvə silahı
-31	7831	qara dəlik	dəlik qara
-32	7832	qızlıq pərdəsi	pərdəsi qızlıq
-33	7833	sosial şəbəkə	sosial şəbəkə
-34	7834	mərkəzəqaçma	
-35	7835	yəhərli	
-36	7836	üzükvari	
-37	7837	iyirmi bir	bir iyirmi
-38	7838	hipotermiya	
-39	7839	işığahəssas	
-40	7840	mürəbbe	
-41	7841	səngək	
-42	7842	yunandilli	
-43	7843	çoxatomlu	
-44	7844	şatır	
-45	7845	ağuz	
-46	7846	lumu	
-47	7847	şəxslərarası	
-48	7848	təpimək	təpiyib təpiyin təpiyə
-49	7849	bihuşluq	
-50	7850	cəsim	
-51	7851	durğuzmaq	durğuz
-52	7852	fağır-füqəra	
-53	7853	giryə	
-54	7854	göbəkbağı	
-55	7855	pəyam	
-56	7856	təktanrıçı	
-57	7857	vorzakon	
-58	7858	vətənşivən	
-59	7859	adamaoxşamaz	
-60	7860	anqut	
-61	7861	arxaikləşdirmək	arxaikləşdirib
-62	7862	atanşik	
-63	7863	avarçı	avarçının
-64	7864	azarxana	azarxanasında
-65	7865	azişlənən	
-66	7866	ağbalıq	
-67	7867	balağ	
-68	7868	bürüşük	
-69	7869	cəftələmək	cəftələyəndə
-70	7870	darılmaq	darılmırlar
-71	7871	eşələmək	
-72	7872	fanus	fanusları
-73	7873	fikirsiz	
-74	7874	fınxırmaq	fınxırdı
-75	7875	fəhmli	
-76	7876	hakimiyyətçi	hakimiyyətçilərə
-77	7877	hidrokimya	hidrokimyası
-78	7878	ho-ho	
-79	7879	həncəri	
-80	7880	iskəmlə	iskəmləsindən
-81	7881	kələci	kələcindən
-82	7882	lüstr	
-83	7883	ləb	
-84	7884	ləzzətsiz	
-85	7885	muştuluqçu	
-86	7886	mürğ	
-87	7887	müxatəb	müxatəbin
-88	7888	nagahan	
-89	7889	ovsar	ovsarı
-90	7890	pürrəng	
-91	7891	qolaylanmaq	qolaylanmır
-92	7892	qıs-qıs	
-93	7893	qızdırmaölçən	qızdırmaölçənin
-94	7894	qığlamaq	qığla
-95	7895	qəşəngləşmək	
-96	7896	rastamoşka	
-97	7897	sallana-sallana	
-98	7898	sarsımaq	sarsımış
-99	7899	satıb-sovmaq	satıb-sovub
-100	7900	sovxa	
+1	7801	nalə	nalələri nalələrindən naləmi naləni nalənin naləsi naləsindən naləsini naləsinin naləsinə
+2	7802	tədarükçü	tədarükçüdür tədarükçülər tədarükçüləri tədarükçülərindən tədarükçülərlə tədarükçüsü tədarükçüsüdür
+3	7803	buruntaq	buruntaqda buruntağı
+4	7804	çarpayılıq	çarpayılıqdır
+5	7805	insult	insulta insultdan insultla insultu
+6	7806	fürsətçi	
+7	7807	antologiya	antologiyada antologiyadır antologiyanın antologiyası antologiyasına antologiyasından antologiyasını antologiyasının
+8	7808	gülçülük	gülçülükdə gülçülüklə gülçülüyün
+9	7809	fotoşəkli	fotoşəklidir fotoşəklin fotoşəklini
+10	7810	karton	kartondan
+11	7811	türkoloq	türkoloqdur türkoloqla türkoloqlar türkoloqların türkoloqu türkoloqudur
+12	7812	ovmaq	ovdular ovduq ovduran ovdurmasalar ovduğumuz ovduğunu ovma ovmanın ovmaqla ovmağa ovmuş ovub ovulacaq ovulan ovulduğu ovulmamalıdır ovulmanın ovulması ovulmaya ovulmayıb ovulmur ovulmuş ovulmuşdur ovulub ovulur ovur ovuram ovurdu ovurduq ovurlar
+13	7813	til	tildən tili tilin tilində tilinin tilinə tilki tilkidən tillə tillər tillərdir tillərdə tilləri tillərin tillərində tillərinin tillərinə tillərlə tillərə tilə
+14	7814	ekstazi	ekstazidən ekstazinin ekstaziyə
+15	7815	kupe	kupedə kupedədir kupedəkilərin kupenin kupeyə
+16	7816	bacanaq	bacanaqdı bacanaqlar bacanağa bacanağı bacanağıdır bacanağım bacanağımdı bacanağımın bacanağın bacanağını bacanağının
+17	7817	strateq	strateqdir strateqi strateqlər strateqləri strateqlərin strateqlərinin
+18	7818	didik	
+19	7819	inkaredilməz	inkaredilməzdir
+20	7820	müfəttişlik	müfəttişlikdə müfəttişlikdən müfəttişliyi müfəttişliyin müfəttişliyində müfəttişliyindən müfəttişliyinin müfəttişliyinə müfəttişliyə
+21	7821	xəfif	xəfifcə xəfifdir xəfifə
+22	7822	kirpik	kirpiki kirpiklər kirpiklərdə kirpikləri kirpiklərim kirpiklərimdən kirpiklərimi kirpiklərimin kirpiklərin kirpiklərindən kirpiklərini kirpiklərinin kirpiklərinə kirpiklərlə kirpiklərə kirpiyim kirpiyin kirpiyindən kirpiyinizdən
+23	7823	loru	lorunu lorunun
+24	7824	telejurnalist	telejurnalistdir telejurnalistdirsə telejurnalistin telejurnalistlə telejurnalistlərin
+25	7825	qısaqapanma	qısaqapanmadan qısaqapanmanın qısaqapanmaya
+26	7826	eşələmək	eşələdikcə eşələmə eşələməyə eşələndiyini eşələnib eşələnir eşələnirdi eşələnirik eşələnirlər eşələnirmişlər eşələnmişik eşələnmək eşələnməyi eşələnməyə eşələnsinlər eşələnsə eşələnən eşələnəndən eşələnərək eşələsin eşələyib eşələyirəm eşələyən eşələyənlərdən eşələyərkən
+27	7827	gəncləşmək	gəncləşdirilib gəncləşdirilmiş gəncləşdirilməsi gəncləşdiriləcək gəncləşdirir gəncləşdirmişdir gəncləşdirmə gəncləşdirmək gəncləşdiyi gəncləşdiyini gəncləşir gəncləşmiş gəncləşmə gəncləşməklə gəncləşməməsi gəncləşməni gəncləşmənin gəncləşməsi gəncləşməsindən gəncləşməsinin gəncləşməyə gəncləşən gəncləşərdilər
+28	7828	kalan	kalana kalanlar kalanın
+29	7829	müqəssir	müqəssirdir müqəssiri müqəssirimiz müqəssirin müqəssirini müqəssirinin müqəssirlər müqəssirlərdən müqəssirləri müqəssirlərini müqəssirlərə müqəssirsə
+30	7830	dəcəl	dəcəldirlər dəcəli dəcəllər
+31	7831	iylənmək	iyləndiyini iylənib iylənir iylənmiş iylənmə iylənmədən iylənməlidir iylənməsin iylənməsindən iylənməsinə iylənsin iylənəcəksə iylənən iylənəndə iylənər iylənərək
+32	7832	ürəkbulanma	ürəkbulanmada ürəkbulanmanın ürəkbulanması ürəkbulanmasına ürəkbulanmasının ürəkbulanmaya
+33	7833	bağlayıcı	bağlayıcıdan bağlayıcılar bağlayıcılara bağlayıcılardan bağlayıcıları bağlayıcılarıdır bağlayıcıların bağlayıcılarından bağlayıcılarının bağlayıcını bağlayıcının bağlayıcısı bağlayıcısına bağlayıcısında bağlayıcısından bağlayıcısını bağlayıcısının bağlayıcıya
+34	7834	sərinlik	sərinlikdən sərinliklə sərinliyi
+35	7835	asqırmaq	asqıran asqıranda asqıraq asqıraqla asqıraram asqırarkən asqırarlar asqırarsa asqırdı asqırdıqda asqırdığımız asqırdığına asqırma asqırmalar asqırması asqırmağı asqırmağına asqırsa asqırıb asqırıbsa asqırır
+36	7836	təlxək	təlxəklər təlxəkləri təlxəklərimiz təlxəklərin təlxəklərini təlxəklərlə təlxəyi təlxəyin təlxəyinin təlxəyinə
+37	7837	trilogiya	trilogiyanın trilogiyası trilogiyasıdır trilogiyasında trilogiyasındakı trilogiyasının
+38	7838	görsəniş	görsənişdir görsənişi görsənişidir görsənişlər görsənişlərdir görsənişlərdən görsənişlərin görsənişlərini görsənişlərlə görsənişlərə
+39	7839	buzov	buzova buzovdan buzovlar buzovlara buzovlarda buzovları buzovlarımızı buzovların buzovu buzovun buzovundan buzovunu buzovunun
+40	7840	fanatizm	fanatizmdir fanatizmi fanatizmin fanatizmlə fanatizmə
+41	7841	ifadəli	ifadəlidir
+42	7842	yiyəsiz	yiyəsizdir yiyəsizlər yiyəsizləri
+43	7843	qaçaqmal	qaçaqmaldan qaçaqmalla qaçaqmalı qaçaqmalın qaçaqmalını qaçaqmalının
+44	7844	gülümsünmək	gülümsündü gülümsündük gülümsünüb gülümsünür gülümsünürdülər gülümsünürdüm gülümsünürlər gülümsünürük gülümsünürəm gülümsünən gülümsünəndə gülümsünər gülümsünərdi gülümsünərək
+45	7845	dirçəldilməsi	dirçəldilməsidir dirçəldilməsini dirçəldilməsinə
+46	7846	revanş	revanşa revanşdır revanşı revanşın revanşında revanşından revanşını
+47	7847	komandirlik	komandirlikdir komandirliyi komandirliyindən komandirliyini komandirliyinə
+48	7848	böylə	böyləcə böylədir böyləmi
+49	7849	korifey	korifeyi korifeylər korifeyləri korifeylərindən
+50	7850	geofizik	geofiziki
+51	7851	klassika	klassikadan klassikadır klassikanı klassikası klassikasıdır klassikasının klassikaya
+52	7852	materialist	materialistik materialistlər materialistlərin materialistlərlə
+53	7853	yatırtmaq	yatırtdı yatırtdılar yatırtdıqda yatırtdıqdan yatırtma yatırtmadan yatırtmalı yatırtmaqda yatırtması yatırtmasıdır yatırtmasını yatırtmağa yatırtmağı yatırtmış yatırtmışdı yatırtmışdır yatırtsın yatırtılmasında
+54	7854	mikro	mikron mikrondur mikrosan
+55	7855	yalançılıq	yalançılıqda yalançılıqdır yalançılıqla yalançılığı yalançılığın yalançılığını
+56	7856	diktatorluq	diktatorluqda diktatorluqdan diktatorluqdur diktatorluqla diktatorluqlara diktatorluqları diktatorluğa diktatorluğu diktatorluğun diktatorluğuna diktatorluğundan diktatorluğundansa diktatorluğunu diktatorluğunun
+57	7857	ikilik	ikilikdə ikilikdədir ikiliklərdə ikiliklərdən ikiliyi ikiliyin ikiliyindən ikiliyə
+58	7858	başdansovdu	başdansovdudur
+59	7859	asbest	asbestin
+60	7860	əncam	əncama əncamını
+61	7861	təpimək	təpindi təpindilər təpindim təpinib təpinir təpinirlər təpinmiş təpinmişdi təpinmək təpinməkdə təpinməliydi təpinməsi təpinsin təpinsə təpinə təpinəcəklər təpinən təpinəndir təpinərdi təpinərək təpitmə təpitmədən təpitmələr təpitməni təpitmənin təpitməsi təpiyib
+62	7862	konservasiya	konservasiyası
+63	7863	terapevt	terapevti terapevtik terapevtin terapevtlə terapevtlər terapevtlərin terapevtlərə terapevtə
+64	7864	fiziologiya	fiziologiyada fiziologiyadan fiziologiyanı fiziologiyanın fiziologiyası fiziologiyasına fiziologiyasında fiziologiyasını fiziologiyasının fiziologiyaya
+65	7865	buzdağı	buzdağının
+66	7866	fövqəldövlət	fövqəldövlətdir fövqəldövlətdə fövqəldövləti fövqəldövlətin fövqəldövlətlə fövqəldövlətlər fövqəldövlətləri fövqəldövlətlərin fövqəldövlətlərindən fövqəldövlətlərlə
+67	7867	hərəkətsizlik	hərəkətsizlikdir hərəkətsizliklə hərəkətsizliyi hərəkətsizliyin hərəkətsizliyindən hərəkətsizliyinə hərəkətsizliyə
+68	7868	filoloq	filoloqdur filoloqla filoloqlar filoloqlarla filoloqların filoloqsunuz filoloqu
+69	7869	hemofiliya	hemofiliyanın
+70	7870	liberallaşdırmaq	liberallaşdırdıqda liberallaşdırma liberallaşdırmalı liberallaşdırmaqla liberallaşdırmayacaq liberallaşdırmağa liberallaşdırmış liberallaşdırılma liberallaşdırılması liberallaşdırılmasına liberallaşdırılmasından liberallaşdırılmasını liberallaşdırılmasının liberallaşdırılmış liberallaşdırılıb
+71	7871	qoxulu	qoxuludur
+72	7872	yeniçəri	yeniçərilər yeniçərilərdən yeniçəriləri yeniçərilərin yeniçərilərini yeniçərilərinin yeniçərilərlə yeniçərilərə yeniçərinin yeniçəriyə
+73	7873	sığortaolunan	sığortaolunanlar sığortaolunanlara sığortaolunanların
+74	7874	proletar	proletarlar proletarları proletarların proletarlarının proletarın
+75	7875	şərəfsizlik	şərəfsizlikdir şərəfsizlikdən şərəfsizliklə şərəfsizliklərinin şərəfsizliklərə şərəfsizliyi şərəfsizliyin şərəfsizliyə
+76	7876	cibgir	cibgirdə cibgirin cibgirlər cibgirlərdir cibgirlərdən cibgirləri cibgirlərin cibgirlərindən cibgirlərini cibgirlərə cibgirə
+77	7877	süzənək	süzənəyinə
+78	7878	bozbaş	bozbaşa bozbaşla bozbaşlar bozbaşlarını bozbaşı bozbaşın bozbaşını bozbaşının bozbaşınızı
+79	7879	fərəhlənmək	fərəhləndi fərəhləndik fərəhləndim fərəhləndirir fərəhləndirmişdir fərəhləndiyimizi fərəhləndiyini fərəhlənib fərəhlənim fərəhlənir fərəhlənirdi fərəhlənirdik fərəhlənirdilər fərəhlənirlər fərəhlənirsə fərəhlənirsən fərəhlənirəm fərəhlənmişdi fərəhlənməsinlər fərəhlənəcək fərəhlənər fərəhlənərdi fərəhlənərək
+80	7880	orfoqrafiya	orfoqrafiyada orfoqrafiyaların orfoqrafiyanın orfoqrafiyası orfoqrafiyasından orfoqrafiyasını orfoqrafiyasının
+81	7881	ekspress	ekspressi
+82	7882	otlamaq	otla otladığı otladığından otlaması otlamasıdır otlamasına otlamasını otlamağa otlamağına otlan otlanması otlasın otlaya otlayan otlayanda otlayıb otlayır otlayırdı otlayırdılar otlayırlar
+83	7883	ağdərili	ağdərililər ağdərililərdir ağdərililərdən ağdərililəri ağdərililərin ağdərililərini ağdərililərə ağdərilinin ağdəriliyə
+84	7884	ədəbsizlik	ədəbsizlikdir ədəbsizlikdən ədəbsizliklə ədəbsizliyi ədəbsizliyidir ədəbsizliyin
+85	7885	uzunömürlülük	uzunömürlülüyü uzunömürlülüyün uzunömürlülüyünü uzunömürlülüyünün uzunömürlülüyünə uzunömürlülüyə
+86	7886	çörəkbişirmə	çörəkbişirmədə
+87	7887	töhvə	töhvədir töhvələr töhvələrdən töhvələrini töhvəsi töhvəsini
+88	7888	qazlaşdırma	qazlaşdırmanı qazlaşdırmanın
+89	7889	superdövlət	superdövləti superdövlətin superdövlətinin superdövlətlə superdövlətlər superdövlətlərin
+90	7890	qudurmaq	qudura quduracaqlar quduran qudurar qudurdur qudurduruq qudurduğu qudurma qudurmazlar qudurmağında qudurmusan qudurmuş qudurmuşdular qudursun qudurub qudurublar qudurubsan qudurur qudururlar qudurursunuz
+91	7891	münafiq	münafiqdi münafiqdir münafiqin münafiqlər münafiqləri münafiqlərin münafiqsən münafiqə
+92	7892	akula	akulalar akulalarla akulaların akulanın
+93	7893	romans	romansdır romanslar romansları romanslarını romanslarının romansı romansını
+94	7894	baiskar	baiskarları baiskarlarını baiskarlarının baiskarmış baiskarı baiskarıdır baiskarısan
+95	7895	genetika	genetikanın genetikası genetikasında genetikaya
+96	7896	sapqın	
+97	7897	xokkey	xokkeydir xokkeyi xokkeylə
+98	7898	anlaşıqlı	anlaşıqlıdır
+99	7899	təsbeh	təsbehdir təsbehdə təsbehdən təsbehi təsbehin təsbehini təsbehlə təsbehlər təsbehlərdən təsbehləri təsbehlərin təsbehlərində təsbehlərinin
+100	7900	arxayınlıq	arxayınlıqla arxayınlıqları arxayınlığa arxayınlığı arxayınlığımızdan arxayınlığın arxayınlığında arxayınlığının

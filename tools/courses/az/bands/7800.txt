@@ -1,100 +1,100 @@
-1	7701	kəfə	kəfəndən kəfəni kəfənin kəfənə
-2	7702	cəhan	cəhanda cəhanın
-3	7703	kambala	
-4	7704	susuzlamaq	susuzlama susuzlayan susuzlayanda
-5	7705	xəlic	xəlicdə xəlicə
-6	7706	zəhəbi	
-7	7707	aravuran	aravuranlar aravuranlara
-8	7708	beysbolçu	beysbolçuya
-9	7709	camaşır	camaşırları
-10	7710	dibək	dibəklər
-11	7711	ehtiramlı	
-12	7712	gözəlləşdirilmək	gözəlləşdirildi gözəlləşdirilir
-13	7713	gətirib-çıxarmaq	gətirib-çıxarıb gətirib-çıxarır
-14	7714	ildırımötürən	ildırımötürəni
-15	7715	kambocalı	kambocalının
-16	7716	minval	
-17	7717	mütərəddid	
-18	7718	pirani	
-19	7719	qalmaqalçı	qalmaqalçılar
-20	7720	qeybətçi	
-21	7721	quzuqulağı	
-22	7722	sürətölçən	sürətölçəni
-23	7723	tapışmaq	tapışa tapışdılar tapışıb
-24	7724	tilişkə	tilişkələrdən tilişkəni
-25	7725	türkşünas	
-26	7726	xalaqızı	
-27	7727	yelçəkən	yelçəkəndə yelçəkənində
-28	7728	çeşm	çeşmi
-29	7729	şorqoğalı	şorqoğalıda
-30	7730	şəffaflaşdırılmaq	şəffaflaşdırılmalıdır şəffaflaşdırılmır şəffaflaşdırılmış
-31	7731	əvəzçi	əvəzçisi
-32	7732	əbrişim	əbrişimdə
-33	7733	əhli-hal	
-34	7734	əks-göstəriş	əks-göstərişi əks-göstərişlərə
-35	7735	əyləşdirmək	
-36	7736	məriz	mərizi mərizinə
-37	7737	hiqrometr	hiqrometri hiqrometrə
-38	7738	şişlik	şişlikləri şişliyi
-39	7739	hidroqrafiya	hidroqrafiyanın hidroqrafiyasını
-40	7740	arıquşu	arıquşları arıquşunun
-41	7741	ianəçi	ianəçilər ianəçilərdən ianəçilərinə
-42	7742	sirlilik	sirliliyi sirliliyini
-43	7743	zağca	zağcalar zağcalarda zağcanı
-44	7744	fotometr	fotometrdə fotometri fotometrlərin fotometrlərə
-45	7745	suölçən	suölçəni suölçənlər suölçənləri
-46	7746	toratan	toratanlar toratanlardan toratanları
-47	7747	ali təhsil müəssisəsi	ali müəssisəsi təhsil
-48	7748	ağ neft	ağ neft
-49	7749	ağır atletika	atletika ağır
-50	7750	kanat yolu	kanat yolu
-51	7751	kərə yağı	kərə yağı
-52	7752	sosialist realizmi	realizmi sosialist
-53	7753	yük maşını	maşını yük
-54	7754	təmizqanlı	
-55	7755	təxsis	
-56	7756	işçi qüvvəsi	işçi qüvvəsi
-57	7757	dermatologiya	
-58	7758	buynuzvari	
-59	7759	mem	
-60	7760	pərdi	pərdilər
-61	7761	xırçıldamaq	xırçıldayan xırçıldayır
-62	7762	elektromaqnetizm	elektromaqnetizmi
-63	7763	paraleloqram	paraleloqramın
-64	7764	vikont	vikontu
-65	7765	diridoğan	diridoğanlar
-66	7766	düjün	düjündən
-67	7767	çizkeyk	çizkeykin
-68	7768	həşt	
-69	7769	qoqol-moqol	
-70	7770	tısmaq	tıs tısa
-71	7771	teyr	teyri teyrin
-72	7772	yəhərçi	
-73	7773	anlaq	anlağa
-74	7774	aramgah	aramgahının
-75	7775	ayın-oyun	
-76	7776	aztapılan	
-77	7777	ağlabatmaz	
-78	7778	badamlıq	badamlıqlar badamlığı
-79	7779	bazubənd	bazubənddən
-80	7780	boyaçı	
-81	7781	bəlləmək	bəlləmə bəlləyirəm
-82	7782	canfəşan	
-83	7783	duzsuzlaşdırılmaq	duzsuzlaşdırılmış
-84	7784	intəhasız	
-85	7785	istilaçılıq	
-86	7786	içizdirmək	içizdirərdilər
-87	7787	müstəmləkələşmək	müstəmləkələşmə müstəmləkələşmədən
-88	7788	müxtəlifləşmək	müxtəlifləşməyə müxtəlifləşən
-89	7789	paranoyya	
-90	7790	patava	
-91	7791	qayınağacı	
-92	7792	qundaqlamaq	qundaqla qundaqlayarkən
-93	7793	sızanaqlı	
-94	7794	səadətli	
-95	7795	təhrim	təhrimlər
-96	7796	təvazölü	
-97	7797	uzunboy	
-98	7798	xılt	xıltı
-99	7799	yaxmac	yaxmaclar yaxmacı
-100	7800	yez	
+1	7701	şəkk	şəkdən şəkki şəkkidir şəkkim şəkkin şəkkiniz şəkkinə şəkkə şəklər
+2	7702	ziyanverici	ziyanvericilər ziyanvericilərdən ziyanvericiləri ziyanvericiləridir ziyanvericilərin ziyanvericilərindən ziyanvericilərini ziyanvericilərinin ziyanvericilərinə ziyanvericilərlə ziyanvericilərə ziyanvericinin ziyanvericisi ziyanvericisidir ziyanvericiyə
+3	7703	xilaf	xilafdır xilafına
+4	7704	populizm	populizmdir populizmdən populizmin populizmə
+5	7705	yubilyar	yubilyara yubilyardır yubilyarla yubilyarı yubilyarın
+6	7706	kasacıq	kasacıqdan kasacıqla kasacığa kasacığı kasacığın
+7	7707	çəkələk	çəkələklər çəkələkləri çəkələklərinin çəkələyi
+8	7708	simic	simicdik
+9	7709	identifikasiya	identifikasiyası identifikasiyasıdır identifikasiyasına identifikasiyasını
+10	7710	hörmətsiz	hörmətsizcə hörmətsizin
+11	7711	nəvaziş	nəvazişi nəvazişin nəvazişlə nəvazişləri nəvazişə
+12	7712	siftə	siftədir siftədən siftəmiz siftəmizi siftəni siftəsini siftəsinin
+13	7713	özününküləşdirmək	özününküləşdirdilər özününküləşdirdiyi özününküləşdirib özününküləşdirildi özününküləşdirilirdi özününküləşdirilməsi özününküləşdirilməsidir özününküləşdirir özününküləşdirirdilər özününküləşdirirlər özününküləşdirirsiniz özününküləşdirmiş özününküləşdirmişdilər özününküləşdirmişlər özününküləşdirmə özününküləşdirməkdən özününküləşdirməsi özününküləşdirməsidir özününküləşdirməsin özününküləşdirməsinə özününküləşdirməyi özününküləşdirməyə özününküləşdirsin özününküləşdirə özününküləşdirəndən özününküləşdirərək
+14	7714	gödək	gödəkdir gödəkdən gödəklər gödəklərin
+15	7715	buzlaşma	buzlaşmanın buzlaşması buzlaşmaya
+16	7716	qırğı	qırğılar qırğıları qırğılarını qırğılarının qırğısı qırğıya
+17	7717	mədaxil	mədaxildən mədaxili mədaxilin mədaxilini mədaxilinin mədaxilinə mədaxilləri mədaxillərin mədaxillərinin
+18	7718	solaxay	solaxaydır solaxaylar solaxaylara solaxaylarda solaxaylardan solaxayları solaxayların
+19	7719	ayran	ayrana ayrandan ayrandır ayranla ayranlara ayranlardan ayranlarına ayranı ayranıda ayranın ayranına ayranını ayranının
+20	7720	sənətşünas	sənətşünaslar sənətşünaslardır sənətşünaslarla sənətşünasların
+21	7721	keçirici	keçiricidir keçiricidə keçiricidən keçiricilər keçiricilərdir keçiricilərdirlər keçiricilərdə keçiricilərdən keçiriciləri keçiriciləridir keçiriciləridirlər keçiricilərin keçiricilərinin keçiricilərinə keçiricilərə keçiricinin keçiricisi keçiricisidir keçiricisində keçiricisinin keçiriciyə
+22	7722	pulqabı	pulqabıların pulqabına pulqabını pulqabının
+23	7723	pasient	pasienti pasientin pasientlər pasientləri pasientlərim pasientlərin pasientlərinin pasientlərlə pasientlərə
+24	7724	paxlalı	paxlalılar paxlalılarla paxlalıların
+25	7725	hayqırmaq	hayqıra hayqıran hayqıranda hayqıranlara hayqıranın hayqıraraq hayqırdı hayqırdılar hayqırdıq hayqırma hayqırmalı hayqırmalıyıq hayqırmaqdır hayqırmaqla hayqırması hayqırsın hayqırıb hayqırır hayqırırdı hayqırırlar
+26	7726	intiharçı	intiharçılar intiharçılara intiharçılarda intiharçıların intiharçını intiharçının intiharçısı
+27	7727	liberalizm	liberalizmdir liberalizmdə liberalizmdən liberalizmi liberalizmin liberalizmini liberalizminin liberalizminə liberalizmlə liberalizmə
+28	7728	sünbül	sünbüldür sünbüldə sünbüldən sünbüllər sünbüllərdə sünbüllərdən sünbülləri sünbüllərin sünbüllərində sünbüllərindən sünbüllərinin sünbüllərlə sünbüllərə sünbülü sünbülün sünbülündə sünbülünü sünbülə
+29	7729	uzunqulaq	uzunqulaqdan uzunqulaqla uzunqulaqlar uzunqulaqlara uzunqulaqlardır uzunqulaqları uzunqulaqların uzunqulağa uzunqulağı uzunqulağın uzunqulağını uzunqulağının
+30	7730	risalə	risalədir risalədə risalədən risalələr risalələrdə risalələrdən risalələri risalələridir risalələrin risalələrində risalələrindən risalələrini risalələrinin risaləm risaləni risalənin risaləsi risaləsidir risaləsində risaləsindən risaləsini risaləsinin risaləsinə risaləyə
+31	7731	yolverilməzliyi	yolverilməzliyini yolverilməzliyinə
+32	7732	ibadətgah	ibadətgaha ibadətgahda ibadətgahdan ibadətgahdır ibadətgahlar ibadətgahlara ibadətgahlarda ibadətgahlardan ibadətgahları ibadətgahların ibadətgahlarına ibadətgahlarının ibadətgahı ibadətgahıdır ibadətgahımız ibadətgahın ibadətgahına ibadətgahında ibadətgahından ibadətgahını ibadətgahının
+33	7733	nef	nefi nefin neflər neflərin neflərlə nefə
+34	7734	nativ	nativi nativlər
+35	7735	silkmək	silkin silkindi silkə
+36	7736	meh	mehi mehidir mehin mehinin mehə
+37	7737	proqramçı	proqramçıdır proqramçılar proqramçılara proqramçılardan proqramçıları proqramçılarımız proqramçıların proqramçılarının proqramçının proqramçısı proqramçıya
+38	7738	ayaqlamaq	ayaqlama ayaqlamaqdır ayaqlamasaq ayaqlamasın ayaqlamasına ayaqlamağa ayaqlanacaq ayaqlanan ayaqlananda ayaqlanaraq ayaqlandı ayaqlandılar ayaqlanma ayaqlanmalar ayaqlanmaları ayaqlanmaların ayaqlanmalarına ayaqlanmanı ayaqlanmanın ayaqlanması ayaqlanmasından ayaqlanmasını ayaqlanmasının ayaqlanmaya ayaqlanmış ayaqlanıb ayaqlanıblar ayaqlanır ayaqlaya ayaqlayan ayaqlayanlar ayaqlayanlara ayaqlayanlardan ayaqlayar ayaqlayaraq ayaqlayardı ayaqlayardılar ayaqlayıb ayaqlayır ayaqlayırdı ayaqlayırlar ayaqlayırıq
+39	7739	naqis	naqisdir
+40	7740	videolent	videolentdə videolentdəki videolenti videolentin videolentlə videolentlər videolentlərdə videolentə
+41	7741	öyrəncəli	öyrəncəlidir öyrəncəlidirlər öyrəncəlisiniz öyrəncəliydi öyrəncəliyik öyrəncəliymiş öyrəncəliyəm
+42	7742	məzəmmət	məzəmmətdən məzəmməti məzəmmətinə məzəmmətlə məzəmmətlərlə məzəmmətlərə məzəmmətə
+43	7743	qism	qismdir qismlərində qisməm
+44	7744	müqəvva	müqəvvada müqəvvadan müqəvvalar müqəvvalara müqəvvalardan müqəvvalarla müqəvvaları müqəvvaların müqəvvalarına müqəvvalarını müqəvvanı müqəvvanın müqəvvası müqəvvasıdır müqəvvasından müqəvvasını müqəvvasının müqəvvaya
+45	7745	kodlaşdırmaq	kodlaşdıracaq kodlaşdıran kodlaşdıraraq kodlaşdırmaqla kodlaşdırmayan kodlaşdırmır kodlaşdırmışam kodlaşdırmışdır kodlaşdırıb kodlaşdırıblar kodlaşdırıla kodlaşdırılacaq kodlaşdırılan kodlaşdırıldığı kodlaşdırıldığından kodlaşdırılmamışdır kodlaşdırılması kodlaşdırılmasına kodlaşdırılmasında kodlaşdırılmasındadır kodlaşdırılmasından kodlaşdırılmasının kodlaşdırılmış kodlaşdırılmışdır kodlaşdırılıb kodlaşdırılır kodlaşdırır kodlaşdırırlar kodlaşdırırıq
+46	7746	arxitektor	arxitektorlar arxitektorlarından arxitektoru arxitektorun
+47	7747	vokalist	vokalistdir vokalisti vokalistidir
+48	7748	fokuslamaq	fokusla fokuslama fokuslaması fokuslamağa fokuslana fokuslanan fokuslanaraq fokuslandı fokuslandıqdan fokuslandığı fokuslandığına fokuslanma fokuslanmadan fokuslanmalısan fokuslanması fokuslanmasına fokuslanmasının fokuslanmağa fokuslanmağı fokuslanmağımıza fokuslanmış fokuslanmışdı fokuslanmışdılar fokuslanmışdır fokuslanıb fokuslanıldığı fokuslanır fokuslanırsa fokuslar fokuslaya fokuslayır
+49	7749	bükülü	bükülüdə bükülünü
+50	7750	fenol	fenolla fenollar fenollarla fenolların fenolun
+51	7751	beyət	beyətdə beyətdən beyəti beyətin beyətində beyətini beyətinə beyətə
+52	7752	göynəmək	göynədiyi göynəmir göynəmə göynəmələr göynəməsinin göynən göynənirdi göynəsin göynəsə göynətdi göynətsə göynəyib göynəyir göynəyirdi göynəyirsən göynəyə göynəyəcək göynəyən göynəyəndə
+53	7753	cavablamaq	cavabladıqları cavabladığını cavablamaqda cavablamaqdan cavablaması cavablamışdı cavablamışdır cavablanacağını cavablandı cavablanmasına cavablanmasından cavablanmayıb cavablanıb cavablasın cavablaya cavablayacaq cavablayacaqlar cavablayacağına cavablayan cavablayanların cavablayıb cavablayın cavablayır
+54	7754	kaşı	kaşıdan kaşıdır kaşılar kaşılara kaşılardan kaşılarla kaşıları kaşıların kaşının kaşısı kaşısının kaşıya
+55	7755	qumarxana	qumarxanalar qumarxanalara qumarxanalarda qumarxanalarla qumarxanaları qumarxanaların qumarxanalarını qumarxananın qumarxanası
+56	7756	nomenklatura	nomenklaturası nomenklaturasıdır nomenklaturasında nomenklaturasından nomenklaturasının
+57	7757	gürzə	gürzələr gürzələri gürzələrin gürzələrinə gürzələrə gürzəni gürzənin gürzəsi gürzəsidir gürzəsini gürzəsinin gürzəyə
+58	7758	canişin	canişindir canişininin canişininə canişinləri canişinlərinin
+59	7759	qürurverici	qürurvericidir qürurvericiydi
+60	7760	həsmək	həsib həsin həsir həsirdir həsirlə həsirlər həslə həsmə həssə həssən həsənlə
+61	7761	defolt	defolta defoltdan defoltla
+62	7762	romançı	romançıdır romançılarından romançılarındandır romançının romançısı
+63	7763	seleksiya	seleksiyası
+64	7764	yedək	yedəkdə yedəkdən yedəkindən yedəkləri yedəklərində yedəklərlə yedəyi yedəyin yedəyində yedəyinə yedəyə
+65	7765	kosmetika	kosmetikada kosmetikadır kosmetikalarda kosmetikanın kosmetikaya
+66	7766	meyvəçilik	meyvəçilikdir meyvəçilikdə meyvəçiliklə meyvəçiliyin meyvəçiliyə
+67	7767	yarus	yarusa yarusda yarusdakı yarusdan yaruslar yaruslara yaruslarda yaruslardakı yaruslarla yarusları yarusların yaruslarında yaruslarının yarusu yarusun yarusuna yarusunda yarusundan yarusunu yarusunun
+68	7768	şurup	şurupların şurupunu
+69	7769	qəbiz	qəbizi qəbizini
+70	7770	optimallaşdırmaq	optimallaşdıran optimallaşdırma optimallaşdırmada optimallaşdırmadan optimallaşdırmalı optimallaşdırmanın optimallaşdırmaqdır optimallaşdırmaqla optimallaşdırması optimallaşdırmasına optimallaşdırmaya optimallaşdırılan optimallaşdırılma optimallaşdırılması optimallaşdırılmasıdır optimallaşdırılmasına optimallaşdırılmasında optimallaşdırılmasından optimallaşdırılmasını optimallaşdırılmasının optimallaşdırılmış optimallaşdırılmışdır optimallaşdırılıb optimallaşdırılır
+71	7771	autsayder	autsayderdi autsayderdir autsayderi autsayderidir autsayderlə autsayderlər autsayderləri autsayderlərin autsayderə
+72	7772	epitet	epitetdir epiteti epitetidir epitetini epitetinin epitetlər epitetlərdən epitetləri epitetlərlə epitetlərə
+73	7773	əskiklik	əskiklikdir əskiklikdən əskikliyi əskikliyimi
+74	7774	libretto	librettonu librettonun librettosu librettosunu librettosunun librettoya
+75	7775	hüquqsuzluq	hüquqsuzluqla hüquqsuzluqların hüquqsuzluğa hüquqsuzluğu hüquqsuzluğun hüquqsuzluğuna
+76	7776	atmaca	atmacalar atmacalardan atmacalarla atmacaları atmacalarında atmacalarından atmacalarını atmacanı atmacası atmacasına atmacasını atmacaya atmacaydımı
+77	7777	persona	personadır personalar personalardır personaların personası personasına
+78	7778	tarazlaşdırmaq	tarazlaşdıracaq tarazlaşdıran tarazlaşdıraraq tarazlaşdırdı tarazlaşdırdıqda tarazlaşdırma tarazlaşdırmalı tarazlaşdırmalıdır tarazlaşdırmağa tarazlaşdırmırlar tarazlaşdırmış tarazlaşdırıldığı tarazlaşdırılmalıdır tarazlaşdırılmamış tarazlaşdırılması tarazlaşdırılmasıdır tarazlaşdırılmasına tarazlaşdırılmış tarazlaşdırılır tarazlaşdırır tarazlaşdırırlar
+79	7779	təkrarsız	təkrarsızdır
+80	7780	şelf	şelfində şelfindəki şelflə
+81	7781	hakimiyyətyönlü	hakimiyyətyönlüdür
+82	7782	karbonat	karbonatla karbonatlar karbonatlarla karbonatların
+83	7783	məddahlıq	məddahlıqdan məddahlıqla məddahlığa məddahlığı məddahlığın
+84	7784	sərmayədar	sərmayədarlar sərmayədarları sərmayədarların sərmayədarlarının
+85	7785	sekta	sektalar sektalara sektalarda sektalarla sektaların sektalarının sektanı sektanın sektası sektasından sektasını sektasının sektaya
+86	7786	medalçı	medalçılar medalçılara medalçılarımız medalçılarımızın medalçılarına medalçılarından medalçının medalçısı medalçısıdır
+87	7787	izotop	izotopdur izotoplar izotoplardır izotoplarla izotopları izotopların izotoplarını izotoplarının izotopu izotopudur
+88	7788	yaranış	yaranışdan yaranışdı yaranışı yaranışın yaranışından yaranışının
+89	7789	doxsan	doxsana doxsandan doxsanlarda doxsanı
+90	7790	proletariat	proletariata proletariatdan proletariatları proletariatlarımızı proletariatlarının proletariatı proletariatın proletariatına proletariatındakı proletariatından proletariatını proletariatının
+91	7791	bioloq	bioloqdur bioloqlar bioloqlardan bioloqları bioloqların bioloqu
+92	7792	maqnezium	maqneziumla
+93	7793	pup	pupdan puplar puplardan puplarla pupları pupu pupun pupunku
+94	7794	cibgirlik	cibgirliklə cibgirliyin
+95	7795	gedişhaqqı	gedişhaqqını gedişhaqqının
+96	7796	intervü	intervüdür intervüdə intervüdəki intervüsü intervüsündə
+97	7797	çırpışdırmaq	çırpışdıra çırpışdıracaq çırpışdıracaqlar çırpışdıran çırpışdırandan çırpışdırdıqlarını çırpışdırdığı çırpışdırdığım çırpışdırdığınız çırpışdırmaqla çırpışdırmağı çırpışdırsan çırpışdırsınlar çırpışdırıb çırpışdırıblar çırpışdırıbmış çırpışdırılan çırpışdırılması çırpışdırılmasını çırpışdırılmış çırpışdırılır çırpışdırır
+98	7798	xəzinədar	xəzinədara xəzinədarda xəzinədardan xəzinədarlar xəzinədarlara xəzinədarlardan xəzinədarlarla xəzinədarlarına xəzinədarı
+99	7799	təbiilik	təbiilikdən təbiiliyi təbiiliyidir təbiiliyini təbiiliyə
+100	7800	pediatr	pediatrla pediatrlar pediatrı pediatrın

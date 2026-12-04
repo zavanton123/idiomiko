@@ -1,0 +1,100 @@
+1	8601	suvamaq	suva suvan suvana suvanaraq suvandıqdan suvanla suvanması suvanmış suvanmışdı suvanmışdır suvansa suvanıb suvanın suvanır suvanırdı suvarlar suvat suvatar suvaya suvayıb suvayır suvayırlar
+2	8602	oblast	oblastda oblastlarda oblastı oblastıdır oblastına oblastında oblastındakı oblastının
+3	8603	sıyıq	sıyıqda sıyıqdan sıyıqlar sıyıqlara sıyıqları sıyıqların sıyığa sıyığı sıyığın sıyığına
+4	8604	optika	optikalardan optikanın optikası
+5	8605	ginekoloq	ginekoloqa ginekoloqdur ginekoloqlardan ginekoloqu ginekoloqun
+6	8606	sonbeşik	sonbeşikləri sonbeşiyi sonbeşiyidir sonbeşiyin sonbeşiyə
+7	8607	amfiteatr	amfiteatrda amfiteatrdan amfiteatrdır amfiteatrlar amfiteatrlarda amfiteatrlardan amfiteatrları amfiteatrların amfiteatrlarından amfiteatrı amfiteatrın amfiteatrında amfiteatrını amfiteatrının
+8	8608	substrat	substrata substratda substratdakı substratla substratları substratı substratın
+9	8609	kasta	kastadan kastadır kastalara kastanın kastası kastasının kastaya
+10	8610	epilepsiya	epilepsiyada epilepsiyadan epilepsiyaları epilepsiyanı epilepsiyanın epilepsiyası epilepsiyaya
+11	8611	qılıncoynatma	qılıncoynatmanın
+12	8612	bint	binti bintin bintlə
+13	8613	cökə	cökədən cökəni cökənin cökəsi cökəsini cökəyə
+14	8614	qumdaşı	qumdaşıdır qumdaşılar qumdaşından
+15	8615	zorbalıq	zorbalıqla zorbalığa zorbalığın
+16	8616	intellektli	intellektlidir intellektlidirlər
+17	8617	birgünlük	birgünlüyə
+18	8618	zənən	zənənin zənənlə zənənlər zənənləri zənənlərimizə zənənlərin zənənlərinə zənənlərlə zənənə
+19	8619	çaynik	çaynikdə çaynikdəki çaynikdən çayniki çaynikin çayniklər çayniklərin çayniklərini çaynikə
+20	8620	aksesuar	aksesuarlar aksesuarlarla aksesuarları aksesuarlarıdır aksesuarların
+21	8621	gön	göndən gönləri gönü gönüm gönün gönündən gönünü gönünüzü gönünə gönə gönən
+22	8622	ətriyyat	ətriyyatda ətriyyatla
+23	8623	sitoplazma	sitoplazmada sitoplazmanın sitoplazması sitoplazmasında sitoplazmaya
+24	8624	referi	referiləri referinin referisi referiylə referiyə
+25	8625	spam	spamla spamlar
+26	8626	ammonyak	ammonyakla ammonyakı ammonyakın
+27	8627	əsəbilik	əsəbiliklə əsəbiliyi
+28	8628	natamamlıq	natamamlıqla natamamlığı natamamlığına natamamlığında natamamlığını natamamlığının
+29	8629	qayğıkeşlik	qayğıkeşliklə qayğıkeşliyi qayğıkeşliyinə
+30	8630	marşurut	marşuruta marşurutda marşurutla marşurutlardakı marşurutların marşurutu marşurutuyla
+31	8631	çəkməçi	çəkməçidir çəkməçidən çəkməçilər çəkməçiləri çəkməçilərin çəkməçilərə çəkməçinin çəkməçisidir çəkməçiyə
+32	8632	hazırcavab	hazırcavablar
+33	8633	yurisdiksiya	yurisdiksiyası yurisdiksiyasına yurisdiksiyasında yurisdiksiyasındadır yurisdiksiyasındakı yurisdiksiyasını
+34	8634	ədat	ədatdır ədatdırsa ədatlar ədatları ədatların ədatlarını ədatlarının ədatı ədatın ədatından ədatını ədatının
+35	8635	tofiqat	tofiqatdır tofiqatlar tofiqatı tofiqatın tofiqatını
+36	8636	xalçaçı	xalçaçılar xalçaçılarla xalçaçıları
+37	8637	aminturşu	aminturşular aminturşulardır aminturşularla aminturşuları aminturşuların
+38	8638	qisasçılıq	qisasçılıqdır qisasçılıqla
+39	8639	legitimləşdirmək	legitimləşdirdi legitimləşdirdiyi legitimləşdirib legitimləşdirildi legitimləşdirilmədən legitimləşdirilməsi legitimləşdirilsin legitimləşdirir legitimləşdirməkdən legitimləşdirməklə legitimləşdirməli legitimləşdirməlidirlər legitimləşdirməyə legitimləşdirəcək legitimləşdirəcəkdi legitimləşdirəcəksiniz
+40	8640	respirator	respiratorlar respiratorlardır
+41	8641	fundament	fundamenti fundamentin fundamentini fundamentə
+42	8642	uvertüra	uvertürada uvertüralar uvertüraları uvertüralarının uvertüranın uvertürası uvertürasıdır uvertürasında uvertürasını uvertürasının
+43	8643	vəftiz	vəftizdən vəftizi vəftizin vəftizində vəftizindən vəftizlə vəftizə
+44	8644	hidroliz	hidrolizdən hidrolizi hidrolizin hidrolizində hidrolizindən hidrolizini hidrolizinə hidrolizlə hidrolizə
+45	8645	xlorid	xloridin xloridlə xloridlər xloridlərlə
+46	8646	təkzibedilməz	təkzibedilməzdir
+47	8647	belləmək	bellə bellədim bellədiniz bellədiyim belləmiş belləməklə belləməməliyəm belləməyə bellənib bellənir bellənmiş belləyib belləyir belləyirik belləyən belləyəndə belləyənləri
+48	8648	cismən	
+49	8649	skeptik	skeptiklər
+50	8650	ələk	ələkdə ələkdən ələkini ələklə ələklər ələklərdən ələyi ələyində ələyindən ələyə
+51	8651	konfessiya	konfessiyalar konfessiyalara konfessiyaların
+52	8652	qamışlıq	qamışlıqda qamışlıqdır qamışlıqla qamışlıqlar qamışlıqlara qamışlıqlarda qamışlıqlardan qamışlıqlarla qamışlıqların qamışlıqlarında qamışlığa qamışlığın
+53	8653	biokimya	biokimyanın biokimyası
+54	8654	cümhurbaşqanı	cümhurbaşqanımız cümhurbaşqanımızın cümhurbaşqanına cümhurbaşqanının
+55	8655	praymeriz	praymerizdir praymerizdə praymerizi praymerizin praymerizində praymerizlə praymerizlərdə praymerizə
+56	8656	firuzə	firuzədən firuzələr firuzələri firuzələrin firuzələrə firuzəni firuzənin firuzəsi firuzəyə
+57	8657	yerkökü	yerköküdən yerkökülər yerkökündən yerkökünü yerkökünün
+58	8658	savadlılıq	savadlılığı savadlılığın savadlılığının
+59	8659	cammat	cammata cammatla cammatı cammatın
+60	8660	konkretlik	konkretlikdən konkretliklə konkretliyi konkretliyin konkretliyə
+61	8661	aydınlanmaq	aydınlanacaq aydınlanan aydınlandı aydınlandırma aydınlandırılmasına aydınlandırır aydınlandığından aydınlanma aydınlanmadan aydınlanmamış aydınlanmanı aydınlanmanın aydınlanmaqda aydınlanmaqdadır aydınlanmasına aydınlanmasından aydınlanmaya aydınlanmayacaq aydınlanmayan aydınlanmış aydınlanıb aydınlanır
+62	8662	ibrətli	ibrətlidir
+63	8663	əzadarlıq	əzadarlığı
+64	8664	avtoqəza	avtoqəzada avtoqəzalar avtoqəzalarda avtoqəzalardan avtoqəzalardır avtoqəzaların avtoqəzaya
+65	8665	eqoizm	eqoizmdən eqoizmi eqoizmin eqoizmini eqoizmlə eqoizmə
+66	8666	revmatizm	revmatizmin
+67	8667	mavzoley	mavzoleydə mavzoleydəki mavzoleyi mavzoleyin mavzoleyini mavzoleyinə
+68	8668	vələs	vələsdir vələsdən vələsi vələsin vələsindən vələsinin vələslə vələsədir
+69	8669	işaxtaran	işaxtaranlar işaxtaranlardırlar işaxtaranların
+70	8670	kələf	kələfcə kələfi kələfin kələfini kələfinin
+71	8671	lavaş	lavaşdan lavaşla lavaşlar lavaşları lavaşların lavaşı lavaşın lavaşına lavaşını
+72	8672	tabu	tabudur tabuları tabularıdır tabuların tabularını tabuya
+73	8673	paklıq	paklıqla paklığa paklığı paklığıdır paklığını
+74	8674	horizont	horizonta horizontlar horizontlarla horizontları horizontu horizontun horizontuna
+75	8675	təkyə	təkyədə təkyələr təkyələrdir təkyələrdə təkyələrdən təkyələri təkyələrin təkyələrindəki təkyələrinin təkyələrinə təkyələrə təkyənin təkyəsi təkyəsində təkyəsinin təkyəyə
+76	8676	meşəli	meşəliyə
+77	8677	yüngülvari	
+78	8678	təyyarədaşıyan	təyyarədaşıyanı təyyarədaşıyanın
+79	8679	heyfsilənmək	heyfsiləndi heyfsiləndim heyfsilənir heyfsilənirdi heyfsilənirik heyfsiləniriksə heyfsilənirəm heyfsilənmirəm heyfsilənməmizi heyfsilənməyib heyfsilənməzdi heyfsilənsək heyfsilənə heyfsilənəcəksən heyfsilənəcəyik heyfsilənərək heyfsilənərəm
+80	8680	paralellik	paralelliyi
+81	8681	soyuqlamaq	soyuqladıqda soyuqladıqları soyuqladığı soyuqlama soyuqlamada soyuqlamalar soyuqlamamaq soyuqlamamasında soyuqlamanı soyuqlamanın soyuqlaması soyuqlamasının soyuqlamışdı soyuqlaya soyuqlayanda soyuqlayaraq soyuqlayıb soyuqlayıblar soyuqlayıbsa soyuqlayır
+82	8682	xəttatlıq	xəttatlıqda xəttatlıqdır xəttatlıqla xəttatlığı
+83	8683	ayıltmaq	ayıltdı ayıltdım ayıltdıqdan ayıltdığı ayıltmalı ayıltmaqla ayıltmasını ayıltmağa
+84	8684	cəfa	cəfadır cəfalar cəfalarla cəfasını cəfaya
+85	8685	inventarlaşdırmaq	inventarlaşdırma inventarlaşdırmada inventarlaşdırmanın inventarlaşdırılacaq inventarlaşdırılması inventarlaşdırılmasını inventarlaşdırılmasının inventarlaşdırılmış inventarlaşdırılıb inventarlaşdırır
+86	8686	eşalon	eşalonda eşalondan eşalonla eşalonlarında eşalonu eşalonuna eşalonunda eşalonundakı eşalonundakıları
+87	8687	soda	sodadır sodası
+88	8688	skaner	skanerdən skanerlə skanerlər skanerləri skanerlərin skanerlərlə
+89	8689	lağlağı	lağlağıdan lağlağılara lağlağıları lağlağını lağlağıya
+90	8690	papiros	papirosa papirosdan papiroslar papirosları papirosu papirosun papirosuna papirosunun
+91	8691	loyallıq	loyallıqda loyallıqla loyallığı loyallığın loyallığına
+92	8692	yarımmüdafiə	yarımmüdafiədə yarımmüdafiənin
+93	8693	adrenalin	adrenalindir adrenalinlə
+94	8694	əyyaş	əyyaşa əyyaşdan əyyaşdır əyyaşlar əyyaşların əyyaşlarının əyyaşı əyyaşın əyyaşından
+95	8695	məsləkdaşlar	məsləkdaşları məsləkdaşlarımın məsləkdaşlarına məsləkdaşlarından məsləkdaşlarını məsləkdaşlarının
+96	8696	modernizm	modernizmi modernizmidir modernizmin modernizmlə
+97	8697	oğulluq	oğulluqdan oğulluqları oğulluğa oğulluğu oğulluğuna oğulluğunun
+98	8698	yelləncək	yelləncəkdir yelləncəkdə yelləncəkdəki yelləncəklər yelləncəklərdə yelləncəklərin yelləncəyi yelləncəyin yelləncəyində yelləncəyə
+99	8699	sayıqlıq	sayıqlıqla sayıqlığı sayıqlığını
+100	8700	bəsirət	bəsirəti bəsirətidir bəsirətlə

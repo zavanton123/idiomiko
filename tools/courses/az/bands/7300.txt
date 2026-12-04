@@ -1,100 +1,100 @@
-1	7201	dəmirçixana	dəmirçixanada dəmirçixanadan dəmirçixanalar dəmirçixanalara dəmirçixanalarda dəmirçixanaları dəmirçixanaların dəmirçixanalarında dəmirçixananı dəmirçixananın dəmirçixanaya
-2	7202	tuşlayıcı	tuşlayıcıdan tuşlayıcının
-3	7203	jelatin	jelatindən jelatini jelatinin
-4	7204	qaşıntı	qaşıntıları qaşıntıların qaşıntını qaşıntının qaşıntısı
-5	7205	ümumişlək	
-6	7206	ləçər	ləçərə
-7	7207	ürəyiyumşaqlıq	ürəyiyumşaqlıqdan ürəyiyumşaqlığının
-8	7208	azgəlirli	
-9	7209	dikmək	
-10	7210	lapdan	
-11	7211	qaçaqaç	
-12	7212	təskin	
-13	7213	yavıq	yavuq
-14	7214	ürəkbulandırıcı	
-15	7215	ərgən	
-16	7216	sovulmaq	sovulan sovulmuş sovulub
-17	7217	gopçu	gopçular gopçuya
-18	7218	müşəmbə	müşəmbənin
-19	7219	qapaqlamaq	qapaqla
-20	7220	ənsə	ənsəsində
-21	7221	pulmonologiya	pulmonologiyada
-22	7222	farmakopeya	farmakopeyasına farmakopeyasının farmakopeyaya
-23	7223	ədviyyə	ədviyyələr ədviyyələrdən ədviyyələri
-24	7224	vağ	vağlar vağlara vağların vağı
-25	7225	cavahirat	cavahiratlarını cavahiratı
-26	7226	cida	cidanı
-27	7227	duzsuzlaşdırılma	duzsuzlaşdırılması duzsuzlaşdırılmasında
-28	7228	günlü	
-29	7229	miyanə	
-30	7230	pipik	pipiyi pipiyini pipiyinə pipiyə
-31	7231	nol	
-32	7232	psixopatiya	psixopatiyalar psixopatiyaların psixopatiyanın
-33	7233	açıqça	açıqçada açıqçalar açıqçaları açıqçasına açıqçasında
-34	7234	müstəqim	
-35	7235	pulmonoloq	pulmonoloqlar pulmonoloqları pulmonoloqların pulmonoloqu
-36	7236	ibri	
-37	7237	qaf	qafın
-38	7238	əsrimək	əsri əsridi əsriyəm
-39	7239	ala-yarımçıq	
-40	7240	beşbetər	
-41	7241	gör-götür	
-42	7242	həllolunmaz	
-43	7243	nəçi	
-44	7244	paxmel	
-45	7245	söyüşcül	
-46	7246	ikiyaşlı	
-47	7247	falan	falanı
-48	7248	suka	sukan
-49	7249	tutatut	tutatutdan
-50	7250	urvat	urvatdan
-51	7251	ətsatan	ətsatanlar
-52	7252	bədiiyyat	bədiiyyata bədiiyyatın
-53	7253	fizioterapevt	fizioterapevtimiz fizioterapevtlərin
-54	7254	suvaqçı	suvaqçının suvaqçıya
-55	7255	vergiçi	vergiçilər vergiçilərdən vergiçilərə
-56	7256	çatlaşmaq	çatlaşırlar çatlaşırsan
-57	7257	bişməcə	bişməcələr bişməcəni
-58	7258	bazlıq	bazlığa bazlığına bazlığınız
-59	7259	qısnamaq	qısnama qısnayan qısnayıb qısnayırdı
-60	7260	çezmək	çezdi çezib çezir çezsin
-61	7261	quşarmudu	quşarmudları quşarmudunu quşarmudunun
-62	7262	tibb bacısı	bacısı tibb
-63	7263	dəlik-deşik	dəlik-deşiyindən
-64	7264	məskunlaşdırmaq	
-65	7265	qədirbilməz	
-66	7266	səsucaldan	səsucaldandan səsucaldanlar səsucaldanın
-67	7267	ağızlıq	ağızlıqdan ağızlığa ağızlığı ağızlığın ağızlığını
-68	7268	məşriq	məşriqdə məşriqdən məşriqin məşriqinə məşriqə
-69	7269	fırfıra	fırfırası fırfırasının fırfıraya
-70	7270	müəzzəm	
-71	7271	berkut	berkuta berkutun
-72	7272	öyümək	öyüdü öyüdün öyümə öyüməyə öyüyüb
-73	7273	epistemologiya	epistemologiyada epistemologiyanı epistemologiyanın
-74	7274	iqlimşünaslıq	iqlimşünaslıqda iqlimşünaslıqdan iqlimşünaslığın iqlimşünaslığının
-75	7275	təliqə	təliqədə təliqələrini təliqəsi təliqəyə
-76	7276	təsirlilik	təsirliliyi təsirliliyini təsirliliyinin təsirliliyinə təsirliliyə
-77	7277	büluğ	büluğa
-78	7278	gəm	gəmim gəmimdə gəmimi gəmimin gəmimiz gəmimizdə gəmimizi gəmimizin gəmin gəmini gəminin gəminiz gəminizə gəminə gəmlərin gəmlərini gəmə
-79	7279	andız	andızdan andızı andızın
-80	7280	naxa	naxada naxadan naxalar naxalarda naxanın naxası
-81	7281	misirşünas	misirşünaslar misirşünaslara misirşünası
-82	7282	parabüzən	parabüzəni parabüzənlər parabüzənlərdən parabüzənlərin
-83	7283	yönlük	
-84	7284	fəğan	fəğanları fəğanı
-85	7285	simiclik	simicliklərinin simicliyi simicliyin
-86	7286	müsəlləh	
-87	7287	qurtarış	qurtarışları qurtarışı
-88	7288	karıxdırmaq	karıxdırmırdı karıxdırmışdı karıxdırıb karıxdırır
-89	7289	şey-şüy	şey-şüyləri şey-şüyü şey-şüyünüzü
-90	7290	cəftə	cəftələr cəftəni cəftəsini
-91	7291	balalayka	balalaykanın
-92	7292	suvamaq	suva suvaya suvayıb suvayır suvayırlar
-93	7293	elektromexanika	
-94	7294	marmelad	marmeladdan
-95	7295	orgiya	orgiyalar
-96	7296	sadədil	
-97	7297	tornaçı	
-98	7298	maç	maçı
-99	7299	abqora	
-100	7300	kirşan	kirşanı
+1	7201	çoxəsrlik	
+2	7202	ələmək	ələcə ələməz ələndi ələndiyi ələnib ələnilmiş ələnir ələnirdi ələnmiş ələnmə ələnmədən ələnmənin ələnsin ələnəcək ələnəcəyini ələnən ələnərək ələr ələrəm ələt ələtin ələtə ələyib ələyir ələyirdi ələyirsən ələyəcək ələyəcəkdir ələyən ələyərdilər
+3	7203	baltalamaq	baltaladı baltaladılar baltaladıqlarını baltalamadığını baltalamalı baltalamaqda baltalamaqdadır baltalamaqdır baltalamaqla baltalaması baltalamaz baltalamağa baltalamır baltalamıram baltalamırlar baltalamış baltalamışdılar baltalanmaq baltalanmış baltalayan baltalayanlara baltalayar baltalayaraq baltalayıb baltalayıbmış baltalayır baltalayırdınız baltalayırıq
+4	7204	körükləmək	körüklə körüklədi körüklədiyini körükləmə körükləmədi körükləməkdə körükləməkdədirlər körükləməklə körükləməsi körükləməsini körükləməsinə körükləməyə körükləndi körükləndiyini körüklənməkdə körüklənməkdədir körüklənməsi körüklənməsində körüklənməsindən körüklənməsinə körüklənən körüklənərək körükləyib körükləyir körükləyəcəyindən körükləyən körükləyərək
+5	7205	qamçı	qamçıdan qamçılar qamçılardan qamçılardır qamçılarla qamçıları qamçıların qamçılarından qamçılarını qamçımı qamçını qamçının qamçısı qamçısıdır qamçısından qamçısını qamçısının qamçıya qamçıyla
+6	7206	tsikl	tsikldə tsikldəki tsikli tsiklidir tsiklik tsiklin tsiklində tsiklinin tsiklinə tsikllə tsikllər
+7	7207	güləşmək	güləşdirir güləşdirirlər güləşdirmirlər güləşdirmək güləşdirmələri güləşdirmələrini güləşdirmələrinə güləşdirməsi güləşdirməsinə güləşdirməyə güləşdirən güləşdirər güləşdirərdi güləşdirərdilər güləşdiyi güləşib güləşir güləşirdi güləşirdilər güləşirlər güləşirsən güləşirəm güləşmiş güləşmişdir güləşmişəm güləşmə güləşmədə güləşmədən güləşməmişdim güləşməsi güləşməyi güləşməyim güləşməyə güləşməyəcəm güləşsinlər güləşsən güləşəcək güləşən güləşənlər güləşənləri güləşərdik güləşərik güləşərək
+8	7208	laxlamaq	laxladır laxladırdı laxladığı laxladığını laxlama laxlamaqda laxlamaqdadır laxlaması laxlamasına laxlamasında laxlamasından laxlamayacağına laxlamağa laxlamış laxlamışdı laxlasın laxlatdığından laxlatdığını laxlatmaq laxlatmağa laxlatmış laxlatmışdır laxlayacaq laxlayan laxlayaraq laxlayır laxlayırdı laxlayırsa
+9	7209	cənublu	cənublular cənublulara cənublularla cənubluların
+10	7210	ailəlik	ailəlikcə ailəliklə
+11	7211	antibiotik	antibiotikin antibiotiklə antibiotiklər antibiotiklərdən antibiotiklərin antibiotiklərlə antibiotiklərə
+12	7212	zəli	zəlidən zəlilər zəlilərdə zəlilərdən zəliləri zəlilərin zəlilərini zəlilərlə zəlilərə zəlini zəlinin zəlisi zəlisində zəlisini zəlisinin zəliyə
+13	7213	tədavül	tədavüldə tədavüldədir tədavüldən tədavülü tədavülün tədavülündə tədavülündən tədavülünü tədavülünün tədavülünə tədavülə
+14	7214	karbohidrat	karbohidratla karbohidratlar karbohidratlardır karbohidratlarla karbohidratları karbohidratlarıdır karbohidratların
+15	7215	hissəli	hissəlidir hissəlidirsə
+16	7216	qotur	qotura qoturda qoturu qoturun
+17	7217	bələmək	bələ bələcə bələdi bələdik bələdir bələdirsə bələdiyə bələdiyədir bələmi bələməyi bələməyə bələn bələndi bələndiyi bələnib bələnmiş bələnmək bələnməsində bələnməsindən bələnən bələr bələyib bələyərək
+18	7218	parol	parola paroldan parolla parollar parollardan parollarla parolları parollarımızı parolların parollarından parollarını parolu parolumuz parolun parolundan parolunu parolunuz
+19	7219	leylək	leyləklər leyləklərdir leyləklərdən leyləkləri leyləklərin leyləyin leyləyə
+20	7220	osetin	osetinlər osetinləri osetinlərin osetinlərlə
+21	7221	nümayişkaranə	
+22	7222	hədəfləymək	hədəfləyib hədəfləyir hədəfləyirdi hədəfləyirdilər hədəfləyirik hədəfləyirlər hədəfləyən
+23	7223	almanax	almanaxda almanaxlar almanaxlarda almanaxlarında almanaxı almanaxın almanaxında almanaxının
+24	7224	bəhai	bəhaidir bəhailər bəhailəri bəhailərin bəhailərinin bəhailərə bəhainin bəhaiyə
+25	7225	totalitarizm	totalitarizmdən totalitarizmi totalitarizmin totalitarizmindən totalitarizminin totalitarizmə
+26	7226	fəaliyyətsizlik	fəaliyyətsizlikdir fəaliyyətsizlikdə fəaliyyətsizliklə fəaliyyətsizliyi fəaliyyətsizliyidir fəaliyyətsizliyindən fəaliyyətsizliyini fəaliyyətsizliyinin fəaliyyətsizliyinə
+27	7227	rakurs	rakursda rakursdan rakurslar rakurslarda rakurslardan rakurslarla rakursundan
+28	7228	qulp	qulpu qulpuna qulpundan
+29	7229	yemləmək	yemlədikdə yemləmir yemləmirlər yemləmə yemləmədə yemləmədən yemləməkdə yemləməli yemləməliyik yemləmələr yemləmələrdə yemləməməsi yemləməni yemləmənin yemləməsi yemləməsinlər yemləməyi yemləməyə yemləndikləri yemləndiyi yemlənib yemlənir yemlənirlər yemlənmə yemlənmədən yemlənməsi yemlənməsində yemlənməsindən yemlənməsini yemlənməsinə yemlənməyi yemlənməyib yemlənməyə yemlənsələr yemlənə yemlənən yemlənərək yemləsin yemləyib yemləyir yemləyirdi yemləyirlər yemləyə yemləyən yemləyərkən
+30	7230	mədh	mədhinə
+31	7231	təmirli	təmirlidir
+32	7232	təəssüb	təəssübdən təəssübləri təəssübləriylə təəssübü təəssübüm təəssübün təəssübündən təəssübünü
+33	7233	calamaq	cala caladıq caladığı calama calamadılar calamalısan calamaqdan calamısan calamısınız calamış calamışdı calan calana calanacaq calanaraq calandı calandıqdan calandığı calanmaq calanması calanmaya calanmış calanır calanırdı calar calasan calasın calaya calayan calayandan calayaraq calayasan calayıb calayır calayıram calayırdı calayırdılar calayırlar calayırsan
+34	7234	gücləndirici	gücləndiriciləri
+35	7235	soyuqdəymə	soyuqdəymədə soyuqdəymədən soyuqdəymələr soyuqdəymələrdə soyuqdəymələrdən soyuqdəymələrin soyuqdəymələrinin soyuqdəymələrə soyuqdəyməni soyuqdəymənin soyuqdəyməsi soyuqdəyməyə
+36	7236	onlarınkı	onlarınkına onlarınkından onlarınkını
+37	7237	tərbiyəli	tərbiyəlidirlər tərbiyəlisi tərbiyəlisini
+38	7238	zillət	zillətdir zillətdə zillətdən zilləti zillətin zillətindən zillətini zillətinə zillətlə zillətlər zillətlərə zillətə
+39	7239	illüstrasiya	illüstrasiyada illüstrasiyadan illüstrasiyalar illüstrasiyalara illüstrasiyalarda illüstrasiyalardan illüstrasiyalardır illüstrasiyalarla illüstrasiyaları illüstrasiyaların illüstrasiyalarına illüstrasiyalarında illüstrasiyalarından illüstrasiyalarını illüstrasiyalarının illüstrasiyanı illüstrasiyanın illüstrasiyası illüstrasiyasıdır illüstrasiyasında illüstrasiyasından illüstrasiyasını
+40	7240	provokasiya	provokasiyadan provokasiyadır provokasiyalar provokasiyalara provokasiyalardır provokasiyaların provokasiyanı provokasiyanın provokasiyası provokasiyasına provokasiyaya
+41	7241	kondensat	kondensatı kondensatın kondensatının
+42	7242	maestro	maestronun maestroyam
+43	7243	məşuqə	məşuqələr məşuqələri məşuqələrindən məşuqələrini məşuqələrinin məşuqələrinə məşuqəm məşuqən məşuqəni məşuqənin məşuqəsi məşuqəsidir məşuqəsindən məşuqəsini məşuqəsinin məşuqəsinə məşuqəyə
+44	7244	xronika	xronikada xronikadakı xronikadır xronikalar xronikaları xronikalarıdır xronikası xronikasıdır xronikasında xronikasındakı xronikasını xronikasının xronikaya
+45	7245	klon	klonlarını klonu klonun
+46	7246	tula	tulada tuladakı tuladan tulalar tulalara tulaları tulaların tulan tulana tulanı tulanın tulası tulasına tulaya
+47	7247	məcazi	məcazinin
+48	7248	müvazinət	müvazinətdir müvazinətdə müvazinətdəki müvazinətdən müvazinəti müvazinətimi müvazinətimizi müvazinətin müvazinətindən müvazinətini müvazinətinin müvazinətlərin müvazinətlərini müvazinətə
+49	7249	şərbət	şərbətdəki şərbətdən şərbəti şərbətidir şərbətin şərbətində şərbətindən şərbətini şərbətinin şərbətinə şərbətlə şərbətlər şərbətləri şərbətlərin şərbətlərindən şərbətlərinin şərbətlərinə şərbətə
+50	7250	kataklizm	kataklizmi kataklizmin kataklizmlə kataklizmlər kataklizmlərdə kataklizmlərdən kataklizmləri kataklizmləridir kataklizmlərin kataklizmlərlə kataklizmlərə kataklizmsə
+51	7251	bilgiləndirmək	bilgiləndirdik bilgiləndirib bilgiləndirildi bilgiləndirildiyini bilgiləndirilib bilgiləndirilmədiyi bilgiləndirilməsi bilgiləndiriləndən bilgiləndirin bilgiləndirir bilgiləndirirdi bilgiləndirirdilər bilgiləndirməkdən bilgiləndirməsinə bilgiləndirməyi bilgiləndirməyə bilgiləndirəcək bilgiləndirəcəyi bilgiləndirən bilgiləndrilir
+52	7252	epos	eposda eposdur eposlarında eposu eposudur eposun eposunda eposundakı eposunun
+53	7253	mutant	mutantdır mutantla mutantlar mutantlara mutantlardan mutantlarla mutantları mutantların
+54	7254	durna	durnalar durnalarda durnalardan durnaları durnaların durnalarının durnanı durnanın durnası durnasını
+55	7255	zərrəcik	zərrəcikdir zərrəciklə zərrəciklər zərrəcikləri zərrəcikləridir zərrəciklərin zərrəciklərinin zərrəciklərlə zərrəciyi zərrəciyidir zərrəciyin
+56	7256	özündənrazı	
+57	7257	attraksion	attraksiondan attraksiondur attraksionlar attraksionlarda attraksionlardan attraksionlardır attraksionları attraksionların
+58	7258	qiymətləndirici	qiymətləndiricilər qiymətləndiriciyə
+59	7259	riyakar	riyakardan riyakarlar riyakarlara riyakarları riyakarlarımız riyakarların riyakarsan
+60	7260	qonaqpərvər	qonaqpərvərdi qonaqpərvərdilər qonaqpərvərdir qonaqpərvərdirlər qonaqpərvərik qonaqpərvərsən
+61	7261	feodalizm	feodalizmdir feodalizmdə feodalizmdəki feodalizmdən feodalizmi feodalizmin feodalizminin feodalizminə feodalizmə
+62	7262	yeniyetməlik	yeniyetməliyindən yeniyetməliyinin
+63	7263	traktat	traktatda traktatdır traktatla traktatlar traktatları traktatı traktatıdır traktatın traktatında traktatını traktatının
+64	7264	despot	despota despotdur despotlar despotlara despotları despotların despotu despotun
+65	7265	hamilik	hamiliklə hamiliyi
+66	7266	homoseksuallıq	homoseksuallıqdan homoseksuallıqla homoseksuallığa homoseksuallığı homoseksuallığın homoseksuallığını homoseksuallığının
+67	7267	təlimatlandırmaq	təlimatlandıran təlimatlandıraraq təlimatlandırdı təlimatlandırdıq təlimatlandırdığı təlimatlandırdığını təlimatlandırma təlimatlandırmağa təlimatlandırmış təlimatlandırmışdı təlimatlandırsın təlimatlandırıb təlimatlandırıla təlimatlandırılan təlimatlandırıldıqdan təlimatlandırılma təlimatlandırılmalıdır təlimatlandırılmaqla təlimatlandırılması təlimatlandırılmasında təlimatlandırılmasının təlimatlandırılmır təlimatlandırılmış təlimatlandırılmışdıq təlimatlandırılıb təlimatlandırılıblar təlimatlandırılırlar təlimatlandırır təlimatlandırırlar təlimatlandırırsınız təlimatlandırırıq
+68	7268	kvark	kvarkdan kvarklar kvarkların
+69	7269	şənlənmək	şənlən şənləndi şənləndilər şənləndimi şənləndirdi şənləndirir şənləndirirdi şənləndirirlər şənləndirirəm şənləndirmək şənləndirməyi şənləndirsə şənləndirən şənlənib şənlənir şənlənirdi şənlənirlər şənlənirəm şənlənmir şənlənmə şənlənməlidir şənlənməsi şənlənməsini şənlənməyəcəksən şənlənsinlər şənlənə şənlənəcək şənlənəcəkmiş şənlənəcəyi şənlənək şənlənən şənlənəndə şənlənəndən şənlənənlərin şənlənər şənlənərdik
+70	7270	didmək	did diddikdən diddiklərinizin didib didiblər didildiyinə didilib didilir didilirdi didilmiş didilmə didilməkdə didin didir didirdi didirik didməklə didməsi didməyə didməyən didsinlər didə didək didən didənin didər didərik didərlər
+71	7271	qəsidə	qəsidədir qəsidədə qəsidədən qəsidələr qəsidələrdə qəsidələrdəki qəsidələrdən qəsidələri qəsidələrin qəsidələrində qəsidələrindən qəsidələrinin qəsidələrinə qəsidələrlə qəsidələrə qəsidəni qəsidənin qəsidəsi qəsidəsidir qəsidəsində qəsidəsindəki qəsidəsindən qəsidəsini
+72	7272	zərərverici	zərərvericidir zərərvericilər zərərvericilərdən zərərvericilərdəndir zərərvericiləri zərərvericilərin zərərvericilərlə zərərvericilərə zərərvericinin
+73	7273	balaban	balabana balabanda balabandan balabandı balabandır balabanla balabanlar balabanı balabanımızda balabanımızı balabanın
+74	7274	bor	bora borda bordakı bordur bordurlar borla borsa
+75	7275	ovsun	ovsuna ovsundur ovsunlar ovsunlara ovsunlarda ovsunu ovsunun ovsununa ovsunundan
+76	7276	ləpə	ləpələr ləpələrdə ləpələrdən ləpələri ləpələrin ləpələrini ləpələrinin ləpələrinə ləpələrlə ləpəni ləpənin ləpəsi ləpəsində ləpəsindən ləpəsini ləpəsinin ləpəsiylə ləpəyə
+77	7277	dayanıqlıq	dayanıqlığı dayanıqlığıdır dayanıqlığına dayanıqlığını dayanıqlığının
+78	7278	hökmdarlıq	hökmdarlıqdan hökmdarlıqdır hökmdarlıqlara hökmdarlıqları hökmdarlıqların hökmdarlıqlarının hökmdarlığa hökmdarlığı hökmdarlığın hökmdarlığına hökmdarlığında hökmdarlığından hökmdarlığını hökmdarlığının
+79	7279	göyərmək	göyərdi göyərdir göyərdirdi göyərdirlər göyərdiyi göyərdiyini göyərib göyərir göyərirdi göyərmiş göyərmişdi göyərmə göyərmələr göyərməsi göyərməyib göyərməyə göyərsin göyərə göyərəcək göyərən göyərəndə göyərər göyərərdi göyərərək
+80	7280	prefektura	prefekturada prefekturadakı prefekturalarda prefekturanın prefekturası prefekturasında prefekturasındakı prefekturasının
+81	7281	limfa	limfanın
+82	7282	aqressivlik	aqressivliklə aqressivliyi aqressivliyin aqressivliyindən aqressivliyini aqressivliyinin
+83	7283	ixtiraçı	ixtiraçıdır ixtiraçılar ixtiraçılara ixtiraçılardan ixtiraçıları ixtiraçıların ixtiraçılarından ixtiraçını ixtiraçının ixtiraçısı ixtiraçısıdır ixtiraçısından ixtiraçısının ixtiraçıya
+84	7284	pansionat	pansionata pansionatda pansionatlar pansionatı pansionatıdır pansionatın pansionatında pansionatının
+85	7285	likvidlik	likvidlikdir likvidliyi likvidliyin likvidliyini likvidliyinin
+86	7286	kustar	
+87	7287	aqreqat	aqreqatdan aqreqatla aqreqatlar aqreqatlarla aqreqatları aqreqatların aqreqatlarının aqreqatı aqreqatın aqreqatının
+88	7288	cığal	cığala cığaldır cığalların cığalı
+89	7289	seriyalı	seriyalıdır seriyalında
+90	7290	mozaika	mozaikada mozaikadır mozaikalar mozaikalarla mozaikaların mozaikanın mozaikası mozaikasının mozaikayla
+91	7291	enlik	enlikdə enliklə enliklər enliklərdə enliklərdəki enlikləri enliklərin enliklərində enliklərindəki enliyi enliyidir enliyində enliyindədir enliyindəki enliyinə
+92	7292	səməni	səmənilər səməniləri səmənilərimiz səmənilərin səmənilərlə səmənilərə səmənini səməninin səmənisi səmənisindən səməniyə
+93	7293	cırıq	cırıqlar cırıqların cırığına cırığını
+94	7294	hegemon	hegemondur hegemonu
+95	7295	mübarizlik	mübarizliklə mübarizliyi mübarizliyindən mübarizliyini
+96	7296	istismarçı	istismarçılara istismarçılardan
+97	7297	sərmayəçi	sərmayəçidir sərmayəçidən sərmayəçilər sərmayəçilərdən sərmayəçiləri sərmayəçilərin sərmayəçilərindən sərmayəçilərinin sərmayəçilərlə sərmayəçilərə sərmayəçini sərmayəçinin sərmayəçisi sərmayəçisidir
+98	7298	ədəbiyyatçı	ədəbiyyatçılar ədəbiyyatçılara ədəbiyyatçılardır ədəbiyyatçılarla ədəbiyyatçıları ədəbiyyatçıların ədəbiyyatçıyam
+99	7299	tərksilah	tərksilahda tərksilahına
+100	7300	günəbaxan	günəbaxana günəbaxanda günəbaxandan günəbaxanlar günəbaxanların günəbaxanlarının günəbaxanı günəbaxanın

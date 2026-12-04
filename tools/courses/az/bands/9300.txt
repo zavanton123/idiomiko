@@ -1,0 +1,100 @@
+1	9201	əvəzləyici	əvəzləyiciləri əvəzləyicisi əvəzləyicisidir
+2	9202	biblioqrafiya	biblioqrafiyada biblioqrafiyalar biblioqrafiyalara biblioqrafiyalarında biblioqrafiyalarını biblioqrafiyanın biblioqrafiyası biblioqrafiyasında biblioqrafiyasından biblioqrafiyasını biblioqrafiyasının
+3	9203	magistrant	magistrantlar magistrantlarla magistrantların
+4	9204	acqarına	
+5	9205	süst	süstdür süstdürsə
+6	9206	ümrə	ümrədən ümrəyə
+7	9207	ərəbdilli	
+8	9208	nəmişli	nəmişliyə
+9	9209	siklon	siklonlar siklonların siklonun
+10	9210	işıqsevən	işıqsevəndir
+11	9211	brekçiya	brekçiyalar brekçiyalarla brekçiyanın brekçiyası brekçiyasının
+12	9212	baz	bazla bazı bazıdır
+13	9213	müxəmməs	müxəmməsdir müxəmməsi müxəmməsidir müxəmməsin müxəmməsində müxəmməsindən müxəmməslər müxəmməsləri müxəmməslərin müxəmməslərində müxəmməslərini müxəmməslərinə müxəmməslərlə müxəmməsə
+14	9214	müasirləşdirmək	
+15	9215	səhlənkar	
+16	9216	çayçı	çayçılar çayçıya
+17	9217	şinel	şineldən şineli şinelindən
+18	9218	narkobaron	narkobaronlar narkobaronlarla narkobaronların narkobaronu narkobaronun
+19	9219	rekultivasiya	rekultivasiyası
+20	9220	məsxərə	məsxərəylə məsxərəyə
+21	9221	xaş	xaşa xaşlar xaşı
+22	9222	nekroloq	nekroloqda nekroloqla nekroloqu
+23	9223	briqadir	briqadiri briqadiriyəm
+24	9224	yiyəlik	yiyəliyi yiyəliyindən
+25	9225	sis	sisdə sisdən sisi sisin sisindəki sisinin sisə
+26	9226	diaqonal	diaqonalı
+27	9227	peçeneq	peçeneqlər peçeneqlərdir peçeneqlərin peçeneqlərlə
+28	9228	bilinməz	bilinməzlər bilinməzsə bilinməzə
+29	9229	inamsız	inamsızdır inamsızdırlar
+30	9230	narkomafiya	narkomafiyanın narkomafiyasının
+31	9231	tiraniya	tiraniyadan tiraniyanın tiraniyaya
+32	9232	qıfıllamaq	qıfıllama qıfıllamışdılar qıfıllandı qıfıllanmamış qıfıllanmasını qıfıllanmış qıfıllanmışdılar qıfıllanıb qıfıllayacaqlar qıfıllayan qıfıllayıb qıfıllayır
+33	9233	simvolika	simvolikadır simvolikası simvolikasıydı
+34	9234	dərketmə	dərketmənin
+35	9235	mumiyalamaq	mumiyaladıqlarına mumiyalama mumiyalamada mumiyalamanın mumiyalanan mumiyalanaraq mumiyalandıqdan mumiyalandığı mumiyalanma mumiyalanmanın mumiyalanması mumiyalanmış mumiyalanır mumiyalanırdı mumiyalar mumiyalarla mumiyalayanlara mumiyalayaraq mumiyalayıb mumiyalayıblar mumiyalayırdılar
+36	9236	termometr	termometrdə termometrdən termometri termometrik termometrin termometrlə termometrlər termometrlərdə termometrlərdən termometrləri termometrlərin termometrlərlə
+37	9237	halsız	halsızdır
+38	9238	hüquqçu	hüquqçular hüquqçuları hüquqçunun
+39	9239	uzantı	uzantıları uzantılarını uzantısı uzantısıdır
+40	9240	dolça	dolçadır dolçalar dolçalara dolçalardakı dolçaları dolçaların dolçanın dolçası dolçaya
+41	9241	biçimli	biçimlidir
+42	9242	generasiya	generasiyaların generasiyası
+43	9243	monomer	monomerin monomerlər monomerlərdən monomerlərin monomerlərlə
+44	9244	geosinklinal	geosinklinalların
+45	9245	həmdəm	həmdəmi həmdəmidir həmdəmim həmdəmiydi həmdəmləri
+46	9246	vəfasız	vəfasızdı vəfasızdır vəfasızım
+47	9247	ütüləmək	ütülədikdən ütüləmişdi ütüləmə ütüləməyi ütüləndikdən ütüləndiyini ütülənib ütülənir ütülənmir ütülənmiş ütülənmək ütülənməsi ütüləyib ütüləyiblər ütüləyirdi ütüləyirdim ütüləyə ütüləyərsən
+48	9248	biokütlə	biokütləcə biokütlədən biokütlənin biokütləsi biokütləsinin
+49	9249	keyfiyyətsizlik	keyfiyyətsizliyi keyfiyyətsizliyidir keyfiyyətsizliyindən keyfiyyətsizliyini
+50	9250	nasosxana	nasosxanada nasosxanalara nasosxanalardan nasosxanası nasosxanasında nasosxanasındakı nasosxanaya
+51	9251	tərpədə	tərpədən
+52	9252	layner	layneri laynerin laynerinin laynerlə
+53	9253	təlaşlanmaq	təlaşlanan təlaşlanaraq təlaşlandı təlaşlandım təlaşlandırmaq təlaşlandırmağa təlaşlandırmır təlaşlandırıb təlaşlanma təlaşlanmasına təlaşlanmış təlaşlanmışdılar təlaşlanıb təlaşlanır
+54	9254	salfet	salfetdə salfetin salfetlə salfetlər salfetlərdən salfetləri salfetlərin salfetlərə
+55	9255	axtalamaq	axtala axtaladıqları axtalama axtalamadan axtalamanın axtalamaqla axtalamışdı axtalamışlar axtalan axtalanan axtalanma axtalanmalıdır axtalanması axtalanmağı axtalanmış axtalanır axtalayan axtalayırdılar
+56	9256	induksiya	induksiyası
+57	9257	dinşünas	dinşünaslar dinşünaslara
+58	9258	ruhaniyyət	ruhaniyyəti ruhaniyyətin ruhaniyyətinin ruhaniyyətinə ruhaniyyətlə
+59	9259	paqon	paqonlarını paqonu paqonunu
+60	9260	svetofor	svetoforda svetoforlar svetoforlarla svetoforun
+61	9261	sədəf	sədəfdə sədəfdəki sədəfdən sədəfi sədəflə sədəfləri sədəflərin sədəflərinin sədəfə
+62	9262	cüyür	cüyürlər cüyürlərdə cüyürlərin cüyürlərinin cüyürlərə cüyürü cüyürün cüyürə
+63	9263	antioksidant	antioksidantdır antioksidantla antioksidantlar antioksidantlardır antioksidantlarla
+64	9264	klassisizm	klassisizmin klassisizminin klassisizmlə klassisizmə
+65	9265	donorluq	donorluqla donorluğa donorluğu donorluğun
+66	9266	şeh	şehdən şehi şehindən şehlə şehlər şehlərdən şehə
+67	9267	tərf	tərfdən tərfindən tərfə
+68	9268	tamami	tamamiylə
+69	9269	münəccim	münəccimi münəccimin münəccimini münəcciminə münəccimlər münəccimlərdən münəccimləri münəccimlərimiz münəccimlərin münəccimlərindən münəccimlərini münəccimlərə
+70	9270	idealizm	idealizmdir idealizmlə idealizmə
+71	9271	komet	kometin kometlə kometlər kometlərdir kometlərin
+72	9272	müqayisəolunmaz	müqayisəolunmazdır
+73	9273	mızıldamaq	mızıldadı mızıldadığını mızıldamağa mızıldanacaq mızıldanaraq mızıldandı mızıldandığım mızıldanıb mızıldanır mızıldanırdı mızıldanırlar mızıldayır mızıldayırdım mızıldayırlar
+74	9274	yenidənqurulma	yenidənqurulması yenidənqurulmasına
+75	9275	autizm	autizmdən autizmin autizminin
+76	9276	rekordçu	rekordçudur rekordçuları rekordçusu rekordçusudur
+77	9277	etiketləmək	etiketlə etiketlədiyi etiketləmə etiketləməsi etiketləndikdən etiketləndiyi etiketlənib etiketlənir etiketlənmiş etiketlənmişdir etiketlənməlidir etiketlənməmiş etiketlənməsi etiketlənə etiketlənənlərin etiketlər etiketlərlə
+78	9278	patogen	patogendir patogendirlər patogenlə patogenlər patogenlərlə
+79	9279	qadaq	qadaqa qadaqan qadaqandır qadağındır qadağını qadağının
+80	9280	güvənlik	güvənliyi güvənliyinə
+81	9281	ehtiyatlılıq	ehtiyatlılıqla ehtiyatlılığın
+82	9282	rentabellik	rentabelliyi rentabelliyini
+83	9283	manera	maneraları manerası manerasının
+84	9284	yəqinlik	yəqinliklə yəqinliyin
+85	9285	əleyhissəlam	əleyhissəlama əleyhissəlamdır əleyhissəlamla əleyhissəlamın
+86	9286	yüyən	yüyəndən yüyəni yüyənin yüyənindən yüyənini yüyəninə yüyənlər yüyənləri yüyənə
+87	9287	istilaçı	istilaçılar istilaçılara istilaçılardan istilaçıları istilaçıların istilaçılarına istilaçılarını istilaçılarının istilaçının
+88	9288	duzluluq	duzluluğu duzluluğun
+89	9289	molibden	molibdenin molibdenlə
+90	9290	intruziv	intruzivlər intruzivlərlə
+91	9291	ütü	ütüdən ütülər ütülərdən ütüləri ütülərin ütün ütünü ütünün ütüsü ütüyə
+92	9292	kəhər	kəhərdir kəhəri kəhərim
+93	9293	iqrar	iqrardır iqrarı iqrarın iqrarına iqrarından
+94	9294	xarrat	xarratlar xarratı
+95	9295	narteks	narteksin
+96	9296	kökümsov	kökümsova kökümsovdan kökümsovlar kökümsovlara kökümsovlarda kökümsovlardakı kökümsovlardan kökümsovları kökümsovların kökümsovlarından kökümsovu kökümsovun kökümsovunda kökümsovundan kökümsovunun
+97	9297	sərraf	sərrafa sərraflar sərraflardan sərrafları sərraflarından sərraflarının sərrafı sərrafıdır sərrafın sərrafısan
+98	9298	qıcolma	qıcolmalar qıcolmalarla qıcolmaya
+99	9299	qaytan	qaytana qaytananın qaytandan qaytanla qaytanlar qaytanlardan qaytanları qaytanların qaytanı qaytanın qaytanını
+100	9300	feminizm	feminizmdir feminizmin feminizmə

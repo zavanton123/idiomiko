@@ -1,100 +1,100 @@
-1	7501	qızılqaz	qızılqazların qızılqazı
-2	7502	artişok	artişoku artişokun
-3	7503	siymək	siy siyər
-4	7504	coystik	coystikdən coystikin coystiklər coystiklərdə coystiklərin
-5	7505	leksem	leksemi leksemini lekseminə leksemləri
-6	7506	həkəm	həkəmi həkəmin həkəmini həkəmlər
-7	7507	ali baş komandan	ali baş komandan
-8	7508	elektron poçt	elektron poçt
-9	7509	mülki hüquq	hüquq mülki
-10	7510	qalxanabənzər vəzi	qalxanabənzər vəzi
-11	7511	xaç atası	atası xaç
-12	7512	absis	
-13	7513	bihar	
-14	7514	qurtarıcı	
-15	7515	yatıq	
-16	7516	abordaj	
-17	7517	mikroiqtisadiyyat	
-18	7518	altı-bazar	
-19	7519	avtokar	avtokarlar
-20	7520	beluqa	
-21	7521	cüda	
-22	7522	dayıqızı	
-23	7523	dördgöz	
-24	7524	eyi	
-25	7525	icab	
-26	7526	meynə	meynələri
-27	7527	mütaliəli	
-28	7528	paranoik	
-29	7529	parlamentdənkənar	
-30	7530	pomidor-yumurta	
-31	7531	qadamaq	qadasın
-32	7532	tayqulaq	
-33	7533	çötkə	çötkəyə
-34	7534	birisigün	
-35	7535	sözbaz	sözbazlar
-36	7536	arvadlıq	arvadlığa arvadlığı
-37	7537	banderol	banderollar banderolları
-38	7538	biliş	bilişim bilişlərdən
-39	7539	birçək	birçəyi birçəyini
-40	7540	qarğışlamaq	qarğışla qarğışlaya-qarğışlaya qarğışlayasınız
-41	7541	zindanban	zindanbandan zindanbanın
-42	7542	çoxallahlılıq	çoxallahlılıqda çoxallahlılığa
-43	7543	özləmək	özlədik özlədim özləmiş
-44	7544	armağan	armağanı armağanın
-45	7545	güzlək	güzləklərə güzləyə
-46	7546	kəhkəşan	kəhkəşana kəhkəşanın kəhkəşanına kəhkəşanında kəhkəşanının
-47	7547	mündəricat	mündəricatda mündəricatları mündəricatı mündəricatın mündəricatını
-48	7548	məzac	məzaclarında məzacı məzacımız məzacında məzacından
-49	7549	önəmsəmək	önəmsəmirik önəmsəməsə önəmsəməyən önəmsəyirlər önəmsəyən
-50	7550	mərcək	mərcəyi
-51	7551	mərkəzçilik	mərkəzçilikdən mərkəzçiliyə
-52	7552	pota	potası
-53	7553	sinirli	
-54	7554	teist	teistlər
-55	7555	tozsoranlamaq	tozsoranla
-56	7556	tuyuq	tuyuqdan tuyuqlar
-57	7557	xudbinlik	xudbinliyi xudbinliyin
-58	7558	güvəc	güvəci güvəcim güvəcin güvəclərdən güvəcləri güvəcə
-59	7559	on doqquz	doqquz on
-60	7560	yüksəktezlikli	
-61	7561	çərşənbə axşamı	axşamı çərşənbə
-62	7562	iyirmi beş	beş iyirmi
-63	7563	bərabəryanlı	
-64	7564	üqnum	üqnumun
-65	7565	aylanmaq	aylan aylanın
-66	7566	müamilə	müamilədən müamilələr müamilələrinin
-67	7567	altyazı	altyazıda altyazılar altyazılarda
-68	7568	məsafəölçən	məsafəölçəndən məsafəölçəni məsafəölçənindən məsafəölçənləri
-69	7569	abajur	abajurdan abajurlar
-70	7570	istiarə	istiarədə istiarələr istiarəyə
-71	7571	küz	küzün küzə
-72	7572	knopka	knopkalarda knopkası knopkasından knopkasını knopkasının
-73	7573	sıxac	sıxaca sıxaclar sıxaclardan sıxacı sıxacın
-74	7574	kapibara	kapibaradan kapibaralar kapibaralara kapibaralarda
-75	7575	ulas	ulasın
-76	7576	abırsızcasına	
-77	7577	dovşandodaq	
-78	7578	dünənləri	
-79	7579	gecəbəgündüz	
-80	7580	ikiadamlıq	
-81	7581	ikimənalılıq	
-82	7582	islaq	
-83	7583	israfcıl	
-84	7584	itib-batmaq	
-85	7585	kişnərti	kişnərtisi
-86	7586	namussuz	
-87	7587	paşol	
-88	7588	piyan	
-89	7589	qaytarılmaz	
-90	7590	saqınmaq	saqın
-91	7591	taksavatlıq	
-92	7592	təfavüt	təfavütü
-93	7593	uzundraz	
-94	7594	yatab	
-95	7595	ətağa	
-96	7596	əks-zərbə	
-97	7597	diyir	
-98	7598	gündəyməz	
-99	7599	xəkəndaz	
-100	7600	arıtmaq	arıtdı arıtma
+1	7501	xar	xarı
+2	7502	sensor	sensorla sensorlar sensorlardır sensorlarla sensorlarsa sensorları sensorların sensoru
+3	7503	portuqal	portuqaldan portuqallar portuqallara portuqallardan portuqallarla portuqalları portuqalların
+4	7504	baraban	barabana barabanda barabandakı barabanla barabanlar barabanlardır barabanlarla barabanı barabanın
+5	7505	videoçəkiliş	videoçəkilişi videoçəkilişinin videoçəkilişlər videoçəkilişləri videoçəkilişlərin videoçəkilişlərə videoçəkilişə
+6	7506	oxunaqlı	oxunaqlıdır oxunaqlıdırsa
+7	7507	gəlinlik	gəlinlikdə gəlinliklər gəlinliklərdə gəlinlikləri gəlinliklərin gəlinliklərinin gəlinliklərlə gəlinliyi gəlinliyin gəlinliyini
+8	7508	məntiqsizlik	məntiqsizlikdi məntiqsizlikdir məntiqsizlikdirsə məntiqsizliklə məntiqsizliyi məntiqsizliyini məntiqsizliyə
+9	7509	aysberq	aysberqdə aysberqdən aysberqi aysberqin aysberqinin aysberqinə aysberqlə aysberqlər aysberqlərdə aysberqləri aysberqlərin aysberqlərinin aysberqlərə aysberqə
+10	7510	qarmon	qarmonda qarmonla qarmonu qarmonun
+11	7511	büllur	büllura büllurdan büllurdur bülluru büllurun bülluruna büllurunda büllurundan büllurunun
+12	7512	qırmızımtıl	qırmızımtıla qırmızımtıldır
+13	7513	tərslik	tərslikcə tərslikdən tərsliyi tərsliyidir tərsliyindən tərsliyini
+14	7514	karamel	karamellərdir
+15	7515	mələz	mələzi mələzidir mələzlər mələzlərin
+16	7516	kalori	kalorinin kalorisi kaloriyə
+17	7517	gurultu	gurultudan gurultuları gurultunun gurultusu gurultusuna gurultusuyla gurultuyla
+18	7518	platin	platindir platini platinin platinini platininin
+19	7519	müti	müticə müticəsinə mütidir mütilər mütilərdir mütim mütinin mütisi
+20	7520	iştah	iştahla iştahı iştahın iştahını
+21	7521	inquş	inquşlar inquşlarla inquşların
+22	7522	suiti	suitidə suitidən suitilər suitilərdə suitilərdən suitiləri suitilərin suitilərinin suitilərinə suitilərlə suitilərə suitinin suitinə suitisi suitisinin suitləri
+23	7523	hemodializ	hemodializlə
+24	7524	niqab	niqaba niqabda niqabdır niqabla niqabı niqabın
+25	7525	qayğılanmaq	qayğılanan qayğılandıran qayğılandırdı qayğılandırmalıdır qayğılandırması qayğılandırmayan qayğılandırmağa qayğılandırmır qayğılandırmışdı qayğılandırsın qayğılandırıb qayğılandırır qayğılanma qayğılanmadan qayğılanmalıdır qayğılanmağa qayğılanıblar qayğılanır qayğılanırsa
+26	7526	millilik	millilikdən milliliklə milliliyi milliliyimizi milliliyin milliliyini milliliyə
+27	7527	inadkar	inadkara inadkardır inadkarla inadkarlar inadkarları
+28	7528	moderator	moderatordan moderatorla moderatoru moderatorun
+29	7529	silk	silkdən silki silkindən silkini silkinin silkinə silklər silklərin silklərinə silklərə
+30	7530	təsisçilik	təsisçilikdən təsisçiliyi təsisçiliyində təsisçiliyindən təsisçiliyini
+31	7531	təşəbbüsçü	təşəbbüsçülər təşəbbüsçülərdən təşəbbüsçüləri təşəbbüsçülərindən təşəbbüsçülərindəndir təşəbbüsçüsü təşəbbüsçüsüdür
+32	7532	qoşqu	qoşquda qoşqudan qoşqular qoşqulara qoşquları qoşquların qoşqularına qoşqularında qoşqularının qoşqunu qoşqunun qoşqusu qoşqusuna qoşqusunda qoşqusundakı qoşquya
+33	7533	deyingən	deyingəni deyingənin
+34	7534	anormallıq	anormallıqdı anormallıqdır anormallıqla anormallıqlar anormallıqlara anormallıqlarla anormallıqların anormallığa anormallığı anormallığın
+35	7535	beynəlmiləl	beynəlmiləldir
+36	7536	burğu	burğudur burğular burğularla burğuların burğusu
+37	7537	qvardiyaçı	qvardiyaçılar qvardiyaçılarla qvardiyaçıları qvardiyaçıların qvardiyaçıyam
+38	7538	hai	haim hain haindi haindir
+39	7539	uyuşmaq	uyuşa uyuşacaq uyuşan uyuşdu uyuşma uyuşmadığından uyuşmadığını uyuşmaması uyuşması uyuşmayan uyuşmaz uyuşmağa uyuşmağı uyuşmağın uyuşmur uyuşmurdu uyuşmuş uyuşmuşdu uyuşub uyuşur üyüşmə
+40	7540	filtr	filtrdən filtri filtridir filtrlə filtrlər filtrlərdir filtrlərdən filtrləri filtrlərin filtrlərini filtrlərlə
+41	7541	anarxist	anarxistdir anarxistlər anarxistlərin anarxistlərlə
+42	7542	tərtibçi	tərtibçilər tərtibçilərdən tərtibçiləri tərtibçilərin tərtibçilərindəki tərtibçilərindən tərtibçilərindəndir tərtibçilərinin tərtibçinin tərtibçisi tərtibçisidir tərtibçiyə
+43	7543	əsilzadə	əsilzadədir əsilzadələr əsilzadələri əsilzadələrin əsilzadələrindən əsilzadələrinin əsilzadələrlə əsilzadəsi əsilzadəyəm
+44	7544	yarımdairəvi	yarımdairəvidir
+45	7545	sönük	sönükdür
+46	7546	klapan	klapanlar
+47	7547	meteor	meteora
+48	7548	qəflət	qəflətdir qəflətdə qəflətdədir qəflətdən qəfləti
+49	7549	sellofan	sellofana sellofanla
+50	7550	rolik	rolikdə rolikdəki rolikdən rolikin roliklər roliklərdə rolikləri roliklərində roliklərinin rolikə
+51	7551	kvartal	kvartala kvartalda kvartaldan kvartallar kvartallara kvartallarda kvartalları kvartalların kvartallarına kvartallarında kvartallarından kvartallarını kvartalı kvartalın kvartalına kvartalında kvartalındakı kvartalından kvartalını kvartalının
+52	7552	qığırdaq	qığırdaqda qığırdaqdan qığırdaqdandır qığırdaqla qığırdaqlar qığırdaqlara qığırdaqlarda qığırdaqlardan qığırdaqlardır qığırdaqları qığırdaqların qığırdaqlarında qığırdaqlarından qığırdaqlarının qığırdaqın qığırdağa qığırdağı qığırdağın qığırdağına qığırdağında qığırdağından qığırdağının
+53	7553	aristokrat	aristokratla aristokratlar aristokratlarla aristokratları aristokratların aristokratlarının
+54	7554	zənbil	zənbildəki zənbili zənbilidir zənbilimi zənbilini zənbilinə zənbillə zənbillər zənbillərdən zənbilləri zənbillərini zənbillərlə zənbilə
+55	7555	çarəsizlik	çarəsizlikdə çarəsizlikdən çarəsizliyi çarəsizliyin çarəsizliyindən çarəsizliyini çarəsizliyə
+56	7556	qlükoza	qlükozadır qlükozanı qlükozanın qlükozaya
+57	7557	ərköyün	ərköyündür ərköyünü
+58	7558	ərizəçi	ərizəçidən ərizəçilər ərizəçilərdən ərizəçilərin ərizəçinin ərizəçiyə
+59	7559	şal	şala şalalar şaldan şaldır şalla şallar şallarda şallardan şallarında şalmış şalmışdı şalı şalın şalından şalını şalıyla
+60	7560	ishal	ishala ishalda ishaldan ishalla ishallar ishalı ishalın
+61	7561	karvansaray	karvansaraydır karvansaraylar karvansarayının
+62	7562	bitkiçilik	bitkiçilikdir bitkiçilikdə bitkiçiliklə bitkiçiliyin
+63	7563	sürəkli	sürəklisindən
+64	7564	üyütmək	üyüdüb üyüdüldü üyüdüldükdən üyüdülmüş üyüdülmə üyüdülmədən üyüdülməsi üyüdülməsində üyüdülməsindən üyüdülməsinin üyüdülməyə üyüdülməyəcək üyüdülüb üyüdülür üyüdülə üyüdüləcəyini üyüdülən üyüdülərək üyüdüm üyüdün üyüdür üyüdürdü üyüdürdülər üyüdürlər üyüdə üyüdən üyüdəndə üyüdərdi üyüdərək üyüt üyütdü üyütmə üyütmədiyi üyütməyə
+65	7565	padşahlıq	padşahlıqla padşahlığa padşahlığı padşahlığın padşahlığında padşahlığını padşahlığının
+66	7566	bədəl	bədəli bədəlidir bədəlini
+67	7567	qaymaq	qaymaqda qaymaqdan qaymaqla qaymaqları qaymaqını qaymağa qaymağı qaymağıdır qaymağın qaymağına qaymağından qaymağını
+68	7568	qərardad	qərardada qərardaddan qərardadla qərardadı qərardadına qərardadından
+69	7569	qırışlı	qırışlıdır
+70	7570	şifrləmə	şifrləmədən şifrləmənin şifrləməsində
+71	7571	aura	auradan auranı aurası aurasıdır aurasına aurasını auraya
+72	7572	küknar	küknara küknardan küknardır küknarlara küknarların küknarı küknarın küknarından küknarının
+73	7573	dülgərlik	dülgərliklə
+74	7574	baldız	baldıza baldızdan baldızları baldızlarıma baldızlarımın baldızlarından baldızı baldızım baldızımdan baldızımı baldızın baldızını baldızının baldızıyla
+75	7575	döyəcləmək	döyəclə döyəclədikdə döyəclədiyinə döyəcləmişdi döyəcləmə döyəcləməklə döyəcləməyə döyəcləndikdə döyəclənib döyəclənir döyəclənirdi döyəclər döyəclərdi döyəcləsən döyəcləyib döyəcləyir döyəcləyirlər döyəcləyəcəm döyəcləyən döyəcləyəndə döyəcləyərdi döyəcləyərək
+76	7576	yaşantı	yaşantılar yaşantıları yaşantıların yaşantılarına yaşantılarından yaşantılarını yaşantının yaşantısı yaşantısıdır yaşantısını yaşantısının
+77	7577	niş	nişdə nişdəki nişi nişiki nişin nişlə nişlər nişlərdir nişlərdə nişləri nişlərin nişlərlə
+78	7578	dönərxana	dönərxanada dönərxanalara dönərxanalarda dönərxanalardan dönərxanalardır dönərxanaların dönərxanalarında dönərxananın dönərxanası dönərxanasına dönərxanaya
+79	7579	qiyafə	qiyafəcə qiyafədə qiyafədəki qiyafələr qiyafəsi qiyafəsində qiyafəsinə qiyafəyə
+80	7580	kosmonavt	kosmonavta kosmonavtam kosmonavtdan kosmonavtlar kosmonavtlara kosmonavtlarda kosmonavtlardan kosmonavtları kosmonavtların kosmonavtlarında kosmonavtlarını kosmonavtı kosmonavtın kosmonavtına kosmonavtını
+81	7581	poqon	poqonla poqonlar poqonları poqonların poqonlarını poqonsan poqonu poqonumu poqonunu
+82	7582	əqd	əqddir əqdi əqdin əqdlər əqdləri əqdlərin əqdlərinin əqdlərə
+83	7583	şərabçılıq	şərabçılıqdır şərabçılıqla şərabçılığın
+84	7584	daşlaşmaq	daşlaşan daşlaşar daşlaşdırıb daşlaşma daşlaşmaları daşlaşmamalıdır daşlaşmanın daşlaşmış daşlaşmışdır daşlaşmışlar daşlaşıb daşlaşır
+85	7585	zəfəran	zəfərana zəfərandan zəfəranla zəfəranı zəfəranıdır zəfəranın zəfəranının
+86	7586	sənayeləşmə	sənayeləşmənin sənayeləşməyə
+87	7587	mütləqiyyət	mütləqiyyətdir mütləqiyyətdən mütləqiyyəti mütləqiyyətin mütləqiyyətində mütləqiyyətindən mütləqiyyətini mütləqiyyətinin mütləqiyyətinə mütləqiyyətlə mütləqiyyətə
+88	7588	qın	qında qından qındı qınla qınlar qınlarla qınları qınların qınlarında qınlarından qınlarının qını qınımıza qınımızdakı qının qınına qınında qınındakı qınından qınını qınının qınıq
+89	7589	tökülüşmək	tökülüşdü tökülüşdülər tökülüşmüşdük tökülüşmüşdülər tökülüşüb tökülüşüblər tökülüşür tökülüşürlər tökülüşəcək tökülüşəcəklər tökülüşərlər tökülüşərək
+90	7590	maddiyyat	maddiyyata maddiyyatdan maddiyyatla maddiyyatı maddiyyatın
+91	7591	tozlu	tozludur
+92	7592	dinar	dinara dinardır dinarla dinarı dinarıdır
+93	7593	qısılmaq	qısıl qısılan qısılaraq qısılardı qısılmaqdan qısılmaqla qısılmasına qısılmayan qısılmır qısılmış qısılmışam qısılmışdılar qısılmışdır qısılıb qısılıblar qısılın qısılır qısılırdı
+94	7594	yubka	yubkada yubkadan yubkadır yubkalar yubkalardan yubkalardır yubkalarla yubkaları yubkalarında yubkamı yubkana yubkanı yubkanın yubkası yubkasına yubkasını yubkasının yubkaya
+95	7595	nəzəriyyəçi	nəzəriyyəçilər nəzəriyyəçilərdən nəzəriyyəçiləri nəzəriyyəçilərin nəzəriyyəçilərindən nəzəriyyəçilərinin nəzəriyyəçilərinə nəzəriyyəçilərlə nəzəriyyəçilərə nəzəriyyəçisi nəzəriyyəçisidir
+96	7596	mikroskop	mikroskopa mikroskopda mikroskopdan mikroskopla mikroskoplar mikroskoplardan mikroskoplarla mikroskopları mikroskoplarıdır mikroskopların mikroskoplarına mikroskopu mikroskopun mikroskopunda mikroskopunu mikroskopunun
+97	7597	dekor	dekorla dekorlar dekorlarla dekorları dekorların dekoru dekorunda dekorunun
+98	7598	devalvasiya	devalvasiyada devalvasiyadan devalvasiyadır devalvasiyanı devalvasiyanın devalvasiyası devalvasiyasına devalvasiyasından devalvasiyasını devalvasiyasının devalvasiyaya
+99	7599	söykəmək	söykədi söykədikdə söykədikdən söykədilər söykədiyi söykəmiş söykəmişdir söykəmişik söykəmişəm söykəmə söykəməklə söykəməsi söykəməyin söykəməyən söykəyib söykəyiblərmiş söykəyir söykəyirik söykəyə söykəyəcək söykəyən söykəyərdi söykəyərək
+100	7600	əqidəli	əqidəlidir əqidəlilər

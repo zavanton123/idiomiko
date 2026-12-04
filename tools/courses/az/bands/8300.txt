@@ -1,100 +1,100 @@
-1	8201	alış-verişçi	alış-verişçilərdən
-2	8202	aplikat	
-3	8203	atışdırmalıq	
-4	8204	açarçı	
-5	8205	ağırtərpənən	
-6	8206	bacaq	bacağında
-7	8207	bacıqızı	
-8	8208	badamşəkilli	
-9	8209	badaq	badaqlara
-10	8210	badəpərəst	
-11	8211	bakteriologiya	
-12	8212	bakterioloq	
-13	8213	bandaj	
-14	8214	baqajnik	baqajnikindən
-15	8215	bayraqdaşıyan	
-16	8216	başaltı	
-17	8217	başbəzəyi	
-18	8218	boşbeyin	
-19	8219	bucaqölçən	
-20	8220	bülövləmək	bülövlə
-21	8221	bədnal	
-22	8222	cütçülük	
-23	8223	cələsə	cələsəyə
-24	8224	dartılı	
-25	8225	daşka	
-26	8226	dilönü	
-27	8227	duzəx	duzəxi
-28	8228	dölləndirmək	dölləndirirdi
-29	8229	dövlətlənmək	dövlətlənirlər
-30	8230	dırnaqtutan	
-31	8231	dəbiristan	dəbiristanında
-32	8232	elektrometallurgiya	elektrometallurgiyanın
-33	8233	elti	eltilər
-34	8234	farmakoterapiya	
-35	8235	fotolaboratoriya	
-36	8236	fotolitoqrafiya	
-37	8237	fototeleqraf	
-38	8238	gecəquşu	
-39	8239	günya	günyasını
-40	8240	gürcüdilli	
-41	8241	icrakom	icrakomunun
-42	8242	ikicanlı	
-43	8243	istehlakçılıq	istehlakçılığa
-44	8244	kəfgir	
-45	8245	kərt	kərtinə
-46	8246	meteoroqraf	
-47	8247	mübahlıq	
-48	8248	mübtədi	
-49	8249	mürr	
-50	8250	müstəmləkələşdirmək	müstəmləkələşdirmə
-51	8251	mütəradif	
-52	8252	müəssis	
-53	8253	mərkəzsiz	
-54	8254	məğruranə	
-55	8255	nabor	
-56	8256	nalbəndlik	
-57	8257	naxışaçan	
-58	8258	ocaqlıq	
-59	8259	ortadaqaldı	
-60	8260	oxluq	
-61	8261	padoş	padoşlar
-62	8262	papaqatdı	
-63	8263	püstəyi	
-64	8264	qabaqgörən	
-65	8265	qolac	
-66	8266	qoşabuynuz	
-67	8267	qvatemalalı	
-68	8268	qılov	
-69	8269	qırıq-quruq	qırıq-quruqlar
-70	8270	qəhbəlik	
-71	8271	qəşənglik	qəşəngliyi
-72	8272	rəmziləşdirmək	rəmziləşdirir
-73	8273	sataşqan	
-74	8274	sayrı	
-75	8275	sinifkom	sinifkomu
-76	8276	snoubord	
-77	8277	soğança	
-78	8278	spirtölçən	
-79	8279	suvand	
-80	8280	takipçi	
-81	8281	talışdilli	
-82	8282	tatardilli	
-83	8283	türkşünaslıq	türkşünaslığın
-84	8284	təmərküz	təmərküzü
-85	8285	tərbiyəçilik	
-86	8286	təəssüratlı	
-87	8287	vətənpərəst	
-88	8288	xamıt	xamıtın
-89	8289	xavra	
-90	8290	xəmsi	xəmsin
-91	8291	yanıt	
-92	8292	yağışölçən	
-93	8293	yükləniş	
-94	8294	zəhəb	
-95	8295	çarpazlıq	
-96	8296	çörək ağacı	ağacı çörək
-97	8297	çırçır	
-98	8298	çərənçi	
-99	8299	öd kisəsi	kisəsi öd
-100	8300	ürək çatışmazlığı	çatışmazlığı ürək
+1	8201	məlumatlanmaq	məlumatlana məlumatlanacaq məlumatlanan məlumatlandı məlumatlandırıla məlumatlandırıldılar məlumatlandırılmamışdı məlumatlandırılmamışdır məlumatlandırılmaqla məlumatlandırılmasındadır məlumatlandırılmayana məlumatlandırılmayıblar məlumatlandırılmışdılar məlumatlandırılmışlar məlumatlandırılsaydı məlumatlandırılsın məlumatlandırılırdı məlumatlandırılırlar məlumatlanmalıdır məlumatlanmaqda məlumatlanması məlumatlanmasına məlumatlanmayan məlumatlanmayaq məlumatlanmağa məlumatlanmış məlumatlanmışdı məlumatlansın məlumatlanıb məlumatlanır məlumatlanırdı məlumatlanırlar
+2	8202	soyqrım	soyqrımı soyqrımına soyqrımını soyqrımının
+3	8203	daraşmaq	daraşan daraşanda daraşar daraşaraq daraşdı daraşdılar daraşdırmamalıdırlar daraşdırsın daraşmalıdır daraşmasını daraşmış daraşmışdılar daraşıb daraşıblar daraşıbsa daraşır daraşırdılar
+4	8204	aftafa	aftafadan aftafalar aftafalarımızı aftafalarınızdan aftafam aftafanı aftafanın aftafası aftafasına aftafasını aftafaya
+5	8205	kasad	kasaddır kasaddırsa
+6	8206	kreditor	kreditorlar kreditorlara kreditorlarla kreditorları kreditorların kreditorlarına
+7	8207	şist	şistlər şistlərdir şistlərdə şistlərdən şistləri şistlərin şistlərlə
+8	8208	heyz	heyzdir heyzin
+9	8209	şıdırğı	
+10	8210	dönməzlik	dönməzliyi dönməzliyin dönməzliyini dönməzliyinin dönməzliyinə
+11	8211	tərbiyələndirmək	tərbiyələndirdi tərbiyələndirdiyi tərbiyələndirib tərbiyələndirilməsi tərbiyələndirilməsinə tərbiyələndirir tərbiyələndirirdi tərbiyələndirmişdir tərbiyələndirmə tərbiyələndirmədə tərbiyələndirməkdir tərbiyələndirməkdən tərbiyələndirməklə tərbiyələndirməli tərbiyələndirməlidir tərbiyələndirməliyik tərbiyələndirməyi tərbiyələndirməyin tərbiyələndirməyə tərbiyələndirsin tərbiyələndirsə tərbiyələndirə
+12	8212	administrator	administratorla administratoru administratoruna
+13	8213	müxtəsər	müxtəsərcə müxtəsərdir müxtəsəri
+14	8214	ertə	ertədən ertələridir ertəsində ertəsindən ertəsini ertəsinin ertəsinə
+15	8215	icmalçı	icmalçılar icmalçısı
+16	8216	bozqır	bozqırdan bozqırlarda bozqırlarında
+17	8217	gümbəz	gümbəzdir gümbəzi gümbəzin gümbəzlə
+18	8218	nimdaş	nimdaşdır
+19	8219	qaramal	qaramala qaramalı qaramalın qaramalıq
+20	8220	ağıllanmaq	ağıllanan ağıllanaq ağıllanar ağıllanarsa ağıllanarıq ağıllandı ağıllandım ağıllandıracaq ağıllandıracağam ağıllandırmağın ağıllandırıb ağıllanmadığım ağıllanmadığını ağıllanmalı ağıllanmalıdır ağıllanmayıb ağıllanmayıblar ağıllanmağı ağıllanmağımı ağıllanmağın ağıllanmışdı ağıllanıb ağıllanır
+21	8221	hipotez	hipotezdir hipotezdə hipotezdən hipotezi hipotezin hipotezində hipotezini hipotezinin hipotezinə hipotezlər hipotezlərdən hipotezləri hipotezlərin hipotezlərinə hipotezlərə hipotezə
+22	8222	avarçəkən	avarçəkəndən avarçəkəni avarçəkənimiz avarçəkənlər avarçəkənlərdən avarçəkənləri avarçəkənlərimiz avarçəkənlərimizin avarçəkənlərin avarçəkənlərinin avarçəkənlərə
+23	8223	tornado	tornadodur tornadonun
+24	8224	jurnalistlik	jurnalistlikdir jurnalistlikdən
+25	8225	ştrix	ştrixdir ştrixdə ştrixi ştrixin ştrixinə ştrixlə ştrixlər ştrixlərdən ştrixləri ştrixlərin ştrixlərindən ştrixlərini ştrixlərlə ştrixə
+26	8226	mixi	mixini
+27	8227	emissar	emissarlar emissarlarla emissarları emissarların emissarlarını emissarlarının emissarı
+28	8228	trio	trionun triosu triosunu
+29	8229	urbanizasiya	urbanizasiyada urbanizasiyanı urbanizasiyanın urbanizasiyası urbanizasiyasına urbanizasiyaya
+30	8230	hamarlamaq	hamarladıqdan hamarladığı hamarlama hamarlaması hamarlamağa hamarlanan hamarlanaraq hamarlandıqdan hamarlanma hamarlanmalıdır hamarlanmamış hamarlanması hamarlanmasına hamarlanmasında hamarlanmış hamarlanmışdır hamarlanıb hamarlanır hamarlanırdı hamarlayan hamarlayaraq hamarlayıb hamarlayır hamarlayırdı hamarlayırdılar
+31	8231	raykom	raykomlar raykomlardan raykomun
+32	8232	aviabaza	aviabazası aviabazasında aviabazasından aviabazasını aviabazasının
+33	8233	çalarlı	çalarlıdır
+34	8234	karikatur	karikaturadır karikaturları
+35	8235	asiman	asimana asimanda asimandan asimandır asimanıma asimanın
+36	8236	folklorşünas	folklorşünasdır folklorşünaslar folklorşünaslarla
+37	8237	saflaşdırmaq	
+38	8238	postament	postamenti postamentin postamentlə postamentə
+39	8239	türkologiya	türkologiyada türkologiyanın türkologiyaya
+40	8240	görk	görkdür görkü görküdür görkün görkünü görkə
+41	8241	müsəlmançılıq	müsəlmançılıqdan müsəlmançılıqdır müsəlmançılığa müsəlmançılığı müsəlmançılığımız müsəlmançılığımıza müsəlmançılığımızla müsəlmançılığın
+42	8242	çərəz	çərəzdən çərəzi çərəzlər çərəzlərdir çərəzlərdə çərəzləri çərəzləridir çərəzlərin çərəzlərinin çərəzlərlə
+43	8243	sərv	sərvdir sərvi sərvinin
+44	8244	yuxa	yuxadan yuxalar yuxalarda yuxaların yuxalarında yuxan yuxanda yuxandır yuxanı yuxanın yuxası yuxaya yuxayla
+45	8245	ağımtıl	ağımtıldır
+46	8246	barrikada	barrikadalar barrikadalarını barrikadası barrikadayıq
+47	8247	gəlirlilik	gəlirliliyi gəlirliliyin gəlirliliyini gəlirliliyinə
+48	8248	səciyyəli	səciyyəlidir
+49	8249	çalxalamaq	çalxaladıqda çalxaladığını çalxalamaqla çalxalamağa çalxalana çalxalanan çalxalanar çalxalanaraq çalxalandı çalxalandıqda çalxalanma çalxalanmalar çalxalanmalara çalxalanmaları çalxalanmaların çalxalanmalıdır çalxalanması çalxalanmasına çalxalanmasından çalxalanmasının çalxalanmağa çalxalanır çalxalanırdı çalxalayan çalxalayaraq çalxalayır çalxalayırlar
+50	8250	yırtıq	yırtıqdan yırtıqla yırtıqlara yırtıqların yırtıqlarından yırtığı yırtığın yırtığından yırtığını
+51	8251	metodist	metodistdir metodisti metodistini metodistlər metodistləri metodistlərin metodistlərlə metodistə
+52	8252	sirdir	sirdirmi sirdirsə
+53	8253	despotizm	despotizmdir despotizmdən despotizmi despotizmin despotizminə despotizmə
+54	8254	qrossmeyster	qrossmeysterdir qrossmeysteri
+55	8255	pinqvin	pinqvini pinqvinini pinqvininin pinqvinlər pinqvinlərdən pinqvinləri pinqvinləridir pinqvinləridə pinqvinlərin pinqvinlərini pinqvinlərinin pinqvinlərinə pinqvinlərlə pinqvinlərə
+56	8256	arxiyepiskop	arxiyepiskopa arxiyepiskopla arxiyepiskoplar arxiyepiskopları arxiyepiskoplarına arxiyepiskoplarından arxiyepiskoplarının arxiyepiskopu arxiyepiskopun arxiyepiskopuna arxiyepiskopundan arxiyepiskopunun
+57	8257	sızlamaq	sızladığım sızlamadan sızlamaqda sızlamaqdan sızlamaya sızlamır sızlamışam sızlasın sızlatdı sızlatdığı sızlatdığını sızlatmır sızlatmış sızlatsınlar sızlaya sızlayacaqlar sızlayan sızlayaq sızlayar sızlayaraq sızlayıb sızlayır
+58	8258	qəyyumluq	qəyyumluğa qəyyumluğu qəyyumluğumu
+59	8259	faydalılıq	faydalılıqla faydalılığı faydalılığın faydalılığını
+60	8260	daşlıq	daşlıqla daşlıqlarda daşlıqlardan daşlığa
+61	8261	darlıq	darlıqda darlıqlar darlıqların darlığa darlığı darlığın darlığına darlığında darlığından darlığını darlığının
+62	8262	epitel	epiteli epitelindən epitellə
+63	8263	tərəvəzçilik	tərəvəzçilikdir tərəvəzçiliklə tərəvəzçiliyin
+64	8264	çörəksiz	çörəksizik çörəksizikdirlər
+65	8265	ur	ura uram urası urdakı urdan urdu urduca urdun urdur urla urladır urmu ursa uru uruda uruku urum urumu urun urunda urunu
+66	8266	mübtəla	mübtəladır mübtəlalarının mübtəlanın mübtəlasan mübtəlasının
+67	8267	tövhə	tövhədir tövhələr tövhəni tövhəsini
+68	8268	trolleybus	trolleybusa trolleybusdu trolleybuslar trolleybuslara trolleybuslarda trolleybuslardan trolleybuslarla trolleybusları trolleybusların trolleybusu trolleybusun
+69	8269	əliyalın	
+70	8270	buxov	buxova buxovdan buxovlara buxovlardan buxovları buxovlarından buxovlarını buxovu buxovun buxovunda buxovundan
+71	8271	yayğın	yayğındı yayğındır
+72	8272	oraq	oraqda oraqdan oraqla oraqlar oraqlara oraqlardan oraqlarla oraqları oraqların orağa orağı orağın orağını orağıyla
+73	8273	damğalamaq	damğaladıqları damğaladığı damğalama damğalamaqda damğalamaqdır damğalamaqla damğalamağa damğalamışdır damğalanan damğalanaraq damğalandı damğalanma damğalanmaqda damğalanması damğalanmasına damğalanmış damğalanmışdılar damğalanıb damğalanır damğalanırdılar damğalanırlar damğalayacaqlar damğalayıb damğalayır damğalayırlar damğalayırsa
+74	8274	qapaz	qapaza qapazdı qapazı qapazın qapazını qapazının
+75	8275	nöyüt	nöyütdən nöyütlə nöyütləri nöyütü nöyütümü nöyütümüzü nöyütün
+76	8276	harınlıq	harınlıqdan harınlığı harınlığına harınlığından harınlığıydı
+77	8277	aktlaşdırmaq	aktlaşdıraraq aktlaşdırarlar aktlaşdırdı aktlaşdırmağa aktlaşdırmışdıq aktlaşdırıb aktlaşdırıblar aktlaşdırılaraq aktlaşdırıldı aktlaşdırıldığını aktlaşdırılması aktlaşdırılmayaraq aktlaşdırılmış aktlaşdırılmışdır aktlaşdırılıb aktlaşdırılır aktlaşdırın aktlaşdırır aktlaşdırırdı aktlaşdırırlar
+78	8278	mütəşəkkillik	mütəşəkkillikdə mütəşəkkilliklə mütəşəkkillikləri mütəşəkkilliyi mütəşəkkilliyin mütəşəkkilliyini mütəşəkkilliyinin mütəşəkkilliyinə mütəşəkkilliyə
+79	8279	çəpərləmək	çəpərləmə çəpərləmədən çəpərləməkdən çəpərləmələr çəpərləmələrin çəpərləmələrinə çəpərləmələrə çəpərləməni çəpərləmənin çəpərləməyə çəpərləndiyinə çəpərlənib çəpərlənmiş çəpərlənmə çəpərlənməmişdi çəpərlənməsi çəpərlənməsində çəpərlənməsinə çəpərlənməyən çəpərlənən çəpərləyib çəpərləyiblər çəpərləyibsiniz
+80	8280	onurğalı	onurğalıdır onurğalılar onurğalılarda onurğalılardakı onurğalılardır onurğalılarla onurğalıların
+81	8281	çovdar	çovdara çovdardan çovdardır çovdarla çovdarı çovdarım çovdarın
+82	8282	qohumbazlıq	qohumbazlıqla qohumbazlığa qohumbazlığı qohumbazlığın
+83	8283	calaq	calaqla calaqlar calaqları calağı calağıdır
+84	8284	polo	polonun polosu
+85	8285	antigen	antigeni antigenik antigenin antigenini antigeninin antigeninə antigenlə antigenlər antigenləri antigenlərin antigenlərini antigenlərinin antigenlərlə antigenlərə antigenə
+86	8286	qarovulçu	qarovulçular qarovulçuları qarovulçuların qarovulçularına qarovulçularını qarovulçularının qarovulçunu qarovulçusu qarovulçusudur qarovulçusuna qarovulçuya
+87	8287	xəbərçilik	xəbərçiliklə xəbərçiliyi
+88	8288	aqronom	aqronomdan aqronomlar aqronomlara aqronomları aqronomlarından aqronomu aqronomun aqronomunun
+89	8289	variasiya	variasiyadır variasiyalar variasiyalarda variasiyalarla variasiyaları variasiyalarını variasiyası
+90	8290	markalamaq	markalan markalanan markalandığı markalanma markalanmalıdır markalanmaması markalanmamış markalanması markalanmasına markalanmır markalanmış markalanır markalanırlar markalar markalardır markalarla markalayırlar
+91	8291	dırmanmaq	dırmana dırmanacaq dırmanan dırmananda dırmanaraq dırmanarlar dırmandılar dırmandığın dırmandığını dırmanma dırmanmanı dırmanmaqdır dırmanması dırmanmaya dırmanmağa dırmanmağı dırmanmış dırmanmışdı dırmanmışdır dırmanıb dırmanır dırmanırlar
+92	8292	kolon	kolonla kolonlar kolonlarla kolonların
+93	8293	çəyirtkə	çəyirtkədir çəyirtkədən çəyirtkələr çəyirtkələrdə çəyirtkələri çəyirtkələridir çəyirtkələrin çəyirtkələrinin çəyirtkələrə çəyirtkəmiz çəyirtkəni çəyirtkənin çəyirtkəsi
+94	8294	biomüxtəliflik	biomüxtəlifliyi biomüxtəlifliyin biomüxtəlifliyinə
+95	8295	allahsızlıq	allahsızlıqdı allahsızlıqdır allahsızlığa allahsızlığı allahsızlığın
+96	8296	rif	rifi rifidir rifik rifin rifinin riflə riflər rifləri rifləridir
+97	8297	arabaçı	arabaçılar arabaçılardan arabaçının arabaçıya
+98	8298	linqvist	linqvistik
+99	8299	qazmaçı	qazmaçılar qazmaçıların qazmaçılarının qazmaçısı
+100	8300	felyeton	felyetonla felyetonlar felyetonlarla felyetonları felyetonu

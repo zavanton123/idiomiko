@@ -1,100 +1,100 @@
-1	6401	ötkəm	
-2	6402	bağırtı	bağırtılardan bağırtıları bağırtılarını bağırtılarının bağırtısı bağırtısından bağırtısını
-3	6403	dolay	dolaylar dolaylarda dolaylardan dolayları dolaylarına dolaylarında dolaylarını dolaylarının dolayında
-4	6404	qıjı	qıjılar qıjılarda qıjıların qıjının qıjıya
-5	6405	kərki	kərkilər kərkilərin kərkini kərkinin kərkiyə
-6	6406	keşniş	keşnişi keşnişin keşnişinin
-7	6407	çocuq	çocuqlar çocuqlardan çocuqları çocuqların çocuğa çocuğu çocuğun
-8	6408	təqdis	
-9	6409	arami	aramilər aramilərin aramilərə
-10	6410	görüm-baxım	
-11	6411	telekanalizasiya	telekanalizasiyalar
-12	6412	cırhacır	cırhacırı cırhacırına cırhacırında cırhacırından
-13	6413	dadsız	
-14	6414	qumarbaz	qumarbaza qumarbazlar qumarbazlardan qumarbazları qumarbazlarımız qumarbazların qumarbazı
-15	6415	şpris	şprisdən şprisi şprisin şprislər şprisləri şprislərin şprislərinin şprisə
-16	6416	bilgisayar	bilgisayara bilgisayarda bilgisayarlara bilgisayarlarda bilgisayarların bilgisayarlarının bilgisayarı bilgisayarın bilgisayarına bilgisayarında bilgisayarını bilgisayarınızdan
-17	6417	xış	xışa xışdan xışlar xışlardan xışların xışın
-18	6418	bürkü	bürküdən bürkünü bürküsü bürküsündə bürküsündən bürküsünə
-19	6419	cizyə	cizyəni cizyənin
-20	6420	bəlğəm	bəlğəmdə bəlğəmdən bəlğəmi bəlğəmin bəlğəmini bəlğəmə
-21	6421	ilmək	ilməkləri ilməyin ilməyə
-22	6422	sözləşmə	sözləşmədən sözləşmələr sözləşmələrin sözləşməm sözləşməni sözləşməsi sözləşməyə
-23	6423	on iki	iki on
-24	6424	kütüm	kütümün
-25	6425	kəklikotu	kəklikotundan kəklikotunu kəklikotunun
-26	6426	otuzuncu	
-27	6427	karp	karpa karpların karpı karpın
-28	6428	yemişan	yemişana yemişanda yemişandan yemişanı yemişanın yemişanının
-29	6429	müxəmməs	müxəmməsi müxəmməslər
-30	6430	duruxmaq	duruxa-duruxa duruxdu duruxdum duruxma duruxmuşdu duruxmuşlar duruxsa duruxub duruxur
-31	6431	fransızdilli	fransızdillilər
-32	6432	asanlıq	asanlıqda asanlıqlara asanlıqları asanlıqların asanlığa asanlığı asanlığına asanlığını
-33	6433	balalamaq	balala balalama balalamaya balalamayan balalamışdı balalamışdır balalayan balalayır balalayırdı balalayırlar
-34	6434	nostalgiya	nostalgiyadan nostalgiyası nostalgiyasını nostalgiyaya
-35	6435	ovmaq	ova-ova ovan ovdular ovduq ovduğumuz ovduğunu ovma ovmuş ovsunlar ovub ovum ovun ovur ovuram ovurdu ovurduq ovurlar
-36	6436	filippinli	filippinlilər filippinliləri filippinlilərin filippinlilərə
-37	6437	çoxbucaqlı	çoxbucaqlılar çoxbucaqlıların çoxbucaqlını çoxbucaqlının çoxbucaqlısının çoxbucaqlıya
-38	6438	markiz	markiza markizi markizlərinə markizə
-39	6439	xortum	xortumu
-40	6440	üzərlik	
-41	6441	pampers	pampersin pampersini pamperslərdən pamperslərin pampersə
-42	6442	dəvəquşu	dəvəquşuna dəvəquşunu dəvəquşunun
-43	6443	epopeya	epopeyada epopeyadan epopeyaları epopeyaların epopeyanın epopeyası epopeyasında epopeyasından epopeyasını epopeyasının
-44	6444	iməkləmək	iməklədi iməkləmə iməkləyib iməkləyir iməkləyə-iməkləyə iməkləyən iməkləyəndə iməkləyər iməkləyərək
-45	6445	lağım	lağıma lağımdan lağımlar lağımlara lağımlardan lağımları lağımların lağımı lağımın
-46	6446	əriştə	əriştədən əriştələrdən əriştəni əriştənin əriştəsi əriştəyə
-47	6447	gömmək	göm gömdü gömdülər gömmüşdülər gömməyə gömsün gömsən gömün gömür gömürdülər göməcəkdilər gömək gömən
-48	6448	uğraşmaq	uğraşan uğraşaraq uğraşdı uğraşmadım uğraşmasa uğraşmayın uğraşmır uğraşsınlar uğraşıb uğraşır uğraşırlar uğraşırıq
-49	6449	irandilli	
-50	6450	divanə	divanədən divanələr divanələri divanənin divanəsi divanəyə
-51	6451	avtoxuliqan	avtoxuliqanlar
-52	6452	sazaq	sazaqdan sazağa sazağı sazağın sazağına sazağında
-53	6453	mürdəşir	mürdəşirdən mürdəşiri mürdəşirin mürdəşirlər mürdəşirlərin mürdəşirlərə mürdəşirə
-54	6454	koğuş	koğuşda koğuşdan koğuşlar koğuşlarda koğuşları koğuşlarına koğuşlarında koğuşlarından koğuşlarının koğuşu koğuşun koğuşunda koğuşunu koğuşunun
-55	6455	axış	axışlar axışı
-56	6456	məskun	
-57	6457	sidr	sidri sidrin sidrində sidrinin sidrlər
-58	6458	vzvod	vzvoda vzvodlar vzvodlardan vzvodların vzvodu vzvodumuzun vzvodun vzvoduna vzvodunda vzvodunun
-59	6459	pinti	
-60	6460	həddi-büluğ	həddi-büluğa həddi-büluğunu
-61	6461	bakirəlik	bakirəlikdən bakirəliyi bakirəliyimi bakirəliyin bakirəliyindən bakirəliyini bakirəliyinin
-62	6462	düzbucaq	düzbucaqdan düzbucaqlar düzbucaqlardan düzbucaqların düzbucağa düzbucağın
-63	6463	yuxulamaq	yuxula yuxuladım yuxuladıqları yuxulama yuxulaya-yuxulaya yuxulayan yuxulayaraq yuxulayarkən yuxulayıb yuxulayır yuxulayırdılar
-64	6464	pərçim	pərçimlər pərçimləri
-65	6465	şüyüd	şüyüdləri şüyüdü
-66	6466	tezbazar	
-67	6467	uje	
-68	6468	əvət	
-69	6469	qırışmal	qırışmallar qırışmalları qırışmalların qırışmalının
-70	6470	börk	börkdən börklərinin börkü
-71	6471	yarımfabrikat	yarımfabrikatlar yarımfabrikatları yarımfabrikatların
-72	6472	sok	soka sokların soku sokun sokunun
-73	6473	rübai	rübailər rübaini
-74	6474	arsız	
-75	6475	rəngsaz	rəngsazlar rəngsazlardan rəngsazı
-76	6476	öymək	öy öymə öymədi öyməlidir öyə öyə-öyə öyən öyərik öyərkən öyərək öyərəm
-77	6477	əriş	ərişdən ərişi ərişin ərişlər ərişləri ərişlərin ərişə
-78	6478	cod	
-79	6479	soyuq müharibə	müharibə soyuq
-80	6480	bıçaqlaşma	bıçaqlaşmalar bıçaqlaşmaların bıçaqlaşmanın bıçaqlaşmaya
-81	6481	iştə	
-82	6482	çoxmənalı	
-83	6483	çoxarvadlılıq	çoxarvadlılığa çoxarvadlılığı çoxarvadlılığın çoxarvadlılığından
-84	6484	qırxıncı	
-85	6485	mayalandırmaq	mayalandıra mayalandıraraq mayalandırma mayalandırır mayalandırırlar
-86	6486	hekayəçi	hekayəçilərinin hekayəçimiz hekayəçini hekayəçinin hekayəçisi hekayəçiyə
-87	6487	irsiyyət	irsiyyətdə irsiyyəti irsiyyətin irsiyyətini irsiyyətlərin irsiyyətə
-88	6488	dübarə	
-89	6489	təfsilatlı	
-90	6490	üzgün	
-91	6491	doğramac	doğramacı doğramacını doğramacının
-92	6492	mərkəzi bank	bank mərkəzi
-93	6493	qumuq	qumuqlar qumuqlara qumuqlarda qumuqların qumuqlarından qumuqlarının
-94	6494	qaytan	qaytana qaytandan qaytanlar qaytanlardan qaytanları qaytanların qaytanı qaytanın qaytanını
-95	6495	mühafiz	mühafizi mühafizlər mühafizlərdən mühafizləri mühafizlərindən mühafizlərinin
-96	6496	osminoq	osminoqa osminoqlar osminoqların osminoqu osminoqun osminoqunun
-97	6497	məğrib	məğribdə məğribdən məğribi məğribin məğribində məğribinin məğribə
-98	6498	çörəkçi	çörəkçidən çörəkçilər çörəkçilərdə çörəkçilərdən çörəkçiləri çörəkçilərin çörəkçilərindən çörəkçilərə çörəkçinin çörəkçiyə
-99	6499	jasmin	jasmində jasmini jasminin jasminə
-100	6500	paçka	paçkada paçkadan paçkalar paçkaların paçkalarının paçkanı paçkanın
+1	6401	şivə	şivədə şivədən şivələr şivələrdir şivələrdə şivələrdən şivələri şivələrimiz şivələrimizdə şivələrimizdən şivələrin şivələrində şivələrindəki şivələrini şivələrinin şivələrinə şivələrlə şivələrə şivəmizlə şivən şivəni şivənin şivənlə şivəsi şivəsidir şivəsində şivəsini şivəsinin şivəsinə şivəyə şüvən
+2	6402	firavanlıq	firavanlıqdan firavanlıqla firavanlığa firavanlığı firavanlığın firavanlığına firavanlığını firavanlığının
+3	6403	özünəməxsusluq	özünəməxsusluqları özünəməxsusluqlarını özünəməxsusluğu özünəməxsusluğumuzu özünəməxsusluğun özünəməxsusluğunu özünəməxsusluğunun
+4	6404	özünüidarə	özünüidarədə özünüidarənin özünüidarəsi
+5	6405	alimlik	alimlikdir alimliklə alimliyi alimliyimi alimliyini
+6	6406	etimadnaməsini	etimadnaməsinin
+7	6407	sponsorluq	sponsorluğu
+8	6408	bais	baisi baisidir
+9	6409	həya	həyadan həyadır həyan həyanı həyanın həyası həyasını
+10	6410	şovinist	şovinistdir şovinisti şovinistidir şovinistləri şovinistlərin şovinistlərinin
+11	6411	motel	moteldə motelin motelini
+12	6412	ekranlaşdırmaq	ekranlaşdıra ekranlaşdıracaq ekranlaşdıran ekranlaşdırdı ekranlaşdırdığı ekranlaşdırdığım ekranlaşdırma ekranlaşdırmalar ekranlaşdırmalı ekranlaşdırmaqda ekranlaşdırmaqdan ekranlaşdırmaqdır ekranlaşdırmağa ekranlaşdırmağı ekranlaşdırmış ekranlaşdırmışdı ekranlaşdırmışdır ekranlaşdırıb ekranlaşdırıblar ekranlaşdırılacaq ekranlaşdırılan ekranlaşdırılanda ekranlaşdırıldı ekranlaşdırıldığı ekranlaşdırıldığını ekranlaşdırılma ekranlaşdırılmalarda ekranlaşdırılmalarının ekranlaşdırılması ekranlaşdırılmasıdır ekranlaşdırılmasına ekranlaşdırılmasında ekranlaşdırılmasını ekranlaşdırılmasının ekranlaşdırılmış ekranlaşdırılmışdı ekranlaşdırılmışdır ekranlaşdırılıb ekranlaşdırılır ekranlaşdırılırdı ekranlaşdırır
+13	6413	agah	agaham agahdı agahdır agahdırlar
+14	6414	bədbin	bədbindir bədbinlərdir bədbinlərin bədbinəm
+15	6415	böyrü	böyrümdə böyrümdəki böyrümdən böyrümdəymiş böyrümüzdə böyrümüzdən böyrümə böyründən böyrünü böyrünə
+16	6416	simmetrik	simmetrikdir simmetrikdirsə
+17	6417	israfçılıq	israfçılıqda israfçılıqdan israfçılıqdır israfçılıqdırsa israfçılıqla israfçılığa israfçılığı israfçılığın
+18	6418	məslək	məsləkdir məsləkdə məsləkdən məsləki məsləkim məsləkimiz məsləkimizdən məsləkin məsləkində məsləkindən məsləkini məsləkinin məsləkinə məsləklər məsləkləri məsləklərin məsləklərini məsləklərinin məsləkə məsləyi məsləyidir məsləyini məsləyinin məsləyinizi məsləyinə məsləyə
+19	6419	yelləymək	yelləyib yelləyiblər yelləyim yelləyir yelləyirdi yelləyirdik yelləyirdilər yelləyirik yelləyirlər yelləyirəm yelləyək yelləyən yelləyəndə yelləyənlər yelləyər yelləyərlər yelləyərək
+20	6420	plazma	plazmada plazmadan plazmanın plazması plazmasında plazmasının plazmaya
+21	6421	qravitasiya	qravitasiyanın qravitasiyası
+22	6422	comərd	comərdcə comərddir comərdlər comərdsən
+23	6423	inventar	inventarla inventarlarla inventarların inventarı inventarıdır inventarına inventarında inventarındakı
+24	6424	dəmləmək	dəmlə dəmlədi dəmlədikdən dəmlədiyi dəmləmişəm dəmləmə dəmləmədən dəmləməkdən dəmləməli dəmləmələr dəmləmələrdən dəmləmələri dəmləmələrini dəmləmələrlə dəmləməni dəmləməsi dəmləməsindən dəmləməsini dəmləməyin dəmləməyə dəmləndik dəmləndiyi dəmlənib dəmlənir dəmlənirlər dəmlənmir dəmlənmiş dəmlənmə dəmlənmək dəmlənməli dəmlənməsi dəmlənməsindən dəmlənməsinin dəmlənməsinə dəmlənməyini dəmlənəcək dəmlənən dəmlənəndən dəmlənərək dəmləyib dəmləyin dəmləyir dəmləyirdi dəmləyirik dəmləyirlər dəmləyə dəmləyəndə dəmləyərdim dəmləyərək dəmləyərəm
+25	6425	uduş	uduşa uduşda uduşdan uduşla uduşlar uduşlara uduşlardır uduşlarla uduşları uduşların uduşlarına uduşlarını uduşu uduşun uduşuna uduşundan uduşunu uduşunun
+26	6426	eybəcərlik	eybəcərlikdir eybəcərlikdən eybəcərliklər eybəcərliklərdən eybəcərlikləri eybəcərliklərin eybəcərliklərini eybəcərliklərlə eybəcərliklərə eybəcərliyi eybəcərliyini eybəcərliyə
+27	6427	əlaqələndirici	əlaqələndiricidir əlaqələndiricilər əlaqələndiricisi əlaqələndiricisidir əlaqələndiricisinin
+28	6428	mülkədar	mülkədardır mülkədarla mülkədarlar mülkədarlara mülkədarlarla mülkədarları mülkədarların mülkədarlarından mülkədarı mülkədarıdır mülkədarın
+29	6429	narkotika	narkotikadan narkotikadır narkotikanı narkotikanın narkotikaya
+30	6430	zon	zonadır zonda zondakı zondakılar zondu zondun zondur zonlara zonlarda zonu zonun
+31	6431	milliləşdirmək	milliləşdirdi milliləşdirdikdən milliləşdirdikləri milliləşdirdilər milliləşdirdiyi milliləşdirdiyini milliləşdirib milliləşdirildi milliləşdirildikdən milliləşdirildiyindən milliləşdirilib milliləşdirilir milliləşdirilmiş milliləşdirilmişdi milliləşdirilmişdir milliləşdirilmə milliləşdirilməmiş milliləşdirilməmişdi milliləşdirilməməsini milliləşdirilməsi milliləşdirilməsidir milliləşdirilməsindən milliləşdirilməsini milliləşdirilməsinin milliləşdirilməsinə milliləşdirilməyə milliləşdiriləcək milliləşdirilən milliləşdirilərək milliləşdirir milliləşdirmirsiniz milliləşdirmiş milliləşdirmişdi milliləşdirmişdir milliləşdirmə milliləşdirmədir milliləşdirmədən milliləşdirməklə milliləşdirməlidir milliləşdirmələrin milliləşdirmənin milliləşdirməsi milliləşdirməsinin milliləşdirməyə milliləşdirən milliləşdirənlər milliləşdirərik
+32	6432	qərarsız	qərarsızdır qərarsızlar qərarsızsan
+33	6433	ezamiyyət	ezamiyyətdə ezamiyyətdədir ezamiyyətdən ezamiyyətdəyəm ezamiyyəti ezamiyyətlər ezamiyyətlərdə ezamiyyətlərə ezamiyyətə
+34	6434	özfəaliyyət	özfəaliyyətdir özfəaliyyətdən özfəaliyyəti özfəaliyyətidir özfəaliyyətimizi özfəaliyyətin özfəaliyyətinin özfəaliyyətinə özfəaliyyətlə özfəaliyyətləri özfəaliyyətə
+35	6435	antena	antenalar antenalardan antenalardır antenalarla antenaları antenaların antenalarına antenalarından antenalarını antenalarının antenası antenasını antenasının antenasıyla antenaya
+36	6436	cəng	cəngdir cəngi cəngində cəngindədir cəngindən cənginə cənglə cəngə
+37	6437	yarınmaq	yarınan yarınanlar yarınanları yarınanların yarınanı yarındıqları yarındığı yarınma yarınmalar yarınmaqda yarınmaqdan yarınmaqdır yarınmaqdırsa yarınmaqla yarınmağa yarınmağına yarınmağınız yarınıb yarınır yarınırlar yarınırsınız
+38	6438	oçerk	oçerkdir oçerkdə oçerkdən oçerki oçerkin oçerkində oçerkini oçerkinin oçerkinə oçerklər oçerklərdən oçerkləri oçerklərimi oçerklərin oçerklərində oçerklərindən oçerklərini oçerklərinin oçerkləriylə oçerklərlə
+39	6439	çadra	çadrada çadradan çadralar çadralarını çadranı çadranın çadrası çadrasını çadrasının çadraya çadrayla
+40	6440	şıltaqlıq	şıltaqlıqdan şıltaqlıqları şıltaqlıqlarına şıltaqlıqlarından şıltaqlıqlarıyla şıltaqlığı şıltaqlığıdır şıltaqlığına şıltaqlığından şıltaqlığını
+41	6441	etnonim	etnonimdir etnonimi etnonimidir etnonimik etnonimin etnonimindən etnonimini etnoniminin etnoniminə etnonimlə etnonimləri etnonimlərinin
+42	6442	silindr	silindrdə silindrdəki silindrdən silindrik silindrikdir silindrin silindrlə silindrlər silindrə
+43	6443	insulin	insulindir insulindən insulini insulinin insulinlə insulinə
+44	6444	stasionar	stasionarda stasionardır
+45	6445	ətli	ətlidir
+46	6446	köləlik	köləlikdir köləlikdə köləlikdəki köləlikdən köləliklə köləliyi köləliyin köləliyə
+47	6447	formasiya	formasiyadan formasiyadır formasiyalar formasiyalarda formasiyalarla formasiyaları formasiyaların formasiyanın formasiyası formasiyasıdır formasiyasına formasiyasının formasiyaya
+48	6448	avam	avamdan avamdı avamdır avamlar avamları avamların avamsan avamımıza avamıq
+49	6449	şimpanze	şimpanzelər şimpanzelərin
+50	6450	çəkindirmək	çəkindirdiyi çəkindirilsin çəkindirim çəkindirin çəkindirirdilər çəkindirmirdi çəkindirmirsə çəkindirmiş çəkindirmişdi çəkindirmişdir çəkindirmişik çəkindirmişlər çəkindirmişəm çəkindirməkdir çəkindirməkdə çəkindirməkdən çəkindirməli çəkindirməlidir çəkindirməlidirlər çəkindirmələr çəkindirməmiş çəkindirməmişdi çəkindirməmişdir çəkindirməməli çəkindirməməlidir çəkindirməsi çəkindirməsidir çəkindirməsin çəkindirməsini çəkindirməsə çəkindirməsələr çəkindirməyəcəkdir çəkindirməyəcəyini çəkindirsə çəkindirəcəkdir çəkindirəcəklər çəkindirəcəyəm çəkindirərək çəkindirəsiniz
+51	6451	dəvətnamə	dəvətnamədir dəvətnamədə dəvətnamədən dəvətnamələr dəvətnamələrdə dəvətnamələrdən dəvətnamələri dəvətnamələrin dəvətnamələrinin dəvətnaməni dəvətnamənin dəvətnaməsi dəvətnaməsini dəvətnaməsinə dəvətnaməyə
+52	6452	fiasko	fiaskodan fiaskonu fiaskosu fiaskosunu fiaskosuydu fiaskoya fiaskoyla
+53	6453	qocalıq	qocalıqda qocalıqdan qocalıqdandı qocalıqdır qocalıqla qocalıqları qocalıqlarına qocalığa qocalığı qocalığım qocalığımız qocalığın qocalığına qocalığında qocalığını qocalığının qocalığınızın
+54	6454	etimadsızlıq	etimadsızlıqdan etimadsızlıqdır etimadsızlıqla etimadsızlığa etimadsızlığı etimadsızlığın etimadsızlığına etimadsızlığını etimadsızlığının etimadsızlığıyla
+55	6455	subtropik	subtropikdir
+56	6456	ferment	fermentdir fermenti fermentin fermentinin fermentlə fermentlər fermentlərdir fermentləri fermentləridirlər fermentlərin fermentlərinin fermentlərlə
+57	6457	repetitor	repetitora repetitorla repetitorlar repetitorlara repetitorlarla repetitorların repetitorun
+58	6458	uşaqlı	uşaqlılar
+59	6459	pəncə	pəncədə pəncədən pəncələr pəncələrdə pəncələrdəki pəncələri pəncələridir pəncələrin pəncələrində pəncələrindəki pəncələrindən pəncələrini pəncələrinin pəncələrinə pəncələrlə pəncələrə pəncəni pəncənin pəncəsi pəncəsində pəncəsindədir pəncəsindəki pəncəsindən pəncəsini pəncəsinin pəncəsinə pəncəyə
+60	6460	simulyasiya	simulyasiyası
+61	6461	plantasiya	plantasiyalar plantasiyalarda plantasiyaları plantasiyaların plantasiyalarına plantasiyalarında plantasiyalarındakı plantasiyalarından plantasiyalarını plantasiyalarının plantasiyanın plantasiyası plantasiyasıdır plantasiyasına plantasiyasının
+62	6462	maarifçi	maarifçidir maarifçilər maarifçilərdən maarifçilərdəndir maarifçiləri maarifçilərimiz maarifçilərimizə maarifçilərin maarifçilərindən maarifçilərini maarifçilərinin maarifçilərlə maarifçinin maarifçisi maarifçiyə
+63	6463	tənbeh	tənbehi tənbehindən tənbehini tənbehlər tənbehlərin
+64	6464	təlatüm	təlatümdür təlatümdədir təlatümdən təlatümlə təlatümlər təlatümlərdə təlatümlərdən təlatümləri təlatümlərin təlatümlərini təlatümlərinin təlatümlərlə təlatümlərə təlatümü təlatümünə təlatümə
+65	6465	kontinental	kontinentaldır
+66	6466	şərqşünas	şərqşünaslar şərqşünaslarla şərqşünasları şərqşünaslarımız şərqşünasların şərqşünaslarından şərqşünaslarının şərqşünası şərqşünasıdır şərqşünasın
+67	6467	intizar	intizara intizarda intizardan intizarla intizarlardan intizarı intizarıma intizarın intizarına intizarında intizarındadır intizarındadırlar intizarından intizarındasan intizarındayıq intizarını intizarının intizarıyla
+68	6468	sadəlik	sadəlikdir sadəliklə sadəliyi sadəliyin sadəliyindən sadəliyini sadəliyinə sadəliyə
+69	6469	jandarma	jandarmalar
+70	6470	kafel	kafelin kafellər
+71	6471	mürəbbə	mürəbbədən mürəbbələr mürəbbələri mürəbbələrin mürəbbələrini mürəbbələrlə mürəbbələrə mürəbbəni mürəbbənin mürəbbəsi mürəbbəsində mürəbbəsindən mürəbbəsini mürəbbəsinin mürəbbəsinə mürəbbəyə
+72	6472	kater	katerdə katerdəkilər katerdən kateri katerik katerin katerində katerindən katerini katerinin katerinə katerlə katerlər katerlərdə katerlərdən katerləri katerlərin katerlərini katerlərinə katerlərlə katerlərə katerə
+73	6473	bilikli	biliklidir biliklidirlər bilikliyikmi
+74	6474	intervyu	intervyunu intervyusu
+75	6475	qaniçən	qaniçənlər qaniçənlərin
+76	6476	ağılsızlıq	ağılsızlıqdan ağılsızlıqdı ağılsızlıqdır ağılsızlıqla ağılsızlığa ağılsızlığı ağılsızlığıdır
+77	6477	metodika	metodikadır metodikalar metodikanın metodikası metodikasıdır metodikasını metodikasının metodikaya
+78	6478	əzizləmək	əzizlədiyi əzizlədiyimiz əzizlədiyinə əzizləmişdir əzizləmişəm əzizləmə əzizləməkdi əzizləməkdə əzizləmələr əzizləmələri əzizləmələrlə əzizləməsə əzizləməyə əzizlənirdim əzizlənməsi əzizlənməsini əzizlənər əzizləsin əzizləyib əzizləyin əzizləyir əzizləyirdi əzizləyirik əzizləyirmişlər əzizləyəcəklər əzizləyən əzizləyəndə əzizləyər əzizləyərdi əzizləyərkən əzizləyərmiş əzizləyərək əzizləyəsən
+79	6479	həmyaşıd	həmyaşıdam həmyaşıddır həmyaşıdları həmyaşıdlarım həmyaşıdlarımla həmyaşıdlarımı həmyaşıdlarına həmyaşıdlarından həmyaşıdlarını həmyaşıdlarının həmyaşıdı həmyaşıdıq
+80	6480	iftixar	iftixara iftixardan iftixardır iftixarla iftixarlarımızın iftixarı iftixarıdır iftixarımdır iftixarımız iftixarın iftixarına iftixarını
+81	6481	tox	toxdan toxdu toxdur toxdursa toxlar toxundan toxuq
+82	6482	zəkat	zəkatı zəkatıdır zəkatımı zəkatın zəkatını zəkatının
+83	6483	axıtmaq	axıt axıtdı axıtdılar axıtdım axıtdıqdan axıtdıqları axıtdıqlarını axıtdığı axıtdığın axıtdığına axıtdığını axıtdığınız axıtma axıtmadan axıtmalı axıtmamaq axıtmamağa axıtmanın axıtmaqdan axıtmaqla axıtması axıtmasına axıtmasının axıtmayan axıtmaz axıtmazdı axıtmağa axıtmağına axıtmır axıtmış axıtmışam axıtmışdı axıtmışdır axıtmışlar axıtsaydı axıtsın axıtsınlar
+84	6484	duru	dumduru dumdurudur dumduruydu duruca durudan durudur durudurlar durudursa durular duruların durumuz durumuzu duruna durunda durusan durusu durusudur duruya duruydu duruyuq
+85	6485	xaya	xayalarım xayanın
+86	6486	kollektor	kollektora kollektorda kollektorla kollektorlar kollektorlara kollektorları kollektorların kollektoru kollektorun kollektoruna kollektorunda kollektorunun
+87	6487	fleş	fleşdi fleşi fleşin fleşlə fleşə
+88	6488	fağır	fağıra fağırca fağırlar fağırlara fağırı füqəra füqəranın füqərası füqərasına füqərasının füqəraya fəqir fəqirdir fəqirdirlər fəqirin fəqirlərə fəqirə
+89	6489	üzləmək	üzləmə üzləmədən üzləmələrin üzləməni üzləməsi üzləməsində üzləndi üzləndiyi üzləndiyindən üzlənib üzlənilmişdir üzlənilməlidir üzlənir üzlənmiş üzlənmişdi üzlənmişdir üzlənmə üzlənmələrində üzlənməsi üzlənməsində üzlənməsini üzlənməsinin üzlənməsinə üzlənməyə üzlənsin üzlənəcək üzlənən üzlənərək
+90	6490	pioner	pionerdir pioneri pioneridir pionerinə pionerlər pionerlərdən pionerləri pionerlərin pionerlərindən pionerlərinin pionerlərlə pionerlərə pionerə
+91	6491	sədəqə	sədəqədir sədəqədən sədəqələr sədəqələrdən sədəqələrimizdən sədəqələrin sədəqələrindən sədəqələrinizi sədəqələrlə sədəqəni sədəqənin sədəqəsi sədəqəsidir sədəqəsində sədəqəsini sədəqəsinin sədəqəyə
+92	6492	geoloq	geoloqlar geoloqları geoloqların geoloqlarınkı geoloqlarının geoloqu
+93	6493	zibilxana	zibilxanada zibilxanadadır zibilxanadan zibilxanadır zibilxanalarda zibilxanalardakı zibilxanaları zibilxanaların zibilxanası zibilxanasına zibilxanasında zibilxanaya
+94	6494	müflisləşmək	müflisləşdi müflisləşdikdən müflisləşdim müflisləşdirdi müflisləşdirdilər müflisləşdirib müflisləşdirir müflisləşdirirlər müflisləşdirmişdi müflisləşdirsin müflisləşdirə müflisləşdirəcək müflisləşdiyini müflisləşib müflisləşir müflisləşirdi müflisləşirlər müflisləşmiş müflisləşmişdi müflisləşmişdir müflisləşmə müflisləşmədən müflisləşməkdə müflisləşməkdən müflisləşmələrin müflisləşmələrini müflisləşməsi müflisləşməsidir müflisləşməsindən müflisləşməsinin müflisləşməsinə müflisləşməyə müflisləşsinlər müflisləşə müflisləşəcəklər müflisləşən müflisləşənlər müflisləşər müflisləşərək müflisləşəsiniz
+95	6495	spiral	spiralla spirallar
+96	6496	profilaktika	profilaktikası profilaktikasıdır profilaktikasına profilaktikasında
+97	6497	isinmək	isin isindi isindikcə isindikdə isindikdən isindirib isindirilir isindirir isindirirdim isindirmişdi isindirmək isindirməklə isindirsin isindiyi isindiyim isinib isinilərək isinin isinir isinirdi isinirlər isinmiş isinmə isinmədir isinmədiyimiz isinməkdir isinmələr isinmələrə isinməmiş isinməməsi isinmənin isinməsi isinməsindən isinməsini isinməsinin isinməsinə isinməsiylə isinməyə isinsinlər isinə isinəcək isinəcəkdir isinən isinəndə isinəndən isinər isinərək
+98	6498	hicrət	hicrətdir hicrətdə hicrətdən hicrəti hicrətin hicrətində hicrətindən hicrətinin hicrətinə hicrətlə hicrətləri hicrətlərindən hicrətə
+99	6499	tənbəllik	tənbəllikdir tənbəllikdə tənbəllikdən tənbəllikləri tənbəlliyi tənbəlliyimizi tənbəlliyimizə tənbəlliyimə tənbəlliyin tənbəlliyində tənbəlliyə
+100	6500	tatu	tatum tatunu tatusu

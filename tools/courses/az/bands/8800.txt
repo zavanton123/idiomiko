@@ -1,0 +1,100 @@
+1	8701	idarəolunma	idarəolunması idarəolunmasında idarəolunmasının
+2	8702	yumurtlamaq	yumurtladığı yumurtladığını yumurtlama yumurtlamadan yumurtlamalıyam yumurtlamanın yumurtlamaqda yumurtlamaqdır yumurtlamaqla yumurtlaması yumurtlamasına yumurtlamaya yumurtlamağa yumurtlarlar yumurtlasın yumurtlaya yumurtlayacaq yumurtlayan yumurtlayar yumurtlayarlar yumurtlayarmı yumurtlayıblar yumurtlayır yumurtlayırlar
+3	8703	qopuz	qopuzdur qopuzla qopuzu qopuzun
+4	8704	mübtəda	mübtədadan mübtədadır mübtədalar mübtədalarla mübtədanı mübtədanın mübtədası mübtədasını mübtədaya
+5	8705	kəmsavad	kəmsavadam kəmsavadlar kəmsavadın
+6	8706	qaloş	qaloşa qaloşda qaloşdan qaloşları qaloşlarını qaloşu
+7	8707	reklamçı	reklamçılar reklamçılarla reklamçıların reklamçının
+8	8708	kardioloq	kardioloqa kardioloqlar kardioloqları kardioloqların kardioloqlarının kardioloqu kardioloqun
+9	8709	tələsdirmək	tələsdirdi tələsdirilməmişlər tələsdirir tələsdirirdi tələsdirirdilər tələsdirirlər tələsdirmir tələsdirmədən tələsdirmələrini tələsdirməyin tələsdirməyə tələsdirsə tələsdirə tələsdirəcəklər tələsdirən
+10	8710	qərəzlilik	qərəzlilikdi qərəzlilikdir qərəzlilikdə qərəzlilikdən qərəzliliyi qərəzliliyindən qərəzliliyə
+11	8711	avtoqraf	avtoqrafda avtoqrafla avtoqraflar avtoqrafları avtoqrafı avtoqrafımı
+12	8712	ekspansiya	ekspansiyanın ekspansiyası ekspansiyasını ekspansiyasının ekspansiyaya
+13	8713	qarağac	qarağacdan qarağacla qarağaclar qarağacların qarağacı qarağacın
+14	8714	duzlamaq	duzla duzlama duzlamışdır duzlamışlar duzlanaraq duzlanma duzlanmalıdır duzlanmanın duzlanması duzlanmış duzlanmışdır duzlanıb duzlanılır duzlanır duzlayacam duzlayan duzlayanlara duzlayıb duzlayın duzlayırdılar duzlayırlar
+15	8715	iddianamə	iddianamədə iddianamədəki iddianamənin iddianaməyə
+16	8716	aksiz	aksizlər aksizlərin aksizlərlə
+17	8717	insanpərvərlik	insanpərvərliklə insanpərvərliyi insanpərvərliyə
+18	8718	qanqster	qanqsterin qanqsterindir qanqsterlərin
+19	8719	perpendikulyar	perpendikulyardır perpendikulyardırsa
+20	8720	bitərəflik	bitərəfliyi bitərəfliyini bitərəfliyinə
+21	8721	dayanıqlılıq	dayanıqlılığı dayanıqlılığını dayanıqlılığının
+22	8722	qazımaq	qazıdıqları qazıdığı qazıdığından qazımada qazımadan qazımaları qazımalarında qazımanın qazımaqla qazıması qazımasına qazımasını qazımasının qazımaya qazımışdı qazımışdır qazındığı qazındığına qazınması qazınıb qazıyan qazıyaraq qazıyıb qazıyırlar
+23	8723	coğrafiyaşünas	coğrafiyaşünasları coğrafiyaşünasların coğrafiyaşünası
+24	8724	yumurtaşəkilli	yumurtaşəkillidir
+25	8725	yolpulu	yolpuluna yolpulunu
+26	8726	ovutmaq	ovuda ovudacaq ovudacaqlar ovudan ovudub ovudulması ovudur ovuduram ovudurdu ovudurlar ovuduruq ovutdum ovutduğu ovutmağa ovutmur ovutsa
+27	8727	antifaşist	antifaşistlər antifaşistlərlə
+28	8728	ölməzlik	ölməzlikdir ölməzlikdən ölməzliyi ölməzliyimiz ölməzliyin ölməzliyini ölməzliyinlə ölməzliyinə ölməzliyə
+29	8729	cücərti	cücərtilər cücərtilərdə cücərtilərdən cücərtiləri cücərtilərin cücərtilərindən cücərtilərini cücərtilərinin cücərtilərinə cücərtini cücərtisini
+30	8730	ələm	ələmdə ələmdən ələmi ələmini ələminin ələmiyə ələmlər ələmlərdən ələmləri ələmlərlə ələmə
+31	8731	köklük	köklükdən köklüyün köklüyünə
+32	8732	qıt	qıta qıtdı qıtdır qıtdırlar
+33	8733	məxəz	məxəzdi məxəzdir məxəzdəkilərlə məxəzdən məxəzi məxəzində məxəzindən məxəzlər məxəzlərdir məxəzlərdə məxəzlərdən məxəzləri məxəzlərimizi məxəzlərimizin məxəzlərin məxəzlərində məxəzlərinin məxəzlərə məxəzə
+34	8734	dişicik	dişiciyi dişiciyin
+35	8735	əttökən	
+36	8736	talibançı	talibançılar talibançılara talibançılarla talibançıların
+37	8737	xırman	xırmana xırmanda xırmandan xırmandır xırmanlar xırmanlarda xırmanları xırmanın xırmanına xırmanını
+38	8738	mədəcik	mədəcikdən mədəciklərin mədəciyin mədəciyə
+39	8739	nəqliyyatçı	nəqliyyatçılar nəqliyyatçılara nəqliyyatçıları nəqliyyatçıların
+40	8740	meşəbəyi	meşəbəyilər meşəbəyilərdən meşəbəyilərə meşəbəyini meşəbəyinin meşəbəyisi meşəbəyisinin meşəbəyiyə
+41	8741	saplamaq	sapla sapladı sapladılar saplamaqla saplamağa saplamışdı saplanan saplanması saplanmış saplanıb saplanır saplayacaq saplayır
+42	8742	kirlənmək	kirləndirmək kirləndirməkdən kirləndirməyi kirləndirməyə kirlənib kirlənir kirlənmiş kirlənmə kirlənməməsinə kirlənmənin kirlənməsi kirlənməsidir kirlənməsin kirlənməsində kirlənməsindən kirlənməsinin kirlənməsinə kirlənməyib kirlənəcəyini
+43	8743	dördlük	dördlükdən dördlüklə
+44	8744	qozbel	qozbeldir qozbeli
+45	8745	toksin	toksinlər toksinlərdir toksinlərdən toksinləri toksinlərin
+46	8746	yetkinləşmək	yetkinləşdikcə yetkinləşdirir yetkinləşdiyi yetkinləşdiyində yetkinləşib yetkinləşiblər yetkinləşir yetkinləşirdi yetkinləşirlər yetkinləşmiş yetkinləşmişdir yetkinləşmə yetkinləşmələrinə yetkinləşməmiş yetkinləşməmişdi yetkinləşməsi yetkinləşməsində yetkinləşməsinin yetkinləşməsinə yetkinləşə yetkinləşən yetkinləşəndən yetkinləşərək
+47	8747	donvurma	donvurmadan
+48	8748	stüardessa	stüardessada stüardessadan stüardessadır stüardessalar stüardessanı stüardessanın stüardessasını stüardessaya
+49	8749	minerallaşma	minerallaşması minerallaşmasıdır minerallaşmaya
+50	8750	təhsilsiz	təhsilsizdir təhsilsizlər təhsilsizsə
+51	8751	sancı	sancıları sancılarıdır sancılarını sancısı sancısını sancıyla
+52	8752	meqavat	meqavata meqavatdan meqavatdır
+53	8753	böyürtkən	böyürtkəndə böyürtkəndən böyürtkəni böyürtkənin böyürtkənləri
+54	8754	fotorobot	fotorobotları fotorobotu fotorobotunu fotorobotunun
+55	8755	mənəviyyatsızlıq	mənəviyyatsızlıqdan mənəviyyatsızlıqdı mənəviyyatsızlıqdır mənəviyyatsızlığı mənəviyyatsızlığın
+56	8756	pinəçi	pinəçidir pinəçilər pinəçilərdən pinəçilərin pinəçinin pinəçiyə
+57	8757	tennisçi	tennisçidir tennisçilər tennisçiləri tennisçilərimiz tennisçinin
+58	8758	dövrələmək	dövrələmişdi dövrələmişdir dövrələmə dövrələməsi dövrələndiyi dövrələnib dövrələnmiş dövrələnmişdi dövrələnmişdir dövrələnməsi dövrələnməsini dövrələnən dövrələyib dövrələyir dövrələyirmiş dövrələyən
+59	8759	hüquqşünaslıq	hüquqşünaslıqda hüquqşünaslıqdan hüquqşünaslıqdır hüquqşünaslıqla hüquqşünaslığa hüquqşünaslığı hüquqşünaslığın hüquqşünaslığında hüquqşünaslığını hüquqşünaslığının
+60	8760	brauzer	brauzerdir brauzerdə brauzerdəki brauzeri brauzeridir brauzerin brauzerində brauzerinin brauzeriniz brauzerinizə brauzerinə brauzerlə brauzerlər brauzerlərdən brauzerləri brauzerlərin brauzerlərə brauzerə
+61	8761	introduksiya	introduksiyası
+62	8762	əzabkeş	əzabkeşdi əzabkeşləri
+63	8763	kükrəmək	kükrədiyi kükrədiyimiz kükrəmə kükrəməkdə kükrəməsi kükrəməsidir kükrəməyini kükrəməyə kükrəməzdi kükrəyib kükrəyir kükrəyirdi kükrəyirsən kükrəyəcək kükrəyən kükrəyənlər kükrəyərək
+64	8764	psixoterapevt	psixoterapevtik psixoterapevtin psixoterapevtlə psixoterapevtlər psixoterapevtlərimiz psixoterapevtlərin psixoterapevtə psixoterapevtəm
+65	8765	etnoqraf	etnoqraflar etnoqrafları etnoqraflarımızı etnoqrafların etnoqraflarından etnoqraflarının etnoqrafı etnoqrafın
+66	8766	unutqanlıq	unutqanlıqla unutqanlığı
+67	8767	mehribançılıq	mehribançılıqdır mehribançılığı mehribançılığın
+68	8768	meqapolis	meqapolisdə meqapolisin meqapolislə meqapolislərə meqapolisə
+69	8769	muzdur	muzdura muzdurdur muzdurlar muzdurlara muzdurları muzdurların muzdursa muzduru muzdurun muzdurunu
+70	8770	kombi	kombinə
+71	8771	cərrahlıq	cərrahlıqda cərrahlıqdan cərrahlıqla cərrahlığa cərrahlığı cərrahlığın cərrahlığına cərrahlığında cərrahlığının
+72	8772	basketbolçu	basketbolçudur basketbolçular basketbolçulara basketbolçulardan basketbolçulardır basketbolçuları basketbolçularımız basketbolçularından basketbolçularının basketbolçunu basketbolçunun basketbolçusu
+73	8773	köhnəlik	köhnəliklə köhnəliyin köhnəliyini köhnəliyinə
+74	8774	qıcıqlandırıcı	qıcıqlandırıcıdır qıcıqlandırıcılar qıcıqlandırıcıları qıcıqlandırıcıların qıcıqlandırıcılarını qıcıqlandırıcının qıcıqlandırıcısı
+75	8775	peyzaj	peyzajlar peyzajı
+76	8776	apsida	apsidakı apsidaları apsidalarıdır apsidanın apsidası apsidasıdır apsidasının apsidaya
+77	8777	keçənilki	keçənilkindən
+78	8778	təcavüzkarlıq	təcavüzkarlıqla təcavüzkarlığı təcavüzkarlığını
+79	8779	qüssə	qüssədən qüssəni qüssəyə
+80	8780	durğun	durğundur
+81	8781	fərəhli	fərəhlidir fərəhlidə
+82	8782	qərəzsizlik	qərəzsizliklə qərəzsizliyi qərəzsizliyinin
+83	8783	emosionallıq	emosionallıqla emosionallığa emosionallığı
+84	8784	başarmaq	başar başaracağıq başaran başaranda başararaq başardı başardıysa başarmasalar başarmaz başarmış başarmışdır başarmışdırlar başarsa başarıb başarılar başarılmasında başarın başarırlar
+85	8785	sirdaş	sirdaşlar sirdaşları sirdaşlarım sirdaşlarından sirdaşı sirdaşıdır sirdaşım sirdaşın sirdaşına
+86	8786	kilovat	kilovatdır kilovatı kilovatını kilovatının
+87	8787	anşlaq	anşlaqla
+88	8788	icarəçi	icarəçilər icarəçiləri icarəçilərin icarəçilərlə icarəçilərə icarəçisi icarəçisidir icarəçiyə
+89	8789	bitum	bitumdan bitumla bitumu bitumun
+90	8790	qanunilik	qanuniliyi qanuniliyini qanuniliyinə
+91	8791	baramaçılıq	baramaçılıqla baramaçılığı baramaçılığın
+92	8792	uclu	ucludur
+93	8793	bütünləşmək	bütünləşdi bütünləşdirilir bütünləşdiririk bütünləşdirməsi bütünləşdirən bütünləşdiyi bütünləşdiyini bütünləşilmişdir bütünləşir bütünləşmiş bütünləşmişdi bütünləşmişdir bütünləşmə bütünləşməkdə bütünləşməklə bütünləşməsi bütünləşməsində bütünləşməsinin bütünləşə bütünləşəcək bütünləşən bütünləşərək
+94	8794	kardiologiya	kardiologiyada kardiologiyanın kardiologiyası kardiologiyasının
+95	8795	sükunət	sükunətdə sükunətdədir sükunətdədirsə sükunəti sükunətlə
+96	8796	kərgədan	kərgədana kərgədanda kərgədandan kərgədanlar kərgədanlarda kərgədanları kərgədanların kərgədanlarının kərgədanı kərgədanın kərgədanında kərgədanının
+97	8797	ionlaşmaq	ionlaşan ionlaşaraq ionlaşdıra ionlaşdıran ionlaşdıraraq ionlaşdırdı ionlaşdırmanın ionlaşdırmaq ionlaşdırması ionlaşdırmasına ionlaşdırmayan ionlaşdırmırlar ionlaşdırır ionlaşma ionlaşmadan ionlaşmamış ionlaşmanın ionlaşması ionlaşmasına ionlaşmasını ionlaşmasının ionlaşmaya ionlaşmayan ionlaşmış ionlaşır
+98	8798	repetitorluq	repetitorluqdur repetitorluqla repetitorluğa repetitorluğun
+99	8799	yüngüllük	yüngüllüklə yüngüllüyü yüngüllüyündən yüngüllüyünü yüngüllüyünə yüngüllüyə
+100	8800	qənnadı	

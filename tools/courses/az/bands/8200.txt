@@ -1,100 +1,100 @@
-1	8101	qəhvəçi	
-2	8102	serbcə	
-3	8103	ütəlgi	
-4	8104	şamisen	
-5	8105	əhli-məclis	
-6	8106	ətfal	
-7	8107	addiksiya	addiksiyaya
-8	8108	bibliomaniya	bibliomaniyada
-9	8109	buğur	buğurda
-10	8110	bəhanəçi	bəhanəçiləri bəhanəçilərin
-11	8111	dabbağ	dabbağlar
-12	8112	fırlanqıc	fırlanqıclardan fırlanğıc
-13	8113	qaytarıcı	qaytarıcıdan
-14	8114	qurdbasar	qurdbasarlar qurdbasarların
-15	8115	salvadorlu	salvadorlular
-16	8116	abgərdən	abgərdəni
-17	8117	ala-toran	ala-toranda
-18	8118	bişinti	bişintilərin
-19	8119	cansızlıq	cansızlığı
-20	8120	daldırmaq	daldır daldırır
-21	8121	elektrometr	elektrometri elektrometrlərdən
-22	8122	fizioqnomika	fizioqnomikasına
-23	8123	fotoliz	fotolizi
-24	8124	gimnazist	gimnazistlərin gimnazistlərinə
-25	8125	hidrogenerator	hidrogeneratordan hidrogeneratorları
-26	8126	məryəmqurdu	məryəmqurduna
-27	8127	pətənək	pətənəyi
-28	8128	qanov	qanovlarının
-29	8129	sadaq	sadağa sadağını
-30	8130	saqqızağacı	saqqızağacına
-31	8131	səyirmək	səyir səyirdi
-32	8132	taslaq	taslağına taslağını
-33	8133	taxtabənd	taxtabəndlərin
-34	8134	yorulmazlıq	yorulmazlığını
-35	8135	çəlləkçi	çəlləkçilər
-36	8136	şaxşax	şaxşaxa şaxşaxlar
-37	8137	əlfəcin	əlfəcinlər
-38	8138	ələmək	ələ
-39	8139	ortalamaq	ortala ortalamadan ortalamaya
-40	8140	sinək	sinəyə
-41	8141	abacı	
-42	8142	aeronomiya	
-43	8143	ahən	
-44	8144	ana lövhə	ana lövhə
-45	8145	aqrobiologiya	
-46	8146	cizgiçi	cizgiçilər
-47	8147	cümlə üzvü	cümlə üzvü
-48	8148	cırtdan planet	cırtdan planet
-49	8149	cəmadiyəlaxir	
-50	8150	dağıdılmaz	
-51	8151	diş pastası	diş pastası
-52	8152	düşəmbə	
-53	8153	dəbir	
-54	8154	dənizatı	dənizatlarının
-55	8155	ev tapşırığı	ev tapşırığı
-56	8156	fındıqqıran	
-57	8157	güləbrişin	
-58	8158	hamburqer	
-59	8159	körlinq	
-60	8160	lümə	
-61	8161	maddələr mübadiləsi	maddələr mübadiləsi
-62	8162	mahtab	
-63	8163	masqura	maskura
-64	8164	mikrodalğalı soba	mikrodalğalı soba
-65	8165	millətpərəst	
-66	8166	milçəkqıran	
-67	8167	mixi yazı	mixi yazı
-68	8168	muzdlu döyüşçü	döyüşçü muzdlu
-69	8169	nida işarəsi	işarəsi nida
-70	8170	nəsturi	
-71	8171	nəzər nöqtəsi	nöqtəsi nəzər
-72	8172	otuz beş	beş otuz
-73	8173	otuz yeddi	otuz yeddi
-74	8174	promt	
-75	8175	palax	palaxın
-76	8176	paltaryuyan maşın	maşın paltaryuyan
-77	8177	patı	patın
-78	8178	pilotsuz uçuş aparatı	aparatı pilotsuz uçuş
-79	8179	psixometriya	
-80	8180	qarınca	
-81	8181	qol saatı	qol saatı
-82	8182	qoruyucu divar	divar qoruyucu
-83	8183	qunc	quncundan
-84	8184	qırx dörd	dörd qırx
-85	8185	qırx iki	iki qırx
-86	8186	sarışan hallar nevrozu	hallar nevrozu sarışan
-87	8187	sirvan	
-88	8188	stereotipli	
-89	8189	sövr	
-90	8190	sürücülük vəsiqəsi	sürücülük vəsiqəsi
-91	8191	tila	tilam
-92	8192	tüb	
-93	8193	təhlükəsizlik kəməri	kəməri təhlükəsizlik
-94	8194	təktanrıçılıq	
-95	8195	təmyiz	
-96	8196	tərsa	
-97	8197	xillə	
-98	8198	yiyəlik hal	hal yiyəlik
-99	8199	yumşaq güc	güc yumşaq
-100	8200	zirehli transportyor	transportyor zirehli
+1	8101	imperatriça	imperatriçadır imperatriçanın imperatriçası
+2	8102	əlqərəz	
+3	8103	lənətlik	lənətlikdir lənətliyin
+4	8104	avtoxuliqanlıq	avtoxuliqanlıqda avtoxuliqanlıqla avtoxuliqanlığa avtoxuliqanlığın avtoxuliqanlığını
+5	8105	kişmiş	kişmişdən kişmişi kişmişin kişmişlə kişmişlər kişmişə
+6	8106	alicənablıq	alicənablıqdır alicənablıqla alicənablığı alicənablığını alicənablığıyla
+7	8107	qıvrılmaq	qıvrıla qıvrılan qıvrılanların qıvrılaraq qıvrıldı qıvrıldığını qıvrılma qıvrılması qıvrılmayan qıvrılmış qıvrılmışdı qıvrılmışdır qıvrılıb qıvrılıbsa qıvrılır qıvrılırdılar
+8	8108	fokus	fokusa fokusları fokusu
+9	8109	əzmkar	
+10	8110	məhşər	məhşərdə məhşərdəki məhşərdən məhşərin məhşərə
+11	8111	rezident	rezidenti rezidentlər rezidentləri rezidentlərin rezidentlərinin rezidentlərlə rezidentlərə
+12	8112	əruz	əruzda əruzla əruzu əruzun
+13	8113	qarıncıq	qarıncıqdan qarıncığı qarıncığın qarıncığında qarıncığındakı qarıncığının
+14	8114	altılığ	altılığa altılığı
+15	8115	yalvarış	yalvarışa yalvarışdır yalvarışla yalvarışlar yalvarışlarla yalvarışları yalvarışlarına yalvarışlarını
+16	8116	nömrələmək	nömrələmişdir nömrələmə nömrələmədə nömrələmədən nömrələməlidir nömrələmələr nömrələməmiş nömrələməni nömrələndi nömrələnib nömrələnir nömrələnirdilər nömrələnirlər nömrələnmiş nömrələnmişdi nömrələnmişdir nömrələnmə nömrələnmədən nömrələnməklə nömrələnmələrini nömrələnməmişdi nömrələnmənin nömrələnməsi nömrələnməsində nömrələnməsini nömrələnməyib nömrələnməyə nömrələnən nömrələnərək nömrələyiblər nömrələyir nömrələyirlər
+17	8117	udlaq	udlaqa udlaqda udlaqdan udlaqla udlağa udlağı udlağın udlağına udlağının
+18	8118	sululuq	sululuqla sululuğa sululuğun
+19	8119	batman	batmana batmanda batmandan batmanı batmanın batmanının
+20	8120	bazalt	bazaltdan bazaltlar bazaltlarla
+21	8121	evsizlik	evsizlikdir evsizlikdən evsizliyin evsizliyə
+22	8122	hasilatçı	hasilatçılar hasilatçılarla hasilatçıları hasilatçılarından hasilatçısı hasilatçısıdır hasilatçısıyıq
+23	8123	hikkə	hikkədən hikkəni hikkənin hikkəsi hikkəsindən hikkəsini hikkəsinin hikkəsinə hikkəsiylə hikkəylə
+24	8124	genişzolaqlı	
+25	8125	koronavirus	koronavirusa koronavirusdan koronavirusdur koronavirusla koronaviruslar koronaviruslara koronavirusları koronavirusların koronavirusu koronavirusun koronavirusuna koronavirusunun koronavirusuyla
+26	8126	əyyam	əyyamda əyyamdan əyyamdı əyyamdır əyyamlar əyyamlara əyyamlarda əyyamları əyyamların əyyamı əyyamın əyyamına əyyamında əyyamından əyyamını əyyamının
+27	8127	xərək	xərəkdə xərəkdəki xərəklə xərəyini xərəyə
+28	8128	əczaçı	əczaçılar əczaçıların əczaçısı
+29	8129	laxtalanma	laxtalanmanın laxtalanması laxtalanmasına laxtalanmasını laxtalanmasının
+30	8130	polk	polka polkamı polkla polkları polkun
+31	8131	ağcaqayın	ağcaqayına ağcaqayından ağcaqayınlar ağcaqayını ağcaqayının ağcaqayınına
+32	8132	mükəlləfiyyət	mükəlləfiyyətdən mükəlləfiyyəti mükəlləfiyyətin mükəlləfiyyətlə mükəlləfiyyətlər mükəlləfiyyətləri mükəlləfiyyətlərin mükəlləfiyyətlərini mükəlləfiyyətlərlə mükəlləfiyyətə
+33	8133	vətənsevər	vətənsevərlər vətənsevərləri
+34	8134	trenajor	trenajorlar trenajorlardan trenajorlarla
+35	8135	xoşagəlməzlik	xoşagəlməzliklə xoşagəlməzliklər xoşagəlməzlikləri xoşagəlməzliyi xoşagəlməzliyin
+36	8136	mərsiyə	mərsiyələr mərsiyələrlə
+37	8137	qızartı	qızartıda qızartıdır qızartılar qızartılara qızartılardır qızartıları qızartıların qızartını qızartının qızartısı qızartıya
+38	8138	eloğlu	eloğludan eloğluları eloğlularım eloğlularının eloğlum eloğluma eloğlumuz eloğlumuza eloğlumuzdur eloğlumuzu eloğlumuzun eloğlunun eloğlusu eloğluyla eloğluyuq
+39	8139	atəşpərəstlik	atəşpərəstlikdə atəşpərəstlikdən atəşpərəstliklə atəşpərəstliyi atəşpərəstliyin atəşpərəstliyə
+40	8140	pristav	pristava pristavlar pristavı
+41	8141	qaçınmaq	qaçına qaçınacağam qaçınan qaçınaraq qaçınardı qaçındığımız qaçınma qaçınmalar qaçınmalarını qaçınmaqdır qaçınmasını qaçınmasının qaçınmağa qaçınmağı qaçınmağın qaçınmışdır qaçınsanız qaçınılması qaçınılmaz qaçınılmazdır qaçınılmazsa qaçınılmağa qaçınılır qaçının qaçınır
+42	8142	şapalaq	şapalaqdır şapalaqla şapalaqlar şapalağa şapalağı şapalağın şapalağından şapalağının
+43	8143	baxça	baxçada baxçaların baxçalarından baxçanın baxçası baxçasının baxçaya
+44	8144	kəlağayı	kəlağayılar kəlağayıları kəlağayını kəlağayısı
+45	8145	avtomagistral	avtomagistraldır avtomagistralla avtomagistrallarda avtomagistralı avtomagistralıdır avtomagistralın avtomagistralının
+46	8146	budaqlı	budaqlıdır
+47	8147	qavrayış	qavrayışa qavrayışdan qavrayışdır qavrayışlar qavrayışlara qavrayışları qavrayışların qavrayışlarını qavrayışlarının qavrayışı qavrayışın qavrayışına qavrayışında qavrayışındakı qavrayışından qavrayışınla qavrayışını qavrayışının
+48	8148	oyunluq	oyunluğa
+49	8149	subasma	subasmadan subasmalardan subasmaların subasmaya
+50	8150	plagiatlıq	plagiatlıqda plagiatlıqla plagiatlığı plagiatlığın plagiatlığından
+51	8151	dikəlmək	dikəldi dikəldin dikəldiyini dikəlib dikəlir dikəlmişdi dikəlməməsi dikəlməsinə dikəlməyə dikəlsin dikələn dikələndə dikələnlər dikələrdi
+52	8152	əta	ətadır ətalarına
+53	8153	kapsul	kapsula kapsuladır kapsullar kapsulu kapsuludur kapsulun
+54	8154	yarımillik	yarımillikdə yarımilliyi yarımilliyin yarımilliyində yarımilliyindəki
+55	8155	kirvə	kirvədir kirvədən kirvələr kirvələrlə kirvəm kirvənin kirvəsi kirvəsini kirvəsinin
+56	8156	ertələmək	ertələ ertələdikdən ertələdilər ertələdim ertələmişəm ertələmə ertələməli ertələndi ertələndiyi ertələndiyini ertələnib ertələnir ertələnirdi ertələnmişdi ertələnməkdən ertələnməlidir ertələnməsi ertələnməsidir ertələnsə ertələyirik ertələyirlər ertələyə ertələyən
+57	8157	binəva	binəvalar binəvanın
+58	8158	vizit	vizitlərin
+59	8159	tıxamaq	tıxadıqları tıxadığını tıxamasına tıxamış tıxanan tıxandı tıxandığını tıxanma tıxanmanın tıxanması tıxanmasını tıxanmasıyla tıxanmış tıxanmışdı tıxanıb tıxanılan tıxanır tıxayan tıxayanlar tıxayıb tıxayıblar tıxayın tıxayır tıxayırlar
+60	8160	intizamlı	intizamlıdır
+61	8161	tozlamaq	tozladığı tozlamasından tozlan tozlanan tozlandıqdan tozlandığı tozlanma tozlanmada tozlanmadan tozlanmaları tozlanmanın tozlanması tozlanmasıdır tozlanmasına tozlanmasında tozlanmaya tozlanmaz tozlanmış tozlanır tozlayırdınız tozlayırlar
+62	8162	əmzik	əmzikdə əmzikdən əmziklə əmziklər əmziklərdə əmziklərin əmziklərinin əmziyi əmziyin əmziyində əmziyindən əmziyini əmziyinin əmziyə
+63	8163	tormozlamaq	tormozlama tormozlamalar tormozlamaqla tormozlaması tormozlamasının tormozlamağa tormozlanan tormozlanma tormozlanmadan tormozlanması tormozlanmasına tormozlanmaya tormozlanıb tormozlanır tormozlayan tormozlayaraq tormozlayıb tormozlayır
+64	8164	qaban	qabanda qabandır qabanlar qabanlardan qabanlarla qabanları qabanların qabanı qabanın
+65	8165	xali	xalidir xalimə
+66	8166	poçtalyon	poçtalyona poçtalyonla poçtalyonlar poçtalyonlarımızdan poçtalyonların poçtalyonu poçtalyonun
+67	8167	örtü	örtüdür örtüsü örtüsünü örtüsünün örtüsünə örtüsüylə örtüylə
+68	8168	ayaqyalın	ayaqyalındır yalınayaq
+69	8169	yovşan	yovşandan yovşanla yovşanları yovşanların yovşanı yovşanın
+70	8170	yarlıq	yarlıqda yarlıqlar yarlıqlarını yarlıqmı yarlığı yarlığında yarlığından yarlığını yarlığının yarlığıyla
+71	8171	bayraqdar	bayraqdardan bayraqdarlar bayraqdarları bayraqdarlarının bayraqdarı bayraqdarıdır bayraqdarına bayraqdarının
+72	8172	qalıcı	qalıcıdır
+73	8173	kölgəli	kölgəlidir kölgəliydik
+74	8174	çayçılıq	çayçılıqla çayçılığı çayçılığın
+75	8175	sərinləmək	sərinlədi sərinləmiş sərinləməkdən sərinləməsi sərinləməyə sərinləndiklərini sərinlənib sərinlənirsən sərinlənməməyi sərinlənsin sərinlənəcək sərinlənərək sərinləsin sərinlətdi sərinlətdikdə sərinlətmək sərinlətsin sərinləyib sərinləyək sərinləyən sərinləyər sərinləyəsiniz
+76	8176	epidemioloji	
+77	8177	texnopark	texnoparkda texnoparkdır texnoparkla texnoparklar texnoparkların texnoparkın
+78	8178	dinçi	dinçilər dinçilərlə dinçilərə
+79	8179	siyirtmə	siyirtmələr siyirtmələri siyirtməsinə siyirtməyə
+80	8180	könülsüz	
+81	8181	atəşpərəst	atəşpərəstdir atəşpərəstlər atəşpərəstlərdən atəşpərəstləri atəşpərəstlərin atəşpərəstlərə
+82	8182	qumluq	qumluqca qumluqda qumluqdakı qumluqdan qumluqdur qumluqla qumluqlar qumluqlara qumluqlarda qumluqlardan qumluqlarla qumluqları qumluqların qumluqlarında qumluğa qumluğu qumluğunda qumluğunu
+83	8183	məzhəkə	məzhəkədir məzhəkədə məzhəkələr məzhəkələrdən məzhəkələri məzhəkələrin məzhəkələrə məzhəkənin məzhəkəsi məzhəkəsindən məzhəkəsini məzhəkəsinin məzhəkəsinə məzhəkəyə
+84	8184	çomaq	çomaqdan çomaqla çomaqlarla çomaqlarını çomağı çomağım çomağımı çomağın çomağına çomağından çomağını çomağının
+85	8185	feminist	feministlər feministlərin
+86	8186	toxucu	toxucudan toxucular toxuculara toxuculardan toxucuları toxucuların toxucularına toxucularının toxucunun toxucusu toxucusuna toxucusunun toxucuya
+87	8187	bığcıq	bığcıqdır bığcıqlar bığcıqlarla bığcıqları bığcıqların bığcığı
+88	8188	qırpmaq	qırpa qırpdığı qırpma qırpmadan qırpmadılar qırpmalı qırpmanın qırpması qırpmasınlar qırpmasını qırpmayacaqlar qırpmağa qırpmırdılar qırpıb qırpılmasına qırpılmayan qırpılırdı qırpın
+89	8189	qardaşlaşmaq	qardaşlaşaq qardaşlaşdıq qardaşlaşdıran qardaşlaşdığı qardaşlaşdığını qardaşlaşma qardaşlaşmanın qardaşlaşması qardaşlaşmasına qardaşlaşmaya qardaşlaşmayıb qardaşlaşmış qardaşlaşıb qardaşlaşır
+90	8190	erkəkcik	erkəkciklər erkəkcikləri erkəkciklərin erkəkciyi
+91	8191	nisbilik	nisbiliyi nisbiliyin nisbiliyini nisbiliyinin nisbiliyə
+92	8192	şallaq	şallaqdan şallaqla şallağa
+93	8193	taqım	taqımda taqımdan taqımlar taqımlara taqımlardan taqımları taqımı taqımımız taqımımızda taqımın taqımına taqımında taqımından taqımını taqımının
+94	8194	tranzistor	tranzistordur tranzistorlar tranzistorlarla tranzistorları tranzistorların tranzistoru tranzistorun tranzistorunun
+95	8195	kuryer	kuryerdir kuryeri kuryerin kuryerlər
+96	8196	ardıc	ardıca ardıcdan ardıcla ardıclar ardıclarda ardıclardan ardıcların ardıcı ardıcın ardıcını ardıcının
+97	8197	reketçilik	reketçilikdən reketçiliklə reketçiliyin reketçiliyə
+98	8198	bölücülük	bölücülüyə
+99	8199	bazarkom	bazarkoma bazarkomla bazarkomlar bazarkomun
+100	8200	qamarlamaq	qamarla qamarladığı qamarlamaqdan qamarlamasın qamarlamağa qamarlamışdı qamarlanmış qamarlasa qamarlasın qamarlasınlar qamarlayan qamarlayanda qamarlayıb qamarlayır

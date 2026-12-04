@@ -1,0 +1,100 @@
+1	8901	bölücü	bölücülər bölücülərdir
+2	8902	ədalətlilik	ədalətliliyi ədalətliliyinə
+3	8903	azuqə	azuqəni azuqəsi azuqəylə
+4	8904	elektrod	elektroddur elektrodlar elektrodlarla elektrodları elektrodu elektrodun
+5	8905	gözükölgəli	gözükölgəlidir gözükölgəlidirsə
+6	8906	görməmişlik	görməmişlikdir görməmişlikdən görməmişlikləri görməmişliyi görməmişliyindən görməmişliyini görməmişliyinin görməmişliyinlə
+7	8907	kupon	kuponla kuponları kuponu
+8	8908	rəyçi	rəyçilər rəyçiləri rəyçilərlə rəyçisi rəyçisidir
+9	8909	təvəqqe	təvəqqedə təvəqqem təvəqqesində
+10	8910	uğunmaq	uğun uğunan uğundu uğundular uğunduqca uğundur uğunduracaq uğunma uğunub uğunur uğunursan
+11	8911	naşükür	naşükürlər
+12	8912	güvənc	güvənci güvəncini güvəncəm
+13	8913	yavaşımaq	yavaşıdı yavaşıdır yavaşıdırdılar yavaşıdığı yavaşıma yavaşımanın yavaşıması yavaşımasının yavaşıtdı yavaşıtdım yavaşıtdığını yavaşıtmaq yavaşıtsan yavaşıyacaq yavaşıyan yavaşıyıb yavaşıyır
+14	8914	bronxit	bronxitdir bronxitin bronxitlə
+15	8915	səyahətçi	səyahətçilər səyahətçilərin səyahətçisi
+16	8916	temperament	temperamenti temperamentin temperamentinə temperamentlə
+17	8917	pulsuzluq	pulsuzluqdan pulsuzluğu pulsuzluğun
+18	8918	pasta	pastadan pastadır pastası pastasıdır
+19	8919	propaqanda	propaqandası propaqandasıdır propaqandasını propaqandaya
+20	8920	kotan	kotana kotandan kotanla kotanlar kotanlara kotanlarda kotanları kotanların kotanı kotanın kotanının
+21	8921	əmizdirmək	əmizdir əmizdirdiyi əmizdirdiyini əmizdirilir əmizdirilmişdi əmizdirilməsinə əmizdirilən əmizdirilər əmizdirir əmizdirirlər əmizdirmişdir əmizdirmə əmizdirmədən əmizdirməkdən əmizdirməmiş əmizdirmənin əmizdirməsini əmizdirməsinə əmizdirməyə əmizdirə əmizdirəcək əmizdirən əmizdirəndə əmizdirər
+22	8922	əsatir	əsatirdir əsatiri əsatirlə əsatirlər əsatirlərində əsatirlərlə əsatirə
+23	8923	atoll	atolldur atollun
+24	8924	inilti	iniltidən iniltiləri iniltilərini iniltisi iniltisini
+25	8925	narkoz	narkozdan narkozla narkozu narkozun
+26	8926	alkoqolizm	alkoqolizmdir alkoqolizmdən alkoqolizmi alkoqolizmin alkoqolizmlə alkoqolizmə
+27	8927	mütəhərrik	mütəhərrikdir mütəhərrikdirlər
+28	8928	göstəri	göstəridir göstəriləri göstərimi göstərisi göstərisidir
+29	8929	dolaşdırmaq	dolaşdıra dolaşdıran dolaşdırdılar dolaşdırmamaq dolaşdırmağa dolaşdırmışdı dolaşdırmışdır dolaşdırsalar dolaşdırsınlar dolaşdırıb dolaşdırıblar dolaşdırır
+30	8930	fokuslanmaq	fokuslandıran
+31	8931	yarımil	yarımildə yarımildəki yarımili yarımilin yarımilində
+32	8932	kargüzarlıq	kargüzarlıqda kargüzarlıqla kargüzarlığa kargüzarlığı kargüzarlığın kargüzarlığını
+33	8933	oğuznamə	oğuznamədir oğuznamənin
+34	8934	fotosintez	fotosintezin fotosintezlə
+35	8935	ibrani	ibranicə ibranilər ibraniləri ibranilərin ibranilərə ibranim
+36	8936	email	emaillər
+37	8937	lot	lotun lotunun
+38	8938	tomoqrafiya	tomoqrafiyası
+39	8939	dopinq	dopinqdən dopinqlə
+40	8940	şırnaq	şırnaqdakı şırnaqla şırnaqları şırnaqlarından şırnağı şırnağından şırnağının
+41	8941	tuluq	tuluqdan tuluqlar tuluqlara tuluqlarda tuluqlardan tuluqlarla tuluqları tuluqların tuluğa tuluğu tuluğun tuluğuna tuluğunu
+42	8942	pnevmoniya	pnevmoniyadan pnevmoniyadır pnevmoniyadırsa pnevmoniyalar pnevmoniyanın
+43	8943	ahəngdarlıq	ahəngdarlıqdır ahəngdarlıqla ahəngdarlığı ahəngdarlığına ahəngdarlığını
+44	8944	resenziya	resenziyalar resenziyaları
+45	8945	toxumçuluq	toxumçuluqla toxumçuluğu
+46	8946	genefond	genefonda genefondu genefondumuz genefondumuza genefondumuzdur genefondumuzun genefondun genefonduna
+47	8947	iqtibas	iqtibasdır iqtibasla iqtibaslar
+48	8948	korrektor	korrektorla korrektorların korrektoru korrektorun
+49	8949	yoxsullaşmaq	yoxsullaşacaqlarını yoxsullaşan yoxsullaşdı yoxsullaşdırmaq yoxsullaşdığı yoxsullaşma yoxsullaşmaqda yoxsullaşması yoxsullaşmasına yoxsullaşmasının yoxsullaşmağımı yoxsullaşmış yoxsullaşmışdı yoxsullaşmışdır yoxsullaşıb yoxsullaşır yoxsullaşıram
+50	8950	banknot	banknotlar banknotların banknotun
+51	8951	davar	davara davardır davarlar davarları davarların davarlarını davarı davarın
+52	8952	çirkləndirici	çirkləndiricilər çirkləndiricilərdən çirkləndiricilərin çirkləndiricilərindən çirkləndiricilərlə
+53	8953	asimmetrik	asimmetrikdi asimmetrikdir
+54	8954	sufizm	sufizmin sufizmlə
+55	8955	yarasız	yarasızdır
+56	8956	qanazlığı	qanazlığına qanazlığında qanazlığından qanazlığını qanazlığının
+57	8957	preambula	preambulada preambuladan preambulanın preambulası preambulasına preambulasında
+58	8958	sufilik	sufilikdə sufiliklə sufiliyin
+59	8959	plastika	plastikadır plastikası plastikasında
+60	8960	substansiya	substansiyadan substansiyadır substansiyanı substansiyanın
+61	8961	əlacsızlıq	əlacsızlıqdan əlacsızlıqla
+62	8962	mələfə	mələfələr mələfələri mələfəni mələfənin mələfəsini mələfəyə
+63	8963	qoluzorlu	qoluzorlular qoluzorlulara qoluzorluları qoluzorluların qoluzorlularının
+64	8964	vəhhabilik	vəhhabilikdir vəhhabiliklə vəhhabiliyi vəhhabiliyin
+65	8965	qutab	qutaba qutablar qutabları qutabı qutabın qutabını qutabının
+66	8966	oliqarxiya	oliqarxiyanın oliqarxiyası
+67	8967	xasiyyətli	xasiyyətlidir xasiyyətlilər
+68	8968	hipnoz	hipnozla hipnozun
+69	8969	itburnu	itburnuda itburnudan itburnulardır itburnularının itburnundan itburnunu itburnunun itburnuya
+70	8970	pöhrə	pöhrələr pöhrələri pöhrələrin pöhrələrlə pöhrəydi
+71	8971	demo	demon
+72	8972	üfunətli	
+73	8973	mədəniyyətsizlik	mədəniyyətsizlikdir mədəniyyətsizliklər mədəniyyətsizliyin
+74	8974	məşuq	məşuqdan məşuqlar məşuqlardan məşuqlarla məşuqları məşuqların məşuqlarına məşuqlarından məşuqlarının məşuqlarıyla məşuqu məşuqum məşuqun məşuquna məşuqundan məşuqunu məşuqunun
+75	8975	fosfat	fosfatdır fosfatla fosfatlar
+76	8976	puplaşmaq	puplaşaraq puplaşma puplaşmadan puplaşmanın puplaşması puplaşmağa puplaşmış puplaşır puplaşırlar
+77	8977	pornoqrafik	
+78	8978	antisemitizm	antisemitizmin antisemitizmlə antisemitizmə
+79	8979	tutumaq	tutuduqdan tutuduğu tutumaları tutumalarına tutumamışdı tutumaqla tutuması tutumasının tutumazlar tutumağa tutumuş tutumuşdu tutumuşdular tutumuşdur tutumuşlar tutunaraq tutunmağa tutunmağı tutunur tutusun tutut tututduğu tutuya
+80	8980	inzibat	inzibatı
+81	8981	qrif	qrifi qriflə
+82	8982	namə	namədə namələr namələrdə namələri naməm naməni naməsində naməsinin
+83	8983	atelye	atelyedə atelyedəki atelyedəkiləri atelyedən atelyelər atelyelərdə atelyeləri atelyelərin atelyelərindən atelyelərinin atelyelərinə atelyeni atelyenin atelyesi atelyesidir atelyesində atelyesindən atelyesini atelyesinin atelyesinə
+84	8984	xərclik	xərcliklə xərcliyi xərcliyini
+85	8985	piratçılıq	piratçılıqla piratçılığa piratçılığı
+86	8986	antitəbliğat	antitəbliğata antitəbliğatla antitəbliğatın
+87	8987	avtoxuliqan	avtoxuliqana avtoxuliqanlar avtoxuliqanlara avtoxuliqanlarla avtoxuliqanları avtoxuliqanların
+88	8988	soxuşdurmaq	soxuşduralar soxuşduran soxuşduranda soxuşduranlar soxuşdurdum soxuşdurdunuz soxuşdurduqlarıdır soxuşdurduğu soxuşdurmağa soxuşdurub soxuşdurublar soxuşdurulan soxuşdurulmağa soxuşdurulur soxuşdurum soxuşdurur soxuşdururlar
+89	8989	baxışlı	baxışlının
+90	8990	planşet	planşetlə planşetlər planşetlərlə
+91	8991	meteoroloq	meteoroloqlar meteoroloqları meteoroloqların meteoroloqu
+92	8992	yamanlamaq	yamanla yamanladı yamanladılar yamanladım yamanlamağa yamanlamış yamanlanır yamanlasın yamanlayan yamanlayandan yamanlayanlar yamanlayanlara yamanlayıb yamanlayır yamanlayırdılar yamanlayırlar yamanlayırsınız
+93	8993	qaragüruh	qaragüruhdan qaragüruhla qaragüruhun
+94	8994	təcrübəçi	təcrübəçilər təcrübəçiləri təcrübəçilərin təcrübəçilərlə təcrübəçilərə təcrübəçiyə
+95	8995	amac	amacla amacı amacımız amacından amacıyla
+96	8996	anklav	anklavdır anklavı anklavıdır anklavın
+97	8997	məskun	məskundur məskundurlar məskunlar məskunlara məskunlardan məskunları məskunların məskunu məskunudurlar
+98	8998	selik	selikdə selikdən seliklə selikləri seliyi seliyin seliyində seliyindən seliyinin seliyə
+99	8999	superqəhrəman	superqəhrəmandır superqəhrəmanlar superqəhrəmanlarla superqəhrəmanların
+100	9000	renium	reniumla reniumun

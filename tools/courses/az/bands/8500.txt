@@ -1,0 +1,100 @@
+1	8401	mövcudiyyət	mövcudiyyəti mövcudiyyətin mövcudiyyətini
+2	8402	bozarmaq	bozaran bozararaq bozardı bozardırlar bozardığından bozardığını bozarması bozarmağa bozarmış bozarsa bozarıb bozarır bozarırdı
+3	8403	zoğal	zoğala zoğaldan zoğalı zoğalın
+4	8404	vestibül	vestibüldə vestibüldəki vestibüldən vestibüllə vestibülü vestibülün vestibülündə vestibülə
+5	8405	diod	dioddur diodlar diodlarla diodları diodların diodlarının diodu diodun
+6	8406	tozanaq	tozanaqda tozanağa tozanağı tozanağın
+7	8407	meyllilik	meyllilikdir meylliliyi meylliliyidir meylliliyin
+8	8408	reduksiya	reduksiyası reduksiyaya
+9	8409	mümkünsüzlüyü	mümkünsüzlüyüdür mümkünsüzlüyünün
+10	8410	zümzümə	zümzüməsi
+11	8411	botanik	botaniki botaniklər
+12	8412	iynəyarpaqlı	iynəyarpaqlıların
+13	8413	adamöldürmə	adamöldürmədə
+14	8414	təslimçilik	təslimçilikdə təslimçiliyə
+15	8415	pessimizm	pessimizmi pessimizmlə pessimizmə
+16	8416	saxlatdırmaq	saxlatdır saxlatdıracaqsınız saxlatdıran saxlatdırar saxlatdıraraq saxlatdırarmış saxlatdırasan saxlatdırdılar saxlatdırdıqları saxlatdırdığı saxlatdırmaqda saxlatdırmasını saxlatdırsın saxlatdırıb saxlatdırıblar saxlatdırılan saxlatdırır
+17	8417	çətənə	çətənədən çətənəni çətənənin çətənəsindən
+18	8418	həmahəng	həmahəngdir
+19	8419	yezidi	yezidilər yezidiyəm
+20	8420	monolit	monolitdir monolitik
+21	8421	arxalıq	arxalıqdan arxalıqdır arxalıqlar arxalıqlarda arxalıqları arxalıqların arxalıqlarının arxalığa arxalığı arxalığın arxalığını
+22	8422	böyür	böyürdə böyürdən böyürlərdə böyürlərdən böyürləri böyürlərin böyürlərində böyürlərə böyüründə böyürə
+23	8423	iffət	iffətdir iffəti iffətin iffətini iffətlə iffətlərini
+24	8424	teleşirkət	teleşirkətdən teleşirkəti teleşirkətin teleşirkətinin teleşirkətlə teleşirkətlər teleşirkətlərlə teleşirkətə
+25	8425	qazon	qazona qazonla qazonlar qazonlardır qazonu
+26	8426	görüntüləmək	görüntülədiyi görüntüləmə görüntüləməkdən görüntüləməsi görüntüləməsini görüntülənib görüntülənir görüntülənmişdi görüntülənmişdir görüntülənmə görüntülənməsi görüntülənməsinin görüntülənməyə görüntülənməyən görüntülənə görüntülənən görüntüləyir görüntüləyə görüntüləyəcəklər görüntüləyən
+27	8427	neftçıxarma	neftçıxarmada neftçıxarmanın
+28	8428	qızlıq	qızlıqda qızlıqla qızlığa qızlığı qızlığında qızlığını qızlığının
+29	8429	təyəmmüm	təyəmmümdən təyəmmümlə təyəmmümü təyəmmümün
+30	8430	quduz	quduzlar quduzları quduzların quduzlarından quduzun
+31	8431	fobiya	fobiyadır fobiyalar fobiyanın fobiyası
+32	8432	paltaryuyan	paltaryuyanı
+33	8433	podpolkovnik	podpolkovniki
+34	8434	vəhşət	vəhşətdir vəhşəti vəhşətin vəhşətini vəhşətə
+35	8435	təqsirsizlik	təqsirsizliyini
+36	8436	postmodernist	postmodernistdir postmodernistdirlər postmodernistik
+37	8437	həyasızlıq	həyasızlıqdan həyasızlıqdır həyasızlıqla
+38	8438	ambulatoriya	ambulatoriyada ambulatoriyanın ambulatoriyası
+39	8439	tabel	tabeli tabelik
+40	8440	yuvarlaq	yuvarlaqdır
+41	8441	maqazin	maqazində
+42	8442	rotasiya	rotasiyadır rotasiyası rotasiyasından
+43	8443	qıvraq	qıvraqdı qıvraqın qıvrağı
+44	8444	ivrit	ivritcə ivritdir ivritdə ivritdəki ivritin
+45	8445	mamır	mamırda mamırdan mamırla mamırlar mamırlara mamırlarda mamırlardan mamırlarla mamırları mamırların mamırlarının mamırı mamırıdır mamırın
+46	8446	ekskurs	ekskursdan ekskursla ekskursu
+47	8447	askiya	askiyaları askiyalarına askiyalarını askiyalarının askiyanı askiyası askiyasını
+48	8448	timsal	timsallar timsallardır timsalı timsalıdır timsalımda timsalına timsalından timsalını timsalınızda
+49	8449	zülmkar	zülmkara zülmkarla zülmkarlara zülmkarları zülmkarın
+50	8450	çuqun	çuquna çuqundan çuqundur çuqunla çuqunlar çuqunlardan çuqunların çuqunu çuqunun
+51	8451	müşahidəçilik	müşahidəçiliklə müşahidəçiliyi
+52	8452	kriminalist	kriminalistdir kriminalisti kriminalistik kriminalistin kriminalistlə kriminalistlər kriminalistlərimiz kriminalistlərin
+53	8453	çömçə	çömçədəki çömçədən çömçələr çömçələrinin çömçəni çömçənin çömçəsi çömçəsini çömçəsinə çömçəyik çömçəyə
+54	8454	daldalanmaq	daldalanacaq daldalanacaqda daldalanacaqlar daldalanacaqlardan daldalanacağa daldalanan daldalanandan daldalanaraq daldalandı daldalandığı daldalandığınız daldalanma daldalanmaqla daldalanması daldalanmasını daldalanmağa daldalansınlar daldalanır daldalanırdılar
+55	8455	qrim	qrimi qrimlə
+56	8456	qılıq	qılıqda qılıqdır qılıqla qılığa qılığın qılığına qılığında qılığındadır qılığındakı
+57	8457	piroq	piroqla piroqlar piroqlardır piroqlarla piroqu piroqudur piroqun
+58	8458	dializ	dializlə dializə
+59	8459	broşür	broşürdə broşürlər
+60	8460	türkçü	türkçülər türkçüləri türkçülərik türkçülərlə türkçüydü türkçüyük
+61	8461	dünyagörüş	dünyagörüşdür dünyagörüşlə dünyagörüşlərin dünyagörüşə
+62	8462	hüquqpozma	hüquqpozmalar hüquqpozmalara hüquqpozmaları hüquqpozmalarına hüquqpozmalarının
+63	8463	morfologiya	morfologiyada morfologiyadakı morfologiyalarında morfologiyanın morfologiyası morfologiyasına morfologiyasında morfologiyasını morfologiyasının morfologiyaya
+64	8464	tas	tasa tasam tasdır tasla tasları tasın
+65	8465	inauqurasiya	inauqurasiyası inauqurasiyasına inauqurasiyaya
+66	8466	konduktor	konduktorlar konduktorlardan konduktorların
+67	8467	manqurt	manqurtlar manqurtları
+68	8468	mütəəssir	
+69	8469	bort	borta bortda bortdan bortlara bortları bortların bortu bortuna bortunda bortundakı bortunu bortunun
+70	8470	nəmlik	nəmliklə nəmliyi nəmliyin
+71	8471	mexanikləşdirmək	mexanikləşdirdi mexanikləşdirildi mexanikləşdirilirlər mexanikləşdirilmiş mexanikləşdirilmişdir mexanikləşdirilmə mexanikləşdirilməsi mexanikləşdirilən mexanikləşdirmir mexanikləşdirmə mexanikləşdirməklə
+72	8472	konveyer	konveyerdir konveyeri konveyerimi konveyerin konveyerlə konveyerlər
+73	8473	xronologiya	xronologiyası xronologiyasıdır xronologiyasına xronologiyasını
+74	8474	cazmen	cazmendir cazmeni cazmenin cazmenlər cazmenlərlə
+75	8475	optimizm	optimizmi optimizmin optimizmlə optimizmə
+76	8476	maliyyəçi	maliyyəçilər maliyyəçilərin maliyyəçilərlə maliyyəçisi maliyyəçisidir
+77	8477	dolğunluq	dolğunluqla dolğunluğu dolğunluğunu dolğunluğuyla
+78	8478	hədyan	hədyanlar hədyanlara hədyanları
+79	8479	impiçment	impiçmenti impiçmentlə
+80	8480	mühasibatlıq	mühasibatlıqdan mühasibatlıqla mühasibatlığa mühasibatlığına mühasibatlığında
+81	8481	intuisiya	intuisiyadır intuisiyam intuisiyanın intuisiyaya
+82	8482	yavan	yavana yavanı yavanın
+83	8483	individual	individualdır
+84	8484	isterika	isterikanın isterikası isterikaya
+85	8485	müşavirlik	müşavirlikdən müşavirliyi müşavirliyin müşavirliyindən müşavirliyinin
+86	8486	klaviş	klavişdə klavişdən klavişi klavişin klavişindən klavişini klavişinin klavişlər klavişlərdə klavişləri klavişlərin klavişlərində klavişlərinin klavişlərinə klavişlərə klavişə
+87	8487	havadarlıq	havadarlıqda havadarlığı havadarlığın havadarlığını
+88	8488	məkr	məkrdir məkri məkrini məkrinin məkrlə
+89	8489	tarixilik	tarixiliklə tarixiliyi tarixiliyini
+90	8490	qabıqlı	qabıqlıdır
+91	8491	xortum	xortuma xortumdan xortumla xortumlarla xortumları xortumlarına xortumlarından xortumlarını xortumlarının xortumu xortumun xortumuna xortumundan xortumunu xortumunun
+92	8492	süita	süitada süitadakı süitalar süitaları süitaların süitalarında süitalarının süitanı süitanın süitası süitasıdır süitasında süitasını süitasının süitaya
+93	8493	ulaq	ulaqdan ulaqdır ulaqla ulaqlar ulaqlardan ulaqları ulaqların ulağa ulağı ulağın ulağının
+94	8494	mühafizəkarlıq	mühafizəkarlıqda mühafizəkarlıqdan mühafizəkarlıqla mühafizəkarlığa mühafizəkarlığı mühafizəkarlığın mühafizəkarlığına mühafizəkarlığını mühafizəkarlığının
+95	8495	qalay	qalaydan qalaylara qalayı
+96	8496	türkləşmək	türkləşdi türkləşdikləri türkləşdilər türkləşdirmiş türkləşdirmişdir türkləşdirmə türkləşdirmək türkləşdiyini türkləşib türkləşiblər türkləşir türkləşmiş türkləşmişdir türkləşmişlər türkləşmə türkləşmədən türkləşməliyik türkləşmələri türkləşməsi türkləşməsində türkləşməsindən türkləşməsini türkləşməsinə türkləşməyə türkləşər
+97	8497	multikulturalizm	multikulturalizmi multikulturalizmin multikulturalizmlə
+98	8498	baldır	baldıra baldırda baldırdan baldırlar baldırlarda baldırları baldırlarında baldırlarının baldırı baldırın baldırına baldırında baldırını baldırının baldırınıza
+99	8499	nəmli	nəmlidir nəmliyə
+100	8500	jarqon	jarqonda jarqonlar jarqonlardan jarqonları jarqonu jarqonunda

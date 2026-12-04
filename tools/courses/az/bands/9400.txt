@@ -1,0 +1,100 @@
+1	9301	qıf	qıfa qıfdan qıfla qıflar qıfları qıfların qıflarını qıfı qıfın qıfını qıfının
+2	9302	əclaflıq	əclaflıqdan əclaflıqdır əclaflıqla əclaflıqlar əclaflığa əclaflığı əclaflığın əclaflığının
+3	9303	gürz	gürzlə gürzlər gürzlərlə
+4	9304	bəlağət	bəlağətdə bəlağəti bəlağətin bəlağətində bəlağətinə bəlağətlə bəlağətə
+5	9305	modernist	modernistik modernistlər
+6	9306	nasizm	nasizmdən nasizmi nasizmin nasizminin nasizmlə nasizmə
+7	9307	balerina	balerinadan balerinadır balerinalar balerinalardan balerinanın balerinası
+8	9308	papirus	papirusdan papirusu papirusun
+9	9309	kserofit	kserofitdir kserofitlər
+10	9310	unitaz	unitaza unitazlar unitazlara unitazlarının unitazı unitazın
+11	9311	məsumluq	məsumluqla məsumluğu məsumluğun məsumluğuna məsumluğunu
+12	9312	bədbəxtçilik	bədbəxtçilikdən bədbəxtçiliklər bədbəxtçiliyi bədbəxtçiliyimiz bədbəxtçiliyimizin bədbəxtçiliyin bədbəxtçiliyinin bədbəxtçiliyiniz bədbəxtçiliyinə
+13	9313	şahanə	şahanəsi
+14	9314	gildiya	gildiyanın gildiyası gildiyasının
+15	9315	bənzərsizlik	bənzərsizlikdir bənzərsizliklə bənzərsizliyi bənzərsizliyimizin
+16	9316	balaq	balaqları balaqlarına balaqlarının balağa balağı balağına balağında balağını balağının
+17	9317	hərifləmək	həriflə həriflədiyin hərifləmə hərifləməyə həriflənməsin həriflər həriflərlə hərifləyib hərifləyir hərifləyərək
+18	9318	sərinləşmək	sərinləşdirib sərinləşdirilməsi sərinləşdirir sərinləşdirmə sərinləşdirmək sərinləşdirə sərinləşib sərinləşir sərinləşmə sərinləşməsindən sərinləşməsinə sərinləşməyə sərinləşəcək sərinləşəcəyini
+19	9319	çul	çula çullar çulları çulların çullarını çulu çulumu çulumuzu çulun çulunda çulundur çulunu çuluq çuluqla
+20	9320	nişangah	nişangaha nişangahla nişangahı
+21	9321	zooloq	zooloqlar zooloqu
+22	9322	reformasiya	reformasiyanın
+23	9323	sormac	sormacla sormaclar sormaclarla sormacı sormacının
+24	9324	tros	trosdur trosla troslar troslarla trosunun
+25	9325	kinoaktyor	kinoaktyorlar
+26	9326	kofein	kofeindir kofeinin
+27	9327	nöqtəli	nöqtəlidir
+28	9328	sidikqovucu	sidikqovucudur
+29	9329	zopa	zopaları zopası zopaya
+30	9330	üzüqara	üzüqarayam
+31	9331	falçılıq	falçılıqla falçılığın
+32	9332	utopiya	utopiyadır utopiyalar
+33	9333	əşirət	əşirəti əşirətinin əşirətlərinin
+34	9334	məsləhətli	məsləhətlidir məsləhətlisi məsləhətlisidir
+35	9335	irandilli	irandillilər irandillilərin irandillilərə
+36	9336	xəlifəlik	xəlifəliyi xəlifəliyinin xəlifəliyiylə
+37	9337	tigi	tigin tiginin
+38	9338	fazi	fazini
+39	9339	xına	xınadan
+40	9340	təkbir	təkbirlə təkbirlərdə
+41	9341	tozsoran	tozsorandan tozsoranlara tozsoranlardan tozsoranlardandır tozsoranların tozsoranı tozsoranın tozsoranını tozsoranının
+42	9342	anten	antenləri antenlərin antenlərinə
+43	9343	siluet	silueti siluetini siluetlə
+44	9344	treyler	treylerdir treylerdə treyleri treylerində treylerinin
+45	9345	qarğı	qarğıdan qarğıları qarğıma qarğın qarğını qarğıyla
+46	9346	sayıq	sayıqdır sayığı
+47	9347	məxluqat	məxluqata məxluqatdır məxluqatla məxluqatlar məxluqatların məxluqatına
+48	9348	ispanaq	ispanaqda ispanaqla ispanağı ispanağın
+49	9349	patologiya	patologiyadır patologiyası patologiyasıdır
+50	9350	flamand	flamandca flamandlar flamandları flamandların
+51	9351	keş	keşdi keşi keşin keşinin keşlə keşlədə keşlədəki keşlərin keşləyə keşmiş keşmişdir
+52	9352	bərq	
+53	9353	fitnes	fitnesi fitnesin fitnesə
+54	9354	kodlaşdırma	kodlaşdırmada kodlaşdırmalar kodlaşdırmalardan kodlaşdırmaları kodlaşdırmalarından kodlaşdırmanın kodlaşdırması kodlaşdırmasında kodlaşdırmasından kodlaşdırmasını kodlaşdırmasının kodlaşdırmaya
+55	9355	fosil	fosillər fosillərin
+56	9356	sorucu	sorucusu sorucusudur
+57	9357	sabitləşdirmək	sabitləşdirməkdir
+58	9358	azərbaycandilli	azərbaycandillilər
+59	9359	laiq	laiqdir
+60	9360	rasionallıq	rasionallıqla rasionallığa rasionallığı rasionallığın
+61	9361	fışqırmaq	fışqıra fışqıran fışqırar fışqıraraq fışqırdı fışqırdır fışqırdırlar fışqırdığı fışqırma fışqırmanın fışqırmaqda fışqırmağa fışqırıq fışqırır fışqırırdı
+62	9362	mühazirəçi	mühazirəçidir mühazirəçilər mühazirəçiləri mühazirəçilərin mühazirəçinin mühazirəçisi mühazirəçiyə
+63	9363	bənna	bənnalar bənnaları bənnaların bənnanın bənnası
+64	9364	dəmirçilik	dəmirçilikdir dəmirçiliklə dəmirçiliyin dəmirçiliyində
+65	9365	nektar	nektarla nektarları nektarı nektarın
+66	9366	bambuk	bambukdan
+67	9367	velotrek	velotreki
+68	9368	mühümlüyü	mühümlüyünü mühümlüyünə
+69	9369	saxtalıq	saxtalıqla saxtalıqlar saxtalığı saxtalığın saxtalığını
+70	9370	kapriz	kaprizi kaprizləri kaprizlərimiz kaprizlərinin kaprizlərinə
+71	9371	narkoticarət	narkoticarətdə narkoticarətdən narkoticarəti narkoticarətin narkoticarətinə narkoticarətlə narkoticarətə
+72	9372	pornoqrafiya	pornoqrafiyadan pornoqrafiyanı pornoqrafiyanın pornoqrafiyası pornoqrafiyaya
+73	9373	puştun	puştunca puştundur puştunlar puştunlardır puştunların
+74	9374	yarımqrup	yarımqrupa yarımqrupda yarımqrupdur yarımqrupuna
+75	9375	gitaraçı	gitaraçıdır gitaraçısı
+76	9376	genofond	genofonda genofondla genofondu genofondudur genofonduna genofondunu
+77	9377	akr	akra akram
+78	9378	dənəcik	dənəciklə dənəciklər dənəcikləri dənəciklərin dənəciklərinin dənəcikləriylə dənəciklərlə dənəciyi
+79	9379	yurdsevər	yurdsevəri yurdsevərin yurdsevəriydi yurdsevərlər yurdsevərlərlə yurdsevərə
+80	9380	fotokamera	fotokameralar fotokameralara fotokameramı fotokameranı fotokameranın fotokamerasının
+81	9381	sabunlamaq	sabunla sabunladı sabunlanma sabunlanım sabunlanır sabunlasınlar sabunlayır
+82	9382	mütənasiblik	mütənasiblikdən mütənasibliklə mütənasibliyi mütənasibliyidir
+83	9383	tüstüləmək	tüstülədiyi tüstüləndi tüstüləndiyini tüstülənib tüstülənir tüstülənmə tüstülənməkdə tüstülənmənin tüstülənməsi tüstülənməsinin tüstülənməyə tüstülənən tüstüləyir tüstüləyən
+84	9384	vaiz	vaizdən vaizi vaizin vaizlər vaizlərdən vaizləri vaizlərin vaizlərinin vaizlərə
+85	9385	lam	lama laman lamanın lamda lamdan lamı lamın
+86	9386	doğuluş	doğuluşdan doğuluşdur doğuluşla doğuluşu doğuluşundan doğuluşunun
+87	9387	stilist	stilistik
+88	9388	seolit	seolitin seolitlə seolitlər seolitlərin seolitlərlə
+89	9389	növbənöv	
+90	9390	paxır	paxırlar paxırları paxırlarını paxırı paxırımız paxırını paxırınızı
+91	9391	ödənc	ödənclə ödənclər ödənclərlə
+92	9392	darğa	darğalar darğaları darğaların darğanın darğası darğasından
+93	9393	coğrafiyaçı	coğrafiyaçıdır coğrafiyaçılar coğrafiyaçıları coğrafiyaçısı
+94	9394	prodüserlik	prodüserliyi prodüserliyini
+95	9395	etnotoponim	etnotoponimdir etnotoponimik
+96	9396	mürgü	mürgüdə mürgünü mürgünün mürgüyə
+97	9397	tramplin	tramplindir tramplindən tramplinlə
+98	9398	ksenofobiya	ksenofobiyanın ksenofobiyaya
+99	9399	maneken	manekeni manekenin manekenlə manekenlər manekenlərlə
+100	9400	boşboğaz	boşboğazlar boşboğazlara boşboğazlarımızı boşboğazların boşboğazlarını boşboğazı

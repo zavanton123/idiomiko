@@ -1,0 +1,100 @@
+1	8501	komplekt	komplekti komplektin komplektində komplektləri komplektlərinin
+2	8502	farsdilli	farsdillilərin
+3	8503	oktava	oktavadan oktavadır oktavanın oktavaya
+4	8504	naxışlamaq	naxışlama naxışlamaqla naxışlanan naxışlandığı naxışlanma naxışlanmada naxışlanmamış naxışlanmasında naxışlanmasının naxışlanmış naxışlanmışdı naxışlanmışdır naxışlanıb naxışlanır naxışlanırdı naxışlarlar naxışlayıb naxışlayırdılar
+5	8505	sıldırımlı	sıldırımlıdır
+6	8506	təkzibolunmaz	təkzibolunmazdır
+7	8507	prezumpsiyası	prezumpsiyasına prezumpsiyasını prezumpsiyasının
+8	8508	astar	astarda astarla astarı astarıdır astarına astarında astarından
+9	8509	saldo	saldosu
+10	8510	etibarsızlıq	etibarsızlığa etibarsızlığı etibarsızlığın etibarsızlığını
+11	8511	ibarə	ibarədir ibarədirki ibarədə ibarələr ibarələrdən ibarələri ibarələrin ibarələrindən ibarələrinin ibarələrlə ibarələrə ibarən ibarənin ibarəsi ibarəsini ibarəsinin
+12	8512	lövhəcik	lövhəciklər lövhəciklərdən lövhəcikləri lövhəciklərin lövhəciklərlə lövhəciyi
+13	8513	qırtlaq	qırtlaqda qırtlaqdakı qırtlaqdan qırtlaqla qırtlağa qırtlağı qırtlağın qırtlağında qırtlağından qırtlağınızı
+14	8514	qaynaqçı	qaynaqçılar qaynaqçılardan qaynaqçıları qaynaqçıların qaynaqçını qaynaqçısı
+15	8515	zibilləmək	zibillədiyindən zibilləmir zibilləmədiyi zibilləməkdə zibilləməkdən zibilləməklə zibilləməmək zibilləməsin zibilləməsinlər zibilləməyin zibillənib zibillənir zibillənmiş zibillənmişdi zibillənməsi zibillənəcək zibilləyən zibilləyənlərin zibilləyənlərə zibilləyərək
+16	8516	metanol	metanolla metanolun
+17	8517	xrom	xromdur xromla xromun
+18	8518	bruselyoz	bruselyoza bruselyozla bruselyozun
+19	8519	çiçəkyanlığı	çiçəkyanlığından çiçəkyanlığının
+20	8520	qundaq	qundaqda qundaqdakı qundaqları qundaqlarının qundağa qundağı qundağın qundağına qundağını qundağıyla
+21	8521	boşamaq	boşadıqda boşadıqları boşadığı boşadığınız boşama boşamalıyam boşamaqla boşaması boşamasını boşamağa boşamağı boşamış boşamışdı boşamışdır boşasa boşasalar boşasın boşasınlar boşatmaqda boşaya boşayan boşayandan boşayaraq boşayıb boşayım boşayın boşayır boşayırlar
+22	8522	ərən	ərəndir ərəni ərənin ərənlər ərənləri ərənlərin ərənlərini ərənlərinin ərənlərlə ərənlərə ərənə
+23	8523	xristianlaşdırmaq	xristianlaşdıra xristianlaşdıraraq xristianlaşdırdılar xristianlaşdırma xristianlaşdırmaları xristianlaşdırmalı xristianlaşdırmaqla xristianlaşdırması xristianlaşdırmaya xristianlaşdırmağa xristianlaşdırmış xristianlaşdırmışdı xristianlaşdırıla xristianlaşdırılan xristianlaşdırıldı xristianlaşdırıldılar xristianlaşdırıldığından xristianlaşdırılmadan xristianlaşdırılması xristianlaşdırılmasına xristianlaşdırılmasında xristianlaşdırılmasından xristianlaşdırılmasını xristianlaşdırılmasının xristianlaşdırılmaya xristianlaşdırılmağa xristianlaşdırılmış xristianlaşdırılmışdır xristianlaşdırılsalar xristianlaşdırırlar
+24	8524	ulamaq	ula ulama ulamaların ulamalı ulamaqda ulaması ulamasından ulamısanmı ulan ular ulasın ulaya ulayan ulayar ulayaraq ulayıb ulayır ulayırdı ulayırdım
+25	8525	təəssüfləndirici	təəssüfləndiricidir
+26	8526	aviazərbə	aviazərbələr aviazərbələrdən aviazərbələri aviazərbələrin aviazərbələrindən aviazərbələrlə
+27	8527	dubinka	dubinkalar dubinkalarla dubinkamı dubinkanı dubinkanın dubinkayla
+28	8528	inzibatçılıq	inzibatçılıqla inzibatçılığı inzibatçılığın inzibatçılığının
+29	8529	qitələrarası	
+30	8530	skripkaçı	skripkaçıdır skripkaçılar skripkaçıların
+31	8531	məskunlaşdırmaq	məskunlaşdıra məskunlaşdıracaqlar məskunlaşdıran məskunlaşdıranda məskunlaşdıraraq məskunlaşdırdı məskunlaşdırdılar məskunlaşdırdıqları məskunlaşdırdığı məskunlaşdırma məskunlaşdırmada məskunlaşdırmalı məskunlaşdırmanı məskunlaşdırmaqda məskunlaşdırmasının məskunlaşdırmağa məskunlaşdırmağı məskunlaşdırsınlar məskunlaşdırılacaqdı məskunlaşdırılaraq məskunlaşdırıldılar məskunlaşdırıldıqları məskunlaşdırılma məskunlaşdırılmaları məskunlaşdırılmasında məskunlaşdırılmasının məskunlaşdırılmışdılar məskunlaşdırılırdılar məskunlaşdırırdılar məskunlaşdırırlar
+32	8532	fərasətli	fərasətlisi
+33	8533	oronim	oronimdir oronimi oronimin
+34	8534	tələbkarlıq	tələbkarlıqdır tələbkarlıqla tələbkarlığı
+35	8535	plaş	plaşa plaşda plaşla plaşlar plaşlarla plaşların plaşlarının plaşı plaşımda plaşımı plaşımızın plaşın plaşına plaşını plaşının
+36	8536	refleks	refleksdir refleksi refleksidir reflekslər reflekslərdir refleksləri reflekslərin reflekslərlə
+37	8537	səksəkə	səksəkədə səksəkədədir səksəkəyə
+38	8538	plüralist	plüralistik
+39	8539	pauza	pauzadan
+40	8540	qaraqalpaq	qaraqalpaqlar qaraqalpaqlara qaraqalpaqlarda qaraqalpaqlardan qaraqalpaqların
+41	8541	gileyli	gileylidir gileylidirlər gileyliydi gileyliyəm
+42	8542	azman	azmanlarını azmanı
+43	8543	gətirtmək	gətirtdi gətirtdik gətirtdikləri gətirtdiklərini gətirtdilər gətirtdir gətirtdirib gətirtdirir gətirtdirirdim gətirtdiyi gətirtib gətirtmiş gətirtmişdi gətirtmişdim gətirtmişdir gətirtmişəm gətirtməklə gətirtməli gətirtməsində gətirtərək
+44	8544	düyünləmək	düyünlədiyi düyünləmişdi düyünləmişdik düyünləməklə düyünləndikcə düyünləndiyi düyünlənib düyünlənir düyünlənirdi düyünlənmiş düyünlənmişdi düyünlənmişdir düyünlənməmiş düyünlənməsi düyünlənən düyünlənəndə düyünlənərək düyünləyib düyünləyirdilər düyünləyirlər düyünləyək düyünləyən düyünləyərək
+45	8545	kəskinlik	kəskinliklə kəskinliyi kəskinliyini kəskinliyinə kəskinliyə
+46	8546	poetika	poetikası
+47	8547	arzuedilən	arzuediləndir
+48	8548	termodinamik	termodinamiki
+49	8549	ranobe	ranobeni ranobenin
+50	8550	ortancıl	ortancıla ortancılı ortancılıdır ortancılın
+51	8551	mötərizə	mötərizədə mötərizədəki mötərizədən mötərizələr mötərizələrdəki mötərizələrdən mötərizələri mötərizələrin mötərizələrinə mötərizələrlə mötərizələrə mötərizənin mötərizəyə
+52	8552	parafin	parafinin parafinlə parafinlər parafinlərin
+53	8553	işıqpulu	işıqpulunu
+54	8554	diletant	diletantdır diletantdırlar diletantlar diletantlara diletantlarla diletantların
+55	8555	naryad	naryada naryadları naryadların naryadlarının naryadı naryadına naryadının
+56	8556	rüblük	rüblüyə
+57	8557	direktorluq	direktorluqdan direktorluğa direktorluğu direktorluğudur direktorluğundan
+58	8558	soyuqlaşmaq	soyuqlaşacaq soyuqlaşandan soyuqlaşdırdı soyuqlaşdırıb soyuqlaşdırılmış soyuqlaşdığı soyuqlaşma soyuqlaşmadan soyuqlaşmanın soyuqlaşması soyuqlaşmasına soyuqlaşmasından soyuqlaşmaya soyuqlaşmağa soyuqlaşıb soyuqlaşır
+59	8559	bestseller	bestsellerdir bestsellerlər bestsellerə
+60	8560	dirhəm	dirhəmdir dirhəmlər dirhəmə
+61	8561	biosfer	biosferdə biosferdəki biosferin biosferlə
+62	8562	iyrənclik	iyrənclikdə iyrənclikdən iyrənclikləri iyrəncliklərin iyrəncliklərindən iyrəncliklərini iyrəncliklərinə iyrəncliklərlə iyrəncliklərə iyrəncliyi iyrəncliyin iyrəncliyini iyrəncliyinə iyrəncliyə
+63	8563	diktofon	diktofona diktofondan diktofonlara diktofonu diktofonumu
+64	8564	qütbləşmə	qütbləşməni qütbləşmənin qütbləşməsi
+65	8565	mıx	mıxa mıxca mıxda mıxdakı mıxdan mıxlar mıxlarla mıxları mıxlarından mıxı mıxın
+66	8566	minor	minorda minoru
+67	8567	süngər	süngəri süngəridir süngərin süngərinə süngərlər süngərlərdir süngərlərdən süngərləri süngərləridir süngərlərin süngərlərinin süngərlərlə süngərə
+68	8568	cavanlaşmaq	cavanlaşa cavanlaşan cavanlaşdı cavanlaşdırıldı cavanlaşdırılması cavanlaşdığını cavanlaşma cavanlaşması cavanlaşmasına cavanlaşmasını cavanlaşmaya cavanlaşmağa cavanlaşmış cavanlaşıb cavanlaşır cavanlaşırlar cavanlaşırlarsa cavanlaşırsan
+69	8569	xolesterol	xolesterolu xolesterolun
+70	8570	vaqe	vaqedir vaqedən vaqen
+71	8571	prestij	prestiji prestijini prestijinə prestijləri prestijə
+72	8572	şəkərbura	şəkərburada şəkərburadır şəkərburaların şəkərburanın şəkərburası şəkərburaya
+73	8573	vurğunluq	vurğunluqla vurğunluğu vurğunluğun vurğunluğundan vurğunluğunu
+74	8574	sünnü	sünnüdür sünnülər sünnülərdir sünnülərlə
+75	8575	karikaturaçı	karikaturaçıdır karikaturaçılar
+76	8576	mimika	mimikalarla mimikaları mimikası mimikasıyla
+77	8577	inadlı	inadlıdır
+78	8578	materializm	materializmdir materializmi materializmin materializmlə materializmə
+79	8579	kollektivləşmək	kollektivləşdirildi kollektivləşdirilir kollektivləşdirilmişdir kollektivləşdirilmə kollektivləşdirilməsi kollektivləşdirilməsini kollektivləşdirmə kollektivləşdirmənin kollektivləşdirməsi kollektivləşdirməyə kollektivləşmə kollektivləşmədə kollektivləşmədən kollektivləşməni kollektivləşmənin kollektivləşməsi kollektivləşməsinin kollektivləşməsinə kollektivləşməyə
+80	8580	anal	analı
+81	8581	dəliqanlı	dəliqanlıdır dəliqanlıdırlar dəliqanlıları dəliqanlıyla
+82	8582	dolanbac	dolanbacda dolanbacdan dolanbacdır dolanbaclar dolanbaclardan dolanbaclarla dolanbacların dolanbaclarında dolanbaclarını dolanbaclarıyla
+83	8583	diskoteka	diskotekadan diskotekalar diskotekalara diskotekalarda diskotekalardakı diskotekaların
+84	8584	mayalandırmaq	mayalandıra mayalandıraraq mayalandırdıqda mayalandırdıqdan mayalandırdığı mayalandırma mayalandırmada mayalandırmanın mayalandırmaqdır mayalandırmaqla mayalandırması mayalandırmağa mayalandırılaraq mayalandırılması mayalandırılmasının mayalandırılmış mayalandırılıb mayalandırılır mayalandırır mayalandırırlar
+85	8585	üzgüçü	üzgüçüdür üzgüçülər üzgüçüləri üzgüçülərindən üzgüçünün üzgüçüsü üzgüçüsüdür üzgüçüsündən
+86	8586	karst	karstın
+87	8587	neyron	neyronlar neyronlardır neyronlarla neyronları neyronların
+88	8588	totem	totemi totemidir totemik totemlə
+89	8589	oksidləşdirici	oksidləşdiricidir oksidləşdiricilərin oksidləşdiricilərlə
+90	8590	göytürk	göytürklər göytürklərdən göytürkləri göytürklərin göytürklərinin göytürklərlə göytürklərə
+91	8591	müsavatçılıq	müsavatçılığı
+92	8592	yaramazlıq	yaramazlıqdır yaramazlıqların yaramazlığa yaramazlığı yaramazlığın
+93	8593	daşırmaq	daşıra daşıracaq daşıran daşırmaqdadır daşırmayın daşırıb daşırır
+94	8594	mehtər	mehtərdən mehtəri mehtərin mehtərinə mehtərlə mehtərlər mehtərlərin mehtərlərinə mehtərlərə mehtərə
+95	8595	sərxoşluq	sərxoşluqla sərxoşluğa sərxoşluğu sərxoşluğum sərxoşluğun
+96	8596	eritrosit	eritrositlər eritrositlərin eritrositlərlə eritrositlərə
+97	8597	qarabasma	qarabasmalar qarabasmalara qarabasmalardan qarabasmalarla qarabasmaları qarabasmaların qarabasmalarında qarabasmalarından qarabasmalarının qarabasmalarınızdır qarabasmanı qarabasmanın qarabasmasıdır qarabasmasındakı qarabasmasını qarabasmaya
+98	8598	uçurtmaq	uçurt uçurtdu uçurtdular uçurtdurub uçurtma uçurtmaqda uçurtmaqla uçurtmasına uçurtmayıb uçurtmağa uçurtmağımız uçurtmurdunuz uçurtmuruq uçurtmuş uçurtsun
+99	8599	qənaətcil	qənaətcildir qənaətcildirlər qənaətcilik
+100	8600	tövhid	tövhiddir tövhiddə tövhidi tövhidin tövhidə

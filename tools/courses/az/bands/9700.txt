@@ -1,0 +1,100 @@
+1	9601	ikicildlik	ikicildliyi ikicildliyin
+2	9602	kriteri	kriterilər kriterilərdir kriteriləri kriteriləridir kriterilərlə kriterilərə
+3	9603	sağsağan	sağsağandan sağsağanlar sağsağanlara sağsağanların sağsağanı sağsağanın
+4	9604	spektrli	spektrlidir
+5	9605	çörəkçi	çörəkçidir çörəkçidən çörəkçilər çörəkçilərdə çörəkçilərdən çörəkçiləri çörəkçilərin çörəkçilərindən çörəkçilərlə çörəkçilərə çörəkçinin çörəkçiyə
+6	9606	ekstrakt	ekstraktlar ekstraktları ekstraktı
+7	9607	dialektika	dialektikadır dialektikanın dialektikası dialektikasıdır dialektikasıyla
+8	9608	vulkanizm	vulkanizmi vulkanizmlə
+9	9609	subaylıq	subaylığa subaylığın
+10	9610	müstəqilləşmək	müstəqilləşdi müstəqilləşdikdən müstəqilləşdirilməsi müstəqilləşdirir müstəqilləşdirməyə müstəqilləşir müstəqilləşirdilər müstəqilləşirlər müstəqilləşmişdi müstəqilləşmişlər müstəqilləşmə müstəqilləşməkdə müstəqilləşməsi müstəqilləşməsindən müstəqilləşməsini müstəqilləşməsinə müstəqilləşsə müstəqilləşə müstəqilləşərək
+11	9611	mədənçi	mədənçilər mədənçilərdir mədənçilərin mədənçilərə
+12	9612	güldan	güldana güldanda güldandakı güldandan güldandır güldanlar güldanlara güldanlarla güldanların güldanı güldanın
+13	9613	etanol	etanolda etanolla etanolun
+14	9614	diqqətçəkici	diqqətçəkicidir
+15	9615	savadlanma	savadlanması savadlanmasını
+16	9616	xanədanlıq	xanədanlığı xanədanlığın
+17	9617	papaqçı	papaqçıdan papaqçılar papaqçının
+18	9618	noyon	noyonla noyonlar noyonlarla noyonun
+19	9619	tozcuq	tozcuqla tozcuqlar tozcuqlarla tozcuqları tozcuğu
+20	9620	kiberhücum	kiberhücumdan kiberhücumla kiberhücumlar kiberhücumlarla kiberhücumların kiberhücumun
+21	9621	qırqovul	qırqovula qırqovullar qırqovulları qırqovulu qırqovuluna qırqovulundan
+22	9622	qunduz	qunduzda qunduzdan qunduzla qunduzlar qunduzlara qunduzlardan qunduzların qunduzu qunduzun qunduzunu
+23	9623	videomüşahidə	
+24	9624	mürtəd	mürtədlər mürtədləri mürtədlərin mürtədlərlə mürtədlərə
+25	9625	sığortaçı	sığortaçılar sığortaçılarla sığortaçının
+26	9626	dayazlıq	dayazlıqdır dayazlıqla dayazlıqlar dayazlıqlarda dayazlığı
+27	9627	montyor	montyorlar montyoru montyorun
+28	9628	ovuşdurmaq	ovuşdurar ovuşduraraq ovuşdurdu ovuşdurdum ovuşdurduqda ovuşdurduqdan ovuşdurma ovuşdurmağımı ovuşdurub ovuşdurulmalı ovuşdurulur ovuşdurur ovuşdururam ovuşdururdu ovuşdurursan ovuşdururuq
+29	9629	əlüstü	
+30	9630	sözləşmək	sözləşdik sözləşdiniz sözləşdiyimiz sözləşib sözləşiblər sözləşiblərmiş sözləşmiş sözləşmişdilər sözləşmişlər sözləşən sözləşər sözləşərək
+31	9631	eyniləşmək	eyniləşdi eyniləşdiyi eyniləşdiyini eyniləşib eyniləşir eyniləşirdi eyniləşmirdi eyniləşmişdi eyniləşmişdir eyniləşmə eyniləşməli eyniləşməlidir eyniləşə eyniləşən
+32	9632	şamanizm	şamanizmi şamanizmin şamanizmində şamanizmlə şamanizmə
+33	9633	fəallaşdırmaq	fəallaşdırmaqdır
+34	9634	iriçaplı	
+35	9635	viranə	viranədir
+36	9636	denominasiya	denominasiyadan denominasiyası
+37	9637	qolkiper	qolkiperi qolkiperin
+38	9638	italyanca	italyancada italyancadakı italyancadan italyancadır italyancanı
+39	9639	inflasiya	inflasiyanı inflasiyaya
+40	9640	turac	turaca turacların turacı turacın
+41	9641	özünəinam	özünəinamı
+42	9642	aldehid	aldehidi aldehidlər aldehidlərin aldehidlərlə
+43	9643	naftalin	naftalinin naftalinlə
+44	9644	firəng	firəngcə firənglər
+45	9645	antenna	antennalar antennalarla antennaları antennayla
+46	9646	əliaçıq	əliaçıqdan əliaçığa
+47	9647	identik	identikdir identikdirlər
+48	9648	karp	karpa karpdır karpla karpların karpı karpın
+49	9649	müvəffəqiyyətsizlik	müvəffəqiyyətsizliklə müvəffəqiyyətsizliyə
+50	9650	nisgilli	nisgillisi
+51	9651	bürkü	bürküdür bürküdən bürkünü bürküsü bürküsündə bürküsündən bürküsünə
+52	9652	bağırtı	bağırtılardan bağırtıları bağırtılarını bağırtılarının bağırtısı bağırtısından bağırtısını
+53	9653	ötkəm	
+54	9654	tül	tülmüş tülü
+55	9655	qıjı	qıjılar qıjılarda qıjıların qıjının qıjıya
+56	9656	təbiətşünas	təbiətşünaslar təbiətşünası
+57	9657	keşniş	keşnişi keşnişin keşnişinin
+58	9658	təkanverici	təkanvericisi təkanvericisidir
+59	9659	avamlıq	avamlıqdır avamlığa
+60	9660	salamatlıq	salamatlıqdı salamatlıqdır salamatlıqla salamatlığı salamatlığının
+61	9661	fotojurnalist	fotojurnalistdir fotojurnalistin fotojurnalistlərin
+62	9662	nevroz	nevrozu
+63	9663	triton	tritondur tritonla tritonun
+64	9664	təqdis	
+65	9665	dəryaz	dəryaza dəryazdan dəryazla dəryazlarla dəryazı dəryazın
+66	9666	səcdəgah	səcdəgaha səcdəgahdan səcdəgahla səcdəgahlar səcdəgahlara səcdəgahlardan səcdəgahların səcdəgahlarının səcdəgahı səcdəgahımız səcdəgahın səcdəgahına səcdəgahından səcdəgahının
+67	9667	nişanlamaq	nişanladıqları nişanladığı nişanlama nişanlamaqdır nişanlamaqla nişanlaması nişanlamağa nişanlamışdı nişanlamışdılar nişanlamışdır nişanlamışıq nişanlaya nişanlayacağıq nişanlayaram nişanlayıb nişanlayır nişanlayırlar
+68	9668	cırhacır	cırhacırı cırhacırına cırhacırında cırhacırından
+69	9669	azərbaycançı	azərbaycançıdır azərbaycançısan azərbaycançıyıq
+70	9670	qırışmal	qırışmalla qırışmallar qırışmalları qırışmalların qırışmalının
+71	9671	şairanə	şairanədir
+72	9672	daraltmaq	daraltdı daraltdılar daraltdığımız daraltmalı daraltmaqda daraltmaqla daraltması daraltmasını daraltmazdılar daraltmağa daraltmağı daraltmış daraltmışdı daraltmışdır
+73	9673	nəqərat	nəqarət nəqarətdir nəqarəti nəqarətindən nəqəratda nəqəratlarının nəqəratı nəqəratını
+74	9674	şəbih	şəbihə
+75	9675	mıxlamaq	mıxla mıxladı mıxlanan mıxlanaraq mıxlanması mıxlanmış mıxlanmışdım mıxlansın mıxlanıb mıxlanırdı mıxlayan mıxlayıb
+76	9676	cizyə	cizyəni cizyənin
+77	9677	kopyalamaq	kopyaladığınız kopyalama kopyalamaqla kopyalaması kopyalamışdı kopyalanan kopyalanana kopyalanaraq kopyalandı kopyalandığında kopyalandığından kopyalandığını kopyalanma kopyalanması kopyalanmağa kopyalanmış kopyalanmışdır kopyalanırdı kopyalar kopyalaya kopyalayan kopyalayaraq kopyalayıb kopyalayır kopyalayıram kopyalayırdı
+78	9678	astek	asteklər asteklərin
+79	9679	minus	minusdur minusun
+80	9680	gərəkliyi	gərəkliyidir gərəkliyini
+81	9681	bakal	bakaldı bakalı bakalını
+82	9682	farslaşmaq	farslaşdırma farslaşdırmaq farslaşdırmağa farslaşdırmır farslaşdırmış farslaşdırmışdır farslaşdırılaraq farslaşdırılması farslaşdırılmasında farslaşdırılmağa farslaşdırılmış farslaşmış farslaşır
+83	9683	əllinci	əllincilər əllincilərin əllincinin
+84	9684	müqəddəsləşdirmək	müqəddəsləşdirdi müqəddəsləşdirib müqəddəsləşdirildiyini müqəddəsləşdirilib müqəddəsləşdirilirdi müqəddəsləşdirilmiş müqəddəsləşdirilmişdir müqəddəsləşdirilməsi müqəddəsləşdirilməsini müqəddəsləşdirilən müqəddəsləşdirir müqəddəsləşdirirlər müqəddəsləşdirmiş müqəddəsləşdirmişdir müqəddəsləşdirmişlər müqəddəsləşdirməkdir müqəddəsləşdirməmişəm müqəddəsləşdirməsi müqəddəsləşdirməsinə müqəddəsləşdirməyi müqəddəsləşdirməyimiz müqəddəsləşdirən müqəddəsləşdirərdilər
+85	9685	karaim	karaimdir karaimlə karaimlər karaimlərin
+86	9686	ilmək	ilməkləri ilməyin ilməyə
+87	9687	qotika	qotikası
+88	9688	təlx	təlxdi təlxə təlxəyəm
+89	9689	kordon	kordonu kordonunu
+90	9690	sözləşmə	sözləşmədən sözləşmələr sözləşmələrin sözləşməm sözləşməni sözləşməsi sözləşməyə
+91	9691	spesifiklik	spesifikliklə spesifikliyi spesifikliyini
+92	9692	kristallaşma	kristallaşması kristallaşmasıdır
+93	9693	camaşırxana	camaşırxanada camaşırxanadan camaşırxanalar camaşırxanası camaşırxanasına camaşırxanasında
+94	9694	kütüm	kütümün
+95	9695	çoxarvadlılıq	çoxarvadlılıqla çoxarvadlılığa çoxarvadlılığı çoxarvadlılığın çoxarvadlılığından
+96	9696	naxır	naxıra naxırdan naxırla naxırları naxırlarından naxırı naxırın naxırında naxırını naxırının
+97	9697	mormon	mormonam mormonların
+98	9698	yönətim	yönətimi
+99	9699	intensivləşdirmək	
+100	9700	kəklikotu	kəklikotundan kəklikotunu kəklikotunun

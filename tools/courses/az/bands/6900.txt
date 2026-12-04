@@ -1,100 +1,100 @@
-1	6801	yavaşımaq	yavaşıdı yavaşıma yavaşıyacaq yavaşıyan yavaşıyıb yavaşıyır
-2	6802	yoğurt	yoğurta yoğurtlarda yoğurtu yoğurtun
-3	6803	bivec	
-4	6804	haralı	
-5	6805	yekəqarın	
-6	6806	darısqallıq	darısqallığa darısqallığından
-7	6807	nevrologiya	nevrologiyanın
-8	6808	silahlı qüvvələr	qüvvələr silahlı
-9	6809	spermatozoid	spermatozoidin spermatozoidlər spermatozoidlərdə spermatozoidləri spermatozoidlərin
-10	6810	qada	qadada qadanı
-11	6811	çövkən	çövkəndən çövkəni çövkənin
-12	6812	xüms	xümsdə xümsü xümsün xümsünü
-13	6813	dürr	dürrü dürrə
-14	6814	məhəccər	məhəccəri məhəccərlər
-15	6815	bazu	bazular bazularının bazum bazunun bazusu bazusunun
-16	6816	absurdluq	absurdluğu absurdluğun absurdluğuna absurdluğunu absurdluğunun
-17	6817	qaragilə	qaragilədə qaragilədən qaragilənin
-18	6818	layihəçi	layihəçilər layihəçiləri layihəçilərin layihəçinin layihəçisi layihəçisinin
-19	6819	zəhmətkeşlik	zəhmətkeşlikləri zəhmətkeşliyi zəhmətkeşliyim zəhmətkeşliyini
-20	6820	badamcıq	badamcıqlar badamcıqlarda badamcıqları badamcıqların badamcıqlarına badamcıqlarında badamcıqlarını badamcıqlarının badamcığa
-21	6821	qab-qaşıq	qab-qaşıqdan qab-qaşıqlar qab-qaşığı qab-qaşığını
-22	6822	usandırmaq	usandıracaqlar usandıran usandırdı usandırdılar usandırmamaq usandırmır
-23	6823	almandilli	almandillilərin
-24	6824	tərbiyələnmək	tərbiyələnib tərbiyələnmiş tərbiyələnmişdir tərbiyələnmədikləri tərbiyələnə tərbiyələnəcək tərbiyələnən
-25	6825	yaşıllaşmaq	yaşıllaşa yaşıllaşan yaşıllaşdı yaşıllaşma yaşıllaşmayacaq yaşıllaşmış yaşıllaşıb yaşıllaşır
-26	6826	düşbərə	düşbərəni
-27	6827	ziyil	ziyili ziyilin ziyilinin ziyillər ziyillərdə ziyilləri ziyillərinə ziyillərə ziyilə
-28	6828	qumaş	qumaşa qumaşdan qumaşlar qumaşları qumaşı qumaşın qumaşına qumaşını qumaşının
-29	6829	binaən	
-30	6830	dikbaş	
-31	6831	farmakologiya	farmakologiyada farmakologiyanı farmakologiyanın farmakologiyaya
-32	6832	şillələmək	şillələdi şillələdilər şillələməliydilər şillələməsək şillələyib
-33	6833	basıb-bağlamaq	basıb-bağlamışdı basıb-bağlayacaq basıb-bağlayan basıb-bağlayarlar basıb-bağlayarsınız basıb-bağlayır basıb-bağlayırlar
-34	6834	oturub-durub	
-35	6835	zakaz	zakazı
-36	6836	rədif	rədifdə rədifdən rədifi rədiflər rədiflərinə rədiflərə rədifə
-37	6837	türkəçarə	türkəçarələr
-38	6838	sancaqlamaq	sancaqla sancaqlayıb sancaqlayıbmış
-39	6839	mənasızlıq	mənasızlığı
-40	6840	arayıb-axtarmaq	arayıb-axtaran arayıb-axtarmadın arayıb-axtarmışlar arayıb-axtarsanız arayıb-axtarıb arayıb-axtarıblar arayıb-axtarın arayıb-axtarır
-41	6841	səbat	səbata səbatı
-42	6842	qaraşın	
-43	6843	məsləhətli	
-44	6844	pək	
-45	6845	beynəlmiləlçi	
-46	6846	razyana	razyanadan razyananın
-47	6847	ağça	axça ağçaya
-48	6848	kəsmik	kəsmikdən kəsmiklərdə kəsmiyi kəsmiyin
-49	6849	yonqar	yonqara yonqardan yonqarlar yonqarları yonqarlarını yonqarlarının yonqarı yonqarın
-50	6850	yalquzaq	yalquzağa
-51	6851	əş	
-52	6852	nahamar	
-53	6853	peyc	
-54	6854	torna	tornalar
-55	6855	müqtədir	
-56	6856	hal-hazır	hal-hazıra hal-hazırı
-57	6857	ellin	ellini ellinlər
-58	6858	ana dili	ana dili
-59	6859	yengəc	yengəci yengəcin yengəclər yengəcləri yengəclərin yengəclərinə yengəcə
-60	6860	arvadbaz	arvadbazın
-61	6861	santexnik	santexnikin santexnikini santexniklərin
-62	6862	qaib	
-63	6863	süryani	süryanilər süryaniləri
-64	6864	şol	
-65	6865	qayka	qaykaları qaykanı
-66	6866	yarpız	yarpıza yarpızdan yarpızı
-67	6867	kirəc	kirəcdən kirəcin kirəcindən kirəclər
-68	6868	ibadətxana	ibadətxanada ibadətxanalar ibadətxanaları ibadətxanalarına ibadətxananın ibadətxanası ibadətxanaya
-69	6869	çeşmək	çeşməklər çeşməyi çeşməyini çeşməyə
-70	6870	sarıkök	sarıkökdə sarıkökü sarıkökün
-71	6871	babasil	babasildə babasildən babasilin
-72	6872	buzluq	buzluqda buzluqlardan buzluqların buzluğunda
-73	6873	birhüceyrəli	
-74	6874	turşumaq	turşuma turşumuş turşusa turşusun turşuya turşuyar turşuyub turşuyur turşuyurlar
-75	6875	nakişi	nakişimi nakişini
-76	6876	patrondaş	patrondaşlarını patrondaşımız patrondaşımızı patrondaşın patrondaşını
-77	6877	naçar	
-78	6878	söhbətcil	
-79	6879	fərş	fərşi fərşlərə
-80	6880	xəyalpərəst	xəyalpərəstin xəyalpərəstlər xəyalpərəstlərin
-81	6881	ünsiyyətcil	
-82	6882	xəşil	
-83	6883	ədə	
-84	6884	cingilti	cingiltinin cingiltisi
-85	6885	islamşünas	islamşünaslar islamşünaslara islamşünaslardan islamşünası
-86	6886	qatışmaq	qatışaraq qatışma qatışmamışdı qatışmış qatışmışdı qatışmışdır qatışsın qatışıb qatışır
-87	6887	otbiçən	otbiçənlər otbiçənlərdə otbiçənlərin otbiçənə
-88	6888	sabii	sabiilər
-89	6889	iybilmə	
-90	6890	cavanlaşdırmaq	cavanlaşdıran cavanlaşdırdı cavanlaşdırıb cavanlaşdırır
-91	6891	kiriş	kirişi kirişini kirişinin kirişinə kirişləri kirişlərə
-92	6892	ürəkvari	
-93	6893	yorğa	yorğana yorğandan yorğanı yorğanın yorğası
-94	6894	dəyiş-düyüş	dəyiş-düyüşlər dəyiş-düyüşü dəyiş-düyüşün dəyiş-düyüşünə
-95	6895	vızıldamaq	vızıldaya vızıldaya-vızıldaya vızıldayan vızıldayıb vızıldayırdı
-96	6896	didar	didarın
-97	6897	naxoşluq	naxoşluqdan naxoşluğu naxoşluğum naxoşluğundan
-98	6898	qanacaqlı	
-99	6899	vız	
-100	6900	düymək	düymədən düyməyə düyüm düyür düyürlər düyə-düyə düyələr düyən düyər düyərlər düyəsən
+1	6801	səsyazma	səsyazmalar səsyazmaları səsyazmaların səsyazması
+2	6802	fiqh	fiqhdə fiqhdəki fiqhi fiqhin fiqhlə
+3	6803	başıaşağı	başıaşağıdır başıaşağıdırlar
+4	6804	təmənna	təmənnada təmənnadan təmənnaları təmənnalarını təmənnam təmənnamdı təmənnamız təmənnan təmənnanın təmənnası təmənnasıdır təmənnasına təmənnasındayam təmənnaya
+5	6805	üzüntü	üzüntüdür üzüntüdə üzüntüdən üzüntülər üzüntülərdən üzüntüləri üzüntülərimizi üzüntülərini üzüntüm üzüntümü üzüntümüzü üzüntünü üzüntünün üzüntüsü üzüntüsündən üzüntüsünü üzüntüsünə üzüntüylə üzüntüyə
+6	6806	videoçarx	videoçarxa videoçarxda videoçarxdakı videoçarxla videoçarxlar videoçarxlardır videoçarxlarla videoçarxları videoçarxı videoçarxın
+7	6807	qısametrajlı	
+8	6808	həlim	həlimdir həlimdən həlimi həlimin həlimindən həlimini həliminin həlimlə həlimə
+9	6809	təng	təngdə təngimə təngə
+10	6810	tarzən	tarzəndir tarzəni tarzənin tarzənlə tarzənlər
+11	6811	qafiyə	qafiyədir qafiyədə qafiyədəki qafiyədən qafiyələr qafiyələrdir qafiyələrdən qafiyələri qafiyələrimizdən qafiyələrin qafiyələrində qafiyələrinin qafiyələrlə qafiyələrə qafiyəni qafiyənin qafiyəsi qafiyəsidir qafiyəsində qafiyəsini qafiyəsinin qafiyəsinə qafiyəyə
+12	6812	sürtkü	sürtgü sürtkülər sürtkülərdə sürtkülərdən sürtküləri sürtkülərin sürtkülərindən sürtkülərinə sürtkülərlə sürtkülərə sürtkünü sürtkünün sürtküsü sürtküsünü sürtküsünün
+13	6813	hobbi	hobbidir hobbiləri hobbisi hobbisidir hobbisini hobbisinə
+14	6814	mərkəzləşmiş	mərkəzləşmişdi mərkəzləşmişdir
+15	6815	rəşadət	rəşadətdən rəşadəti rəşadətimdən rəşadətindən rəşadətini rəşadətinin rəşadətinizi rəşadətinə rəşadətlə rəşadətlər rəşadətləri rəşadətə
+16	6816	broyler	broylerlər broylerlərdə
+17	6817	satınalma	satınalmalar satınalmalarla satınalmaları satınalmaların satınalmalarında satınalmanın
+18	6818	təsəvvüf	təsəvvüfdür təsəvvüfdə təsəvvüfdəki təsəvvüfdən təsəvvüflə təsəvvüfü təsəvvüfün təsəvvüfündə təsəvvüfünün təsəvvüfə
+19	6819	zülüm	zülümlə zülümlər zülümmü zülümü
+20	6820	irtica	irticadır irticalarına irticalarının irticanı irticanın irticası irticasına irticasını irticasının irticaya irticayla
+21	6821	fosfor	fosfordan fosforla fosforun
+22	6822	ekstrasens	ekstrasensi ekstrasensin ekstrasenslə ekstrasenslər ekstrasenslərin ekstrasenslərlə ekstrasenslərə ekstrasensə
+23	6823	güdaz	güdaza güdazına
+24	6824	himayəçi	himayəçidir himayəçilər himayəçiləri himayəçilərin himayəçilərindən himayəçilərini himayəçilərinin himayəçinin himayəçisi himayəçisidir himayəçisini himayəçisinin himayəçisiniz himayəçisinə himayəçiyə
+25	6825	deputatxana	deputatxanada deputatxanadakı deputatxanamız deputatxanamızın deputatxananı deputatxananın deputatxanası deputatxanaya
+26	6826	salamlaşmaq	salamlaşa salamlaşan salamlaşanda salamlaşandan salamlaşanların salamlaşar salamlaşaraq salamlaşardı salamlaşardılar salamlaşdı salamlaşdım salamlaşdıq salamlaşdıqdan salamlaşdıqları salamlaşdığımız salamlaşma salamlaşmada salamlaşmadan salamlaşmalarda salamlaşmanın salamlaşması salamlaşmayan salamlaşmağa salamlaşmağı salamlaşmağın salamlaşmışdıq salamlaşmışıq salamlaşsam salamlaşıb salamlaşır salamlaşırdı salamlaşırdım salamlaşırdıq salamlaşırlar salamlaşırsa salamlaşırsınızmı
+27	6827	zurna	zurnada zurnadan zurnadır zurnalar zurnaları zurnalarında zurnalarının zurnamıza zurnanı zurnanın zurnası zurnaya zurnayla
+28	6828	izn	iznik izniklə
+29	6829	öymək	öy öydü öydükləri öydüyü öydüyümüz öykü öyküləri öykünün öymürlər öymüşdü öymüşdür öymə öymədi öyməlidir öymələri öymən öymənin öymənlə öyməsinə öyüb öyük öyüldüyü öyülmüşdür öyülmək öyülməsini öyülməyin öyülür öyüləcək öyülənlərə öyür öyürdük öyürdün öyə öyən öyəndim öyənlər öyənlərə öyərik öyərkən öyərək öyərəm
+30	6830	yarımkeçirici	yarımkeçiricidir yarımkeçiricidə yarımkeçiricidəki yarımkeçiricilər yarımkeçiricilərdə yarımkeçiricilərdəki yarımkeçiricilərdən yarımkeçiriciləri yarımkeçiricilərin yarımkeçiricilərindən yarımkeçiricilərə yarımkeçiricinin yarımkeçiricisində yarımkeçiricisinin yarımkeçiriciyə
+31	6831	möhtəşəmlik	möhtəşəmliklə möhtəşəmliyi möhtəşəmliyin möhtəşəmliyindən möhtəşəmliyini möhtəşəmliyinin möhtəşəmliyinə
+32	6832	operetta	operettada operettadakı operettalar operettaları operettalarında operettanı operettanın operettası operettasında operettasındakı operettasını operettasının operettayla
+33	6833	protestant	protestantdır protestantdırlar protestantlar protestantlardır protestantlarla protestantları protestantların
+34	6834	vəsf	vəsfdir vəsfi vəsfidir vəsfini
+35	6835	imdad	imdadı imdadına
+36	6836	dalğalı	dalğalıdır
+37	6837	sous	sousa sousdur sousla souslar souslarda souslarla soussa
+38	6838	süzgəc	süzgəcdə süzgəcdən süzgəci süzgəcimdən süzgəcin süzgəcindən süzgəcini süzgəclə süzgəclər süzgəclərdən süzgəclərin süzgəclərində süzgəclərindən süzgəcləriylə
+39	6839	sarımtıl	sarımtıldır
+40	6840	dişsiz	dişsizdir dişsizəm
+41	6841	xırdalıqlar	xırdalıqlara xırdalıqlarla xırdalıqları xırdalıqların xırdalıqlarına
+42	6842	oyuq	oyuqda oyuqdan oyuqdur oyuqlar oyuqlara oyuqlarda oyuqlardan oyuqlarla oyuqları oyuqlarıdır oyuqların oyuqlarına oyuqlarında oyuqlarındakı oyuqlarının oyuğa oyuğu oyuğun oyuğunda oyuğundan oyuğunun
+43	6843	familiya	familiyalar familiyalardır familiyalarla familiyamı familiyanın familiyası familiyasıdır familiyasını familiyasının familiyaya
+44	6844	inciklik	incikliklə incikliklər inciklikləri incikliklərin incikliklərlə incikliyi incikliyidir incikliyimi incikliyimiz incikliyin incikliyini
+45	6845	publisistika	publisistikada publisistikadır publisistikanın publisistikası publisistikasında publisistikasının publisistikaya
+46	6846	qəpiklik	qəpikliklər qəpikliyi
+47	6847	korrektə	korrektədir korrektələr korrektələrin korrektələrlə korrektələrə
+48	6848	satqınlıq	satqınlıqda satqınlıqdan satqınlıqdır satqınlıqla satqınlığa satqınlığı satqınlığın satqınlığına satqınlığını satqınlığının
+49	6849	polietilen	polietilendir polietilenin
+50	6850	pambıqçılıq	pambıqçılıqda pambıqçılıqdır pambıqçılıqla pambıqçılığa pambıqçılığı pambıqçılığın
+51	6851	əzişdirmək	əzişdirdi əzişdirdik əzişdirdilər əzişdirib əzişdiriblər əzişdiriblərmiş əzişdirildikdən əzişdirilir əzişdirilməsi əzişdirilməsində əzişdirilməsini əzişdirilməsinə əzişdirir əzişdirirdi əzişdirirdilər əzişdirirlər əzişdirmişdilər əzişdirmişdir əzişdirmələri əzişdirməyə əzişdirə əzişdirəcəkdim əzişdirən əzişdirərsən
+52	6852	ölümsüz	ölümsüzdür ölümsüzlər
+53	6853	fələk	fələkdə fələkdən fələki fələkin fələkinin fələklə fələklər fələklərin fələklərə fələksə fələyin fələyə əflak əflaka
+54	6854	səsləşmək	səsləşdirirdi səsləşdirə səsləşdiyi səsləşdiyindən səsləşdiyini səsləşdiyinin səsləşdiyinə səsləşir səsləşirdi səsləşirlər səsləşmir səsləşmiş səsləşmə səsləşmədiyini səsləşməli səsləşmələr səsləşmələri səsləşməsi səsləşməsidir səsləşməsində səsləşməsindən səsləşməsini səsləşməyən səsləşsə səsləşə səsləşən səsləşərək
+55	6855	paxlava	paxlavadan paxlavadır paxlavaları paxlavalarımız paxlavaların paxlavanı paxlavanın paxlavası paxlavasında paxlavasından paxlavaya
+56	6856	xunta	xuntadan xuntadır xuntalar xuntalara xuntalardan xuntaları xuntaların xuntanı xuntanın xuntası xuntasının xuntaya xuntayla
+57	6857	ədviyyat	ədviyyatda ədviyyatdan ədviyyatdır ədviyyatla ədviyyatlar ədviyyatlardan ədviyyatlardır ədviyyatlarla ədviyyatları ədviyyatların ədviyyatı
+58	6858	əndişə	əndişədir əndişələr əndişələri əndişələrimiz əndişələrimlə əndişələrin əndişələrinizdən əndişələrə əndişəm əndişəmiz əndişəni əndişənin əndişəsi əndişəsidir əndişəsində əndişəsindən əndişəsini əndişəyə
+59	6859	kapella	kapellada kapelladakı kapelladır kapellalar kapellalarla kapellanın kapellası kapellasıdır kapellasında kapellasındakı kapellasının
+60	6860	holokost	holokostla holokostu holokostun
+61	6861	gips	gipsdir gipsdə gipsdədir gipsdən gipsin gipslə gipsə
+62	6862	restavrasiya	restavrasiyadan restavrasiyası
+63	6863	litsey	litseydə litseydəki litseydən litseyi litseyin litseyində litseyindəki litseyini litseyinin litseyinə litseylər litseylərdə litseyləri litseylərində litseylərinin litseyə
+64	6864	həmfikir	həmfikirdi həmfikirdilər həmfikirdir həmfikirdirlər həmfikirinin həmfikirlər həmfikirləri həmfikirlərim həmfikirlərimiz həmfikirlərimizin həmfikirlərimlə həmfikirlərinin həmfikirlərlə həmfikirəm
+65	6865	malyariya	malyariyadan malyariyadır malyariyanın malyariyaya
+66	6866	palma	palmalar palmalara palmaları palmanın palması
+67	6867	tümən	tüməndir tüməndə tüməndən tüməni tümənin tümənində tümənindən tümənini tüməninin tüməninə tümənlə tümənləri tümənlərə tümənə
+68	6868	boyaq	boyaqdır boyaqla boyaqlar boyaqlara boyaqlardan boyaqlardır boyaqlarla boyaqları boyaqların boyaqlarına boyaqlarından boyaqlarındandır boyaqlarını boyağa boyağı boyağın boyağından boyağının
+69	6869	kameral	kameralı kameralıdır
+70	6870	günlü	günlüyə
+71	6871	ələvi	ələvidir ələvilər ələviləri ələvilərin ələvilərlə ələvinin ələvisiniz
+72	6872	dəyişkənlik	dəyişkənlikdir dəyişkənliklə dəyişkənliyi dəyişkənliyidir dəyişkənliyin dəyişkənliyini dəyişkənliyinin dəyişkənliyinə dəyişkənliyə
+73	6873	realizə	realizəsi
+74	6874	vandalizm	vandalizmdir vandalizmi vandalizmidir vandalizmindən vandalizmini vandalizminin vandalizminə vandalizmlə vandalizmə
+75	6875	mərəz	mərəzdi mərəzdir mərəzi mərəzidir mərəzin mərəzindən mərəzinin mərəzlər mərəzlərdən mərəzləri mərəzə
+76	6876	hormon	hormonlar hormonlardır hormonlarla hormonları hormonların hormonlarının hormonu hormonudur hormonunun
+77	6877	ziyadə	ziyadədir ziyadəsi
+78	6878	sovuşmaq	sovuşa sovuşacaq sovuşacağına sovuşan sovuşana sovuşandan sovuşanlar sovuşdu sovuşduqdan sovuşdura sovuşduran sovuşdurmaq sovuşdurmaqdan sovuşdursa sovuşduruldu sovuşdurulması sovuşdururdu sovuşduğu sovuşduğuna sovuşduğundan sovuşduğunu sovuşmadığı sovuşmadığını sovuşması sovuşmasından sovuşmayacağını sovuşmayıb sovuşmuş sovuşmuşdu sovuşmuşdur sovuşmuşlar sovuşsun sovuşub sovuşur sovuşurdu
+79	6879	süpürmək	süpürdü süpürdükləri süpürmüş süpürməkdən süpürməklə süpürməli süpürməmək süpürməsi süpürməyi süpürməyə süpürsün süpürsünlər süpürüb süpürüblərmi süpürüldü süpürülmüş süpürülməsində süpürülüb süpürülür süpürülən süpürüm süpürür süpürürdüm süpürürlər süpürə süpürən süpürənlər süpürər süpürərdik süpürərək
+80	6880	həkimlik	həkimlikdə həkimlikdən həkimliklə həkimliyi həkimliyimi
+81	6881	cücərmək	cücərdi cücərdikdə cücərdirlər cücərdiyi cücərdiyini cücərib cücərir cücərirdi cücərirlər cücərmiş cücərmə cücərmədən cücərməkdə cücərməni cücərməsi cücərməsindən cücərməsindəndir cücərməsini cücərməsinə cücərməyə cücərməzsə cücərsin cücərsə cücərə cücərəcəyi cücərən cücərər cücərərkən cücərərək
+82	6882	elitar	elitardırlar elitarı
+83	6883	əza	əzaları əzalarımız əzalarımızın əzaların əzalarını əzalarının əzan əzanı əzanın əzası əzasıdır
+84	6884	qəlizləşmək	qəlizləşdirdi qəlizləşdirdikdə qəlizləşdirib qəlizləşdirilməsi qəlizləşdirir qəlizləşdirirdi qəlizləşdirirdilər qəlizləşdiririk qəlizləşdirirlər qəlizləşdirmişdir qəlizləşdirmədən qəlizləşdirməklə qəlizləşdirməyə qəlizləşdirsin qəlizləşdirsə qəlizləşdirə qəlizləşdirən qəlizləşdirər qəlizləşdirərək qəlizləşdiyindən qəlizləşdiyini qəlizləşib qəlizləşir qəlizləşirdi qəlizləşməsi qəlizləşməsində qəlizləşməsinə qəlizləşəcək qəlizləşəndə qəlizləşər
+85	6885	materiya	materiyadan materiyadır materiyanı materiyanın materiyaya
+86	6886	möhürləmək	möhürlədikdən möhürlədiklərini möhürlədiyi möhürlədiyini möhürləmişdilər möhürləmə möhürləməlidir möhürləməsi möhürləməyə möhürləndi möhürlənib möhürlənir möhürlənmiş möhürlənmişdi möhürlənmişdir möhürlənməmiş möhürlənməsi möhürlənməsində möhürlənməsinə möhürlənməyən möhürlənsin möhürlənən möhürlənəndən möhürlənərək möhürləsin möhürləyib möhürləyir möhürləyirdi möhürləyirdilər möhürləyirik möhürləyirlər möhürləyirsiniz möhürləyə möhürləyər möhürləyərək
+87	6887	bacarıqsız	bacarıqsızdı bacarıqsızdır
+88	6888	stavka	stavkası stavkasından stavkasını stavkasının
+89	6889	çöhrə	çöhrəcə çöhrədən çöhrələr çöhrələrdə çöhrələri çöhrələrimiz çöhrələrin çöhrələrində çöhrələrindən çöhrələrinə çöhrəmizə çöhrən çöhrəni çöhrənizdə çöhrənizi çöhrənizə çöhrəsi çöhrəsində çöhrəsindəki çöhrəsindən çöhrəsini çöhrəsinə
+90	6890	astma	astmadan astmadır astmanın astmaya
+91	6891	isitmək	isit isitdi isitdikcə isitdikdə isitdiyi isitilər isitmirdi isitmirsə isitmə isitmədir isitmədə isitmədən isitməklə isitməli isitməlidirlər isitmələr isitməni isitməniz isitməsi isitməsində isitməsini isitməyi isitməyin isitməyə isitməyəcək isitsin
+92	6892	bərabərsizlik	bərabərsizlikdir bərabərsizliklər bərabərsizliyi bərabərsizliyidir bərabərsizliyin bərabərsizliyinin bərabərsizliyinə bərabərsizliyə
+93	6893	sovqat	sovqatda sovqatdan sovqatla sovqatlar sovqatlardandır sovqatları sovqatların sovqatı sovqatımızı sovqatın sovqatına sovqatını
+94	6894	cehiz	cehizdə cehizi cehizin cehizindən cehizini cehizinin cehizinə cehizlə cehizlər cehizləri cehizlərini cehizlərinə cehizlərlə cehizə
+95	6895	qarantiya	qarantiyadır qarantiyalar qarantiyası qarantiyasıdır qarantiyaya
+96	6896	sarımsaq	sarımsaqda sarımsaqdakı sarımsaqdan sarımsaqdır sarımsaqla sarımsaqlar sarımsaqları sarımsağa sarımsağı sarımsağın sarımsağından
+97	6897	məşəqqət	məşəqqətdir məşəqqətdən məşəqqəti məşəqqətimiz məşəqqətin məşəqqətindən məşəqqətini məşəqqətinə məşəqqətlə məşəqqətlər məşəqqətlərdən məşəqqətləri məşəqqətlərindən məşəqqətlərinin məşəqqətlərinə məşəqqətlərlə məşəqqətlərə məşəqqətmiş məşəqqətə
+98	6898	gülləbaran	gülləbarana gülləbaranı
+99	6899	istibdad	istibdada istibdaddan istibdadla istibdadlar istibdadların istibdadı istibdadıdır istibdadın istibdadına istibdadından istibdadının
+100	6900	uniforma	uniformada uniformalar uniformaları uniformamı uniformanın uniformasını

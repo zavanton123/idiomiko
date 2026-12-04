@@ -1,0 +1,100 @@
+1	9001	çarşab	çarşabdan çarşabla çarşabın
+2	9002	halət	halətdir halətdə haləti halətidir halətin halətində
+3	9003	problematik	problematikdir problematikəm
+4	9004	dindarlıq	dindarlıqla dindarlığa dindarlığı
+5	9005	çoxcəhətli	çoxcəhətlidir
+6	9006	qalxanabənzər	
+7	9007	diaqram	diaqramda diaqramlar diaqramlarla diaqramı
+8	9008	ərməğan	ərməğandır
+9	9009	tatami	tatamidir tatamiylə tatamiyə
+10	9010	tərəfsizlik	tərəfsizlikdir tərəfsizliyi tərəfsizliyindən tərəfsizliyini tərəfsizliyə
+11	9011	müğənnilik	müğənniliklə
+12	9012	durğu	durğulara
+13	9013	şaxəli	şaxəlidir
+14	9014	pərdəli	pərdəlidir
+15	9015	ratuşa	ratuşadır ratuşanın ratuşasının
+16	9016	narkotrafik	narkotrafikdə narkotrafikin narkotrafiklə narkotrafikə
+17	9017	qəbulolunmaz	qəbulolunmazdır
+18	9018	ştamp	ştampdır ştampları ştamplarıyla ştampı ştampını
+19	9019	arxalı	arxalıdır
+20	9020	moyka	moykada moykadan moykaya
+21	9021	antipatiya	antipatiyası antipatiyasını
+22	9022	çırtlamaq	çırtladıq çırtladığı çırtlamamışdı çırtlamaqla çırtlaması çırtlamağını çırtlamırıqsa çırtlanmış çırtlasa çırtlaya çırtlayan çırtlayıb çırtlayır çırtlayırdı çırtlayırdılar çırtlayırmış çırtlayırsan
+23	9023	başladan	başladanlar
+24	9024	nəmişlik	nəmişlikdir nəmişlikdən nəmişliyi
+25	9025	bidət	bidətdir bidətlə bidətlər bidətlərlə
+26	9026	öldürtdürmək	öldürtdürdü öldürtdürmüşəm öldürtdürməyi öldürtdürüb öldürtdürülən öldürtdürür öldürtdürürdü öldürtdürürlər öldürtdürə öldürtdürəcək öldürtdürəcəyini öldürtdürəm öldürtdürən
+27	9027	məsnəvi	məsnəvidir məsnəvisi
+28	9028	xolesterin	xolesterindir xolesterini xolesterinin xolesterinlə
+29	9029	iynəyarpaq	iynəyarpaqları iynəyarpaqların iynəyarpaqlarının
+30	9030	ehtiyaclı	ehtiyaclıdır ehtiyaclıdırlar ehtiyaclıyıq
+31	9031	yüzlük	yüzlüklər yüzlükləri yüzlüyü yüzlüyün
+32	9032	zarafatlaşmaq	zarafatlaşdı zarafatlaşdığın zarafatlaşmasını zarafatlaşmayın zarafatlaşmağa zarafatlaşmağı zarafatlaşmışdı zarafatlaşıb zarafatlaşır zarafatlaşırdı zarafatlaşırdıq zarafatlaşırmış
+33	9033	şadlanmaq	şadlan şadlana şadlanacaq şadlanan şadlanaraq şadlanarlar şadlandı şadlandıran şadlandırdı şadlandırmaq şadlandırmış şadlandırmışdır şadlandırır şadlanmaqla şadlanmaya şadlanmağı şadlanmışam şadlanıb şadlanır
+34	9034	karnaval	karnavaldır karnavallar karnavalı
+35	9035	prokat	prokata prokatda prokatında
+36	9036	dumanlıq	dumanlıqda dumanlıqdır dumanlıqla dumanlıqlar dumanlıqlara dumanlıqlardan dumanlıqları dumanlıqların dumanlığı dumanlığıdır dumanlığın dumanlığına dumanlığında dumanlığındakı dumanlığından dumanlığını dumanlığının
+37	9037	turşuluq	turşuluğu turşuluğunu
+38	9038	mikroprosessor	mikroprosessorla mikroprosessorlar mikroprosessorları mikroprosessorların mikroprosessoru mikroprosessorun
+39	9039	stalaktit	stalaktitlə stalaktitlər stalaktitlərdir stalaktitlərlə
+40	9040	çırmalamaq	çırmala çırmalamasalar çırmalaması çırmalamış çırmalanasan çırmalasınlar çırmalayan çırmalayaraq çırmalayıb
+41	9041	natəmizlik	natəmizlikdir natəmizlikdən natəmizliyinin natəmizliyə
+42	9042	beze	bezen bezenmiş
+43	9043	əzazil	əzazildir
+44	9044	əlçatanlıq	əlçatanlıqla əlçatanlığa əlçatanlığı əlçatanlığımız əlçatanlığın əlçatanlığını əlçatanlığının
+45	9045	geodeziya	geodeziyada geodeziyalar geodeziyanın geodeziyasına
+46	9046	vətəgə	vətəgələri vətəgələrinin vətəgəsi
+47	9047	cəlbedicilik	cəlbediciliklə cəlbediciliyi cəlbediciliyini cəlbediciliyinə
+48	9048	sərbəstləşmək	sərbəstləşdi sərbəstləşdirilmişdir sərbəstləşdirilməsi sərbəstləşdirir sərbəstləşdirmə sərbəstləşib sərbəstləşir sərbəstləşirlər sərbəstləşmiş sərbəstləşmişdir sərbəstləşməsi sərbəstləşməsindən sərbəstləşə sərbəstləşən
+49	9049	varid	varidi varidiki
+50	9050	fel	feldir fellə fellər fellərin fellərlə
+51	9051	sərkərdəlik	sərkərdəliklə sərkərdəliyi
+52	9052	küncüt	küncütdür küncütdə küncütü küncütün küncütə
+53	9053	kokos	kokosla kokoslar
+54	9054	qoğal	qoğala qoğalda qoğaldan qoğaldı qoğaldır qoğallar qoğalı qoğalın
+55	9055	dovğa	dovğanı dovğanın dovğası dovğaya dovğayla
+56	9056	mizan	mizanlar mizanlara mizanları mizanı mizanımızın mizanına mizanını
+57	9057	çəyirdək	çəyirdəkdir çəyirdəklər çəyirdəklərdir çəyirdəkləri çəyirdəklərin çəyirdəklərində çəyirdəklərini çəyirdəklərinin çəyirdəyi çəyirdəyin çəyirdəyində çəyirdəyini çəyirdəyinin çəyirdəyinə
+58	9058	piroliz	pirolizi pirolizin
+59	9059	halallaşmaq	halallaşaq halallaşdım halallaşdığını halallaşma halallaşmam halallaşmayan halallaşmağa halallaşıb halallaşır halallaşırdı
+60	9060	səhralaşma	səhralaşmanın
+61	9061	məramnamə	məramnamədə məramnamədən məramnamələr məramnamələri məramnamələrinin məramnaməni məramnaməsi məramnaməsində məramnaməsindən məramnaməsini məramnaməsinin məramnaməsinə
+62	9062	feldşer	feldşerlər
+63	9063	diffuziya	diffuziyadır diffuziyanın diffuziyası
+64	9064	korrekt	korrektlər
+65	9065	neftqazçıxarma	neftqazçıxarmada
+66	9066	sığışdırmaq	
+67	9067	andlı	andlılar
+68	9068	inayət	inayəti inayətidir inayətinin inayətinə inayətlər
+69	9069	aktrisalıq	aktrisalıqla aktrisalığa aktrisalığı aktrisalığıyla
+70	9070	qalınlıq	qalınlıqda qalınlıqdadır qalınlıqdakı qalınlıqla qalınlıqları
+71	9071	konsol	konsolla konsollar konsolları konsolu konsolunun
+72	9072	qaraltı	qaraltıdan qaraltılar qaraltıları qaraltılarını qaraltını qaraltının qaraltısı
+73	9073	büzüşmək	büzüşdürən büzüşdürər büzüşdüyü büzüşmüş büzüşmüşdü büzüşməkdə büzüşməmiş büzüşməsinə büzüşməzlər büzüşüb büzüşür büzüşürsən büzüşən büzüşərək
+74	9074	cəsurluq	cəsurluğu cəsurluğuna cəsurluğuyla
+75	9075	münbitlik	münbitliklə münbitliyi münbitliyidir münbitliyini münbitliyinin
+76	9076	mütərcim	mütərcimdir mütərcimi mütərcimin mütərcimlərimizin mütərcimə
+77	9077	mamont	mamontla mamontlar mamontlarla mamontun
+78	9078	litosfer	litosferdir litosferik litosferin
+79	9079	tamahkar	tamahkardır tamahkardırlar tamahkarlar
+80	9080	postmodernizm	postmodernizmdən postmodernizmlə postmodernizmə
+81	9081	mənasızlıq	mənasızlıqa mənasızlıqdan mənasızlığa mənasızlığı mənasızlığın mənasızlığına mənasızlığından mənasızlığını
+82	9082	mollaxana	mollaxanada mollaxanaya
+83	9083	kakao	kakaodur kakaonun
+84	9084	bircəcik	bircəciyi bircəciyim bircəciyini bircəciyinin
+85	9085	adbaad	
+86	9086	tatuaj	tatuajdır tatuajla tatuajlar tatuajı tatuajın
+87	9087	nohur	nohura nohurda nohurla nohurlar nohurlara nohurlarda nohurları nohurların nohurlarında nohurlarının nohuru nohurun
+88	9088	desert	desertdir deserti desertidir desertlər desertlərlə
+89	9089	hopdurmaq	hopdura hopduracaq hopduran hopduraraq hopdurardı hopdurdu hopdurduqca hopdurduğu hopdurma hopdurmalara hopdurmaqla hopdurmağa hopdurmuş hopdurmuşdur hopdurub hopdurubsan hopdurur hopdurursa
+90	9090	pozuculuq	pozuculuqla
+91	9091	aspirin	aspirindən aspirinlə
+92	9092	zəncəfil	zəncəfildən zəncəfili zəncəfilin zəncəfillə
+93	9093	proyeksiya	proyeksiyada proyeksiyalar proyeksiyası proyeksiyasıdır
+94	9094	ağartı	ağartıdır ağartılar ağartını ağartısı ağartısından ağartıya
+95	9095	təmərküzləşmə	təmərküzləşmədir təmərküzləşməsi təmərküzləşməsidir təmərküzləşməsinin təmərküzləşməsinə
+96	9096	hörük	hörüklər hörüklərdən hörükləri hörüklərim hörüklərin hörüklərindən hörüklərini hörüklərinin hörüklərinə hörüklərə hörüyü hörüyün hörüyünü
+97	9097	kataliz	katalizdə katalizlə
+98	9098	bandotdel	bandotdeldə bandotdelin
+99	9099	qazpulu	qazpulunu qazpulunun
+100	9100	vahabi	vahabilər vahabilərin vahabilərə vahabimi vahabinin

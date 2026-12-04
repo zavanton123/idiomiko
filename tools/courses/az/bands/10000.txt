@@ -1,0 +1,100 @@
+1	9901	qotaz	qotaza qotazlar qotazlarla qotazları qotazı qotazın
+2	9902	qafiyələnmək	qafiyələndirib qafiyələndirilib qafiyələndirmək qafiyələndirməlidir qafiyələnir qafiyələnmişdi qafiyələnmişdir qafiyələnmə qafiyələnmənin qafiyələnməsi qafiyələnə qafiyələnən
+3	9903	toparlanmaq	
+4	9904	monarxist	monarxistlər monarxistlərlə
+5	9905	sabii	sabiilər sabiilərdən sabiiləri sabiiləridir sabiilərin sabiilərə sabiin
+6	9906	qumsal	qumsala qumsalda qumsaldır
+7	9907	əndrəbadi	əndirəbadi
+8	9908	namxuda	
+9	9909	avand	avandı
+10	9910	xorultu	xorultuna xorultunu xorultunun xorultusu xorultuyla
+11	9911	amm	
+12	9912	qəbizlik	qəbizlikdir qəbizlikdə qəbizliyi
+13	9913	planlaşma	planlaşması planlaşmasında
+14	9914	mühərrir	mühərriri mühərririn mühərrirində mühərririnə mühərrirlər mühərrirlərdən mühərrirləri mühərrirlərin mühərrirlərindən mühərrirlərini mühərrirlərlə
+15	9915	aşıqlıq	aşıqlıqla aşıqlığı
+16	9916	piksel	pikseldir piksellərin
+17	9917	çəng	çənginə çənglə
+18	9918	heyrətləndirici	heyrətləndiricidir
+19	9919	rekviyem	rekviyemdən rekviyemi rekviyemin rekviyemində rekviyemini rekviyeminin
+20	9920	xaçvari	
+21	9921	şırımlı	şırımlıdır
+22	9922	tanrıça	tanrıçadır tanrıçası tanrıçasıdır
+23	9923	metamorfizm	metamorfizmi metamorfizmin metamorfizmə
+24	9924	prostaqlandin	prostaqlandinin prostaqlandinlər prostaqlandinlərin
+25	9925	loğman	loğmana loğmandır loğmanla loğmanlar loğmanlara loğmanları loğmanı loğmanın loğmanının
+26	9926	karıxmaq	karıxan karıxaraq karıxdı karıxdılar karıxdırılması karıxdığımdan karıxdığından karıxdığını karıxmış karıxmışdı karıxıb karıxır
+27	9927	yekəxana	yekəxanadır yekəxanası
+28	9928	referent	referenti
+29	9929	uyuşdurucu	uyuşdurucudan uyuşdurucular uyuşdurucularla uyuşdurucuya
+30	9930	çığırtı	çığırtıları çığırtılarını çığırtısı çığırtısıyla
+31	9931	solçuluq	solçuluqdan solçuluqla solçuluğa solçuluğun
+32	9932	kəsinti	kəsintilər kəsintiləri kəsintilərin kəsintilərinin kəsintilərə kəsintisi kəsintiyə
+33	9933	ağqvardiyaçı	ağqvardiyaçılar ağqvardiyaçılarla ağqvardiyaçıların
+34	9934	arfa	arfada arfadır arfalarda arfaların arfanın arfası arfasıdır arfaya
+35	9935	natəmiz	natəmizlərin
+36	9936	hakmiyyət	hakmiyyəti hakmiyyətin hakmiyyətə
+37	9937	işıqlıq	işıqlıqdır işıqlıqla işıqlığa işıqlığı
+38	9938	diyircək	diyircəkdə diyircəkdən diyircəklə diyircəklər diyircəklərdən diyircəkləri diyircəklərin diyircəklərində diyircəklərini diyircəklərə diyircəyi diyircəyin diyircəyinin
+39	9939	entropiya	entropiyadır entropiyanın entropiyası
+40	9940	aq	aqam
+41	9941	nərəkimi	nərəkimilər nərəkimilərin
+42	9942	taxtabiti	taxtabitilər taxtabitilərdə taxtabitiləri taxtabitilərin taxtabitilərini taxtabitinin taxtabitisi taxtabitisinin taxtabitiyə
+43	9943	yezuit	yezuitlər yezuitlərin
+44	9944	ədə	ədədir ədəmi ədən
+45	9945	köşək	köşəklə köşəyim köşəyin köşəyini köşəyə
+46	9946	nümayəndəli	nümayəndəliyə
+47	9947	kredo	kredolarına kredosu kredosudur kredosunu
+48	9948	istinadgah	istinadgahı istinadgahıdır
+49	9949	renta	rentası
+50	9950	kimmer	kimmerlər kimmerlərin kimmerlərindir kimmerlərlə
+51	9951	xərçəngkimilər	xərçəngkimilərdir xərçəngkimilərin xərçəngkimilərlə
+52	9952	teologiya	teologiyanın teologiyasında
+53	9953	sivriləşmiş	sivriləşmişdir
+54	9954	maqmatizm	maqmatizmi maqmatizmin maqmatizminin maqmatizmlə
+55	9955	abdal	abdala abdaldan abdaldır abdalla abdallar abdallarla abdalların abdalı abdalın
+56	9956	klas	klasda
+57	9957	kəndirbaz	kəndirbazlar kəndirbazlara kəndirbazların
+58	9958	nəciblik	nəciblikdir nəcibliklə nəcibliyi
+59	9959	təkli	təkliyə
+60	9960	tərifnamə	tərifnamələr tərifnamələri tərifnamələrlə tərifnaməylə
+61	9961	mahud	mahuddan mahudla
+62	9962	sirkulyasiya	sirkulyasiyası sirkulyasiyasının
+63	9963	fundamentalist	fundamentalistlər fundamentalistlərin
+64	9964	kəf	kəfi kəfini kəfinə
+65	9965	teatrşünas	teatrşünasa
+66	9966	dördlüy	dördlüyü dördlüyün
+67	9967	motosikl	motosiklin motosikllə
+68	9968	zərdüşti	zərdüştilər zərdüştilərdə zərdüştilərdən zərdüştiləri zərdüştilərin zərdüştilərinin
+69	9969	davamlıq	davamlığı davamlığıdır davamlığına davamlığını
+70	9970	şaşmaq	şaş şaşa şaşayla şaşmaz şaşmazdır şaşmazla şaşın şaşıram şaşırdı şaşırdılar şaşırdım şaşırdıq
+71	9971	fəqli	fəqlidir
+72	9972	xəbərləşmə	xəbərləşməsi
+73	9973	aviadaşıyıcı	aviadaşıyıcıları aviadaşıyıcısı aviadaşıyıcısıdır
+74	9974	yenilməzlik	yenilməzliyi yenilməzliyini
+75	9975	hesablaşmamaq	
+76	9976	cihazqayırma	cihazqayırmada
+77	9977	içlik	içliklə içliyi
+78	9978	çuxa	çuxanın
+79	9979	sikl	sikli siklik siklinin sikllə
+80	9980	trakt	traktı traktında traktının
+81	9981	naşükürlük	naşükürlüyə
+82	9982	oboy	oboylar oboyları oboyların oboyu oboyun oboyunu
+83	9983	yuvarlaqlaşdırmaq	yuvarlaqlaşdıran yuvarlaqlaşdıranda yuvarlaqlaşdırma yuvarlaqlaşdırmaqla yuvarlaqlaşdırıb yuvarlaqlaşdırılaraq yuvarlaqlaşdırılmalıdır yuvarlaqlaşdırılması yuvarlaqlaşdırılmasında yuvarlaqlaşdırılmış yuvarlaqlaşdırılmışdı yuvarlaqlaşdırılmışdır yuvarlaqlaşdırılıb yuvarlaqlaşdırılır yuvarlaqlaşdırırdı
+84	9984	yalanlamaq	yalanladığını yalanlamanın yalanlamaqda yalanlamaqla yalanlamır yalanlamışdı yalanlamışdılar yalanlamışdır yalanlandı yalanlanması yalanlanmışdır yalanlansa yalanlayan yalanlayanların yalanlayaraq yalanlayıb yalanlayıblar yalanlayır
+85	9985	toxa	toxadır toxalar toxaların toxanı
+86	9986	displey	displeyin displeylə displeylər displeylərin displeylərlə
+87	9987	peripatetik	peripatetikləri peripatetiklərinin
+88	9988	lax	laxdır laxım laxımdır
+89	9989	toxluq	toxluğu toxluğundan toxluğunu
+90	9990	iməkləmək	iməklədi iməkləmə iməkləməli iməkləməyi iməkləyib iməkləyir iməkləyirsə iməkləyən iməkləyəndə iməkləyər iməkləyərək
+91	9991	bərpaçı	bərpaçılar
+92	9992	kəffarə	kəffarəsi
+93	9993	kultura	kulturaları kulturası
+94	9994	mərkəzləşmə	mərkəzləşməsi mərkəzləşməsidir mərkəzləşməsinə
+95	9995	ling	lingdir linglə linglər
+96	9996	qubernatorluq	qubernatorluğu qubernatorluğunun
+97	9997	əməksevərlik	əməksevərliyi əməksevərliyiylə
+98	9998	beşbarmaq	beşbarmaqda beşbarmaqdan beşbarmaqla beşbarmağı beşbarmağın
+99	9999	yörə	yörədə yörədəydi yörələr yörələrdə yörələri yörələrini yörənin yörəsi yörəsində yörəsindəkilərin yörəsindən yörəsini yörəsinə
+100	10000	mitropolit	mitropoliti

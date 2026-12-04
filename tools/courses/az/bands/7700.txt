@@ -1,100 +1,100 @@
-1	7601	baxanlıq	baxanlığa baxanlığının
-2	7602	qrantyeyən	qrantyeyənlərin
-3	7603	hərşeyşünas	hərşeyşünaslar
-4	7604	kulyok	kulyokda kulyoku
-5	7605	naxoşlamaq	naxoşlamışdı naxoşlayıb
-6	7606	nağdlaşdırmaq	nağdlaşdırırdı
-7	7607	oğraşlıq	oğraşlığa
-8	7608	poyezd	poyezdi poyezdləri
-9	7609	söz-sov	söz-sovu söz-sovuna
-10	7610	yekələnmək	yekələndi yekələnmisiniz
-11	7611	çidar	çidarını
-12	7612	əhli-qələm	əhli-qələmimizə
-13	7613	əvəzgün	əvəzgünlərinin əvəzgünü
-14	7614	kudu	kudunun
-15	7615	atqı	atqıları atqıların
-16	7616	axar-baxar	axar-baxarın axar-baxarında
-17	7617	badambura	badamburan
-18	7618	bəzgək	bəzgəyin
-19	7619	sınıqçı	sınıqçılar
-20	7620	yolkəsən	yolkəsənin yolkəsənlərin yolkəsənlərə
-21	7621	əndam	əndamı əndamına əndamını
-22	7622	burğulamaq	burğuladı burğulama
-23	7623	keşir	
-24	7624	pəltək	
-25	7625	qarma-qarışıq	
-26	7626	sürtünən	
-27	7627	ikindi	
-28	7628	günbatar	günbatarda günbatarında
-29	7629	ürəmək	ürə ürəyim ürəyin ürəyə ürəyəm
-30	7630	bakteriofaq	bakteriofaqlar bakteriofaqlara bakteriofaqları bakteriofaqların bakteriofaqlarından bakteriofaqının
-31	7631	atalar sözü	atalar sözü
-32	7632	proqram təminatı	proqram təminatı
-33	7633	qu quşu	qu quşu
-34	7634	qum saatı	qum saatı
-35	7635	pənc	
-36	7636	salt	
-37	7637	mətnşünas	
-38	7638	portuqalca	
-39	7639	uşaq bağçası	bağçası uşaq
-40	7640	enlisifət	
-41	7641	uni	
-42	7642	övrə	
-43	7643	ordinat	ordinata
-44	7644	çoxmənalılıq	çoxmənalılığı
-45	7645	süfrəçi	süfrəçidən
-46	7646	tüləmək	tülə tüləmə
-47	7647	belbağı	belbağının
-48	7648	fonologiya	fonologiyada fonologiyası
-49	7649	əməköməci	əməköməcisi əməköməciyə
-50	7650	orogenez	orogenezin orogenezində orogenezə
-51	7651	odsaçan	odsaçanlar odsaçanları odsaçanlarına
-52	7652	təkbuynuz	təkbuynuza təkbuynuzun təkbuynuzuna
-53	7653	podkast	podkastlar podkastı
-54	7654	elmas	
-55	7655	aysız	
-56	7656	belibağlı	belibağlılar
-57	7657	birmənalılıq	birmənalılığı birmənalılığını birmənalılığının
-58	7658	dardüşüncəli	
-59	7659	dəh	
-60	7660	iqrek	
-61	7661	iranşünaslıq	iranşünaslığı
-62	7662	mavrı	mavrılar mavrın
-63	7663	mütrüb	
-64	7664	müəssir	
-65	7665	mığı	mığılar
-66	7666	məhsulsuz	
-67	7667	mənalılıq	mənalılığı
-68	7668	pirkal	pirkallar pırkal
-69	7669	qeyz	qeyzi qeyzinə qeyzə
-70	7670	qurtumlamaq	qurtumla qurtumlayıb
-71	7671	seladon	seladondan
-72	7672	tanıq	tanıqları tanıqların
-73	7673	tüfeylilik	tüfeyliliyi tüfeyliliyini
-74	7674	təng	
-75	7675	təsirsizlik	təsirsizliyi təsirsizliyini
-76	7676	çoxdanışan	
-77	7677	özgüvən	özgüvənimiz özgüvənini özgüvənlərini
-78	7678	ərəbşünaslıq	ərəbşünaslığın ərəbşünaslığının
-79	7679	bezikmək	bezikib
-80	7680	deaktivləşdirmək	deaktivləşdirir
-81	7681	yaylamaq	yaylama yaylasın yaylaya yaylayan yaylayır yaylayırlar yaylayırmış
-82	7682	ovlaq	ovlaqlarında ovlağı ovlağında
-83	7683	leksikoqraf	leksikoqraflar leksikoqrafların leksikoqrafı
-84	7684	povidlo	povidlodan povidlolar povidlosundan
-85	7685	ödlük	ödlüyü ödlüyün ödlüyə
-86	7686	üçüzlü	
-87	7687	fonoloji	
-88	7688	sözdəyişdirici	
-89	7689	tosqun	
-90	7690	revanşizm	
-91	7691	aqronomiya	
-92	7692	bənək	bənəklər
-93	7693	güz	güzə
-94	7694	kruk	kruku krukun
-95	7695	yağmurluq	yağmurluqlar yağmurluqlardan
-96	7696	misirşünaslıq	misirşünaslığı misirşünaslığın
-97	7697	hipotenuz	hipotenuzun
-98	7698	sərbəstdüşmə	sərbəstdüşmədə
-99	7699	itdirsəyi	itdirsəyini itdirsəyinin
-100	7700	maruni	marunilər marunilərin
+1	7601	smartfon	smartfonlar smartfonların smartfonu smartfonudur smartfonun
+2	7602	təhkiyə	təhkiyədə təhkiyənin təhkiyəsi təhkiyəsini
+3	7603	fotosərgi	fotosərgilər fotosərgini fotosərginin fotosərgisi fotosərgisinin fotosərgiyə
+4	7604	alicənab	alicənabdı alicənabdır alicənabdırlar alicənablar alicənablara alicənabları alicənabın
+5	7605	idarəedici	idarəedicilər idarəedicilərin idarəedicisi idarəedicisinin
+6	7606	dubl	dubla dublla dubllar dubllarla dublu
+7	7607	həmcins	həmcinsdir həmcinsi həmcinsimi həmcinslər həmcinsləri həmcinslərim həmcinslərimin həmcinslərinə həmcinsləriylə
+8	7608	mumiya	mumiyadır mumiyaları mumiyaların mumiyanı mumiyanın mumiyası mumiyasının
+9	7609	dissertant	dissertanta dissertantam dissertantdır dissertantlar dissertantlara dissertantların dissertantı dissertantıdır dissertantın
+10	7610	təsirləndirmək	
+11	7611	qüvvətləndirmək	qüvvətləndir qüvvətləndirdi qüvvətləndirdikdən qüvvətləndirdilər qüvvətləndirdiyini qüvvətləndirib qüvvətləndiribsə qüvvətləndirilir qüvvətləndirilmiş qüvvətləndirilməlidir qüvvətləndirilməsi qüvvətləndirilən qüvvətləndirir qüvvətləndirirdi qüvvətləndirmiş qüvvətləndirmişdilər qüvvətləndirmişdir qüvvətləndirmişlər qüvvətləndirməkdən qüvvətləndirməlidir qüvvətləndirməyə qüvvətləndirsin qüvvətləndirə qüvvətləndirən qüvvətləndirər qüvvətləndirərək
+12	7612	bitişmək	bitiş bitişdi bitişdik bitişdikdən bitişdirildi bitişdirilmə bitişdirilməmiş bitişdirilməz bitişdirilə bitişdirilən bitişdirir bitişdirsən bitişdirən bitişdiyi bitişdiyindən bitişib bitişir bitişirdi bitişirdilər bitişirlər bitişirsə bitişmir bitişmiş bitişmişdir bitişmişlər bitişmə bitişmələr bitişmələri bitişmələrin bitişməməsi bitişmənin bitişməsi bitişməsindən bitişməsinin bitişməsinə bitişməyə bitişməz bitişən bitişərək
+13	7613	doğmalıq	doğmalıqdır doğmalıqdırsa doğmalıqla doğmalığa doğmalığı doğmalığıdır doğmalığını
+14	7614	kvadratkilometr	kvadratkilometrdir kvadratkilometri kvadratkilometrə
+15	7615	kursant	kursantla kursantlar kursantlarla kursantları kursantların kursantlarının kursantı kursantın
+16	7616	narahatedici	narahatedicidir
+17	7617	detonasiya	detonasiyaya
+18	7618	nakam	nakama nakamdır nakamlar nakamın
+19	7619	dombalaq	
+20	7620	heysiyyət	heysiyyəti heysiyyətidir heysiyyətini heysiyyətinə heysiyyətlə heysiyyətlərini
+21	7621	məzə	məzədir məzədən məzələr məzələrdir məzələrdən məzələri məzəm məzəmdə məzəmə məzən məzəni məzəniz məzəsi məzəsindən məzəyə
+22	7622	tütək	tütəkdir tütəkdə tütəkdəki tütəyi tütəyin tütəyində tütəyini
+23	7623	rentabelli	rentabellidir
+24	7624	alça	alçadan alçadır alçalar alçalara alçanı alçanın alçası alçaya
+25	7625	adaş	adaşlar adaşlardan adaşları adaşlarımın adaşlarından adaşı adaşım adaşımdır adaşın adaşına adaşını adaşınız
+26	7626	çıxartdırmaq	çıxartdıra çıxartdıracağıq çıxartdıran çıxartdıranda çıxartdırar çıxartdıraram çıxartdıraraq çıxartdırdı çıxartdırdım çıxartdırdıq çıxartdırdığı çıxartdırması çıxartdırmış çıxartdırmışdı çıxartdırsın çıxartdırıb çıxartdırılmışdı çıxartdırım çıxartdırır çıxartdırırlar
+27	7627	meteorit	meteoritdi meteoritdir meteoriti meteoritidir meteoritin meteoritlə meteoritlər meteoritlərdir meteoritlərdə meteoritlərin meteoritlərlə
+28	7628	dirçəltmək	dirçəltməklə dirçəltməyə
+29	7629	alpinist	alpinistlə alpinistlər alpinistlərdir alpinistlərin alpinistlərə
+30	7630	diplomlu	diplomlular diplomlularla diplomluları diplomlunun
+31	7631	məşvərətçi	məşvərətçilər məşvərətçilərdən məşvərətçilərin məşvərətçimiz məşvərətçisi məşvərətçiyə
+32	7632	qaşımaq	qaşıdı qaşıdım qaşıdıq qaşıdıqda qaşımaqdan qaşımasını qaşımayıblar qaşımağa qaşımır qaşımış qaşırlar qaşısın qaşıyan qaşıyaraq qaşıyardım qaşıyıb qaşıyın qaşıyır qaşıyırlar qaşıyırsa
+33	7633	moratorium	moratoriuma moratoriumu moratoriumun
+34	7634	videomaterial	videomaterialda videomateriallar videomateriallarla videomaterialların videomaterialı videomaterialında
+35	7635	dartıcı	dartıcıları
+36	7636	biçənək	biçənəkdən biçənəklər biçənəklərdir biçənəklərdə biçənəklərdən biçənəkləri biçənəklərin biçənəklərinin biçənəklərə biçənəyi biçənəyin biçənəyini
+37	7637	kupça	kupçası
+38	7638	ikigünlük	
+39	7639	dözümsüz	dözümsüzdür dözümsüzdürlər dözümsüzük
+40	7640	məddah	məddahla məddahlar məddahlara məddahları məddahların məddahı
+41	7641	aşkarlıq	aşkarlıqda aşkarlığı aşkarlığın aşkarlığına
+42	7642	qürub	qüruba qürubda qürubdan qürublarına qürubu qürubudur qürubun qürubunda qürubundan qürubunu qürubunun
+43	7643	qatışıq	qatışıqdan qatışıqlar qatışıqlardan qatışıqlarla qatışıqları qatışıqlarında qatışıqlarından qatışıqlarının qatışığı qatışığın qatışığına qatışığında qatışığından qatışığının
+44	7644	daşqalaq	daşqalaqdan daşqalaqla
+45	7645	nisgil	nisgili nisgilini nisgiliyəm nisgillə
+46	7646	bəstəkarlıq	bəstəkarlıqdır bəstəkarlıqla
+47	7647	tövr	tövrdür tövrlə tövrü tövrünü
+48	7648	bağlatdırmaq	bağlatdıra bağlatdıracağını bağlatdıran bağlatdıraraq bağlatdırardınız bağlatdırdı bağlatdırdılar bağlatdırdıq bağlatdırmamış bağlatdırması bağlatdırmağa bağlatdırsa bağlatdırıb bağlatdırıblar bağlatdırıbmış bağlatdırılması bağlatdırılıb bağlatdırır bağlatdırırdı bağlatdırırıq
+49	7649	yolçuluq	yolçuluqda yolçuluqdan yolçuluqdur yolçuluqlar yolçuluqlara yolçuluqları yolçuluqların yolçuluğa yolçuluğu yolçuluğudur yolçuluğumuzu yolçuluğun yolçuluğuna yolçuluğunda
+50	7650	təhqiqatçı	təhqiqatçılar təhqiqatçının təhqiqatçısı təhqiqatçıya
+51	7651	fərari	fəraridir fəraridən fərarilər fərarilərdən fərariləri fərarilərin fərarilərini fərarilərlə fərarinin fərarisini fərarisən fərariyə
+52	7652	təəssübkeş	təəssübkeşdirlər təəssübkeşdən təəssübkeşi təəssübkeşinin təəssübkeşləri təəssübkeşlərindən təəssübkeşlərindənsiniz təəssübkeşlərini təəssübkeşlərinin təəssübkeşlərinə
+53	7653	gimnast	gimnastdır gimnastlar gimnastlardır gimnastları gimnastlarının gimnastlarıyla gimnastı gimnastıdır gimnastımız
+54	7654	azğınlıq	azğınlıqdır azğınlıqla azğınlıqlara azğınlıqlardan azğınlıqları azğınlığa azğınlığı azğınlığın azğınlığına azğınlığından azğınlığını
+55	7655	eynilik	eyniliklə eyniliyi eyniliyidir eyniliyini eyniliyə
+56	7656	insafsızlıq	insafsızlıqdı insafsızlıqdır insafsızlıqla insafsızlığı insafsızlığın
+57	7657	dönük	dönükdü dönükdür dönüklər dönüklərdir dönüklərdən dönükləri dönüklərin dönüklərinin
+58	7658	dalğıc	dalğıcdan dalğıcdır dalğıcdırlar dalğıclar dalğıclardan dalğıclardandırlar dalğıcları dalğıclarım dalğıcların dalğıcı dalğıcın dalğıcının
+59	7659	müdirlik	müdirliyi müdirliyindən müdirliyinin müdirliyinə
+60	7660	leksik	
+61	7661	qəlyan	qəlyanda qəlyandan qəlyanla qəlyanlar qəlyanların qəlyanlarını qəlyanı qəlyanın qəlyanını
+62	7662	dəbdəbə	dəbdəbədən dəbdəbənin dəbdəbəsi dəbdəbəsinə dəbdəbəyə
+63	7663	təhqiredici	təhqiredicidir
+64	7664	sevincək	
+65	7665	lənətli	lənətlidir
+66	7666	təbəqələşmə	təbəqələşmənin təbəqələşməsi
+67	7667	fitrət	fitrətdə fitrəti fitrətin fitrətində fitrətindən fitrətinə
+68	7668	qovğa	qovğada qovğadadır qovğadan qovğalar qovğalara qovğalarda qovğalardan qovğaları qovğaların qovğalarına qovğalarının qovğamız qovğanın qovğası qovğasına qovğasının qovğaya
+69	7669	abırlı	abırlıdır
+70	7670	narkomanlıq	narkomanlıqla narkomanlığa narkomanlığın
+71	7671	plyonka	plyonkadan plyonkalar plyonkalarla plyonkaların plyonkalarını plyonkanın
+72	7672	quduzluq	quduzluqdan quduzluğa quduzluğu quduzluğun
+73	7673	bolşevizm	bolşevizmi bolşevizmin bolşevizmlə bolşevizmə
+74	7674	kalon	kalona kalonda kalondakı kalonun kalonunda
+75	7675	etalon	etalonla etalonların etalonu etalonudur etalonunun
+76	7676	anemiya	anemiyadan anemiyadır anemiyalardan anemiyanın anemiyaya
+77	7677	təpəlik	təpəlikdir təpəlikdə təpəliklər təpəliklərdə təpəliklərdən təpəlikləri təpəliklərlə təpəliyi təpəliyin
+78	7678	maşinist	maşinistdən maşinisti maşinistin maşinistlə maşinistlər maşinistlərdən maşinistlərlə
+79	7679	araşdırıcı	araşdırıcıdır araşdırıcılar araşdırıcıları araşdırıcıların araşdırıcısı araşdırıcısıdır araşdırıcısıyam
+80	7680	toksik	toksikdir toksiki
+81	7681	təminatlı	təminatlıdır
+82	7682	pud	puda pudca puddur pudu
+83	7683	şofer	şoferi şoferin şoferinin şoferinə şoferlər şoferləri şoferlərindən şoferlərini
+84	7684	defisit	defisitdir defisiti defisitidir defisitin defisitindən defisitini defisitinin defisitlə
+85	7685	fərasət	fərasətdir fərasətdirmi fərasəti fərasətidir fərasətin fərasətini fərasətinə fərasətlə
+86	7686	kal	kala kalam kalasan kalca kaldı kaldılar kaldır kaldırdı kalsa kalı kalım kalın kalındı
+87	7687	yəhudilik	yəhudilikdə yəhudilikdəki yəhudilikdən yəhudiliklə yəhudiliyi yəhudiliyin yəhudiliyə
+88	7688	turbin	turbindən turbini turbinin turbinlə turbinlər turbinləri turbinlərin turbinlərə
+89	7689	duyuq	
+90	7690	baxımsızlıq	baxımsızlıqdan baxımsızlıqdır baxımsızlıqla
+91	7691	direktiv	direktivi direktivin direktivlə direktivlər direktivləri direktivlərini direktivlərlə direktivlərə
+92	7692	aksiom	aksioma aksiomadır aksiomdur aksiomlar aksiomları aksiomu
+93	7693	dəmiryolçu	dəmiryolçular dəmiryolçulara dəmiryolçuları dəmiryolçuların dəmiryolçularının dəmiryolçusu
+94	7694	milliyyətçilik	milliyyətçiliklə milliyyətçiliyi milliyyətçiliyin milliyyətçiliyini milliyyətçiliyinin milliyyətçiliyinə milliyyətçiliyə
+95	7695	doluşmaq	doluş doluşa doluşan doluşaraq doluşdu doluşdular doluşdurulmasını doluşmalıdır doluşması doluşmaz doluşmuş doluşmuşdu doluşsa doluşsunlar doluşub doluşublar doluşur doluşurlar doluşursunuz
+96	7696	eşelon	eşelonda eşelonla eşelonlara eşelonlarında eşelonlarındakı eşelonu eşelonunda eşelonundakı eşelonundan
+97	7697	alışqan	alışqandan alışqanla alışqanlar alışqanlardan alışqanların alışqanı alışqanın alışqanına
+98	7698	talançı	talançılar talançılara talançılardan talançıları talançıların talançının
+99	7699	alçaldıcı	
+100	7700	badə	badələri badəni badəsini

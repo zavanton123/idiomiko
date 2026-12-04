@@ -1,38 +1,100 @@
-1	8301	çevirgəc	
-2	8302	çeçencə	
-3	8303	çinşünaslıq	çinşünaslığının
-4	8304	çisələmək	çisəmək
-5	8305	çoxoyunçulu	
-6	8306	çoxyerli	
-7	8307	çözələmək	çözələməyə
-8	8308	öksə	öksəsi
-9	8309	ölət	ölətlərə
-10	8310	özünəhörmət	
-11	8311	idman zalı	idman zalı
-12	8312	ikitərəflisimmetriyalılar	
-13	8313	istilikölçən	
-14	8314	iyirmi altı	altı iyirmi
-15	8315	iyirmi üç	iyirmi üç
-16	8316	işıq ili	ili işıq
-17	8317	şar-şar	
-18	8318	şifrləmək	
-19	8319	əlil arabası	arabası əlil
-20	8320	əmanət kassası	kassası əmanət
-21	8321	əqli mülkiyyət	mülkiyyət əqli
-22	8322	ərteş	
-23	8323	əcza	
-24	8324	əhli-kamal	
-25	8325	əhli-səlib	
-26	8326	əhli-sənət	
-27	8327	əhli-zövq	
-28	8328	əks-əlaqə	
-29	8329	əldəyməmiş	
-30	8330	əlçatım	əlçatımı
-31	8331	əzimət	
-32	8332	tələk	tələyə
-33	8333	pətə	pətəyə
-34	8334	alışqa	alışqandan alışqanı alışqanın
-35	8335	dəllə	dəlləyə
-36	8336	təmr	təmrini
-37	8337	yelkə	yelkəndə yelkəndən yelkəni yelkənin yelkənə
-38	8338	nağarmaq	nağaralar nağaran
+1	8301	bozumtul	bozumtuldan bozumtuldur
+2	8302	müstəbid	müstəbiddir müstəbidi müstəbidlər müstəbidlərin müstəbidə
+3	8303	rezidensiya	rezidensiyanın rezidensiyası rezidensiyasıdır rezidensiyasına rezidensiyasında rezidensiyasının rezidensiyaya
+4	8304	didişmək	didişdirir didişdirmək didişdirməyi didişir didişirdi didişirdilər didişirik didişirlər didişmə didişmədən didişməkdə didişmələr didişmələrdə didişmələri didişmələrin didişmələrə didişməsi didişməsidir didişməyə didişən
+5	8305	talisman	talismandır talismanı talismanıdır talismanım talismanın
+6	8306	tundra	tundrada tundradır
+7	8307	muştuluq	muştuluğa muştuluğu muştuluğumu muştuluğunu
+8	8308	professionallıq	professionallıqla professionallığı professionallığın professionallığına
+9	8309	həna	hənadan hənanın
+10	8310	qönçə	qönçədir qönçədəki qönçələr qönçələrdə qönçələri qönçələrin qönçələrindən qönçələrini qönçələrinin qönçəni qönçənin qönçəsi qönçəsini qönçəsinin qönçəsinə
+11	8311	vint	vintdən vinti vintin vintindən vintinin vintinə vintlə vintlər vintləri vintləridir vintlərin vintlərindən vintlərini vintlərlə vintə
+12	8312	reseptor	reseptorlar reseptorlara reseptorlarla reseptorlarmı reseptorları reseptorların reseptorlarının reseptoru
+13	8313	yaba	yabalar yaban yabanın yabası yabaya yabayla
+14	8314	əldəqayırma	əldəqayırması
+15	8315	paradiqma	paradiqmadan paradiqmadır paradiqmalar paradiqmaların paradiqmanın paradiqması paradiqmasıdır paradiqmaya
+16	8316	zirək	zirəkdirlər zirəyə
+17	8317	qayış	qayışa qayışdan qayışla qayışlar qayışlarda qayışlarla qayışları qayışların qayışı qayışımın qayışın qayışına qayışının
+18	8318	bədəvi	bədəvilər
+19	8319	tembr	tembri tembrini tembrinə
+20	8320	məchul	məchula məchuldur məchullar məchulu məchulun məchulunda
+21	8321	mistika	mistikadan mistikadır mistikası mistikasıdır mistikasını mistikaya
+22	8322	ovsunlamaq	ovsunla ovsunladı ovsunladıqlarını ovsunlama ovsunlamaları ovsunlamalıydı ovsunlamağa ovsunlamışdı ovsunlanmış ovsunlanmışdır ovsunlanırmış ovsunlasınlar ovsunlaya ovsunlayacaq ovsunlayacaqsınız ovsunlayan ovsunlayaraq ovsunlayıb ovsunlayır ovsunlayırdı
+23	8323	külliyyat	külliyyata külliyyatda külliyyatdır külliyyatlar külliyyatları külliyyatlarının külliyyatı külliyyatıdır külliyyatın külliyyatına külliyyatında külliyyatından külliyyatını külliyyatının
+24	8324	şırım	şırımdır şırımla şırımlar şırımlarla şırımı
+25	8325	fərli	fərlidir
+26	8326	lərzə	lərzəyə
+27	8327	unikallıq	unikallığı
+28	8328	loqotip	loqotipdir loqotipi loqotipidir loqotipini loqotiplə loqotiplər
+29	8329	dinamiklik	dinamikliklə dinamikliyi dinamikliyini dinamikliyinə
+30	8330	dağıdıcılıq	dağıdıcılıqdır dağıdıcılıqla dağıdıcılığa dağıdıcılığı
+31	8331	günahsızlıq	günahsızlığı günahsızlığımı günahsızlığını günahsızlığının
+32	8332	dərrakə	dərrakədə dərrakən dərrakənin dərrakəniz dərrakəsi dərrakəsində dərrakəsindən dərrakəsini dərrakəsinin dərrakəsinə dərrakəyə
+33	8333	aviabilet	aviabiletin aviabiletlər aviabiletlərin aviabiletlərlə
+34	8334	sıfr	sıfra sıfrın
+35	8335	konservləşdirmək	konservləşdirib konservləşdirilib konservləşdirilir konservləşdirilirdi konservləşdirilmiş konservləşdirilmədə konservləşdirilməmiş konservləşdirilməsi konservləşdirilməsində konservləşdirir konservləşdirirdilər konservləşdirmə konservləşdirmədə konservləşdirmənin konservləşdirməyi konservləşdirməyə konservləşdirən konservləşdirərkən
+36	8336	xəngəl	xəngəldir xəngəli
+37	8337	hərəmxana	hərəmxanalar hərəmxananı hərəmxananın hərəmxanası hərəmxanasına hərəmxanasında hərəmxanasındaca hərəmxanasındakı hərəmxanaya
+38	8338	laqun	laqundur laqunla laqunlar laqunlarda laqunu laqunun
+39	8339	göysatan	göysatanla göysatanları göysatanların göysatanın
+40	8340	faizsiz	
+41	8341	hərif	hərifdir hərifin hərifləri
+42	8342	bəm	bəmdə bəmdən bəmi bəminə bəmə
+43	8343	kadastr	kadastrı kadastrının
+44	8344	kvars	kvarsa kvarsdan kvarsdır kvarsla kvarslardan kvarsı kvarsın kvarsının
+45	8345	şarşəkilli	şarşəkillidir
+46	8346	hürr	hürrdür hürrü hürrün hürrəm hürrəmlə
+47	8347	küsülü	küsülüdür küsülüdürlər küsülülər küsülülərin küsülüyük küsülüyəm
+48	8348	rouminq	rouminqdə rouminqə
+49	8349	ostan	ostana ostanda ostandan ostanlar ostanlara ostanları ostanların ostanlarındadır ostanlarından ostanlarının ostanı ostanın ostanında ostanındakı ostanının
+50	8350	övrət	övrəti övrətim övrətimdir övrətimi övrətimin övrətin övrətini övrətinin övrətlər övrətlərdən övrətləri övrətlərimizin övrətlərində övrətlərindən övrətlərini övrətlərinə
+51	8351	qıvrım	qıvrımdan qıvrımdır qıvrımla qıvrımlar qıvrımlarda qıvrımlardan qıvrımlarla qıvrımları qıvrımların qıvrımlarında qıvrımlarını qıvrımı qıvrımın
+52	8352	göyümtül	göyümtüldür göyümtüldürsə
+53	8353	sulfid	sulfiddir sulfidin sulfidlə sulfidlər sulfidlərin sulfidlərlə
+54	8354	sahur	sahura sahurda sahurdur
+55	8355	kif	kifdir kifdən kifi kifin kifində kiflə kiflənmiş kiflər kiflərdə
+56	8356	tikiliş	tikilişi tikilişində tikilişinə
+57	8357	cilov	cilova cilovda cilovdan cilovlar cilovları cilovu cilovun cilovundan cilovunu
+58	8358	şirk	şirkdir şirkdirsə şirkdən şirki şirkin şirklə şirkə
+59	8359	karandaş	karandaşla karandaşlar karandaşlardan karandaşlarla karandaşları karandaşlarım karandaşların karandaşı karandaşın karandaşından
+60	8360	moruq	moruqda moruqdan moruqla moruqları moruğu moruğun moruğunun
+61	8361	protez	protezdir protezlə protezlər protezləri protezlərlə
+62	8362	velosipedçi	velosipedçidir velosipedçilər velosipedçilərlə velosipedçimiz velosipedçisi velosipedçisidir
+63	8363	yengə	yengədən yengələr yengəmi yengən yengəni yengəsi yengəsinin yengəsinə yengəyə
+64	8364	boyunduruq	boyunduruqdan boyunduruqları boyunduruğa boyunduruğu boyunduruğudur boyunduruğumu boyunduruğun boyunduruğuna boyunduruğunda boyunduruğundan boyunduruğunu
+65	8365	kinofilm	kinofilmdə kinofilmlər kinofilmlərdə kinofilmlərdəki kinofilmlərin kinofilmlərə
+66	8366	natura	naturada naturadan naturadır naturayla
+67	8367	linza	linzadan linzadır linzalar linzalarla linzaların linzanın
+68	8368	xarizma	xarizması xarizmasına xarizmasını xarizmasının xarizmasıyla
+69	8369	alçaqlıq	alçaqlıqda alçaqlıqdan alçaqlıqdı alçaqlıqdır alçaqlıqlar alçaqlıqlarına alçaqlıqlarında alçaqlığa alçaqlığı alçaqlığın alçaqlığından alçaqlığını
+70	8370	şaxtaçı	şaxtaçılar şaxtaçılara şaxtaçıları şaxtaçıların şaxtaçının
+71	8371	vaza	vazada vazadakı vazalar vazalara vazalarda vazalarla vazaları vazaların vazalarındakı vazalarının vazanı vazanın vazası vazasında vazaya
+72	8372	maldar	maldarlar maldarları
+73	8373	avantüra	avantüradır avantürası avantürasını avantürasının avantüraya
+74	8374	lobbiçi	lobbiçilər lobbiçiləri lobbiçilərin lobbiçilərinin lobbiçilərlə lobbiçisi
+75	8375	videorolik	videorolikdə videorolikdən videoroliki videorolikin videoroliklə videoroliklərdən videorolikə
+76	8376	zarafatcıl	zarafatcılam zarafatcıldır zarafatcılları
+77	8377	necəlik	necəliyi necəliyindən necəliyini necəliyinin
+78	8378	improvizə	improvizələr improvizələri improvizələrlə improvizələrə
+79	8379	balıqqulağı	balıqqulaqları balıqqulaqlarından balıqqulaqlarını balıqqulaqlarının balıqqulağıdan balıqqulağılarla balıqqulağıları balıqqulağılarından balıqqulağına balıqqulağında balıqqulağından balıqqulağını balıqqulağının balıqqulağıyla
+80	8380	rəzillik	rəzillikdən rəzilliklə rəzillikləri rəzilliklərin rəzilliyin rəzilliyə
+81	8381	donos	donoslar
+82	8382	tərsanə	tərsanədə tərsanənin tərsanəsi
+83	8383	konvoy	konvoya konvoyla konvoyların konvoyu konvoyun konvoyuna
+84	8384	xums	xumsu xumsun xumsunu
+85	8385	istedadsız	istedadsızdır istedadsızdırlar istedadsızlar istedadsızlardan istedadsızlardır istedadsızları istedadsızların istedadsızsan istedadsızın
+86	8386	idxalçı	idxalçılar idxalçılara idxalçıları idxalçısı idxalçısıdır idxalçısından
+87	8387	leqallaşdırmaq	
+88	8388	heykəlcik	heykəlciklər heykəlciklərdir heykəlcikləri heykəlciklərlə heykəlciyi
+89	8389	zəncirləmək	zəncirləmə zəncirləmədə zəncirləmələr zəncirləmələrin zəncirləməsini zəncirləməyi zəncirləməyin zəncirləməyə zəncirləndi zəncirləndiklərini zəncirləndilər zəncirləndiyi zəncirlənib zəncirlənir zəncirlənmiş zəncirlənmişdilər zəncirlənmişdir zəncirlənmişlər zəncirlənmədiyi zəncirlənməsi zəncirlənsə zəncirlənərək zəncirləsinlər zəncirləyib zəncirləyin zəncirləyir zəncirləyən zəncirləyəndə zəncirləyərək
+90	8390	vegetasiya	vegetasiyanın vegetasiyası
+91	8391	budamaq	budama budamanı budamaqla budamasından budamağa budandıqda budandığı budanma budanmadan budanmadır budanmalıdır budanmanı budanması budanmasına budanmayan budanıb budanılan budanın budanır budat budaya budayanları budayardı budayasan budayır
+92	8392	tənək	tənəkdə tənəkdən tənəklər tənəklərdə tənəkləri tənəklərin tənəklərində tənəklərinin tənəkə tənəyi tənəyin tənəyində tənəyindən tənəyini tənəyinin tənəyinə tənəyə
+93	8393	sərtləşdirmək	
+94	8394	şöhrətlənmək	şöhrətləndi şöhrətləndir şöhrətləndirdi şöhrətləndiriblər şöhrətləndirilməsi şöhrətləndirir şöhrətləndirirdi şöhrətləndirmiş şöhrətləndirmişdir şöhrətləndirməsi şöhrətləndirməyə şöhrətləndirə şöhrətləndirəcək şöhrətləndirən şöhrətləndiyini şöhrətlənib şöhrətlənir şöhrətlənmiş şöhrətlənmişdi şöhrətlənmişdir şöhrətlənməsi şöhrətlənməsində şöhrətlənməsinə şöhrətlənməyimin şöhrətlənən şöhrətlənərdi
+95	8395	sallaq	sallaqdır
+96	8396	hemoqlobin	hemoqlobini hemoqlobinin hemoqlobinlə
+97	8397	mülayimləşmək	mülayimləşdi mülayimləşdirir mülayimləşdirmək mülayimləşdirməyə mülayimləşdirərək mülayimləşib mülayimləşir mülayimləşmiş mülayimləşmişdir mülayimləşmə mülayimləşmənin mülayimləşməsi mülayimləşməsində mülayimləşməyə mülayimləşməyəcəyi mülayimləşəcək mülayimləşəcəyi mülayimləşən
+98	8398	yararlılıq	yararlılığı
+99	8399	avropalaşmaq	avropalaşacaq avropalaşan avropalaşana avropalaşdıqları avropalaşdıqlarına avropalaşdırmaq avropalaşdırmış avropalaşdırıldı avropalaşdırılması avropalaşdırırsan avropalaşma avropalaşmanı avropalaşmanın avropalaşmaqdan avropalaşması avropalaşmağa avropalaşmağı avropalaşmış avropalaşsın avropalaşır avropalaşırıq
+100	8400	senzor	senzorla senzorlar senzorlarla senzorları senzorların senzoru
