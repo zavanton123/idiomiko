@@ -39,8 +39,8 @@ import com.idiomiko.core.ui.theme.AppText
 
 /**
  * The end of the bars: the avatar when signed in, a person in a circle when not, opening the account menu
- * with the account, Subscribe while the account has no subscription, the plans on a phone, the settings, exporting
- * the user's data and About, and signing out when signed in.
+ * with the account, the settings, exporting the user's data, the plans on a phone, Subscribe while the account has
+ * no subscription, and About, and signing out when signed in.
  */
 @Composable
 internal fun AccountMenuButton(badge: AccountBadge?, onNavigate: (Route) -> Unit) {
@@ -67,6 +67,10 @@ internal fun AccountMenuButton(badge: AccountBadge?, onNavigate: (Route) -> Unit
             AppDivider()
             if (badge != null) AppMenuItem(text = { Text(tr("Account")) }, onClick = { open = false; badge.open() })
             else AppMenuItem(text = { Text(tr("Sign in")) }, onClick = { go(Route.Account) })
+            AppMenuItem(text = { Text(tr("Settings")) }, onClick = { go(settings) })
+            AppMenuItem(text = { Text(tr("Export my data")) }, onClick = { go(Route.ExportData) }, modifier = Modifier.testTag("account-menu-export"))
+            // The wide bar has Plans among its tabs; a phone's are in this menu.
+            if (LocalWindowWidth.current.isCompact) AppMenuItem(text = { Text(tr("Plans")) }, onClick = { go(Route.Plans) }, modifier = Modifier.testTag("account-menu-plans"))
             badge?.subscribeUrl?.let { url ->
                 AppMenuItem(
                     text = { Text(tr("Subscribe"), color = MaterialTheme.colorScheme.primary) },
@@ -74,10 +78,6 @@ internal fun AccountMenuButton(badge: AccountBadge?, onNavigate: (Route) -> Unit
                     modifier = Modifier.testTag("account-menu-subscribe"),
                 )
             }
-            // The wide bar has Plans among its tabs; a phone's are in this menu.
-            if (LocalWindowWidth.current.isCompact) AppMenuItem(text = { Text(tr("Plans")) }, onClick = { go(Route.Plans) }, modifier = Modifier.testTag("account-menu-plans"))
-            AppMenuItem(text = { Text(tr("Settings")) }, onClick = { go(settings) })
-            AppMenuItem(text = { Text(tr("Export my data")) }, onClick = { go(Route.ExportData) }, modifier = Modifier.testTag("account-menu-export"))
             AppMenuItem(text = { Text(tr("About")) }, onClick = { go(Route.About) })
             if (badge != null) {
                 AppDivider()

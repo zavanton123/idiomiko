@@ -170,7 +170,7 @@ class AppTopBarTest {
         setContent {
             MaterialTheme {
                 ProvideWindowWidth {
-                    CompositionLocalProvider(LocalAccountBadge provides AccountBadge("ana@example.com", null, picture = null) {}) {
+                    CompositionLocalProvider(LocalAccountBadge provides AccountBadge("ana@example.com", null, picture = null, subscribeUrl = "https://idiomiko.com/checkout") {}) {
                         AccountMenuButton(LocalAccountBadge.current, onNavigate = { visited += it })
                     }
                 }
@@ -178,6 +178,9 @@ class AppTopBarTest {
         }
         onNodeWithTag("account-avatar").performClick()
         waitUntil(timeoutMillis = 5_000) { onAllNodesWithTag("account-menu").fetchSemanticsNodes().isNotEmpty() }
+        val order = listOf("Account", "Settings", "Export my data", "Plans", "Subscribe", "About", "Sign out")
+        val tops = order.map { onNodeWithText(it).fetchSemanticsNode().boundsInRoot.top }
+        assertEquals(tops.sorted(), tops, "Plans and Subscribe come just above About")
         onNodeWithTag("account-menu-plans").performClick()
         assertEquals(listOf<Route>(Route.Plans), visited)
     }
