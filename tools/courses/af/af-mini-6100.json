@@ -1,0 +1,226 @@
+{
+  "id": "af-mini-6100",
+  "rankUpTo": 6100,
+  "level": "C1",
+  "title": "Die heelal en die sterre",
+  "description": "Ten standalone texts about the night sky and the people who study it: columns, interviews, letters and diaries on astronomers old and new, meteorites, a weather balloon, a radio stargazing programme, space medicine, light pollution, a telescope shop and a night tour of a zoo.",
+  "topic": "The universe and the stars",
+  "names": [
+    "Annelise",
+    "Brink",
+    "Babilon",
+    "Tycho",
+    "Brahe",
+    "Bologna",
+    "Italië",
+    "Cassini",
+    "Vusi",
+    "Sekgobela",
+    "Johannesburg",
+    "Hlengiwe",
+    "Sutherland",
+    "Melkweg",
+    "Ayabonga",
+    "Mthethwa",
+    "Hoba",
+    "Namibië",
+    "Mars",
+    "Suider",
+    "Afrika",
+    "Carina",
+    "Jansen",
+    "Vrystaat",
+    "Petra",
+    "Kgomotso",
+    "Bontle",
+    "Cele",
+    "Londen",
+    "Sarah",
+    "Siya",
+    "Lindo",
+    "Nicolene",
+    "Kotzé",
+    "Kaapstad",
+    "Ewald",
+    "Bekker",
+    "Pretoria",
+    "Europa",
+    "Jaco",
+    "Strydom",
+    "Heidi",
+    "Hirschfeld",
+    "Klaus",
+    "Duitsland",
+    "Mias",
+    "Lourens",
+    "Seinheuwel",
+    "Tafelberg",
+    "Lukhanyo",
+    "Khoza"
+  ],
+  "lessons": [
+    {
+      "title": "Die eerste mense wat die hemel gemeet het",
+      "summary": "A planetarium lecturer's column on the long history of astronomy: Babylonian records in cuneiform, inaccurate old tables, the alchemist who was also an astronomer, a king's patronage, a meridian line in a basilica that draws pilgrims, a portrait of Tycho Brahe and the question whether stargazers are believers or agnostics.",
+      "newWords": [
+        "astronoom",
+        "wigskrif",
+        "onjuis",
+        "aaneenskakeling",
+        "alchemis",
+        "begunstiging",
+        "basilika",
+        "bedevaart",
+        "beeltenis",
+        "agnosties"
+      ],
+      "text": "Annelise Brink gee al twintig jaar lank praatjies onder die koepel van 'n planetarium. In hierdie rubriek skryf sy oor die lang geskiedenis van die sterrekunde.\n\nWanneer ek die ligte in die saal doof en die sterre bo die besoekers verskyn, vra ek altyd dieselfde vraag: wie was die eerste astronoom? Niemand ken sy naam nie. Ons weet net dat mense al duisende jare lank die hemel dophou en opskryf wat hulle sien.\n\nVan die oudste aantekeninge is in wigskrif op tablette van klei gedruk. In Babilon het priesters nag ná nag die loop van die maan en die planete aangeteken. Vir 'n leek lyk wigskrif soos die spore van klein voëls in nat grond, maar geleerdes kan dit vandag lees. Uit die wigskrif weet ons dat 'n astronoom in Babilon reeds kon voorspel wanneer die maan in die aarde se skaduwee sou verdwyn.\n\nNie alles wat hulle neergeskryf het, was reg nie. Baie van die ou tabelle is onjuis, en sommige voorspellings was heeltemal onjuis. Tog beïndruk die aaneenskakeling van waarnemings my elke keer. Geslag ná geslag het voortgebou op wat die vorige een gesien het, en sonder daardie lang aaneenskakeling van geduldige nagte sou die wetenskap nooit ontstaan het nie.\n\nEeue later was die grens tussen wetenskap en towery nog vaag. Dieselfde man kon bedags as alchemis probeer om lood in goud te verander en snags as astronoom die sterre meet. Die bekende Deense astronoom Tycho Brahe het self ook in sy kelder as alchemis gewerk. Hy kon sy werk net doen danksy die begunstiging van die koning, wat hom 'n hele eiland met 'n sterrewag gegee het. Sonder sulke begunstiging het min geleerdes destyds 'n kans gehad. In my kantoor hang 'n beeltenis van Tycho. Op die beeltenis sien 'n mens sy neus van metaal: hy het 'n stuk van sy eie neus in 'n tweegeveg verloor.\n\nOok die kerk het 'n rol gespeel. In die vloer van 'n basilika in Bologna in Italië is in die sewentiende eeu 'n lang lyn van koper aangebring. Deur 'n gaatjie in die dak val die sonlig elke middag op die lyn, en so kon die astronoom Cassini die lengte van die jaar baie presies meet. Baie mense onderneem vandag 'n bedevaart na daardie basilika. Vir die meeste is dit 'n godsdienstige bedevaart; vir my, toe ek daar was, was dit 'n bedevaart van 'n ander soort.\n\nBesoekers vra my soms of 'n mens wat elke nag na die heelal kyk, gelowig of agnosties word. Ek ken 'n gelowige astronoom en ek ken 'n agnostiese astronoom. Albei word stil wanneer hulle 'n ver sterrestelsel sien.\n\nVrae:\nWaarop het die priesters in Babilon geskryf?\nHulle het in wigskrif op tablette van klei geskryf.\nWas al die ou tabelle juis?\nNee, baie van die ou tabelle is onjuis.\nWat beïndruk Annelise elke keer?\nDie aaneenskakeling van waarnemings deur geslag ná geslag beïndruk haar.\nHoe kon Tycho Brahe sy werk doen?\nHy kon dit doen danksy die begunstiging van die koning.\nWat het Cassini in die basilika gemeet?\nHy het die lengte van die jaar gemeet.\nWatter vraag vra besoekers soms vir Annelise?\nHulle vra of 'n mens wat na die heelal kyk, gelowig of agnosties word."
+    },
+    {
+      "title": "'n Nag in die Karoo met die kamera",
+      "summary": "A photographer's diary of a night on a Karoo farm: a four-by-four up a stony track, his wife lighting the fire, radishes from the farmer's wife, dishing up from the pot, the snow-white band of the Milky Way, long exposure times and a silence in which every sound becomes inaudible.",
+      "newWords": [
+        "viertrekvoertuig",
+        "buitenshuis",
+        "radys",
+        "vuurmaak",
+        "aanmaak",
+        "opskep",
+        "sneeuwit",
+        "beligtingstyd",
+        "onhoorbaar"
+      ],
+      "text": "Uit die dagboek van Vusi Sekgobela, 'n man uit Johannesburg wat foto's van die sterre neem.\n\nSaterdag. Hlengiwe en ek het vanoggend vroeg vertrek. Die laaste veertig kilometer na die plaas naby Sutherland was 'n slegte pad vol klippe, en sonder ons viertrekvoertuig sou ons nooit bo op die heuwel gekom het nie. Die viertrekvoertuig is vol: twee kameras, drie lense, komberse, kos en 'n swart pot. Ons gaan die nag buitenshuis deurbring. Hlengiwe sê dikwels dat ek meer buitenshuis slaap as in my eie bed, en sy is waarskynlik reg.\n\nDie boer se vrou het ons by die huis ontvang en vir ons 'n bos radyse uit haar tuin gegee. \"Hier groei die radyse lekker in die koue,\" het sy gesê. Ons het die radyse gewas en sommer so met sout geëet.\n\nToe die son sak, het ons by 'n plat klip bo-op die heuwel stilgehou. Vuurmaak is Hlengiwe se werk; sy kan met net een vuurhoutjie 'n vuur aan die brand kry, selfs in die wind. Ek is self nie goed met vuurmaak nie, maar ek kan pap aanmaak. Ek roer die mieliemeel stadig in die kookwater, sodat daar geen klonte kom nie; wie pap te vinnig wil aanmaak, eet later klonte. Terwyl die pap prut, stel ek die kameras op die driepoot op. Teen 7 uur kon Hlengiwe die pap en die vleis uit die pot opskep. Ons het by die vuur geëet en gewag dat die laaste lig uit die lug verdwyn.\n\nTeen 9 uur was die Melkweg 'n sneeuwit band van die een kant van die hemel tot die ander. In die stad sien 'n mens dit nooit nie; hier is die lug so skoon dat die band amper sneeuwit lyk, met donker wolke van stof daarin.\n\nDie geheim van foto's van die sterre is die beligtingstyd. Met 'n kort beligtingstyd van twintig sekondes bly die sterre klein, skerp kolletjies. Met 'n lang beligtingstyd van 'n uur draai die aarde onder die sterre deur, en elke ster word 'n lang lyn van lig. Ek het die hele nag met die beligtingstyd gespeel, terwyl Hlengiwe onder haar kombers na die vallende sterre gekyk het.\n\nWat my die meeste getref het, was die stilte. Die wind het gaan lê, en selfs die verkeer op die teerpad ver onder ons was onhoorbaar. 'n Jakkals het êrens gehuil, toe was alles weer stil. In die stad is daar altyd 'n byna onhoorbare geraas wat ons nie meer opmerk nie. Hier het ek my eie asem gehoor.\n\nSondag. Om 5 uur het Hlengiwe die vuur weer aangesteek en koffie gemaak. Toe sy vir ons die res van die kos opskep, het die son oor die heuwel opgekom.\n\nVrae:\nWaarom het Vusi en Hlengiwe 'n viertrekvoertuig nodig gehad?\nDie laaste veertig kilometer was 'n klipperige grondpad.\nWat het die boer se vrou vir hulle gegee?\nSy het vir hulle 'n bos radyse uit haar groentetuin gegee.\nWie se werk is vuurmaak?\nVuurmaak is Hlengiwe se werk; sy kan met een vuurhoutjie 'n vuur aan die brand kry.\nHoe moet 'n mens pap aanmaak?\n'n Mens moet die mieliemeel stadig in die kookwater roer, sodat daar geen klonte kom nie.\nHoe het die Melkweg gelyk?\nDit was 'n sneeuwit band van die een kant van die hemel tot die ander.\nWat gebeur met die sterre as die beligtingstyd lank is?\nElke ster word 'n lang lyn van lig.\nWat was onhoorbaar?\nDie verkeer op die teerpad ver onder hulle was onhoorbaar."
+    },
+    {
+      "title": "Klippe wat uit die hemel val",
+      "summary": "An interview with a geologist about meteorites: the iron meteorite at Hoba that hollowed out no crater, cobalt and molybdenum and their affinity for iron, lunar basalt, radon in a mine shaft, the epicentre of a mine tremor and a comprehensive catalogue of the country's meteorites.",
+      "newWords": [
+        "uithol",
+        "kobalt",
+        "molibdeen",
+        "affiniteit",
+        "basalt",
+        "mynskag",
+        "radon",
+        "episentrum",
+        "alomvattend"
+      ],
+      "text": "Ayabonga Mthethwa is 'n geoloog wat meteoriete bestudeer. Ons het met haar gesels oor klippe wat uit die ruimte op die aarde val.\n\nWaar het u belangstelling in meteoriete begin?\n\"As kind het ek saam met my pa na die groot meteoriet by Hoba in Namibië gegaan. Dit weeg meer as sestig ton en is die grootste stuk yster wat nog ooit op die aarde gevind is. Die vreemde is dat dit geen krater uitgehol het nie. Die meeste mense verwag dat so 'n swaar klip 'n diep gat sou uithol, maar dit het waarskynlik teen 'n plat hoek neergekom en stadig genoeg geval om nie die grond uit te grawe nie.\"\n\nWaaruit bestaan so 'n meteoriet?\n\"Hoofsaaklik uit yster en nikkel, met 'n bietjie kobalt. Wanneer ons dit ontleed, kry ons ook spore van ander metale, soos molibdeen. Kobalt en molibdeen het 'n sterk affiniteit vir yster. Toe die aarde jonk en warm was, het die swaar yster na die kern gesak, en weens daardie affiniteit het baie van die kobalt en die molibdeen saamgegaan. Daarom is die aarde se kors arm aan molibdeen, terwyl 'n ystermeteoriet ons wys hoe die kern van 'n planeet lyk.\"\n\nKom alle meteoriete van asteroïdes?\n\"Nie almal nie. 'n Paar het van die maan en van Mars gekom. Die donker kolle wat ons op die maan sien, is groot vlaktes van basalt, lawa wat lank gelede gestol het. As ons in 'n meteoriet presies dieselfde basalt kry as in die monsters wat ruimtevaarders van die maan teruggebring het, weet ons waar dit vandaan kom. Basalt is ook die algemeenste gesteente onder ons eie oseane.\"\n\nU het ook in die myne gewerk.\n\"Ja, ek het my loopbaan in 'n goudmyn begin. Op 'n kilometer diep in 'n mynskag sien jy die aarde se geskiedenis in lae. Maar 'n mynskag het sy gevare. Een daarvan is radon, 'n gas wat jy nie kan sien of ruik nie. Radon ontstaan uit uraan in die rots en versamel in die tonnels. Daarom moet daar dag en nag vars lug in elke mynskag ingeblaas word. Ek het ook 'n aardbewing in die myn beleef. Die episentrum was net 'n paar kilometer van ons af, en die hele tonnel het geskud. Gelukkig is niemand beseer nie.\"\n\nWaaraan werk u nou?\n\"Ons stel 'n alomvattende katalogus saam van elke meteoriet wat ooit in Suider-Afrika gevind is, met foto's, die presiese plek en 'n ontleding van die metale. So 'n alomvattende lys bestaan nog nie. Boere bring gereeld vreemde swaar klippe na ons toe. Meestal is dit gewone yster, maar so af en toe is dit regtig 'n besoeker uit die ruimte.\"\n\nVrae:\nWat is vreemd aan die meteoriet by Hoba?\nDit het geen krater uitgehol nie.\nWaarom is die aarde se kors arm aan molibdeen?\nMolibdeen het 'n affiniteit vir yster en het saam met die yster na die kern gesak.\nWaaruit bestaan die donker kolle op die maan?\nDit is groot vlaktes van basalt.\nWaarom moet daar vars lug in 'n mynskag ingeblaas word?\nRadon versamel in die tonnels.\nWaar was die episentrum van die aardbewing?\nDit was net 'n paar kilometer van hulle af.\nWat stel Ayabonga nou saam?\nSy stel 'n alomvattende katalogus van meteoriete in Suider-Afrika saam."
+    },
+    {
+      "title": "Die ballon wat na die rand van die ruimte gegaan het",
+      "summary": "A science teacher writes about the weather balloon her matric class sent to thirty kilometres: her teenage daughter as the driving force, a shy boy who designed the aerodynamic box, why water boils high up, the boundary of the atmosphere and the anxious wait while the wind tried to grab the balloon.",
+      "newWords": [
+        "lugballon",
+        "tienerdogter",
+        "voorbok",
+        "bedees",
+        "aërodinamies",
+        "dampdruk",
+        "begrensing",
+        "angsvallig",
+        "beetpak"
+      ],
+      "text": "Carina Jansen gee Natuurwetenskappe aan 'n hoërskool in die Vrystaat. Hier skryf sy oor 'n projek van haar klas.\n\nToe my klas verlede jaar voorstel dat ons 'n lugballon met 'n kamera tot by die rand van die ruimte stuur, het ek eers gelag. Maar my tienerdogter, Petra, sit toevallig in daardie klas, en Petra gee nie maklik op nie. Sy was van die begin af die voorbok. Sy het geld ingesamel, met die lughawe gereël dat ons mag lanseer, en elke Vrydag ná skool die span bymekaargeroep. Ek het gou besef dat my tienerdogter 'n beter projekbestuurder is as ek.\n\nDie kamera moes in 'n kissie hang. Kgomotso, 'n bedeesde seun wat in die klas byna nooit praat nie, het die kissie ontwerp. Hy was te bedees om sy tekeninge self te wys, maar Petra het dit aan die klas voorgehou. Die kissie was aërodinamies gevorm, soos 'n druppel, sodat dit nie in die wind sou draai nie. \"Dit hoef nie mooi te wees nie,\" het Kgomotso gesê, \"net aërodinamies.\"\n\nOns het ook baie oor die lug self geleer. Hoe hoër jy gaan, hoe laer is die druk. Op dertig kilometer is die druk so laag dat water by liggaamstemperatuur sou kook. Dit het met dampdruk te doen: water kook wanneer sy dampdruk net so groot is as die druk van die lug daarbo. Ek het die dampdruk van water op die bord geteken, en vir die eerste keer het die hele klas die grafiek met belangstelling bekyk.\n\nDie rand van die ruimte is nie 'n muur nie. Daar is geen skerp begrensing tussen die atmosfeer en die ruimte nie; die lug word net al hoe dunner. Wetenskaplikes het 'n begrensing op honderd kilometer gekies, maar ons ballon sou nie so hoog gaan nie. Op ongeveer dertig kilometer sou dit bars, en die kissie sou aan 'n valskerm terugkom.\n\nDie oggend van die lansering het ons angsvallig na die bome gekyk. As die wind te sterk waai, kan dit die ballon beetpak en teen die grond slaan. Petra het die tou angsvallig vasgehou, terwyl die seuns gewag het dat die wind gaan lê. Toe die wind die ballon wou beetpak, het Kgomotso gesê: \"Wag nog net 'n minuut.\" Hy was reg. Om tienuur was die lug stil, en die lugballon het reguit opgestyg.\n\nTwee uur later het ons die kissie op 'n mielieland sestig kilometer verder gekry. Op die foto's sien 'n mens die aarde se kromming en 'n swart hemel. Kgomotso het die foto's vir die hele skool gewys. Hy was glad nie meer bedees nie.\n\nVrae:\nWie was die voorbok van die projek?\nPetra, Carina se tienerdogter, was die voorbok.\nHoe was die kissie gevorm?\nDit was aërodinamies gevorm, soos 'n druppel.\nWanneer kook water?\nWater kook wanneer sy dampdruk net so groot is as die druk van die lug.\nIs daar 'n skerp begrensing tussen die atmosfeer en die ruimte?\nNee, die lug word net al hoe dunner.\nWaarom het hulle angsvallig na die bome gekyk?\n'n Sterk wind kon die ballon beetpak en teen die grond slaan.\nWat sien 'n mens op die foto's?\n'n Mens sien die aarde se kromming en 'n swart hemel."
+    },
+    {
+      "title": "Die troue by volmaan",
+      "summary": "A bride writes to a friend about her wedding at a fishing harbour on the night of the full moon: the lobola talks, her new in-laws, her stepson's sandcastle, a star-shaped brooch from her grandmother, silver nail polish, prawns and chips at the anchorage and photos on the pier.",
+      "newWords": [
+        "lobôla",
+        "aangetroude",
+        "stiefkind",
+        "sandkasteel",
+        "borsspeld",
+        "naellak",
+        "garnaal",
+        "slaptjip",
+        "ankerplek",
+        "hawehoof"
+      ],
+      "text": "'n Brief van Bontle Cele aan haar vriendin in Londen.\n\nLiewe Sarah\n\nJy het gevra hoe die troue was, en ek kan eindelik rustig gaan sit en skryf.\n\nDie voorbereidings het maande gelede met die lobola begin. Siya se ooms het by my ouers se huis aangekom, en hulle het die hele middag met my ooms oor die lobola onderhandel. Dit klink vir buitestaanders dalk na 'n besigheidstransaksie, maar vir ons is lobola 'n manier waarop twee families mekaar leer ken. Teen aand het almal saam geëet en gelag. So het ek my aangetroude familie die eerste keer behoorlik ontmoet. My aangetroude tantes is luidrugtig en hartlik, en hulle het my van die eerste dag af soos 'n dogter behandel.\n\nJy weet dat Siya 'n seuntjie van sewe uit sy eerste huwelik het. Ek was bang om 'n stiefkind te kry, want 'n stiefkind kies nie sy nuwe ma nie. Maar Lindo het die besluit vir my maklik gemaak. Die middag voor die troue het hy op die strand 'n sandkasteel gebou, en hy het gesê dat die sandkasteel vir my is. Toe die gety die sandkasteel kom haal, het hy net gelag en 'n nuwe een begin bou.\n\nOns het die troue op die aand van die volmaan gehou, omdat Siya en ek mekaar op 'n aand met volmaan ontmoet het. My ouma het vir my 'n borsspeld gegee wat sy self op haar troudag gedra het, 'n klein silwer ster met 'n blou steen in die middel. Ek het die borsspeld op my rok vasgesteek, en elke keer as iemand dit bewonder het, het ek aan my ouma gedink. My suster het my naels geverf met silwer naellak wat by die borsspeld pas. Die naellak het in die maanlig geskitter.\n\nDie onthaal was by 'n vissersrestaurant by die hawe. Ons het nie 'n deftige spyskaart gehad nie: daar was vis, garnaal en slaptjips, en almal het met hul hande geëet. Lindo het elke garnaal op sy bord eers bekyk voordat hy dit geëet het, want sy oupa het hom vertel dat 'n garnaal se hart in sy kop sit. Hy het drie bordjies slaptjips geëet.\n\nNá ete het die maan bo die ankerplek opgekom. Die vissersbote het rustig by die ankerplek gelê, en die maan het 'n silwer pad oor die water gegooi. Die man wat die foto's geneem het, het ons op die hawehoof afgeneem, met die see aan albei kante. Op die hawehoof was dit koud, maar niemand wou huis toe gaan nie.\n\nEk sal vir jou die foto's stuur sodra ons dit kry.\n\nBaie liefde\nBontle\n\nVrae:\nWie het oor die lobola onderhandel?\nSiya se ooms en Bontle se ooms het oor die lobola onderhandel.\nHoe het Bontle se aangetroude tantes haar behandel?\nHulle het haar soos 'n dogter behandel.\nWat het Lindo vir Bontle op die strand gebou?\nHy het 'n sandkasteel vir haar gebou.\nHoe lyk die borsspeld van Bontle se ouma?\nDit is 'n klein silwer ster met 'n blou steen in die middel.\nWat het die gaste by die onthaal geëet?\nHulle het vis, garnaal en slaptjips geëet.\nWaar is die paartjie afgeneem?\nHulle is op die hawehoof afgeneem."
+    },
+    {
+      "title": "Die stem van die sterre-uur",
+      "summary": "A profile of a radio announcer who presents a weekly programme about the night sky: the speech therapist who helped her with diphthongs as a child, her viola and her sister the ballet dancer, how gravity bends light, listeners who listen online and an old-fashioned letter writer who keeps his anonymity.",
+      "newWords": [
+        "aankondiger",
+        "spraakterapeut",
+        "diftong",
+        "altviool",
+        "balletdanser",
+        "beluister",
+        "verbuig",
+        "briefskrywer",
+        "anonimiteit",
+        "beleefdheid"
+      ],
+      "text": "Elke Sondagaand om 9 uur sit duisende luisteraars voor die radio vir die Sterre-uur. Die aankondiger is Nicolene Kotzé, en haar rustige stem is vir baie mense die stem van die nag.\n\nMin luisteraars sal raai dat dié stem eens 'n probleem was. As kind kon Nicolene nie die klanke in woorde soos \"huis\" en \"reus\" duidelik uitspreek nie. Op skool het ander kinders gelag, en haar ma het haar na 'n spraakterapeut geneem. \"Die spraakterapeut het my geleer dat elke diftong eintlik twee klanke is wat in mekaar oorgaan,\" vertel Nicolene. \"Ek moes elke diftong voor die spieël oefen, honderde kere. Vandag dink ek nog aan haar as ek 'n moeilike diftong in 'n nuusberig sien.\" Sy het later self oorweeg om spraakterapeut te word, maar die radio het gewen.\n\nMusiek is die ander groot liefde in haar lewe. Sy speel altviool in 'n amateurorkes. \"Die altviool is groter as die viool en kleiner as die tjello. Niemand let regtig op die altviool nie, maar sonder hom klink die orkes leeg.\" Haar jonger suster is 'n balletdanser by 'n geselskap in Kaapstad. As kind wou Nicolene ook 'n balletdanser word, maar haar voete wou nie saamwerk nie. Op die Sterre-uur speel sy soms musiek wat haar suster as balletdanser gedans het.\n\nDie program self is eenvoudig. Nicolene vertel wat 'n mens daardie week in die lug kan sien, beantwoord vrae en praat met 'n gas. Die uitsendings kan 'n mens ook later op die internet beluister, en volgens die stasie beluister meer as die helfte van die gehoor dit nou só. Verlede week het sy verduidelik hoe swaartekrag lig kan verbuig. \"'n Groot sterrestelsel verbuig die lig van 'n ster wat daaragter lê, net soos 'n lens. Ek het gesê: stel jou voor jy kyk deur die onderkant van 'n glas water.\"\n\nLuisteraars skryf nog gereeld briewe. Een briefskrywer skryf al tien jaar lank elke maand, in netjiese handskrif, maar hy teken nooit sy naam nie. Hy onderteken net met \"'n Ou sterrekyker\". \"Ek respekteer sy anonimiteit,\" sê Nicolene. \"Miskien is die anonimiteit juis wat hom vry laat skryf.\" Die briefskrywer se briewe is vol beleefdheid. Hy begin altyd met \"Geagte Mevrou\" en eindig met \"Met beleefde groete\". Nicolene antwoord hom op die lug met dieselfde beleefdheid, al weet sy nie wie hy is nie.\n\nVrae:\nWat is Nicolene Kotzé se werk?\nSy is 'n aankondiger by 'n radiostasie.\nWat het die spraakterapeut haar geleer?\nSy het haar geleer dat 'n diftong twee klanke is wat in mekaar oorgaan.\nWatter instrument speel Nicolene?\nSy speel altviool in 'n amateurorkes.\nHoe kan swaartekrag lig verbuig?\n'n Groot sterrestelsel verbuig die lig van 'n ster daaragter, net soos 'n lens.\nWaarom respekteer Nicolene die briefskrywer se anonimiteit?\nSy dink die anonimiteit laat hom vry skryf.\nHoe is die briefskrywer se briewe?\nDit is vol beleefdheid."
+    },
+    {
+      "title": "Wat die ruimte aan die liggaam doen",
+      "summary": "An interview with a surgeon who studies space medicine: arteries that stiffen, shoulder blades and other bones that lose strength, why every filling is checked before a flight, the guinea pigs of early research, the ascetic life on a space station, a question about haemorrhoids and the altruism of volunteers.",
+      "newWords": [
+        "snydokter",
+        "arterie",
+        "skouerblad",
+        "stopsel",
+        "marmotjie",
+        "asketies",
+        "aambei",
+        "altruïsme",
+        "nagedagte"
+      ],
+      "text": "Ewald Bekker is 'n snydokter in Pretoria wat hom in ruimtegeneeskunde spesialiseer. Hy werk saam met 'n span in Europa wat ondersoek wat 'n lang verblyf in die ruimte aan die menslike liggaam doen.\n\nU is 'n snydokter. Hoe het u by die ruimte uitgekom?\n\"As snydokter het ek baie operasies aan die hart en die are gedoen. Toe ek lees dat 'n arterie in die ruimte stywer word, het my belangstelling ontwaak. Ná 'n half jaar in die ruimte lyk die groot arterie in die nek van 'n gesonde ruimtevaarder soos dié van 'n mens wat tien jaar ouer is. Ons probeer verstaan hoekom.\"\n\nWat gebeur met die bene?\n\"Sonder swaartekrag verloor die bene elke maand 'n bietjie van hul krag, veral in die heupe en die rug. Ons meet ook die skouerblad, want die ruimtevaarders gebruik hul arms baie om deur die stasie te beweeg. Die skouerblad bly verbasend sterk, terwyl die bene van die heupe en die rug swakker word.\"\n\nU kyk selfs na hul tande?\n\"Ja, dit verbaas mense. Elke stopsel word voor die vlug ondersoek. As daar 'n klein luggat onder 'n stopsel is, kan die verandering in druk baie pyn veroorsaak. In die ruimte is daar geen tandarts nie, so 'n slegte stopsel moet op die aarde reggemaak word.\"\n\nIs die navorsing nuut?\n\"Nee, dit begin lank voor die eerste ruimtevaarder. Die vroegste navorsing oor lae druk en koue is op diere gedoen, onder meer op die marmotjie. 'n Marmotjie is klein en rustig, en dit was destyds die gewone proefdier. Vandag gebruik ons meestal rekenaarmodelle en mense wat vrywillig deelneem.\"\n\nHoe is die lewe op 'n ruimtestasie?\n\"Baie asketies. Daar is geen stort nie, die kos kom uit sakkies en jy slaap regop in 'n soort kas. 'n Mens moet van nature 'n bietjie asketies wees om dit maande lank vol te hou. Die mense wat ek ken, sê die uitsig maak alles goed.\"\n\nWat is die vreemdste vraag wat u al gekry het?\n\"Iemand het gevra of 'n mens in die ruimte 'n aambei kan kry. Die antwoord is ja. Bloed beweeg in die ruimte anders, en 'n aambei is eintlik net 'n opgeswelde aar. Dis 'n ernstige vraag, al lag mense daaroor.\"\n\nEn die mense wat vrywillig deelneem?\n\"Vir ons studies op die aarde lê vrywilligers soms twee maande lank met die kop effens na onder in die bed, sodat die liggaam reageer soos in die ruimte. Hulle word betaal, maar die meeste doen dit uit altruïsme. Sonder hul altruïsme sou ons min weet.\"\n\nAan die einde van die gesprek voeg hy as 'n nagedagte by: \"Skryf asseblief ook dat ek self nog nooit in die ruimte was nie.\" Dit is 'n nagedagte wat ons graag deurgee.\n\nVrae:\nWat gebeur met 'n arterie in die ruimte?\nDie arterie word stywer.\nBly die skouerblad sterk in die ruimte?\nJa, die skouerblad bly verbasend sterk.\nWaarom word elke stopsel voor die vlug ondersoek?\n'n Klein luggat onder 'n stopsel kan baie pyn veroorsaak as die druk verander.\nOp watter dier is die vroegste navorsing onder meer gedoen?\nDit is onder meer op die marmotjie gedoen.\nHoe is die lewe op 'n ruimtestasie?\nDit is baie asketies.\nWaarom neem die meeste vrywilligers deel?\nDie meeste doen dit uit altruïsme."
+    },
+    {
+      "title": "Gee ons die donker terug",
+      "summary": "A columnist in a small town argues against the council's new floodlights: fear of car hijackings, a security officer on patrol, front gardens lit like stadiums, squash courts and a rugby pack training at night, a plan steamrollered through, residents who want to contest it and a promise to adjust the lights that keeps being postponed.",
+      "newWords": [
+        "motorkaping",
+        "sekuriteitsbeampte",
+        "voortuin",
+        "vullisdrom",
+        "muurbal",
+        "agttal",
+        "stoomroller",
+        "aanveg",
+        "afstel",
+        "benouend"
+      ],
+      "text": "'n Rubriek deur Jaco Strydom, wat in 'n klein dorpie in die Vrystaat woon.\n\nToe ek twintig jaar gelede hierheen getrek het, kon ek van my stoep af die Melkweg sien. Vandag sien ek die helfte van die sterre wat ek toe gesien het. Die rede is eenvoudig: lig.\n\nEk verstaan waarom mense ligte wil hê. Verlede jaar was daar twee gevalle van motorkaping in ons dorp, en een motorkaping het voor die kerk gebeur. Ná die tweede motorkaping het die inwoners 'n sekuriteitsbeampte aangestel wat snags in 'n wit bakkie deur die strate ry. Die sekuriteitsbeampte is 'n vriendelike man wat elke aand by my hek stilhou om te groet. Ek is dankbaar vir hom.\n\nMaar elke huis het nou ook sy eie ligte. My buurman se voortuin is snags so helder soos 'n sportveld. Elke struik in sy voortuin het 'n eie lamp, en die lig skyn reguit in my slaapkamer in. Hy sê dit hou die jakkalse weg wat sy vullisdrom omstamp. Ek glo eerder dat die jakkalse sal weggaan as hy 'n deksel op sy vullisdrom sit.\n\nDie skool het ook nuwe ligte. Die muurbal-bane is nou tot 10 uur in die aand oop, en die rugbyspan se agttal oefen elke Dinsdag- en Donderdagaand onder ligte wat 'n mens van tien kilometer ver kan sien. Ek het niks teen muurbal of rugby nie; my seun speel self muurbal. Maar moet die agttal regtig om 9 uur saans skrums oefen?\n\nNou wil die raad ook groot nuwe ligte langs die hoofstraat oprig. Die plan is by die laaste vergadering soos 'n stoomroller deurgedruk; niemand het tyd gehad om vrae te vra nie. Die raad het soos 'n stoomroller oor die besware van die inwoners gery. 'n Paar van ons wil die besluit nou formeel aanveg. Ons wil dit nie aanveg omdat ons teen veiligheid is nie, maar omdat daar beter maniere is.\n\nLig kan veilig wees sonder om die hemel te verwoes. 'n Lamp met 'n kap wat net na onder skyn, help net so goed teen misdaad. Die raad het belowe om kappe op die bestaande ligte te sit sodat hulle na onder skyn, maar dit is al drie keer uitgestel. Van uitstel kom afstel, sê die ou spreekwoord, en ek begin vrees dat die raad die hele plan stilletjies gaan afstel. 'n Afstel sou beteken dat ons nog jare onder 'n oranje hemel slaap.\n\nVir my is 'n hemel sonder sterre 'n benouende gedagte. Dis amper benouend om te dink dat ons kleinkinders die Melkweg net op foto's sal sien. Ons het die donker nodig, net soos ons die lig nodig het.\n\nVrae:\nWat het in die dorp gebeur voordat die sekuriteitsbeampte aangestel is?\nDaar was twee gevalle van motorkaping.\nWaarom is die buurman se voortuin so helder?\nElke struik in sy voortuin het 'n eie lamp.\nWat dink Jaco moet die buurman met sy vullisdrom doen?\nHy moet 'n deksel op sy vullisdrom sit.\nWanneer oefen die agttal?\nDie agttal oefen elke Dinsdag- en Donderdagaand onder die ligte.\nHoe is die plan deur die raad gekry?\nDit is soos 'n stoomroller deurgedruk.\nWat vrees Jaco?\nHy vrees dat die raad die plan met die kappe gaan afstel."
+    },
+    {
+      "title": "Die teleskoopwinkel in die Kaapse straat",
+      "summary": "A woman tells the story of her family's telescope shop in Cape Town: her grandfather who decided to immigrate from Germany, the brass telescope in the shop window, a boy from a poor-white family who became his partner, the old wallpaper, the spiral staircase to the roof with its balustrade, the noon gun and its gunner, and the cable car up Table Mountain.",
+      "newWords": [
+        "familiebesigheid",
+        "immigreer",
+        "vertoonvenster",
+        "armblanke",
+        "behangsel",
+        "wenteltrap",
+        "balustrade",
+        "kanonnier",
+        "kabelspoor"
+      ],
+      "text": "Heidi Hirschfeld se familie verkoop al drie geslagte lank teleskope in Kaapstad. Sy vertel die geskiedenis van die winkel.\n\nDie winkel is 'n familiebesigheid wat my oupa, Klaus, in 1938 begin het. Hy was 'n jong man wat in Duitsland lense geslyp het, en toe die politiek daar onrustig geword het, het hy besluit om te immigreer. Om te immigreer was nie maklik nie: hy het net 'n tas gereedskap en 'n paar woorde Engels gehad. Vandag is dit 'n familiebesigheid waarin my pa, my broer en ek werk.\n\nIn die vertoonvenster staan nog steeds die eerste teleskoop wat my oupa self gebou het, 'n blink ding van geelkoper. Kinders druk hul neuse teen die vertoonvenster en vra of hulle daardeur mag kyk. Ons laat hulle altyd toe.\n\nIn die eerste jare het my oupa 'n hulp nodig gehad. Dit was die tyd van die groot armoede, en baie gesinne het van die platteland na die stad gekom. Hy het 'n seun van vyftien uit 'n armblanke gesin aangestel, Mias Lourens. Die armblanke gesinne van daardie tyd het dikwels in een kamer gewoon, en Mias het nooit die skool klaargemaak nie. Maar hy het gou geleer om lense te slyp, en later het hy my oupa se vennoot geword. Sy foto hang nog in die winkel.\n\nDie mure van die winkel is nog met die ou behangsel bedek: donkerblou met klein goue sterre. My ma wou die behangsel al dikwels vervang, maar die klante hou daarvan, so dit bly.\n\nAgter in die winkel is 'n smal wenteltrap wat na die dak lei. Bo-op die dak het my oupa 'n plat stuk met 'n ysterbalustrade laat bou, waar klante saans deur die teleskope kan kyk. Wie bang is vir hoogtes, hou die balustrade styf vas. Die wenteltrap is so nou dat ons die groot teleskope met toue moet optrek.\n\nOm 12 uur elke middag hoor ons die kanon op Seinheuwel. Al meer as 'n eeu lank vuur 'n kanonnier die kanon af sodat die skepe in die hawe hul horlosies kan stel. As kind het ek gedink die kanonnier is die belangrikste man in Kaapstad. My oupa het elke dag sy horlosie by die skoot gestel, en elke dag het hy gesê: \"Die kanonnier is weer presies op tyd.\"\n\nOp Sondae het my oupa graag met die kabelspoor teen Tafelberg uitgery om die son te sien sak en die eerste sterre te sien verskyn. Die laaste keer dat hy met die kabelspoor gery het, was hy byna negentig. Bo op die berg het hy na die stad se ligte gekyk en gesê dat hy die regte besluit geneem het.\n\nVrae:\nWanneer het Klaus Hirschfeld die winkel begin?\nHy het dit in 1938 begin.\nWat staan in die vertoonvenster?\nDie eerste teleskoop wat Klaus self gebou het, staan in die vertoonvenster.\nUit watter soort gesin het Mias Lourens gekom?\nHy het uit 'n armblanke gesin gekom.\nHoe lyk die behangsel in die winkel?\nDit is donkerblou met klein goue sterre.\nWaarheen lei die wenteltrap?\nDie wenteltrap lei na die dak, waar daar 'n balustrade is.\nWaarom vuur die kanonnier elke middag die kanon af?\nDie skepe in die hawe kan dan hul horlosies stel."
+    },
+    {
+      "title": "'n Nagtoer deur die dieretuin",
+      "summary": "A visitor describes a night tour of a zoo: a sloth that wakes after dark, a hairy spider, the snake house and its antivenom, bullfrogs calling at the pond, mesembs that close at night, a guide's rebuke for a torch and the dung beetle that walks straight by the Milky Way instead of zigzagging like a drunkard.",
+      "newWords": [
+        "luidier",
+        "behaard",
+        "teengif",
+        "brulpadda",
+        "vygie",
+        "berisping",
+        "dronkaard",
+        "begryplikerwys"
+      ],
+      "text": "Die dieretuin in Pretoria bied een keer 'n maand 'n nagtoer aan. Ek het verlede Vrydag saam met my seun gegaan.\n\nOns gids was Lukhanyo Khoza, 'n jong man met 'n rooi kopliggie op sy voorkop. \"Die meeste diere wat ons vanaand gaan sien, slaap bedags,\" het hy gesê. \"Snags word hulle wakker.\"\n\nDie eerste dier was 'n luidier wat stadig langs 'n tak beweeg het. 'n Luidier beweeg so stadig dat groen alge in sy pels groei. Lukhanyo het vertel dat 'n luidier net een keer 'n week van die boom afklim. Begryplikerwys wou almal 'n foto neem, maar die luidier het ons nie raakgesien nie.\n\nIn die huis vir insekte het hy vir ons 'n groot behaarde spinnekop gewys. Die spinnekop is so behaard dat dit soos 'n klein dier met pels lyk. My seun wou weet of dit gevaarlik is. \"Nie regtig nie,\" het Lukhanyo gesê. \"Die slange is 'n ander saak.\" In die slangehuis het hy ons 'n yskas gewys waarin die dieretuin teengif bewaar. Vir elke soort giftige slang is daar 'n teengif, want as 'n slang 'n oppasser byt, kan die teengif sy lewe red.\n\nBy die dam het ons die brulpadda gehoor voordat ons hom gesien het. Die geluid was so diep soos 'n koei. 'n Brulpadda kan so groot soos 'n bord word, en in die reënseisoen brul die mannetjies die hele nag. Langs die dam staan 'n bed vygies, maar snags was hulle toe. 'n Vygie maak net oop wanneer die son skyn, het Lukhanyo verduidelik.\n\n'n Man het met sy foon se lig op die vygies geskyn, en die gids het hom vriendelik maar ferm 'n berisping gegee: \"Asseblief, meneer, geen ligte nie. Die diere sien in die donker.\" Ná die berisping het almal hul fone weggesit.\n\nToe het ons op 'n bank gaan sit en Lukhanyo het na die Melkweg gewys. Hy het vertel van navorsing op die miskruier. Die kewer rol sy bal mis in 'n reguit lyn weg van die ander kewers, en hy gebruik die Melkweg om sy rigting te hou. Wanneer navorsers die kewer 'n klein hoedjie opsit sodat hy die hemel nie kan sien nie, loop hy rond soos 'n dronkaard. \"Net soos 'n dronkaard op pad huis toe,\" het Lukhanyo gesê, en my seun het gelag. Begryplikerwys was dit sy gunstelingdeel van die aand.\n\nVrae:\nHoe gereeld klim 'n luidier van die boom af?\nNet een keer 'n week.\nHoe lyk die spinnekop in die huis vir insekte?\nDit is groot en behaard.\nWaarom bewaar die dieretuin teengif?\nAs 'n slang 'n oppasser byt, kan die teengif sy lewe red.\nHoe klink 'n brulpadda?\nDie geluid is so diep soos 'n koei.\nWaarom het die man 'n berisping gekry?\nHy het met sy foon se lig op die vygies geskyn.\nHoe loop die miskruier as hy die hemel nie kan sien nie?\nHy loop rond soos 'n dronkaard."
+    }
+  ]
+}
