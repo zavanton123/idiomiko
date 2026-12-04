@@ -56,9 +56,12 @@ object Crc32 {
         c
     }
 
-    fun of(data: ByteArray): Int {
-        var crc = -1
-        for (b in data) crc = table[(crc xor b.toInt()) and 0xff] xor (crc ushr 8)
-        return crc.inv()
+    fun of(data: ByteArray): Int = update(0, data, 0, data.size)
+
+    /** The CRC of what [crc] covered followed by [length] bytes of [data] from [offset]; 0 is the CRC of nothing. */
+    fun update(crc: Int, data: ByteArray, offset: Int, length: Int): Int {
+        var c = crc.inv()
+        for (i in offset until offset + length) c = table[(c xor data[i].toInt()) and 0xff] xor (c ushr 8)
+        return c.inv()
     }
 }
