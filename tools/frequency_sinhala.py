@@ -426,6 +426,8 @@ VERBAL_NOUN_ENDINGS = ("ීම", "ෑම", "ීම්", "ුම")
 # Endings only a verb's forms have (a verb's -ා, -ල, -න, -මු forms are often nouns: පුරා, අසල, ඔතන, පළමු).
 VERBAL_TAILS = ("මින්", "න්න", "න්නේ", "න්නට", "ද්දී", "නකොට", "ූ", "ුවා", "ුවේ", "ුවේය", "ීම", "ීමට", "ීමේ", "ීමෙන්", "ුණා",
                 "ුණු", "ුණේ", "ිලා")
+# More endings that make a verb's rule form surely its: the participle and the written past (නැගිටලා, නැටවිය).
+SURE_VERB_TAILS = ("ලා", "ිය", "ීය")
 # Literary verbs the pack lacks, and the spoken verb they are (ගසනවා: ගහනවා).
 LITERARY_VERBS = {"ගසනවා": "ගහනවා", "අසනවා": "අහනවා", "සාදනවා": "හදනවා"}
 # One word's spellings and forms the rules keep apart, by hand: spelling or form -> the word.
@@ -547,7 +549,10 @@ GLOSS_STOPS = {"the", "a", "an", "to", "of", "be", "in", "on", "for", "and", "or
 
 
 def gloss_lemmas(dictionaries, root):
-    """Each pack word's glosses as English lemmas (the English list's words its forms belong to), without GLOSS_STOPS."""
+    """
+    Each pack word's glosses as English lemmas (the English list's words its forms belong to, and the en-ru pack's lemma of
+    a past or participle the English list has as a word of its own: sent, send), without GLOSS_STOPS.
+    """
     lemma_of = {}
     with open(os.path.join(root, "feature", "frequency", "src", "commonMain", "composeResources", "files", "frequency", "en.tsv"),
               encoding="utf-8") as f:
@@ -557,6 +562,10 @@ def gloss_lemmas(dictionaries, root):
             head, _, forms = line.rstrip("\n").partition("\t")
             for form in [head] + forms.split():
                 lemma_of.setdefault(form.lower(), head.lower())
+    pack_lemma = {}
+    english = sqlite3.connect(os.path.join(dictionaries, "en-ru.sqlite"))
+    for form, lemma in english.execute("SELECT form_lc, lemma FROM forms ORDER BY rowid"):
+        pack_lemma.setdefault(form, lemma.lower())
     out = defaultdict(set)
     db = sqlite3.connect(os.path.join(dictionaries, "si-en.sqlite"))
     for word, senses in db.execute("SELECT word_lc, senses FROM entries"):
@@ -566,6 +575,9 @@ def gloss_lemmas(dictionaries, root):
                     lemma = lemma_of.get(token, token)
                     if lemma not in GLOSS_STOPS and token not in GLOSS_STOPS:
                         out[word].add(lemma)
+                        also = pack_lemma.get(token, lemma)
+                        if also not in GLOSS_STOPS and re.fullmatch("[a-z]+", also):
+                            out[word].add(also)
     return out
 
 
@@ -657,10 +669,15 @@ def full_stem_forms(word):
 
 
 def literary_pasts(word):
-    """A verb's written past in -ිය, -ීය on its fronted a-stem (ගෙවනවා: ගෙවිය; තබනවා: තැබිය), with the clitics."""
+    """
+    A verb's written past in -ිය, -ීය on its fronted a-stem (ගෙවනවා: ගෙවිය; තබනවා: තැබිය) or i-stem (මනිනවා: මැනිය), with the
+    clitics.
+    """
     if not word.endswith("නවා") or " " in word:
         return set()
     stem = word[:-3]
+    if stem.endswith("ි") and letters(stem) >= 2 and stem[-2] in CONSONANTS:
+        stem = stem[:-1]
     if not stem or stem[-1] not in CONSONANTS or letters(stem) < 2:
         return set()
     return with_clitics({front(stem) + t for t in LITERARY_PAST_TAILS})
@@ -770,12 +787,18 @@ def verb_forms(word):
         # An i-stem's past and verbal noun on its fronted root (රකිනවා: රැක්කා, රැකීම); its absolutive (රැක) is often a word
         # (නැවත "again", මැද "middle").
         root = front(stem[:-1])
-        if letters(root) >= 2 and root[-1] in CONSONANTS:
+        if letters(root) >= 2 and root[-1] in PRENASALS:
+            # (A prenasal consonant's past has the nasal and the stop: අඳිනවා: ඇන්දා, ඇන්ද; බඳිනවා: බැන්දා.)
+            past = root[:-1] + PRENASALS[root[-1]]
+            forms |= {past + "ා", past + "ේ", past, root + "ීම", root + "ීමට", root + "ීමේ"}
+        elif letters(root) >= 2 and root[-1] in CONSONANTS:
             forms |= {root + AL_LAKUNA + root[-1] + "ා", root + AL_LAKUNA + root[-1] + "ේ", root + "ීම", root + "ීමට", root + "ීමේ"}
     return with_clitics(forms) - {word} - verbal_nouns(word)
 
 
 AA_PAST_TAILS = ["", "වා", "ව", "වේ", "වෙ", "වාම", "වොත්"]
+# The prenasal consonants and the nasal and stop an i-stem's past writes them with.
+PRENASALS = {"ඳ": "න්ද", "ඬ": "ණ්ඩ", "ඟ": "ංග", "ඹ": "ම්බ"}
 NOUN_TAILS = ["ම", "මට", "මේ", "මෙන්", "මක්", "ම්"]
 
 
@@ -834,6 +857,82 @@ def lexicon(dictionaries):
         del own[word]
     # (Their case forms are the names' too: ස්මිත්ගේ.)
     return own, weak - set(own) - set(NOT_WORDS), (names | NAMES) - set(own)
+
+
+# A spelling the pack lacks is the word of a pack word that is its case form when it is at least this common beside it.
+UNPACKED_SHARE = 0.4
+
+
+def unpacked_bases(share, own, weak, made, names):
+    """
+    The spellings the pack lacks that no word makes and that are the noun a pack word no word makes is a case, indefinite or
+    plural form of (භවය of භවයේ), not by a clitic alone, nor a verbal noun's (ඇමදීම is no form of ඇම).
+    """
+    def orphan(base):
+        # (Not a verb's past relative, දුටුව of දුටුවා, nor a misspelt past, නොවුන of නොවුණ.)
+        return (base + "ා" not in SINHALA_FORMS and base + "ා" not in FOLDS and not spelling_key(base).endswith(("ුන", "ුනු"))
+                and base in share and base not in own and base not in weak and not made.get(base) and base not in SINHALA_FORMS
+                and is_word(base) and letters(base) >= 3 and not {base, base[:-1], base[:-2]} & (NOT_WORDS | names)
+                and not base.endswith("නවා") and not (base.endswith("ය") and (made.get(base[:-1]) or base[:-1] in SINHALA_FORMS)))
+
+    out = {}
+    for word in sorted(weak):
+        if (word in own or made.get(word) or word in SINHALA_FORMS or word in FOLDS or word.endswith(VERBAL_NOUN_ENDINGS)
+                or word.endswith(VERBAL_TAILS) or spelling_key(word).endswith(("ුනා", "ුනු", "ුනේ")) or letters(word) < 3):
+            continue
+        value = share.get(word, 0.0)
+        if not value:
+            continue
+        candidates = set()
+        for cut in range(1, min(6, len(word) - 1)):
+            stem = word[:-cut]
+            candidates |= {stem, stem + "ය", stem + "ව", stem + "ා", stem + "යා", stem + "වා"}
+        for base in sorted(candidates, key=lambda b: (-share.get(b, 0.0), b)):
+            if (orphan(base) and share[base] >= UNPACKED_SHARE * value and word in bare_forms(base)
+                    and not base.endswith("ේවා") and not (base.endswith("ක") and word == base + AL_LAKUNA)
+                    and not (base.endswith(AL_LAKUNA) and word == base + "ට") and not (base.endswith("ා") and word.endswith("ලා"))):
+                out.setdefault(base, word)
+                break
+    return out
+
+
+def indefinite_forms(word):
+    """A noun's indefinite forms (පොතක්, පොතකට; ළමයෙක්, ළමයෙකුට; ප්‍රශ්නයක්, ප්‍රශ්නක්)."""
+    out = {word + t for t in ["ක්", "ක", "කට", "කින්", "කදී", "කි", "කුත්", "යක්", "යක", "යකට", "යකින්", "යකි"]}
+    if word.endswith("ා"):
+        out |= {word[:-1] + t for t in ["ෙක්", "ෙකු", "ෙකුට", "කු", "කුට", "ෙකුගේ", "කුගේ", "ෙකි"]}
+    if word.endswith("ය"):
+        out |= {word[:-1] + t for t in ["ක්", "ක", "කට", "කින්"]}
+    return out
+
+
+# A spelling the pack lacks is a name when its indefinite forms are less than this share of its forms, and its adverb in -ව
+# less than the second.
+NAME_INDEFINITE_SHARE = 0.005
+NAME_ADVERB_SHARE = 0.05
+
+
+def unpacked_name(word, share):
+    """
+    Whether a spelling the pack lacks is a name: a person or a place takes the cases but not the indefinite (කඩුවෙලට, මහේලගේ;
+    no කඩුවෙලක්), as a noun does (භවයක), nor the adverb in -ව an adjective takes (නෛතිකව); a plural takes no indefinite
+    either (සැදැහැවතුන්, නෝට්ටු).
+    """
+    if word.endswith(("න්", "ු", "ූ")):
+        return False
+    total = sum(share.get(f, 0.0) for f in bare_forms(word) | {word})
+    return (total > 0 and sum(share.get(f, 0.0) for f in indefinite_forms(word)) < NAME_INDEFINITE_SHARE * total
+            and share.get(word + "ව", 0.0) < NAME_ADVERB_SHARE * total)
+
+
+def bare_forms(word):
+    """A noun's case, indefinite and plural forms, and its stem's, without the clitics."""
+    global CLITICS
+    clitics, CLITICS = CLITICS, []
+    try:
+        return word_forms(word, {"unknown"})
+    finally:
+        CLITICS = clitics
 
 
 def word_forms(word, kinds, known=frozenset()):
@@ -1077,6 +1176,19 @@ def analyse(share, dictionaries):
         if word.endswith("ය") and word[:-1].endswith(CASE_ENDINGS) and made.get(word[:-1]):
             made[word] |= made[word[:-1]] - {word}
 
+    # A pack word no word makes that is a case, indefinite or plural form of a spelling the pack lacks (භවයේ, භවයක of භවය;
+    # ගොන්නක of ගොන්න; මහාචාර්යවරුන් of මහාචාර්යවරයා) is that spelling's, which is a word then, when the spelling is common
+    # enough beside it.
+    induced = unpacked_bases(share, own, weak, made, names)
+    # (One with no indefinite forms is a name, which the list leaves out with its forms: කඩුවෙල, මහේල, එජාප.)
+    induced_names = {base for base in induced if unpacked_name(base, share)}
+    induced = {base: word for base, word in induced.items() if base not in induced_names}
+    for base in sorted(induced):
+        weak.add(base)
+        for form in word_forms(base, {"unknown"}, known):
+            if (form in share or form in weak) and form not in own and form not in SINHALA_FORMS:
+                made[form].add(base)
+
     # A spelling's forms (පක්‍ෂයේ of පක්‍ෂය, පක්ෂය's), and a form by hand with a clitic on it (වීමත් of වීම, වෙනවා's).
     spelled = defaultdict(set)
     for form, word in SINHALA_FORMS.items():
@@ -1126,11 +1238,15 @@ def analyse(share, dictionaries):
             verbal[word] -= loose
     # A pack name's case forms are the name's, which the list leaves out (ගාල්ලේ, ගාල්ලට of ගාල්ල), when the pack glosses them
     # alike or not at all and no word makes them.
-    name_forms = set()
+    name_forms = {form for base in induced_names for form in bare_forms(base) | {base}
+                  if form in weak and form not in own and not made.get(form)}
     for name in sorted(names):
         for form in nominal_forms(name, known):
             if form in weak and form not in own and not made.get(form) and (not glosses.get(form) or alike(form, name)):
                 name_forms.add(form)
+    # (A name by hand takes its stem's forms and every spelling of them, however glossed: ඊළමක්, වොෂිංටන්, හංගේරියා.)
+    hand_keys = {spelling_key(form) for name in NAMES for form in word_forms(name, {"noun"}, known) | {name}}
+    name_forms |= {word for word in weak if spelling_key(word) in hand_keys and word not in own and not made.get(word, set()) - {word}}
     # A compound verb's form written as one word, when the list has no such verb (ඉදිකළා, පත්කළා, සිදුකරන): the first word's,
     # or the verb's whose form that is (තෝරාගෙන of තෝරනවා, හොයාගෙන of සොයනවා).
     # (And such a form the pack lacks: සිදුකර, ඉදිකළේ.)
@@ -1168,6 +1284,9 @@ def analyse(share, dictionaries):
         elif first in own or first in weak and first not in verbal and (
                 base != "වෙනවා" or (not glosses.get(word) or alike(word, first)) and share.get(first, 0.0) >= share.get(word, 0.0)):
             made[word].add(first)
+        elif base == "කරනවා" and first not in verbal and len({m for m in made.get(first, ()) if m in own or m in weak}) == 1:
+            # (A first word that is a word's form is that word's: පූජාකර of පූජා, පූජාව's.)
+            made[word] |= {m for m in made[first] if m in own or m in weak}
     # A word only the parallel dictionary has is a word when no shorter word makes it, and when it is no stem of a noun in -ය
     # or -ව that is common enough beside it (ප්‍රශ්න of ප්‍රශ්නය; not ජාතික "national" of the rare ජාතිකය).
     stems = {}
@@ -1203,8 +1322,9 @@ def analyse(share, dictionaries):
         rest = word[len(NEGATIVE):]
         if not word.startswith(NEGATIVE) or letters(rest) < 2:
             return False
+        # (However glossed when the rest is a verb's form by rule: නොදැනෙන of දැනෙන, දැනෙනවා's.)
         return (SINHALA_FORMS.get(rest, "").endswith("නවා")
-                or any(not glosses.get(word) or alike(word, v) for v in verbal.get(rest, ())))
+                or any(not glosses.get(word) or alike(word, v) or rest in verb_forms(v) for v in verbal.get(rest, ())))
 
     for word in sorted(weak, key=lambda w: (len(w), w)):
         # (A spelling's form is its word's even when that word is longer and not yet taken: අමාත්‍යංශ of අමාත්‍යාංශය.)
@@ -1237,7 +1357,9 @@ def analyse(share, dictionaries):
     for group in by_key.values():
         group.sort(key=lambda w: (-share.get(w, 0.0), w))
         for word in group[1:]:
-            head = next((w for w in group if w != word and w not in variant_of and (alike(w, word) or same_letters(w, word))), None)
+            # (A spelling the pack lacks, which has no gloss, is its pack spelling's: නඟරය of නගරය.)
+            head = next((w for w in group if w != word and w not in variant_of
+                         and (alike(w, word) or same_letters(w, word) or word in induced and w not in induced)), None)
             if head and word not in variant_of and share.get(head, 0.0) >= share.get(word, 0.0):
                 # (The spelling with the joiner in ්‍ය or ්‍ර is the word, however rare: උද්‍යෝගය, not උද්යෝගය; ක්ෂ is
                 # written without it.)
@@ -1263,7 +1385,7 @@ def analyse(share, dictionaries):
     # pack glosses them alike, and its other forms too.
     # A literary verb the pack lacks is its spoken one's (ගසනවා: ගහනවා, ගසා, ගැසූ).
     for verb in sorted({w for w in share if w.endswith("නවා")} | set(LITERARY_VERBS)):
-        if verb in own or verb in weak or verb.startswith(NEGATIVE) or letters(verb) < 4:
+        if verb in own or verb in weak or verb in NOT_WORDS or verb.startswith(NEGATIVE) or letters(verb) < 4:
             continue
         rule_forms = (verb_forms(verb) | {verb} | absolutives(verb) | literary_pasts(verb)
                       | {f for f in verbal_nouns(verb) if not noun_glossed(f)})
@@ -1298,6 +1420,19 @@ def analyse(share, dictionaries):
                 if form in share and form not in words:
                     made[form].add(first)
             continue
+        # A verb the corpus has in its -නවා form too is the word, with the forms that are surely its (මුණගැහෙනවා: මුණගැහුණා).
+        if not spoken and share.get(verb, 0.0) > 0 and verb not in words:
+            sure = [w for w in group if w.endswith(VERBAL_TAILS + SURE_VERB_TAILS)]
+            if sure:
+                words.add(verb)
+                for w in group:
+                    if w in sure or any(alike(w, o) for o in sure if o != w):
+                        variant_of.setdefault(w, verb)
+                for form in rule_forms:
+                    if form in share and form not in words:
+                        made[form].add(verb)
+                        verbal[form].add(verb)
+                continue
         if len(group) < 2:
             continue
         # The commonest that is surely a form of it (not පුරා "throughout" of පුරනවා).
@@ -1317,18 +1452,36 @@ def analyse(share, dictionaries):
                 made[form].add(head)
                 verbal[form].add(head)
     # A misspelling of a word's form, commoner and glossed alike, is that word's (හදුන්වා of හඳුන්වා, ලැබු of ලැබූ).
+    # (A spelling the pack lacks, which has no gloss, is the word's when the form is: පරික්ෂණ of පරීක්ෂණ.)
     form_keys = defaultdict(list)
     for form in made:
-        if form not in words and form in share and glosses.get(form):
+        if form not in words and form in share and (glosses.get(form) or form in SINHALA_FORMS):
+            form_keys[spelling_key(form)].append(form)
+    for form, word in SINHALA_FORMS.items():
+        if form not in words and form in share and word in words and not made.get(form):
+            made[form] = {word}
             form_keys[spelling_key(form)].append(form)
     for word in sorted(words & weak):
         if word in variant_of:
             continue
         for form in sorted(form_keys.get(spelling_key(word), ())):
             makers = sorted(m for m in made[form] if m in words and m != word)
-            if form != word and len(makers) == 1 and share[form] >= share.get(word, 0.0) and (alike(word, form) or same_letters(word, form)):
+            if (form != word and len(makers) == 1 and share[form] >= share.get(word, 0.0)
+                    and (alike(word, form) or same_letters(word, form) or word in induced)):
                 variant_of[word] = makers[0]
                 break
+    # A verb's stem or absolutive written as a word (ඉල්ල of ඉල්ලනවා, අතුගා of අතුගානවා), glossed alike, is the verb's.
+    for word in sorted(words & weak):
+        if word in variant_of or letters(word) < 2:
+            continue
+        verbs = [word + "නවා", word + "ිනවා", word + "ෙනවා"] + ([word[:-1] + "නවා"] if word.endswith("ා") else [])
+        verb = next((v for v in verbs if v in words and v not in variant_of and alike(word, v)), None)
+        if verb:
+            variant_of[word] = verb
+    # (And a hand fold whose word is one only since the verbs above: ගළපනවා of ගලපනවා.)
+    for variant, word in FOLDS.items():
+        if word in words and variant not in variant_of and variant != word:
+            variant_of[variant] = word
     words -= set(variant_of)
 
     def resolved(word):
