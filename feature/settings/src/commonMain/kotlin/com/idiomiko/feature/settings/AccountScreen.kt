@@ -117,7 +117,7 @@ internal fun AccountContent(state: AccountUiState, actions: AccountViewModel?, o
         !state.available -> NotSetUpCard()
         state.signedOut -> SignedOutCard(state, actions)
         else -> {
-            SignedInCards(state, actions)
+            SignedInCards(state, actions, onOpenPlans)
             CombineQuestion(state, actions)
             SubscriptionQuestion(state, actions, onOpenPlans)
         }
@@ -174,7 +174,7 @@ internal fun planText(state: AccountUiState): String? {
 }
 
 /** The plan's source when the service lets the account sync without paying. */
-private const val FREE_SOURCE = "free"
+internal const val FREE_SOURCE = "free"
 
 @Composable
 internal fun ConfirmEmail(state: AccountUiState, actions: AccountViewModel?) {

@@ -515,6 +515,42 @@ class AccountScreenTest {
         save("ACCOUNT_SCREENSHOT")
     }
 
+    /** Without a subscription the profile says Free and leads to the checkout; with one, it names it and leads to where it is changed. */
+    @Test
+    fun theProfileSaysThePlanAndLeadsOn() = runDesktopComposeUiTest(width = 1400, height = 1400) {
+        val free = FakeAccounts(active = false, checkoutUrl = "https://idiomiko.com/checkout?account=u1").apply { signedIn.value = "reader@example.com"; confirmed = true }
+        show(free)
+        waitUntil(timeoutMillis = 5_000) { onAllNodesWithTag("account-plan").fetchSemanticsNodes().isNotEmpty() }
+        onNodeWithTag("account-plan-name").assertTextEquals("Free")
+        onNodeWithTag("account-plan-change").assertDoesNotExist()
+        save("ACCOUNT_SCREENSHOT", "-plan-free")
+        onNodeWithTag("account-plan-subscribe").performClick()
+        assertEquals(listOf("https://idiomiko.com/checkout?account=u1"), opened)
+    }
+
+    @Test
+    fun aMonthlySubscriptionIsChangedWhereItWasBought() = runDesktopComposeUiTest(width = 1400, height = 1400) {
+        val monthly = FakeAccounts(manageUrl = "https://gumroad.com/subscriptions/s1/manage", period = PlanPeriod.MONTHLY).apply { signedIn.value = "reader@example.com"; confirmed = true }
+        show(monthly)
+        waitUntil(timeoutMillis = 5_000) { onAllNodesWithTag("account-plan").fetchSemanticsNodes().isNotEmpty() }
+        onNodeWithTag("account-plan-name").assertTextEquals("Idiomiko Sync, monthly")
+        onNodeWithText("Sync is active until 2027-01-31.").assertExists()
+        onNodeWithTag("account-plan-subscribe").assertDoesNotExist()
+        save("ACCOUNT_SCREENSHOT", "-plan-monthly")
+        onNodeWithTag("account-plan-change").performClick()
+        assertEquals(listOf("https://gumroad.com/subscriptions/s1/manage"), opened)
+    }
+
+    @Test
+    fun syncGivenAtNoCostHasNoButton() = runDesktopComposeUiTest(width = 1400, height = 1400) {
+        show(FakeAccounts(source = "free").apply { signedIn.value = "reader@example.com"; confirmed = true })
+        waitUntil(timeoutMillis = 5_000) { onAllNodesWithTag("account-plan").fetchSemanticsNodes().isNotEmpty() }
+        onNodeWithTag("account-plan-name").assertTextEquals("Idiomiko Sync")
+        onNodeWithText("Sync is included with this account at no cost.").assertExists()
+        onNodeWithTag("account-plan-subscribe").assertDoesNotExist()
+        onNodeWithTag("account-plan-change").assertDoesNotExist()
+    }
+
     @Test
     fun thePlansPageShowsTheAccountsPlan() = runDesktopComposeUiTest(width = 1400, height = 1600) {
         val accounts = FakeAccounts().apply { signedIn.value = "reader@example.com"; confirmed = true }

@@ -1,5 +1,10 @@
 package com.idiomiko.feature.settings
 
+import com.idiomiko.core.ui.components.PrimaryButton
+import com.idiomiko.core.ui.components.AppDivider
+import com.idiomiko.core.domain.account.PlanPeriod
+import com.idiomiko.core.domain.account.Plan
+import androidx.compose.ui.platform.LocalUriHandler
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -74,17 +79,17 @@ import kotlin.time.Duration.Companion.seconds
  * account below them. A phone, or a window too narrow for two cards, stacks them.
  */
 @Composable
-internal fun SignedInCards(state: AccountUiState, actions: AccountViewModel?) {
+internal fun SignedInCards(state: AccountUiState, actions: AccountViewModel?, onOpenPlans: () -> Unit = {}) {
     val compact = LocalWindowWidth.current.isCompact
     BoxWithConstraints(Modifier.fillMaxWidth()) {
         if (compact || maxWidth < SIDE_BY_SIDE_WIDTH) {
             Column(verticalArrangement = Arrangement.spacedBy(if (compact) AppSpacing.l else AppSpacing.xl)) {
-                ProfileCard(state, actions, Modifier)
+                ProfileCard(state, actions, onOpenPlans, Modifier)
                 SyncCard(state, actions, Modifier)
             }
         } else {
             Row(Modifier.fillMaxWidth().height(IntrinsicSize.Min), horizontalArrangement = Arrangement.spacedBy(AppSpacing.xl)) {
-                ProfileCard(state, actions, Modifier.weight(1f).fillMaxHeight())
+                ProfileCard(state, actions, onOpenPlans, Modifier.weight(1f).fillMaxHeight())
                 SyncCard(state, actions, Modifier.weight(1f).fillMaxHeight())
             }
         }
@@ -103,7 +108,7 @@ internal fun AccountPart(title: String?, icon: ImageVector?, modifier: Modifier,
 }
 
 @Composable
-private fun ProfileCard(state: AccountUiState, actions: AccountViewModel?, modifier: Modifier) {
+private fun ProfileCard(state: AccountUiState, actions: AccountViewModel?, onOpenPlans: () -> Unit, modifier: Modifier) {
     val compact = LocalWindowWidth.current.isCompact
     val account = state.account
     val email = state.signedIn.orEmpty()
@@ -121,11 +126,59 @@ private fun ProfileCard(state: AccountUiState, actions: AccountViewModel?, modif
             StatusPill(tr("Signed in"), AppAccents.onWash(StatusTints.ok), Modifier.padding(top = AppSpacing.xs).testTag("account-signed-in"))
         }
         if (account != null && !account.emailVerified) ConfirmEmail(state, actions)
+        account?.plan?.let { CurrentPlan(state, it, actions, onOpenPlans) }
         Spacer(Modifier.weight(1f))
         SecondaryButton(
             tr("Sign out"), onClick = { actions?.signOut() }, icon = Icons.AutoMirrored.Filled.ExitToApp, enabled = state.busy == null,
             modifier = Modifier.fillMaxWidth().testTag("account-sign-out"),
         )
+    }
+}
+
+/**
+ * The account's plan under the profile: Free with the way to subscribe, or the subscription with the way to change it
+ * where it was bought. Subscribing is the website's checkout, but in the store builds, whose stores sell on the Plans
+ * page; a subscription with nowhere to change it, and sync given at no cost, lead to the Plans page or nowhere.
+ */
+@Composable
+private fun CurrentPlan(state: AccountUiState, plan: Plan, actions: AccountViewModel?, onOpenPlans: () -> Unit) {
+    val uri = LocalUriHandler.current
+    val given = plan.active && plan.source == FREE_SOURCE
+    val name = when {
+        !plan.active -> tr("Free")
+        given -> SYNC_PLAN
+        plan.period == PlanPeriod.MONTHLY -> tr("Idiomiko Sync, monthly")
+        plan.period == PlanPeriod.YEARLY -> tr("Idiomiko Sync, yearly")
+        else -> SYNC_PLAN
+    }
+    val checkout = plan.checkoutUrl?.takeIf { !plan.active && !state.storeBuild }
+    val button: (@Composable () -> Unit)? = when {
+        !plan.active -> ({
+            PrimaryButton(
+                tr("Subscribe"),
+                onClick = { if (checkout != null) { actions?.checkoutOpened(); uri.openUri(checkout) } else onOpenPlans() },
+                modifier = Modifier.testTag("account-plan-subscribe"),
+            )
+        })
+        given -> null
+        else -> ({
+            SecondaryButton(
+                tr("Change subscription"),
+                onClick = { plan.manageUrl?.let(uri::openUri) ?: onOpenPlans() },
+                modifier = Modifier.testTag("account-plan-change"),
+            )
+        })
+    }
+    Column(Modifier.fillMaxWidth().testTag("account-plan"), verticalArrangement = Arrangement.spacedBy(AppSpacing.m)) {
+        AppDivider()
+        Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(AppSpacing.l)) {
+            Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(AppSpacing.xxs)) {
+                Text(tr("Plan"), style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                Text(name, style = AppText.labelStrong, modifier = Modifier.testTag("account-plan-name"))
+                planText(state)?.let { Text(it, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant) }
+            }
+            button?.invoke()
+        }
     }
 }
 
