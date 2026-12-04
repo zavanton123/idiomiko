@@ -90,7 +90,6 @@ internal fun SignedInCards(state: AccountUiState, actions: AccountViewModel?) {
             }
         }
     }
-    PlansCard(state, actions)
     DeleteAccountCard(state, actions)
 }
 
@@ -181,7 +180,7 @@ private fun SyncStatusPanel(state: AccountUiState, shown: SyncShown) {
         SyncShown.UNSENT -> tr("Changes not sent yet") to tr("Sync to send what changed on this device.")
         SyncShown.SYNCING -> tr("Syncing…") to (state.sync.progress?.let(::progressLine) ?: tr("Bringing your library up to date."))
         SyncShown.PAUSED -> tr("Sync paused: needs a subscription") to
-            if (state.storeBuild) storeNote() else tr("Sync is for Idiomiko Sync subscribers. Choose a plan below to sync again.")
+            if (state.storeBuild) storeNote() else tr("Sync is for Idiomiko Sync subscribers. Choose a plan on the Plans page to sync again.")
         SyncShown.FAILED -> {
             val problem = state.sync.problem!!
             tr("Sync failed") to listOfNotNull(problemTitle(problem, null), problemMessage(problem, null)).joinToString("\n")

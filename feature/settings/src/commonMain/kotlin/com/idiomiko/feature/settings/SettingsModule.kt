@@ -77,6 +77,7 @@ fun NavGraphBuilder.settingsGraph(navController: NavController) {
             onCleared = { navController.navigate(Route.Courses) { popUpTo<Route.Courses> { inclusive = true } } },
         )
     }
+    composable<Route.Plans> { PlansScreen(onNavigate = navigate, onBack = { navController.popBackStack() }) }
     composable<Route.Account> {
         AccountScreen(
             onNavigate = navigate,

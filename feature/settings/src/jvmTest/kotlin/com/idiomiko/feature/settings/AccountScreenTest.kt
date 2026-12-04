@@ -1,5 +1,6 @@
 package com.idiomiko.feature.settings
 
+import com.idiomiko.core.ui.navigation.Route
 import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.ui.graphics.toAwtImage
 import androidx.compose.ui.platform.LocalUriHandler
@@ -133,6 +134,7 @@ class AccountScreenTest {
 
     /** The addresses the page opened in the browser. */
     private val opened = mutableListOf<String>()
+    private val navigated = mutableListOf<Route>()
 
     /** What syncs the page shown last, as asked from elsewhere in the app. */
     private lateinit var runner: SyncRunner
@@ -175,7 +177,7 @@ class AccountScreenTest {
 
     private fun ComposeUiTest.show(
         accounts: FakeAccounts, sync: LibrarySync = FakeSync(), store: StorePurchases? = null, identity: IdentitySignIn? = null, knownWords: Int? = null,
-        storeBuild: Boolean = false, requests: AccountRequests = AccountRequests(), overlay: InPlaceCheckout? = null,
+        storeBuild: Boolean = false, requests: AccountRequests = AccountRequests(), overlay: InPlaceCheckout? = null, plans: Boolean = false,
     ): AccountViewModel {
         runner = SyncRunner(sync)
         val viewModel = AccountViewModel(
@@ -184,7 +186,12 @@ class AccountScreenTest {
         )
         setContent {
             CompositionLocalProvider(LocalUriHandler provides object : UriHandler { override fun openUri(uri: String) { opened += uri } }) {
-                IdiomikoTheme { ProvideWindowWidth { AccountScreen(onNavigate = {}, onBack = {}, viewModel = viewModel) } }
+                IdiomikoTheme {
+                    ProvideWindowWidth {
+                        if (plans) PlansScreen(onNavigate = { navigated += it }, onBack = {}, viewModel = viewModel)
+                        else AccountScreen(onNavigate = { navigated += it }, onBack = {}, viewModel = viewModel)
+                    }
+                }
             }
         }
         waitForIdle()
@@ -478,7 +485,7 @@ class AccountScreenTest {
     }
 
     @Test
-    fun signingInShowsThePlan() = runDesktopComposeUiTest(width = 1400, height = 1600) {
+    fun signingInShowsTheAccount() = runDesktopComposeUiTest(width = 1400, height = 1600) {
         val accounts = FakeAccounts()
         show(accounts)
         save("ACCOUNT_SCREENSHOT", "-signed-out")
@@ -491,7 +498,8 @@ class AccountScreenTest {
         onNodeWithTag("account-password").performTextInput("correct horse")
         onNodeWithTag("account-submit").performClick()
         waitUntil(timeoutMillis = 5_000) { onAllNodesWithTag("account-card").fetchSemanticsNodes().isNotEmpty() }
-        onNodeWithText("Sync is active until 2027-01-31.").assertExists()
+        // The plans have a page of their own.
+        onNodeWithTag("account-plans").assertDoesNotExist()
         onNodeWithText("Pixel 9").assertDoesNotExist()
 
         // The email is not confirmed yet: a wrong code says so, the right one confirms it.
@@ -508,9 +516,26 @@ class AccountScreenTest {
     }
 
     @Test
+    fun thePlansPageShowsTheAccountsPlan() = runDesktopComposeUiTest(width = 1400, height = 1600) {
+        val accounts = FakeAccounts().apply { signedIn.value = "reader@example.com"; confirmed = true }
+        show(accounts, plans = true)
+        waitUntil(timeoutMillis = 5_000) { onAllNodesWithText("Sync is active until 2027-01-31.").fetchSemanticsNodes().isNotEmpty() }
+        onNodeWithTag("account-card").assertDoesNotExist()
+        save("ACCOUNT_SCREENSHOT", "-plans-page")
+    }
+
+    @Test
+    fun signedOutThePlansPageLeadsToSigningIn() = runDesktopComposeUiTest(width = 1400, height = 1000) {
+        show(FakeAccounts(), plans = true)
+        waitUntil(timeoutMillis = 5_000) { onAllNodesWithTag("plans-sign-in").fetchSemanticsNodes().isNotEmpty() }
+        onNodeWithText("Sign in").performClick()
+        assertEquals(listOf<Route>(Route.Account), navigated)
+    }
+
+    @Test
     fun withoutASubscriptionTheCheckoutOpensInTheBrowser() = runDesktopComposeUiTest(width = 1400, height = 1600) {
         val accounts = FakeAccounts(active = false, checkoutUrl = "https://api.example.com/checkout?account=u1").apply { signedIn.value = "reader@example.com" }
-        show(accounts)
+        show(accounts, plans = true)
         waitUntil(timeoutMillis = 5_000) { onAllNodesWithTag("account-subscribe-yearly").fetchSemanticsNodes().isNotEmpty() }
         onNodeWithTag("account-subscribe-yearly").performScrollTo().performClick()
         assertEquals(listOf("https://api.example.com/checkout?account=u1"), opened)
@@ -523,7 +548,7 @@ class AccountScreenTest {
     fun inThePhoneAppsTheStoresPlansAreBoughtThere() = runDesktopComposeUiTest(width = 400, height = 1600) {
         val accounts = FakeAccounts(active = false).apply { signedIn.value = "reader@example.com" }
         val store = FakeStore()
-        show(accounts, store = store, storeBuild = true)
+        show(accounts, store = store, storeBuild = true, plans = true)
         waitUntil(timeoutMillis = 5_000) { onAllNodesWithTag("account-buy-${StoreProducts.YEARLY}").fetchSemanticsNodes().isNotEmpty() }
         onNodeWithText("Yearly · €29.99").assertExists()
         onNodeWithText("Renews automatically until you cancel it in the store's subscriptions.").assertExists()
@@ -541,7 +566,7 @@ class AccountScreenTest {
     @Test
     fun aStoresSubscriptionIsManagedThere() = runDesktopComposeUiTest(width = 1400, height = 1600) {
         val accounts = FakeAccounts(manageUrl = "https://apps.apple.com/account/subscriptions").apply { signedIn.value = "reader@example.com" }
-        show(accounts)
+        show(accounts, plans = true)
         waitUntil(timeoutMillis = 5_000) { onAllNodesWithTag("account-manage").fetchSemanticsNodes().isNotEmpty() }
         onNodeWithTag("account-manage").performScrollTo().performClick()
         assertEquals(listOf("https://apps.apple.com/account/subscriptions"), opened)
@@ -566,7 +591,7 @@ class AccountScreenTest {
     @Test
     fun withoutASubscriptionFreeIsTheCurrentPlan() = runDesktopComposeUiTest(width = 400, height = 1600) {
         val accounts = FakeAccounts(active = false).apply { signedIn.value = "reader@example.com" }
-        show(accounts)
+        show(accounts, plans = true)
         waitUntil(timeoutMillis = 5_000) { onAllNodesWithTag("plan-current").fetchSemanticsNodes().isNotEmpty() }
         onNode(hasTestTag("plan-current") and hasAnyAncestor(hasTestTag("plan-free"))).assertExists()
         onNodeWithTag("plan-free").assertIsSelected()
@@ -577,7 +602,7 @@ class AccountScreenTest {
     @Test
     fun theDesktopComparesThePlansWithTheirPrices() = runDesktopComposeUiTest(width = 1586, height = 1900) {
         val accounts = FakeAccounts(active = false, checkoutUrl = "https://idiomiko.com/checkout?account=u1").apply { signedIn.value = "reader@example.com"; confirmed = true }
-        show(accounts)
+        show(accounts, plans = true)
         waitUntil(timeoutMillis = 5_000) { onAllNodesWithTag("plan-current").fetchSemanticsNodes().isNotEmpty() }
         onNodeWithText("Free").assertExists()
         onNodeWithText("Monthly").assertExists()
@@ -603,7 +628,7 @@ class AccountScreenTest {
     @Test
     fun afterTheCheckoutThePlanIsReadAgainUntilItIsActive() = runDesktopComposeUiTest(width = 1586, height = 1900) {
         val accounts = FakeAccounts(active = false, checkoutUrl = "https://idiomiko.com/checkout?account=u1").apply { signedIn.value = "reader@example.com"; confirmed = true }
-        show(accounts, requests = AccountRequests(checkPlanEvery = 100.milliseconds))
+        show(accounts, requests = AccountRequests(checkPlanEvery = 100.milliseconds), plans = true)
         waitUntil(timeoutMillis = 5_000) { onAllNodesWithTag("account-subscribe-yearly").fetchSemanticsNodes().isNotEmpty() }
         onNodeWithTag("account-subscribe-yearly").performScrollTo().performClick()
         assertEquals(listOf("https://idiomiko.com/checkout?account=u1"), opened)
@@ -623,7 +648,7 @@ class AccountScreenTest {
         val accounts = FakeAccounts(active = false, checkoutUrl = "https://idiomiko.com/checkout?account=u1", webCheckout = WebCheckoutSetup(true, "test_abc", "pri_m", "pri_y"))
             .apply { signedIn.value = "reader@example.com"; confirmed = true }
         val overlay = FakeOverlay(closes = true)
-        show(accounts, overlay = overlay, requests = AccountRequests(checkPlanEvery = 100.milliseconds))
+        show(accounts, overlay = overlay, requests = AccountRequests(checkPlanEvery = 100.milliseconds), plans = true)
         waitUntil(timeoutMillis = 5_000) { onAllNodesWithTag("account-subscribe-monthly").fetchSemanticsNodes().isNotEmpty() }
         onNodeWithText("The checkout opens in your browser. Come back here when it is done.").assertDoesNotExist()
         onNodeWithTag("account-subscribe-monthly").performScrollTo().performClick()
@@ -646,7 +671,7 @@ class AccountScreenTest {
     fun withoutAWebCheckoutTheWebAppOpensTheCheckoutPage() = runDesktopComposeUiTest(width = 1586, height = 1900) {
         val accounts = FakeAccounts(active = false, checkoutUrl = "https://idiomiko.com/checkout?account=u1").apply { signedIn.value = "reader@example.com"; confirmed = true }
         val overlay = FakeOverlay()
-        show(accounts, overlay = overlay)
+        show(accounts, overlay = overlay, plans = true)
         waitUntil(timeoutMillis = 5_000) { onAllNodesWithTag("account-subscribe-monthly").fetchSemanticsNodes().isNotEmpty() }
         onNodeWithTag("account-subscribe-monthly").performScrollTo().performClick()
         assertEquals(listOf("https://idiomiko.com/checkout?account=u1"), opened)
@@ -658,7 +683,7 @@ class AccountScreenTest {
     fun aCheckoutThatCannotOpenOverThePageOpensInANewTab() = runDesktopComposeUiTest(width = 1586, height = 1900) {
         val accounts = FakeAccounts(active = false, checkoutUrl = "https://idiomiko.com/checkout?account=u1", webCheckout = WebCheckoutSetup(false, "live_abc", "pri_m", "pri_y"))
             .apply { signedIn.value = "reader@example.com"; confirmed = true }
-        show(accounts, overlay = FakeOverlay(fails = true))
+        show(accounts, overlay = FakeOverlay(fails = true), plans = true)
         waitUntil(timeoutMillis = 5_000) { onAllNodesWithTag("account-subscribe-yearly").fetchSemanticsNodes().isNotEmpty() }
         onNodeWithTag("account-subscribe-yearly").performScrollTo().performClick()
         waitUntil(timeoutMillis = 5_000) { onAllNodesWithText("The checkout could not be opened here, so it opened in a new tab.").fetchSemanticsNodes().isNotEmpty() }
@@ -689,7 +714,7 @@ class AccountScreenTest {
     @Test
     fun anAccountGivenSyncIsToldItCostsNothing() = runDesktopComposeUiTest(width = 1586, height = 1900) {
         val accounts = FakeAccounts(activeUntil = null, source = "free").apply { signedIn.value = "reader@example.com"; confirmed = true }
-        show(accounts)
+        show(accounts, plans = true)
         waitUntil(timeoutMillis = 5_000) { onAllNodesWithTag("plan-until").fetchSemanticsNodes().isNotEmpty() }
         onNodeWithTag("plan-until").assertTextEquals("Sync is included with this account at no cost.")
         onNodeWithTag("plan-current").assertDoesNotExist()
@@ -701,7 +726,7 @@ class AccountScreenTest {
     @Test
     fun aSubscribersPlanSaysUntilWhenItRuns() = runDesktopComposeUiTest(width = 1586, height = 1900) {
         val accounts = FakeAccounts(manageUrl = "https://customer-portal.paddle.com/cpl_1", period = PlanPeriod.MONTHLY).apply { signedIn.value = "reader@example.com"; confirmed = true }
-        show(accounts)
+        show(accounts, plans = true)
         waitUntil(timeoutMillis = 5_000) { onAllNodesWithTag("plan-current").fetchSemanticsNodes().isNotEmpty() }
         onNode(hasTestTag("plan-current") and hasAnyAncestor(hasTestTag("plan-monthly"))).assertExists()
         assertEquals(1, onAllNodesWithTag("plan-current").fetchSemanticsNodes().size)
@@ -717,7 +742,7 @@ class AccountScreenTest {
     fun thePhoneAppsComparePlansWithoutPricesOrWaysToPay() = runDesktopComposeUiTest(width = 400, height = 2200) {
         val accounts = FakeAccounts(active = false, checkoutUrl = "https://idiomiko.com/checkout?account=u1", manageUrl = "https://customer-portal.paddle.com/cpl_1")
             .apply { signedIn.value = "reader@example.com"; confirmed = true }
-        show(accounts, storeBuild = true)
+        show(accounts, storeBuild = true, plans = true)
         waitUntil(timeoutMillis = 5_000) { onAllNodesWithTag("plan-current").fetchSemanticsNodes().isNotEmpty() }
         onNodeWithText("Idiomiko Sync").assertExists()
         onNodeWithText("Monthly or yearly").assertExists()
@@ -824,11 +849,10 @@ class AccountScreenTest {
         onNodeWithTag("subscription-plans").performClick()
         onNodeWithTag("subscription-needed").assertDoesNotExist()
         waitForIdle()
-        val plans = onNodeWithTag("account-plans").fetchSemanticsNode().boundsInRoot
-        assertTrue(plans.top >= 0f && plans.top < 1150f, "the plans are scrolled into view")
+        assertEquals(listOf<Route>(Route.Plans), navigated, "See plans opens the Plans page")
         // Then calmly, where sync's status is shown.
         onNodeWithText("Sync paused: needs a subscription").assertExists()
-        onNodeWithText("Sync is for Idiomiko Sync subscribers. Choose a plan below to sync again.").assertExists()
+        onNodeWithText("Sync is for Idiomiko Sync subscribers. Choose a plan on the Plans page to sync again.").assertExists()
         onNodeWithText("Sync failed").assertDoesNotExist()
         save("ACCOUNT_SCREENSHOT", "-paused")
 

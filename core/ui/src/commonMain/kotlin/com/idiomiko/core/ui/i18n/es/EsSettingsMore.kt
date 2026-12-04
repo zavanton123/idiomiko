@@ -49,6 +49,8 @@ internal val esSettingsMore: Map<String, String> = mapOf(
     "Exporting your data" to "Exportando tus datos",
     "Could not export your data: {0}" to "No se pudieron exportar tus datos: {0}",
     "Data exported" to "Datos exportados",
+    "Sign in to choose a plan" to "Inicia sesión para elegir un plan",
+    "A plan belongs to your Idiomiko account. Sign in, or create an account, to subscribe." to "Un plan pertenece a tu cuenta de Idiomiko. Inicia sesión o crea una cuenta para suscribirte.",
     "Export cancelled" to "Exportación cancelada",
     "Anki deck" to "Mazo de Anki",
     "Your flashcards with audio, each card's progress and every review, ready to import into Anki." to "Tus tarjetas con audio, el progreso de cada una y cada repaso, listas para importar en Anki.",
@@ -436,7 +438,7 @@ internal val esSettingsMore: Map<String, String> = mapOf(
     "Sync is available to Idiomiko Sync subscribers. Your subscription is managed on the Idiomiko website." to "La sincronización está disponible para los suscriptores de Idiomiko Sync. Tu suscripción se gestiona en el sitio web de Idiomiko.",
     // Sync paused for want of a subscription (SignedInCards.kt, SyncEntry.kt)
     "Sync paused: needs a subscription" to "Sincronización en pausa: necesita una suscripción",
-    "Sync is for Idiomiko Sync subscribers. Choose a plan below to sync again." to "La sincronización es para los suscriptores de Idiomiko Sync. Elige un plan abajo para volver a sincronizar.",
+    "Sync is for Idiomiko Sync subscribers. Choose a plan on the Plans page to sync again." to "La sincronización es para los suscriptores de Idiomiko Sync. Elige un plan en la página Planes para volver a sincronizar.",
     // Sync for subscribers only (SubscriptionNeeded.kt)
     "Sync is for subscribers" to "La sincronización es para suscriptores",
     "Sync is part of Idiomiko Sync: your words, flashcards, progress, texts, playlists and settings the same on all your devices. Everything else stays free on this device." to "La sincronización forma parte de Idiomiko Sync: tus palabras, tarjetas, progreso, textos, listas de reproducción y ajustes iguales en todos tus dispositivos. Todo lo demás sigue siendo gratis en este dispositivo.",

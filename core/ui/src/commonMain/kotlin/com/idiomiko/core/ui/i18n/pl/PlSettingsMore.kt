@@ -49,6 +49,8 @@ internal val plSettingsMore: Map<String, String> = mapOf(
     "Exporting your data" to "Eksportowanie danych",
     "Could not export your data: {0}" to "Nie udało się wyeksportować danych: {0}",
     "Data exported" to "Dane wyeksportowane",
+    "Sign in to choose a plan" to "Zaloguj się, aby wybrać plan",
+    "A plan belongs to your Idiomiko account. Sign in, or create an account, to subscribe." to "Plan należy do twojego konta Idiomiko. Zaloguj się lub utwórz konto, aby wykupić subskrypcję.",
     "Export cancelled" to "Eksport anulowany",
     "Anki deck" to "Talia Anki",
     "Your flashcards with audio, each card's progress and every review, ready to import into Anki." to "Twoje fiszki z dźwiękiem, postępem każdej fiszki i każdą powtórką, gotowe do importu w Anki.",
@@ -436,7 +438,7 @@ internal val plSettingsMore: Map<String, String> = mapOf(
     "Sync is available to Idiomiko Sync subscribers. Your subscription is managed on the Idiomiko website." to "Synchronizacja jest dostępna dla subskrybentów Idiomiko Sync. Subskrypcją zarządzasz na stronie Idiomiko.",
     // Sync paused for want of a subscription (SignedInCards.kt, SyncEntry.kt)
     "Sync paused: needs a subscription" to "Synchronizacja wstrzymana: wymaga subskrypcji",
-    "Sync is for Idiomiko Sync subscribers. Choose a plan below to sync again." to "Synchronizacja jest dla subskrybentów Idiomiko Sync. Wybierz plan poniżej, aby znowu synchronizować.",
+    "Sync is for Idiomiko Sync subscribers. Choose a plan on the Plans page to sync again." to "Synchronizacja jest dla subskrybentów Idiomiko Sync. Wybierz plan na stronie Plany, aby znowu synchronizować.",
     // Sync for subscribers only (SubscriptionNeeded.kt)
     "Sync is for subscribers" to "Synchronizacja jest dla subskrybentów",
     "Sync is part of Idiomiko Sync: your words, flashcards, progress, texts, playlists and settings the same on all your devices. Everything else stays free on this device." to "Synchronizacja jest częścią Idiomiko Sync: twoje słowa, fiszki, postępy, teksty, playlisty i ustawienia takie same na wszystkich twoich urządzeniach. Cała reszta pozostaje darmowa na tym urządzeniu.",

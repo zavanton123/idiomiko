@@ -49,6 +49,8 @@ internal val elSettingsMore: Map<String, String> = mapOf(
     "Exporting your data" to "Εξαγωγή των δεδομένων σας",
     "Could not export your data: {0}" to "Δεν ήταν δυνατή η εξαγωγή των δεδομένων σας: {0}",
     "Data exported" to "Τα δεδομένα εξήχθησαν",
+    "Sign in to choose a plan" to "Συνδεθείτε για να επιλέξετε πρόγραμμα",
+    "A plan belongs to your Idiomiko account. Sign in, or create an account, to subscribe." to "Ένα πρόγραμμα ανήκει στον λογαριασμό σας στο Idiomiko. Συνδεθείτε ή δημιουργήστε λογαριασμό για να εγγραφείτε.",
     "Export cancelled" to "Η εξαγωγή ακυρώθηκε",
     "Anki deck" to "Τράπουλα Anki",
     "Your flashcards with audio, each card's progress and every review, ready to import into Anki." to "Οι κάρτες σας με ήχο, την πρόοδο κάθε κάρτας και κάθε επανάληψη, έτοιμες για εισαγωγή στο Anki.",
@@ -436,7 +438,7 @@ internal val elSettingsMore: Map<String, String> = mapOf(
     "Sync is available to Idiomiko Sync subscribers. Your subscription is managed on the Idiomiko website." to "Ο συγχρονισμός είναι διαθέσιμος για τους συνδρομητές του Idiomiko Sync. Τη συνδρομή σας τη διαχειρίζεστε στον ιστότοπο του Idiomiko.",
     // Sync paused for want of a subscription (SignedInCards.kt, SyncEntry.kt)
     "Sync paused: needs a subscription" to "Ο συγχρονισμός σε παύση: χρειάζεται συνδρομή",
-    "Sync is for Idiomiko Sync subscribers. Choose a plan below to sync again." to "Ο συγχρονισμός είναι για τους συνδρομητές του Idiomiko Sync. Επιλέξτε ένα πρόγραμμα παρακάτω για να συγχρονίσετε ξανά.",
+    "Sync is for Idiomiko Sync subscribers. Choose a plan on the Plans page to sync again." to "Ο συγχρονισμός είναι για τους συνδρομητές του Idiomiko Sync. Επιλέξτε ένα πρόγραμμα στη σελίδα «Προγράμματα» για να συγχρονίσετε ξανά.",
     // Sync for subscribers only (SubscriptionNeeded.kt)
     "Sync is for subscribers" to "Ο συγχρονισμός είναι για συνδρομητές",
     "Sync is part of Idiomiko Sync: your words, flashcards, progress, texts, playlists and settings the same on all your devices. Everything else stays free on this device." to "Ο συγχρονισμός είναι μέρος του Idiomiko Sync: οι λέξεις, οι κάρτες, η πρόοδος, τα κείμενα, οι λίστες αναπαραγωγής και οι ρυθμίσεις σας ίδια σε όλες τις συσκευές σας. Όλα τα άλλα μένουν δωρεάν σε αυτή τη συσκευή.",

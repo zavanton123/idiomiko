@@ -57,21 +57,10 @@ internal fun SubscriptionNeededDialog(storeBuild: Boolean, onSeePlans: () -> Uni
 }
 
 /**
- * What the rest of the app asks of the account page: to show its plans once it opens, and to read the plan
- * again every [checkPlanEvery] after the web checkout was opened, until it is active or [CHECKOUT_WAIT] has passed.
+ * What the rest of the app asks of the account and plans pages: to read the plan again every [checkPlanEvery]
+ * after the web checkout was opened, until it is active or [CHECKOUT_WAIT] has passed.
  */
 class AccountRequests(private val clock: Clock = Clock.System, val checkPlanEvery: Duration = 5.seconds) {
-    private val _showPlans = MutableStateFlow(false)
-    val showPlans: StateFlow<Boolean> = _showPlans.asStateFlow()
-
-    fun showPlans() {
-        _showPlans.value = true
-    }
-
-    fun plansShown() {
-        _showPlans.value = false
-    }
-
     private var checkoutOpenedAt: Instant? = null
 
     fun checkoutOpened() {

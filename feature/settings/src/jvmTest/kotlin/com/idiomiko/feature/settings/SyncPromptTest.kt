@@ -101,6 +101,7 @@ class SyncPromptTest {
 
     /** The account pages opened. */
     private var accountOpened = 0
+    private var plansOpened = 0
 
     /** The addresses opened in the browser. */
     private val opened = mutableListOf<String>()
@@ -116,7 +117,7 @@ class SyncPromptTest {
                 CompositionLocalProvider(LocalSyncEntry provides SyncEntry(state.running, state.lastSynced, state.lastFailed, state.unsent, state.paused, viewModel::open)) {
                     AppTopBar(title = "Home", onNavigate = {})
                 }
-                SyncPrompt(viewModel, onOpenAccount = { accountOpened++ })
+                SyncPrompt(viewModel, onOpenAccount = { accountOpened++ }, onOpenPlans = { plansOpened++ })
             } }
         }
         return viewModel
@@ -238,12 +239,12 @@ class SyncPromptTest {
         onNodeWithTag("sync-confirm").performClick()
         waitUntil(timeoutMillis = 5_000) { onAllNodesWithContentDescription("Sync paused: needs a subscription").fetchSemanticsNodes().isNotEmpty() }
         assertEquals(0, onAllNodesWithContentDescription("Sync failed").fetchSemanticsNodes().size)
-        // Without a checkout to hand, the question leads to the plans on the account page.
+        // Without a checkout to hand, the question leads to the Plans page.
         onNodeWithText("Sync is for subscribers").assertExists()
         onNodeWithTag("subscription-subscribe").assertDoesNotExist()
         onNodeWithTag("subscription-plans").performClick()
-        assertEquals(1, accountOpened)
-        assertTrue(requests.showPlans.value, "the account page is asked to show its plans")
+        assertEquals(1, plansOpened)
+        assertEquals(0, accountOpened)
         onNodeWithTag("subscription-needed").assertDoesNotExist()
         sync.refusal = null
         viewModel.open()
@@ -251,7 +252,7 @@ class SyncPromptTest {
         waitUntil(timeoutMillis = 5_000) { onAllNodesWithContentDescription("Synced just now").fetchSemanticsNodes().isNotEmpty() }
     }
 
-    /** Subscribe opens the account's checkout in the browser, and the account page beneath it, which reads the plan again on the way back. */
+    /** Subscribe opens the account's checkout in the browser, and the Plans page beneath it, which reads the plan again on the way back. */
     @Test
     fun aRefusedSyncLeadsToTheCheckout() = runDesktopComposeUiTest(width = 1600, height = 900) {
         showBar(Accounts("reader@example.com", checkout = "https://idiomiko.com/checkout?account=u1"), Sync(refusal = AccountProblem.SUBSCRIPTION_REQUIRED))
@@ -262,7 +263,7 @@ class SyncPromptTest {
         System.getenv("SYNC_SCREENSHOT")?.let { waitForIdle(); ImageIO.write(onAllNodes(isRoot()).onLast().captureToImage().toAwtImage(), "png", File(it.replace(".png", "-subscription.png"))) }
         onNodeWithTag("subscription-subscribe").performClick()
         assertEquals(listOf("https://idiomiko.com/checkout?account=u1"), opened)
-        assertEquals(1, accountOpened)
+        assertEquals(1, plansOpened)
         onNodeWithTag("subscription-needed").assertDoesNotExist()
     }
 
@@ -302,7 +303,7 @@ class SyncPromptTest {
                         repeat(40) { Text("Row $it", Modifier.height(40.dp)) }
                     }
                 }
-                SyncPrompt(viewModel, onOpenAccount = {})
+                SyncPrompt(viewModel, onOpenAccount = {}, onOpenPlans = {})
             }
         }
         onNodeWithTag("page").performTouchInput { swipeDown(startY = top + 10f, endY = bottom, durationMillis = 400) }

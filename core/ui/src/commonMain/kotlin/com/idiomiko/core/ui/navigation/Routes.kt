@@ -171,6 +171,10 @@ sealed interface Route {
     @Serializable
     data object ExportData : Route
 
+    /** The plans: Free, and Idiomiko Sync monthly or yearly, with the way to subscribe. */
+    @Serializable
+    data object Plans : Route
+
     /** The Idiomiko account: signing in, sync, the devices signed in. */
     @Serializable
     data object Account : Route

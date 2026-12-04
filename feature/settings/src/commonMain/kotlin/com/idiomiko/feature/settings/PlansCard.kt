@@ -13,8 +13,6 @@ import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
-import androidx.compose.foundation.relocation.BringIntoViewRequester
-import androidx.compose.foundation.relocation.bringIntoViewRequester
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Check
 import androidx.compose.material.icons.filled.Star
@@ -75,15 +73,7 @@ internal object SyncPrices {
  */
 @Composable
 internal fun PlansCard(state: AccountUiState, actions: AccountViewModel?) {
-    val plan = state.account?.plan
-    val view = remember { BringIntoViewRequester() }
-    // Asked for once the account is read, as the cards above grow then.
-    LaunchedEffect(state.showPlans, plan != null) {
-        if (!state.showPlans || plan == null) return@LaunchedEffect
-        view.bringIntoView()
-        actions?.plansShown()
-    }
-    AccountPart(tr("Plans"), Icons.Default.Star, Modifier.bringIntoViewRequester(view).testTag("account-plans")) {
+    AccountPart(null, null, Modifier.testTag("account-plans")) {
         if (state.storeBuild) StorePlanTiles(state, actions) else WebPlanTiles(state, actions)
     }
 }

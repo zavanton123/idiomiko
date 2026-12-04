@@ -49,6 +49,8 @@ internal val ptSettingsMore: Map<String, String> = mapOf(
     "Exporting your data" to "Exportando seus dados",
     "Could not export your data: {0}" to "Não foi possível exportar seus dados: {0}",
     "Data exported" to "Dados exportados",
+    "Sign in to choose a plan" to "Entre para escolher um plano",
+    "A plan belongs to your Idiomiko account. Sign in, or create an account, to subscribe." to "Um plano pertence à sua conta do Idiomiko. Entre ou crie uma conta para assinar.",
     "Export cancelled" to "Exportação cancelada",
     "Anki deck" to "Baralho do Anki",
     "Your flashcards with audio, each card's progress and every review, ready to import into Anki." to "Seus flashcards com áudio, o progresso de cada cartão e cada revisão, prontos para importar no Anki.",
@@ -436,7 +438,7 @@ internal val ptSettingsMore: Map<String, String> = mapOf(
     "Sync is available to Idiomiko Sync subscribers. Your subscription is managed on the Idiomiko website." to "A sincronização está disponível para os assinantes do Idiomiko Sync. Sua assinatura é gerenciada no site do Idiomiko.",
     // Sync paused for want of a subscription (SignedInCards.kt, SyncEntry.kt)
     "Sync paused: needs a subscription" to "Sincronização pausada: requer uma assinatura",
-    "Sync is for Idiomiko Sync subscribers. Choose a plan below to sync again." to "A sincronização é para assinantes do Idiomiko Sync. Escolha um plano abaixo para sincronizar de novo.",
+    "Sync is for Idiomiko Sync subscribers. Choose a plan on the Plans page to sync again." to "A sincronização é para assinantes do Idiomiko Sync. Escolha um plano na página Planos para sincronizar de novo.",
     // Sync for subscribers only (SubscriptionNeeded.kt)
     "Sync is for subscribers" to "A sincronização é para assinantes",
     "Sync is part of Idiomiko Sync: your words, flashcards, progress, texts, playlists and settings the same on all your devices. Everything else stays free on this device." to "A sincronização faz parte do Idiomiko Sync: suas palavras, flashcards, progresso, textos, playlists e configurações iguais em todos os seus dispositivos. Todo o resto continua gratuito neste dispositivo.",

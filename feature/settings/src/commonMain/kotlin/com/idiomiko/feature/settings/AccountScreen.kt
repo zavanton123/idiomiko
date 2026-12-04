@@ -43,6 +43,7 @@ import com.idiomiko.core.ui.components.QuietButton
 import com.idiomiko.core.ui.components.ScreenHeader
 import com.idiomiko.core.ui.components.ScrollColumn
 import com.idiomiko.core.ui.components.ToastHost
+import com.idiomiko.core.ui.components.ToastState
 import com.idiomiko.core.ui.components.rememberToastState
 import com.idiomiko.core.ui.i18n.tr
 import com.idiomiko.core.ui.navigation.Route
@@ -67,6 +68,29 @@ fun AccountScreen(onNavigate: (Route) -> Unit, onBack: () -> Unit, viewModel: Ac
     LifecycleEventEffect(Lifecycle.Event.ON_RESUME) { viewModel.reload() }
     DisposableEffect(viewModel) { onDispose { viewModel.problemSeen() } }
     val toast = rememberToastState()
+    AccountPageEffects(state, viewModel, toast)
+    Scaffold(
+        topBar = { AppTopBar(title = if (compact) tr("Account") else APP_NAME, onNavigate = onNavigate, onBack = onBack.takeIf { compact }, section = NavSection.ACCOUNT) },
+        containerColor = MaterialTheme.colorScheme.surfaceContainerLow,
+    ) { padding ->
+        // The account is reached from the account menu, not among the settings: no settings sidebar beside it.
+        val content: @Composable () -> Unit = { AccountContent(state, viewModel, onBack, onOpenPlans = { onNavigate(Route.Plans) }) }
+        if (compact) {
+            ScrollColumn(
+                Modifier.padding(padding).fillMaxSize(),
+                contentModifier = Modifier.padding(horizontal = AppSpacing.l, vertical = AppSpacing.m),
+                verticalArrangement = Arrangement.spacedBy(AppSpacing.l),
+            ) { content() }
+        } else {
+            PageColumn(padding) { Column(Modifier.widthIn(max = PAGE_WIDTH).align(Alignment.CenterHorizontally).testTag("account-page"), verticalArrangement = Arrangement.spacedBy(AppSpacing.xl)) { content() } }
+        }
+    }
+    ToastHost(toast)
+}
+
+/** What the account and plans pages say for a while once something is done, and the checkout that could not open over the page. */
+@Composable
+internal fun AccountPageEffects(state: AccountUiState, viewModel: AccountViewModel, toast: ToastState) {
     LaunchedEffect(state.done) {
         val done = state.done ?: return@LaunchedEffect
         toast.show(doneMessage(done))
@@ -82,27 +106,10 @@ fun AccountScreen(onNavigate: (Route) -> Unit, onBack: () -> Unit, viewModel: Ac
         uri.openUri(url)
         toast.showProblem(tr("The checkout could not be opened here, so it opened in a new tab."))
     }
-    Scaffold(
-        topBar = { AppTopBar(title = if (compact) tr("Account") else APP_NAME, onNavigate = onNavigate, onBack = onBack.takeIf { compact }, section = NavSection.ACCOUNT) },
-        containerColor = MaterialTheme.colorScheme.surfaceContainerLow,
-    ) { padding ->
-        // The account is reached from the account menu, not among the settings: no settings sidebar beside it.
-        val content: @Composable () -> Unit = { AccountContent(state, viewModel, onBack) }
-        if (compact) {
-            ScrollColumn(
-                Modifier.padding(padding).fillMaxSize(),
-                contentModifier = Modifier.padding(horizontal = AppSpacing.l, vertical = AppSpacing.m),
-                verticalArrangement = Arrangement.spacedBy(AppSpacing.l),
-            ) { content() }
-        } else {
-            PageColumn(padding) { Column(Modifier.widthIn(max = PAGE_WIDTH).align(Alignment.CenterHorizontally).testTag("account-page"), verticalArrangement = Arrangement.spacedBy(AppSpacing.xl)) { content() } }
-        }
-    }
-    ToastHost(toast)
 }
 
 @Composable
-internal fun AccountContent(state: AccountUiState, actions: AccountViewModel?, onBack: () -> Unit) {
+internal fun AccountContent(state: AccountUiState, actions: AccountViewModel?, onBack: () -> Unit, onOpenPlans: () -> Unit = {}) {
     ScreenHeader(tr("Account"), null)
     // Signed out, a problem is said in the form, beside the fields it is about.
     if (!state.signedOut) state.problem?.let { ProblemNotice(it, state.problemText) }
@@ -112,26 +119,26 @@ internal fun AccountContent(state: AccountUiState, actions: AccountViewModel?, o
         else -> {
             SignedInCards(state, actions)
             CombineQuestion(state, actions)
-            SubscriptionQuestion(state, actions)
+            SubscriptionQuestion(state, actions, onOpenPlans)
         }
     }
 }
 
 @Composable
-private fun SubscriptionQuestion(state: AccountUiState, actions: AccountViewModel?) {
+private fun SubscriptionQuestion(state: AccountUiState, actions: AccountViewModel?, onOpenPlans: () -> Unit) {
     if (!state.subscriptionNeeded) return
     val uri = LocalUriHandler.current
     val checkout = state.account?.plan?.checkoutUrl
     SubscriptionNeededDialog(
         state.storeBuild,
-        onSeePlans = { actions?.seePlans() },
+        onSeePlans = { actions?.subscriptionSeen(); onOpenPlans() },
         onSubscribe = checkout?.let { url -> { actions?.subscriptionSeen(); actions?.checkoutOpened(); uri.openUri(url) } },
         onDismiss = { actions?.subscriptionSeen() },
     )
 }
 
 @Composable
-private fun NotSetUpCard() {
+internal fun NotSetUpCard() {
     Notice(
         tr("Accounts are not available yet"),
         message = tr("This version of the app has no account service to sign in to."),
@@ -241,10 +248,10 @@ internal fun doneMessage(done: AccountDone): String = when (done) {
 private fun day(at: Instant): String = at.toLocalDateTime(TimeZone.currentSystemDefault()).date.toString()
 
 /** Wide enough for the sign-in form beside what an account gives, and for the profile beside the sync card. */
-private val PAGE_WIDTH = AppSizes.contentWidth
+internal val PAGE_WIDTH = AppSizes.contentWidth
 
 /** The sign-in, the account card's place, shown while this device has an account service and is signed in to none. */
-private val AccountUiState.signedOut: Boolean get() = available && signedIn == null
+internal val AccountUiState.signedOut: Boolean get() = available && signedIn == null
 
 /** Wide enough for a six-digit code. */
 private val CODE_FIELD_WIDTH = 160.dp

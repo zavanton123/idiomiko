@@ -150,12 +150,6 @@ class SyncPromptViewModel(
         close()
     }
 
-    /** Leads to the plans on the account page, which shows them once it opens. */
-    fun seePlans() {
-        requests.showPlans()
-        close()
-    }
-
     fun combineSeen() = _state.update { it.copy(combine = false) }
 
     fun doneSeen() = _state.update { it.copy(doneUnseen = false) }
@@ -165,7 +159,7 @@ class SyncPromptViewModel(
 
 /** The sync dialog, hosted once for the whole app; [onOpenAccount] leads to the account page. */
 @Composable
-fun SyncPrompt(viewModel: SyncPromptViewModel, onOpenAccount: () -> Unit) {
+fun SyncPrompt(viewModel: SyncPromptViewModel, onOpenAccount: () -> Unit, onOpenPlans: () -> Unit) {
     val state by viewModel.state.collectAsStateWithLifecycle()
     val toast = rememberToastState()
     LaunchedEffect(state.combine) {
@@ -191,8 +185,8 @@ fun SyncPrompt(viewModel: SyncPromptViewModel, onOpenAccount: () -> Unit) {
         !state.open -> {}
         state.subscriptionNeeded -> SubscriptionNeededDialog(
             state.storeBuild,
-            onSeePlans = { viewModel.seePlans(); onOpenAccount() },
-            onSubscribe = state.checkoutUrl?.let { url -> { viewModel.checkoutOpened(); onOpenAccount(); uri.openUri(url) } },
+            onSeePlans = { viewModel.close(); onOpenPlans() },
+            onSubscribe = state.checkoutUrl?.let { url -> { viewModel.checkoutOpened(); onOpenPlans(); uri.openUri(url) } },
             onDismiss = viewModel::close,
         )
         else -> SyncDialog(state, viewModel, onOpenAccount = { viewModel.close(); onOpenAccount() })

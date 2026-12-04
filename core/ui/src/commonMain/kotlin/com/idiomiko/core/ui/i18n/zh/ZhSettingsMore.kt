@@ -49,6 +49,8 @@ internal val zhSettingsMore: Map<String, String> = mapOf(
     "Exporting your data" to "正在导出你的数据",
     "Could not export your data: {0}" to "无法导出你的数据：{0}",
     "Data exported" to "数据已导出",
+    "Sign in to choose a plan" to "登录以选择方案",
+    "A plan belongs to your Idiomiko account. Sign in, or create an account, to subscribe." to "方案属于你的 Idiomiko 账户。登录或创建账户即可订阅。",
     "Export cancelled" to "已取消导出",
     "Anki deck" to "Anki 牌组",
     "Your flashcards with audio, each card's progress and every review, ready to import into Anki." to "你的卡片，带音频、每张卡片的进度和每次复习记录，可直接导入 Anki。",
@@ -436,7 +438,7 @@ internal val zhSettingsMore: Map<String, String> = mapOf(
     "Sync is available to Idiomiko Sync subscribers. Your subscription is managed on the Idiomiko website." to "同步功能仅向 Idiomiko Sync 订阅用户开放。你的订阅在 Idiomiko 网站上管理。",
     // Sync paused for want of a subscription (SignedInCards.kt, SyncEntry.kt)
     "Sync paused: needs a subscription" to "同步已暂停：需要订阅",
-    "Sync is for Idiomiko Sync subscribers. Choose a plan below to sync again." to "同步功能仅供 Idiomiko Sync 订阅用户使用。请在下方选择一个方案以恢复同步。",
+    "Sync is for Idiomiko Sync subscribers. Choose a plan on the Plans page to sync again." to "同步仅限 Idiomiko Sync 订阅用户。请在“方案”页面选择方案后再同步。",
     // Sync for subscribers only (SubscriptionNeeded.kt)
     "Sync is for subscribers" to "同步功能仅限订阅用户",
     "Sync is part of Idiomiko Sync: your words, flashcards, progress, texts, playlists and settings the same on all your devices. Everything else stays free on this device." to "同步是 Idiomiko Sync 的一部分：你的单词、闪卡、进度、文本、播放列表和设置在你的所有设备上保持一致。其他所有功能在这台设备上依然免费。",

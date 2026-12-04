@@ -49,6 +49,8 @@ internal val ruSettingsMore: Map<String, String> = mapOf(
     "Exporting your data" to "Экспорт ваших данных",
     "Could not export your data: {0}" to "Не удалось экспортировать данные: {0}",
     "Data exported" to "Данные экспортированы",
+    "Sign in to choose a plan" to "Войдите, чтобы выбрать тариф",
+    "A plan belongs to your Idiomiko account. Sign in, or create an account, to subscribe." to "Тариф привязан к вашему аккаунту Idiomiko. Войдите или создайте аккаунт, чтобы оформить подписку.",
     "Export cancelled" to "Экспорт отменён",
     "Anki deck" to "Колода Anki",
     "Your flashcards with audio, each card's progress and every review, ready to import into Anki." to "Ваши карточки с озвучкой, прогрессом каждой карточки и всеми повторениями — готовы к импорту в Anki.",
@@ -436,7 +438,7 @@ internal val ruSettingsMore: Map<String, String> = mapOf(
     "Sync is available to Idiomiko Sync subscribers. Your subscription is managed on the Idiomiko website." to "Синхронизация доступна подписчикам Idiomiko Sync. Подписка управляется на сайте Idiomiko.",
     // Sync paused for want of a subscription (SignedInCards.kt, SyncEntry.kt)
     "Sync paused: needs a subscription" to "Синхронизация приостановлена: нужна подписка",
-    "Sync is for Idiomiko Sync subscribers. Choose a plan below to sync again." to "Синхронизация доступна подписчикам Idiomiko Sync. Выберите тариф ниже, чтобы снова синхронизировать.",
+    "Sync is for Idiomiko Sync subscribers. Choose a plan on the Plans page to sync again." to "Синхронизация доступна подписчикам Idiomiko Sync. Выберите тариф на странице «Тарифы», чтобы снова синхронизировать.",
     // Sync for subscribers only (SubscriptionNeeded.kt)
     "Sync is for subscribers" to "Синхронизация — для подписчиков",
     "Sync is part of Idiomiko Sync: your words, flashcards, progress, texts, playlists and settings the same on all your devices. Everything else stays free on this device." to "Синхронизация входит в Idiomiko Sync: ваши слова, карточки, прогресс, тексты, плейлисты и настройки одинаковы на всех ваших устройствах. Всё остальное на этом устройстве остаётся бесплатным.",

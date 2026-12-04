@@ -63,6 +63,8 @@ internal fun AccountMenuButton(badge: AccountBadge?, onNavigate: (Route) -> Unit
             AppDivider()
             if (badge != null) AppMenuItem(text = { Text(tr("Account")) }, onClick = { open = false; badge.open() })
             else AppMenuItem(text = { Text(tr("Sign in")) }, onClick = { go(Route.Account) })
+            // The wide bar has Plans among its tabs; a phone's are in this menu.
+            if (LocalWindowWidth.current.isCompact) AppMenuItem(text = { Text(tr("Plans")) }, onClick = { go(Route.Plans) }, modifier = Modifier.testTag("account-menu-plans"))
             AppMenuItem(text = { Text(tr("Settings")) }, onClick = { go(settings) })
             AppMenuItem(text = { Text(tr("Export my data")) }, onClick = { go(Route.ExportData) }, modifier = Modifier.testTag("account-menu-export"))
             AppMenuItem(text = { Text(tr("About")) }, onClick = { go(Route.About) })

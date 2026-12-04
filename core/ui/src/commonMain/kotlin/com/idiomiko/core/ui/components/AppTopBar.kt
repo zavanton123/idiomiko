@@ -55,7 +55,7 @@ import com.idiomiko.core.ui.theme.AppSpacing
 import com.idiomiko.core.ui.theme.AppText
 
 /** The main navigation areas, used to highlight the active tab; [label] is English, shown through `tr`. */
-enum class NavSection(val label: String) { HOME("Home"), COURSES("Courses"), BOOKS("Books"), VIDEOS("Videos"), NEWS("News"), PLAYLISTS("Playlists"), FLASHCARDS("Flashcards"), TERMS("Vocabulary"), SETTINGS("Settings"), ACCOUNT("Account") }
+enum class NavSection(val label: String) { HOME("Home"), COURSES("Courses"), BOOKS("Books"), VIDEOS("Videos"), NEWS("News"), PLAYLISTS("Playlists"), FLASHCARDS("Flashcards"), TERMS("Vocabulary"), PLANS("Plans"), SETTINGS("Settings"), ACCOUNT("Account") }
 
 /** How many flashcards wait today, shown beside the Flashcards tab; provided at the root of the app. */
 val LocalFlashcardsDue = compositionLocalOf { 0 }
@@ -87,6 +87,7 @@ private fun menuGroups(videos: Boolean) = listOfNotNull(
     // Their settings are with the others, beside the settings pages' sidebar.
     MenuGroup(NavSection.FLASHCARDS, flashcardPages.map { MenuEntry(it.label, it.route) }),
     MenuGroup(NavSection.TERMS, vocabularyPages.map { MenuEntry(it.label, it.route) }),
+    MenuGroup(NavSection.PLANS, listOf(MenuEntry("Plans", Route.Plans)), direct = true),
 )
 
 const val APP_NAME = "Idiomiko"
@@ -99,7 +100,7 @@ val BRAND_NAME: AnnotatedString = buildAnnotatedString {
 
 /**
  * The application bar with the choice of the language being learned and the main menu (Home, Read with the
- * courses, books and news, Videos, Playlists, Flashcards, Vocabulary), shown on all screens except the reading pane.
+ * courses, books and news, Videos, Playlists, Flashcards, Vocabulary, Plans), shown on all screens except the reading pane.
  * On narrow screens the menu collapses into one overflow menu. The wide bar ends with the account menu, which leads
  * to the account, the settings, the backups and About: under the avatar when signed in, a person icon when not.
  *

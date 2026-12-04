@@ -219,7 +219,11 @@ fun AppNavHost(openHome: Int = 0) {
     }
     PlaybackProblemDialog(onDownloadVoice = { assets.ensure(it, anyNetwork = true) })
     PlaybackNotificationsPermission()
-    SyncPrompt(syncPrompt, onOpenAccount = { navController.navigate(Route.Account) { launchSingleTop = true } })
+    SyncPrompt(
+        syncPrompt,
+        onOpenAccount = { navController.navigate(Route.Account) { launchSingleTop = true } },
+        onOpenPlans = { navController.navigate(Route.Plans) { launchSingleTop = true } },
+    )
     TranslationBackupNotice(onBackups = { navController.navigate(Route.Backups) { launchSingleTop = true } })
     ExportDataNotice(onOpen = { navController.navigate(Route.ExportData) { launchSingleTop = true } })
     LanguageRemovedNotice()

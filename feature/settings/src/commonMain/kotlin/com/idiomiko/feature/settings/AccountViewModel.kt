@@ -71,8 +71,6 @@ data class AccountUiState(
     val storeBuild: Boolean = false,
     /** The reader tried to sync, or signed in to, and the account has no subscription: the page says so once. */
     val subscriptionNeeded: Boolean = false,
-    /** The plans are to be scrolled into view, once the account is read. */
-    val showPlans: Boolean = false,
     /** Paddle's checkout to open over the web app, while the account has no subscription; null elsewhere. */
     val webCheckout: WebCheckoutSetup? = null,
     /** The checkout could not be opened over the page: the page says so and opens the browser's instead. */
@@ -118,7 +116,6 @@ class AccountViewModel(
         // Signing in to another account makes everything here unsent to it.
         viewModelScope.launch { accounts.signedIn.flatMapLatest { sync.unsent() }.collect { unsent -> _state.update { it.copy(unsent = unsent) } } }
         viewModelScope.launch { knownWords.collect { words -> _state.update { it.copy(knownWords = words) } } }
-        viewModelScope.launch { requests.showPlans.collect { show -> if (show) _state.update { it.copy(showPlans = true) } } }
         // Signed out from the bar's account menu, the page shows the sign-in again.
         viewModelScope.launch {
             accounts.signedIn.collect { email ->
@@ -234,13 +231,6 @@ class AccountViewModel(
 
     fun subscriptionSeen() = _state.update { it.copy(subscriptionNeeded = false) }
 
-    /** Leaves the question for the plans on this page. */
-    fun seePlans() = _state.update { it.copy(subscriptionNeeded = false, showPlans = true) }
-
-    fun plansShown() {
-        requests.plansShown()
-        _state.update { it.copy(showPlans = false) }
-    }
 
     /** The checkout opened in the browser: the plan is read again until the subscription arrives, so sync works at once. */
     fun checkoutOpened() {
