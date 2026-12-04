@@ -576,6 +576,7 @@ class AccountScreenTest {
         waitUntil(timeoutMillis = 5_000) { onAllNodesWithTag("plans-coupon").fetchSemanticsNodes().isNotEmpty() }
         onNodeWithTag("plans-coupon").performTextInput("rus-bra 100")
         onNodeWithTag("plans-coupon").assertTextContains("RUSBRA100")
+        onNodeWithText("Enter a discount coupon").assertExists()
         save("ACCOUNT_SCREENSHOT", "-coupon")
         onNodeWithTag("account-subscribe-yearly").performScrollTo().performClick()
         assertEquals(listOf("https://idiomiko.com/checkout?account=u1&code=RUSBRA100"), opened)

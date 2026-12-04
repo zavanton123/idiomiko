@@ -51,6 +51,7 @@ internal val deSettingsMore: Map<String, String> = mapOf(
     "Data exported" to "Daten exportiert",
     "Coupon code" to "Gutscheincode",
     "Applied at checkout, if you have one." to "Wird an der Kasse angewendet, falls du einen hast.",
+    "Enter a discount coupon" to "Rabattgutschein eingeben",
     "Plan" to "Tarif",
     "Idiomiko Sync, monthly" to "Idiomiko Sync, monatlich",
     "Idiomiko Sync, yearly" to "Idiomiko Sync, jährlich",

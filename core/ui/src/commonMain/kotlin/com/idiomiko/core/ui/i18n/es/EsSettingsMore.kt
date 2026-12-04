@@ -51,6 +51,7 @@ internal val esSettingsMore: Map<String, String> = mapOf(
     "Data exported" to "Datos exportados",
     "Coupon code" to "Código de cupón",
     "Applied at checkout, if you have one." to "Se aplica al pagar, si tienes uno.",
+    "Enter a discount coupon" to "Introduce un cupón de descuento",
     "Plan" to "Plan",
     "Idiomiko Sync, monthly" to "Idiomiko Sync, mensual",
     "Idiomiko Sync, yearly" to "Idiomiko Sync, anual",

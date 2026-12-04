@@ -51,6 +51,7 @@ internal val zhSettingsMore: Map<String, String> = mapOf(
     "Data exported" to "数据已导出",
     "Coupon code" to "优惠码",
     "Applied at checkout, if you have one." to "如果你有，会在结账时使用。",
+    "Enter a discount coupon" to "输入折扣优惠码",
     "Plan" to "方案",
     "Idiomiko Sync, monthly" to "Idiomiko Sync，按月",
     "Idiomiko Sync, yearly" to "Idiomiko Sync，按年",

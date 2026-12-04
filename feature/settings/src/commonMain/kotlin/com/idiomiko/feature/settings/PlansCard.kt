@@ -259,14 +259,17 @@ private val THREE_TILES_SIDE_BY_SIDE = 760.dp
 /** A coupon code as the checkout takes it: letters and digits, upper case. */
 @Composable
 private fun CouponField(code: String, onChange: (String) -> Unit) {
-    AppTextField(
-        value = code,
-        onValueChange = { typed -> onChange(couponCode(typed)) },
-        label = { Text(tr("Coupon code")) },
-        supportingText = { Text(tr("Applied at checkout, if you have one.")) },
-        singleLine = true,
-        modifier = Modifier.widthIn(max = COUPON_WIDTH).testTag("plans-coupon"),
-    )
+    Column(verticalArrangement = Arrangement.spacedBy(AppSpacing.s)) {
+        Text(tr("Enter a discount coupon"), style = AppText.sectionTitle)
+        AppTextField(
+            value = code,
+            onValueChange = { typed -> onChange(couponCode(typed)) },
+            label = { Text(tr("Coupon code")) },
+            supportingText = { Text(tr("Applied at checkout, if you have one.")) },
+            singleLine = true,
+            modifier = Modifier.widthIn(max = COUPON_WIDTH).testTag("plans-coupon"),
+        )
+    }
 }
 
 internal fun couponCode(typed: String): String = typed.filter { it in 'a'..'z' || it in 'A'..'Z' || it in '0'..'9' }.uppercase().take(40)
