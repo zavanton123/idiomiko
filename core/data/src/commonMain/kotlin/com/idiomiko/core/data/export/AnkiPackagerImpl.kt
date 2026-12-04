@@ -19,4 +19,8 @@ class AnkiPackagerImpl : AnkiPackager {
             collection.media.mapIndexed { i, file -> i.toString() to file.bytes }
         ZipWriter.write(entries, now.toLocalDateTime(TimeZone.currentSystemDefault()))
     }
+
+    override suspend fun database(collection: AnkiCollection, now: Instant): ByteArray = withContext(Dispatchers.Default) {
+        newSqliteFile(AnkiCollectionSql.statements(collection, now))
+    }
 }

@@ -87,7 +87,7 @@ class AnkiExportService(
         // Terms whose cards would read the same (a family's forms sharing a sentence) make one note; the first keeps it.
         val notes = LinkedHashMap<String, AnkiNote>()
         val noteTerms = LinkedHashMap<String, MutableList<Long>>()
-        val media = LinkedHashMap<String, AnkiMedia>()
+        val media = AnkiMediaList()
         selected.forEachIndexed { index, term ->
             onProgress(index, selected.size)
             val language = languages.getById(term.languageId) ?: return@forEachIndexed
@@ -96,10 +96,10 @@ class AnkiExportService(
             noteTerms.getOrPut(note.guid) { mutableListOf() } += term.id
         }
         onProgress(selected.size, selected.size)
-        return Prepared(AnkiCollection(noteType(), notes.values.toList(), media.values.toList()), notes.keys.map { noteTerms.getValue(it) }, all.size - selected.size)
+        return Prepared(AnkiCollection(noteType(), notes.values.toList(), media.all), notes.keys.map { noteTerms.getValue(it) }, all.size - selected.size)
     }
 
-    internal suspend fun noteFor(term: Term, language: Language, native: String, now: Instant, media: MutableMap<String, AnkiMedia>): AnkiNote {
+    internal suspend fun noteFor(term: Term, language: Language, native: String, now: Instant, media: AnkiMediaStore): AnkiNote {
         val code = LanguageCodes.codeFor(language.name) ?: language.name.lowercase()
         val word = term.displayText
         val sentence = term.sentence?.trim()?.takeIf { it.isNotEmpty() }
@@ -108,9 +108,10 @@ class AnkiExportService(
         val partOfSpeech = lookup?.entries?.firstOrNull()?.pos?.replaceFirstChar { it.uppercase() }.orEmpty()
         val translation = sentence?.let { attempt { translator.translate(it, language) } }.orEmpty()
         val spoken = sentence ?: word
-        val clip = attempt { audio.audioFor(spoken, code) }?.let { wav ->
-            val name = "idiomiko-${Sha1.hex("$code|$spoken".encodeToByteArray()).take(16)}.wav"
-            media.getOrPut(name) { AnkiMedia(name, wav) }
+        val name = "idiomiko-${Sha1.hex("$code|$spoken".encodeToByteArray()).take(16)}.wav"
+        // A sentence two cards share is spoken once.
+        val clip = if (media.has(name)) "[sound:$name]" else attempt { audio.audioFor(spoken, code) }?.let { wav ->
+            media.add(AnkiMedia(name, wav))
             "[sound:$name]"
         }.orEmpty()
         val cloze = sentence?.let { cloze(it, Cloze.cardRange(it, term, terms), word) } ?: "{{c1::$word}}"

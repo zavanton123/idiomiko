@@ -95,6 +95,29 @@ data class AnkiCollection(
 /** Writes an Anki package (.apkg): a zip holding the collection database and its media. */
 interface AnkiPackager {
     suspend fun pack(collection: AnkiCollection, now: Instant): ByteArray
+
+    /** The package's collection database alone, for a package written piece by piece. */
+    suspend fun database(collection: AnkiCollection, now: Instant): ByteArray
+}
+
+/** Where a package's sound files go as its notes are made: kept for the package, or written into it at once. */
+interface AnkiMediaStore {
+    fun has(name: String): Boolean
+
+    suspend fun add(media: AnkiMedia)
+}
+
+/** Sound files kept in memory, in the order they came, for a package made in one piece. */
+class AnkiMediaList : AnkiMediaStore {
+    private val files = LinkedHashMap<String, AnkiMedia>()
+
+    val all: List<AnkiMedia> get() = files.values.toList()
+
+    override fun has(name: String) = name in files
+
+    override suspend fun add(media: AnkiMedia) {
+        files.getOrPut(media.name) { media }
+    }
 }
 
 /**

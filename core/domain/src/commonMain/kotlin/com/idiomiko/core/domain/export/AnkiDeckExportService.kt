@@ -48,6 +48,45 @@ class AnkiDeckExportService(
 
     /** The deck of [languageId]'s cards; null when it has none. [onProgress] reports how many cards are done out of the total. */
     suspend fun export(languageId: Long, onProgress: (done: Int, total: Int) -> Unit = { _, _ -> }): AnkiExportService.Export? {
+        val media = AnkiMediaList()
+        val deck = build(languageId, media, onProgress) ?: return null
+        val collection = deck.collection.copy(media = media.all)
+        return AnkiExportService.Export(deck.fileName, packager.pack(collection, deck.now), deck.termIds, collection.notes.size, 0)
+    }
+
+    /**
+     * Writes the deck of [languageId]'s cards into the zip [open] starts, as its notes are made: each sound file goes in
+     * as soon as it is spoken and is not kept, and the collection database follows at the end. [open] is not called
+     * when the language has no cards, and then nothing is written; true when a deck was.
+     */
+    suspend fun exportTo(languageId: Long, open: () -> ZipStream, onProgress: (done: Int, total: Int) -> Unit = { _, _ -> }): Boolean {
+        var zip: ZipStream? = null
+        val names = mutableListOf<String>()
+        val store = object : AnkiMediaStore {
+            private val seen = HashSet<String>()
+
+            override fun has(name: String) = name in seen
+
+            override suspend fun add(media: AnkiMedia) {
+                if (!seen.add(media.name)) return
+                val target = zip ?: open().also { zip = it }
+                target.add(names.size.toString(), media.bytes)
+                names += media.name
+            }
+        }
+        val deck = build(languageId, store, onProgress) ?: return false
+        val target = zip ?: open()
+        val collection = deck.collection.copy(media = names.map { AnkiMedia(it, EMPTY) })
+        target.add("collection.anki2", packager.database(collection, deck.now))
+        target.add("media", AnkiCollectionSql.mediaIndex(collection.media).encodeToByteArray())
+        target.finish()
+        return true
+    }
+
+    private class Deck(val collection: AnkiCollection, val fileName: String, val termIds: List<Long>, val now: Instant)
+
+    /** The notes of [languageId]'s cards with their progress, their sound files handed to [media]; null when it has no cards. */
+    private suspend fun build(languageId: Long, media: AnkiMediaStore, onProgress: (done: Int, total: Int) -> Unit): Deck? {
         val now = clock.now()
         cards.reconcile(now)
         val language = languages.getById(languageId) ?: return null
@@ -64,7 +103,6 @@ class AnkiDeckExportService(
         val native = s.nativeLanguage.trim().lowercase().ifEmpty { "en" }
         val code = LanguageCodes.codeFor(language.name) ?: language.name.lowercase()
         val deck = "Idiomiko::${language.name} (progress)"
-        val media = LinkedHashMap<String, AnkiMedia>()
         val exported = mutableListOf<Long>()
         val made = all.mapIndexedNotNull { index, card ->
             onProgress(index, all.size)
@@ -83,9 +121,8 @@ class AnkiDeckExportService(
         // Anki's collections begin as their first day starts; today is day 0.
         val dayZero = scheduler.dayStart(today, config)
         val days = AnkiDays(dayZero, config.dayStartHour, timeZone().offsetAt(dayZero).totalSeconds / 60)
-        val collection = AnkiCollection(AnkiExportService.noteType(), made, media.values.toList(), days, preset(language, s, config, parameters))
-        val fileName = "${language.name} ${notes.stamp(now)}.apkg"
-        return AnkiExportService.Export(fileName, packager.pack(collection, now), exported, made.size, 0)
+        val collection = AnkiCollection(AnkiExportService.noteType(), made, emptyList(), days, preset(language, s, config, parameters))
+        return Deck(collection, "${language.name} ${notes.stamp(now)}.apkg", exported, now)
     }
 
     /** Records that the cards of [export] are in Anki now, once its file was saved, so that reading does not send them again. */
@@ -224,3 +261,5 @@ class AnkiDeckExportService(
         const val BY_TEMPLATE = 0
     }
 }
+
+private val EMPTY = ByteArray(0)
