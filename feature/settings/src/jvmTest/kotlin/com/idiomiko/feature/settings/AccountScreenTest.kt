@@ -568,6 +568,19 @@ class AccountScreenTest {
         assertEquals(listOf<Route>(Route.Account), navigated)
     }
 
+    /** A coupon code typed on the Plans page goes to the website's checkout with the account, which takes it on to Gumroad. */
+    @Test
+    fun aCouponCodeGoesToTheCheckout() = runDesktopComposeUiTest(width = 1400, height = 1600) {
+        val accounts = FakeAccounts(active = false, checkoutUrl = "https://idiomiko.com/checkout?account=u1").apply { signedIn.value = "reader@example.com" }
+        show(accounts, plans = true)
+        waitUntil(timeoutMillis = 5_000) { onAllNodesWithTag("plans-coupon").fetchSemanticsNodes().isNotEmpty() }
+        onNodeWithTag("plans-coupon").performTextInput("rus-bra 100")
+        onNodeWithTag("plans-coupon").assertTextContains("RUSBRA100")
+        save("ACCOUNT_SCREENSHOT", "-coupon")
+        onNodeWithTag("account-subscribe-yearly").performScrollTo().performClick()
+        assertEquals(listOf("https://idiomiko.com/checkout?account=u1&code=RUSBRA100"), opened)
+    }
+
     @Test
     fun withoutASubscriptionTheCheckoutOpensInTheBrowser() = runDesktopComposeUiTest(width = 1400, height = 1600) {
         val accounts = FakeAccounts(active = false, checkoutUrl = "https://api.example.com/checkout?account=u1").apply { signedIn.value = "reader@example.com" }

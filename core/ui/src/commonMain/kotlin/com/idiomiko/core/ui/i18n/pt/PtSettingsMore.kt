@@ -49,6 +49,8 @@ internal val ptSettingsMore: Map<String, String> = mapOf(
     "Exporting your data" to "Exportando seus dados",
     "Could not export your data: {0}" to "Não foi possível exportar seus dados: {0}",
     "Data exported" to "Dados exportados",
+    "Coupon code" to "Código de cupom",
+    "Applied at checkout, if you have one." to "Aplicado no pagamento, se você tiver um.",
     "Plan" to "Plano",
     "Idiomiko Sync, monthly" to "Idiomiko Sync, mensal",
     "Idiomiko Sync, yearly" to "Idiomiko Sync, anual",

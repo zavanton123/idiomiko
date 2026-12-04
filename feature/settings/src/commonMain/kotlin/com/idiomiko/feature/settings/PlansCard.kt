@@ -1,5 +1,11 @@
 package com.idiomiko.feature.settings
 
+import com.idiomiko.core.ui.components.AppTextField
+import androidx.compose.foundation.layout.widthIn
+import androidx.compose.runtime.setValue
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.layout.Arrangement
@@ -115,14 +121,17 @@ private fun WebPlanTiles(state: AccountUiState, actions: AccountViewModel?) {
     }
     val note = planText(state)
     val inPlace = state.webCheckout?.takeIf { plan?.active == false }
+    var coupon by rememberSaveable { mutableStateOf("") }
     // Over the page where the web app can, each period its own price; else the service's checkout page, which asks for the period.
     val subscribe: (PlanPeriod) -> (() -> Unit)? = { period ->
         when {
             inPlace?.price(period) != null -> { { actions?.subscribeInPlace(period) } }
-            checkout != null -> { { actions?.checkoutOpened(); uri.openUri(checkout) } }
+            checkout != null -> { { actions?.checkoutOpened(); uri.openUri(withCoupon(checkout, coupon)) } }
             else -> null
         }
     }
+    // The website's checkout takes a coupon code on to Gumroad's.
+    if (checkout != null && inPlace == null) CouponField(coupon) { coupon = it }
     PlanTiles(THREE_TILES_SIDE_BY_SIDE) { modifier, alignHeads ->
         PlanTile(
             tr("Free"), current == PlanTileKind.FREE, modifier.testTag("plan-free"), alignHeads,
@@ -246,3 +255,24 @@ internal const val SYNC_PLAN = "Idiomiko Sync"
 /** The plans card's width from which its plans stand side by side, two of them or three. */
 private val TWO_TILES_SIDE_BY_SIDE = 560.dp
 private val THREE_TILES_SIDE_BY_SIDE = 760.dp
+
+/** A coupon code as the checkout takes it: letters and digits, upper case. */
+@Composable
+private fun CouponField(code: String, onChange: (String) -> Unit) {
+    AppTextField(
+        value = code,
+        onValueChange = { typed -> onChange(couponCode(typed)) },
+        label = { Text(tr("Coupon code")) },
+        supportingText = { Text(tr("Applied at checkout, if you have one.")) },
+        singleLine = true,
+        modifier = Modifier.widthIn(max = COUPON_WIDTH).testTag("plans-coupon"),
+    )
+}
+
+internal fun couponCode(typed: String): String = typed.filter { it in 'a'..'z' || it in 'A'..'Z' || it in '0'..'9' }.uppercase().take(40)
+
+/** The website's checkout [url] with the coupon [code] for it to fill in, when there is one. */
+internal fun withCoupon(url: String, code: String): String =
+    if (code.isEmpty()) url else url + (if ('?' in url) "&" else "?") + "code=" + code
+
+private val COUPON_WIDTH = 320.dp

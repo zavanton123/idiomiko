@@ -49,6 +49,8 @@ internal val elSettingsMore: Map<String, String> = mapOf(
     "Exporting your data" to "Εξαγωγή των δεδομένων σας",
     "Could not export your data: {0}" to "Δεν ήταν δυνατή η εξαγωγή των δεδομένων σας: {0}",
     "Data exported" to "Τα δεδομένα εξήχθησαν",
+    "Coupon code" to "Κωδικός κουπονιού",
+    "Applied at checkout, if you have one." to "Εφαρμόζεται στο ταμείο, αν έχετε.",
     "Plan" to "Πρόγραμμα",
     "Idiomiko Sync, monthly" to "Idiomiko Sync, μηνιαίο",
     "Idiomiko Sync, yearly" to "Idiomiko Sync, ετήσιο",

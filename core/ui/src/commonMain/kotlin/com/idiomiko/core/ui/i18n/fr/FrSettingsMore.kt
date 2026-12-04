@@ -49,6 +49,8 @@ internal val frSettingsMore: Map<String, String> = mapOf(
     "Exporting your data" to "Exportation de vos données",
     "Could not export your data: {0}" to "Impossible d’exporter vos données : {0}",
     "Data exported" to "Données exportées",
+    "Coupon code" to "Code promo",
+    "Applied at checkout, if you have one." to "Appliqué au paiement, si vous en avez un.",
     "Plan" to "Formule",
     "Idiomiko Sync, monthly" to "Idiomiko Sync, mensuel",
     "Idiomiko Sync, yearly" to "Idiomiko Sync, annuel",

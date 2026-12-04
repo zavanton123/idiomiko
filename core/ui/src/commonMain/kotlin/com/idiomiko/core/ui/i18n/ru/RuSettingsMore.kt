@@ -49,6 +49,8 @@ internal val ruSettingsMore: Map<String, String> = mapOf(
     "Exporting your data" to "Экспорт ваших данных",
     "Could not export your data: {0}" to "Не удалось экспортировать данные: {0}",
     "Data exported" to "Данные экспортированы",
+    "Coupon code" to "Промокод",
+    "Applied at checkout, if you have one." to "Применяется при оплате, если он у вас есть.",
     "Plan" to "Тариф",
     "Idiomiko Sync, monthly" to "Idiomiko Sync, помесячно",
     "Idiomiko Sync, yearly" to "Idiomiko Sync, на год",
