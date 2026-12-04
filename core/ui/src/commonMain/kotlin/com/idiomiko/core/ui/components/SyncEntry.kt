@@ -78,12 +78,9 @@ internal fun SyncStatusButton(entry: SyncEntry) {
             contentAlignment = Alignment.Center,
         ) {
             if (entry.running) AppSpinner(size = SpinnerSize.Small, color = colors.onSurfaceVariant)
+            // A paused or failed sync keeps the plain cloud; the label says which.
             else Icon(
-                when {
-                    entry.failed || entry.paused -> AppIcons.CloudOff
-                    good -> AppIcons.CloudDone
-                    else -> AppIcons.Cloud
-                },
+                if (good) AppIcons.CloudDone else AppIcons.Cloud,
                 contentDescription = null,
                 tint = if (good) AppAccents.green else colors.onSurfaceVariant,
                 modifier = Modifier.size(AppSizes.icon).testTag("sync-icon"),
