@@ -1,100 +1,100 @@
-1	5001	zeje	zejen zejes zejesh zejeve
-2	5002	skuth	skutha skuthi
-3	5003	jetësoj	jetësoi jetësojmë jetësojnë jetësoni jetësonte jetësuam jetësuar
-4	5004	huall	hoje hojet hojeve huell
-5	5005	mullë	mulla mulle
-6	5006	pelegrin	pelegrini pelegrinin pelegrinit
-7	5007	shqarr	shar shqarri shqarrin
-8	5008	zvjellët	zhdërvjellët
-9	5009	rimbursoj	rimbursojmë rimbursojnë rimburson rimbursova rimbursuar
-10	5010	gjakmarrje	gjakmarrja gjakmarrjen gjakmarrjes gjakmarrjet
-11	5011	lëngoj	lëngojnë lëngon lëngonte lënguar
-12	5012	fit	fiti
-13	5013	mbarohem	mbarohen mbarohet
-14	5014	gushë	gushës
-15	5015	gojëdhënë	gojëdhëna gojëdhënat gojëdhënave
-16	5016	ujitës	ujitëse
-17	5017	fiziologji	fiziologjinë fiziologjisë
-18	5018	përflak	përflakja përflakje përflakur
-19	5019	përmalloj	përmalluar
-20	5020	iriq	iriqi
-21	5021	cironkë	cironka cironkat cironke
-22	5022	pjesëtoj	pjesëtojmë pjesëton pjesëtuar
-23	5023	zbaticë	zbatica zbaticat
-24	5024	bitum	bitumi bitumit
-25	5025	bollgur	bollguri bullgur
-26	5026	laraskë	laraska laraskat laraskave
-27	5027	llokmë	llokma llokmat
-28	5028	rrej	rrejtur
-29	5029	ysht	yshtim yshtja yshtur
-30	5030	asbest	asbesti
-31	5031	kodosh	
-32	5032	tenjë	tenja tenjat
-33	5033	absorbim	absorbimi absorbimin absorbimit
-34	5034	hijeshoj	hijeshoi hijeshojnë hijeshon hijeshuar hijeshuat
-35	5035	kaposh	kaposhi kaposhët
-36	5036	vanë	vane vanës
-37	5037	zhbllokohet	
-38	5038	përkthyese	përkthyesen përkthyeses përkthyesja
-39	5039	buldozer	
-40	5040	peshohem	peshohen peshohesh peshohet
-41	5041	rendoj	renduar
-42	5042	ajros	ajrosin ajrosja ajrosje ajrosni ajrosur
-43	5043	vilajet	vilajete vilajetet vilajeteve vilajeti vilajetin vilajetit
-44	5044	adet	adete adetet adetin
-45	5045	apologji	apologjia apologjinë
-46	5046	jud	judi
-47	5047	karabush	karabushi
-48	5048	puq	puqa puqin
-49	5049	çalaman	
-50	5050	kajsi	kajsia kajsie kajsisë kajsitë
-51	5051	cucë	cuca
-52	5052	sqepar	sqeparin sqeparë
-53	5053	filan	
-54	5054	çiflig	çifligje çifligu çifligun çifligut çiflik
-55	5055	cube	
-56	5056	krep	krepa krepat
-57	5057	murrët	murrmë
-58	5058	shartoj	shartuar
-59	5059	shqopë	shqopa shqope
-60	5060	shqyerje	shqyerjeve
-61	5061	shtambë	shtamba
-62	5062	kreshmë	kreshme kreshmët kreshmëve meshari
-63	5063	brëndës	brëndësi
-64	5064	cermë	
-65	5065	hungarisht	
-66	5066	karroqe	
-67	5067	kësmet	kësmeti
-68	5068	ledh	ledhet ledhi
-69	5069	orëndreqës	orëndreqësi
-70	5070	vidër	vidra
-71	5071	zemërmadh	zemërmadhe
-72	5072	apati	apatia apatinë
-73	5073	afishë	
-74	5074	arkivist	arkivisti arkivistin
-75	5075	baule	baules
-76	5076	bishtajë	bishtajat
-77	5077	blatim	
-78	5078	bovë	
-79	5079	brith	britha
-80	5080	cang	
-81	5081	cikërrimë	cikërrima cikërrime
-82	5082	dredhkë	dredhkën
-83	5083	fildish	
-84	5084	fistik	fëstëk
-85	5085	gërthas	gërthet gërthit gërthita gërthitje
-86	5086	harrueshëm	harrueshme
-87	5087	hauz	hauzi
-88	5088	jonxhë	jonxhën jonxhës
-89	5089	kubël	kubla
-90	5090	këlshejt	këlshejti
-91	5091	lekur	
-92	5092	mburracak	mburracakë
-93	5093	mosmirënjohje	
-94	5094	njeringrënës	
-95	5095	oktavë	
-96	5096	rriqër	rriqën
-97	5097	shkrif	shkrifët
-98	5098	tezgjah	tezgjahu
-99	5099	thelmë	thelma
-100	5100	trok	
+1	5001	atashe	
+2	5002	dubloj	dubloi dublojmë dublon dublonte dubluar
+3	5003	zhurmoj	zhurmojmë zhurmon zhurmonin zhurmuar
+4	5004	meskin	meskine
+5	5005	dëshirueshëm	
+6	5006	skuth	skutha skuthi
+7	5007	minorancë	minoranca minorance
+8	5008	athët	
+9	5009	zanatçi	zanatçinj zanatçinjtë zanatçinjve zanatçiu
+10	5010	ligjërues	
+11	5011	përthith	
+12	5012	gjedhe	gjedhet gjedheve
+13	5013	shpërfillje	shpërfilljeje shpërfilljen shpërfilljes
+14	5014	huall	hoje hojet hojeve huell
+15	5015	shprehës	shprehëse
+16	5016	gramatikor	gramatikore
+17	5017	gajle	
+18	5018	zvjellët	zhdërvjellët
+19	5019	pelegrin	pelegrini pelegrinin pelegrinit
+20	5020	autokton	
+21	5021	kolaudim	kolaudimi kolaudimin kolaudimit
+22	5022	pingul	
+23	5023	qelibar	qelibari
+24	5024	stilograf	stilografi stilografë
+25	5025	çajnik	çajniku çajnikun
+26	5026	gushë	gushës
+27	5027	selino	selinoja
+28	5028	përafroj	përafrojmë përafrojnë përafron përafronte
+29	5029	cip	cim cipin
+30	5030	algjebër	algjebra algjebrën algjebrës
+31	5031	afërisht	
+32	5032	ushtoj	ushtojnë ushton ushtuan ushtuar
+33	5033	simptomatik	simptomatike
+34	5034	shkallmoj	shkallmuar
+35	5035	abat	abati
+36	5036	nazizëm	nazizmi nazizmin
+37	5037	pashmangshmërisht	
+38	5038	demografi	demografia demografinë
+39	5039	mbarohem	mbarohen mbarohet
+40	5040	djallëzi	djallëzia djallëzinë
+41	5041	qenësor	qenësore
+42	5042	amshoj	amshuar
+43	5043	hobe	hobet
+44	5044	sherbet	sherbeti
+45	5045	shollë	shuall
+46	5046	diapazon	diapazoni diapazonit
+47	5047	mortje	mortja
+48	5048	këndell	këndellim këndellja këndellje këndellur
+49	5049	krushk	krushku krushkun krushq krushqit krushqve
+50	5050	aerodinamikë	aerodinamikën
+51	5051	dëlirë	
+52	5052	rabat	rabati rabatit
+53	5053	shtog	shtogu shtogut
+54	5054	shitblerje	
+55	5055	fiziologji	fiziologjinë fiziologjisë
+56	5056	ujitës	ujitëse
+57	5057	ibret	
+58	5058	mërmërit	mërmërita mërmërite mërmëriti mërmëritur
+59	5059	pështjell	pështjellim
+60	5060	ateizëm	ateizmi ateizmin ateizmit
+61	5061	jetëshkrim	jetëshkrimi jetëshkrimin
+62	5062	laraman	laramane laramani
+63	5063	vallahi	valla
+64	5064	iriq	iriqi
+65	5065	përflak	përflakja përflakje përflakur
+66	5066	përmalloj	përmalluar
+67	5067	kuçedër	kulshedër kuçedra kuçedrën kuçedrës
+68	5068	derman	
+69	5069	lëngë	
+70	5070	ndryshore	ndryshoret
+71	5071	erëz	
+72	5072	njëtrajtshëm	
+73	5073	pashpjegueshëm	
+74	5074	arkaik	arkaike
+75	5075	krahasueshëm	
+76	5076	cironkë	cironka cironkat cironke
+77	5077	pjesëtoj	pjesëtojmë pjesëton pjesëtuar
+78	5078	zbaticë	zbatica zbaticat
+79	5079	mërgoj	mërgoi mërgojnë mërgonte mërguan mërguar
+80	5080	grevist	greviste grevistë
+81	5081	vreshtar	vreshtarë vreshtarët vreshtarëve
+82	5082	amfib	amfibe
+83	5083	vijëzoj	vijëzojnë vijëzuar
+84	5084	bitum	bitumi bitumit
+85	5085	bollgur	bollguri bullgur
+86	5086	laraskë	laraska laraskat laraskave
+87	5087	llokmë	llokma llokmat
+88	5088	rrej	rrejtur
+89	5089	ysht	yshtim yshtja yshtur
+90	5090	idealizëm	idealizmi
+91	5091	përgjithësoj	përgjithësojnë përgjithësuar
+92	5092	tharm	tharmi tharmin tharmë
+93	5093	abdes	
+94	5094	brokë	broka broke
+95	5095	gdhe	gdhë
+96	5096	krifë	krifa krifën
+97	5097	morth	morthi
+98	5098	musht	
+99	5099	rrikë	rrika rrikave
+100	5100	letargjik	letargjike

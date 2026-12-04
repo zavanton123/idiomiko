@@ -1,100 +1,100 @@
-1	5101	turjelë	tryelë turjelën
-2	5102	dëshirueshëm	
-3	5103	përtoj	përtoi përtojnë përton përtoni përtonin përtonit përtonte përtuar
-4	5104	yrysh	irish
-5	5105	jofitimprurës	jofitimprurëse
-6	5106	gjedhe	gjedhet gjedheve
-7	5107	afërisht	
-8	5108	horë	hora horash hore horës
-9	5109	ushtoj	ushtojnë ushton ushtuan ushtuar
-10	5110	nazizëm	nazizmi nazizmin
-11	5111	pashmangshmërisht	
-12	5112	diapazon	diapazoni diapazonit
-13	5113	këndell	këndellim këndellja këndellje këndellur
-14	5114	mortje	mortja
-15	5115	autoambulancë	
-16	5116	jetëshkrim	jetëshkrimi jetëshkrimin
-17	5117	ateizëm	ateizmi ateizmin ateizmit
-18	5118	laraman	laramane laramani
-19	5119	pështjell	pështjellim
-20	5120	kronologji	kronologjia kronologjinë kronologjisë
-21	5121	erëz	
-22	5122	njëtrajtshëm	
-23	5123	pashpjegueshëm	
-24	5124	ishullor	ishullore
-25	5125	panxhar	panxhari
-26	5126	rade	
-27	5127	aderoj	aderoi aderoja aderojmë aderojnë aderon aderonin aderuan aderuar
-28	5128	larmi	larmia larminë
-29	5129	letargjik	letargjike
-30	5130	stopohem	stopohet stopohuni stopuar
-31	5131	fierak	fieraku fierakun fierakut fierakë fierakët fierakëve
-32	5132	nëntoger	nëntogeri nëntogerit
-33	5133	djalëri	djalëria djalërinë djalërisë
-34	5134	përgjithësim	përgjithësime përgjithësimet përgjithësimit
-35	5135	dixhitalizim	dixhitalizimi dixhitalizimin dixhitalizimit
-36	5136	mjegullnajë	mjegullnaja
-37	5137	thjeshtëzoj	thjeshtëzuar
-38	5138	curril	currilat currilave
-39	5139	sedër	sedra sedrën
-40	5140	radikalizëm	radikalizmi radikalizmin radikalizmit
-41	5141	altruizëm	altruizmi
-42	5142	cip	cim cipin
-43	5143	ndë	
-44	5144	degëz	degëza degëzat
-45	5145	pasdrekë	pasdreke
-46	5146	qamet	kiamet
-47	5147	shquaj	shquajnë shquan shquanin shquante
-48	5148	kuksian	kuksiani kuksianë kuksianët kuksianëve
-49	5149	dekadent	dekadente
-50	5150	drapër	draprin
-51	5151	nëngrup	nëngrupe nëngrupet nëngrupeve nëngrupi nëngrupin nëngrupit
-52	5152	harlis	harlisur
-53	5153	jehon	
-54	5154	noc	
-55	5155	tellall	tellallë
-56	5156	treçerek	
-57	5157	ngulmoj	ngulmoi ngulmojnë ngulmon ngulmonte ngulmuar
-58	5158	shkërmoq	shkërmoqi shkërmoqur shkërmoqën
-59	5159	dhallë	
-60	5160	loqe	
-61	5161	zdrukthëtar	zdrukthëtari
-62	5162	mamës	
-63	5163	njëzetekatër	
-64	5164	stuhishëm	
-65	5165	tërthore	tërthorja
-66	5166	meskin	meskine
-67	5167	gjezdis	gjezdisim gjezdiste gjezdisur
-68	5168	shkarpë	shkarpa
-69	5169	shtagë	shtaga shtagat
-70	5170	vranët	
-71	5171	krutan	krutanët krutanëve
-72	5172	abazhur	
-73	5173	bëshëm	
-74	5174	dybek	dybeku dybekun dybekut
-75	5175	gjiriz	
-76	5176	zjarrmi	zjarrmia
-77	5177	hartoj	
-78	5178	sakicë	sakica sakicën
-79	5179	shqep	shqepur
-80	5180	shquhem	
-81	5181	shëllirë	
-82	5182	zgjebe	zgjeben zgjebja
-83	5183	kërriç	kiç kërriçi
-84	5184	ushtë	ushta ushte ushtën
-85	5185	dra	
-86	5186	fyl	fyle
-87	5187	havi	havie
-88	5188	huj	
-89	5189	kudhër	kudhra kudhrën
-90	5190	laureshë	lauresha
-91	5191	luleradhiqe	luleradhiqet luleradhiqeve
-92	5192	purgator	
-93	5193	gramatikor	gramatikore
-94	5194	shprehës	shprehëse
-95	5195	aba	
-96	5196	ath	atha athe
-97	5197	cuban	
-98	5198	pellë	pella
-99	5199	rreshk	rreshkur
-100	5200	rrëmujaxhi	rrëmujaxhinj
+1	5101	asbest	asbesti
+2	5102	kodosh	
+3	5103	tenjë	tenja tenjat
+4	5104	karrotrec	karrotreci karrotrecësh
+5	5105	hasmëri	hasmëria hasmëritë hasmërive
+6	5106	hendboll	hendbolli hendbollin
+7	5107	hajdutëri	hajdutëria hajdutërinë hajdutëritë
+8	5108	hijeshoj	hijeshoi hijeshojnë hijeshon hijeshuar hijeshuat
+9	5109	kaposh	kaposhi kaposhët
+10	5110	vanë	vane vanës
+11	5111	gargarë	gargare
+12	5112	niseshte	
+13	5113	dëmshpërblej	dëmshpërbleje dëmshpërblejnë dëmshpërblen dëmshpërblente dëmshpërblyer
+14	5114	nëntoger	nëntogeri nëntogerit
+15	5115	buldozer	
+16	5116	peshohem	peshohen peshohesh peshohet
+17	5117	fuzhnjë	fuzhnjat
+18	5118	hungëroj	hungëron
+19	5119	kaliqafë	
+20	5120	kaproll	kaproj kaprolli
+21	5121	krakë	kraku
+22	5122	kryqëzor	kryqëzorin
+23	5123	kukutë	kukutës
+24	5124	mbërtheckë	mbërtheckat mbërtheckën
+25	5125	mendër	
+26	5126	mjau	
+27	5127	mug	mugu mugun
+28	5128	plehëroj	plehërojnë
+29	5129	plugoj	plugoja
+30	5130	përkore	përkoren përkores përkorja
+31	5131	qiparis	qiparisit
+32	5132	rreckaman	rreckamanë
+33	5133	shët	
+34	5134	zgjyrë	zgjyra zgjyrat
+35	5135	çlidh	çlidhje
+36	5136	zhvirgjëroj	zhvirgjëronin zhvirgjëruar
+37	5137	cekë	cekës
+38	5138	derivat	
+39	5139	dermatologji	dermatologjisë
+40	5140	rrogoz	
+41	5141	rrufë	rrufa rrufën rrufës
+42	5142	djalëri	djalëria djalërinë djalërisë
+43	5143	përgjithësim	përgjithësime përgjithësimet përgjithësimit
+44	5144	shporet	shporeti shporetin shporetit
+45	5145	adet	adete adetet adetin
+46	5146	apologji	apologjia apologjinë
+47	5147	karabush	karabushi
+48	5148	puq	puqa puqin
+49	5149	çalaman	
+50	5150	mjegullnajë	mjegullnaja
+51	5151	thjeshtëzoj	thjeshtëzuar
+52	5152	bankënotë	bankënota bankënotat bankënotave
+53	5153	sqepar	sqeparin sqeparë
+54	5154	avancë	
+55	5155	drejtshkrim	drejtshkrimi drejtshkrimin
+56	5156	groshë	grosha groshe groshën groshësh
+57	5157	curril	currilat currilave
+58	5158	krep	krepa krepat
+59	5159	murrët	murrmë
+60	5160	shartoj	shartuar
+61	5161	pasthirrmë	pasthirrma pasthirrmat
+62	5162	vatan	vatani vatanin
+63	5163	hasm	hasmi hasmin hasmit
+64	5164	afishoj	afishojnë afishonte afishuar
+65	5165	bronkit	bronkiti bronkitin bronkitit
+66	5166	altruizëm	altruizmi
+67	5167	shqopë	shqopa shqope
+68	5168	shqyerje	shqyerjeve
+69	5169	shtambë	shtamba
+70	5170	shqipëroj	shqipërojnë shqipëron shqipëruar
+71	5171	jodemokratik	jodemokratike
+72	5172	degëz	degëza degëzat
+73	5173	pasdrekë	pasdreke
+74	5174	qamet	kiamet
+75	5175	kreshmë	kreshme kreshmët kreshmëve meshari
+76	5176	cermë	
+77	5177	hungarisht	
+78	5178	karroqe	
+79	5179	kësmet	kësmeti
+80	5180	ledh	ledhet ledhi
+81	5181	orëndreqës	orëndreqësi
+82	5182	vidër	vidra
+83	5183	zemërmadh	zemërmadhe
+84	5184	anshëm	
+85	5185	kosë	kosa kosën
+86	5186	krunde	krundet
+87	5187	vyeshëm	
+88	5188	anemi	
+89	5189	kumt	kumti kumtin
+90	5190	dekadent	dekadente
+91	5191	drapër	draprin
+92	5192	ashiqare	
+93	5193	grish	grishja grishje grishte
+94	5194	aktivizëm	aktivizmi aktivizmin
+95	5195	kthinë	kthina kthinat kthinave
+96	5196	mëtoj	mëtojnë mëton mëtonte
+97	5197	harlis	harlisur
+98	5198	jehon	
+99	5199	tellall	tellallë
+100	5200	treçerek	

@@ -1,100 +1,100 @@
-1	5901	zëvendësueshëm	
-2	5902	gajtan	gajtani
-3	5903	gegërishte	gegërishten gegërishtja
-4	5904	militarizim	militarizimi militarizimin
-5	5905	xehe	xehes
-6	5906	arnaut	
-7	5907	ciu	
-8	5908	hyqëm	hyqmin
-9	5909	jorganxhi	
-10	5910	njëzetedy	
-11	5911	nënprefekturë	nënprefektura nënprefekturës
-12	5912	rrokë	
-13	5913	shap	shapin
-14	5914	tepe	
-15	5915	amiant	amianti
-16	5916	bashkëtingëllore	bashkëtingëlloret bashkëtingëlloreve
-17	5917	derëzi	derëziu
-18	5918	hallvë	hallva hallvën
-19	5919	lidhor	lidhore
-20	5920	pleqësi	pleqësia pleqësinë
-21	5921	përmetar	përmetarë përmetarët
-22	5922	revan	revani
-23	5923	riprovim	riprovimet riprovimeve
-24	5924	tallaz	tallazet
-25	5925	antagonizëm	
-26	5926	avaria	
-27	5927	dëshirore	
-28	5928	maltez	
-29	5929	pejan	
-30	5930	satirik	
-31	5931	stërgjatë	
-32	5932	ulzë	ulzës
-33	5933	vring	vrik
-34	5934	zdralë	zdrale
-35	5935	çem	çema
-36	5936	ashik	
-37	5937	bajloz	bajlozi
-38	5938	bunar	bunarë
-39	5939	buzagaz	
-40	5940	dyfek	dyfekun
-41	5941	ilirishte	ilirishtja
-42	5942	parashtesë	parashtesa parashtesave parashtesën
-43	5943	përafërsi	
-44	5944	rumanisht	
-45	5945	sllavisht	
-46	5946	sllavishte	sllavishten sllavishtja
-47	5947	turkoshak	
-48	5948	ujëmbledhës	
-49	5949	abrogim	abrogimi abrogimin
-50	5950	holloj	hollon holloni
-51	5951	bastar	
-52	5952	carinë	carina
-53	5953	flug	
-54	5954	gjuhësisht	
-55	5955	grusht shteti	
-56	5956	hegjemon	hegjemone
-57	5957	iqindi	iqindisë
-58	5958	njëzetenjë	
-59	5959	qitet	
-60	5960	rrushkull	
-61	5961	afri	afria afrinë
-62	5962	mynxyrë	mynxyra
-63	5963	abonohem	abonohen
-64	5964	arumun	arumunët arumunëve
-65	5965	bajzë	
-66	5966	bashkëfajësi	bashkëfajësia bashkëfajësinë
-67	5967	belbëzim	belbëzimi belbëzimin
-68	5968	degëzoj	degëzuar
-69	5969	dijës	
-70	5970	dukagjinas	dukagjinasit
-71	5971	dëftor	dëftore
-72	5972	feud	feude
-73	5973	gegërisht	gegënisht
-74	5974	kremte	kremten
-75	5975	llom	
-76	5976	parmendë	parmendën parmendës
-77	5977	përciptë	
-78	5978	rrëqebull	rrëqebulli rrëqebullit
-79	5979	shark	
-80	5980	toponimi	toponimia
-81	5981	trahana	
-82	5982	versë	versa
-83	5983	afirmohem	afirmohej afirmohen afirmoheni afirmohet
-84	5984	shtjerrë	shtjerr
-85	5985	bandill	bandilli
-86	5986	bitis	bitisi bitisur
-87	5987	bulëz	bulëza bulëzat
-88	5988	evgjit	evgjitë
-89	5989	kimet	kimetin
-90	5990	kryezot	kryezotit
-91	5991	këlbazë	gëlbazë
-92	5992	yrnek	yrneke
-93	5993	arnis	arnisa
-94	5994	gjedh	gjedhi
-95	5995	influencer	
-96	5996	iskër	iskra
-97	5997	kica	
-98	5998	njëzetegjashtë	
-99	5999	njëzetetetë	
-100	6000	parafjalë	
+1	5901	abonohem	abonohen
+2	5902	bajzë	
+3	5903	bashkëfajësi	bashkëfajësia bashkëfajësinë
+4	5904	belbëzim	belbëzimi belbëzimin
+5	5905	degëzoj	degëzuar
+6	5906	dijës	
+7	5907	dëftor	dëftore
+8	5908	feud	feude
+9	5909	gegërisht	gegënisht
+10	5910	kremte	kremten
+11	5911	llom	
+12	5912	parmendë	parmendën parmendës
+13	5913	përciptë	
+14	5914	rrëqebull	rrëqebulli rrëqebullit
+15	5915	shark	
+16	5916	toponimi	toponimia
+17	5917	trahana	
+18	5918	versë	versa
+19	5919	shtjerrë	shtjerr
+20	5920	arnis	arnisa
+21	5921	gjedh	gjedhi
+22	5922	iskër	iskra
+23	5923	kica	
+24	5924	njëzetegjashtë	
+25	5925	njëzetetetë	
+26	5926	parafjalë	
+27	5927	pezëm	
+28	5928	pikëzoj	pikëzuar
+29	5929	potpuri	
+30	5930	repë	
+31	5931	romuz	romuze
+32	5932	usht	
+33	5933	vrerë	
+34	5934	çotë	çota
+35	5935	bandill	bandilli
+36	5936	bitis	bitisi bitisur
+37	5937	bulëz	bulëza bulëzat
+38	5938	kimet	kimetin
+39	5939	kryezot	kryezotit
+40	5940	këlbazë	gëlbazë
+41	5941	yrnek	yrneke
+42	5942	abaci	abacia abacisë
+43	5943	abece	abeceja
+44	5944	abrogoj	abroguar
+45	5945	artizanat	
+46	5946	avlli	avllisë
+47	5947	dromcë	dromca
+48	5948	dyzeteshtatë	
+49	5949	dyzetetre	
+50	5950	fjalorth	
+51	5951	gjakës	gjakësi gjakësit
+52	5952	gosë	
+53	5953	hyzmeqar	hyzmeqarët
+54	5954	kasnec	kasneci
+55	5955	krekë	kreka
+56	5956	lahutar	lahutari lahutarë
+57	5957	lakror	lakrori
+58	5958	mushicë	mushica
+59	5959	mëlysh	mëlyshi
+60	5960	përtëritem	përtëritur
+61	5961	tridhjetepesë	
+62	5962	urdhërore	
+63	5963	uretër	
+64	5964	verdhëz	
+65	5965	vijueshëm	
+66	5966	xhehnem	xhehnemi
+67	5967	çukë	çuka çukën çukës
+68	5968	apatik	
+69	5969	bohem	
+70	5970	bujanë	bujana
+71	5971	cakos	
+72	5972	calik	
+73	5973	cermëli	cimili
+74	5974	epër	
+75	5975	fajësues	fajësuese
+76	5976	fora	
+77	5977	ftilloj	ftilluar
+78	5978	gorricë	gorrica
+79	5979	kaurdis	kaurdisim
+80	5980	kothere	
+81	5981	kresë	
+82	5982	kushtor	kushtore
+83	5983	kërriç	kërriçi
+84	5984	luhas	luhat
+85	5985	lumëmadh	lumadh
+86	5986	mbreh	mbrehtë
+87	5987	mirakë	
+88	5988	njëzeteshtatë	
+89	5989	pelar	pelari
+90	5990	sherbelë	sherbelës
+91	5991	taraf	tarafe
+92	5992	tetëkëndësh	
+93	5993	trenoj	trenova
+94	5994	vak	vaktë
+95	5995	verrë	verre
+96	5996	zeher	
+97	5997	zeshk	zeshkët
+98	5998	çapar	capar
+99	5999	çapun	çapuni
+100	6000	allti	alltia

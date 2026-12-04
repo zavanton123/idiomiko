@@ -1,100 +1,100 @@
-1	5501	çifteli	çiftelia çiftelinë çiftelisë
-2	5502	goc	goci
-3	5503	amulli	amullinë
-4	5504	etimologji	etimologjia etimologjinë etimologjisë
-5	5505	kujë	kuja kujën
-6	5506	admirohem	admirohen admiroheni admirohet
-7	5507	feminizëm	feminizmi feminizmin
-8	5508	marksizëm	marksizmi marksizmin
-9	5509	cullak	
-10	5510	morfologji	morfologjia morfologjinë morfologjisë
-11	5511	ngadhënjej	ngadhënjejnë ngadhënjen ngadhënjeu ngadhënjyem ngadhënjyer
-12	5512	minorancë	minoranca minorance
-13	5513	mullis	mullisë mullisët mullisëve
-14	5514	rrojmë	
-15	5515	vetiu	
-16	5516	ngutshëm	
-17	5517	qyl	qyli
-18	5518	ligjërues	
-19	5519	dëftoj	dëftoi dëftojnë dëfton dëftonte
-20	5520	ndërsej	ndërse ndërsejmë ndërsen ndërsyen ndërsyer
-21	5521	amëz	
-22	5522	hirrë	hirra
-23	5523	opingë	opinga opingat opingën
-24	5524	autokton	
-25	5525	kolaudim	kolaudimi kolaudimin kolaudimit
-26	5526	lushnjar	lushnjari lushnjarë lushnjarët lushnjarëve
-27	5527	kolorit	kolorite koloriti koloritin
-28	5528	simptomatik	simptomatike
-29	5529	cikë	cikës
-30	5530	qenësor	qenësore
-31	5531	vakëf	vakëfe vakëfet vakëfeve vakëfi vakëfit
-32	5532	cem	cemi
-33	5533	zarar	zarari
-34	5534	krushk	krushku krushkun krushq krushqit krushqve
-35	5535	bajrak	bajraku bajrakun bajrakut
-36	5536	fusnotë	fusnota
-37	5537	aftësoj	aftësuar
-38	5538	bletari	bletaria bletarinë
-39	5539	enjë	enjën ënjë
-40	5540	jomiqësor	jomiqësore
-41	5541	radiolog	radiologu
-42	5542	bëz	bez beze
-43	5543	derman	
-44	5544	narcizëm	narcizmi narcizmin
-45	5545	ngratë	
-46	5546	ymër	ymri ymrin
-47	5547	grevist	greviste grevistë
-48	5548	vreshtar	vreshtarë vreshtarët vreshtarëve
-49	5549	bulmetore	bulmetorja
-50	5550	copëzoj	copëzon copëzuar
-51	5551	lym	lyme lymin
-52	5552	lëngatë	lëngata lëngatën lëngatës
-53	5553	mikrobiologji	
-54	5554	pjesore	
-55	5555	çaf	cif çif
-56	5556	tiranas	tiranasit
-57	5557	rigë	riga rigën rigës
-58	5558	azgan	
-59	5559	buj	bujtur
-60	5560	diqysh	
-61	5561	kaçkavall	
-62	5562	hasmëri	hasmëria hasmëritë hasmërive
-63	5563	hendboll	hendbolli hendbollin
-64	5564	selino	selinoja
-65	5565	mbruhem	mbrujtur
-66	5566	miop	miope
-67	5567	rrek	rrekur
-68	5568	dëmshpërblej	dëmshpërbleje dëmshpërblejnë dëmshpërblen dëmshpërblente dëmshpërblyer
-69	5569	ëmbëltore	ëmbëltoret ëmbëltorja
-70	5570	fiqir	fiqiri
-71	5571	shqyptare	shqyptaret
-72	5572	bonjë	bonjat bonje bonjës
-73	5573	imagjinueshëm	
-74	5574	arixhi	arixhinj arixhinjsh arixhiu
-75	5575	brymë	bryma
-76	5576	kurm	kurmi kurmin
-77	5577	lulëkuqe	lulëkuqet lulëkuqeve
-78	5578	vezullon	
-79	5579	çirak	
-80	5580	elbasanas	elbasanasi elbasanasit
-81	5581	adash	adashi adashin
-82	5582	begenis	begenisur
-83	5583	cirë	cira
-84	5584	grigjë	grigjën grigjës
-85	5585	kic	kice kici
-86	5586	lacë	laca lacat lace
-87	5587	meshin	meshini
-88	5588	papaja	
-89	5589	shtangë	shtangës
-90	5590	thuk	thuktë
-91	5591	vëngër	
-92	5592	alarmim	alarmimit
-93	5593	amësi	amësia amësie
-94	5594	gak	
-95	5595	gjedhë	gjëthë
-96	5596	kallm	kallmi
-97	5597	mësysh	
-98	5598	runë	runa
-99	5599	afishoj	afishojnë afishonte afishuar
-100	5600	bronkit	bronkiti bronkitin bronkitit
+1	5501	beden	bedena bedenat bedenave bedeni bedenit
+2	5502	bjerrje	bjerrja bjerrjen bjerrjes
+3	5503	fshatarësi	fshatarësia fshatarësinë
+4	5504	qerthull	qerthuj qerthulli
+5	5505	rraboshtë	rraboshta
+6	5506	sukë	suka suke sukës
+7	5507	ëmbëltore	ëmbëltoret ëmbëltorja
+8	5508	afinitet	afinitetin
+9	5509	arbërisht	
+10	5510	besëtytni	besëtytnia besëtytnitë besëtytnive
+11	5511	burrneshë	burrnesha burrneshave
+12	5512	imt	
+13	5513	kombëtarisht	
+14	5514	trumzë	trumza
+15	5515	bonjë	bonjat bonje bonjës
+16	5516	imagjinueshëm	
+17	5517	abanoz	abanozi
+18	5518	acetilen	
+19	5519	armëpunues	
+20	5520	avullore	
+21	5521	bigë	
+22	5522	bigëzim	
+23	5523	bubu	
+24	5524	cezium	
+25	5525	ciflos	ciflosa ciflosur
+26	5526	cirkoj	cirkojmë
+27	5527	deroj	deron
+28	5528	dijetare	
+29	5529	ehull	
+30	5530	ekuinoks	
+31	5531	fellë	fella
+32	5532	fjalaman	
+33	5533	fërgohem	
+34	5534	gashtë	
+35	5535	gjobis	
+36	5536	gjëlpërë	gjëlpërat
+37	5537	guall	guaj
+38	5538	guriçkë	guriçka
+39	5539	gërdit	gërditur
+40	5540	hakërri	
+41	5541	hasëll	
+42	5542	imtësoj	imtësuar
+43	5543	jargavan	jargavani
+44	5544	jeh	
+45	5545	kocë	
+46	5546	kompensatë	
+47	5547	kular	
+48	5548	kulë	kula
+49	5549	lafshë	lafshat
+50	5550	langua	langoi
+51	5551	largesë	largese
+52	5552	luzmë	luzma luzmat
+53	5553	lëmoj	lëmon
+54	5554	majasëll	
+55	5555	mbarsje	
+56	5556	morrac	morracak
+57	5557	mullë	mulle
+58	5558	muskulaturë	
+59	5559	mëshqerrë	mëshqerre
+60	5560	naxhake	naxhaken naxhaket
+61	5561	ofshamë	
+62	5562	paganizëm	
+63	5563	pantomimë	
+64	5564	parmëz	
+65	5565	rribë	rriba
+66	5566	satanizëm	satanizmi satanizmit
+67	5567	shejtanllëk	
+68	5568	shkartoj	shkartuar
+69	5569	shpirtmadh	
+70	5570	shpjegueshëm	
+71	5571	stap	
+72	5572	strall	stralli
+73	5573	taketuke	taketuket taketukja
+74	5574	tarr	
+75	5575	tartabiqe	
+76	5576	tejdukshmëri	tejdukshmëria tejdukshmërisë
+77	5577	termodinamikë	termodinamika termodinamikës
+78	5578	thekë	thekës
+79	5579	thelbsisht	
+80	5580	trashaman	
+81	5581	tëharr	tëharrje
+82	5582	ungj	
+83	5583	urlë	urla
+84	5584	vigël	
+85	5585	vjedhëse	
+86	5586	vrikë	
+87	5587	vrragë	
+88	5588	xhade	
+89	5589	xhehenem	xhehenemi
+90	5590	zamkë	zamkën
+91	5591	zemërngushtë	
+92	5592	zokth	zoktha
+93	5593	zoologji	
+94	5594	çafë	çafën
+95	5595	mokër	mokrës
+96	5596	nasip	nasipi
+97	5597	vepror	veprore
+98	5598	arsimtare	
+99	5599	bardhec	bardheci
+100	5600	cirrozë	cirroza cirrozës

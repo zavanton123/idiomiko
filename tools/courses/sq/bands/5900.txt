@@ -1,100 +1,100 @@
-1	5801	çyryk	
-2	5802	drugë	druga druge
-3	5803	shqyptar	shqyptari
-4	5804	dropullit	dropullitët
-5	5805	gjirokastrit	
-6	5806	lexueshëm	
-7	5807	postulat	postulate postulatet
-8	5808	shahist	shahisti shahistin shahistë shahistët
-9	5809	lehonë	lehona lehonat lehonave
-10	5810	bejtexhi	bejtexhinj bejtexhinjtë bejtexhiu
-11	5811	vllah	vlleh vllehve
-12	5812	argjinaturë	argjinatura argjinaturat argjinaturave argjinaturës
-13	5813	hulli	hullie hullinë hullitë
-14	5814	mangan	
-15	5815	kandar	kandari
-16	5816	dygjuhësh	dygjuhëshe
-17	5817	kallëzues	kallëzuesi kallëzuesit
-18	5818	mirditor	mirditori mirditorë mirditorët mirditorëve
-19	5819	ndalues	ndaluese
-20	5820	neps	nepsi nepsin
-21	5821	serbishte	serbishten serbishtja
-22	5822	emërore	
-23	5823	gafil	
-24	5824	mëllagë	mëllaga mëllagës
-25	5825	përpjesëtim	
-26	5826	mangall	mangalli mangallin mangallit
-27	5827	bulmet	
-28	5828	integral	
-29	5829	qukë	quka qukat
-30	5830	anadollak	anadollake anadollakë
-31	5831	molis	molise molisja molisje molisur
-32	5832	qenësishëm	
-33	5833	xhubletë	xhubleta xhubletës
-34	5834	ujëmatës	ujëmatësin ujëmatësit ujëmatësve
-35	5835	kallauz	kallauzi
-36	5836	pukjan	pukjanë pukjanët
-37	5837	përkorë	
-38	5838	xhemat	
-39	5839	zgrip	
-40	5840	byrektore	byrektoren byrektores byrektoret byrektoreve
-41	5841	hyzmet	hyzmetin
-42	5842	peqinas	peqinasi peqinasit peqinasve
-43	5843	zyshë	zysha
-44	5844	dëllinjë	dëllinja dëllinje dëllinjën dëllinjës
-45	5845	makutëri	makutëria makutërinë
-46	5846	vorr	vorret vorri
-47	5847	antisemitik	antisemitike
-48	5848	fshatarësi	fshatarësia fshatarësinë
-49	5849	rraboshtë	rraboshta
-50	5850	anakronik	anakronike
-51	5851	beden	bedena bedenat bedenave bedeni bedenit
-52	5852	bjerrje	bjerrja bjerrjen bjerrjes
-53	5853	qerthull	qerthuj qerthulli
-54	5854	sukë	suka suke sukës
-55	5855	arbërisht	
-56	5856	besëtytni	besëtytnia besëtytnitë besëtytnive
-57	5857	imt	
-58	5858	kombëtarisht	
-59	5859	afinitet	afinitetin
-60	5860	burrneshë	burrnesha burrneshave
-61	5861	trumzë	trumza
-62	5862	arsimtare	
-63	5863	bardhec	bardheci
-64	5864	cirrozë	cirroza cirrozës
-65	5865	qenësi	qenësia qenësinë qenësisë
-66	5866	virologji	virologjinë
-67	5867	konformizëm	konformizmi konformizmin
-68	5868	krajl	krajli kral
-69	5869	mokër	mokrës
-70	5870	nasip	nasipi
-71	5871	vepror	veprore
-72	5872	aferim	
-73	5873	ashk	
-74	5874	letërkëmbim	
-75	5875	murrë	murra
-76	5876	mëmësi	mëmësia mëmësinë
-77	5877	prapashtesë	prapashtesa prapashtesave prapashtesën
-78	5878	vlug	vlugun
-79	5879	zbyth	zbythi zbythja zbythje zbythën
-80	5880	aksham	akshamit
-81	5881	bjeshkatar	bjeshkatare bjeshkatarët bjeshkatarëve
-82	5882	capje	capja capjen
-83	5883	selit	selita selite selitur
-84	5884	shkabë	shkaba shkabën shkabës
-85	5885	bareshë	baresha
-86	5886	buxhak	buxhaku
-87	5887	capoj	capo
-88	5888	gazep	gazepi
-89	5889	beogradas	beogradasit
-90	5890	sharkë	sharka
-91	5891	thartor	thartori
-92	5892	nëm	nëma nëmur
-93	5893	gjoc	gjoci gjocit
-94	5894	parahistori	parahistoria parahistorinë
-95	5895	përdhunë	përdhuna
-96	5896	përsiat	përsiatje përsiatur
-97	5897	arkipelag	
-98	5898	luloj	lulo
-99	5899	matkë	
-100	5900	turtull	turtulli
+1	5801	gargull	garguj
+2	5802	gjalm	gjalmë
+3	5803	gjenealogji	gjenealogjia
+4	5804	gjerb	gjerbi
+5	5805	gojëtari	
+6	5806	grremç	grremçin
+7	5807	gufoj	gufon
+8	5808	gurabije	
+9	5809	gërmuq	
+10	5810	hakërrohem	
+11	5811	harmi	harm
+12	5812	harrohem	
+13	5813	hejë	
+14	5814	hipizëm	hipizmi
+15	5815	hith	
+16	5816	homonim	
+17	5817	invadoj	invadojnë
+18	5818	islandisht	
+19	5819	karkanxholl	karkanxholli
+20	5820	kungatë	
+21	5821	këndmatës	
+22	5822	lahur	lahuri
+23	5823	lapë	lapës
+24	5824	lezbik	
+25	5825	llumë	
+26	5826	lugatë	
+27	5827	lulesë	
+28	5828	mardhë	
+29	5829	mbërdhe	
+30	5830	mbërdhi	mërdhij
+31	5831	mikologji	
+32	5832	mlysh	
+33	5833	morsë	
+34	5834	muf	
+35	5835	mështekër	mështekën
+36	5836	naforë	naforën
+37	5837	ngjicë	ngjica
+38	5838	ninananë	ninanana
+39	5839	nëntësh	
+40	5840	ofsh	
+41	5841	ortografi	
+42	5842	pekmez	
+43	5843	pjergull	pjergullat
+44	5844	plëndës	plans
+45	5845	prangë	
+46	5846	pult	pulte
+47	5847	qafëz	qafëzat
+48	5848	qimnon	
+49	5849	qyrek	qyrekët
+50	5850	rrokoll	
+51	5851	rrëfyestore	rrëfyestorja
+52	5852	rrëmbythje	
+53	5853	semitik	semitike
+54	5854	shfrej	
+55	5855	shkal	shkalët
+56	5856	shkulm	shkulmi
+57	5857	shpirë	
+58	5858	shprohë	shprohe
+59	5859	shtarët	
+60	5860	shtathedhur	
+61	5861	shtatoj	shtatova
+62	5862	shtatëkëndësh	
+63	5863	shumëkëmbësh	shumëkëmbëshi
+64	5864	shëmbëllej	
+65	5865	suret	
+66	5866	sutë	
+67	5867	sëmbim	
+68	5868	tarabë	tarabën
+69	5869	tepë	
+70	5870	tetëkëmbësh	tetëkëmbëshi
+71	5871	thark	
+72	5872	theror	
+73	5873	tipos	
+74	5874	totolesh	
+75	5875	treme	tremja
+76	5876	tridhjetenjë	
+77	5877	tridhjetetre	
+78	5878	truaj	truar
+79	5879	ujshëm	
+80	5880	urdhë	urdhat
+81	5881	vadhë	vadhe
+82	5882	vedër	vedra
+83	5883	verigë	
+84	5884	vjelës	
+85	5885	vogëlimë	
+86	5886	vranësi	
+87	5887	vrug	vrugu
+88	5888	xhuxhmaxhuxh	xhuxhmaxhuxhët
+89	5889	yzengji	
+90	5890	zalis	
+91	5891	zgërdhihem	zgërdhyer
+92	5892	zhvoshk	zhvoshkje
+93	5893	zhytër	
+94	5894	zorshëm	
+95	5895	çalim	çalime
+96	5896	çalok	
+97	5897	çartem	
+98	5898	çarti	
+99	5899	çyryk	
+100	5900	afirmohem	afirmohej afirmohen afirmoheni afirmohet

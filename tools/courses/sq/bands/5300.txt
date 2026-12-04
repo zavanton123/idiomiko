@@ -1,100 +1,100 @@
-1	5201	shtriqem	shtriqur
-2	5202	beratas	beratasi beratasit beratasve
-3	5203	hithër	hithra hithrat hithrave hithre hithrën hithrës
-4	5204	djallëzi	djallëzia djallëzinë
-5	5205	matjan	matjani matjanin matjanit matjanët matjanëve
-6	5206	amper	amperi amperin
-7	5207	aç	
-8	5208	begatshëm	
-9	5209	bozhure	bozhuret
-10	5210	brukë	bruke
-11	5211	bubullon	
-12	5212	cath	
-13	5213	cepë	cepe
-14	5214	cërcëritje	cërcëritjen
-15	5215	dallë	dalla
-16	5216	dudum	
-17	5217	duhmë	
-18	5218	dëng	
-19	5219	dërti	
-20	5220	egjër	
-21	5221	epshëm	
-22	5222	fakulltet	fakullteti
-23	5223	fyelltar	fyelltari fyelltarin
-24	5224	gjembaç	
-25	5225	gogësij	gogësijnë gogësimë gogësinë
-26	5226	grih	grihu
-27	5227	guf	gufi gufin
-28	5228	gurgulloj	gurgullon
-29	5229	hamës	
-30	5230	harraq	
-31	5231	harrje	
-32	5232	hidrat	hidrati hidratit
-33	5233	hikërr	hikrra
-34	5234	horrë	
-35	5235	kacafytem	
-36	5236	kalk	
-37	5237	karuc	karuci
-38	5238	keqardhës	
-39	5239	kordhë	kordha kordë
-40	5240	kotëletë	
-41	5241	lebeti	lebetie
-42	5242	lingë	linga
-43	5243	llafos	llafosje
-44	5244	luri	
-45	5245	lëneshë	
-46	5246	majhosh	majhoshe
-47	5247	meh	mef
-48	5248	ndoh	
-49	5249	ndrys	
-50	5250	ngalem	ngalur
-51	5251	ngij	ngirë ngiva
-52	5252	njehsor	
-53	5253	oler	oleri
-54	5254	pijan	
-55	5255	pjellje	pjellja pjelljes pjelljet
-56	5256	pështiros	pështirosni
-57	5257	sandali	
-58	5258	shishqebap	shishqebapi
-59	5259	shkep	shkepja shkepnin
-60	5260	shpet	shpeti
-61	5261	shtrofkë	shtrofka
-62	5262	tejzë	tejza tejzat
-63	5263	tharbët	
-64	5264	thithëlopë	
-65	5265	thyese	thyeset
-66	5266	trishtil	trishtili
-67	5267	ujdhesar	ujdhesarët
-68	5268	ulurij	uluritur
-69	5269	vangoj	vango
-70	5270	vasile	
-71	5271	vringëlloj	vringëllon vringëlluar
-72	5272	vulvë	
-73	5273	xunkth	xunkthi
-74	5274	çakëll	
-75	5275	çepi	çefi
-76	5276	qyrë	qyrat qyre
-77	5277	cungoj	cungoi cungon cunguar
-78	5278	kuçedër	kulshedër kuçedra kuçedrën kuçedrës
-79	5279	mërgoj	mërgoi mërgojnë mërgonte mërguan mërguar
-80	5280	afirmoj	afirmoi afirmojmë afirmojnë afirmon afirmonte afirmuan afirmuar
-81	5281	idealizëm	idealizmi
-82	5282	përgjithësoj	përgjithësojnë përgjithësuar
-83	5283	tharm	tharmi tharmin tharmë
-84	5284	karrotrec	karrotreci karrotrecësh
-85	5285	monografi	monografia monografie monografinë monografish monografisë monografitë monografive
-86	5286	gargarë	gargare
-87	5287	niseshte	
-88	5288	groshë	grosha groshe groshën groshësh
-89	5289	demagogji	demagogjia demagogjinë demagogjisë
-90	5290	cekë	cekës
-91	5291	derivat	
-92	5292	dermatologji	dermatologjisë
-93	5293	rrogoz	
-94	5294	rrufë	rrufa rrufën rrufës
-95	5295	lezhjan	lezhjane lezhjani lezhjanin lezhjanit lezhjanë lezhjanët lezhjanëve
-96	5296	avancë	
-97	5297	drejtshkrim	drejtshkrimi drejtshkrimin
-98	5298	abstenoj	abstenoi abstenojnë abstenon abstenuan abstenuar
-99	5299	propagandoj	propagandoi propagandojnë propagandon propagandonin propagandonte propaganduan propaganduar
-100	5300	pasthirrmë	pasthirrma pasthirrmat
+1	5201	bostan	bostaneve bostani bostanin bostanit
+2	5202	brom	
+3	5203	elokuencë	elokuenca elokuencën
+4	5204	kalaman	kalamajt
+5	5205	ngadalësi	ngadalësia ngadalësinë
+6	5206	autobiografik	autobiografike
+7	5207	autokraci	
+8	5208	biografik	biografike biografikë
+9	5209	bojkotim	
+10	5210	copëzim	copëzimi copëzimin copëzimit
+11	5211	dhallë	
+12	5212	zdrukthëtar	zdrukthëtari
+13	5213	amulli	amullinë
+14	5214	etimologji	etimologjia etimologjinë etimologjisë
+15	5215	kujë	kuja kujën
+16	5216	afishë	
+17	5217	arkivist	arkivisti arkivistin
+18	5218	baule	baules
+19	5219	bishtajë	bishtajat
+20	5220	blatim	
+21	5221	bovë	
+22	5222	brith	britha
+23	5223	cang	
+24	5224	cikërrimë	cikërrima cikërrime
+25	5225	dredhkë	dredhkën
+26	5226	fildish	
+27	5227	fistik	fëstëk
+28	5228	gërthas	gërthet gërthit gërthita gërthitje
+29	5229	harrueshëm	harrueshme
+30	5230	hauz	hauzi
+31	5231	jonxhë	jonxhën jonxhës
+32	5232	kubël	kubla
+33	5233	këlshejt	këlshejti
+34	5234	lekur	
+35	5235	mburracak	mburracakë
+36	5236	mosmirënjohje	
+37	5237	njeringrënës	
+38	5238	oktavë	
+39	5239	rriqër	rriqën
+40	5240	shkrif	shkrifët
+41	5241	tezgjah	tezgjahu
+42	5242	thelmë	thelma
+43	5243	trok	
+44	5244	turjelë	tryelë turjelën
+45	5245	kllapi	kllapia
+46	5246	shtatorë	
+47	5247	vetëshërbim	vetëshërbimi vetëshërbimit
+48	5248	dallëndyshe	dallëndyshet dallëndysheve dallëndyshja
+49	5249	dygjuhësi	dygjuhësia dygjuhësinë
+50	5250	rreptësi	rreptësia rreptësinë
+51	5251	njëzetekatër	
+52	5252	stuhishëm	
+53	5253	tërthore	tërthorja
+54	5254	admirohem	admirohen admiroheni admirohet
+55	5255	feminizëm	feminizmi feminizmin
+56	5256	marksizëm	marksizmi marksizmin
+57	5257	kapërdij	kapërdirë
+58	5258	kryeneçësi	kryeneçësia
+59	5259	drugë	druga druge
+60	5260	shkarpë	shkarpa
+61	5261	shtagë	shtaga shtagat
+62	5262	gjezdis	gjezdisim gjezdiste gjezdisur
+63	5263	cullak	
+64	5264	morfologji	morfologjia morfologjinë morfologjisë
+65	5265	ngadhënjej	ngadhënjejnë ngadhënjen ngadhënjeu ngadhënjyem ngadhënjyer
+66	5266	kërmë	kërma kërmat
+67	5267	llup	llupi llupë llupën
+68	5268	lehonë	lehona lehonat lehonave
+69	5269	lexueshëm	
+70	5270	postulat	postulate postulatet
+71	5271	shahist	shahisti shahistin shahistë shahistët
+72	5272	abazhur	
+73	5273	bëshëm	
+74	5274	dybek	dybeku dybekun dybekut
+75	5275	gjiriz	
+76	5276	zjarrmi	zjarrmia
+77	5277	mullis	mullisë mullisët mullisëve
+78	5278	rrojmë	
+79	5279	vetiu	
+80	5280	kroatisht	
+81	5281	vobektë	
+82	5282	çap	çape çapi
+83	5283	bejtexhi	bejtexhinj bejtexhinjtë bejtexhiu
+84	5284	hartoj	
+85	5285	sakicë	sakica sakicën
+86	5286	shqep	shqepur
+87	5287	shquhem	
+88	5288	shëllirë	
+89	5289	zgjebe	zgjeben zgjebja
+90	5290	ngutshëm	
+91	5291	qyl	qyli
+92	5292	bor	
+93	5293	idiomë	idioma idiomat idiomave
+94	5294	latoj	lato laton latuar
+95	5295	pullaz	pullaze pullazet pullazi
+96	5296	smirë	smira
+97	5297	hulli	hullie hullinë hullitë
+98	5298	mangan	
+99	5299	argjinaturë	argjinatura argjinaturat argjinaturave argjinaturës
+100	5300	vakëf	vakëfe vakëfet vakëfi vakëfit

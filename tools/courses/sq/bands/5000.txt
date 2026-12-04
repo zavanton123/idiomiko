@@ -1,100 +1,100 @@
-1	4901	zhurmoj	zhurmojmë zhurmon zhurmonin zhurmuar
-2	4902	jevg	jevgjit jevgu
-3	4903	aderim	aderime aderimet aderimeve aderimi aderimin aderimit
-4	4904	ligjzbatues	ligjzbatuese
-5	4905	athët	
-6	4906	menjë	menja
-7	4907	zanatçi	zanatçinj zanatçinjtë zanatçinjve zanatçiu
-8	4908	abonuar	
-9	4909	përthith	
-10	4910	ironikisht	
-11	4911	prush	prushi prushit
-12	4912	gajle	
-13	4913	miqësisht	
-14	4914	algjebër	algjebra algjebrën algjebrës
-15	4915	pingul	
-16	4916	qelibar	qelibari
-17	4917	stilograf	stilografi stilografë
-18	4918	çajnik	çajniku çajnikun
-19	4919	atletikë	atletika atletikën
-20	4920	lukth	
-21	4921	sofër	sofra sofrat
-22	4922	shkallmoj	shkallmuar
-23	4923	abat	abati
-24	4924	nëntëmbëdhjetë	
-25	4925	rrap	rrapeve rrapi rrapin rrapit
-26	4926	përftoj	përftoi përftojmë përftojnë përfton përftoni përftonte përftuan përftuar
-27	4927	tepsi	tepsia tepsinë tepsisë
-28	4928	shollë	shuall
-29	4929	amshoj	amshuar
-30	4930	sherbet	sherbeti
-31	4931	hobe	hobet
-32	4932	aerodinamikë	aerodinamikën
-33	4933	rabat	rabati rabatit
-34	4934	dëlirë	
-35	4935	shtog	shtogu shtogut
-36	4936	borzilok	borziloku borzilokun borzilokut
-37	4937	ibret	
-38	4938	mërmërit	mërmërita mërmërite mërmëriti mërmëritur
-39	4939	ndryshore	ndryshoret
-40	4940	lëngë	
-41	4941	amfib	amfibe
-42	4942	vijëzoj	vijëzojnë vijëzuar
-43	4943	rasë	rasa rasat rase rasën
-44	4944	oligarki	oligarkia oligarkie oligarkinë oligarkisë
-45	4945	ligjërim	ligjërime ligjërimet ligjërimi ligjërimin ligjërimit
-46	4946	brokë	broka broke
-47	4947	gdhe	gdhë
-48	4948	krifë	krifa krifën
-49	4949	rrikë	rrika rrikave
-50	4950	abdes	
-51	4951	morth	morthi
-52	4952	musht	
-53	4953	përafrohem	përafrohemi përafrohen përafrohet përafrohu përafruar
-54	4954	mjedër	mjedra mjedrat mjedrës
-55	4955	personifikoj	personifikojnë personifikon personifikonte personifikove personifikuar
-56	4956	dynd	dyndja dyndur dyndën
-57	4957	çap	çape çapi çapja
-58	4958	urth	urthi urthin urthit
-59	4959	bati	batia
-60	4960	dhjatë	dhjata
-61	4961	fuzhnjë	fuzhnjat
-62	4962	hungëroj	hungëron
-63	4963	kaproll	kaproj kaprolli
-64	4964	kryqëzor	kryqëzorin
-65	4965	kukutë	kukutës
-66	4966	mbërtheckë	mbërtheckat mbërtheckën
-67	4967	mug	mugu mugun
-68	4968	plehëroj	plehërojnë
-69	4969	plugoj	plugoja
-70	4970	përkore	përkoren përkores përkorja
-71	4971	rreckaman	rreckamanë
-72	4972	zgjyrë	zgjyra zgjyrat
-73	4973	kaliqafë	
-74	4974	krakë	kraku
-75	4975	masturbues	
-76	4976	mendër	
-77	4977	mjau	
-78	4978	qiparis	qiparisit
-79	4979	rugjë	rugë
-80	4980	shët	
-81	4981	çlidh	çlidhje
-82	4982	zhvirgjëroj	zhvirgjëronin zhvirgjëruar
-83	4983	mblesëri	mblesëria
-84	4984	ulcerë	ulcera ulcerat ulcerave ulcerën ulcerës
-85	4985	bakllava	bakllavaja
-86	4986	qiraxhi	qiraxhinj qiraxhinjtë qiraxhiu qiraxhiut
-87	4987	transkriptim	transkriptime transkriptimet transkriptimi transkriptimin
-88	4988	çajtore	çajtoren çajtoret çajtoreve
-89	4989	aritmetikë	aritmetika aritmetike aritmetikën
-90	4990	balluke	balluket baluke
-91	4991	akord	
-92	4992	homoseksualitet	homoseksualiteti homoseksualitetin homoseksualitetit
-93	4993	jashtëmartesor	jashtëmartesore
-94	4994	zhvlerësoj	zhvlerësoi zhvlerësojmë zhvlerësojnë zhvlerëson zhvlerësova zhvlerësuar
-95	4995	kërp	kërpi kërpit
-96	4996	lug	lugjet lugjeve lugu lugun lugut
-97	4997	nenexhik	nenexhiku
-98	4998	tematik	tematike tematikë
-99	4999	atashe	
-100	5000	dubloj	dubloi dublojmë dublon dublonte dubluar
+1	4901	aderim	aderime aderimet aderimeve aderimi aderimin aderimit
+2	4902	ligjzbatues	ligjzbatuese
+3	4903	tepsi	tepsia tepsinë tepsisë
+4	4904	ligjërim	ligjërime ligjërimet ligjërimi ligjërimin ligjërimit
+5	4905	oligarki	oligarkia oligarkie oligarkinë oligarkisë
+6	4906	vilajet	vilajete vilajetet vilajeteve vilajeti vilajetin vilajetit
+7	4907	tematik	tematike tematikë
+8	4908	jetësoj	jetësoi jetësojmë jetësojnë jetësoni jetësonte jetësuam jetësuar
+9	4909	gjakmarrje	gjakmarrja gjakmarrjen gjakmarrjes gjakmarrjet
+10	4910	përftoj	përftoi përftojmë përftojnë përfton përftoni përftonte përftuan përftuar
+11	4911	larmi	larmia larminë
+12	4912	dixhitalizim	dixhitalizimi dixhitalizimin dixhitalizimit
+13	4913	akord	
+14	4914	zhvlerësoj	zhvlerësoi zhvlerësojmë zhvlerësojnë zhvlerëson zhvlerësova zhvlerësuar
+15	4915	vranët	
+16	4916	jofitimprurës	jofitimprurëse
+17	4917	sofër	sofra sofrat
+18	4918	hithër	hithra hithrat hithrave hithre hithrën hithrës
+19	4919	rrap	rrapeve rrapi rrapin rrapit
+20	4920	cungoj	cungoi cungon cunguar
+21	4921	borzilok	borziloku borzilokun borzilokut
+22	4922	autoambulancë	
+23	4923	aderoj	aderoi aderoja aderojmë aderojnë aderon aderonin aderuan aderuar
+24	4924	monografi	monografia monografie monografinë monografish monografisë monografitë monografive
+25	4925	dynd	dyndja dyndur dyndën
+26	4926	urth	urthi urthin urthit
+27	4927	demagogji	demagogjia demagogjinë demagogjisë
+28	4928	ajros	ajrosin ajrosja ajrosje ajrosni ajrosur
+29	4929	turrem	turret turrur
+30	4930	abstenoj	abstenoi abstenojnë abstenon abstenuan abstenuar
+31	4931	propagandoj	propagandoi propagandojnë propagandon propagandonin propagandonte propaganduan propaganduar
+32	4932	radikalizëm	radikalizmi radikalizmin radikalizmit
+33	4933	lashtësi	lashtësia lashtësinë
+34	4934	jashtëmartesor	jashtëmartesore
+35	4935	zeje	zejen zejes zejesh zejeve
+36	4936	përtoj	përtoi përtojnë përton përtoni përtonin përtonit përtonte përtuar
+37	4937	përafrohem	përafrohemi përafrohen përafrohet përafrohu përafruar
+38	4938	jurisprudencë	jurisprudenca jurisprudencën jurisprudencës
+39	4939	ironikisht	
+40	4940	prush	prushi prushit
+41	4941	miqësisht	
+42	4942	albanolog	albanologu albanologun albanologut albanologë albanologët albanologëve
+43	4943	rimbursoj	rimbursojmë rimbursojnë rimburson rimbursova rimbursuar
+44	4944	atletikë	atletika atletikën
+45	4945	lukth	
+46	4946	lëngoj	lëngojnë lëngon lëngonte lënguar
+47	4947	nëntëmbëdhjetë	
+48	4948	maqedonisht	
+49	4949	sebep	sebepe sebepi sebepin
+50	4950	gojëdhënë	gojëdhëna gojëdhënat gojëdhënave
+51	4951	kronologji	kronologjia kronologjinë kronologjisë
+52	4952	ishullor	ishullore
+53	4953	panxhar	panxhari
+54	4954	rasë	rasa rasat rase rasën
+55	4955	afirmoj	afirmoi afirmojmë afirmojnë afirmon afirmonte afirmuan afirmuar
+56	4956	stopohem	stopohet stopohuni stopuar
+57	4957	ngërthej	ngërthejnë ngërthen ngërthyer
+58	4958	togfjalësh	togfjalëshat togfjalëshi togfjalëshin togfjalëshit
+59	4959	absorbim	absorbimi absorbimin absorbimit
+60	4960	mjedër	mjedra mjedrat mjedrës
+61	4961	personifikoj	personifikojnë personifikon personifikonte personifikove personifikuar
+62	4962	zhbllokohet	
+63	4963	përkthyese	përkthyesen përkthyeses përkthyesja
+64	4964	rendoj	renduar
+65	4965	amvisëri	
+66	4966	censurë	
+67	4967	mblesëri	mblesëria
+68	4968	ulcerë	ulcera ulcerat ulcerave ulcerën ulcerës
+69	4969	kurbet	gurbet kurbeti kurbetit
+70	4970	kajsi	kajsia kajsie kajsisë kajsitë
+71	4971	bakllava	bakllavaja
+72	4972	qiraxhi	qiraxhinj qiraxhinjtë qiraxhiu qiraxhiut
+73	4973	transkriptim	transkriptime transkriptimet transkriptimi transkriptimin
+74	4974	çajtore	çajtoren çajtoret çajtoreve
+75	4975	çiflig	çifligje çifligu çifligun çifligut çiflik
+76	4976	filan	
+77	4977	abonoj	abonova abonuar
+78	4978	sedër	sedra sedrën
+79	4979	kaza	kazaja kazanë kazasë
+80	4980	tagër	tagri
+81	4981	aritmetikë	aritmetika aritmetike aritmetikën
+82	4982	balluke	balluket baluke
+83	4983	iftar	
+84	4984	qok	qoka qoku qokë qokën
+85	4985	homoseksualitet	homoseksualiteti homoseksualitetin homoseksualitetit
+86	4986	shquaj	shquajnë shquan shquanin shquante
+87	4987	albanologji	albanologjia albanologjinë albanologjisë
+88	4988	autokrat	
+89	4989	gjanë	gjana
+90	4990	softuer	softuerë
+91	4991	nëngrup	nëngrupe nëngrupet nëngrupeve nëngrupi nëngrupin nëngrupit
+92	4992	çifteli	çiftelia çiftelinë çiftelisë
+93	4993	apati	apatia apatinë
+94	4994	kërp	kërpi kërpit
+95	4995	lug	lugjet lugjeve lugu lugun lugut
+96	4996	nenexhik	nenexhiku
+97	4997	ngulmoj	ngulmoi ngulmojnë ngulmon ngulmonte ngulmuar
+98	4998	shkërmoq	shkërmoqi shkërmoqur shkërmoqën
+99	4999	dasmor	dasmorë dasmorësh dasmorët dasmorëve
+100	5000	grahmë	grahmat grahmave grahmën

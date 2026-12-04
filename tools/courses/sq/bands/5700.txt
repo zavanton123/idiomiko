@@ -1,100 +1,100 @@
-1	5601	hasm	hasmi hasmin hasmit
-2	5602	përafroj	përafrojmë përafrojnë përafron përafronte
-3	5603	abdikim	abdikimin
-4	5604	anesë	anesa anese
-5	5605	astrofizikë	
-6	5606	bonjak	bonjaku
-7	5607	bors	borsa borsat borsi
-8	5608	bruz	
-9	5609	cucëll	
-10	5610	frëngji	frëngjia
-11	5611	këna	
-12	5612	mëkëmb	mëkëmbur
-13	5613	përciptazi	
-14	5614	shkoqit	shkoqitur
-15	5615	verr	verri
-16	5616	jodemokratik	jodemokratike
-17	5617	dyzetepesë	
-18	5618	jofetar	jofetare
-19	5619	punësi	punësisë
-20	5620	qafir	kafir qafiri
-21	5621	qytë	qyta
-22	5622	rrëfyes	rrëfyesin
-23	5623	shpyllëzoj	shpyllëzuar
-24	5624	zymbyl	zymbylit
-25	5625	anemi	
-26	5626	kumt	kumti kumtin
-27	5627	akth	
-28	5628	cakërroj	cakërrojmë cakërruar
-29	5629	erz	
-30	5630	farmakologji	farmakologjinë
-31	5631	gaztor	gaztorin gaztorit
-32	5632	gepek	
-33	5633	hurdhë	hurdha
-34	5634	kanavacë	kanavacën
-35	5635	krup	
-36	5636	kruspull	
-37	5637	kullumbri	kulumbri
-38	5638	llagap	llagapi
-39	5639	llohë	llo
-40	5640	ofshaj	ofshajnë ofsharë
-41	5641	pasoni	
-42	5642	përçap	përçapje
-43	5643	sterrë	
-44	5644	thashethemexhi	thashethemexhinjtë
-45	5645	trumbë	trumba trumë
-46	5646	xeheror	xeherorëve
-47	5647	ëndërrim	
-48	5648	gjir	ngjir
-49	5649	aktivizëm	aktivizmi aktivizmin
-50	5650	mëtoj	mëtojnë mëton mëtonte
-51	5651	kthinë	kthina kthinat kthinave
-52	5652	autobiografik	autobiografike
-53	5653	autokraci	
-54	5654	bojkotim	
-55	5655	copëzim	copëzimi copëzimin copëzimit
-56	5656	biografik	biografike biografikë
-57	5657	dallëndyshe	dallëndyshet dallëndysheve dallëndyshja
-58	5658	dygjuhësi	dygjuhësia dygjuhësinë
-59	5659	rreptësi	rreptësia rreptësinë
-60	5660	abak	abakët
-61	5661	abonoj	abonova
-62	5662	absolutizëm	absolutizmi
-63	5663	allosua	allosoj
-64	5664	angullin	
-65	5665	apostrof	
-66	5666	armenishte	
-67	5667	arpunues	
-68	5668	arrëthyese	
-69	5669	arushan	
-70	5670	aspër	
-71	5671	astrobiolog	
-72	5672	bemol	
-73	5673	birth	
-74	5674	bletar	
-75	5675	bojëkafe	
-76	5676	bollë	bollat
-77	5677	brinar	
-78	5678	bundë	bunda
-79	5679	byc	
-80	5680	bërsi	
-81	5681	caktar	
-82	5682	cedër	cedri
-83	5683	cikloj	
-84	5684	cingël	cingla
-85	5685	cjape	
-86	5686	denjësi	denjësinë
-87	5687	dhel	dhele
-88	5688	dhelpëri	dhelpërinë
-89	5689	ditëzi	
-90	5690	doca	
-91	5691	dredhje	
-92	5692	dënjë	
-93	5693	ekspresionizëm	
-94	5694	elips	
-95	5695	embriologji	
-96	5696	felë	felat
-97	5697	fic	fica
-98	5698	fiziolog	fiziologu
-99	5699	flladit	flladitje
-100	5700	fonemë	fonemat
+1	5601	konformizëm	konformizmi konformizmin
+2	5602	qenësi	qenësia qenësinë qenësisë
+3	5603	virologji	virologjinë
+4	5604	brymë	bryma
+5	5605	kurm	kurmi kurmin
+6	5606	lulëkuqe	lulëkuqet lulëkuqeve
+7	5607	vezullon	
+8	5608	çirak	
+9	5609	shqarr	shqarri shqarrin
+10	5610	aferim	
+11	5611	ashk	
+12	5612	letërkëmbim	
+13	5613	murrë	murra
+14	5614	mëmësi	mëmësia mëmësinë
+15	5615	prapashtesë	prapashtesa prapashtesave prapashtesën
+16	5616	vlug	vlugun
+17	5617	zbyth	zbythi zbythja zbythje zbythën
+18	5618	adash	adashi adashin
+19	5619	begenis	begenisur
+20	5620	cirë	cira
+21	5621	grigjë	grigjën grigjës
+22	5622	kic	kice kici
+23	5623	lacë	laca lacat lace
+24	5624	meshin	meshini
+25	5625	papaja	
+26	5626	shtangë	shtangës
+27	5627	thuk	thuktë
+28	5628	vëngër	
+29	5629	bareshë	baresha
+30	5630	buxhak	buxhaku
+31	5631	capoj	capo
+32	5632	aksham	akshamit
+33	5633	bjeshkatar	bjeshkatare bjeshkatarët bjeshkatarëve
+34	5634	capje	capja capjen
+35	5635	selit	selita selite selitur
+36	5636	shkabë	shkaba shkabën shkabës
+37	5637	alarmim	alarmimit
+38	5638	amësi	amësia amësie
+39	5639	gak	
+40	5640	gjedhë	gjëthë
+41	5641	kallm	kallmi
+42	5642	menjë	
+43	5643	mësysh	
+44	5644	runë	runa
+45	5645	sharkë	sharka
+46	5646	thartor	thartori
+47	5647	yrysh	
+48	5648	gazep	gazepi
+49	5649	abdikim	abdikimin
+50	5650	anesë	anesa anese
+51	5651	astrofizikë	
+52	5652	bonjak	bonjaku
+53	5653	bors	borsa borsat borsi
+54	5654	bruz	
+55	5655	cucëll	
+56	5656	frëngji	frëngjia
+57	5657	krap	
+58	5658	këna	
+59	5659	mëkëmb	mëkëmbur
+60	5660	përciptazi	
+61	5661	shkoqit	shkoqitur
+62	5662	verr	verri
+63	5663	nëm	nëma nëmur
+64	5664	arkipelag	
+65	5665	gjoc	gjoci gjocit
+66	5666	luloj	lulo
+67	5667	matkë	
+68	5668	përdhunë	përdhuna
+69	5669	përsiat	përsiatje përsiatur
+70	5670	turtull	turtulli
+71	5671	zëvendësueshëm	
+72	5672	parahistori	parahistoria parahistorinë
+73	5673	dyzetepesë	
+74	5674	jofetar	jofetare
+75	5675	punësi	punësisë
+76	5676	qafir	kafir qafiri
+77	5677	qytë	qyta
+78	5678	rrëfyes	rrëfyesin
+79	5679	shpyllëzoj	shpyllëzuar
+80	5680	zymbyl	zymbylit
+81	5681	ciu	
+82	5682	goc	
+83	5683	hyqëm	hyqmin
+84	5684	jorganxhi	
+85	5685	militarizim	militarizimi militarizimin
+86	5686	njëzetedy	
+87	5687	nënprefekturë	nënprefektura nënprefekturës
+88	5688	rrokë	
+89	5689	shap	shapin
+90	5690	tepe	
+91	5691	xehe	xehes
+92	5692	gajtan	gajtani
+93	5693	qukë	quka qukat
+94	5694	akth	
+95	5695	cakërroj	cakërrojmë cakërruar
+96	5696	erz	
+97	5697	farmakologji	farmakologjinë
+98	5698	gaztor	gaztorin gaztorit
+99	5699	gepek	
+100	5700	hurdhë	hurdha

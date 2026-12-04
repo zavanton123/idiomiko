@@ -1,100 +1,40 @@
-1	6101	lys	
-2	6102	makar	
-3	6103	molikë	molika
-4	6104	mytesarif	
-5	6105	namur	
-6	6106	nashti	
-7	6107	njëzetetre	
-8	6108	nënshtresë	nënshtresat
-9	6109	okër	
-10	6110	pedagogjia	
-11	6111	pesëdhjetepesë	
-12	6112	plojë	
-13	6113	pocaqi	
-14	6114	polonisht	
-15	6115	pështymore	
-16	6116	qirem	qorra
-17	6117	retushoj	retushuar
-18	6118	revizionizëm	revizionizmi
-19	6119	rryej	rryer
-20	6120	sarandjot	
-21	6121	shpuzë	shpuza
-22	6122	shqa	shkja
-23	6123	shqerrë	shqerra
-24	6124	shtojzovalle	
-25	6125	shtrep	shtrepi
-26	6126	shumëgjuhësh	shumëgjuhëshe
-27	6127	siujdhesë	siujdhesën
-28	6128	thelpi	
-29	6129	thuthuq	
-30	6130	tridhjetedy	
-31	6131	trys	trysnin
-32	6132	vagëlloj	vagëlluar
-33	6133	vetëlëndim	
-34	6134	vickël	vickla
-35	6135	zallishtë	zallishte
-36	6136	abdikoj	abdikoi
-37	6137	abetar	
-38	6138	antonim	antonimin
-39	6139	apogje	apogjeun
-40	6140	aristokraci	
-41	6141	asket	
-42	6142	belcë	belca
-43	6143	breshni	
-44	6144	bruka	
-45	6145	buzëmadh	
-46	6146	buças	buçitur
-47	6147	cepoj	cepo
-48	6148	cohë	coha
-49	6149	curë	cura
-50	6150	cyt	
-51	6151	dhanore	
-52	6152	duq	duqi
-53	6153	dyzetedy	
-54	6154	dyzetenjë	
-55	6155	dërrmë	dërrmën
-56	6156	figurshëm	
-57	6157	fjalëformim	fjalëformimi
-58	6158	furrik	furrikun
-59	6159	fërgesë	
-60	6160	gardalinë	gardalina
-61	6161	garuzhdë	
-62	6162	gjashtëdhjetetetë	
-63	6163	gjellëtore	
-64	6164	gjuhëtare	gjuhëtarja
-65	6165	greth	grethin
-66	6166	grindë	
-67	6167	idhujtari	idhujtarisë
-68	6168	jokalimtar	jokalimtare
-69	6169	kajmekam	kajmekami
-70	6170	karsh	
-71	6171	kaçul	kaçuli
-72	6172	koftor	koftorit
-73	6173	kërthi	
-74	6174	lakut	
-75	6175	leksikologji	
-76	6176	llërë	
-77	6177	mbrothësi	
-78	6178	meksh	mekshi
-79	6179	mekët	
-80	6180	mililitër	
-81	6181	miskë	miska
-82	6182	moh	mohet
-83	6183	muranë	
-84	6184	murrlan	murrlani
-85	6185	ngërdhesh	ngërdheshje
-86	6186	palesh	
-87	6187	pashquar	
-88	6188	pec	
-89	6189	punëdore	
-90	6190	qyq	
-91	6191	ranishtë	ranishte
-92	6192	ruzhdije	
-93	6193	sahan	
-94	6194	shorr	
-95	6195	shqerr	shqiri
-96	6196	shqiptarizim	shqiptarizimin
-97	6197	skile	
-98	6198	sllavizëm	sllavizmit
-99	6199	syzi	syziu
-100	6200	trileçe	trileçja
+1	6101	mililitër	
+2	6102	miskë	miska
+3	6103	moh	mohet
+4	6104	muranë	
+5	6105	murrlan	murrlani
+6	6106	ngërdhesh	ngërdheshje
+7	6107	palesh	
+8	6108	pashquar	
+9	6109	pec	
+10	6110	punëdore	
+11	6111	qyq	
+12	6112	ranishtë	ranishte
+13	6113	ruzhdije	
+14	6114	sahan	
+15	6115	shorr	
+16	6116	shqerr	shqiri
+17	6117	shqiptarizim	shqiptarizimin
+18	6118	skile	
+19	6119	sllavizëm	sllavizmit
+20	6120	syzi	syziu
+21	6121	trileçe	trileçja
+22	6122	turqizëm	turqizmat
+23	6123	tëhu	
+24	6124	ushkur	
+25	6125	vetvetishëm	
+26	6126	vetëdëmtim	vetëdëmtimit
+27	6127	vlagë	vlaga
+28	6128	zagushi	
+29	6129	zhig	
+30	6130	zhurmëmadh	zhurmëmëdha
+31	6131	çapoj	
+32	6132	çapë	çapës
+33	6133	bung	bungu
+34	6134	cergë	cerga
+35	6135	cullë	culle
+36	6136	deltar	deltari
+37	6137	garbi	
+38	6138	hime	
+39	6139	lakuriqësohem	lakuriqësuar
+40	6140	shqipohet	shqipo

@@ -1,100 +1,100 @@
-1	5701	fustë	
-2	5702	gargull	garguj
-3	5703	gjalm	gjalmë
-4	5704	gjenealogji	gjenealogjia
-5	5705	gjerb	gjerbi
-6	5706	gojëtari	
-7	5707	grremç	grremçin
-8	5708	gufoj	gufon
-9	5709	gurabije	
-10	5710	gërmuq	
-11	5711	hakërrohem	
-12	5712	harmi	harm
-13	5713	harrohem	
-14	5714	hejë	
-15	5715	hipizëm	hipizmi
-16	5716	hith	
-17	5717	homonim	
-18	5718	inj	
-19	5719	invadoj	invadojnë
-20	5720	islandisht	
-21	5721	karkanxholl	karkanxholli
-22	5722	kungatë	
-23	5723	këndmatës	
-24	5724	lahur	lahuri
-25	5725	lapë	lapës
-26	5726	lezbik	
-27	5727	llumë	
-28	5728	lugatë	
-29	5729	lulesë	
-30	5730	mardhë	
-31	5731	mbërdhe	
-32	5732	mbërdhi	mërdhij
-33	5733	mikologji	
-34	5734	mlysh	
-35	5735	morsë	
-36	5736	muf	
-37	5737	mështekër	mështekën
-38	5738	naforë	naforën
-39	5739	ngjicë	ngjica
-40	5740	ninananë	ninanana
-41	5741	nëntësh	
-42	5742	ofsh	
-43	5743	ortografi	
-44	5744	pekmez	
-45	5745	pjergull	pjergullat
-46	5746	plëndës	plans
-47	5747	prangë	
-48	5748	qafëz	qafëzat
-49	5749	qimnon	
-50	5750	qyrek	qyrekët
-51	5751	rrokoll	
-52	5752	rrëfyestore	rrëfyestorja
-53	5753	rrëmbythje	
-54	5754	semitik	semitike
-55	5755	shfrej	
-56	5756	shkal	shkalët
-57	5757	shkulm	shkulmi
-58	5758	shpirë	
-59	5759	shprohë	shprohe
-60	5760	shtarët	
-61	5761	shtathedhur	
-62	5762	shtatoj	shtatova
-63	5763	shtatëkëndësh	
-64	5764	shumëkëmbësh	shumëkëmbëshi
-65	5765	shëmbëllej	
-66	5766	suret	
-67	5767	sutë	
-68	5768	sëmbim	
-69	5769	tarabë	tarabën
-70	5770	tepë	
-71	5771	tetëkëmbësh	tetëkëmbëshi
-72	5772	thark	
-73	5773	theror	
-74	5774	tipos	
-75	5775	totolesh	
-76	5776	treme	tremja
-77	5777	tridhjetenjë	
-78	5778	tridhjetetre	
-79	5779	truaj	truar
-80	5780	ujshëm	
-81	5781	urdhë	urdhat
-82	5782	vadhë	vadhe
-83	5783	vedër	vedra
-84	5784	verigë	
-85	5785	vjelës	
-86	5786	vogëlimë	
-87	5787	vranësi	
-88	5788	vrug	vrugu
-89	5789	xhuxhmaxhuxh	xhuxhmaxhuxhët
-90	5790	yzengji	
-91	5791	zalis	
-92	5792	zgërdhihem	zgërdhyer
-93	5793	zhvoshk	zhvoshkje
-94	5794	zhytër	
-95	5795	zorshëm	
-96	5796	çalim	çalime
-97	5797	çalok	
-98	5798	çalë-çalë	
-99	5799	çartem	
-100	5800	çarti	
+1	5701	kanavacë	kanavacën
+2	5702	krup	
+3	5703	kruspull	
+4	5704	kullumbri	kulumbri
+5	5705	llagap	llagapi
+6	5706	llohë	llo
+7	5707	ofshaj	ofshajnë ofsharë
+8	5708	pasoni	
+9	5709	përçap	përçapje
+10	5710	sterrë	
+11	5711	thashethemexhi	thashethemexhinjtë
+12	5712	trumbë	trumba trumë
+13	5713	xeheror	xeherorëve
+14	5714	ëndërrim	
+15	5715	gjir	ngjir
+16	5716	amiant	amianti
+17	5717	antagonizëm	
+18	5718	avaria	
+19	5719	bashkëtingëllore	bashkëtingëlloret bashkëtingëlloreve
+20	5720	derëzi	derëziu
+21	5721	dëshirore	
+22	5722	hallvë	hallva hallvën
+23	5723	lidhor	lidhore
+24	5724	maltez	
+25	5725	pleqësi	pleqësia pleqësinë
+26	5726	revan	revani
+27	5727	riprovim	riprovimet riprovimeve
+28	5728	satirik	
+29	5729	stërgjatë	
+30	5730	tallaz	tallazet
+31	5731	ulzë	ulzës
+32	5732	vring	vrik
+33	5733	zdralë	zdrale
+34	5734	çem	çema
+35	5735	abrogim	abrogimi abrogimin
+36	5736	ashik	
+37	5737	bajloz	bajlozi
+38	5738	bunar	bunarë
+39	5739	buzagaz	
+40	5740	dyfek	dyfekun
+41	5741	holloj	hollon holloni
+42	5742	ilirishte	ilirishtja
+43	5743	parashtesë	parashtesa parashtesave parashtesën
+44	5744	përafërsi	
+45	5745	rumanisht	
+46	5746	sllavisht	
+47	5747	sllavishte	sllavishten sllavishtja
+48	5748	ujëmbledhës	
+49	5749	vjerr	vjerrë
+50	5750	afri	afria afrinë
+51	5751	bastar	
+52	5752	carinë	carina
+53	5753	flug	
+54	5754	gjuhësisht	
+55	5755	hegjemon	hegjemone
+56	5756	iqindi	iqindisë
+57	5757	mynxyrë	mynxyra
+58	5758	njëzetenjë	
+59	5759	qitet	
+60	5760	rrushkull	
+61	5761	abak	abakët
+62	5762	absolutizëm	absolutizmi
+63	5763	allosua	allosoj
+64	5764	angullin	
+65	5765	apostrof	
+66	5766	armenishte	
+67	5767	arpunues	
+68	5768	arrëthyese	
+69	5769	arushan	
+70	5770	aspër	
+71	5771	astrobiolog	
+72	5772	bemol	
+73	5773	birth	
+74	5774	bletar	
+75	5775	bojëkafe	
+76	5776	bollë	bollat
+77	5777	brinar	
+78	5778	bundë	bunda
+79	5779	byc	
+80	5780	bërsi	
+81	5781	caktar	
+82	5782	cedër	cedri
+83	5783	cikloj	
+84	5784	cingël	cingla
+85	5785	cjape	
+86	5786	denjësi	denjësinë
+87	5787	dhel	dhele
+88	5788	dhelpëri	dhelpërinë
+89	5789	ditëzi	
+90	5790	dredhje	
+91	5791	dënjë	
+92	5792	ekspresionizëm	
+93	5793	elips	
+94	5794	embriologji	
+95	5795	felë	felat
+96	5796	fic	fica
+97	5797	fiziolog	fiziologu
+98	5798	flladit	flladitje
+99	5799	fonemë	fonemat
+100	5800	fustë	

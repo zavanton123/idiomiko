@@ -1,100 +1,100 @@
-1	5301	vatan	vatani vatanin
-2	5302	tagër	tagri
-3	5303	lashtësi	lashtësia lashtësinë
-4	5304	shqipëroj	shqipërojnë shqipëron shqipëruar
-5	5305	anshëm	
-6	5306	kosë	kosa kosën
-7	5307	krunde	krundet
-8	5308	vyeshëm	
-9	5309	grish	grishja grishje grishte
-10	5310	bostan	bostaneve bostani bostanin bostanit
-11	5311	brom	
-12	5312	elokuencë	elokuenca elokuencën
-13	5313	kalaman	kalamajt
-14	5314	ngadalësi	ngadalësia ngadalësinë
-15	5315	dasmor	dasmorë dasmorësh dasmorët dasmorëve
-16	5316	gegë	gege gegët gegëve
-17	5317	grahmë	grahmat grahmave grahmën
-18	5318	kllapi	kllapia
-19	5319	shtatorë	
-20	5320	vetëshërbim	vetëshërbimi vetëshërbimit
-21	5321	dhe/ose	
-22	5322	kapërdij	kapërdirë
-23	5323	kryeneçësi	kryeneçësia
-24	5324	kërmë	kërma kërmat
-25	5325	llup	llupi llupë llupën
-26	5326	jurisprudencë	jurisprudenca jurisprudencën jurisprudencës
-27	5327	kroatisht	
-28	5328	vobektë	
-29	5329	pult	pulte
-30	5330	bor	
-31	5331	idiomë	idioma idiomat idiomave
-32	5332	latoj	lato laton latuar
-33	5333	pullaz	pullaze pullazet pullazi
-34	5334	smirë	smira
-35	5335	shpërfillje	shpërfilljeje shpërfilljen shpërfilljes
-36	5336	vjerr	vjerrë vora
-37	5337	fustanellë	fustanella fustanellën
-38	5338	kaci	
-39	5339	pusullë	pusullat pusullën
-40	5340	syth	sytha sythat
-41	5341	fend	fende fendi
-42	5342	zheg	zhegu zhegun
-43	5343	albanolog	albanologu albanologun albanologut albanologë albanologët albanologëve
-44	5344	bullgarisht	
-45	5345	rraqe	
-46	5346	hiperbolë	hiperbola
-47	5347	mjergull	
-48	5348	përemër	përemrat përemri
-49	5349	krupë	krupa krupën
-50	5350	demografi	demografia demografinë
-51	5351	maqedonisht	
-52	5352	atelie	
-53	5353	bukëpjekës	
-54	5354	grykësi	grykësia grykësinë
-55	5355	shtegtoj	shtegtojnë shtegton shtegtuar
-56	5356	sebep	sebepe sebepi sebepin
-57	5357	jerm	jermi
-58	5358	parvjet	
-59	5359	transkriptoj	transkriptoi transkriptuar
-60	5360	shitblerje	
-61	5361	cingonë	ciganë
-62	5362	intonacion	intonacioni intonacionin
-63	5363	invadim	invadimi invadimit
-64	5364	krasit	krasitja krasitje krasitur
-65	5365	thagmë	thagma
-66	5366	zvetënoj	zvetënuar
-67	5367	vallahi	valla
-68	5368	gërryerje	
-69	5369	çafkë	çafka
-70	5370	krahasueshëm	
-71	5371	arkaik	arkaike
-72	5372	atrofi	
-73	5373	blatoj	blato blatuar
-74	5374	gramatikisht	
-75	5375	pjesëtim	
-76	5376	përzhit	përzhita përzhiti përzhitje
-77	5377	shtrëngesë	shtrëngesa
-78	5378	çare	
-79	5379	kavajas	kavajasi kavajasit kavajasve
-80	5380	brazdë	brazda
-81	5381	err	
-82	5382	mefshtë	
-83	5383	plasarit	plasarita
-84	5384	shparg	shpargu
-85	5385	shumëzim	
-86	5386	tështij	tështi tështin tështinë
-87	5387	yshtje	
-88	5388	kredh	kredhin kredhur krodha
-89	5389	togfjalësh	togfjalëshat togfjalëshi togfjalëshin togfjalëshit
-90	5390	ngërthej	ngërthejnë ngërthen ngërthyer
-91	5391	armëtar	armëtarëve
-92	5392	buzëqumësht	
-93	5393	endë	
-94	5394	kërbisht	kërbishtja
-95	5395	mistri	
-96	5396	pejgamber	
-97	5397	rrëshirë	
-98	5398	sherp	sherpa sherpi
-99	5399	sinus	
-100	5400	vërvit	vërviti vërvitur
+1	5301	ushtë	ushta ushte ushtën
+2	5302	dra	
+3	5303	fyl	fyle
+4	5304	huj	
+5	5305	laureshë	lauresha
+6	5306	purgator	
+7	5307	havi	havie
+8	5308	kudhër	kudhra kudhrën
+9	5309	luleradhiqe	luleradhiqet luleradhiqeve
+10	5310	dëftoj	dëftoi dëftojnë dëfton dëftonte
+11	5311	ndërsej	ndërse ndërsejmë ndërsen ndërsyen ndërsyer
+12	5312	fustanellë	fustanella fustanellën
+13	5313	kaci	
+14	5314	pusullë	pusullat pusullën
+15	5315	syth	sytha sythat
+16	5316	fend	fende fendi
+17	5317	kandar	kandari
+18	5318	aba	
+19	5319	ath	atha athe
+20	5320	brukë	bruka bruke
+21	5321	cuban	
+22	5322	pellë	pella
+23	5323	rreshk	rreshkur
+24	5324	shtriqem	shtriqur
+25	5325	rrëmujaxhi	rrëmujaxhinj
+26	5326	hirrë	hirra
+27	5327	amëz	
+28	5328	opingë	opinga opingat opingën
+29	5329	bullgarisht	
+30	5330	rraqe	
+31	5331	emërore	
+32	5332	kallëzues	kallëzuesi kallëzuesit
+33	5333	neps	nepsi nepsin
+34	5334	dygjuhësh	dygjuhëshe
+35	5335	ndalues	ndaluese
+36	5336	serbishte	serbishten serbishtja
+37	5337	kolorit	kolorite koloriti koloritin
+38	5338	hiperbolë	hiperbola
+39	5339	mjergull	
+40	5340	përemër	përemrat përemri
+41	5341	krupë	krupa krupën
+42	5342	gafil	
+43	5343	mëllagë	mëllaga mëllagës
+44	5344	përpjesëtim	
+45	5345	cikë	cikës
+46	5346	atelie	
+47	5347	bukëpjekës	
+48	5348	grykësi	grykësia grykësinë
+49	5349	shtegtoj	shtegtojnë shtegton shtegtuar
+50	5350	mangall	mangalli mangallin mangallit
+51	5351	amper	amperi amperin
+52	5352	aç	
+53	5353	begatshëm	
+54	5354	bozhure	bozhuret
+55	5355	bubullon	
+56	5356	cath	
+57	5357	cepë	cepe
+58	5358	cërcëritje	cërcëritjen
+59	5359	dallë	dalla
+60	5360	dudum	
+61	5361	duhmë	
+62	5362	dëng	
+63	5363	dërti	
+64	5364	egjër	
+65	5365	epshëm	
+66	5366	fakulltet	fakullteti
+67	5367	fyelltar	fyelltari fyelltarin
+68	5368	gjembaç	
+69	5369	gogësij	gogësijnë gogësimë gogësinë
+70	5370	grih	grihu
+71	5371	guf	gufi gufin
+72	5372	gurgulloj	gurgullon
+73	5373	hamës	
+74	5374	harraq	
+75	5375	harrje	
+76	5376	hidrat	hidrati hidratit
+77	5377	hikërr	hikrra
+78	5378	kacafytem	
+79	5379	kalk	
+80	5380	keqardhës	
+81	5381	kordhë	kordha kordë
+82	5382	kotëletë	
+83	5383	lebeti	lebetie
+84	5384	lingë	linga
+85	5385	llafos	llafosje
+86	5386	luri	
+87	5387	lëneshë	
+88	5388	majhosh	majhoshe
+89	5389	meh	mef
+90	5390	ndrys	
+91	5391	ngalem	ngalur
+92	5392	ngij	ngirë ngiva
+93	5393	njehsor	
+94	5394	oler	oleri
+95	5395	pijan	
+96	5396	pjellje	pjellja pjelljes pjelljet
+97	5397	pështiros	pështirosni
+98	5398	sandali	
+99	5399	shishqebap	shishqebapi
+100	5400	shkep	shkepja shkepnin

@@ -1,100 +1,100 @@
-1	6001	pezëm	
-2	6002	pikëzoj	pikëzuar
-3	6003	potpuri	
-4	6004	repë	
-5	6005	romuz	romuze
-6	6006	tepelenas	
-7	6007	toskërishte	toskërishtja
-8	6008	usht	
-9	6009	vrerë	
-10	6010	çotë	çota
-11	6011	abaci	abacia abacisë
-12	6012	abece	abeceja
-13	6013	abrogoj	abroguar
-14	6014	artizanat	
-15	6015	avlli	avllisë
-16	6016	dromcë	dromca
-17	6017	dyzeteshtatë	
-18	6018	dyzetetre	
-19	6019	fjalorth	
-20	6020	gjakës	gjakësi gjakësit
-21	6021	gosë	
-22	6022	hyzmeqar	hyzmeqarët
-23	6023	kasnec	kasneci
-24	6024	krekë	kreka
-25	6025	lahutar	lahutari lahutarë
-26	6026	lakror	lakrori
-27	6027	mushicë	mushica
-28	6028	mëlysh	mëlyshi
-29	6029	neo-nazist	
-30	6030	përtëritem	përtëritur
-31	6031	taç	
-32	6032	tridhjetepesë	
-33	6033	urdhërore	
-34	6034	uretër	
-35	6035	verdhëz	
-36	6036	vijueshëm	
-37	6037	xhehnem	xhehnemi
-38	6038	apatik	
-39	6039	arumune	
-40	6040	besa-besë	
-41	6041	bohem	
-42	6042	bujanë	bujana
-43	6043	cakos	
-44	6044	calik	
-45	6045	cermëli	cimili
-46	6046	epër	
-47	6047	fajësues	fajësuese
-48	6048	fora	
-49	6049	ftilloj	ftilluar
-50	6050	gorricë	gorrica
-51	6051	kaurdis	kaurdisim
-52	6052	kothere	
-53	6053	kresë	
-54	6054	kushtor	kushtore
-55	6055	luhas	luhat
-56	6056	lumëmadh	lumadh
-57	6057	mbreh	mbrehtë
-58	6058	mirakë	
-59	6059	ngarkim-shkarkim	
-60	6060	njëzeteshtatë	
-61	6061	pelar	pelari
-62	6062	sherbelë	sherbelës
-63	6063	taraf	tarafe
-64	6064	tetëkëndësh	
-65	6065	trenoj	trenova
-66	6066	vak	vaktë
-67	6067	verrë	verre
-68	6068	zeher	
-69	6069	zeshk	zeshkët
-70	6070	çapar	capar
-71	6071	çapun	çapuni
-72	6072	çukë	çuka çukën çukës
-73	6073	allti	alltia
-74	6074	açik	
-75	6075	açugë	açuge
-76	6076	barmë	barmash
-77	6077	biseksualitet	biseksualitetin
-78	6078	bresë	bresa
-79	6079	brof	brofi
-80	6080	cicërim	cicërimeve
-81	6081	cimb	cimbi
-82	6082	dardhishtë	dardhishta
-83	6083	denduri	
-84	6084	duf	
-85	6085	duvak	
-86	6086	fantazist	
-87	6087	galdoj	galdon
-88	6088	gjeologjikisht	
-89	6089	gollomesh	
-90	6090	gurgule	
-91	6091	habitore	
-92	6092	hokë	hoke
-93	6093	jabanxhi	
-94	6094	kaçkë	kaçka
-95	6095	kolonjar	
-96	6096	kopaçe	
-97	6097	kumri	kumria
-98	6098	kurvëri	
-99	6099	lashti	
-100	6100	luadh	
+1	6001	açik	
+2	6002	açugë	açuge
+3	6003	barmë	barmash
+4	6004	biseksualitet	biseksualitetin
+5	6005	bresë	bresa
+6	6006	brof	brofi
+7	6007	cicërim	cicërimeve
+8	6008	cimb	cimbi
+9	6009	dardhishtë	dardhishta
+10	6010	denduri	
+11	6011	duf	
+12	6012	duvak	
+13	6013	fantazist	
+14	6014	galdoj	galdon
+15	6015	gjeologjikisht	
+16	6016	gollomesh	
+17	6017	gurgule	
+18	6018	habitore	
+19	6019	hokë	hoke
+20	6020	jabanxhi	
+21	6021	kaçkë	kaçka
+22	6022	kopaçe	
+23	6023	kumri	kumria
+24	6024	lashti	
+25	6025	luadh	
+26	6026	lys	
+27	6027	makar	
+28	6028	molikë	molika
+29	6029	mytesarif	
+30	6030	namur	
+31	6031	njëzetetre	
+32	6032	nënshtresë	nënshtresat
+33	6033	okër	
+34	6034	pedagogjia	
+35	6035	pesëdhjetepesë	
+36	6036	plojë	
+37	6037	pocaqi	
+38	6038	polonisht	
+39	6039	pështymore	
+40	6040	qirem	qorra
+41	6041	retushoj	retushuar
+42	6042	revizionizëm	revizionizmi
+43	6043	rryej	rryer
+44	6044	shpuzë	shpuza
+45	6045	shqerrë	shqerra
+46	6046	shtojzovalle	
+47	6047	shtrep	shtrepi
+48	6048	shumëgjuhësh	shumëgjuhëshe
+49	6049	siujdhesë	siujdhesën
+50	6050	thelpi	
+51	6051	thuthuq	
+52	6052	tridhjetedy	
+53	6053	trys	trysnin
+54	6054	vagëlloj	vagëlluar
+55	6055	vetëlëndim	
+56	6056	vickël	vickla
+57	6057	zallishtë	zallishte
+58	6058	abdikoj	abdikoi
+59	6059	abetar	
+60	6060	antonim	antonimin
+61	6061	apogje	apogjeun
+62	6062	aristokraci	
+63	6063	asket	
+64	6064	belcë	belca
+65	6065	breshni	
+66	6066	buzëmadh	
+67	6067	buças	buçitur
+68	6068	cepoj	cepo
+69	6069	cohë	coha
+70	6070	curë	cura
+71	6071	cyt	
+72	6072	dhanore	
+73	6073	duq	duqi
+74	6074	dyzetedy	
+75	6075	dyzetenjë	
+76	6076	dërrmë	dërrmën
+77	6077	figurshëm	
+78	6078	fjalëformim	fjalëformimi
+79	6079	furrik	furrikun
+80	6080	fërgesë	
+81	6081	gardalinë	gardalina
+82	6082	garuzhdë	
+83	6083	gjashtëdhjetetetë	
+84	6084	gjellëtore	
+85	6085	gjuhëtare	gjuhëtarja
+86	6086	greth	grethin
+87	6087	grindë	
+88	6088	idhujtari	idhujtarisë
+89	6089	jokalimtar	jokalimtare
+90	6090	kajmekam	kajmekami
+91	6091	karsh	
+92	6092	kaçul	kaçuli
+93	6093	koftor	koftorit
+94	6094	kërthi	
+95	6095	lakut	
+96	6096	leksikologji	
+97	6097	llërë	
+98	6098	mbrothësi	
+99	6099	meksh	mekshi
+100	6100	mekët	

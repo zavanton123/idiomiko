@@ -1,100 +1,100 @@
-1	5401	zhapi	shapi zhapik
-2	5402	hajdutëri	hajdutëria hajdutërinë hajdutëritë
-3	5403	cuk	cuka cuku
-4	5404	amvisëri	
-5	5405	censurë	
-6	5406	-u	
-7	5407	abanoz	abanozi
-8	5408	acetilen	
-9	5409	armëpunues	
-10	5410	avullore	
-11	5411	bigë	
-12	5412	bigëzim	
-13	5413	bubu	
-14	5414	bythëqirë	bythëqira
-15	5415	cezium	
-16	5416	ciflos	ciflosa ciflosur
-17	5417	cirkoj	cirkojmë
-18	5418	deroj	deron
-19	5419	dijetare	
-20	5420	ehull	
-21	5421	ekuinoks	
-22	5422	fellë	fella
-23	5423	fjalaman	
-24	5424	fërgohem	
-25	5425	gabel	
-26	5426	gashtë	
-27	5427	gjobis	
-28	5428	gjëlpërë	gjëlpërat
-29	5429	guall	guaj
-30	5430	guriçkë	guriçka
-31	5431	gërdit	gërditur
-32	5432	hakërri	
-33	5433	hasëll	
-34	5434	imtësoj	imtësuar
-35	5435	jargavan	jargavani
-36	5436	jeh	
-37	5437	kocë	
-38	5438	kompensatë	
-39	5439	kular	
-40	5440	kulë	kula
-41	5441	lafshë	lafshat
-42	5442	langua	langoi
-43	5443	largesë	largese
-44	5444	luzmë	luzma luzmat
-45	5445	lëmoj	lëmon
-46	5446	majasëll	
-47	5447	mbarsje	
-48	5448	morrac	morracak
-49	5449	muskulaturë	
-50	5450	mëshqerrë	mëshqerre
-51	5451	naxhake	naxhaken naxhaket
-52	5452	ofshamë	
-53	5453	paganizëm	
-54	5454	pantomimë	
-55	5455	parmëz	
-56	5456	qihem	
-57	5457	rribë	rriba
-58	5458	satanizëm	satanizmi satanizmit
-59	5459	shejtanllëk	
-60	5460	shkartoj	shkartuar
-61	5461	shpirtmadh	
-62	5462	shpjegueshëm	
-63	5463	shtyr	
-64	5464	stap	
-65	5465	strall	stralli
-66	5466	taketuke	taketuket taketukja
-67	5467	tarr	
-68	5468	tartabiqe	
-69	5469	tejdukshmëri	tejdukshmëria tejdukshmërisë
-70	5470	termodinamikë	termodinamika termodinamikës
-71	5471	thekë	thekës
-72	5472	thelbsisht	
-73	5473	trashaman	
-74	5474	tëharr	tëharrje
-75	5475	ungj	
-76	5476	urlë	urla
-77	5477	urroj	
-78	5478	vigël	
-79	5479	vjedhëse	
-80	5480	vrikë	
-81	5481	vrragë	
-82	5482	xhade	
-83	5483	xhehenem	xhehenemi
-84	5484	zamkë	zamkën
-85	5485	zemërngushtë	
-86	5486	zokth	zoktha
-87	5487	zoologji	
-88	5488	çafë	çafën
-89	5489	shporet	shporeti shporetin shporetit
-90	5490	kurbet	gurbet kurbeti kurbetit
-91	5491	bankënotë	bankënota bankënotat bankënotave
-92	5492	krap	krapi
-93	5493	kaza	kazaja kazanë kazasë
-94	5494	qok	qoka qoku qokë qokën
-95	5495	iftar	
-96	5496	albanologji	albanologjia albanologjinë albanologjisë
-97	5497	autokrat	
-98	5498	gjanë	gjana
-99	5499	softuer	softuerë
-100	5500	ashiqare	
+1	5401	shpet	shpeti
+2	5402	shtrofkë	shtrofka
+3	5403	tejzë	tejza tejzat
+4	5404	tharbët	
+5	5405	thithëlopë	
+6	5406	thyese	thyeset
+7	5407	trishtil	trishtili
+8	5408	ujdhesar	ujdhesarët
+9	5409	ulurij	uluritur
+10	5410	vangoj	vango
+11	5411	vasile	
+12	5412	vringëlloj	vringëllon vringëlluar
+13	5413	vulvë	
+14	5414	xunkth	xunkthi
+15	5415	çakëll	
+16	5416	çepi	çefi
+17	5417	qyrë	qyrat qyre
+18	5418	zarar	zarari
+19	5419	jerm	jermi
+20	5420	parvjet	
+21	5421	transkriptoj	transkriptoi transkriptuar
+22	5422	bulmet	
+23	5423	integral	
+24	5424	bajrak	bajraku bajrakun bajrakut
+25	5425	fusnotë	fusnota
+26	5426	cingonë	ciganë
+27	5427	intonacion	intonacioni intonacionin
+28	5428	invadim	invadimi invadimit
+29	5429	krasit	krasitja krasitje krasitur
+30	5430	thagmë	thagma
+31	5431	zvetënoj	zvetënuar
+32	5432	anadollak	anadollake anadollakë
+33	5433	molis	molise molisja molisje molisur
+34	5434	qenësishëm	
+35	5435	aftësoj	aftësuar
+36	5436	enjë	enjën ënjë
+37	5437	jomiqësor	jomiqësore
+38	5438	bletari	bletaria bletarinë
+39	5439	radiolog	radiologu
+40	5440	gërryerje	
+41	5441	çafkë	çafka
+42	5442	ujëmatës	ujëmatësin ujëmatësit ujëmatësve
+43	5443	xhubletë	xhubleta xhubletës
+44	5444	narcizëm	narcizmi narcizmin
+45	5445	ngratë	
+46	5446	plor	plorit
+47	5447	ymër	ymri ymrin
+48	5448	atrofi	
+49	5449	blatoj	blato blatuar
+50	5450	gramatikisht	
+51	5451	pjesëtim	
+52	5452	përzhit	përzhita përzhiti përzhitje
+53	5453	shtrëngesë	shtrëngesa
+54	5454	çare	
+55	5455	kallauz	kallauzi
+56	5456	përkorë	
+57	5457	xhemat	
+58	5458	zgrip	
+59	5459	bulmetore	bulmetorja
+60	5460	copëzoj	copëzon copëzuar
+61	5461	mikrobiologji	
+62	5462	pjesore	
+63	5463	lym	lyme lymin
+64	5464	lëngatë	lëngata lëngatën lëngatës
+65	5465	çaf	cif çif
+66	5466	brazdë	brazda
+67	5467	err	
+68	5468	mefshtë	
+69	5469	plasarit	plasarita
+70	5470	shparg	shpargu
+71	5471	shumëzim	
+72	5472	tështij	tështi tështin tështinë
+73	5473	yshtje	
+74	5474	kredh	kredhin kredhur krodha
+75	5475	byrektore	byrektoren byrektores byrektoret byrektoreve
+76	5476	hyzmet	hyzmetin
+77	5477	zyshë	zysha
+78	5478	azgan	
+79	5479	buj	bujtur
+80	5480	diqysh	
+81	5481	kaçkavall	
+82	5482	zheg	zhegun
+83	5483	armëtar	armëtarëve
+84	5484	buzëqumësht	
+85	5485	endë	
+86	5486	kërbisht	kërbishtja
+87	5487	mistri	
+88	5488	pejgamber	
+89	5489	rrëshirë	
+90	5490	sherp	sherpa sherpi
+91	5491	sinus	
+92	5492	vërvit	vërviti vërvitur
+93	5493	zhapi	shapi zhapik
+94	5494	antisemitik	antisemitike
+95	5495	dëllinjë	dëllinja dëllinje dëllinjën dëllinjës
+96	5496	makutëri	makutëria makutërinë
+97	5497	mbruhem	mbrujtur
+98	5498	miop	miope
+99	5499	rrek	rrekur
+100	5500	anakronik	anakronike
