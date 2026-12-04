@@ -357,6 +357,7 @@ import frequency_km  # noqa: E402
 import frequency_burmese  # noqa: E402
 import frequency_kazakh  # noqa: E402
 import frequency_uzbek  # noqa: E402
+import frequency_azerbaijani  # noqa: E402
 
 OVERRIDES["uz"] = frequency_uzbek.OVERRIDES
 EXCLUDE["uz"] = frequency_uzbek.EXCLUDE
@@ -417,6 +418,9 @@ FORMS_PER_WORD_OF["kk"] = 150
 FORMS_PER_WORD_OF["uz"] = 5000
 # A Punjabi verb has its forms spelled with and without addak, nukta and a subjoined ਹ (ਲੱਗਦਾ, ਲਗਦਾ; ਪੜ੍ਹਨ, ਪੜ੍ਹਣ).
 FORMS_PER_WORD_OF["pa"] = 100
+# An Azerbaijani word's endings stack too (gəldiyini, gələcəyini, gəlməyi beside gəldi): its regular forms are counted
+# (frequency_azerbaijani).
+FORMS_PER_WORD_OF["az"] = 100
 
 
 # Languages whose words are written in Chinese characters or kana.
@@ -5559,6 +5563,14 @@ def build(language, source, size):
         return frequency_marathi.build(found, size, label, [
             download(f"https://downloads.wortschatz-leipzig.de/corpora/{corpus}.tar.gz", f"leipzig-{corpus}.tar.gz")
             for corpus in FALLBACKS["mr"]["leipzig"] + FALLBACKS["mr"]["wikipedia_sentences"]])
+    if language == "az":
+        # How the texts write each word (in lowercase, as a name, joined by a hyphen), and the subtitles' single uses left out
+        # (frequency_azerbaijani.prepare).
+        leipzig = lambda name: [download(f"https://downloads.wortschatz-leipzig.de/corpora/{corpus}.tar.gz", f"leipzig-{corpus}.tar.gz")  # noqa: E731
+                                for corpus in FALLBACKS["az"][name]]
+        found = frequency_azerbaijani.prepare(found, {
+            "leipzig": leipzig("leipzig"), "wikipedia_sentences": leipzig("wikipedia_sentences"),
+            "subtitles": download(AZERBAIJANI_SUBTITLES, "opus-opensubtitles-v2024-az.txt.gz")})
     return build_list(language, found, size)
 
 
@@ -8090,6 +8102,10 @@ def build_list(language, found, size, required=frozenset(), verbal_nouns=None, c
     if language == "ms":
         # The Indonesian packs' Malay words, and a root's verb forms under it (menggunakan of guna: frequency_malay).
         overrides = {**overrides, **frequency_malay.relink(freq, pos, lemmas, is_word, overrides, excluded, DICTIONARIES, common, found, WORD_POS)}
+    if language == "az":
+        # A word's regular forms and the endings written onto any word, which the pack lacks (verdiyi, yaxşıdır: frequency_azerbaijani).
+        frequency_azerbaijani.relink(freq, pos, lemmas, common, is_word, overrides, excluded, WORD_POS, SOURCE_WEIGHTS["az"],
+                                     DICTIONARIES, os.path.join(OUT_DIR, "en.tsv"))
 
     def armenian_relink():
         """
@@ -8161,6 +8177,9 @@ def build_list(language, found, size, required=frozenset(), verbal_nouns=None, c
         # An Uzbek word's count is only its uses as that word: not as half of a pair or a name; its variants, plural-subject
         # verbs and forms filed as words go to it, and misspellings and loans Uzbek has a commoner word for go (frequency_uzbek.fold).
         frequency_uzbek.fold(scores, forms, pos, SOURCE_WEIGHTS["uz"])
+    if language == "az":
+        # An Azerbaijani word's count is only its uses as that word (frequency_azerbaijani.fold).
+        frequency_azerbaijani.fold(scores, forms, pos, SOURCE_WEIGHTS["az"], DICTIONARIES)
     if language == "mt":
         # A Maltese word of the counts that is a listed word's participle, verb form, passive, plural or other spelling is that
         # word's; names and compounds' first pieces are no words (frequency_maltese.fold).
