@@ -9,13 +9,19 @@ import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
+import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.flow.collectLatest
 import kotlinx.coroutines.flow.distinctUntilChanged
 import kotlinx.coroutines.flow.map
 import kotlinx.coroutines.launch
 
 /** Who the app's bar shows as signed in, with the image of their picture once it is fetched. */
-data class AccountBadgeState(val profile: AccountProfile? = null, val picture: ByteArray? = null)
+data class AccountBadgeState(
+    val profile: AccountProfile? = null,
+    val picture: ByteArray? = null,
+    /** Where to subscribe in the browser, while the account has no subscription. */
+    val checkoutUrl: String? = null,
+)
 
 /**
  * The account behind the bar's avatar. Each time the device is signed in, at launch too, the service
@@ -28,20 +34,35 @@ class AccountBadgeViewModel(private val accounts: AccountRepository) : ViewModel
     init {
         viewModelScope.launch {
             accounts.signedIn.map { it != null }.distinctUntilChanged().collect { signedIn ->
-                if (signedIn) try {
-                    accounts.account()
-                } catch (_: AccountException) {
-                    // Offline, or signed out meanwhile: the bar keeps what the device has.
-                }
+                if (signedIn) readPlan() else _state.update { it.copy(checkoutUrl = null) }
             }
         }
         viewModelScope.launch {
             accounts.profile.collectLatest { profile ->
                 // The same picture under a new name or email is not fetched again.
                 val kept = _state.value.picture.takeIf { profile?.picture != null && profile.picture == _state.value.profile?.picture }
-                _state.value = AccountBadgeState(profile, kept)
-                if (profile?.picture != null && kept == null) _state.value = AccountBadgeState(profile, accounts.picture())
+                _state.update { it.copy(profile = profile, picture = kept) }
+                if (profile?.picture != null && kept == null) {
+                    val picture = accounts.picture()
+                    _state.update { it.copy(picture = picture) }
+                }
             }
+        }
+    }
+
+    /** Reads the plan again, as the account menu opens, so that Subscribe is offered only while there is no subscription. */
+    fun refreshPlan() {
+        if (accounts.signedIn.value == null) return
+        viewModelScope.launch { readPlan() }
+    }
+
+    /** The account's latest name and picture come with it; its plan says whether to offer the checkout. */
+    private suspend fun readPlan() {
+        try {
+            val plan = accounts.account().plan
+            _state.update { it.copy(checkoutUrl = plan.checkoutUrl.takeIf { !plan.active }) }
+        } catch (_: AccountException) {
+            // Offline, or signed out meanwhile: the bar keeps what the device has.
         }
     }
 

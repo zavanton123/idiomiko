@@ -1,5 +1,6 @@
 package com.idiomiko.navigation
 
+import com.idiomiko.core.ui.storeBuild
 import com.idiomiko.feature.settings.ExportDataNotice
 import com.idiomiko.core.ui.navigation.analyticsPath
 import com.idiomiko.core.ui.navigation.LocalAnalytics
@@ -154,7 +155,12 @@ fun AppNavHost(openHome: Int = 0) {
     val badgeState by badgeModel.state.collectAsStateWithLifecycle()
     val accountBadge = remember(badgeState, navController) {
         badgeState.profile?.let { p ->
-            AccountBadge(p.email, p.name, badgeState.picture, signOut = badgeModel::signOut) { navController.navigate(Route.Account) { launchSingleTop = true } }
+            AccountBadge(
+                p.email, p.name, badgeState.picture, signOut = badgeModel::signOut,
+                // The stores sell in their own apps: the store builds never lead to the website's checkout.
+                subscribeUrl = badgeState.checkoutUrl.takeIf { !storeBuild },
+                menuOpened = badgeModel::refreshPlan,
+            ) { navController.navigate(Route.Account) { launchSingleTop = true } }
         }
     }
     val lessonOpen = remember { mutableStateOf(false) }

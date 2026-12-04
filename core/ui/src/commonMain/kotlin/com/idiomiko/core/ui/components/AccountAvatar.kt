@@ -25,7 +25,17 @@ import org.jetbrains.compose.resources.decodeToImageBitmap
  * The account signed in to, for the bar: its [name] or [email], its [picture] (an encoded image) when it has one,
  * signing this device out, and opening the account page.
  */
-class AccountBadge(val email: String, val name: String?, val picture: ByteArray?, val signOut: () -> Unit = {}, val open: () -> Unit)
+class AccountBadge(
+    val email: String,
+    val name: String?,
+    val picture: ByteArray?,
+    val signOut: () -> Unit = {},
+    /** The website's page to subscribe on, while the account has no subscription; null otherwise and in the store builds. */
+    val subscribeUrl: String? = null,
+    /** The account menu opened: a moment to read the plan again, so Subscribe goes once the account has one. */
+    val menuOpened: () -> Unit = {},
+    val open: () -> Unit,
+)
 
 /** Provided at the root of the app; null when signed out or where the build has no account service. */
 val LocalAccountBadge = compositionLocalOf<AccountBadge?> { null }

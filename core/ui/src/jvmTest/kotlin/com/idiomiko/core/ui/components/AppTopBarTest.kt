@@ -1,5 +1,7 @@
 package com.idiomiko.core.ui.components
 
+import androidx.compose.ui.platform.UriHandler
+import androidx.compose.ui.platform.LocalUriHandler
 import androidx.compose.ui.test.onLast
 import androidx.compose.ui.test.onFirst
 import androidx.compose.ui.graphics.toPixelMap
@@ -127,6 +129,57 @@ class AppTopBarTest {
         onNodeWithTag("account-menu-sign-out").performClick()
         waitUntil(timeoutMillis = 5_000) { onAllNodesWithTag("account-menu").fetchSemanticsNodes().isEmpty() }
         assertEquals(1, signedOut)
+    }
+
+    /** Without a subscription the menu offers Subscribe, which opens the website's page for it; with one, it does not. */
+    @OptIn(ExperimentalTestApi::class)
+    @Test
+    fun withoutASubscriptionTheMenuOffersSubscribe() = runDesktopComposeUiTest(width = 1586, height = 1000) {
+        val opened = mutableListOf<String>()
+        var menus = 0
+        var url by mutableStateOf<String?>("https://idiomiko.com/checkout?account=u1")
+        setContent {
+            val badge = AccountBadge("ana@example.com", "Ana Reader", picture = null, subscribeUrl = url, menuOpened = { menus++ }) {}
+            MaterialTheme {
+                CompositionLocalProvider(
+                    LocalAccountBadge provides badge,
+                    LocalUriHandler provides object : UriHandler { override fun openUri(uri: String) { opened += uri } },
+                ) { AppTopBar(title = "Home", onNavigate = {}, section = NavSection.HOME) }
+            }
+        }
+        onNodeWithText("Plans").assertExists()
+        onNodeWithTag("account-avatar").performClick()
+        waitUntil(timeoutMillis = 5_000) { onAllNodesWithTag("account-menu").fetchSemanticsNodes().isNotEmpty() }
+        assertEquals(1, menus, "opening the menu reads the plan again")
+        onNodeWithTag("account-menu-plans").assertDoesNotExist()
+        saveMenu("ACCOUNT_MENU_SCREENSHOT", "-subscribe")
+        onNodeWithTag("account-menu-subscribe").performClick()
+        assertEquals(listOf("https://idiomiko.com/checkout?account=u1"), opened)
+
+        url = null
+        onNodeWithTag("account-avatar").performClick()
+        waitUntil(timeoutMillis = 5_000) { onAllNodesWithTag("account-menu").fetchSemanticsNodes().isNotEmpty() }
+        onNodeWithTag("account-menu-subscribe").assertDoesNotExist()
+    }
+
+    /** A phone's bar has no Plans tab, so its account menu has Plans. */
+    @OptIn(ExperimentalTestApi::class)
+    @Test
+    fun aPhonesAccountMenuHasThePlans() = runDesktopComposeUiTest(width = 400, height = 900) {
+        val visited = mutableListOf<Route>()
+        setContent {
+            MaterialTheme {
+                ProvideWindowWidth {
+                    CompositionLocalProvider(LocalAccountBadge provides AccountBadge("ana@example.com", null, picture = null) {}) {
+                        AccountMenuButton(LocalAccountBadge.current, onNavigate = { visited += it })
+                    }
+                }
+            }
+        }
+        onNodeWithTag("account-avatar").performClick()
+        waitUntil(timeoutMillis = 5_000) { onAllNodesWithTag("account-menu").fetchSemanticsNodes().isNotEmpty() }
+        onNodeWithTag("account-menu-plans").performClick()
+        assertEquals(listOf<Route>(Route.Plans), visited)
     }
 
     /** The bar with its open menu drawn over it, saved to the file the environment variable [env] names. */

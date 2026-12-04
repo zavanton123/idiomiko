@@ -22,6 +22,7 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.platform.LocalUriHandler
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.contentDescription
@@ -38,7 +39,8 @@ import com.idiomiko.core.ui.theme.AppText
 
 /**
  * The end of the bars: the avatar when signed in, a person in a circle when not, opening the account menu
- * with the account, the settings, exporting the user's data and About, and signing out when signed in.
+ * with the account, Subscribe while the account has no subscription, the plans on a phone, the settings, exporting
+ * the user's data and About, and signing out when signed in.
  */
 @Composable
 internal fun AccountMenuButton(badge: AccountBadge?, onNavigate: (Route) -> Unit) {
@@ -46,11 +48,13 @@ internal fun AccountMenuButton(badge: AccountBadge?, onNavigate: (Route) -> Unit
     val label = tr("Account and settings")
     // A phone has no settings sidebar, so its settings start from the list of their pages.
     val settings = if (LocalWindowWidth.current.isCompact) Route.SettingsMenu else Route.Settings
+    // Read outside the menu, whose popup may have the platform's own.
+    val uri = LocalUriHandler.current
     // The menu anchors to its enclosing composable.
     Box {
         AppTooltip(badge?.let { it.name ?: it.email } ?: label) {
             Box(
-                Modifier.clip(AppShapes.circle).clickable(onClickLabel = label, role = Role.Button) { open = true }
+                Modifier.clip(AppShapes.circle).clickable(onClickLabel = label, role = Role.Button) { open = true; badge?.menuOpened() }
                     .padding(AppSpacing.xs).testTag(if (badge != null) "account-avatar" else "account-button").semantics { contentDescription = label },
             ) {
                 if (badge != null) AccountAvatar(badge.name, badge.email, badge.picture, AppSizes.iconXLarge)
@@ -63,6 +67,13 @@ internal fun AccountMenuButton(badge: AccountBadge?, onNavigate: (Route) -> Unit
             AppDivider()
             if (badge != null) AppMenuItem(text = { Text(tr("Account")) }, onClick = { open = false; badge.open() })
             else AppMenuItem(text = { Text(tr("Sign in")) }, onClick = { go(Route.Account) })
+            badge?.subscribeUrl?.let { url ->
+                AppMenuItem(
+                    text = { Text(tr("Subscribe"), color = MaterialTheme.colorScheme.primary) },
+                    onClick = { open = false; uri.openUri(url) },
+                    modifier = Modifier.testTag("account-menu-subscribe"),
+                )
+            }
             // The wide bar has Plans among its tabs; a phone's are in this menu.
             if (LocalWindowWidth.current.isCompact) AppMenuItem(text = { Text(tr("Plans")) }, onClick = { go(Route.Plans) }, modifier = Modifier.testTag("account-menu-plans"))
             AppMenuItem(text = { Text(tr("Settings")) }, onClick = { go(settings) })
