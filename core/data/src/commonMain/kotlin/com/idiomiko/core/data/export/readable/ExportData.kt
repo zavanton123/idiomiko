@@ -61,7 +61,7 @@ internal class ExportVideo(
 
 internal class ExportCue(val beginMs: Long, val endMs: Long, val text: String, val translation: String?)
 
-/** A lesson of a course the user started; [startedAt] is null for lessons not opened yet. */
+/** A lesson of a course the user started, [position] counted from 1; [startedAt] is null for lessons not opened yet. */
 internal class ExportLesson(
     val course: String,
     val level: String,

@@ -113,7 +113,7 @@ class ReadableExportRepositoryImpl(
         ).map {
             val stages = ReadingStage.of(hasQuestions = it[7] == "1")
             val done = it[6]?.toInt()?.let { bits -> stages.count { stage -> bits and stage.bit != 0 } } ?: 0
-            ExportLesson(it[0]!!, it[1]!!, it[2]!!.toInt(), it[3]!!, instant(it[4]), instant(it[5]), done, stages.size)
+            ExportLesson(it[0]!!, it[1]!!, it[2]!!.toInt() + 1, it[3]!!, instant(it[4]), instant(it[5]), done, stages.size)
         }
         val flashcards = driver.rows(8, 
             "SELECT t.text, CAST(f.state AS TEXT), CAST(f.due AS TEXT), CAST(f.interval_days AS TEXT), CAST(f.reps AS TEXT), " +
