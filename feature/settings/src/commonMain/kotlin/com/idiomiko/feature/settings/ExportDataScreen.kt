@@ -35,7 +35,6 @@ import com.idiomiko.core.ui.components.LocalWindowWidth
 import com.idiomiko.core.ui.components.NavSection
 import com.idiomiko.core.ui.components.PageColumn
 import com.idiomiko.core.ui.components.PrimaryButton
-import com.idiomiko.core.ui.components.QuietButton
 import com.idiomiko.core.ui.components.ScreenHeader
 import com.idiomiko.core.ui.components.ScrollColumn
 import com.idiomiko.core.ui.components.SettingsPane
@@ -46,7 +45,6 @@ import com.idiomiko.core.ui.files.saveBinaryFile
 import com.idiomiko.core.ui.i18n.tr
 import com.idiomiko.core.ui.navigation.Route
 import com.idiomiko.core.ui.theme.AppSpacing
-import com.idiomiko.core.ui.theme.AppText
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
@@ -111,7 +109,7 @@ fun ExportDataScreen(onNavigate: (Route) -> Unit, onBack: () -> Unit, viewModel:
                 contentModifier = Modifier.padding(horizontal = AppSpacing.l, vertical = AppSpacing.m),
                 verticalArrangement = Arrangement.spacedBy(AppSpacing.l),
             ) {
-                AppCard { ExportCardContent(state, viewModel, onNavigate, compact = true) }
+                AppCard { ExportCardContent(state, viewModel, compact = true) }
             }
         }
     } else Scaffold(
@@ -121,7 +119,7 @@ fun ExportDataScreen(onNavigate: (Route) -> Unit, onBack: () -> Unit, viewModel:
         SettingsPane(SettingsSection.EXPORT_DATA, padding, onNavigate) { inner ->
             PageColumn(inner) {
                 ScreenHeader(tr("Export my data"), null, onBackToSettings = onBack)
-                AppCard { ExportCardContent(state, viewModel, onNavigate, compact = false) }
+                AppCard { ExportCardContent(state, viewModel, compact = false) }
             }
         }
     }
@@ -129,15 +127,9 @@ fun ExportDataScreen(onNavigate: (Route) -> Unit, onBack: () -> Unit, viewModel:
 }
 
 @Composable
-private fun ExportCardContent(state: ExportDataState, viewModel: ExportDataViewModel, onNavigate: (Route) -> Unit, compact: Boolean) {
+private fun ExportCardContent(state: ExportDataState, viewModel: ExportDataViewModel, compact: Boolean) {
     val colors = MaterialTheme.colorScheme
     Column(verticalArrangement = Arrangement.spacedBy(AppSpacing.l)) {
-        Text(tr("Your data, in files you can open anywhere"), style = AppText.sectionTitle)
-        Text(
-            tr("A zip with a folder for each language you study. Nothing is left out: it holds what you have done and every text you can open in the app."),
-            style = MaterialTheme.typography.bodyMedium,
-            color = colors.onSurfaceVariant,
-        )
         for ((icon, title, text) in CONTENTS) ContentRow(icon, tr(title), tr(text))
         if (state.working) {
             Column(Modifier.fillMaxWidth()) {
@@ -159,7 +151,6 @@ private fun ExportCardContent(state: ExportDataState, viewModel: ExportDataViewM
             style = MaterialTheme.typography.bodySmall,
             color = colors.onSurfaceVariant,
         )
-        QuietButton(tr("Go to Backups"), onClick = { onNavigate(Route.Backups) }, icon = AppIcons.MoreBackups)
     }
 }
 
