@@ -4,8 +4,8 @@ Each course teaches one band of 100 words from the Urdu word frequency list
 (`bands/<rankUpTo>.txt`: index, rank, word, its forms). Course `ur-mini-0300` teaches ranks
 201–300 and may use every word ranked 1–300. Ten lessons, each introducing about ten of the band's
 words, so the course covers the band; a learner who finishes it knows the 300 most common words.
-`themes.tsv` gives each course its theme. The list has 6,670 words: `ur-mini-0100` to `ur-mini-6700`
-(the last band has 70 words).
+`themes.tsv` gives each course its theme. The list has 6,418 words: `ur-mini-0100` to `ur-mini-6500`
+(the last band has 18 words).
 
 ## The register
 
@@ -164,8 +164,14 @@ Things to know about the Urdu list and the checker:
   hardly writes (*سنکیت*, *پرہار*, *وکاس*, *ایشور*), pieces of English words split by a space (*آ رمی*), and
   verbs counted through other words' spellings (*پوتنا* of *پوتی*, *چالنا* of *چالیں*); a form two verbs share
   goes to the one the sentences use (*پکڑا* to *پکڑنا*, *نبھا* to *نبھانا*), *برت* to *برتنا*, *کرانی* to
-  *کرانا*, *انڈوں* to *انڈا*, and *ڈھونڈھنا* folds into *ڈھونڈنا*. Everyday words the pack lacks were added after
-  rank 1000 (*والا* 1001, *بارے* 1002, *پولیس* 1003, *جبکہ*, *رکن*, *نیچے*, *ہسپتال*, *معلومات*, *تبدیلی*,
+  *کرانا*, *انڈوں* to *انڈا*, and *ڈھونڈھنا* folds into *ڈھونڈنا*. Ranks 1–5700 keep their rows as written;
+  from 5701, where the sentences have a word twenty times or fewer, the list also leaves out rare spellings of a
+  commoner word (*تھئیٹر*, *پاں*, *گوبی*), demonyms (*داغستانی*, *کلدانی*), Hindi words from Sanskrit
+  (*وایو*, *ومان*, *شبھ*), verbs counted only on other words' spellings (*اگاہنا* of *اگاہی*, *جٹنا* of *جٹی*),
+  and, by name, the people, places, pieces and foreign words the sentences write in place of the pack's sense
+  (*بھاٹیا*, *ترائی*, *لائم سٹون*, *ڈیٹھ وارنٹ*, *اوارڈ*). Past 6000 the sentences have each word about five
+  times, so ranks there say little: treat the last bands as one pool of rare words. Everyday words the pack lacks
+  were added after rank 1000 (*والا* 1001, *بارے* 1002, *پولیس* 1003, *جبکہ*, *رکن*, *نیچے*, *ہسپتال*, *معلومات*, *تبدیلی*,
   *گزارنا*, *گزرنا*, *وہیں*, *کٹنا*: see `rank.py`). *ٹی وی* is two words to the reader, *ٹی* and *وی*,
   which the list leaves out as letters' names: both count as unknown words. The checker reads words as the
   reader does: cut at spaces and punctuation, marks and the non-joiner ignored, Arabic *ك ي ه* as *ک ی ہ*.
