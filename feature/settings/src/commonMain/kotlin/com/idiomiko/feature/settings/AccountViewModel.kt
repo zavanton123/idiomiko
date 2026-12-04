@@ -163,7 +163,8 @@ class AccountViewModel(
     fun register(email: String, password: String) = work(AccountTask.SIGNING_IN) {
         accounts.register(email.trim(), password)
         analytics.event("signed_up", mapOf("with" to "email"))
-        loadSignedIn()
+        // A new account is not met with the question of subscribing; the plans are on their page.
+        load()
     }
 
     fun signOut() = work(AccountTask.LOADING) {

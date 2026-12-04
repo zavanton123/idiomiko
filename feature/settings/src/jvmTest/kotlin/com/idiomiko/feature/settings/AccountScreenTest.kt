@@ -325,7 +325,7 @@ class AccountScreenTest {
 
     @Test
     fun creatingAnAccountSignsIn() = runDesktopComposeUiTest(width = 1400, height = 1100) {
-        val accounts = FakeAccounts()
+        val accounts = FakeAccounts(active = false)
         show(accounts)
         onNodeWithTag("account-switch").performClick()
         onNodeWithTag("account-email").performTextInput("new@example.com")
@@ -350,6 +350,8 @@ class AccountScreenTest {
         onNodeWithTag("account-submit").performClick()
         waitUntil(timeoutMillis = 5_000) { onAllNodesWithTag("account-card").fetchSemanticsNodes().isNotEmpty() }
         assertEquals("new@example.com", accounts.signedIn.value)
+        waitForIdle()
+        onNodeWithTag("subscription-needed").assertDoesNotExist()
     }
 
     /** An address that is not one keeps the buttons off, and is pointed out once the field is left. */
