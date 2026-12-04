@@ -49,6 +49,8 @@ internal val elSettingsMore: Map<String, String> = mapOf(
     "Exporting your data" to "Εξαγωγή των δεδομένων σας",
     "Could not export your data: {0}" to "Δεν ήταν δυνατή η εξαγωγή των δεδομένων σας: {0}",
     "Data exported" to "Τα δεδομένα εξήχθησαν",
+    "Your export is ready." to "Η εξαγωγή σας είναι έτοιμη.",
+    "Save the export" to "Αποθήκευση της εξαγωγής",
     "Anki deck" to "Τράπουλα Anki",
     "Your flashcards with audio, each card's progress and every review, ready to import into Anki." to "Οι κάρτες σας με ήχο, την πρόοδο κάθε κάρτας και κάθε επανάληψη, έτοιμες για εισαγωγή στο Anki.",
     "Making the Anki deck for {0}: {1} of {2} cards" to "Δημιουργία τράπουλας Anki για {0}: {1} από {2} κάρτες",

@@ -49,6 +49,8 @@ internal val esSettingsMore: Map<String, String> = mapOf(
     "Exporting your data" to "Exportando tus datos",
     "Could not export your data: {0}" to "No se pudieron exportar tus datos: {0}",
     "Data exported" to "Datos exportados",
+    "Your export is ready." to "Tu exportación está lista.",
+    "Save the export" to "Guardar la exportación",
     "Anki deck" to "Mazo de Anki",
     "Your flashcards with audio, each card's progress and every review, ready to import into Anki." to "Tus tarjetas con audio, el progreso de cada una y cada repaso, listas para importar en Anki.",
     "Making the Anki deck for {0}: {1} of {2} cards" to "Creando el mazo de Anki de {0}: {1} de {2} tarjetas",

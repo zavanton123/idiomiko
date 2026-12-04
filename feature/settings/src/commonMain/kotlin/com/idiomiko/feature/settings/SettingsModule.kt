@@ -18,6 +18,7 @@ import org.koin.dsl.module
 
 val settingsModule = module {
     viewModel { SettingsViewModel(get()) }
+    single { ExportDataRunner(get()) }
     viewModel { ExportDataViewModel(get()) }
     viewModel { UpdatesViewModel(get(), getOrNull()) }
     viewModel { PersonalSchedulingViewModel(get(), get()) }

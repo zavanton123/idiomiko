@@ -49,6 +49,8 @@ internal val plSettingsMore: Map<String, String> = mapOf(
     "Exporting your data" to "Eksportowanie danych",
     "Could not export your data: {0}" to "Nie udało się wyeksportować danych: {0}",
     "Data exported" to "Dane wyeksportowane",
+    "Your export is ready." to "Eksport jest gotowy.",
+    "Save the export" to "Zapisz eksport",
     "Anki deck" to "Talia Anki",
     "Your flashcards with audio, each card's progress and every review, ready to import into Anki." to "Twoje fiszki z dźwiękiem, postępem każdej fiszki i każdą powtórką, gotowe do importu w Anki.",
     "Making the Anki deck for {0}: {1} of {2} cards" to "Tworzenie talii Anki dla języka {0}: {1} z {2} fiszek",

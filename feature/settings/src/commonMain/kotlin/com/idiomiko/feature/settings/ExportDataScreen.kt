@@ -24,6 +24,7 @@ import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.lifecycle.viewModelScope
 import co.touchlab.kermit.Logger
 import com.idiomiko.core.domain.export.ExportProgress
+import com.idiomiko.core.domain.export.ReadableExport
 import com.idiomiko.core.domain.export.ReadableExportRepository
 import com.idiomiko.core.ui.components.AppCard
 import com.idiomiko.core.ui.components.AppIcons
@@ -47,6 +48,9 @@ import com.idiomiko.core.ui.i18n.tr
 import com.idiomiko.core.ui.navigation.Route
 import com.idiomiko.core.ui.theme.AppSpacing
 import kotlinx.coroutines.CancellationException
+import kotlinx.coroutines.CoroutineScope
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.SupervisorJob
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
@@ -57,26 +61,38 @@ data class ExportDataState(
     val working: Boolean = false,
     /** The Anki deck being made, while one is. */
     val progress: ExportProgress? = null,
+    /** An export made and not saved yet: it waits for the page, where the user chooses where it goes. */
+    val ready: ReadableExport? = null,
+    /** Whether the save dialog was opened for [ready] already, so it is not opened again by itself. */
+    val offered: Boolean = false,
     /** How the last export went, shown for a moment. */
     val message: String? = null,
     val error: String? = null,
 )
 
-class ExportDataViewModel(private val readable: ReadableExportRepository) : ViewModel() {
+/**
+ * The export at work, for the whole app rather than for the page: going to another page neither cancels it
+ * nor hides it, and coming back shows how far it is. Only one runs at a time.
+ */
+class ExportDataRunner(
+    private val readable: ReadableExportRepository,
+    private val scope: CoroutineScope = CoroutineScope(SupervisorJob() + Dispatchers.Default),
+    /** Asks where the zip goes and writes it there; false when the user chose not to. */
+    private val saveFile: suspend (ReadableExport) -> Boolean = { saveBinaryFile(it.name, "zip", it.bytes) },
+) {
     private val _state = MutableStateFlow(ExportDataState())
     val state: StateFlow<ExportDataState> = _state.asStateFlow()
 
-    /** Makes the export and saves the zip where the user picks. */
-    fun export() {
-        if (_state.value.working) return
-        _state.update { it.copy(working = true, error = null) }
-        viewModelScope.launch {
+    fun start() {
+        var started = false
+        _state.update { if (it.working) it else it.copy(working = true, progress = null, ready = null, offered = false, error = null).also { started = true } }
+        if (!started) return
+        scope.launch {
             try {
                 val export = readable.create { progress -> _state.update { it.copy(progress = progress) } }
-                _state.update { it.copy(progress = null) }
-                val saved = saveBinaryFile(export.name, "zip", export.bytes)
-                _state.update { it.copy(working = false, message = if (saved) tr("Data exported") else null) }
+                _state.update { it.copy(working = false, progress = null, ready = export) }
             } catch (e: CancellationException) {
+                _state.update { it.copy(working = false, progress = null) }
                 throw e
             } catch (e: Exception) {
                 Logger.w(e) { "Export failed" }
@@ -85,7 +101,28 @@ class ExportDataViewModel(private val readable: ReadableExportRepository) : View
         }
     }
 
+    /** Asks where to save the export that is ready; it stays ready when the user closes the dialog. */
+    suspend fun save() {
+        val export = _state.value.ready ?: return
+        _state.update { it.copy(offered = true) }
+        if (saveFile(export)) {
+            _state.update { if (it.ready === export) it.copy(ready = null, message = tr("Data exported")) else it }
+        }
+    }
+
     fun messageSeen() = _state.update { it.copy(message = null) }
+}
+
+class ExportDataViewModel(private val runner: ExportDataRunner) : ViewModel() {
+    val state: StateFlow<ExportDataState> = runner.state
+
+    fun export() = runner.start()
+
+    fun save() {
+        viewModelScope.launch { runner.save() }
+    }
+
+    fun messageSeen() = runner.messageSeen()
 }
 
 /** What the export holds: the icon, the kind of file, and what is in it. */
@@ -103,6 +140,10 @@ fun ExportDataScreen(onNavigate: (Route) -> Unit, onBack: () -> Unit, viewModel:
     val toast = rememberToastState()
     LaunchedEffect(state.message) {
         state.message?.let { toast.show(it); viewModel.messageSeen() }
+    }
+    // An export finished while the page was not shown is offered for saving once the page is back.
+    LaunchedEffect(state.ready, state.offered) {
+        if (state.ready != null && !state.offered) viewModel.save()
     }
     if (LocalWindowWidth.current.isCompact) {
         Scaffold(
@@ -148,14 +189,26 @@ private fun ExportCardContent(state: ExportDataState, viewModel: ExportDataViewM
             }
         }
         state.error?.let { InfoBanner(it, tint = colors.error, icon = Icons.Default.Warning) }
-        PrimaryButton(
-            tr("Export my data"),
-            onClick = viewModel::export,
-            modifier = (if (compact) Modifier.fillMaxWidth() else Modifier).testTag("export-my-data"),
-            icon = AppIcons.Download,
-            enabled = !state.working,
-            size = ButtonSize.Large,
-        )
+        val wide = if (compact) Modifier.fillMaxWidth() else Modifier
+        if (state.ready != null) {
+            Text(tr("Your export is ready."), style = MaterialTheme.typography.bodyMedium)
+            PrimaryButton(
+                tr("Save the export"),
+                onClick = viewModel::save,
+                modifier = wide.testTag("save-export"),
+                icon = AppIcons.Download,
+                size = ButtonSize.Large,
+            )
+        } else {
+            PrimaryButton(
+                tr("Export my data"),
+                onClick = viewModel::export,
+                modifier = wide.testTag("export-my-data"),
+                icon = AppIcons.Download,
+                enabled = !state.working,
+                size = ButtonSize.Large,
+            )
+        }
         Text(
             tr("This copy is for reading and keeping. To move your data to another device, use a backup, which Idiomiko can restore."),
             style = MaterialTheme.typography.bodySmall,

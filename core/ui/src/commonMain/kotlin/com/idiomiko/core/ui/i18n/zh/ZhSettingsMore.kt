@@ -49,6 +49,8 @@ internal val zhSettingsMore: Map<String, String> = mapOf(
     "Exporting your data" to "正在导出你的数据",
     "Could not export your data: {0}" to "无法导出你的数据：{0}",
     "Data exported" to "数据已导出",
+    "Your export is ready." to "导出已完成。",
+    "Save the export" to "保存导出文件",
     "Anki deck" to "Anki 牌组",
     "Your flashcards with audio, each card's progress and every review, ready to import into Anki." to "你的卡片，带音频、每张卡片的进度和每次复习记录，可直接导入 Anki。",
     "Making the Anki deck for {0}: {1} of {2} cards" to "正在生成{0}的 Anki 牌组：{1}/{2} 张卡片",

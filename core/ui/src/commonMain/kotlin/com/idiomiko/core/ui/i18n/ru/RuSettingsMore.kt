@@ -49,6 +49,8 @@ internal val ruSettingsMore: Map<String, String> = mapOf(
     "Exporting your data" to "Экспорт ваших данных",
     "Could not export your data: {0}" to "Не удалось экспортировать данные: {0}",
     "Data exported" to "Данные экспортированы",
+    "Your export is ready." to "Экспорт готов.",
+    "Save the export" to "Сохранить экспорт",
     "Anki deck" to "Колода Anki",
     "Your flashcards with audio, each card's progress and every review, ready to import into Anki." to "Ваши карточки с озвучкой, прогрессом каждой карточки и всеми повторениями — готовы к импорту в Anki.",
     "Making the Anki deck for {0}: {1} of {2} cards" to "Создание колоды Anki для языка {0}: {1} из {2} карточек",
