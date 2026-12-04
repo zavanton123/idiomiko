@@ -328,18 +328,23 @@ _NAME_PARTS = set("""محمد احمد علی حسین شاہ الدین الر�
 گیلانی بخاری عباسی بلوچ صدیقی فاروقی ہاشمی انصاری اعوان مزاری بگٹی خٹک آفریدی درانی بیگ مرزا اختر اشرف اسلم اکرم ارشد اعجاز
 افضل امجد انور ایاز بشیر جاوید جمیل حامد حفیظ حمید خالد رشید رضا ریاض زاہد سعید سلیم شاہد شفیق شوکت صدیق طارق عارف عاصم
 عامر عباس عبداللہ عثمان عرفان عمران غلام فاروق فیصل قادر کامران کریم ماجد مجید محمود مسعود ممتاز منیر ناصر نعیم وسیم وقار
-یوسف یونس راشد سنگھ""".split())
+یوسف یونس راشد سنگھ خان""".split())
 # And the families the news names most that are words of the pack too (کپور "camphor"): beside them a word is a name in
 # a pair (رشی کپور, امیتابھ بچن, سونیا گاندھی, اشوک کمار), not elsewhere.
 _FAMILIES = set("کپور بچن گاندھی کمار".split())
 # Words written between two names that are no names (اسلم ولد اکرم, پاکستان بمقابلہ بھارت, X عرف Y).
 _BETWEEN_NAMES = {"ولد", "بنت", "زوجہ", "عرف", "بن", "بمقابلہ"}
+# Those but بن (also بننا's stem) make the words beside them names (چینا عرف, ولد چینا).
+_NAME_LINKS = _BETWEEN_NAMES - {"بن"}
 # The words written before a work's title (فلم عاشقی, ڈرامہ سیریل), which count as a title's for a word after them.
 _WORKS = set("فلم فلموں ڈرامہ ڈرامے سیریل ناول".split())
 # A word mostly written beside names (NAMED_SHARE of the times the sentences have it) is a name: the news's people.
 NAMED_SHARE = 0.5
 # The fewest times the sentences must have a word for its uses there to settle anything.
 SEEN_ENOUGH = 20
+# And to settle that a word is a piece of a word or of a name's pair (the list's last ranks, whose words the sentences
+# have ten or twenty times: ہاردک پانڈیا).
+RARE_ENOUGH = 8
 # The words of the glosses that tell no sense from another.
 _STOP_GLOSS = set("""the and for with from that this one any some being used person thing which who what into onto off out
 over upon very more most also not other another given name female male kind sort type form act state quality etc something
@@ -354,8 +359,8 @@ def _gloss_words(senses):
 
 # The words the pack glosses as a given name or surname (دیپک "Deepak", پریتم), with those it says come from Sanskrit; the
 # words all of whose senses name a place, people, person or faith (ترکستان "Turkestan", زرتشت "Zoroaster", ٹوری "a
-# Tory"); and the words the Urdu and Hindi entries say are borrowed from Sanskrit (سنکیت, پرہار, وکاس, ایشور), which the
-# Urdu news and Wikipedia write seldom: read_usage fills them.
+# Tory", داغستانی "Daghistani"); and the words the Urdu and Hindi entries say come from Sanskrit (سنکیت, پرہار, وکاس,
+# ایشور, وایو), which the Urdu news and Wikipedia write seldom: read_usage fills them.
 KINDS = {"given": set(), "hindu_given": set(), "proper": set(), "sanskrit": set()}
 _GIVEN = re.compile(r"\b(given name|surname)\b")
 # A gloss's first words, up to its first comma, colon, bracket or dash.
@@ -372,7 +377,7 @@ DUMPS = (os.path.join(ROOT, "dictionaries", "kaikki.org-dictionary-Urdu.jsonl.gz
 _ORIGIN = re.compile(r"(Learned borrowing|Semi-learned borrowing|Borrowed|Inherited|From|Derived|Ultimately|Compound|"
                      r"Equivalent|Clipping|Calque|Coined|Back-formation|Onomatopoeic|Uncertain|Unknown|Of |Cognate|Related|"
                      r"Doublet|Possibly|Probably|Perhaps)")
-_SANSKRIT = ("Learned borrowing from Sanskrit", "Borrowed from Sanskrit")
+_SANSKRIT = ("Learned borrowing from Sanskrit", "Borrowed from Sanskrit", "From Sanskrit")
 
 
 def _proper_gloss(gloss, lower):
@@ -411,7 +416,7 @@ def _read_kinds(db):
             if any("Sanskrit" in g for g in given):
                 KINDS["hindu_given"].add(word)
         common = [g for kind, gs in kinds if kind != "name" for g in gs]
-        if common and all(kind not in ("adj", "verb") for kind, _ in kinds) and all(_proper_gloss(g, lower) for g in common):
+        if common and all(kind != "verb" for kind, _ in kinds) and all(_proper_gloss(g, lower) for g in common):
             KINDS["proper"].add(word)
     origins = defaultdict(list)
     for path in DUMPS:
@@ -493,7 +498,7 @@ def read_usage(db, pos, lemmas):
             if after in _PERFECT_HELPERS:
                 perfect_helped[word] = perfect_helped.get(word, 0) + 1
             nominal[word] = nominal.get(word, 0) + (after in _AFTER_NOUN) + (before in _BEFORE_NOUN)
-            if before in before_name or after in _NAME_PARTS:
+            if before in before_name or after in _NAME_PARTS or before in _NAME_LINKS or after in _NAME_LINKS:
                 named[word] = named.get(word, 0) + 1
             if (len(after) == 1 and after != "و" and word + after in known) or (
                     len(before) == 1 and before not in "وک" and before + word in known):
@@ -559,7 +564,7 @@ def _read_pairs(usage, known, foreign, numbers):
     number (ایک سو اکیانوے).
     """
     seen = usage["seen"]
-    candidates = {w for w, n in seen.items() if SEEN_ENOUGH <= n <= PAIRED_MOST and w in known and w not in _HELPING
+    candidates = {w for w, n in seen.items() if RARE_ENOUGH <= n <= PAIRED_MOST and w in known and w not in _HELPING
                   and w not in numbers}
     near = {}
     for sentence in _sentences():
@@ -587,7 +592,8 @@ def _read_pairs(usage, known, foreign, numbers):
         # A word no other word of the pack is beside is a name when the pair is most of its own uses too (سشما سوراج).
         name = other in names or _share_of(usage, "named", other) >= NAMED_SHARE or other not in known and (
                 count >= NAME_PAIR_SHARE * seen.get(other, 0) or _share_of(usage, "named", other) >= NAME_PARTNER_SHARE)
-        if share >= PAIR_SHARE or name and share >= NAME_PAIR_SHARE:
+        # Below SEEN_ENOUGH, of a name's pair only: a rare word's pair is often its sense (مقدور بھر, کڑھی پتے).
+        if share >= PAIR_SHARE and seen[word] >= SEEN_ENOUGH or name and share >= NAME_PAIR_SHARE:
             paired[word] = count
 
 
@@ -596,9 +602,9 @@ def _share_of(usage, kind, word):
     return usage[kind].get(word, 0) / seen if seen >= SEEN_ENOUGH else 0.0
 
 
-def _share(kind, word):
+def _share(kind, word, fewest=SEEN_ENOUGH):
     seen = USAGE["seen"].get(word, 0)
-    return USAGE[kind].get(word, 0) / seen if seen >= SEEN_ENOUGH else 0.0
+    return USAGE[kind].get(word, 0) / seen if seen >= fewest else 0.0
 
 
 # A verb's ambiguous form (its stem, perfective, subjunctive or imperative: سمری, بوری, ہیری, کلپ, پچ, بہرے, بچوں) whose
@@ -758,7 +764,7 @@ def _variant_key(word):
 # so is one they have too seldom to tell shares by (SEEN_ENOUGH) but at least PIECE_FEWEST times, mostly as a piece of a
 # word a space split (میدا ن, ہد ایت, کپا س, جھو ٹ).
 PIECE_SHARE = 0.5
-PIECE_FEWEST = 5
+PIECE_FEWEST = 3
 
 
 def _rare_piece(word):
@@ -767,9 +773,10 @@ def _rare_piece(word):
     return seen < SEEN_ENOUGH and pieces >= PIECE_FEWEST and pieces >= PIECE_SHARE * seen
 
 
-def _piece(form):
+def _piece(form, fewest=SEEN_ENOUGH):
     """The share of a form's uses as a piece of a word a space split, of a two-word word of another sense or of a pair."""
-    return min(1.0, _share("broken", form) + _share("split", form) + max(_share("foreign", form), _share("paired", form)))
+    return min(1.0, _share("broken", form, fewest) + _share("split", form, fewest)
+               + max(_share("foreign", form, fewest), _share("paired", form, fewest)))
 
 
 # A word the sentences have (with its forms) fewer than RARE_SEEN times is no word of the list: when all its senses name a
@@ -786,7 +793,24 @@ def _no_word(word, counted):
     if sum(seen.get(f, 0) for f in set(counted) | {word}) >= RARE_SEEN:
         return False
     return word in KINDS["proper"] or word in KINDS["hindu_given"] or word in KINDS["sanskrit"] \
-        or word in KINDS["given"] and _share("named", word) >= GIVEN_NAMED_SHARE
+        or word in KINDS["given"] and _share("named", word, RARE_ENOUGH) >= GIVEN_NAMED_SHARE
+
+
+# A verb the sentences hardly write in its own forms (VERB_OWN_FEWEST), whose count is spellings no helper follows
+# OTHERS_HELPED_SHARE of the time (اگاہی of اگاہنا, جٹی of جٹنا, گندھا of گندھانا, الاہی of الاہنا), is no word of the list.
+OTHERS_HELPED_SHARE = 0.3
+
+
+def _verb_of_others(word, counted, pos):
+    if not word.endswith("نا") or "verb" not in pos.get(word, ()) or word in WORDS:
+        return False
+    seen = USAGE["seen"]
+    own = _verb_own_forms(word)
+    if sum(seen.get(f, 0) for f in own) >= VERB_OWN_FEWEST:
+        return False
+    others = [f for f in counted if f not in own]
+    total = sum(seen.get(f, 0) for f in others)
+    return total < RARE_SEEN and sum(USAGE["form_helped"].get(f, 0) for f in others) < OTHERS_HELPED_SHARE * total
 
 
 def _merge(forms, into, word):
@@ -810,7 +834,8 @@ def fold(scores, forms, pos):
                 counted[form] *= 1 - piece
     for word in sorted(scores):
         named = word not in _TITLES and word not in _BETWEEN_NAMES and _share("named", word) >= NAMED_SHARE
-        if word in NOT_WORDS or named or _piece(word) >= PIECE_SHARE or _rare_piece(word) or _no_word(word, forms[word]):
+        if word in NOT_WORDS or named or _piece(word, RARE_ENOUGH) >= PIECE_SHARE or _rare_piece(word) \
+                or _no_word(word, forms[word]) or _verb_of_others(word, forms[word], pos):
             del scores[word]
     keyed = {}
     for word in sorted(scores, key=lambda w: (-sum(forms[w].values()), w)):
