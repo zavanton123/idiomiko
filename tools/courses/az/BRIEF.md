@@ -4,8 +4,8 @@ Each course teaches one band of 100 words from the Azerbaijani word frequency li
 (`bands/<rankUpTo>.txt`: index, rank, word, its common forms). Course `az-mini-0300` teaches ranks
 201–300 and may use every word ranked 1–300. Ten lessons, each introducing about ten of the band's
 words, so the course covers the band; a learner who finishes it knows the 300 most common words.
-`themes.tsv` gives each course its theme. The list has 8,338 words, so the last course is
-`az-mini-8400` (ranks 8301–8338).
+`themes.tsv` gives each course its theme. The list has 10,000 words, so the last course is
+`az-mini-10000` (ranks 9901–10000).
 
 ## What the lessons are: mini stories
 
@@ -88,7 +88,7 @@ story; a lesson never needs another lesson to make sense.
   - ranks 6001–8000 (C1): the same, with figurative language and idioms used more freely, words
     chosen for their shades of meaning, and topics that need some background, which the text
     gives;
-  - ranks 8001–8338 (C2): texts close to what native readers meet: literary prose with images and
+  - ranks 8001–10000 (C2): texts close to what native readers meet: literary prose with images and
     rhythm, academic and journalistic registers, learned words (Arabic and Persian loans of the
     written language) explained by their context. Still standalone, calm and easy to follow.
   From rank 2000 a lesson may also be a short informative or opinion text (a *köşə yazısı*, a
@@ -201,8 +201,11 @@ Things to know about the Azerbaijani list and the checker:
   225, *kitab* 280, *çay* 481, *həkim* 583, *pişik* 955, *çörək* 1287, *masa* 1328, *mətbəx*
   1461, *stul* 1607, *xala* 1782). Check a word's rank rather than guess it.
 - The list files a word's endings under its headword: the cases and possessives of nouns, the
-  tenses and persons of verbs. It keeps at most 40 forms of a word, so `extra_forms.tsv` adds the
-  inflections the English Wiktionary gives for the list's words that the news and subtitles use. A
+  tenses and persons of verbs. It keeps at most 40 forms of a word (100 past rank 4900), so
+  `extra_forms.tsv` adds the inflections the English Wiktionary gives for the list's words that
+  the news and subtitles use, and (list fix 1) the regular forms the rebuilt list counts for them
+  (*verdiyi*, *olduğunu*, *gəldiyini*). Past rank 4900 the list also has the everyday words the
+  dictionary lacks (*kino*, *rol*, *ekran*, *kifayət*), and no hyphenated pairs or names. A
   word counts at the rank of its headword, whatever form the story uses; a form neither file has
   counts as an outside word. If a true form is missing, add it to `extra_forms.tsv` (a line with
   the headword, a tab and the forms, appended at the end), keep it as an outside word, or write
