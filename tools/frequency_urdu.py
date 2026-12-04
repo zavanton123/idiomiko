@@ -818,6 +818,47 @@ def _merge(forms, into, word):
         forms[into][form] = forms[into].get(form, 0) + share
 
 
+# A word the sentences have under SEEN_ENOUGH times that is one vowel letter off a word they have MISSPELT_TIMES as often
+# (a letter more or less inside the word, or one for another: اوارڈ for ایوارڈ, اسیمبلی for اسمبلی, تھئیٹر, ٹکراو, پاں)
+# and of a like sense (a gloss word in common by its first five letters) is that word misspelt. Not a letter at either end,
+# which makes another word (استادی of استاد, تندوری), nor ا (رقاص, رقص), nor a ھ less (کنڈا, کھنڈا), nor a verb (اٹکنا,
+# اٹکانا; لکھنا, لکھانا).
+MISSPELT_TIMES = 5
+_VOWEL_LETTERS = "ویئؤ"
+_VOWEL_SWAPS = {"و": "ؤ", "ؤ": "و", "ی": "ئ", "ئ": "ی"}
+
+
+def _respellings(word):
+    for i in range(1, len(word)):
+        for letter in _VOWEL_LETTERS + "ھ":
+            yield word[:i] + letter + word[i:]
+        if i < len(word) - 1 and word[i] in _VOWEL_LETTERS:
+            yield word[:i] + word[i + 1:]
+    for i, letter in enumerate(word):
+        if letter in _VOWEL_SWAPS:
+            yield word[:i] + _VOWEL_SWAPS[letter] + word[i + 1:]
+
+
+def _fold_misspellings(scores, forms):
+    seen = USAGE["seen"]
+    stems = {}
+
+    def stems_of(word):
+        if word not in stems:
+            stems[word] = {w[:5] for w in GLOSSES.get(word, ())}
+        return stems[word]
+
+    for word in sorted(scores, key=lambda w: (seen.get(w, 0), w)):
+        if seen.get(word, 0) >= SEEN_ENOUGH or len(word) < 3 or word.endswith("نا") or not stems_of(word):
+            continue
+        for other in sorted(set(_respellings(word)) - {word}):
+            if other in scores and not other.endswith("نا") and seen.get(other, 0) >= MISSPELT_TIMES * max(seen.get(word, 0), 1) \
+                    and stems_of(other) & stems_of(word):
+                _merge(forms, other, word)
+                del scores[word]
+                break
+
+
 def fold(scores, forms, pos):
     """
     After the counting: a word or form counts only its uses that are that word (read_usage), not those as a piece of a word
@@ -855,5 +896,6 @@ def fold(scores, forms, pos):
                 _merge(forms, other, word)
                 del scores[word]
                 break
+    _fold_misspellings(scores, forms)
     for word in scores:
         scores[word] = sum(forms[word].values())
