@@ -11,7 +11,7 @@ internal class LanguageData(
     val words: List<ExportWord>,
     val books: List<ExportBook>,
     val videos: List<ExportVideo>,
-    val lessons: List<ExportLesson>,
+    val courses: List<ExportCourse>,
     val flashcards: List<ExportFlashcard>,
     val reviews: List<ExportReview>,
     val practice: List<ExportPractice>,
@@ -20,7 +20,7 @@ internal class LanguageData(
     val playlists: List<ExportPlaylist>,
 ) {
     val isEmpty: Boolean
-        get() = words.isEmpty() && books.isEmpty() && videos.isEmpty() && lessons.isEmpty() && wordsRead.isEmpty() &&
+        get() = words.isEmpty() && books.isEmpty() && videos.isEmpty() && courses.isEmpty() && wordsRead.isEmpty() &&
             listening.isEmpty() && playlists.isEmpty()
 }
 
@@ -61,12 +61,24 @@ internal class ExportVideo(
 
 internal class ExportCue(val beginMs: Long, val endMs: Long, val text: String, val translation: String?)
 
-/** A lesson of a course the user started, [position] counted from 1; [startedAt] is null for lessons not opened yet. */
-internal class ExportLesson(
-    val course: String,
+/** A course on the device, started or not, with every lesson's text. */
+internal class ExportCourse(
+    val title: String,
     val level: String,
+    val topic: String,
+    val description: String,
+    val tags: List<String>,
+    val lessons: List<ExportLesson>,
+)
+
+/** A lesson, [position] counted from 1; [startedAt] is null for lessons not opened yet. */
+internal class ExportLesson(
     val position: Int,
     val title: String,
+    val summary: String,
+    val text: String,
+    val newWords: List<String>,
+    val questions: List<Pair<String, String>>,
     val startedAt: Instant?,
     val finishedAt: Instant?,
     val stepsDone: Int,

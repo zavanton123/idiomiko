@@ -9,6 +9,8 @@ import com.idiomiko.core.domain.export.ReadableExport
 import com.idiomiko.core.domain.export.ReadableExportRepository
 import com.idiomiko.core.domain.export.ZipWriter
 import com.idiomiko.core.domain.model.ReadingStage
+import com.idiomiko.core.domain.courses.LessonQuestions
+import com.idiomiko.core.data.repository.questionsOf
 import kotlinx.coroutines.withContext
 import kotlinx.datetime.TimeZone
 import kotlinx.datetime.toLocalDateTime
@@ -17,8 +19,8 @@ import kotlin.time.Instant
 
 /**
  * Reads everything a readable export holds in one transaction, so its files agree with each other the way a
- * backup's tables do, and zips the files [ExportFiles] makes of it. Course lessons count as progress, not as
- * the user's own books: their texts come from the course packs.
+ * backup's tables do, and zips the files [ExportFiles] makes of it. Every course on the device is exported with
+ * its lessons' texts, started or not; a lesson opened in the app is a book too, which stays out of the books.
  */
 class ReadableExportRepositoryImpl(
     private val provider: DatabaseProvider,
@@ -101,19 +103,24 @@ class ReadableExportRepositoryImpl(
                 positionMs = it[6]!!.toLong(), addedAt = instant(it[7])!!, cues = cues[it[0]!!].orEmpty(),
             )
         }
-        // Every lesson of a course with at least one lesson opened; a lesson's progress is that of its book's pages.
-        val lessons = driver.rows(8, 
-            "SELECT c.title, c.level, CAST(l.position AS TEXT), l.title, CAST(MIN(p.start_date) AS TEXT), " +
+        // Every course on the device, started or not; a lesson's progress is that of the book it was opened as.
+        val courseTags = driver.rows(
+            2, "SELECT m.course_id, t.text FROM course_tag_map m JOIN course_tags t ON t.id = m.tag_id ORDER BY t.text COLLATE NOCASE",
+        ).groupBy({ it[0]!! }, { it[1]!! })
+        val lessons = driver.rows(
+            11,
+            "SELECT l.course_id, CAST(l.position AS TEXT), l.title, l.summary, l.text, l.new_words, l.questions, " +
+                "CAST(MIN(p.start_date) AS TEXT), " +
                 "CAST(CASE WHEN COUNT(p.id) > 0 AND COUNT(p.id) = COUNT(p.read_date) THEN MAX(p.read_date) END AS TEXT), " +
-                "CAST(MIN(p.stages) AS TEXT), CAST(l.questions IS NOT NULL AND l.questions <> '' AS TEXT) " +
-                "FROM courses c JOIN lessons l ON l.course_id = c.id " +
+                "CAST(MIN(p.stages) AS TEXT), CAST(COUNT(p.id) AS TEXT) " +
+                "FROM lessons l JOIN courses c ON c.id = l.course_id " +
                 "LEFT JOIN course_lessons cl ON cl.lesson_id = l.id LEFT JOIN pages p ON p.book_id = cl.book_id " +
-                "WHERE c.language_id = $id AND c.id IN (SELECT l2.course_id FROM lessons l2 JOIN course_lessons cl2 ON cl2.lesson_id = l2.id) " +
-                "GROUP BY l.id ORDER BY c.level, c.title COLLATE NOCASE, l.position",
-        ).map {
-            val stages = ReadingStage.of(hasQuestions = it[7] == "1")
-            val done = it[6]?.toInt()?.let { bits -> stages.count { stage -> bits and stage.bit != 0 } } ?: 0
-            ExportLesson(it[0]!!, it[1]!!, it[2]!!.toInt() + 1, it[3]!!, instant(it[4]), instant(it[5]), done, stages.size)
+                "WHERE c.language_id = $id GROUP BY l.id ORDER BY l.course_id, l.position",
+        ).groupBy({ it[0]!! }, ::lesson)
+        val courses = driver.rows(
+            5, "SELECT id, title, level, topic, description FROM courses WHERE language_id = $id ORDER BY level, id",
+        ).map { (courseId, title, level, topic, description) ->
+            ExportCourse(title!!, level!!, topic.orEmpty(), description.orEmpty(), courseTags[courseId].orEmpty(), lessons[courseId].orEmpty())
         }
         val flashcards = driver.rows(8, 
             "SELECT t.text, CAST(f.state AS TEXT), CAST(f.due AS TEXT), CAST(f.interval_days AS TEXT), CAST(f.reps AS TEXT), " +
@@ -142,12 +149,37 @@ class ReadableExportRepositoryImpl(
         val playlists = driver.rows(3, 
             "SELECT CAST(id AS TEXT), name, description FROM playlists WHERE language_id = $id ORDER BY name COLLATE NOCASE",
         ).map { (playlistId, playlist, description) -> ExportPlaylist(playlist!!, description.orEmpty(), items[playlistId].orEmpty()) }
-        return LanguageData(name, rightToLeft, words, books, videos, lessons, flashcards, reviews, practice, wordsRead, listening, playlists)
+        return LanguageData(name, rightToLeft, words, books, videos, courses, flashcards, reviews, practice, wordsRead, listening, playlists)
     }
 
     private companion object {
         /** The most entries [ZipWriter] can count without ZIP64. */
         const val MAX_ZIP_ENTRIES = 65_535
+
+        /**
+         * A lesson as the export shows it. Its questions are stored once the lesson is opened; until then they end
+         * its text, and are split off the way the app does.
+         */
+        fun lesson(row: List<String?>): ExportLesson {
+            val stored = questionsOf(row[6]).map { it.question to it.answer }
+            val split = if (row[6] == null) LessonQuestions.split(row[4]!!) else null
+            val questions = split?.questions?.map { it.question to it.answer } ?: stored
+            val stages = ReadingStage.of(hasQuestions = questions.isNotEmpty())
+            val opened = row[10]!!.toInt() > 0
+            val done = row[9]?.toInt()?.takeIf { opened }?.let { bits -> stages.count { bits and it.bit != 0 } } ?: 0
+            return ExportLesson(
+                position = row[1]!!.toInt() + 1,
+                title = row[2]!!,
+                summary = row[3].orEmpty(),
+                text = pageText(split?.text ?: row[4]!!),
+                newWords = row[5].orEmpty().split(' ').filter { it.isNotBlank() },
+                questions = questions,
+                startedAt = instant(row[7]),
+                finishedAt = instant(row[8]),
+                stepsDone = done,
+                steps = stages.size,
+            )
+        }
 
         fun instant(millis: String?): Instant? = millis?.toLongOrNull()?.let(Instant::fromEpochMilliseconds)
 

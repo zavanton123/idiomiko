@@ -19,13 +19,26 @@ internal class ExportFiles(private val data: ExportData, private val now: Instan
     private val root = "Idiomiko export ${date(now)}"
 
     /** A language with the names its folder, book notes and video notes have in the export. */
-    internal class Placed(val language: LanguageData, val folder: String, val books: List<String>, val videos: List<String>)
+    internal class Placed(
+        val language: LanguageData,
+        val folder: String,
+        val books: List<String>,
+        val videos: List<String>,
+        val courses: List<String>,
+    )
 
     internal val placed: List<Placed> = UniqueNames().let { folders ->
         data.languages.map { language ->
             val books = UniqueNames()
             val videos = UniqueNames()
-            Placed(language, folders.next(language.name), language.books.map { books.next(it.title) }, language.videos.map { videos.next(it.title) })
+            val courses = UniqueNames()
+            Placed(
+                language,
+                folders.next(language.name),
+                language.books.map { books.next(it.title) },
+                language.videos.map { videos.next(it.title) },
+                language.courses.map { courses.next(it.title) },
+            )
         }
     }
 
@@ -44,8 +57,11 @@ internal class ExportFiles(private val data: ExportData, private val now: Instan
         add("$folder/flashcard-reviews.csv" to Csv.write(REVIEW_COLUMNS, language.reviews.map(::reviewRow)))
         add("$folder/practice.csv" to Csv.write(PRACTICE_COLUMNS, language.practice.map(::practiceRow)))
         add("$folder/daily-activity.csv" to Csv.write(ACTIVITY_COLUMNS, activity(language).map(::activityRow)))
-        add("$folder/course-progress.csv" to Csv.write(LESSON_COLUMNS, language.lessons.map(::lessonRow)))
+        add("$folder/course-progress.csv" to Csv.write(LESSON_COLUMNS, language.courses.flatMap { c -> c.lessons.map { lessonRow(c, it) } }))
         add("$folder/playlists.csv" to Csv.write(PLAYLIST_COLUMNS, language.playlists.flatMap(::playlistRows)))
+        language.courses.forEachIndexed { i, course ->
+            add("$folder/Courses/${place.courses[i]}.md" to courseNote(course, language.name).encodeToByteArray())
+        }
         language.books.forEachIndexed { i, book -> add("$folder/Books/${place.books[i]}.md" to bookNote(book, language.name).encodeToByteArray()) }
         language.videos.forEachIndexed { i, video ->
             val name = place.videos[i]
@@ -72,8 +88,8 @@ internal class ExportFiles(private val data: ExportData, private val now: Instan
         p.word, p.level.toString(), p.streak.toString(), p.asked.toString(), p.right.toString(), p.lastPractised?.let(::time),
     )
 
-    private fun lessonRow(l: ExportLesson) = listOf(
-        l.course, l.level, l.position.toString(), l.title, l.startedAt?.let(::time), l.finishedAt?.let(::time), "${l.stepsDone} of ${l.steps}",
+    private fun lessonRow(c: ExportCourse, l: ExportLesson) = listOf(
+        c.title, c.level, l.position.toString(), l.title, l.startedAt?.let(::time), l.finishedAt?.let(::time), "${l.stepsDone} of ${l.steps}",
     )
 
     private fun playlistRows(p: ExportPlaylist) = p.items.mapIndexed { i, item ->
@@ -125,6 +141,41 @@ internal class ExportFiles(private val data: ExportData, private val now: Instan
         }
     }.trimEnd() + "\n"
 
+    private fun courseNote(course: ExportCourse, language: String): String = buildString {
+        val finished = course.lessons.count { it.finishedAt != null }
+        append(frontMatter(
+            "title" to course.title,
+            "language" to language,
+            "level" to course.level,
+            "topic" to course.topic.ifBlank { null },
+            "tags" to course.tags,
+            "lessons" to course.lessons.size,
+            "lessons finished" to finished,
+            "started" to course.lessons.mapNotNull { it.startedAt }.minOrNull()?.let(::time),
+        ))
+        append("# ").append(Markdown.line(course.title)).append("\n\n")
+        if (course.description.isNotBlank()) append(Markdown.text(course.description.trim())).append("\n\n")
+        for (lesson in course.lessons) {
+            append("## Lesson ${lesson.position}: ").append(Markdown.line(lesson.title)).append("\n\n")
+            val progress = when {
+                lesson.finishedAt != null -> "Finished ${time(lesson.finishedAt)}"
+                lesson.startedAt != null -> "Started ${time(lesson.startedAt)}, ${lesson.stepsDone} of ${lesson.steps} steps done"
+                else -> "Not started"
+            }
+            append('*').append(progress).append("*\n\n")
+            if (lesson.summary.isNotBlank()) append("> ").append(Markdown.line(lesson.summary.trim())).append("\n\n")
+            append(Markdown.text(lesson.text)).append("\n\n")
+            if (lesson.newWords.isNotEmpty()) append("**New words:** ").append(Markdown.line(lesson.newWords.joinToString(", "))).append("\n\n")
+            if (lesson.questions.isNotEmpty()) {
+                append("**Questions**\n\n")
+                lesson.questions.forEachIndexed { i, (question, answer) ->
+                    append("${i + 1}. ").append(Markdown.line(question)).append("  \n   *").append(Markdown.line(answer)).append("*\n")
+                }
+                append('\n')
+            }
+        }
+    }.trimEnd() + "\n"
+
     private fun videoNote(video: ExportVideo, language: String): String = buildString {
         append(frontMatter(
             "title" to video.title,
@@ -161,8 +212,8 @@ internal class ExportFiles(private val data: ExportData, private val now: Instan
             append("There is nothing to export yet.\n")
             return@buildString
         }
-        append("| Language | Known words | Learning | Ignored | Books | Videos | Lessons finished | Days active | Words read | Hours listened |\n")
-        append("|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|\n")
+        append("| Language | Known words | Learning | Ignored | Books | Videos | Courses | Courses started | Lessons finished | Days active | Words read | Hours listened |\n")
+        append("|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|\n")
         for (l in data.languages) {
             val statuses = l.words.map { TermStatus.fromValueOrNull(it.status) }
             val days = activity(l)
@@ -172,7 +223,9 @@ internal class ExportFiles(private val data: ExportData, private val now: Instan
             append(" | ").append(statuses.count { it == TermStatus.IGNORED })
             append(" | ").append(l.books.size)
             append(" | ").append(l.videos.size)
-            append(" | ").append(l.lessons.count { it.finishedAt != null })
+            append(" | ").append(l.courses.size)
+            append(" | ").append(l.courses.count { c -> c.lessons.any { it.startedAt != null } })
+            append(" | ").append(l.courses.sumOf { c -> c.lessons.count { it.finishedAt != null } })
             append(" | ").append(days.count { it.wordsRead > 0 || it.listenedMs > 0 || it.reviews > 0 })
             append(" | ").append(l.wordsRead.sumOf { it.second })
             append(" | ").append(hours(l.listening.sumOf { it.second }))
@@ -283,12 +336,13 @@ internal class ExportFiles(private val data: ExportData, private val now: Instan
               - `flashcard-reviews.csv`: every flashcard review, with your answer.
               - `practice.csv`: how you did in word practice.
               - `daily-activity.csv`: each day's words read, minutes listened, words added and flashcard reviews.
-              - `course-progress.csv`: every lesson of the courses you started, and how far you got.
+              - `course-progress.csv`: every lesson of every course, and how far you got.
               - `playlists.csv`: your playlists and what is in them.
-              - `Books/`: your own texts, one Markdown note per book, page by page.
+              - `Courses/`: every course on your device, started or not, one Markdown note per course with each
+                lesson's text, new words and questions.
+              - `Books/`: every book in your library, read or not, one Markdown note per book, page by page.
+                News articles you opened are here too.
               - `Videos/`: the transcript of each video as a Markdown note, and its subtitles as a `.vtt` file.
-
-            Course texts are not included: they come from the course packs, which anyone can download again.
 
             ## Opening the files
 

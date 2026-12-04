@@ -8,6 +8,8 @@ import com.idiomiko.core.data.export.readable.Markdown
 import com.idiomiko.core.data.export.readable.ReadableExportRepositoryImpl
 import com.idiomiko.core.data.export.readable.UniqueNames
 import com.idiomiko.core.data.repository.BookRepositoryImpl
+import com.idiomiko.core.data.repository.CourseRepositoryImpl
+import app.cash.sqldelight.async.coroutines.await
 import com.idiomiko.core.data.repository.FlashcardRepositoryImpl
 import com.idiomiko.core.data.repository.LanguageRepositoryImpl
 import com.idiomiko.core.data.repository.TermRepositoryImpl
@@ -104,9 +106,48 @@ class ReadableExportTest {
         assertTrue(book.contains("# Lobo: parte 1/2\n\nO lobo d'água dorme.\n\n\\# Não é um título.\n"), book)
 
         val summary = files.getValue("$root/Summary.md")
-        assertTrue(summary.contains("| Portuguese | 1 | 1 | 0 | 1 | 0 | 0 |"), summary)
+        assertTrue(summary.contains("| Portuguese | 1 | 1 | 0 | 1 | 0 | 0 | 0 | 0 |"), summary)
         assertFalse(summary.contains("Spanish"))
         assertTrue(files.getValue("$root/README.md").contains("Exported 2026-12-04 14:03"))
+    }
+
+    @Test
+    fun everyCourseIsExportedWithItsLessonTextsStartedOrNot() = runBlocking<Unit> {
+        val env = Env()
+        val portuguese = env.languages.save(Language(name = "Portuguese"))
+        CourseRepositoryImpl(env.provider).seedSamples(portuguese, TestCourses.ALL)
+        // A lesson not opened yet keeps its questions at the end of its text; they are split off as the app does.
+        env.provider.driver().execute(
+            null,
+            "UPDATE lessons SET questions = NULL, text = text || char(10) || char(10) || 'Perguntas:' || char(10) || 'Quem é a Ana?' || char(10) || 'Uma menina.' " +
+                "WHERE id = 'pt-test-a1-1'",
+            0,
+        ).await()
+
+        val files = unzip(env.export.create().bytes)
+        val root = "Idiomiko export 2026-12-04/Portuguese"
+        assertEquals(
+            setOf("$root/Courses/Primeiros passos.md", "$root/Courses/A vida na cidade.md", "$root/Courses/Histórias curtas.md"),
+            files.keys.filter { "/Courses/" in it }.toSet(),
+        )
+        val course = files.getValue("$root/Courses/Primeiros passos.md")
+        assertTrue(course.startsWith("---\ntitle: \"Primeiros passos\"\nlanguage: \"Portuguese\"\nlevel: \"A1\"\n"), course)
+        assertTrue(course.contains("lessons: 5\nlessons finished: 0\n"), course)
+        assertTrue(
+            course.contains("## Lesson 1: Lição 1\n\n*Not started*\n\n> Lesson 1\n\nOlá! Eu sou a Ana.\n\n**Questions**\n\n1. Quem é a Ana?  \n   *Uma menina.*\n"),
+            course,
+        )
+        assertFalse(course.contains("Perguntas:"), "the questions' header stays out of the story")
+        assertTrue(course.contains("## Lesson 5: Lição 5\n\n*Not started*\n\n> Lesson 5\n\nUm café, por favor."), course)
+
+        val progress = files.getValue("$root/course-progress.csv").removePrefix("\uFEFF").trim().split("\r\n")
+        assertEquals(1 + 9, progress.size, "a header and every lesson of the three courses")
+        assertEquals("Primeiros passos,A1,1,Lição 1,,,0 of 8", progress[1])
+        assertTrue(files.getValue("Idiomiko export 2026-12-04/Summary.md").contains("| Portuguese | 0 | 0 | 0 | 0 | 0 | 3 | 0 | 0 |"))
+        val html = files.getValue("Idiomiko export 2026-12-04/Open me.html")
+        System.getenv("READABLE_EXPORT_COURSES_SAMPLE")?.let { File(it).writeText(html) }
+        assertTrue(html.contains("\"file\":\"Courses/Primeiros passos.md\""))
+        assertTrue(html.contains("Um café, por favor."))
     }
 
     @Test

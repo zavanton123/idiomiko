@@ -53,9 +53,26 @@ internal class ExportViewer(private val files: ExportFiles) {
                         }
                     }
                 }
-                put("lessons", rows(l.lessons) { s ->
-                    listOf(s.course, s.level, s.position, s.title, s.startedAt?.let(files::time), s.finishedAt?.let(files::time), s.stepsDone, s.steps)
-                })
+                putJsonArray("courses") {
+                    l.courses.forEachIndexed { i, c ->
+                        addJsonObject {
+                            put("title", c.title)
+                            put("file", "Courses/${place.courses[i]}.md")
+                            put("level", c.level)
+                            put("topic", c.topic)
+                            put("description", c.description)
+                            put("lessons", rows(c.lessons) { s ->
+                                listOf(
+                                    s.position, s.title, s.startedAt?.let(files::time), s.finishedAt?.let(files::time), s.stepsDone, s.steps,
+                                    s.text, s.newWords.joinToString(", "), s.summary,
+                                )
+                            })
+                            put("questions", buildJsonArray {
+                                for (s in c.lessons) add(JsonArray(s.questions.map { (q, a) -> JsonArray(listOf(JsonPrimitive(q), JsonPrimitive(a))) }))
+                            })
+                        }
+                    }
+                }
                 put("flashcards", rows(l.flashcards) { f ->
                     listOf(f.word, ExportFiles.cardState(f.state), files.time(f.due), f.intervalDays, f.reviews, f.lapses, f.suspended)
                 })
@@ -166,7 +183,7 @@ svg rect { fill: var(--accent); }
   var D = JSON.parse(document.getElementById('data').textContent);
   var TABS = [['overview', 'Overview'], ['words', 'Words'], ['books', 'Books'], ['videos', 'Videos'], ['courses', 'Courses'],
     ['flashcards', 'Flashcards'], ['activity', 'Activity'], ['files', 'Files']];
-  var S = { lang: 0, tab: 'overview', open: null, query: '', status: '', sort: 0, desc: false, shown: 300 };
+  var S = { lang: 0, tab: 'overview', open: null, lesson: null, query: '', status: '', sort: 0, desc: false, shown: 300 };
 
   function el(tag, attrs, kids) {
     var e = document.createElement(tag);
@@ -190,11 +207,11 @@ svg rect { fill: var(--accent); }
     document.getElementById('sub').textContent = 'Exported ' + D.exported + '. Everything here is also in the files next to this page.';
     var langs = document.getElementById('langs'); langs.textContent = '';
     D.languages.forEach(function (l, i) {
-      langs.appendChild(el('button', { cls: 'pill' + (i === S.lang ? ' on' : ''), text: l.name, on: function () { S.lang = i; S.open = null; S.shown = 300; render(); } }));
+      langs.appendChild(el('button', { cls: 'pill' + (i === S.lang ? ' on' : ''), text: l.name, on: function () { S.lang = i; S.open = null; S.lesson = null; S.shown = 300; render(); } }));
     });
     var tabs = document.getElementById('tabs'); tabs.textContent = '';
     TABS.forEach(function (t) {
-      tabs.appendChild(el('button', { cls: 'tab' + (t[0] === S.tab ? ' on' : ''), text: t[1], on: function () { S.tab = t[0]; S.open = null; S.shown = 300; render(); } }));
+      tabs.appendChild(el('button', { cls: 'tab' + (t[0] === S.tab ? ' on' : ''), text: t[1], on: function () { S.tab = t[0]; S.open = null; S.lesson = null; S.shown = 300; render(); } }));
     });
   }
 
@@ -218,16 +235,16 @@ svg rect { fill: var(--accent); }
   function overview(m) {
     var l = L(), known = 0, learning = 0;
     l.words.forEach(function (w) { if (w[2] === 99 || w[2] === 5) known++; else if (w[2] >= 1 && w[2] <= 4) learning++; });
-    var finished = l.lessons.filter(function (s) { return s[5]; }).length;
+    var finished = 0; l.courses.forEach(function (c) { c.lessons.forEach(function (x) { if (x[3]) finished++; }); });
     var active = l.activity.filter(function (d) { return d[1] || d[2] || d[4]; }).length;
     m.appendChild(el('div', { cls: 'stats' }, [
       stat(fmt(known), 'known words'), stat(fmt(learning), 'words being learned'), stat(fmt(l.books.length), 'books'),
-      stat(fmt(l.videos.length), 'videos'), stat(fmt(finished), 'lessons finished'), stat(fmt(active), 'days active'),
+      stat(fmt(l.videos.length), 'videos'), stat(fmt(l.courses.length), 'courses'), stat(fmt(finished), 'lessons finished'), stat(fmt(active), 'days active'),
       stat(fmt(sum(l.activity, 1)), 'words read'), stat((sum(l.activity, 2) / 60).toFixed(1), 'hours listened')
     ]));
     if (l.activity.length) m.appendChild(el('div', { cls: 'card' }, [el('h2', { text: 'Words read per day' }), el('p', { cls: 'muted', text: 'The last ' + Math.min(90, l.activity.length) + ' days you were active.' }), chart(l.activity)]));
     m.appendChild(el('div', { cls: 'card' }, [el('h2', { text: 'What you can take with you' }),
-      el('p', { text: 'Your words, flashcards, reviews, daily activity, course progress and playlists are spreadsheets (CSV) in the ' + l.folder + ' folder. Your own books and video transcripts are Markdown notes you can open in any text editor or in Obsidian. The Files tab lists them all.' })]));
+      el('p', { text: 'Your words, flashcards, reviews, daily activity, course progress and playlists are spreadsheets (CSV) in the ' + l.folder + ' folder. Your courses, books and video transcripts are Markdown notes you can open in any text editor or in Obsidian. The Files tab lists them all.' })]));
   }
 
   function sortable(heads, rows, onSort) {
@@ -301,7 +318,7 @@ svg rect { fill: var(--accent); }
       m.appendChild(r);
       return;
     }
-    if (!l.books.length) { m.appendChild(el('p', { cls: 'muted', text: 'No books of your own in ' + l.name + '. Course lessons are under Courses.' })); return; }
+    if (!l.books.length) { m.appendChild(el('p', { cls: 'muted', text: 'No books in your ' + l.name + ' library. Course lessons are under Courses.' })); return; }
     var list = el('div', { cls: 'list' });
     l.books.forEach(function (b, i) {
       var read = b.pages.filter(function (p) { return p[1]; }).length;
@@ -337,25 +354,56 @@ svg rect { fill: var(--accent); }
   }
 
   function courses(m) {
-    var l = L(), groups = [], byName = {};
-    l.lessons.forEach(function (s) {
-      var k = s[1] + '\u0000' + s[0];
-      if (!byName[k]) { byName[k] = { title: s[0], level: s[1], lessons: [] }; groups.push(byName[k]); }
-      byName[k].lessons.push(s);
-    });
-    if (!groups.length) { m.appendChild(el('p', { cls: 'muted', text: 'No courses started in ' + l.name + '.' })); return; }
-    groups.forEach(function (g) {
-      var done = g.lessons.filter(function (s) { return s[5]; }).length, body = el('tbody');
-      g.lessons.forEach(function (s) {
-        body.appendChild(el('tr', null, [el('td', { text: String(s[2]) }), el('td', { text: s[3], dir: 'auto' }),
-          el('td', { text: s[5] ? 'Finished ' + s[5] : s[4] ? s[6] + ' of ' + s[7] + ' steps' : 'Not started', cls: s[5] ? '' : 'muted' })]));
+    var l = L();
+    if (!l.courses.length) { m.appendChild(el('p', { cls: 'muted', text: 'No courses in ' + l.name + ' on this device.' })); return; }
+    if (S.open !== null && S.lesson !== null) {
+      var c = l.courses[S.open], s = c.lessons[S.lesson], qs = c.questions[S.lesson], r = el('div', { cls: 'card reader', dir: l.rtl ? 'rtl' : 'auto' });
+      m.appendChild(el('button', { cls: 'back', text: '← ' + c.title, on: function () { S.lesson = null; render(); } }));
+      r.appendChild(el('h2', { text: s[0] + '. ' + s[1] }));
+      r.appendChild(el('p', { cls: 'muted', dir: 'ltr', text: progress(s) }));
+      if (s[8]) r.appendChild(el('p', { cls: 'muted', text: s[8] }));
+      paragraphs(s[6], r);
+      if (s[7]) r.appendChild(el('p', { cls: 'muted' }, [el('b', { text: 'New words: ' }), s[7]]));
+      if (qs.length) {
+        r.appendChild(el('h3', { text: 'Questions' }));
+        var ol = el('ol');
+        qs.forEach(function (q) { ol.appendChild(el('li', { dir: 'auto' }, [q[0], el('em', { cls: 'muted', text: q[1], style: 'display:block' })])); });
+        r.appendChild(ol);
+      }
+      r.appendChild(where(c.file));
+      m.appendChild(r);
+      return;
+    }
+    if (S.open !== null) {
+      var co = l.courses[S.open], body = el('tbody'), finished = co.lessons.filter(function (x) { return x[3]; }).length;
+      m.appendChild(el('button', { cls: 'back', text: '← All courses', on: function () { S.open = null; render(); } }));
+      co.lessons.forEach(function (x, i) {
+        body.appendChild(el('tr', null, [el('td', { text: String(x[0]) }),
+          el('td', null, [el('a', { href: '#', text: x[1], dir: 'auto', on: function (e) { e.preventDefault(); S.lesson = i; render(); window.scrollTo(0, 0); } })]),
+          el('td', { text: progress(x), cls: x[3] ? '' : 'muted' })]));
       });
-      m.appendChild(el('div', { cls: 'card' }, [el('h2', { text: g.title, dir: 'auto' }), el('p', { cls: 'muted', text: g.level + ' · ' + done + ' of ' + g.lessons.length + ' lessons finished' }),
-        el('div', { cls: 'bar' }, [el('i', { style: 'width:' + Math.round(100 * done / g.lessons.length) + '%' })]),
-        el('div', { cls: 'scroll' }, [el('table', null, [el('thead', null, [el('tr', null, [el('th', { text: '#' }), el('th', { text: 'Lesson' }), el('th', { text: 'Progress' })])]), body])])]));
+      var card = el('div', { cls: 'card' }, [el('h2', { text: co.title, dir: 'auto' }),
+        el('p', { cls: 'muted', text: co.level + (co.topic ? ' · ' + co.topic : '') + ' · ' + finished + ' of ' + co.lessons.length + ' lessons finished' })]);
+      if (co.description) card.appendChild(el('p', { text: co.description, dir: 'auto' }));
+      card.appendChild(el('div', { cls: 'bar' }, [el('i', { style: 'width:' + Math.round(100 * finished / Math.max(co.lessons.length, 1)) + '%' })]));
+      card.appendChild(el('div', { cls: 'scroll' }, [el('table', null, [el('thead', null, [el('tr', null, [el('th', { text: '#' }), el('th', { text: 'Lesson' }), el('th', { text: 'Progress' })])]), body])]));
+      card.appendChild(where(co.file));
+      m.appendChild(card);
+      return;
+    }
+    var started = l.courses.filter(function (c) { return c.lessons.some(function (x) { return x[2]; }); }).length;
+    m.appendChild(el('p', { cls: 'muted', text: l.courses.length + ' courses, ' + started + ' started. The progress of every lesson is in course-progress.csv.' }));
+    var list = el('div', { cls: 'list' });
+    l.courses.forEach(function (c, i) {
+      var done = c.lessons.filter(function (x) { return x[3]; }).length;
+      list.appendChild(el('button', { cls: 'item', on: function () { S.open = i; S.lesson = null; render(); window.scrollTo(0, 0); } }, [
+        el('b', { text: c.title, dir: 'auto' }), el('span', { text: c.level + ' · ' + done + ' of ' + c.lessons.length + ' lessons finished' }),
+        el('div', { cls: 'bar' }, [el('i', { style: 'width:' + Math.round(100 * done / Math.max(c.lessons.length, 1)) + '%' })])]));
     });
-    m.appendChild(where('course-progress.csv'));
+    m.appendChild(list);
   }
+
+  function progress(x) { return x[3] ? 'Finished ' + x[3] : x[2] ? x[4] + ' of ' + x[5] + ' steps' : 'Not started'; }
 
   function flashcards(m) {
     var l = L(), states = {}, body = el('tbody');
@@ -407,11 +455,12 @@ svg rect { fill: var(--accent); }
     var tables = el('ul');
     l.tables.forEach(function (t) { tables.appendChild(el('li', null, [fileLink(t)])); });
     var notes = el('ul');
+    l.courses.forEach(function (c) { notes.appendChild(el('li', null, [fileLink(c.file)])); });
     l.books.forEach(function (b) { notes.appendChild(el('li', null, [fileLink(b.file)])); });
     l.videos.forEach(function (v) { notes.appendChild(el('li', null, [fileLink(v.file), ' · ', fileLink(v.file.slice(0, -3) + '.vtt')])); });
     m.appendChild(el('div', { cls: 'card' }, [el('h2', { text: 'In the ' + l.folder + ' folder' }),
       el('p', { cls: 'muted', text: 'Spreadsheets open in LibreOffice, Google Sheets, Numbers or Excel; notes in any text editor or in Obsidian; subtitles in video players such as VLC.' }),
-      el('h3', { text: 'Spreadsheets' }), tables, l.books.length || l.videos.length ? el('h3', { text: 'Notes and subtitles' }) : null, l.books.length || l.videos.length ? notes : null]));
+      el('h3', { text: 'Spreadsheets' }), tables, notes.children.length ? el('h3', { text: 'Notes and subtitles' }) : null, notes.children.length ? notes : null]));
   }
 
   function render() {
