@@ -234,7 +234,10 @@ SOURCE_WEIGHTS["te"] = {"frequencywords": 0.25, "leipzig": 0.55, "wikipedia_sent
 # bringing its politics (opozitë, kuvend, prokuror) into the first thousand over kitchen and family words, as half did.
 SOURCE_ORDER["sq"] = ["frequencywords", "leipzig"]
 BLEND.add("sq")
-SOURCE_WEIGHTS["sq"] = {"frequencywords": 0.9, "leipzig": 0.1}
+# Past the first 5,000 words the subtitles count each word 2 to 5 times, so one stray form (Vora, Goci, irish) outranked words
+# the news write a hundred times (vranët, cungoj, monografi): at three tenths the news rank those first. The list's first
+# 4,900 words are pinned with their courses, so the weights only order what comes after them.
+SOURCE_WEIGHTS["sq"] = {"frequencywords": 0.7, "leipzig": 0.3}
 # Yiddish has no subtitles or news: Leipzig's 30,000 sentences of its Wikipedia alone left a list of 2,800 words. Its articles
 # are counted too, and Tatoeba's 27,000 sentences (150,000 words, YIVO spelling, everyday talk) are a third of the blend.
 SOURCE_ORDER["yi"] = ["leipzig", "wikipedia", "everyday"]
