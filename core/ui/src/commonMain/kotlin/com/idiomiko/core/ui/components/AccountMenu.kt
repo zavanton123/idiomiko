@@ -38,7 +38,7 @@ import com.idiomiko.core.ui.theme.AppText
 
 /**
  * The end of the bars: the avatar when signed in, a person in a circle when not, opening the account menu
- * with the account, the settings, the backups and About, and signing out when signed in.
+ * with the account, the settings, exporting the user's data and About, and signing out when signed in.
  */
 @Composable
 internal fun AccountMenuButton(badge: AccountBadge?, onNavigate: (Route) -> Unit) {
@@ -64,6 +64,7 @@ internal fun AccountMenuButton(badge: AccountBadge?, onNavigate: (Route) -> Unit
             if (badge != null) AppMenuItem(text = { Text(tr("Account")) }, onClick = { open = false; badge.open() })
             else AppMenuItem(text = { Text(tr("Sign in")) }, onClick = { go(Route.Account) })
             AppMenuItem(text = { Text(tr("Settings")) }, onClick = { go(settings) })
+            AppMenuItem(text = { Text(tr("Export my data")) }, onClick = { go(Route.ExportData) }, modifier = Modifier.testTag("account-menu-export"))
             AppMenuItem(text = { Text(tr("About")) }, onClick = { go(Route.About) })
             if (badge != null) {
                 AppDivider()

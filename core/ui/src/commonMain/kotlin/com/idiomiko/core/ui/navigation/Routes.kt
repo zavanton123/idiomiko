@@ -167,6 +167,10 @@ sealed interface Route {
     @Serializable
     data object Backups : Route
 
+    /** All the user's data as files that open without the app: CSV tables, Markdown notes and a page for the browser. */
+    @Serializable
+    data object ExportData : Route
+
     /** The Idiomiko account: signing in, sync, the devices signed in. */
     @Serializable
     data object Account : Route

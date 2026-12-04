@@ -84,7 +84,7 @@ class SettingsSidebarTest {
         val visited = mutableListOf<Route>()
         setContent { MaterialTheme { ProvideWindowWidth { Page(SettingsSection.CLEAR_DATA, onNavigate = { visited += it }) } } }
         assertEquals(
-            listOf("General", "Languages", "Goals", "Flashcards", "Vocabulary", "Hotkeys", "Speech", "Playlists", "Translation", "Backups", "Clear data", "Updates", "Experiments"),
+            listOf("General", "Languages", "Goals", "Flashcards", "Vocabulary", "Hotkeys", "Speech", "Playlists", "Translation", "Backups", "Export my data", "Clear data", "Updates", "Experiments"),
             SettingsSection.entries.map { it.label },
         )
         onNodeWithTag("settings-section-CLEAR_DATA").assertIsSelected()

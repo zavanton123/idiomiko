@@ -18,13 +18,14 @@ import org.koin.dsl.module
 
 val settingsModule = module {
     viewModel { SettingsViewModel(get()) }
+    viewModel { ExportDataViewModel(get()) }
     viewModel { UpdatesViewModel(get(), getOrNull()) }
     viewModel { PersonalSchedulingViewModel(get(), get()) }
     viewModel { RetentionHelpViewModel(get(), get()) }
     viewModel { DictionaryImportViewModel(get()) }
     viewModel { SpeechViewModel(get(), get(), get(), getOrNull(), get(), get()) }
     viewModel { OfflineTranslationViewModel(get(), get(), get(), get()) }
-    viewModel { BackupViewModel(get(), get()) }
+    viewModel { BackupViewModel(get()) }
     viewModel { ClearDataViewModel(get(), get()) }
     viewModel {
         AccountViewModel(
@@ -66,6 +67,7 @@ fun NavGraphBuilder.settingsGraph(navController: NavController) {
             onRestored = { navController.navigate(Route.Courses) { popUpTo<Route.Courses> { inclusive = true } } },
         )
     }
+    composable<Route.ExportData> { ExportDataScreen(onNavigate = navigate, onBack = { navController.popBackStack() }, viewModel = koinViewModel()) }
     composable<Route.ClearData> {
         ClearDataScreen(
             onNavigate = navigate,

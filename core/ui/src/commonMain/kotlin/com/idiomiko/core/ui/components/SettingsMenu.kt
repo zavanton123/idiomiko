@@ -25,6 +25,7 @@ internal val phoneSettingsPages = listOf(
     MoreEntry("Playlists", AppIcons.NavPlaylists, Route.PlaylistSettings, tag = "Playlist settings"),
     MoreEntry("Translation", AppIcons.MoreTranslation, Route.OfflineTranslation),
     MoreEntry("Backups", AppIcons.MoreBackups, Route.Backups),
+    MoreEntry("Export my data", AppIcons.TableChart, Route.ExportData),
     MoreEntry("Clear data", AppIcons.MoreClearData, Route.ClearData),
     MoreEntry("Updates", AppIcons.Download, Route.Updates),
     MoreEntry("Experiments", AppIcons.MoreExperiments, Route.ExperimentalFeatures),

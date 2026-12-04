@@ -56,6 +56,7 @@ enum class SettingsSection(val label: String, val route: Route, val icon: ImageV
     PLAYLISTS("Playlists", Route.PlaylistSettings, AppIcons.NavPlaylists),
     TRANSLATION("Translation", Route.OfflineTranslation, AppIcons.MoreTranslation),
     BACKUPS("Backups", Route.Backups, AppIcons.MoreBackups),
+    EXPORT_DATA("Export my data", Route.ExportData, AppIcons.TableChart),
     CLEAR_DATA("Clear data", Route.ClearData, AppIcons.MoreClearData),
     UPDATES("Updates", Route.Updates, AppIcons.Download),
     EXPERIMENTS("Experiments", Route.ExperimentalFeatures, AppIcons.MoreExperiments),
