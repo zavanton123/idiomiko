@@ -5,6 +5,7 @@ import app.cash.sqldelight.db.QueryResult
 import app.cash.sqldelight.db.SqlDriver
 import com.idiomiko.core.data.db.DatabaseProvider
 import com.idiomiko.core.data.db.databaseDispatcher
+import com.idiomiko.core.domain.export.ExportProgress
 import com.idiomiko.core.domain.export.ReadableExport
 import com.idiomiko.core.domain.export.ReadableExportRepository
 import com.idiomiko.core.domain.export.ZipWriter
@@ -24,15 +25,21 @@ import kotlin.time.Instant
  */
 class ReadableExportRepositoryImpl(
     private val provider: DatabaseProvider,
+    private val decks: ExportDecks? = null,
     private val clock: Clock = Clock.System,
     private val timeZone: () -> TimeZone = { TimeZone.currentSystemDefault() },
 ) : ReadableExportRepository {
 
-    override suspend fun create(): ReadableExport {
+    override suspend fun create(onProgress: (ExportProgress) -> Unit): ReadableExport {
         val now = clock.now()
         val zone = timeZone()
         val data = read()
-        val files = ExportFiles(data, now, zone).all()
+        // The decks read the database through the app's repositories, so they are made once the snapshot's transaction is over.
+        val made = data.languages.filter { it.flashcards.isNotEmpty() }.mapNotNull { language ->
+            val deck = decks?.deck(language.id) { done, total -> onProgress(ExportProgress(language.name, done, total)) }
+            deck?.let { language.id to it }
+        }.toMap()
+        val files = ExportFiles(data, now, zone, made).all()
         check(files.size <= MAX_ZIP_ENTRIES) { "Too many files for one export: ${files.size}" }
         return ReadableExport(ExportFiles.archiveName(now, zone), ZipWriter.write(files, now.toLocalDateTime(zone)))
     }
@@ -149,7 +156,7 @@ class ReadableExportRepositoryImpl(
         val playlists = driver.rows(3, 
             "SELECT CAST(id AS TEXT), name, description FROM playlists WHERE language_id = $id ORDER BY name COLLATE NOCASE",
         ).map { (playlistId, playlist, description) -> ExportPlaylist(playlist!!, description.orEmpty(), items[playlistId].orEmpty()) }
-        return LanguageData(name, rightToLeft, words, books, videos, courses, flashcards, reviews, practice, wordsRead, listening, playlists)
+        return LanguageData(id, name, rightToLeft, words, books, videos, courses, flashcards, reviews, practice, wordsRead, listening, playlists)
     }
 
     private companion object {
@@ -196,4 +203,9 @@ class ReadableExportRepositoryImpl(
                 QueryResult.Value(buildList { while (cursor.next().value) add((0 until columns).map { cursor.getString(it) }) })
             }, 0).await()
     }
+}
+
+/** A language's flashcards as an Anki package, with audio and progress; null when it has no cards. */
+fun interface ExportDecks {
+    suspend fun deck(languageId: Long, onProgress: (done: Int, total: Int) -> Unit): ByteArray?
 }

@@ -88,6 +88,7 @@ internal class ExportViewer(private val files: ExportFiles) {
                     }
                 }
                 put("tables", JsonArray(ExportFiles.TABLES.map(::JsonPrimitive)))
+                put("deck", files.hasDeck(l))
             }
         }
     }
@@ -422,6 +423,7 @@ svg rect { fill: var(--accent); }
       ['Word', 'State', 'Due', 'Interval', 'Reviews', 'Lapses'].map(function (h) { return el('th', { text: h }); }))]), body])])]);
     if (l.flashcards.length > S.shown) card.appendChild(el('button', { cls: 'pill more', text: 'Show more', on: function () { S.shown += 500; render(); } }));
     card.appendChild(where('flashcards.csv'));
+    if (l.deck) card.appendChild(el('p', { cls: 'muted', dir: 'ltr' }, ['As an Anki deck, with audio and each card\'s progress: ', el('code', { text: l.folder + '/flashcards.apkg' })]));
     m.appendChild(card);
     if (l.reviews.length) {
       var rb = el('tbody');
@@ -458,13 +460,14 @@ svg rect { fill: var(--accent); }
     m.appendChild(el('div', { cls: 'card' }, [el('h2', { text: 'Next to this page' }), top]));
     var tables = el('ul');
     l.tables.forEach(function (t) { tables.appendChild(el('li', null, [fileLink(t)])); });
+    var deck = l.deck ? el('ul', null, [el('li', null, [fileLink('flashcards.apkg'), ' your flashcards with audio and each card\'s progress (in Anki: File → Import)'])]) : null;
     var notes = el('ul');
     l.courses.forEach(function (c) { notes.appendChild(el('li', null, [fileLink(c.file)])); });
     l.books.forEach(function (b) { notes.appendChild(el('li', null, [fileLink(b.file)])); });
     l.videos.forEach(function (v) { notes.appendChild(el('li', null, [fileLink(v.file), ' · ', fileLink(v.file.slice(0, -3) + '.vtt')])); });
     m.appendChild(el('div', { cls: 'card' }, [el('h2', { text: 'In the ' + l.folder + ' folder' }),
       el('p', { cls: 'muted', text: 'Spreadsheets open in LibreOffice, Google Sheets, Numbers or Excel; notes in any text editor or in Obsidian; subtitles in video players such as VLC.' }),
-      el('h3', { text: 'Spreadsheets' }), tables, notes.children.length ? el('h3', { text: 'Notes and subtitles' }) : null, notes.children.length ? notes : null]));
+      el('h3', { text: 'Spreadsheets' }), tables, deck ? el('h3', { text: 'Anki deck' }) : null, deck, notes.children.length ? el('h3', { text: 'Notes and subtitles' }) : null, notes.children.length ? notes : null]));
   }
 
   function render() {

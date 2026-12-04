@@ -6,6 +6,7 @@ import kotlin.time.Instant
 internal class ExportData(val languages: List<LanguageData>)
 
 internal class LanguageData(
+    val id: Long,
     val name: String,
     val rightToLeft: Boolean,
     val words: List<ExportWord>,

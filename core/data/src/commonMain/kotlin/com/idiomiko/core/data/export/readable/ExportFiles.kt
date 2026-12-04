@@ -14,7 +14,13 @@ import kotlin.time.Instant
  * with its CSV tables, its books as Markdown notes and its videos as Markdown transcripts with WebVTT subtitles.
  * Times are local to [zone], written "2026-12-04 14:03" so spreadsheets read them as dates.
  */
-internal class ExportFiles(private val data: ExportData, private val now: Instant, private val zone: TimeZone) {
+internal class ExportFiles(
+    private val data: ExportData,
+    private val now: Instant,
+    private val zone: TimeZone,
+    /** Each language's Anki deck, by language id. */
+    private val decks: Map<Long, ByteArray> = emptyMap(),
+) {
 
     private val root = "Idiomiko export ${date(now)}"
 
@@ -59,6 +65,7 @@ internal class ExportFiles(private val data: ExportData, private val now: Instan
         add("$folder/daily-activity.csv" to Csv.write(ACTIVITY_COLUMNS, activity(language).map(::activityRow)))
         add("$folder/course-progress.csv" to Csv.write(LESSON_COLUMNS, language.courses.flatMap { c -> c.lessons.map { lessonRow(c, it) } }))
         add("$folder/playlists.csv" to Csv.write(PLAYLIST_COLUMNS, language.playlists.flatMap(::playlistRows)))
+        decks[language.id]?.let { add("$folder/$DECK" to it) }
         language.courses.forEachIndexed { i, course ->
             add("$folder/Courses/${place.courses[i]}.md" to courseNote(course, language.name).encodeToByteArray())
         }
@@ -206,6 +213,8 @@ internal class ExportFiles(private val data: ExportData, private val now: Instan
 
     internal val exportedAt: String get() = time(now)
 
+    internal fun hasDeck(language: LanguageData): Boolean = language.id in decks
+
     private fun summary(): String = buildString {
         append("# Idiomiko summary\n\nExported ${time(now)}.\n\n")
         if (data.languages.isEmpty()) {
@@ -258,6 +267,9 @@ internal class ExportFiles(private val data: ExportData, private val now: Instan
     companion object {
         /** The page that shows the export in a browser. */
         const val VIEWER = "Open me.html"
+
+        /** A language's flashcards as an Anki deck. */
+        const val DECK = "flashcards.apkg"
 
         /** The CSV tables of each language folder, in the order the README lists them. */
         val TABLES = listOf(
@@ -334,6 +346,8 @@ internal class ExportFiles(private val data: ExportData, private val now: Instan
               - `words.csv`: your words, their status, translation, reading, parent words and example sentence.
               - `flashcards.csv`: your flashcards and when each is due next.
               - `flashcard-reviews.csv`: every flashcard review, with your answer.
+              - `flashcards.apkg`: your flashcards as an Anki deck, with audio, each card's progress and every
+                review, so Anki picks up where you left off. In Anki choose File → Import.
               - `practice.csv`: how you did in word practice.
               - `daily-activity.csv`: each day's words read, minutes listened, words added and flashcard reviews.
               - `course-progress.csv`: every lesson of every course, and how far you got.

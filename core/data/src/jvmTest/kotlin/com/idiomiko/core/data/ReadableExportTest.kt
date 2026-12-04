@@ -48,7 +48,7 @@ class ReadableExportTest {
         val terms = TermRepositoryImpl(provider)
         val service = TermService(terms, languages)
         val settings = SettingsRepositoryImpl(MapSettings())
-        val export = ReadableExportRepositoryImpl(provider, Fixed(Instant.parse("2026-12-04T14:03:00Z")), timeZone = { TimeZone.UTC })
+        val export = ReadableExportRepositoryImpl(provider, clock = Fixed(Instant.parse("2026-12-04T14:03:00Z")), timeZone = { TimeZone.UTC })
     }
 
     private fun unzip(bytes: ByteArray): Map<String, String> = buildMap {
@@ -74,7 +74,7 @@ class ReadableExportTest {
         val flashcards = FlashcardService(FlashcardRepositoryImpl(env.provider), env.terms, env.settings)
         flashcards.answer(flashcards.next(portuguese).card!!, Rating.GOOD)
 
-        val export = env.export.create()
+        val export = env.export.create {}
         assertEquals("idiomiko-export-2026-12-04_14-03", export.name)
         val files = unzip(export.bytes)
         val root = "Idiomiko export 2026-12-04"
@@ -124,7 +124,7 @@ class ReadableExportTest {
             0,
         ).await()
 
-        val files = unzip(env.export.create().bytes)
+        val files = unzip(env.export.create {}.bytes)
         val root = "Idiomiko export 2026-12-04/Portuguese"
         assertEquals(
             setOf("$root/Courses/Primeiros passos.md", "$root/Courses/A vida na cidade.md", "$root/Courses/Histórias curtas.md"),
@@ -157,7 +157,7 @@ class ReadableExportTest {
         val title = "</script><script>alert(1)</script>"
         BookService(env.books, env.languages).create(BookDraft(languageId = portuguese, title = title, text = "Um <b>texto</b> com o lobo."))
         env.service.save(env.service.findOrNew(portuguese, "lobo").copy(status = TermStatus.NEW_1, statusExplicitlySet = true, translation = "wolf"))
-        val html = unzip(env.export.create().bytes).getValue("Idiomiko export 2026-12-04/Open me.html")
+        val html = unzip(env.export.create {}.bytes).getValue("Idiomiko export 2026-12-04/Open me.html")
         System.getenv("READABLE_EXPORT_SAMPLE")?.let { File(it).writeText(html) }
         assertEquals(2, html.split("</script>").size - 1, "only the page's own two scripts close")
         assertFalse(html.contains("<b>texto"), "text from books goes in as data, never as markup")
@@ -167,8 +167,34 @@ class ReadableExportTest {
     }
 
     @Test
+    fun eachLanguageWithFlashcardsGetsItsAnkiDeck() = runBlocking<Unit> {
+        val env = Env()
+        val portuguese = env.languages.save(Language(name = "Portuguese"))
+        val german = env.languages.save(Language(name = "German"))
+        env.service.save(env.service.findOrNew(portuguese, "lobo").copy(status = TermStatus.NEW_1, statusExplicitlySet = true, translation = "wolf"), sentence = "O lobo dorme.")
+        env.service.save(env.service.findOrNew(german, "Hund").copy(status = TermStatus.WELL_KNOWN, statusExplicitlySet = true))
+        val flashcards = FlashcardService(FlashcardRepositoryImpl(env.provider), env.terms, env.settings)
+        flashcards.answer(flashcards.next(portuguese).card!!, Rating.GOOD)
+        val asked = mutableListOf<Long>()
+        val export = ReadableExportRepositoryImpl(
+            env.provider,
+            decks = { id, progress -> asked += id; progress(1, 1); "APKG $id".encodeToByteArray() },
+            clock = Fixed(Instant.parse("2026-12-04T14:03:00Z")),
+            timeZone = { TimeZone.UTC },
+        )
+        val seen = mutableListOf<String>()
+        val files = unzip(export.create { seen += "${it.language} ${it.done}/${it.total}" }.bytes)
+        assertEquals(listOf(portuguese), asked, "German has words but no flashcards")
+        assertEquals(listOf("Portuguese 1/1"), seen)
+        assertEquals("APKG $portuguese", files.getValue("Idiomiko export 2026-12-04/Portuguese/flashcards.apkg"))
+        assertFalse("Idiomiko export 2026-12-04/German/flashcards.apkg" in files)
+        assertTrue(files.getValue("Idiomiko export 2026-12-04/Open me.html").contains("\"deck\":true"))
+        assertTrue(files.getValue("Idiomiko export 2026-12-04/README.md").contains("`flashcards.apkg`"))
+    }
+
+    @Test
     fun nothingToExportStillMakesTheReadmeAndSummary() = runBlocking<Unit> {
-        val files = unzip(Env().export.create().bytes)
+        val files = unzip(Env().export.create {}.bytes)
         assertEquals(
             setOf("Idiomiko export 2026-12-04/README.md", "Idiomiko export 2026-12-04/Summary.md", "Idiomiko export 2026-12-04/Open me.html"),
             files.keys,

@@ -23,6 +23,7 @@ import androidx.lifecycle.ViewModel
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.lifecycle.viewModelScope
 import co.touchlab.kermit.Logger
+import com.idiomiko.core.domain.export.ExportProgress
 import com.idiomiko.core.domain.export.ReadableExportRepository
 import com.idiomiko.core.ui.components.AppCard
 import com.idiomiko.core.ui.components.AppIcons
@@ -54,6 +55,8 @@ import kotlinx.coroutines.launch
 
 data class ExportDataState(
     val working: Boolean = false,
+    /** The Anki deck being made, while one is. */
+    val progress: ExportProgress? = null,
     /** How the last export went, shown for a moment. */
     val message: String? = null,
     val error: String? = null,
@@ -69,14 +72,15 @@ class ExportDataViewModel(private val readable: ReadableExportRepository) : View
         _state.update { it.copy(working = true, error = null) }
         viewModelScope.launch {
             try {
-                val export = readable.create()
+                val export = readable.create { progress -> _state.update { it.copy(progress = progress) } }
+                _state.update { it.copy(progress = null) }
                 val saved = saveBinaryFile(export.name, "zip", export.bytes)
                 _state.update { it.copy(working = false, message = if (saved) tr("Data exported") else null) }
             } catch (e: CancellationException) {
                 throw e
             } catch (e: Exception) {
                 Logger.w(e) { "Export failed" }
-                _state.update { it.copy(working = false, error = tr("Could not export your data: {0}", e.message ?: e::class.simpleName.orEmpty())) }
+                _state.update { it.copy(working = false, progress = null, error = tr("Could not export your data: {0}", e.message ?: e::class.simpleName.orEmpty())) }
             }
         }
     }
@@ -87,6 +91,7 @@ class ExportDataViewModel(private val readable: ReadableExportRepository) : View
 /** What the export holds: the icon, the kind of file, and what is in it. */
 private val CONTENTS = listOf(
     Triple(AppIcons.TableChart, "Spreadsheets (CSV)", "Your words, flashcards, reviews, daily activity, course progress and playlists. They open in LibreOffice, Google Sheets, Numbers or Excel."),
+    Triple(AppIcons.Flashcards, "Anki deck", "Your flashcards with audio, each card's progress and every review, ready to import into Anki."),
     Triple(AppIcons.Description, "Notes (Markdown)", "Every course, book and video transcript on this device, read or not. They open in any text editor, or as a vault in Obsidian."),
     Triple(AppIcons.Explore, "A page for your browser", "\"Open me.html\" shows all of it: search your words, read your texts, see your progress. It works offline."),
 )
@@ -132,9 +137,14 @@ private fun ExportCardContent(state: ExportDataState, viewModel: ExportDataViewM
     Column(verticalArrangement = Arrangement.spacedBy(AppSpacing.l)) {
         for ((icon, title, text) in CONTENTS) ContentRow(icon, tr(title), tr(text))
         if (state.working) {
+            val progress = state.progress
             Column(Modifier.fillMaxWidth()) {
-                Text(tr("Exporting your data") + "…", style = MaterialTheme.typography.bodyMedium)
-                AppProgressBar(null, Modifier.padding(top = AppSpacing.s))
+                Text(
+                    if (progress == null) tr("Exporting your data") + "…"
+                    else tr("Making the Anki deck for {0}: {1} of {2} cards", tr(progress.language), progress.done.toString(), progress.total.toString()),
+                    style = MaterialTheme.typography.bodyMedium,
+                )
+                AppProgressBar(progress?.let { it.done.toFloat() / it.total.coerceAtLeast(1) }, Modifier.padding(top = AppSpacing.s))
             }
         }
         state.error?.let { InfoBanner(it, tint = colors.error, icon = Icons.Default.Warning) }

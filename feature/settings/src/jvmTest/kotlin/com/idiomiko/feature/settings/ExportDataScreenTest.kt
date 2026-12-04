@@ -11,7 +11,9 @@ import androidx.compose.ui.test.onNodeWithTag
 import androidx.compose.ui.test.performClick
 import androidx.compose.ui.test.runDesktopComposeUiTest
 import com.idiomiko.core.data.settings.SettingsRepositoryImpl
+import com.idiomiko.core.domain.export.ExportProgress
 import com.idiomiko.core.domain.export.ReadableExportRepository
+import kotlinx.coroutines.awaitCancellation
 import com.russhwolf.settings.MapSettings
 import java.io.File
 import javax.imageio.ImageIO
@@ -25,7 +27,7 @@ class ExportDataScreenTest {
     @Test
     fun thePageSaysWhatTheExportHoldsAndReportsAFailure() = runDesktopComposeUiTest(width = 1586, height = 1000) {
         val settings = SettingsRepositoryImpl(MapSettings())
-        val failing = ReadableExportRepository { error("disk is full") }
+        val failing = ReadableExportRepository { _ -> error("disk is full") }
         setContent { Hosted(settings) { ExportDataScreen(onNavigate = {}, onBack = {}, viewModel = ExportDataViewModel(failing)) } }
 
         waitUntil(timeoutMillis = 5_000) { onAllNodes(hasText("Spreadsheets (CSV)")).fetchSemanticsNodes().isNotEmpty() }
@@ -38,9 +40,20 @@ class ExportDataScreenTest {
     }
 
     @Test
+    fun theAnkiDeckBeingMadeShowsHowFarItIs() = runDesktopComposeUiTest(width = 1586, height = 1000) {
+        val settings = SettingsRepositoryImpl(MapSettings())
+        val slow = ReadableExportRepository { progress -> progress(ExportProgress("Portuguese", 120, 400)); awaitCancellation() }
+        setContent { Hosted(settings) { ExportDataScreen(onNavigate = {}, onBack = {}, viewModel = ExportDataViewModel(slow)) } }
+        waitUntil(timeoutMillis = 5_000) { onAllNodes(hasText("Anki deck")).fetchSemanticsNodes().isNotEmpty() }
+        onNodeWithTag("export-my-data").performClick()
+        waitUntil(timeoutMillis = 5_000) { onAllNodes(hasText("Making the Anki deck for Portuguese: 120 of 400 cards")).fetchSemanticsNodes().isNotEmpty() }
+        System.getenv("EXPORT_SCREENSHOT")?.let { save(it.replace(".png", "-deck.png")) }
+    }
+
+    @Test
     fun aPhoneHasThePageWithItsOwnTopBar() = runDesktopComposeUiTest(width = 400, height = 1100) {
         val settings = SettingsRepositoryImpl(MapSettings())
-        setContent { Hosted(settings) { ExportDataScreen(onNavigate = {}, onBack = {}, viewModel = ExportDataViewModel { error("unused") }) } }
+        setContent { Hosted(settings) { ExportDataScreen(onNavigate = {}, onBack = {}, viewModel = ExportDataViewModel { _ -> error("unused") }) } }
         waitUntil(timeoutMillis = 5_000) { onAllNodes(hasText("A page for your browser")).fetchSemanticsNodes().isNotEmpty() }
         onNodeWithTag("export-my-data").assertExists()
         System.getenv("EXPORT_SCREENSHOT")?.let { save(it.replace(".png", "-phone.png")) }

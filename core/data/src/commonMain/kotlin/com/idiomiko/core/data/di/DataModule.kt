@@ -32,6 +32,7 @@ import com.idiomiko.core.domain.playlists.PlaylistService
 import com.idiomiko.core.domain.service.ChineseScriptExamples
 import com.russhwolf.settings.Settings
 import com.idiomiko.core.data.backup.BackupRepositoryImpl
+import com.idiomiko.core.data.export.readable.ExportDecks
 import com.idiomiko.core.data.export.readable.ReadableExportRepositoryImpl
 import com.idiomiko.core.data.bookpack.BookPackRepository
 import com.idiomiko.core.data.coursepack.CoursePackRepository
@@ -202,7 +203,10 @@ val dataModule: Module = module {
     single { SettingsRepositoryImpl(get<Settings>(), get<SecureStore>()) }
     single<SettingsRepository> { get<SettingsRepositoryImpl>() }
     single<BackupRepository> { BackupRepositoryImpl(get(), get(), get()) }
-    single<ReadableExportRepository> { ReadableExportRepositoryImpl(get()) }
+    single<ReadableExportRepository> {
+        val decks = get<AnkiDeckExportService>()
+        ReadableExportRepositoryImpl(get(), ExportDecks { id, progress -> decks.export(id, progress)?.bytes })
+    }
     single {
         val provider = get<DatabaseProvider>()
         val platform = getOrNull<AccountPlatform>()
