@@ -39,7 +39,6 @@ import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import com.idiomiko.core.domain.account.AccountInfo
-import com.idiomiko.core.ui.components.AppDivider
 import com.idiomiko.core.ui.components.AppIcons
 import com.idiomiko.core.ui.components.AppSpinner
 import com.idiomiko.core.ui.components.ButtonTone
@@ -121,7 +120,6 @@ private fun ProfileCard(state: AccountUiState, actions: AccountViewModel?, modif
             if (name != null) Text(email, style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant, textAlign = TextAlign.Center)
             StatusPill(tr("Signed in"), AppAccents.onWash(StatusTints.ok), Modifier.padding(top = AppSpacing.xs).testTag("account-signed-in"))
         }
-        AppDivider()
         if (account != null && !account.emailVerified) ConfirmEmail(state, actions)
         Spacer(Modifier.weight(1f))
         SecondaryButton(
