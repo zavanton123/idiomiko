@@ -1,0 +1,210 @@
+{
+  "id": "af-mini-6600",
+  "rankUpTo": 6600,
+  "level": "C1",
+  "title": "Van die plaas na die tafel",
+  "description": "Ten stories about the road from the land to the plate: pickles and herbs, game and crabs, soil chemistry and moon calendars, a cheesemaker, a family farm's history and a farmers' day in an old hotel.",
+  "topic": "Farm to table",
+  "names": [
+    "Robertson",
+    "Sanet",
+    "Klasie",
+    "Bruwer",
+    "Wynand",
+    "Erwee",
+    "Bloemfontein",
+    "Barend",
+    "Holtzhausen",
+    "Cradock",
+    "Europa",
+    "Asië",
+    "Pole",
+    "Karoo",
+    "Cobus",
+    "Krige",
+    "Gideon",
+    "Uranus",
+    "Calitzdorp",
+    "Duitsland",
+    "Parys",
+    "Nelia",
+    "Mthunzi",
+    "Shezi",
+    "Zodwa",
+    "Durban",
+    "Alet",
+    "Terblanche",
+    "Jacobus",
+    "Labuschagne",
+    "Ficksburg",
+    "Nederland",
+    "Warskou",
+    "Martiens",
+    "Gerrit",
+    "Wilmien",
+    "Theunissen",
+    "Bonnievale",
+    "Richmond",
+    "Esmé",
+    "Roux",
+    "Sizwe",
+    "Mbatha",
+    "Skandinawië"
+  ],
+  "lessons": [
+    {
+      "title": "Agurkies vir die winter",
+      "summary": "A farm woman's column about pickling cucumbers in February: her grandmother's recipe with alum, a teacup as the measure, star anise in every jar, why she does not peel them, and the neighbours who helped on the bench on the stoep.",
+      "newWords": [
+        "agurk",
+        "aluin",
+        "steranys",
+        "teekoppie",
+        "afskil",
+        "antisepties",
+        "sitbank",
+        "behulpsaamheid"
+      ],
+      "text": "Elke Februarie, wanneer die agurk op ons plaas by Robertson sy beste gee, word my kombuis 'n klein fabriek. Dan sit ek op die ou sitbank op die stoep, met 'n emmer vol agurke by my voete, en dink aan my ouma. Sy het elke somer honderde bottels ingemaak, en haar resep lê nou, effens vetterig van al die jare, in my laai.\n\nOuma het altyd gesê dat 'n goeie ingemaakte agurk hard moet wees wanneer jy daarin byt. Haar geheim was aluin, 'n wit poeier wat sy by die apteek op die dorp gekoop het. 'n Knippie aluin in die vloeistof hou die agurk ferm. Vandag weet ons dat 'n mens versigtig moet wees met aluin, want te veel daarvan is nie goed vir die maag nie. Ek gebruik dus net 'n baie klein bietjie, of ek sit eerder 'n paar blare van die wingerd in die bottel, wat dieselfde werk doen.\n\nDie vloeistof self is eenvoudig. Ek meet alles met 'n teekoppie, soos Ouma gedoen het: twee teekoppies asyn, een teekoppie water, 'n halwe teekoppie suiker en 'n lepel sout. Die asyn is antisepties; dit keer dat bakterieë in die bottel groei. Daarom hoef 'n mens nie bang te wees dat die agurkies sal bederf nie, solank die bottels skoon is en die deksels styf sit. Ouma het die bottels boonop in kokende water gekook, want sy het niks aan die toeval gelaat nie.\n\nDan kom die kruie. Ouma het mosterdsaad gebruik, maar ek voeg nog iets by: een steranys in elke bottel. Die steranys lyk soos 'n klein bruin ster met agt punte, en dit gee die vloeistof 'n effense smaak van anys. My gaste vra altyd wat die geheim is, en dan wys ek na die steranys wat soos 'n juweel teen die glas lê.\n\nMoet 'n mens die agurke afskil? Nee. As jy die agurk afskil, word hy pap, en dit is die skil wat die kleur en die stywe vleis bewaar. Ek was hulle net onder koue water en sny die punte af. Net vir 'n slaai sal ek 'n groot agurk afskil.\n\nHierdie jaar was die oes so groot dat ek dit nie alleen kon hanteer nie. Toe het my buurman, Klasie Bruwer, met sy vrou en twee dogters opgedaag. Die hele middag het ons saam op die sitbank gesit en gesny, gemeet en gevul. Teen die aand het tagtig bottels op die tafel gestaan. Ek was diep geroer deur hulle behulpsaamheid. Klasie het net gelag en gesê dat behulpsaamheid op die platteland nie 'n deug is nie, maar 'n gewoonte.\n\nVrae:\nWat het Sanet se ouma gebruik om die agurke ferm te hou?\nSy het aluin gebruik, 'n wit poeier wat sy by die apteek gekoop het.\nWaarmee meet Sanet die vloeistof?\nSy meet alles met 'n teekoppie, soos haar ouma gedoen het.\nWaarom bederf die agurkies nie?\nDie asyn is antisepties en keer dat bakterieë in die bottel groei.\nWat sit Sanet in elke bottel wat haar ouma nie gebruik het nie?\nSy sit een steranys in elke bottel.\nWaarom wil sy nie die agurke afskil nie?\nAs sy die agurk afskil, word hy pap, en die skil bewaar die kleur.\nWie het haar met die groot oes gehelp, en hoe het sy gevoel?\nKlasie Bruwer en sy gesin het op die sitbank saam gewerk, en sy was diep geroer deur hulle behulpsaamheid."
+    },
+    {
+      "title": "Van die grond tot op die bord",
+      "summary": "An interview with a chemistry professor who lectures to farmers: selenium in the soil and in sheep, anaemia in piglets, the alkali metals in salt, rhodium and ruthenium that belong in a bakkie and not on a plate, curium and beryllium, a zirconium knife and acetylene on the farm.",
+      "newWords": [
+        "selenium",
+        "anemie",
+        "alkalimetaal",
+        "rodium",
+        "rutenium",
+        "curium",
+        "berillium",
+        "sirkonium",
+        "asetileen"
+      ],
+      "text": "Professor Wynand Erwee doseer chemie aan 'n universiteit in Bloemfontein en gee elke winter 'n gewilde lesing vir boere. Ons het met hom gesels oor die elemente wat van die land af tot op ons bord beland, en oor dié wat daar niks soek nie.\n\nProfessor, waar begin u?\n\"By die grond. Plante neem elemente uit die grond op, diere eet die plante, en ons eet albei. As die grond 'n element kort, kort die kos dit ook. 'n Goeie voorbeeld is selenium. In baie dele van ons land bevat die grond min selenium, en skape wat op sulke weiding wei, kan siek word. Boere gee hulle dan 'n lek met ekstra selenium. Te veel selenium is egter giftig, so dit is 'n fyn balans.\"\n\nEn by mense?\n\"By mense dink ek eerder aan yster. Iemand wat te min yster kry, kan anemie ontwikkel: die bloed dra nie genoeg suurstof nie, en die persoon voel moeg en swak. Klein varkies kry ook maklik anemie, omdat die melk van die sog min yster bevat. Daarom kry hulle in hul eerste week 'n inspuiting met yster.\"\n\nWat van sout?\n\"Natrium en kalium is albei 'n alkalimetaal. In hul suiwer vorm reageer hulle so heftig dat hulle in water sis en selfs ontplof. Maar as sout, of in 'n piesang, is elke alkalimetaal heeltemal veilig. Ons liggaam het hulle nodig vir die senuwees en die spiere.\"\n\nWatter elemente hoort glad nie op die bord nie?\n\"Neem rodium en rutenium. Albei is skaars metale wat saam met platinum voorkom, en ons land myn meer rodium as enige ander land. Rodium sit in die uitlaatpyp van u bakkie en maak die gasse skoner. Rutenium word in elektronika gebruik, en rutenium is net so skaars. Nie een van die twee het 'n plek in ons kos nie. Dan is daar curium, wat nie in die natuur voorkom nie; curium word in 'n laboratorium gemaak en is radioaktief. En berillium is 'n ligte metaal wat in smaragde voorkom, maar die stof van berillium is baie skadelik vir die longe.\"\n\nIs daar 'n element in u eie kombuis wat mense sal verras?\n\"Ja, sirkonium. My vrou se beste mes is van keramiek, en daardie keramiek is 'n verbinding van sirkonium en suurstof. 'n Mes van sirkonium bly lank skerp en roes nooit nie.\"\n\nU noem in u lesings ook asetileen. Hoekom?\n\"Omdat dit op twee maniere op die plaas opduik. Boere sweis hekke met 'n vlam van asetileen en suurstof. Maar in sommige lande word 'n stof wat asetileen afgee, onwettig gebruik om groen vrugte vinniger ryp te maak. Dit is gevaarlik. Koop liewer vrugte wat stadig aan die boom ryp geword het.\"\n\nVrae:\nWaarom gee boere ekstra selenium aan hul skape?\nDie grond in baie dele van die land bevat min selenium, en die skape kan siek word.\nWat gebeur met iemand wat anemie het?\nDie bloed dra nie genoeg suurstof nie, en die persoon voel moeg en swak.\nWatter twee elemente in sout en piesangs is 'n alkalimetaal?\nNatrium en kalium is albei 'n alkalimetaal.\nWaar word rodium gebruik?\nRodium sit in die uitlaatpyp van 'n bakkie en maak die gasse skoner.\nWaarvan is die professor se vrou se mes gemaak?\nDit is van keramiek gemaak, 'n verbinding van sirkonium en suurstof.\nHoe gebruik boere asetileen?\nHulle sweis hekke met 'n vlam van asetileen en suurstof."
+    },
+    {
+      "title": "Wild in plaas van beeste",
+      "summary": "A report from a Karoo game farm that sells venison: cattle descended from the aurochs, a herd of mountain zebras that are never hunted, oribi in the grass, a guide who teaches hunters ballistics, waste products turned into compost, and a drive past a shepherd's tree, an antlion, a kori bustard and a serval.",
+      "newWords": [
+        "oeros",
+        "bergkwagga",
+        "oorbietjie",
+        "ballistiek",
+        "afvalproduk",
+        "witgat",
+        "mierleeu",
+        "gompou",
+        "tierboskat"
+      ],
+      "text": "Toe Barend Holtzhausen se pa die plaas naby Cradock in 1985 gekoop het, het daar net beeste geloop. Vandag wei daar bergkwaggas, koedoes en springbokke, en Barend verkoop wildsvleis aan restaurante en slaghuise. \"Beeste is wonderlike diere,\" sê hy, \"maar hulle is nie vir hierdie droë berge gemaak nie.\"\n\nHy vertel dat al ons beeste van die oeros afstam, 'n groot wilde bees wat eens deur die woude van Europa en Asië geloop het. Die laaste oeros het in 1627 in 'n woud naby Warskou gesterf. \"Die oeros het in nat woude gewei,\" sê Barend. \"Ons Karoo is iets heeltemal anders. Wild hoort hier.\"\n\nDie trots van die plaas is 'n trop van veertig bergkwaggas. Die bergkwagga was in die vorige eeu byna uitgesterf, en Barend jag hulle nooit nie; hy hou hulle net omdat hulle hier tuis is. Vleis kom eerder van springbokke en koedoes. In die lang gras op die rante leef ook 'n paar oorbietjies, klein bokkies wat stil lê wanneer gevaar naderkom. Barend wys trots na 'n oorbietjie waarvan net die ore bo die gras uitsteek.\n\nJag op die plaas word streng beheer. Cobus Krige, wat al twintig jaar lank jagters op die plaas begelei, sê dat 'n goeie jagter meer van ballistiek moet weet as van gewere. \"Ballistiek is die wetenskap van hoe 'n koeël vlieg en wat dit doen wanneer dit tref. As jy jou ballistiek ken, skiet jy een keer, en die dier ly nie.\" Elke nuwe jagter moet eers op 'n teiken oefen voordat hy die veld in mag gaan.\n\nWat van die res van die dier? Niks gaan verlore nie. Die velle word gelooi, en elke afvalproduk van die slagplaas, soos bene en ingewande, word kompos vir die groentetuin. \"Op 'n plaas is een man se afvalproduk 'n ander man se kunsmis,\" sê Barend.\n\nOns ry met die bakkie deur die veld. By 'n groot witgat hou Barend stil. Die witgat is 'n boom met 'n spierwit stam, en in die ou dae het mense sy wortels gebrand en gemaal om 'n soort koffie te maak. In die sand onder die boom is klein tregters. \"Daar woon 'n mierleeu,\" sê hy. Die larwe van die mierleeu lê onder in die tregter en wag vir 'n mier wat inval.\n\nLater sien ons 'n gompou, een van die swaarste voëls wat kan vlieg, wat stadig deur die gras stap. Die gompou is beskerm, en niemand mag hom skiet nie. Teen skemer glip 'n tierboskat oor die pad, met sy lang bene en sy gevlekte vel. \"Die tierboskat vang muise en rotte,\" sê Barend. \"Hy werk vir my verniet.\"\n\nVrae:\nVan watter dier stam ons beeste af?\nAl ons beeste stam van die oeros af, 'n groot wilde bees uit Europa en Asië.\nWaarom jag Barend nie die bergkwaggas nie?\nDie bergkwagga was byna uitgesterf, en hy hou hulle net omdat hulle daar tuis is.\nWat is ballistiek, volgens Cobus Krige?\nBallistiek is die wetenskap van hoe 'n koeël vlieg en wat dit doen wanneer dit tref.\nWat gebeur met elke afvalproduk van die slagplaas?\nBene en ingewande word kompos vir die groentetuin.\nWaarvoor het mense vroeër die wortels van die witgat gebruik?\nHulle het die wortels gebrand en gemaal om 'n soort koffie te maak.\nWaarom is Barend bly oor die tierboskat?\nDie tierboskat vang muise en rotte, en hy werk verniet."
+    },
+    {
+      "title": "Plant volgens die maan?",
+      "summary": "A columnist weighs her neighbour's habit of sowing by a moon calendar: a calendar made by an astrologer that even mentions an ice giant, the moon's apogee, an agronomist's view and the value of meteorology, and a landslide on a field of lupins that had to do with drainage, not the moon.",
+      "newWords": [
+        "astroloog",
+        "ysreus",
+        "apogeum",
+        "agronomies",
+        "meteorologie",
+        "aardverskuiwing",
+        "lupien",
+        "voedselgewas",
+        "afwatering"
+      ],
+      "text": "My buurman, Gideon, plant al veertig jaar volgens die maan. In sy kombuis hang 'n kalender wat sê op watter dae hy wortels moet saai en op watter dae blare. Ek het dit lank as bygeloof beskou, maar hierdie winter het ek besluit om die saak eerlik van albei kante te bekyk.\n\nGideon se kalender is deur 'n astroloog saamgestel, nie deur 'n wetenskaplike nie. Die astroloog kyk nie net na die maan nie, maar ook na die planete. Daar staan selfs dat 'n mens nie moet saai wanneer Uranus, 'n ysreus in die buitenste deel van ons sonnestelsel, in 'n sekere sterreteken staan nie. 'n Ysreus is so ver weg dat sy swaartekrag op my groentebedding feitlik niks beteken nie.\n\nDie maan is 'n ander saak. Die maan beweeg nie in 'n sirkel om die aarde nie, maar in 'n ellips. Wanneer hy by sy apogeum is, die punt waar hy die verste van die aarde af is, trek hy die swakste aan die see, en die getye is kleiner. Gideon glo dat die sap in plante ook stadiger beweeg wanneer die maan by sy apogeum is, en dat hy dan nie moet saai nie. Ek kon egter geen agronomiese studie vind wat dit bewys nie.\n\nEk het met 'n kennis by die landboukollege gepraat. Uit 'n agronomiese oogpunt, sê sy, is die belangrikste dinge die grond, die water en die weer. Vir die weer het ons meteorologie, die wetenskap van die lug, die wind en die wolke, en die voorspellings van die meteorologie is vandag baie beter as enige kalender.\n\nWat my uiteindelik oortuig het, was die water. Verlede winter het swaar reën ons berghang laat wegspoel. 'n Klein aardverskuiwing het Gideon se land met lupiene onder modder begrawe. Die lupien is hier 'n belangrike gewas: dit voed die grond met stikstof, en die sade is veevoer. In die lande rondom die Middellandse See is die lupien al eeue lank ook 'n voedselgewas vir mense.\n\nDie aardverskuiwing het nie gebeur omdat Gideon op die verkeerde dag geplant het nie, maar omdat die afwatering op die helling swak was. Goeie afwatering, met slote wat die water stadig weglei, keer dat die grond te nat word en begin gly. Ná die aardverskuiwing het Gideon en sy seuns nuwe slote gegrawe, en hierdie winter het die lupiene mooi gestaan.\n\nMy slotsom? As die kalender Gideon help om sy werk te beplan, doen dit geen skade nie. Maar 'n voedselgewas soos koring of lupiene vra in die eerste plek goeie grond, goeie afwatering en 'n oor vir die meteorologie, nie 'n astroloog nie. Gideon stem nie saam nie, maar hy het my genooi om volgende jaar saam met hom te plant: hy op sy dae, en ek op myne.\n\nVrae:\nWie het Gideon se kalender saamgestel?\n'n Astroloog het die kalender saamgestel, nie 'n wetenskaplike nie.\nWaarom glo die skrywer nie dat 'n ysreus haar tuin beïnvloed nie?\n'n Ysreus is so ver weg dat sy swaartekrag op haar groentebedding feitlik niks beteken nie.\nWat is die maan se apogeum?\nDit is die punt waar die maan die verste van die aarde af is.\nWaarop let die kennis by die landboukollege wanneer sy saai?\nSy let op die grond, die water en die voorspellings van die meteorologie.\nWaarom het die aardverskuiwing gebeur?\nDie afwatering op die helling was swak, en die grond het te nat geword.\nWaarvoor word die lupien gebruik?\nDit voed die grond met stikstof, die sade is veevoer, en op sommige plekke is dit 'n voedselgewas vir mense."
+    },
+    {
+      "title": "Die apteek in die tuin",
+      "summary": "A herb grower's column on plants that heal and harm: willow bark and aspirin, the same firm that once sold heroin as a cough syrup, arnica for the skin only, wormwood and the drink absinthe, arum lily roots cooked for pigs, and shielding herbs from frost.",
+      "newWords": [
+        "wilg",
+        "heroïne",
+        "arnika",
+        "afraai",
+        "absint",
+        "aronskelk",
+        "afskerm"
+      ],
+      "text": "Mense wat by my kruietuin buite Calitzdorp kom kuier, wil gewoonlik twee dinge weet: watter plante genees, en watter plante gevaarlik is. Die eerlike antwoord is dat dit dikwels dieselfde plante is.\n\nBegin by die wilg langs ons dam. Die ou Grieke het reeds geweet dat die bas van die wilg pyn verlig. In die negentiende eeu het chemici die werkende stof uit die wilg gehaal en dit later verander tot aspirien, wat in 1899 in Duitsland op die mark gekom het. Daardie selfde firma het 'n jaar vroeër nog 'n middel verkoop, as stroop teen hoes: heroïne. Destyds het niemand besef hoe verslawend heroïne is nie. Vandag is heroïne een van die gevaarlikste dwelms ter wêreld. Die verhaal herinner ons daaraan dat \"natuurlik\" en \"veilig\" nie dieselfde woord is nie.\n\nArnika groei in my tuin in 'n koel hoekie. Ek maak 'n salf van die geel blomme, en baie boere smeer dit op 'n kneusplek of 'n stywe spier. Ek wil egter almal afraai om arnika te drink of te eet: die plant is giftig vir die maag en die hart. Arnika is vir die vel, nooit vir die mond nie.\n\nDan is daar absint, die grys bossie met die bitter reuk. Boere het absint vroeër tussen die beddings geplant om insekte weg te hou, en 'n takkie in 'n sak meel hou kewers weg. Van dieselfde plant word die groen drank gemaak wat honderd jaar gelede in Parys so gewild was, en wat ook absint heet. Ek sal elke gas afraai wat dit self wil stook, want die olie van die plant is sterk en in groot hoeveelhede gevaarlik.\n\nDie aronskelk, wat in die vleie op die plaas groei, lyk onskuldig met sy wit kelk. Ons grootouers het die wortels van die aronskelk vir die varke gekook, en die varke het dit geniet. Maar 'n rou aronskelk brand die mond en die keel; daarom moet 'n mens die wortels eers deeglik kook. Varkblom is nie verniet sy tweede naam nie.\n\nIn die winter moet ek my kruie teen die ryp afskerm. Ek span skadunet oor die beddings en plant die gevoelige kruie teen die muur, waar ek hulle maklik kan afskerm. Die wilg langs die dam help ook, want sy takke breek die koue wind uit die ooste.\n\nMy raad aan besoekers is eenvoudig: leer elke plant ken voordat jy hom pluk, en vra iemand wat weet. Die tuin is 'n apteek, maar 'n apteek sonder etikette.\n\nVrae:\nWatter medisyne kom oorspronklik van die bas van die wilg?\nAspirien kom van die werkende stof in die bas van die wilg.\nHoe is heroïne aanvanklik verkoop?\nHeroïne is as stroop teen hoes verkoop, omdat niemand besef het hoe verslawend dit is nie.\nWaarom sal Nelia almal afraai om arnika te drink?\nDie plant is giftig vir die maag en die hart; arnika is net vir die vel.\nWaarvoor het boere absint tussen die beddings geplant?\nHulle het dit geplant om insekte weg te hou.\nWat het ons grootouers met die wortels van die aronskelk gedoen?\nHulle het die wortels vir die varke gekook.\nHoe kan Nelia haar kruie teen die ryp afskerm?\nSy span skadunet oor die beddings en plant die gevoelige kruie teen die muur."
+    },
+    {
+      "title": "Krappe uit die moeras",
+      "summary": "A profile of a crab fisherman on the north coast of KwaZulu-Natal: his boat at the jetty at dawn, the mangrove swamp where the mud crabs live, a marabou stork and a hamerkop on the mud banks, and his daughter, a bacteriology student, who tests the water for bacteria and amoebas after an old pipe spews sewage into the river.",
+      "newWords": [
+        "aanlêplek",
+        "wortelboommoeras",
+        "maraboe",
+        "hamerkop",
+        "bakteriologie",
+        "amebe",
+        "spu"
+      ],
+      "text": "Elke oggend om 05:00 stoot Mthunzi Shezi sy klein boot van die ou aanlêplek by die mond van die rivier af. Die aanlêplek is van hout en staan skeef, maar dit is al dertig jaar lank sy werkplek. Teen 06:00 is hy al diep in die wortelboommoeras, waar hy krappe vang vir die restaurante aan die kus.\n\n'n Wortelboommoeras is 'n moeras waar bome met hul wortels in sout water staan. Die wortels steek soos vingers uit die modder, en tussen daardie wortels woon die krappe. \"Die wortelboommoeras is die plek waar die see se kinders grootword,\" sê Mthunzi. \"Baie visse en krappe word hier gebore. As die moeras sterf, sterf die see ook.\" Hy hou net die groot manlike krappe en gooi die wyfies terug.\n\nOp die oewer staan 'n maraboe, 'n groot voël met 'n kaal kop en 'n lang snawel. Die maraboe eet amper alles: vis, afval en selfs dooie diere. \"Hy is lelik, maar hy hou die plek skoon,\" lag Mthunzi. 'n Entjie verder staan 'n hamerkop in die vlak water. Die hamerkop is 'n bruin voël met 'n kop wat soos 'n hamer lyk, en hy soek paddas en klein visse. Mthunzi se ouma het geglo dat 'n hamerkop ongeluk bring as hy oor jou huis vlieg, maar Mthunzi sien hom elke dag en is nog altyd gelukkig.\n\nSy dogter, Zodwa, studeer bakteriologie aan die universiteit in Durban. Elke maand neem sy monsters van die water in die moeras en ondersoek dit by die universiteit. Die restaurante wil weet dat die krappe veilig is, en Zodwa se bakteriologie gee hulle die antwoord. Sy soek na bakterieë uit die toilette van die dorp, maar ook na die amebe, 'n klein lewende wese van net een sel wat in vuil water leef en 'n ernstige siekte van die maag kan veroorsaak. Onder die mikroskoop lyk 'n amebe soos 'n klein grys kol wat voortdurend van vorm verander.\n\nDie grootste gevaar kom van die dorp hoër op aan die rivier. Ná swaar reën spu 'n ou pyp vuil water uit die dorp se toilette in die rivier. Verlede jaar het Zodwa ná so 'n storm soveel bakterieë in die water gekry dat Mthunzi twee weke lank nie kon vang nie. Sy het foto's geneem van die pyp wat bruin water spu en dit aan die munisipaliteit gestuur. Die pyp word nou vervang.\n\nTeen 10:00 is Mthunzi terug by die aanlêplek, met twee mandjies vol krappe. Om 12:00 lê die eerste krap al op 'n bord in 'n restaurant, met botter, knoffel en suurlemoen.\n\nVrae:\nWaar vertrek Mthunzi elke oggend?\nHy vertrek van die ou aanlêplek by die mond van die rivier.\nWat is 'n wortelboommoeras?\nDit is 'n moeras waar bome met hul wortels in sout water staan.\nWaarom hou Mthunzi van die maraboe?\nDie maraboe eet amper alles en hou die plek skoon.\nWat soek die hamerkop in die vlak water?\nDie hamerkop soek paddas en klein visse.\nWaarom toets Zodwa die water vir 'n amebe?\n'n Amebe leef in vuil water en kan 'n ernstige siekte van die maag veroorsaak.\nWat gebeur ná swaar reën?\n'n Ou pyp spu vuil water uit die dorp se toilette in die rivier."
+    },
+    {
+      "title": "Die kis op die solder",
+      "summary": "A genealogist helps a farmer trace his family: a locked chest in the attic that a locksmith opens, a gold coin from 1898, a portrait of a burgomaster in ermine, a missionary who saw his work as an apostleship, an induna who helped him, and a grandfather who wrote regional literature.",
+      "newWords": [
+        "genealoog",
+        "telg",
+        "slotmaker",
+        "goudstuk",
+        "hermelyn",
+        "apostelskap",
+        "indoena",
+        "kontreikuns",
+        "besien"
+      ],
+      "text": "Alet Terblanche is 'n genealoog: sy help mense om hulle stamboom op te spoor. Die meeste van haar werk gebeur in argiewe en op die internet, maar soms moet 'n genealoog op 'n solder klim. Dit het met haar jongste kliënt gebeur.\n\nJacobus Labuschagne boer met mielies en skape naby Ficksburg, op 'n plaas wat al vyf geslagte in die familie is. Hy is die laaste telg van sy tak van die familie, en hy wou weet waar hy vandaan kom voordat al die ou mense dood is. Op die solder van die opstal het hy 'n swaar houtkis gekry wat al dekades lank toegesluit was. Niemand het geweet waar die sleutel is nie.\n\nHulle het 'n slotmaker van die dorp laat kom. Die slotmaker het die ou slot versigtig bekyk, want Alet wou nie hê dat die kis beskadig word nie. Ná 'n halfuur het die deksel oopgegaan. \"In veertig jaar as slotmaker het ek nog nooit so 'n mooi slot gesien nie,\" het hy gesê.\n\nBo-op in die kis het 'n goudstuk gelê, 'n goue pond uit 1898, toegedraai in 'n sakdoek. Iemand het die goudstuk duidelik as 'n aandenking bewaar, nie as geld nie. Daaronder was 'n ingeraamde portret van 'n man in 'n swaar mantel met 'n kraag van hermelyn. Alet het die portret lank besien. Hermelyn, die wit pels met die swart puntjies, is vroeër veral deur konings, edelmanne en burgemeesters gedra. Die man was 'n burgemeester in Nederland in die sewentiende eeu, en hy was 'n voorvader van Jacobus.\n\nDie belangrikste vonds was 'n dagboek uit 1860. Dit het behoort aan 'n sendeling wat aan die rivier gewoon en gewerk het. Hy het sy werk as 'n apostelskap beskou, 'n roeping wat hy van God self ontvang het. In die dagboek skryf hy oor sy apostelskap, maar ook oor sy honger en sy siek kinders. Hy skryf met groot respek oor die indoena van die plaaslike hoofman. Die indoena het die sendeling gehelp om sy eerste huis te bou, en sonder die indoena sou die gesin die eerste winter nie oorleef het nie.\n\nOnder in die kis was 'n stapel ou tydskrifte. Jacobus se oupagrootjie het kort verhale geskryf oor die mense en die plase van die omgewing, en die tydskrifte het hulle gepubliseer. Alet noem dit kontreikuns: stories waarin die streek self die hoofkarakter is. Vandag lees min mense sulke kontreikuns, maar vir Jacobus was elke verhaal 'n venster op sy eie plaas.\n\nAlet het elke bladsy van die dagboek besien en afgeneem. \"'n Stamboom is meer as name en datums,\" het sy aan Jacobus gesê. \"Dit is mense wat honger gehad het, gelag het en geskryf het.\"\n\nVrae:\nWat doen 'n genealoog?\n'n Genealoog help mense om hulle stamboom op te spoor.\nWaarom wou Jacobus sy familiegeskiedenis ken?\nHy is die laaste telg van sy tak, en hy wou weet waar hy vandaan kom.\nWie het die kis oopgemaak?\n'n Slotmaker van die dorp het die kis oopgemaak.\nWat het bo-op in die kis gelê?\n'n Goudstuk, 'n goue pond uit 1898, het bo-op gelê.\nHoe het die sendeling sy werk beskou?\nHy het sy werk as 'n apostelskap beskou, 'n roeping van God.\nWie het die sendeling gehelp om sy eerste huis te bou?\nDie indoena van die plaaslike hoofman het hom gehelp."
+    },
+    {
+      "title": "Martiens se winter",
+      "summary": "A mother on a dairy farm keeps a diary of one winter with her six-year-old son: a lost milk tooth and the piggy bank, a snowman, his fear of the bogeyman in the milking shed, speech therapy in town, a toad in the dam, a library book about the blind olm, and his dream of becoming a train driver.",
+      "newWords": [
+        "melktand",
+        "spaarvark",
+        "sneeuman",
+        "paaiboelie",
+        "spraakterapie",
+        "breinaktiwiteit",
+        "skurwepadda",
+        "olm",
+        "treindrywer"
+      ],
+      "text": "Maandag, 3 Junie\nMartiens het vanoggend sy eerste melktand verloor, in 'n stuk beskuit. Hy het die melktand in 'n vuurhoutjiedosie onder sy kussing gesit, en Gerrit het vanaand 'n muntstuk daar gelos. Martiens het dit dadelik in sy spaarvark gedruk. Die spaarvark is 'n pienk vark van klei wat sy ouma vir hom gegee het, en hy skud dit elke dag om te hoor hoe vol dit is.\n\nDonderdag, 13 Junie\nSneeu! Vir die eerste keer in vyf jaar het die berge agter die melkstal wit geword. Ons het ná ontbyt 'n sneeuman gebou, met 'n wortel as neus en twee klippe as oë. Martiens wou die sneeuman een van Gerrit se ou hoede gee. Teen die middag het die son deurgebreek, en die sneeuman het stadig gesmelt. Martiens het gehuil, totdat Gerrit hom belowe het dat ons volgende keer weer een bou.\n\nSondag, 23 Junie\nMartiens wil nie meer saam met Gerrit na die melkstal gaan as dit nog donker is nie. Hy sê die paaiboelie woon agter die voerbakke. Ek weet nie wie hom van die paaiboelie vertel het nie; seker die kinders in die skoolbus. Gerrit het hom 'n flits gegee, en saam het hulle in elke hoek geskyn. Geen paaiboelie nie, net 'n kat met vyf kleintjies.\n\nWoensdag, 3 Julie\nVandag was ons weer by die spraakterapie op die dorp. Martiens sukkel nog met sy r, en die juffrou by die spraakterapie is wonderlik geduldig met hom. Sy het my verduidelik dat praat baie breinaktiwiteit vra: die brein moet die tong, die lippe en die asem alles gelyk beheer. By sommige kinders ontwikkel daardie breinaktiwiteit net stadiger. Hy sal dit inhaal, het sy gesê.\n\nSaterdag, 13 Julie\nBy die dam het Martiens 'n groot skurwepadda gevang. Hy het die skurwepadda in 'n emmer huis toe gebring en dit op die kombuistafel gesit. Ek het hom gevra om die padda terug te neem, en hy het dit gedoen, maar eers nadat hy dit 'n naam gegee het.\n\nDinsdag, 23 Julie\nUit die biblioteek het hy 'n boek oor paddas en salamanders gebring. Sy gunsteling is die olm, 'n bleek salamander sonder oë wat in donker grotte in Europa leef. Ek moes die stuk oor die olm vanaand drie keer voorlees. Hy wou weet of die olm nie bang is in die donker nie.\n\nWoensdag, 31 Julie\nGerrit het vir Martiens gevra wat hy eendag wil word. Nie 'n boer nie, het hy gesê, maar 'n treindrywer. Elke middag sien hy die goederetrein op die horison, en hy droom daarvan om voor in die lokomotief te sit. \"'n Treindrywer moet ook vroeg opstaan,\" het Gerrit gesê. \"Net soos 'n melkboer.\"\n\nVrae:\nWat het Martiens met die muntstuk vir sy melktand gedoen?\nHy het die muntstuk dadelik in sy spaarvark gedruk.\nWaarom het Martiens gehuil oor die sneeuman?\nDie son het deurgebreek, en die sneeuman het gesmelt.\nWat het hulle agter die voerbakke gekry in plaas van die paaiboelie?\nHulle het net 'n kat met vyf kleintjies gekry.\nWat het die juffrou by die spraakterapie oor breinaktiwiteit verduidelik?\nPraat vra baie breinaktiwiteit, en by sommige kinders ontwikkel dit net stadiger.\nWat is 'n olm?\n'n Olm is 'n bleek salamander sonder oë wat in donker grotte in Europa leef.\nWat wil Martiens eendag word?\nHy wil 'n treindrywer word."
+    },
+    {
+      "title": "Die kaasmaker wat eers 'n jokkie was",
+      "summary": "A profile of a goat's-cheese maker who rode racehorses for fifteen years: her years as a jockey, her depression when she came out as a transgender woman, the meddlesome neighbours who now buy her cheese, the hand movement she learned on horseback, pressing curd into moulds, cheese posted to the addressee, and an apostrophe on a label.",
+      "newWords": [
+        "jokkie",
+        "transgender",
+        "bedruktheid",
+        "bemoeisiek",
+        "handbeweging",
+        "aandruk",
+        "geadresseerde",
+        "apostroof"
+      ],
+      "text": "Op 'n klein plasie buite Bonnievale maak Wilmien Theunissen elke week tweehonderd kase van die melk van haar bokke. Min van haar kliënte weet dat sy vyftien jaar lank 'n jokkie by die perdewedrenne in Durban was. \"Toe ek klein was, wou ek net perde ry,\" vertel sy. \"Ek was ligter as al die ander kinders, en op agttien was ek 'n jokkie.\"\n\nWilmien is 'n transgender vrou. Sy is as seun gebore en het eers op veertig die moed gehad om openlik as vrou te leef. Die jare daarvoor was swaar. \"Ek het met 'n diep bedruktheid geleef wat ek vir niemand kon verduidelik nie,\" sê sy. \"Ek het gewen, ek het geld verdien, maar die bedruktheid het nooit weggegaan nie.\" Toe sy uiteindelik met haar dokter en haar familie gepraat het, het dit beter geword. Haar ma het haar dadelik ondersteun.\n\nSy het die perde vaarwel gesê en met haar spaargeld die plasie gekoop. Die bure was eers nuuskierig, en party was selfs bemoeisiek. \"'n Bemoeisieke tannie het elke Sondag by die kerk gevra wat ek hier soek,\" lag Wilmien. \"Ek het haar een middag 'n stuk kaas gegee. Nou koop sy elke week twee.\" Vandag praat die bure openlik daaroor dat 'n transgender vrou die beste kaas in die vallei maak.\n\nIn die kamer waar sy die kaas maak, sien 'n mens dat sy nog soos 'n jokkie werk. Met 'n vinnige, presiese handbeweging roer sy die dik melk in die groot bak. \"Dit is dieselfde handbeweging as op die perd,\" sê sy. \"Sag, maar baie vas.\" Daarna skep sy die wrongel in vorms. Sy moet die wrongel met haar hande stewig aandruk, sodat al die vloeistof uitkom. As jy dit nie goed aandruk nie, bly daar gate in die kaas.\n\nDie meeste van haar kaas gaan per koerier na kliënte in die stad. Die kaas moet koel bly, en daarom moet die koerier die pakkie aan die geadresseerde self oorhandig, nie by die hek los nie. Op elke pakkie skryf sy met die hand die naam van die geadresseerde en 'n telefoonnommer.\n\nDie eerste plakkers vir die pakkies was 'n skande. Die drukker het \"Vars kaas's\" gedruk, met 'n apostroof. Wilmien het die hele bestelling terug na die drukker gestuur. \"In Afrikaans skryf ons 'n apostroof by foto's en ma's,\" sê sy, \"maar die meervoud van kaas is kase, sonder apostroof.\" Die nuwe plakker sê net: \"Wilmien se kase\".\n\nVrae:\nWat het Wilmien gedoen voordat sy kaas begin maak het?\nSy was vyftien jaar lank 'n jokkie by die perdewedrenne in Durban.\nWaarmee het sy geleef voordat sy openlik as vrou geleef het?\nSy het met 'n diep bedruktheid geleef wat sy vir niemand kon verduidelik nie.\nHoe het die bemoeisieke tannie verander?\nWilmien het haar 'n stuk kaas gegee, en nou koop sy elke week twee.\nWaar het sy die handbeweging geleer waarmee sy die melk roer?\nSy het dit op die perd geleer, as jokkie.\nWaarom moet sy die wrongel stewig aandruk?\nSodat al die vloeistof uitkom en daar nie gate in die kaas bly nie.\nWaarom moet die pakkie aan die geadresseerde self oorhandig word?\nDie kaas moet koel bly, en die pakkie mag nie by die hek gelos word nie."
+    },
+    {
+      "title": "Die boeredag in die ou hotel",
+      "summary": "A report on a farmers' day in an old Karoo hotel: the owner who turned the ballroom into a conference room, a minister who arrives in a bakkie instead of a limousine, a tax adviser on taxable income, a lecture on co-operatives between the welfare state and anarchism, puff-pastry pies from local farms, and the town's information office and an estate agency.",
+      "newWords": [
+        "hoteleienaar",
+        "konferensiekamer",
+        "limousine",
+        "belasbaar",
+        "welvaartstaat",
+        "anargisme",
+        "blaardeeg",
+        "inligtingskantoor",
+        "eiendomsagentskap"
+      ],
+      "text": "Die ou hotel in die middel van Richmond is meer as honderd jaar oud. Esmé Roux het dit drie jaar gelede gekoop, en sy is die eerste hoteleienaar wat die groot saal weer gebruik. Sy het die vervalle saal waar mense vroeër gedans het, in 'n konferensiekamer omskep, met nuwe stoele, 'n groot skerm en die ou vloer van hout wat sy laat skuur het. Verlede Saterdag het die konferensiekamer sy eerste groot byeenkoms gehad: die jaarlikse boeredag van die distrik.\n\nDie gaste het gewonder of die minister van landbou in 'n limousine sou opdaag. Dit het hy nie gedoen nie. Hy het met 'n bakkie vol stof voor die hotel stilgehou, en die boere het dit waardeer. \"'n Limousine sou op hierdie slegte paaie nie ver gekom het nie,\" het hy gegrap.\n\nDie eerste persoon wat gepraat het, was 'n kenner van belasting. Sy het verduidelik watter inkomste van 'n boer belasbaar is en watter nie. Die verkoop van vee en wol is natuurlik belasbaar, maar 'n boer kan sekere uitgawes, soos voer en brandstof, aftrek. Baie boere het aantekeninge gemaak, want min mense hou van belasting, en nog minder verstaan dit.\n\nDie tweede gas, Sizwe Mbatha, is 'n ekonoom wat ook die geskiedenis bestudeer. Hy het oor die koöperasie gepraat, 'n vorm van samewerking wat in die negentiende eeu in Europa ontstaan het. Volgens hom lê die koöperasie tussen twee uiterstes. Aan die een kant staan die welvaartstaat, waar die regering die boer met subsidies en pensioene help. Hy het die welvaartstaat in Skandinawië as voorbeeld gebruik. Aan die ander kant staan anargisme, die idee dat mense heeltemal sonder 'n regering kan saamwerk. \"Ek is nie 'n aanhanger van anargisme nie,\" het hy gesê, \"maar die boere wat hul eerste koöperasie gestig het, het iets van die anargisme geweet: dat bure mekaar kan help sonder dat die staat dit beveel.\"\n\nDaarna het die gaste middagete in die eetkamer geëet. Die hoteleienaar het terte van blaardeeg bedien, gevul met die vleis van lammers van 'n plaas net buite die dorp. Selfs die botter in die blaardeeg kom van 'n melkplaas in die omgewing. \"Van die plaas na die tafel, in minder as vyftig kilometer,\" het Esmé trots gesê.\n\nDie dag was 'n sukses vir die hele dorp. Die inligtingskantoor het verblyf vir die gaste van ver gereël, en die vrou by die inligtingskantoor het gesê dat elke gastehuis vol was. 'n Plaaslike eiendomsagentskap het die wyn betaal; die eiendomsagentskap het die hotel destyds aan Esmé verkoop en sien die dag as 'n goeie advertensie. Volgende jaar wil Esmé twee dae aanbied.\n\nVrae:\nWat het Esmé Roux met die ou saal gedoen?\nSy het die ou saal in 'n konferensiekamer omskep.\nHoe het die minister by die hotel opgedaag?\nHy het nie in 'n limousine gekom nie, maar in 'n bakkie vol stof.\nWatter inkomste van 'n boer is belasbaar?\nDie verkoop van vee en wol is belasbaar.\nTussen watter twee uiterstes lê die koöperasie, volgens Sizwe Mbatha?\nDit lê tussen die welvaartstaat en anargisme.\nWat het die hoteleienaar vir middagete bedien?\nSy het terte van blaardeeg bedien, gevul met die vleis van lammers van 'n plaas naby die dorp.\nWat het die inligtingskantoor gedoen?\nDie inligtingskantoor het verblyf vir die gaste van ver gereël."
+    }
+  ]
+}
