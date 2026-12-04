@@ -177,6 +177,11 @@ private fun ExportCardContent(state: ExportDataState, viewModel: ExportDataViewM
     val colors = MaterialTheme.colorScheme
     Column(verticalArrangement = Arrangement.spacedBy(AppSpacing.l)) {
         for ((icon, title, text) in CONTENTS) ContentRow(icon, tr(title), tr(text))
+        Text(
+            tr("This copy is for reading and keeping. To move your data to another device, use a backup, which Idiomiko can restore."),
+            style = MaterialTheme.typography.bodySmall,
+            color = colors.onSurfaceVariant,
+        )
         if (state.working) {
             val progress = state.progress
             Column(Modifier.fillMaxWidth()) {
@@ -209,11 +214,6 @@ private fun ExportCardContent(state: ExportDataState, viewModel: ExportDataViewM
                 size = ButtonSize.Large,
             )
         }
-        Text(
-            tr("This copy is for reading and keeping. To move your data to another device, use a backup, which Idiomiko can restore."),
-            style = MaterialTheme.typography.bodySmall,
-            color = colors.onSurfaceVariant,
-        )
     }
 }
 
