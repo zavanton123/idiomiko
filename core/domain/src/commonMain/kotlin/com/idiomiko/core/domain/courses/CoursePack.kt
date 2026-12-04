@@ -563,6 +563,14 @@ object CoursePacks {
             url = "$BASE_URL/courses-te.sqlite.gzip",
             downloadSize = 959_244,
         ),
+        CoursePack(
+            id = "courses-kn",
+            languageCode = "kn",
+            title = "Kannada",
+            summary = "64 courses, 640 lessons: graded mini stories from A1 to C1, built on the 5,796 most common words.",
+            url = "$BASE_URL/courses-kn.sqlite.gzip",
+            downloadSize = 896_888,
+        ),
     )
 
     fun forLanguage(code: String): List<CoursePack> = all.filter { it.languageCode == code }
