@@ -47,7 +47,6 @@ import com.idiomiko.core.ui.components.CardHeader
 import com.idiomiko.core.ui.components.CardHeaderSize
 import com.idiomiko.core.ui.components.ConfirmDialog
 import com.idiomiko.core.ui.components.IconTile
-import com.idiomiko.core.ui.components.KeyValueRow
 import com.idiomiko.core.ui.components.LocalAccountBadge
 import com.idiomiko.core.ui.components.LocalWindowWidth
 import com.idiomiko.core.ui.components.SecondaryButton
@@ -124,7 +123,6 @@ private fun ProfileCard(state: AccountUiState, actions: AccountViewModel?, modif
             StatusPill(tr("Signed in"), AppAccents.onWash(StatusTints.ok), Modifier.padding(top = AppSpacing.xs).testTag("account-signed-in"))
         }
         AppDivider()
-        signInMethods(account)?.let { KeyValueRow(tr("Signed in with"), it, Modifier.testTag("account-sign-in-methods")) }
         if (account != null && !account.emailVerified) ConfirmEmail(state, actions)
         Spacer(Modifier.weight(1f))
         SecondaryButton(
@@ -132,14 +130,6 @@ private fun ProfileCard(state: AccountUiState, actions: AccountViewModel?, modif
             modifier = Modifier.fillMaxWidth().testTag("account-sign-out"),
         )
     }
-}
-
-/** How the account can be signed in to: its providers, and its email when it has a password; null before it is read. */
-@Composable
-private fun signInMethods(account: AccountInfo?): String? {
-    account ?: return null
-    val providers = account.providers.mapNotNull { PROVIDER_NAMES[it.lowercase()] }.distinct()
-    return (providers + listOfNotNull(tr("Email").takeIf { account.hasPassword })).takeIf { it.isNotEmpty() }?.joinToString(", ")
 }
 
 /** What the sync card says, the most pressing first. */
@@ -289,8 +279,6 @@ private fun DeleteAccountCard(state: AccountUiState, actions: AccountViewModel?)
     }
 }
 
-/** The providers' names, which stay as the brands write them. */
-private val PROVIDER_NAMES = mapOf("google" to "Google", "apple" to "Apple")
 
 /** The page's width from which the profile and the sync card stand side by side. */
 private val SIDE_BY_SIDE_WIDTH = 760.dp

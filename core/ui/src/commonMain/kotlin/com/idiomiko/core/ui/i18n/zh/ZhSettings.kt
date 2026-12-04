@@ -330,7 +330,6 @@ internal val zhSettings: Map<String, String> = mapOf(
     "Already have an account?" to "已有账户？",
     "New to {0}?" to "初次使用 {0}？",
     "Signed in" to "已登录",
-    "Signed in with" to "登录方式",
     "Everything is synced" to "已全部同步",
     "Changes not sent yet" to "有更改尚未发送",
     "Sync to send what changed on this device." to "同步以发送此设备上的更改。",

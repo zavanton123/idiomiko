@@ -330,7 +330,6 @@ internal val ptSettings: Map<String, String> = mapOf(
     "Already have an account?" to "Já tem uma conta?",
     "New to {0}?" to "Primeira vez no {0}?",
     "Signed in" to "Sessão iniciada",
-    "Signed in with" to "Entrada com",
     "Everything is synced" to "Tudo sincronizado",
     "Changes not sent yet" to "Alterações ainda não enviadas",
     "Sync to send what changed on this device." to "Sincronize para enviar o que mudou neste dispositivo.",

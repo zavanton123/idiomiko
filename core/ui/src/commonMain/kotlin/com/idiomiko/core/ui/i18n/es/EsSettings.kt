@@ -330,7 +330,6 @@ internal val esSettings: Map<String, String> = mapOf(
     "Already have an account?" to "¿Ya tienes una cuenta?",
     "New to {0}?" to "¿Es tu primera vez en {0}?",
     "Signed in" to "Sesión iniciada",
-    "Signed in with" to "Sesión iniciada con",
     "Everything is synced" to "Todo está sincronizado",
     "Changes not sent yet" to "Cambios aún no enviados",
     "Sync to send what changed on this device." to "Sincroniza para enviar lo que cambió en este dispositivo.",

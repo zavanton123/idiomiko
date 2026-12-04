@@ -330,7 +330,6 @@ internal val deSettings: Map<String, String> = mapOf(
     "Already have an account?" to "Du hast schon ein Konto?",
     "New to {0}?" to "Neu bei {0}?",
     "Signed in" to "Angemeldet",
-    "Signed in with" to "Angemeldet mit",
     "Everything is synced" to "Alles ist synchronisiert",
     "Changes not sent yet" to "Änderungen noch nicht gesendet",
     "Sync to send what changed on this device." to "Synchronisiere, um zu senden, was sich auf diesem Gerät geändert hat.",

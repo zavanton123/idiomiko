@@ -330,7 +330,6 @@ internal val frSettings: Map<String, String> = mapOf(
     "Already have an account?" to "Vous avez déjà un compte ?",
     "New to {0}?" to "Première fois sur {0} ?",
     "Signed in" to "Connexion active",
-    "Signed in with" to "Connexion via",
     "Everything is synced" to "Tout est synchronisé",
     "Changes not sent yet" to "Modifications pas encore envoyées",
     "Sync to send what changed on this device." to "Synchronisez pour envoyer ce qui a changé sur cet appareil.",

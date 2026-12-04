@@ -469,8 +469,9 @@ class AccountScreenTest {
     @Test
     fun aPlanWithNoEndSaysNothing() = runDesktopComposeUiTest(width = 400, height = 1600) {
         val accounts = FakeAccounts(activeUntil = null).apply { signedIn.value = "reader@example.com"; confirmed = true }
-        show(accounts)
-        waitUntil(timeoutMillis = 5_000) { onAllNodesWithTag("account-sign-in-methods").fetchSemanticsNodes().isNotEmpty() }
+        val viewModel = show(accounts)
+        waitUntil(timeoutMillis = 5_000) { viewModel.state.value.account != null }
+        waitForIdle()
         assertEquals(0, onAllNodesWithText("Sync is", substring = true).fetchSemanticsNodes().size)
     }
 
@@ -734,10 +735,11 @@ class AccountScreenTest {
     fun signedInThePageShowsTheProfileBesideHowSyncingStands() = runDesktopComposeUiTest(width = 1586, height = 1150) {
         val accounts = FakeAccounts().apply { signedIn.value = "reader@example.com"; confirmed = true }
         val sync = FakeSync(synced = kotlin.time.Clock.System.now() - 12.minutes)
-        show(accounts, sync = sync, knownWords = 1540)
-        waitUntil(timeoutMillis = 5_000) { onAllNodesWithTag("account-sign-in-methods").fetchSemanticsNodes().isNotEmpty() }
+        val viewModel = show(accounts, sync = sync, knownWords = 1540)
+        waitUntil(timeoutMillis = 5_000) { viewModel.state.value.account != null }
+        waitForIdle()
         onNodeWithTag("account-signed-in").assertExists()
-        onNodeWithText("Email").assertExists()
+        assertEquals(0, onAllNodesWithText("Signed in with").fetchSemanticsNodes().size, "how the account signs in is not shown")
         onNodeWithText("Everything is synced").assertExists()
         onNodeWithText("1,540 words").assertExists()
         assertEquals(2, onAllNodesWithText("Up to date").fetchSemanticsNodes().size)
@@ -770,7 +772,8 @@ class AccountScreenTest {
     fun anUploadedPhotoCanBeRemoved() = runDesktopComposeUiTest(width = 1586, height = 1150) {
         val accounts = FakeAccounts().apply { signedIn.value = "reader@example.com"; confirmed = true }
         val viewModel = show(accounts)
-        waitUntil(timeoutMillis = 5_000) { onAllNodesWithTag("account-sign-in-methods").fetchSemanticsNodes().isNotEmpty() }
+        waitUntil(timeoutMillis = 5_000) { viewModel.state.value.account != null }
+        waitForIdle()
         onNodeWithTag("account-change-photo").assertExists()
         onNodeWithTag("account-change-picture").assertExists()
         onNodeWithTag("account-remove-photo").assertDoesNotExist()

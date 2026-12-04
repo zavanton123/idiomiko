@@ -330,7 +330,6 @@ internal val ruSettings: Map<String, String> = mapOf(
     "Already have an account?" to "Уже есть аккаунт?",
     "New to {0}?" to "Впервые в {0}?",
     "Signed in" to "Вход выполнен",
-    "Signed in with" to "Способ входа",
     "Everything is synced" to "Всё синхронизировано",
     "Changes not sent yet" to "Изменения ещё не отправлены",
     "Sync to send what changed on this device." to "Синхронизируйте, чтобы отправить изменения с этого устройства.",
