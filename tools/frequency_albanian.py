@@ -13,8 +13,9 @@ so the list is the same with or without it installed. The news blended in counts
 has: its others, guessed by their endings, were mostly names (Ramës, Kurtit) or words the pack lacks (kryeministri).
 
 After the counting, fold leaves out what the list's far end filled up with: names and pieces of names (the news write them
-capitalised), Gheg and archaic words, words counted for a form the table guessed, noise and vulgar words; and it folds
-plurals and other forms counted as words into their word.
+capitalised), words for peoples, Gheg and archaic words, words counted for a form the table guessed, hyphenated entries,
+noise and vulgar words; it folds plurals and other forms counted as words into their word, and a word's forms that are names
+(Vora of vjerr) stop counting for it.
 """
 import os
 import re
@@ -109,6 +110,7 @@ HAND = {
 }
 
 OVERRIDES = {**TABLE, **HAND}
+HAND_WORDS = {w for words in HAND.values() for w in words}
 
 # Misspellings, dialect spellings, pieces and foreign words the pack has.
 EXCLUDE = {
@@ -119,6 +121,9 @@ EXCLUDE = {
     "dan", "dave", "dani", "dante", "xhon", "he", "be", "kame", "jani",
     # The days written with their article, which are hënë, premte, shtunë and mërkurë again.
     "e hënë", "e premte", "e shtunë", "e mërkurë",
+    # Forms of other words that gave rare words their counts: irish for yrysh, shar for shqarr, rugë (rrugë) for rugjë, kiç
+    # "kitsch" for kërriç, menja (Gheg mendja) for menjë.
+    "irish", "shar", "rugë", "kiç", "menja",
 }
 
 # Words the pack files under their mediopassive or feminine (bashkoj under bashkohem, gjerman under gjermane), shown as
@@ -137,10 +142,14 @@ STAY = {"vijën", "vijës", "vijat", "vijave", "vijash", "retë", "reve", "luani
 # less than NAMED_LOWER of at least NAMED_NEWS times. Not interjections, which start sentences (Hej, Alo).
 NAME_LOWER, NAME_NEWS = 0.1, 20
 NAMED_LOWER, NAMED_NEWS = 0.4, 5
+# A form of a word that the news write in lower case less than FORM_LOWER of at least NAME_NEWS times is a name's and does not
+# count for the word (Vora of vjerr, Goci of goc, Mulla of mullë).
+FORM_LOWER = 0.2
 # Words written capitalised that are words all the same (AIDS, Ramazani).
 CAPITALISED_WORDS = {"aids", "sida", "ramazan", "dervish"}
 # Names and pieces of names the subtitles write in lower case, so the news cannot tell them.
-NAMES = {"blerim", "sokol", "mej", "lilë", "hut", "demet", "kurt", "lajlë", "lajle", "melek", "meleq"}
+NAMES = {"blerim", "sokol", "mej", "lilë", "hut", "demet", "kurt", "lajlë", "lajle", "melek", "meleq", "jud", "dhjatë", "cem",
+         "rigë", "fiqir"}
 # The pack's senses tagged so (and not also Tosk or standard) are no standard Albanian: a word with no other sense is left
 # out (kerr, ndih, gjem) unless the news write it at least DIALECT_NEWS times (zbraz, gatim: the tags are on the wrong
 # senses).
@@ -161,12 +170,26 @@ NOT_WORDS = {
     "kerr", "apë", "celik", "shpor", "ashe", "nes", "kith", "qek", "hum", "nëmë", "garth", "fell", "kath", "naze", "shakë",
     "tallë", "loke", "joshë", "cen", "ëndë", "thëri", "op", "gop", "bun", "timër", "tus", "kuak", "glasë", "dilet", "serë",
     "cagë", "bis", "zdryp", "grah", "nalt", "gore", "jes", "gjër", "kurrgjë", "tis", "pitas", "vol", "kaps", "byk", "curran",
+    # Past rank 4,900: Gheg and regional spellings (ndë "in", horë, shqyptar, krajl, nashti, vorr), English (fit, cube),
+    # words counted for another word's forms (bati, bëz for bez "cloth", noc), vulgar words and slurs.
+    "ndë", "horë", "shqyptar", "shqyptare", "krajl", "nashti", "inj", "doca", "taç", "cucë", "vorr", "fit", "cube",
+    "influencer", "bati", "bëz", "noc", "masturbues", "loqe", "horrë", "karuc", "kurvëri", "turkoshak",
 }
+# Words for the people of an Albanian town or region (durrsak, kuksian), for Albanian groups (lab, toskë, gegë) and the Jevgs:
+# words for peoples are names (sq BRIEF), and these were the late bands' skips; so are slurs for peoples. A word goes when every
+# sense is one of them.
+PEOPLE = re.compile(r"^(?:native or )?inhabitant of (?:the historical region of )?[A-Z]|^A person who is inhabitant|^Balkan Egyptian|"
+                    r"^(?:southern|northern) Albanian|^(?:the )?Gheg\b|^Tosk\b|^As an exonym for|^of, from or relating to [A-Z]|"
+                    r"^Aromanian\b|^Gypsy\b|^Anatolian\b|^Albanian \(so called|^a Bulgarian|^A racial slur")
+# A headword is letters only: the reader cuts avash-avash and dhe/ose at the hyphen and the slash.
+LETTERS = re.compile(r"[a-zëç]+")
 # Plurals, other spellings and forms counted as words of their own, with the word they are (vathë "earrings", hallet
 # "troubles", të hajmë "that we eat").
-FOLD = {"vathë": "vath", "hallet": "hall", "ankoj": "ankohem", "hajmë": "ha", "djegje": "djegie", "kthjell": "kthjelloj"}
-# Forms filed under a look-alike, with the word they are: palloi "the peacock", not palloj's.
-MISFILED = {"palloi": "pallua"}
+FOLD = {"vathë": "vath", "hallet": "hall", "ankoj": "ankohem", "hajmë": "ha", "djegje": "djegie", "kthjell": "kthjelloj",
+        "abonuar": "abonoj", "bruka": "brukë"}
+# Forms filed under a look-alike, with the word they are: palloi "the peacock", not palloj's; fiti "won", not fit's; mamës
+# "mum's", not mamës "deceiver".
+MISFILED = {"palloi": "pallua", "fiti": "fitoj", "mamës": "mama"}
 
 
 def _news_case(cache, corpora):
@@ -217,6 +240,14 @@ def _dialect(senses):
     return bool(senses) and all(tagged(s) for s in senses)
 
 
+def _people(senses):
+    return bool(senses) and all(any(PEOPLE.search(g) for g in s.get("glosses", [])) for s in senses)
+
+
+def _vulgar(senses):
+    return bool(senses) and all("vulgar" in s.get("tags", []) for s in senses)
+
+
 def _declined(word, form):
     stems = [word] + ([word[:-1]] if word[-1:] in ("e", "ë") else [])
     return any(form.startswith(stem) and form[len(stem):] in ENDINGS for stem in stems)
@@ -257,14 +288,26 @@ def fold(scores, forms, dictionaries, cache, corpora):
         whole = sum(counted.values())
         low = sum(case.get(f, (0, 0))[0] for f in counted)
         news = sum(case.get(f, (0, 0))[1] for f in counted)
-        said = any(s["kind"] in ("intj", "particle") for s in senses.get(word, []))
+        said = any(s["kind"] == "intj" for s in senses.get(word, []))
         name = word not in CAPITALISED_WORDS and not said and (
             news >= NAME_NEWS and low < NAME_LOWER * news or word in named and news >= NAMED_NEWS and low < NAMED_LOWER * news)
         top = max(counted, key=lambda f: (counted[f], f)) if counted else word
         guessed = top != word and top in GUESSED and top not in HAND and top not in spelled and not _declined(word, top) and \
             whole and counted[top] >= GUESSED_SHARE * whole
         dialect = news < DIALECT_NEWS and _dialect(senses.get(word, []))
-        if word in NOT_WORDS or word in NAMES or name or guessed or dialect:
+        # A word only the table's guesses have, which the pack has nowhere (ndoh, urroj, shtyr).
+        unknown = word not in spelled and word not in HAND_WORDS and bool(counted) and all(f in GUESSED for f in counted)
+        other = not LETTERS.fullmatch(word) or _people(senses.get(word, [])) or _vulgar(senses.get(word, [])) or unknown
+        if word in NOT_WORDS or word in NAMES or name or guessed or dialect or other:
+            del scores[word]
+            continue
+        # A form of a word left that the news write capitalised as a name is the name's (Vora, not vjerr's; Goci, not goc's).
+        if word not in CAPITALISED_WORDS and not said:
+            for form in sorted(counted):
+                low, news = case.get(form, (0, 0))
+                if news >= NAME_NEWS and low < FORM_LOWER * news:
+                    del counted[form]
+        if not counted:
             del scores[word]
     for word in scores:
         scores[word] = sum(forms[word].values())
