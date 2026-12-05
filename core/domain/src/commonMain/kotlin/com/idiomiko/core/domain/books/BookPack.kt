@@ -478,6 +478,14 @@ object BookPacks {
             downloadSize = 416_453,
         ),
         BookPack(
+            id = "books-pa",
+            languageCode = "pa",
+            title = "Punjabi",
+            summary = "Authentic texts from A1 to C2: children's stories, Punjabi folk tales and love legends, modern short stories, the lives of the Sikh Gurus, Tolstoy's Father Sergius and the opening of Waris Shah's Heer.",
+            url = "$BASE_URL/books-pa.sqlite.gzip",
+            downloadSize = 653_539,
+        ),
+        BookPack(
             id = "books-pl",
             languageCode = "pl",
             title = "Polish",
