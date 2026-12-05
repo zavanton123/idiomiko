@@ -54,6 +54,14 @@ object BookPacks {
             downloadSize = 311_771,
         ),
         BookPack(
+            id = "books-am",
+            languageCode = "am",
+            title = "Amharic",
+            summary = "Picture books, folk tales and longer stories from the African Storybook (A1–B1), plus Amharic Wikipedia articles on Ethiopian culture, nature, Abebe Bikila and Ethiopia itself.",
+            url = "$BASE_URL/books-am.sqlite.gzip",
+            downloadSize = 156_234,
+        ),
+        BookPack(
             id = "books-ar",
             languageCode = "ar",
             title = "Arabic",
