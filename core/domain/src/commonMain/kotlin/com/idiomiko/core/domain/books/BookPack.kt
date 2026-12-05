@@ -390,6 +390,14 @@ object BookPacks {
             downloadSize = 198_446,
         ),
         BookPack(
+            id = "books-ne",
+            languageCode = "ne",
+            title = "Nepali",
+            summary = "Authentic Nepali from B1 to C2: Wikipedia reads on Nepal's places, nature, festivals and history, and the classic verse of Bhanubhakta and Motiram Bhatta.",
+            url = "$BASE_URL/books-ne.sqlite.gzip",
+            downloadSize = 215_041,
+        ),
+        BookPack(
             id = "books-nl",
             languageCode = "nl",
             title = "Dutch",
