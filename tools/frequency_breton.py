@@ -105,15 +105,19 @@ WORDS = {"ennon": "e", "ennout": "e", "ennañ": "e", "enni": "e", "ennomp": "e",
          "deut": "dont", "ac'h": "kaout", "dalv": "talvezout", "brevet": "breviñ"}
 # Words no pack has that texts write with a capital, so own_words leaves them out: Bretoned, the Britons.
 CAPITALISED = {"bretoned": "noun"}
-# Everyday words the course writers found missing, which no pack has (or files as a look-alike's form: plas under blaz) and
-# the Wikipedia seldom writes: kliant five times, yourt five, gondolenn three. Each is a word of its own (WORDS), and the list
-# gives it at least the count of its EVERYDAY_RANK-th word (fold), so it comes before the encyclopaedia's rarer words.
-EVERYDAY = {"fed": "noun", "plas": "noun", "kliant": "noun", "klub": "noun", "yourt": "noun", "magnetek": "adj",
-            "gondolenn": "noun", "nedeleg": "noun", "traktor": "noun", "robot": "noun", "peizant": "noun", "teñzorer": "noun",
-            "objed": "noun", "antikorf": "noun", "gram": "noun", "penngazetennour": "noun", "soursi": "noun",
-            "warlene": "adv", "klañvour": "noun"}
+# Everyday words the course writers found missing, which no pack has (or files as a look-alike's form: plas under blaz, fedoù
+# under bed) and the Wikipedia seldom writes: kliant five times, yourt five, gondolenn three. Each is a word of its own with
+# its plurals (WORDS), and the list gives it at least the count of its EVERYDAY_RANK-th word (fold), so it comes before the
+# encyclopaedia's rarer words. objed's plural objedoù is a word of the list already.
+EVERYDAY = {"fed": ("noun", "fedoù"), "plas": ("noun", "plasoù"), "kliant": ("noun", "kliantoù klianted"),
+            "klub": ("noun", "klubioù"), "yourt": ("noun", "yourtoù"), "magnetek": ("adj", ""),
+            "gondolenn": ("noun", "gondolennoù"), "nedeleg": ("noun", ""), "traktor": ("noun", "traktoroù"),
+            "robot": ("noun", "robotoù"), "peizant": ("noun", "peizanted"), "teñzorer": ("noun", "teñzorerien"),
+            "objed": ("noun", "objedoù"), "antikorf": ("noun", "antikorfoù"), "gram": ("noun", "gramoù"),
+            "penngazetennour": ("noun", "penngazetennourien"), "soursi": ("noun", "soursioù"), "warlene": ("adv", ""),
+            "klañvour": ("noun", "")}
 EVERYDAY_RANK = 6000
-WORDS.update({word: word for word in EVERYDAY})
+WORDS.update({form: word for word, (_, forms) in EVERYDAY.items() for form in [word] + forms.split()})
 # Foreign words and abbreviations the corpus writes in lower case: von (German names), della, ent, niv (niverenn).
 NOT_WORDS = {"von", "della", "ent", "niv"}
 
@@ -280,7 +284,7 @@ def load(dictionaries):
         for word, of in sorted(glosses.items()):
             verb = word.endswith(VERBAL_NOUN_ENDINGS) and any(FRENCH_INFINITIVE.fullmatch(g) for g in of)
             words[word] = {"verb" if verb else "noun"}
-    for word, kind in {**CAPITALISED, **EVERYDAY}.items():
+    for word, kind in {**CAPITALISED, **{w: k for w, (k, _) in EVERYDAY.items()}}.items():
         words.setdefault(word, {kind})
     MORE_WORDS.clear()
     MORE_WORDS.update(words)
