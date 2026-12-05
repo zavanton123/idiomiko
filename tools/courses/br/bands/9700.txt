@@ -1,100 +1,100 @@
-1	9601	diaezhennadur	
-2	9602	diahel	
-3	9603	dianaoudek	
-4	9604	diank	
-5	9605	diankouaus	
-6	9606	diarsav	
-7	9607	diarvarus	
-8	9608	diastal	
-9	9609	diazva	
-10	9610	dibasianted	
-11	9611	dibegañ	
-12	9612	dibennidigezh	dibennidigezhioù
-13	9613	diblusker	dibluskerioù
-14	9614	dibouez	
-15	9615	dibourc'hañ	
-16	9616	dibur	
-17	9617	dic'hallek	
-18	9618	dic'hastañ	dic'hastet
-19	9619	dic'hounid	
-20	9620	dic'hwez	
-21	9621	dichadennañ	dichadenn dichadennan dichadennas dichadenne dichadennec'h dichadennemp dichadennen dichadennent dichadennes dichadennet dichadennez dichadennfe dichadennfec'h dichadennfed dichadennfemp dichadennfen dichadennfent dichadennfes dichadenni dichadennimp dichadennin dichadennint dichadennis dichadennit dichadenniñ dichadennje dichadennjec'h dichadennjed dichadennjemp dichadennjen dichadennjent dichadennjes dichadennjoc'h dichadennjod dichadennjomp dichadennjont dichadennjout dichadenno dichadennomp dichadennont dichadennor dichadennot
-22	9622	dichal	
-23	9623	dic'hwezhañ	dic'hwezhet
-24	9624	didalvoudegezh	
-25	9625	didou	
-26	9626	didra	
-27	9627	didrouzer	
-28	9628	diduadenn	
-29	9629	diellfilm	
-30	9630	diemorsañ	
-31	9631	diemouez	
-32	9632	diemskiant	
-33	9633	difachañ	difachet
-34	9634	difaezhus	
-35	9635	difeal	
-36	9636	diferadur	diferadurioù
-37	9637	difeson	
-38	9638	difonn	
-39	9639	diforc'hus	
-40	9640	diforch	
-41	9641	difrae	
-42	9642	difraezh	
-43	9643	digar	
-44	9644	digaster	
-45	9645	digatar	
-46	9646	digavandenn	
-47	9647	digelc'hiañ	
-48	9648	digened	
-49	9649	digenveizad	
-50	9650	digenvezañ	digenvezet
-51	9651	digevatal	
-52	9652	digizidik	
-53	9653	diglosañ	digloset
-54	9654	tign	dign
-55	9655	digoad	
-56	9656	digontamm	
-57	9657	digontammañ	
-58	9658	digontammiñ	
-59	9659	digorglun	
-60	9660	digousked	
-61	9661	digustum	
-62	9662	dihanterour	
-63	9663	dihet	
-64	9664	dihidrogen	
-65	9665	dihued	
-66	9666	dilesadur	
-67	9667	dilestradenn	
-68	9668	dilevenez	
-69	9669	dilhad-kouronkañ	
-70	9670	dilhad-labour	
-71	9671	dilostiñ	dilostet
-72	9672	dilugañ	dilug dilugan dilugas diluge dilugec'h dilugemp dilugen dilugent diluges diluget dilugez dilugfe dilugfec'h dilugfed dilugfemp dilugfen dilugfent dilugfes dilugi dilugimp dilugin dilugint dilugis dilugit dilugje dilugjec'h dilugjed dilugjemp dilugjen dilugjent dilugjes dilugjoc'h dilugjod dilugjomp dilugjont dilugjout dilugo dilugomp dilugont dilugor dilugot
-73	9673	dilusk	
-74	9674	diluz	
-75	9675	dimerc'her	
-76	9676	dinamm	
-77	9677	dindandouar	
-78	9678	dinerzh	
-79	9679	dinoer	
-80	9680	diouerout	
-81	9681	dipadapa	
-82	9682	diraezus	
-83	9683	dirakwelus	
-84	9684	diral	
-85	9685	direnkus	
-86	9686	diroget	
-87	9687	diroufenn	
-88	9688	tirwrezel	dirwrezel
-89	9689	disadorn	
-90	9690	disakradur	
-91	9691	disaotrañ	
-92	9692	disc'hraet	
-93	9693	disentus	
-94	9694	disfiziout	
-95	9695	disheñvelded	
-96	9696	dishiliañ	dishiliet
-97	9697	dishêret	
-98	9698	diskennañ	
-99	9699	diskredik	
-100	9700	diskrognal	
+1	9601	leoneg	
+2	9602	divuzul	
+3	9603	kannader	c'hannader gannader
+4	9604	kelligel	
+5	9605	lieswregiezh	
+6	9606	araogour	
+7	9607	morfin	
+8	9608	klokaus	
+9	9609	rod-nezañ	
+10	9610	kornichon	c'hornichon
+11	9611	avoultrerez	
+12	9612	mekaniker	mekanikerien
+13	9613	naer-buton	naer-biton
+14	9614	chaseadenn	chaseadennoù
+15	9615	goureontr	c'houreontr
+16	9616	skraperezh	
+17	9617	bara-mel	
+18	9618	ezdouarat	
+19	9619	bazilik	
+20	9620	elzasek	
+21	9621	morzigell	vorzigell
+22	9622	trevadennouriezh	drevadennouriezh
+23	9623	sabad	
+24	9624	bigorn	
+25	9625	dimerc'her	
+26	9626	frankiom	
+27	9627	tregerieg	
+28	9628	morleon	
+29	9629	bornañ	borne bornet borno forni forno porno
+30	9630	stammañ	stamm
+31	9631	fermiom	
+32	9632	peuzvarv	
+33	9633	adanv	adanvioù
+34	9634	awenerez	
+35	9635	azgoulenn	
+36	9636	paelon	baelon
+37	9637	bidenn	bidennoù
+38	9638	biz-bras	
+39	9639	blejal	vlejal
+40	9640	bouk	boukoc'h
+41	9641	garzhaoueg	c'harzhaoueg
+42	9642	kenurzhierezh	c'henurzhierezh
+43	9643	debradus	
+44	9644	difonn	
+45	9645	dizorn	
+46	9646	evlec'h	evlec'henn
+47	9647	ezdouarad	
+48	9648	kadoridigezh	gadoridigezh
+49	9649	kevredadouriezh	gevredadouriezh
+50	9650	kofez	c'hofez gofez
+51	9651	kokell	gokell
+52	9652	korfenn	gorfenn
+53	9653	gourejen	
+54	9654	gwallblanedenn	wallblanedenn
+55	9655	istribilhañ	istribilhet
+56	9656	lennus	
+57	9657	melen-ruz	melenruz
+58	9658	minvig	vinvig
+59	9659	naturoniour	
+60	9660	porzh-kenwerzh	borzh-kenwerzh
+61	9661	sac'h-kein	
+62	9662	skeudennek	
+63	9663	skiant-vat	
+64	9664	splujerezh	
+65	9665	starderez	starderezioù
+66	9666	tangwallañ	tangwallet
+67	9667	treloc'hel	
+68	9668	treserezh	dreserezh
+69	9669	unsilabennek	
+70	9670	manavek	vanavek
+71	9671	mesaerez	vesaerez
+72	9672	dismeg	zismegoù
+73	9673	hirvoud	hirvoudoù
+74	9674	fiñvskeudennerezh	
+75	9675	rabat	
+76	9676	kefrisa	c'hefrisa
+77	9677	laou-dar	laouenn-dar
+78	9678	ratreañ	ratreas
+79	9679	telenner	
+80	9680	kengrad	c'hengrad
+81	9681	dervenneg	dervennegi
+82	9682	stered-mor	steredenn-vor
+83	9683	a-gor	
+84	9684	struskañval	
+85	9685	goapaer	
+86	9686	ask	
+87	9687	anavezadenniñ	
+88	9688	stalinour	
+89	9689	henc'halleg	
+90	9690	garloc'henn	c'harloc'henn
+91	9691	malvenn	malvinier
+92	9692	safron	
+93	9693	dassonus	
+94	9694	mamm-guñv	
+95	9695	jaoj	
+96	9696	diardoù	
+97	9697	fardell	
+98	9698	mouezhiadenn	
+99	9699	troc'hadur	
+100	9700	arrous	

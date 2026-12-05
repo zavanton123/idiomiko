@@ -1,100 +1,100 @@
-1	9201	aozilh	
-2	9202	aplud	
-3	9203	arabadus	
-4	9204	arallrevelezh	
-5	9205	arallreviat	
-6	9206	araoger	
-7	9207	araogour	
-8	9208	arboellour	
-9	9209	arc'hant-bev	
-10	9210	arc'hlas	
-11	9211	ardaouel	
-12	9212	ardivinkerezh	
-13	9213	ardraoñ	
-14	9214	argaserezh	
-15	9215	argerzhadurel	
-16	9216	argiladeg	
-17	9217	argoll	
-18	9218	arlun	
-19	9219	armel-voger	
-20	9220	armenieg	
-21	9221	arouestlañ	
-22	9222	arouezek	
-23	9223	arsavlec'h	
-24	9224	arsell	arselloù
-25	9225	arster	arsterioù
-26	9226	arvariñ	arvaran arvaras arvare arvarec'h arvaremp arvaren arvarent arvares arvaret arvarez arvarfe arvarfec'h arvarfed arvarfemp arvarfen arvarfent arvarfes arvari arvarimp arvarin arvarint arvaris arvarit arvarje arvarjec'h arvarjed arvarjemp arvarjen arvarjent arvarjes arvarjoc'h arvarjod arvarjomp arvarjont arvarjout arvaro arvaromp arvaront arvaror arvarot
-27	9227	arvell	
-28	9228	arzhig	
-29	9229	ask	
-30	9230	askañ	askan askas aske askec'h askemp asken askent askes asket askez askfe askfec'h askfed askfemp askfen askfent askfes aski askimp askin askint askis askit askje askjec'h askjed askjemp askjen askjent askjes askjoc'h askjod askjomp askjont askjout asko askomp askont askor askot
-31	9231	astaler	
-32	9232	astalus	
-33	9233	astat	
-34	9234	astr	
-35	9235	atahiner	
-36	9236	atapi	
-37	9237	atapiet	
-38	9238	atavik	
-39	9239	atebeg	
-40	9240	aters	
-41	9241	avalenneg	
-42	9242	avel-sil	
-43	9243	avel-vor	
-44	9244	aveler	
-45	9245	avi	
-46	9246	avieler	
-47	9247	avielerezh	
-48	9248	avoukez	
-49	9249	avoultrerez	
-50	9250	avrelod	
-51	9251	awener	
-52	9252	awenerez	
-53	9253	azaouez	
-54	9254	azaoueziñ	azaouezet
-55	9255	azasadenn	
-56	9256	azeulidigezh	
-57	9257	azgell	
-58	9258	azgoulenn	azgoulennan azgoulennas azgoulenne azgoulennec'h azgoulennemp azgoulennen azgoulennent azgoulennes azgoulennet azgoulennez azgoulennfe azgoulennfec'h azgoulennfed azgoulennfemp azgoulennfen azgoulennfent azgoulennfes azgoulenni azgoulennimp azgoulennin azgoulennint azgoulennis azgoulennit azgoulennje azgoulennjec'h azgoulennjed azgoulennjemp azgoulennjen azgoulennjent azgoulennjes azgoulennjoc'h azgoulennjod azgoulennjomp azgoulennjont azgoulennjout azgoulenno azgoulennomp azgoulennont azgoulennor azgoulennot
-59	9259	azgwel	
-60	9260	azviñ	azvan azvas azve azvec'h azvediñ azvemp azven azvent azves azvet azvez azvfe azvfec'h azvfed azvfemp azvfen azvfent azvfes azvi azvimp azvin azvint azvis azvit azvje azvjec'h azvjed azvjemp azvjen azvjent azvjes azvjoc'h azvjod azvjomp azvjont azvjout azvo azvomp azvont azvor azvot
-61	9261	añchenn	
-62	9262	pabell	babell
-63	9263	babouz	
-64	9264	babu	
-65	9265	badezañ	
-66	9266	badj	badjoù
-67	9267	paelon	baelon
-68	9268	bageadus	
-69	9269	pakistanat	bakistanat
-70	9270	balaenn	
-71	9271	balirek	
-72	9272	balkon	balkonoù
-73	9273	baloñs	
-74	9274	palvata	balvata
-75	9275	bambouzeg	bambouzegoù
-76	9276	bangounellat	
-77	9277	baotek	
-78	9278	baraenn	baraennoù
-79	9279	barbaou	
-80	9280	parchenn	barchenn
-81	9281	parfeted	barfeted
-82	9282	barilhad	
-83	9283	parlanter	barlanter
-84	9284	barr-pluñv	barroù-pluñv
-85	9285	partapl	bartapl
-86	9286	barzhel	
-87	9287	barzhelezh	
-88	9288	pastezour	bastezour
-89	9289	paterat	baterat
-90	9290	bazhvalan	
-91	9291	pedagogiezh	bedagogiezh
-92	9292	befrez	
-93	9293	beg-e-dog	
-94	9294	bendell	bendelloù
-95	9295	benedisite	
-96	9296	benerezh	
-97	9297	penndog	benndog
-98	9298	pennlavarenn	bennlavarenn
-99	9299	pennsodiñ	bennsodiñ
-100	9300	pennvinistr	bennvinistr
+1	9201	nepaleg	
+2	9202	adc'hraet	
+3	9203	kompezañ	gompezañ
+4	9204	perchenn	berchenn
+5	9205	morlaerezh	
+6	9206	grakal	krak kraki
+7	9207	rubidiom	
+8	9208	spanell	
+9	9209	prazeodimiom	
+10	9210	yaouaer	
+11	9211	araoger	
+12	9212	teol	teolioù
+13	9213	viell	vielloù
+14	9214	albanek	
+15	9215	bleiz-broc'h	bleizbroc'hed bleizi-broc'h
+16	9216	iterbiom	
+17	9217	abrikez	abrikezenn
+18	9218	estonieg	
+19	9219	stlennegour	
+20	9220	garreli	garrelied
+21	9221	freuzadenn	freuzadennoù
+22	9222	avieler	avielerien
+23	9223	deveradur	
+24	9224	rilhetez	
+25	9225	kouralek	gouralek
+26	9226	kuriom	c'huriom
+27	9227	prienn	frienn
+28	9228	pellskrid	pellskridoù
+29	9229	brodet	
+30	9230	galvadeg	c'halvadeg
+31	9231	difrae	zifrae
+32	9232	logod-dall	logodenn-dall
+33	9233	trehont	
+34	9234	mellenn	
+35	9235	amzeriañ	
+36	9236	hedredenn	hedredennoù
+37	9237	hafniom	
+38	9238	diverradenn	
+39	9239	bourlagad	bourlagaded
+40	9240	palladiom	
+41	9241	fosfat	fosfatoù
+42	9242	hili	
+43	9243	noz-deiz	
+44	9244	romb	romboù
+45	9245	homofobiezh	
+46	9246	perisilh	
+47	9247	kiwi	c'hiwi
+48	9248	flamboez	
+49	9249	hirc'hareg	hirc'hareged
+50	9250	loskadur	
+51	9251	skaotañ	skaotet
+52	9252	kammell	gammell
+53	9253	bevliesseurted	vevliesseurted
+54	9254	uslimestra	
+55	9255	digastiz	
+56	9256	seleniom	
+57	9257	krom	c'hrom
+58	9258	diank	
+59	9259	gitar-tredan	gitaroù-tredan
+60	9260	godelleg	godelleged
+61	9261	losk	
+62	9262	mortez	
+63	9263	neketa	
+64	9264	reuzc'hoari	
+65	9265	trombon	
+66	9266	sonterez	sonterezioù sonterezoù
+67	9267	ach	
+68	9268	baloñs	
+69	9269	mareadek	vareadek
+70	9270	balkon	balkonoù
+71	9271	toued	doued
+72	9272	europiom	
+73	9273	holmiom	
+74	9274	potasiom	botasiom
+75	9275	skoseg	
+76	9276	gadoliniom	
+77	9277	estoniat	
+78	9278	gouvrezel	
+79	9279	botez-koad	botoù-koad votez-koad
+80	9280	douryar	douryer
+81	9281	melc'hwed-krogennek	
+82	9282	disul	
+83	9283	morgazh	morgazhed morgizhier
+84	9284	gronnad	
+85	9285	mindrailher	vindrailherien
+86	9286	azasadenn	
+87	9287	beskadoriad	veskadoriad
+88	9288	halv	
+89	9289	kailhastr	c'hailhastr gailhastr
+90	9290	reizhiadek	
+91	9291	tred	dred dridi
+92	9292	spisc'her	spisc'herioù
+93	9293	talvoudek	
+94	9294	kig-sall	c'hig-sall
+95	9295	ividig	
+96	9296	diene	tiene
+97	9297	rizennek	
+98	9298	limonadez	
+99	9299	kognek	
+100	9300	ostizez	

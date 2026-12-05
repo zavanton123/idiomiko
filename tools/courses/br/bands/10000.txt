@@ -1,93 +1,100 @@
-1	9901	evezhiañs	
-2	9902	evezhius	
-3	9903	evlec'h	
-4	9904	evn-preizh	evned-preizh
-5	9905	evnetaer	
-6	9906	ez-vihan	
-7	9907	ezdouarad	
-8	9908	ezvroad	
-9	9909	eñvorerezh	
-10	9910	fallgaloniñ	
-11	9911	falloni	
-12	9912	fallvarch	fallvarchoù
-13	9913	falsentez	
-14	9914	falsle	falsleoù
-15	9915	falstamall	falstamalloù
-16	9916	fankigell	
-17	9917	faosoni	
-18	9918	faoutenn	
-19	9919	felc'h	
-20	9920	felladenner	
-21	9921	felliezh	felliezhioù
-22	9922	pempilhenn	fempilhenn
-23	9923	fentigellerezh	
-24	9924	fermiom	
-25	9925	fermion	
-26	9926	festañ	feste
-27	9927	fetister	
-28	9928	feurbarzh	
-29	9929	feuriader	
-30	9930	feuzañ	feuzet
-31	9931	pezh-kanol	fezh-kanol
-32	9932	peñs	feñsoù
-33	9933	ficherezh	
-34	9934	filouter	
-35	9935	finn	
-36	9936	fizius	
-37	9937	fiñvskeudennadur	
-38	9938	fiñvskeudennerezh	
-39	9939	plac'h-a-gambr	flac'h-a-gambr
-40	9940	flac'had	
-41	9941	flaeriañ	flaeri flaerian flaerias flaerie flaeriec'h flaeriemp flaerien flaerient flaeries flaeriet flaeriez flaerife flaerifec'h flaerifed flaerifemp flaerifen flaerifent flaerifes flaerii flaeriimp flaeriin flaeriint flaeriis flaeriit flaerije flaerijec'h flaerijed flaerijemp flaerijen flaerijent flaerijes flaerijoc'h flaerijod flaerijomp flaerijont flaerijout flaerio flaeriomp flaeriont flaerior flaeriot
-42	9942	flambev	
-43	9943	flamboez	
-44	9944	flammerenn	
-45	9945	flask	
-46	9946	flastrus	
-47	9947	flatal	flat flatañ flate flatec'h flatemp flaten flatent flates flatfe flatfec'h flatfed flatfemp flatfen flatfent flatfes flatimp flatint flatje flatjec'h flatjed flatjemp flatjen flatjent flatjes flatjoc'h flatjod flatjomp flatjont flatjout flatomp flatont flatot
-48	9948	flañchadenn	flañchadennoù
-49	9949	flemmer	
-50	9950	flemmskeudenniñ	
-51	9951	flip	
-52	9952	fluañ	fluo
-53	9953	foeñv	
-54	9954	folldi	
-55	9955	fonnusted	
-56	9956	foranerezh	
-57	9957	forbann	
-58	9958	forc'had	
-59	9959	forc'hellegezh	
-60	9960	forniañ	forni fornian fornias fornie forniec'h forniemp fornien fornient fornies forniet forniez fornife fornifec'h fornifed fornifemp fornifen fornifent fornifes fornii forniimp forniin forniint forniis forniit fornije fornijec'h fornijed fornijemp fornijen fornijent fornijes fornijoc'h fornijod fornijomp fornijont fornijout fornio forniomp forniont fornior forniot forniñ
-61	9961	fornier	
-62	9962	fosfat	
-63	9963	fougasus	fougasusoc'h
-64	9964	fougeer	
-65	9965	foulañ	foulan foulas foule foulec'h foulemp foulen foulent foules foulet foulez foulfe foulfec'h foulfed foulfemp foulfen foulfent foulfes fouli foulimp foulin foulint foulis foulit foulje fouljec'h fouljed fouljemp fouljen fouljent fouljes fouljoc'h fouljod fouljomp fouljont fouljout foulo foulomp foulont foulor foulot
-66	9966	fourgadenn	
-67	9967	fourgas	
-68	9968	fouzhadeg	fouzhadegoù
-69	9969	frag	
-70	9970	frankveizour	
-71	9971	fraoñverez	
-72	9972	frav	
-73	9973	frañchizañ	frañchizet
-74	9974	frañmasonerezh	
-75	9975	frañsezat	
-76	9976	freskter	
-77	9977	freuzadenn	freuzadennoù
-78	9978	freuziñ	
-79	9979	prienn	frienn
-80	9980	fringal	
-81	9981	fringol	
-82	9982	frink	
-83	9983	friterezh	friterezhioù
-84	9984	fromel	
-85	9985	froudañ	
-86	9986	froudennek	
-87	9987	froudennus	
-88	9988	froum	froumoù
-89	9989	furcher	
-90	9990	furig	
-91	9991	fustad	fustadoù
-92	9992	fuzuilher-mor	fuzuilherien-vor
-93	9993	kabellerez	gabellerez
+1	9901	arallvro	
+2	9902	evezhiek	
+3	9903	maenoniour	
+4	9904	daouviziek	
+5	9905	levrdier	
+6	9906	dazre	
+7	9907	brigadennour	vrigadennour
+8	9908	penngamm	
+9	9909	lankell	
+10	9910	akebut	
+11	9911	peskdebrer	
+12	9912	pikoù-arsav	
+13	9913	tulban	dulban
+14	9914	kristenidigezh	gristenidigezh
+15	9915	briochenn	vriochenn
+16	9916	beskenn	veskenn
+17	9917	luch	
+18	9918	liorzhouriezh	
+19	9919	meitneriom	
+20	9920	selaouva	
+21	9921	tuek	zuek
+22	9922	frav	
+23	9923	liñvañ	liñvet
+24	9924	seurtanvet	
+25	9925	sklaerder	sklaerded
+26	9926	maenoniezh	vaenoniezh
+27	9927	brignen	
+28	9928	boulc'h	voulc'h
+29	9929	kenembann	c'henembann
+30	9930	niz-bihan	nizez-vihan
+31	9931	adstal	adstalioù
+32	9932	anforenn	anforennoù
+33	9933	pakistanat	bakistanat
+34	9934	beurevezh	
+35	9935	bevennek	
+36	9936	pilhenn	bilhenn
+37	9937	karantezig	c'harantezig
+38	9938	kloc'h-galv	c'hloc'h-galv
+39	9939	difeson	
+40	9940	dinoer	
+41	9941	divlev	
+42	9942	torosennad	dorosennad
+43	9943	estlammus	
+44	9944	fizius	
+45	9945	froum	froumoù
+46	9946	kelc'hspeurenn	gelc'hspeurenn
+47	9947	genaouek	
+48	9948	kenedoniezh	genedoniezh
+49	9949	gourem	c'hourem
+50	9950	greantelour	
+51	9951	gwerzhidenn	werzhidenn
+52	9952	henamzerel	
+53	9953	hinel	
+54	9954	ingaladur	
+55	9955	istorouriezh	
+56	9956	kanived	ganived kanivedoù
+57	9957	kepi	c'hepi
+58	9958	kluchañ	kluchet
+59	9959	kolza	
+60	9960	limfel	
+61	9961	marblev	
+62	9962	moroniour	
+63	9963	pae	
+64	9964	randonus	
+65	9965	resisadenn	
+66	9966	romanter	
+67	9967	skinweler	
+68	9968	skoulmad	skoulmadoù
+69	9969	sterner	
+70	9970	tangarr	tangirri
+71	9971	teodek	
+72	9972	teuzus	
+73	9973	toagenn	doagenn
+74	9974	toaz-dent	
+75	9975	trivliadel	
+76	9976	mandragon	vandragon
+77	9977	vierez	vierezioù
+78	9978	brientinel	vrientinel
+79	9979	gwiriek	wiriek
+80	9980	danevellskrid	zanevellskrid
+81	9981	flip	
+82	9982	mulgul	
+83	9983	boulek	poulek
+84	9984	trelaterezh	
+85	9985	koñsuldi	c'hoñsuldi koñsuldioù
+86	9986	melion	
+87	9987	kazh-mor	c'hazh-mor
+88	9988	arc'hant-bev	
+89	9989	deroù-mat	
+90	9990	fromel	
+91	9991	pirogenn	birogenn pirogennoù
+92	9992	uz	
+93	9993	avaleg	
+94	9994	taran	taranoù
+95	9995	reteroniour	reteroniourien
+96	9996	amdremened	
+97	9997	skoutelezh	
+98	9998	kokombrez	
+99	9999	dioc'h	
+100	10000	tuddebrerezh	duddebrerezh
