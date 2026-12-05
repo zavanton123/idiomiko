@@ -430,6 +430,14 @@ object BookPacks {
             downloadSize = 951_596,
         ),
         BookPack(
+            id = "books-vi",
+            languageCode = "vi",
+            title = "Vietnamese",
+            summary = "Authentic texts from A1 to C2: children's picture books, Wikipedia reads on Vietnam, folk jokes, the early short stories of Phạm Duy Tốn and Tản Đà, Phan Kế Bính's classic study of customs, and Nguyễn Du's Truyện Kiều.",
+            url = "$BASE_URL/books-vi.sqlite.gzip",
+            downloadSize = 273_540,
+        ),
+        BookPack(
             id = "books-zh",
             languageCode = "zh",
             title = "Chinese",

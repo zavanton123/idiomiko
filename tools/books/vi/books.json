@@ -1,0 +1,758 @@
+{
+  "language": "vi",
+  "books": [
+    {
+      "id": "vi-truyen-tranh-cho-be",
+      "level": "A1",
+      "title": "Truyện tranh cho bé",
+      "author": "StoryWeaver",
+      "summary": "Twelve very short picture-book stories for first readers: a body that can run and jump, a kite race, hide-and-seek, a clean cat and two boys fishing.",
+      "url": "https://storyweaver.org.in/",
+      "license": "CC BY 4.0",
+      "tags": [
+        "children",
+        "story"
+      ],
+      "source": "storyweaver",
+      "files": [
+        "d5b14b0c38ec95bdf76987e2c20803c5",
+        "14a02ae2f346f4691b0c14fa46c61a2c",
+        "44878cd7a0803678f73e4bff5274fa3c",
+        "fc1765157220927fa579de21f4d6b5c4",
+        "412fdd1863874ef0cbca38725f1d3df3",
+        "d54426a00ed29ce6936813e7b365ec40",
+        "5f3a135a8239d958ce99973cc892011a",
+        "d7713abb8738581248c7b9372b2009dd",
+        "cf3b164f013c23b99f961ea972dc103b",
+        "e0feb23eeb751259a1bc813929aa0dd4",
+        "91cb89b509a4f8d4c86275b7c4d838bf",
+        "3cf7539a985183b19dba186a64a420d6"
+      ],
+      "drop": [
+        "^Disclaimer: .*\\n?",
+        "^This story( was)?:? .*\\n?",
+        "^(Cover page|Page \\d+): .*\\n?",
+        "^Some rights reserved\\..*\\n?",
+        "^[^\\n]*\\(Vietnamese\\)\\n\\n[^\\n]*\\n?",
+        "^This is a Level \\d book.*\\n?",
+        "^The (Concept|Project|Partners) .*\\n?",
+        "^(Story|Images?|Illustration) Attributions?:.*\\n?",
+        "^Other Credits:.*\\n?",
+        "^Created by .*\\n?"
+      ],
+      "replace": [
+        [
+          "(\\A|\\)\\n\\n)([^\\n]*?(\\S[^\\n]{0,30}))\\n\\n\\3\\n\\n",
+          "\\1\\2\\n\\n"
+        ],
+        [
+          "\\u200b",
+          ""
+        ],
+        [
+          "^What is it\\?$",
+          "Đây là cái gì?"
+        ],
+        [
+          "^Smile Please!$",
+          "Cười lên nào!"
+        ],
+        [
+          "^nào!\"\\n\\n",
+          ""
+        ],
+        [
+          "^\"Cá của tớ!\" \"Không, cá của tớ chứ!$",
+          "\"Cá của tớ!\" \"Không, cá của tớ chứ!\""
+        ]
+      ]
+    },
+    {
+      "id": "vi-truyen-thieu-nhi",
+      "level": "A2",
+      "title": "Truyện thiếu nhi",
+      "author": "StoryWeaver",
+      "summary": "Nine longer children's stories: a cat to blame for everything, a day it rained fish, a talking parrot, a first flight, a house that talks and a Taiwanese legend.",
+      "url": "https://storyweaver.org.in/",
+      "license": "CC BY 4.0",
+      "tags": [
+        "children",
+        "story"
+      ],
+      "source": "storyweaver",
+      "files": [
+        "ee1a1c401583c15bb865fbb45a8de1a7",
+        "66002289fa5319f123206e719dd8997b",
+        "e70310361ad43aa1a70377bd385efd76",
+        "aef713ad44a671b8362cc410ab144691",
+        "d0f9ca02217fc4e5b28dca34f692a213",
+        "932e9a7ee6d5ff90f037c2c06c6688c8",
+        "b9e2cc7e67bba967a7738b4180c5ae5a",
+        "04a23600b882165207b7ee170c3f5e37",
+        "4d1bc2eeb21a43f777157ba2f119c8e2"
+      ],
+      "drop": [
+        "^Disclaimer: .*\\n?",
+        "^This story( was)?:? .*\\n?",
+        "^(Cover page|Page \\d+): .*\\n?",
+        "^Some rights reserved\\..*\\n?",
+        "^[^\\n]*\\(Vietnamese\\)\\n\\n[^\\n]*\\n?",
+        "^This is a Level \\d book.*\\n?",
+        "^The (Concept|Project|Partners) .*\\n?",
+        "^(Story|Images?|Illustration) Attributions?:.*\\n?",
+        "^Other Credits:.*\\n?",
+        "^Created by .*\\n?"
+      ],
+      "replace": [
+        [
+          "(\\A|\\)\\n\\n)([^\\n]*?(\\S[^\\n]{0,30}))\\n\\n\\3\\n\\n",
+          "\\1\\2\\n\\n"
+        ],
+        [
+          "\\u200b",
+          ""
+        ],
+        [
+          "^Tất cà là lỗi",
+          "Tất cả là lỗi"
+        ],
+        [
+          "Sao đó",
+          "Sau đó"
+        ],
+        [
+          "lăn trên bùng",
+          "lăn trên bùn"
+        ],
+        [
+          "gây huyên náo\\. Ngay$",
+          "gây huyên náo."
+        ]
+      ]
+    },
+    {
+      "id": "vi-tieu-lam-an-nam",
+      "level": "B1",
+      "title": "Tiếu lâm An Nam",
+      "author": "Phạm Duy Tốn",
+      "summary": "Sixty-four short Vietnamese folk jokes about henpecked husbands, greedy mandarins, foolish village teachers and clever servants, collected in 1924.",
+      "url": "https://vi.wikisource.org/wiki/Tiếu_lâm_An_Nam/Quyển_thứ_nhất",
+      "license": "Public domain",
+      "tags": [
+        "humour",
+        "short stories",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Tiếu lâm An Nam/Quyển thứ nhất/1",
+        "Tiếu lâm An Nam/Quyển thứ nhất/2",
+        "Tiếu lâm An Nam/Quyển thứ nhất/3",
+        "Tiếu lâm An Nam/Quyển thứ nhất/4",
+        "Tiếu lâm An Nam/Quyển thứ nhất/5",
+        "Tiếu lâm An Nam/Quyển thứ nhất/6",
+        "Tiếu lâm An Nam/Quyển thứ nhất/7",
+        "Tiếu lâm An Nam/Quyển thứ nhất/8",
+        "Tiếu lâm An Nam/Quyển thứ nhất/9",
+        "Tiếu lâm An Nam/Quyển thứ nhất/10",
+        "Tiếu lâm An Nam/Quyển thứ nhất/11",
+        "Tiếu lâm An Nam/Quyển thứ nhất/12",
+        "Tiếu lâm An Nam/Quyển thứ nhất/13",
+        "Tiếu lâm An Nam/Quyển thứ nhất/14",
+        "Tiếu lâm An Nam/Quyển thứ nhất/15",
+        "Tiếu lâm An Nam/Quyển thứ nhất/16",
+        "Tiếu lâm An Nam/Quyển thứ nhất/17",
+        "Tiếu lâm An Nam/Quyển thứ nhất/18",
+        "Tiếu lâm An Nam/Quyển thứ nhất/19",
+        "Tiếu lâm An Nam/Quyển thứ nhất/20",
+        "Tiếu lâm An Nam/Quyển thứ nhất/21",
+        "Tiếu lâm An Nam/Quyển thứ nhất/22",
+        "Tiếu lâm An Nam/Quyển thứ nhất/23",
+        "Tiếu lâm An Nam/Quyển thứ nhất/24",
+        "Tiếu lâm An Nam/Quyển thứ nhất/25",
+        "Tiếu lâm An Nam/Quyển thứ nhất/26",
+        "Tiếu lâm An Nam/Quyển thứ nhất/27",
+        "Tiếu lâm An Nam/Quyển thứ nhất/28",
+        "Tiếu lâm An Nam/Quyển thứ nhất/29",
+        "Tiếu lâm An Nam/Quyển thứ nhất/30",
+        "Tiếu lâm An Nam/Quyển thứ nhất/31",
+        "Tiếu lâm An Nam/Quyển thứ hai/32",
+        "Tiếu lâm An Nam/Quyển thứ hai/33",
+        "Tiếu lâm An Nam/Quyển thứ hai/34",
+        "Tiếu lâm An Nam/Quyển thứ hai/35",
+        "Tiếu lâm An Nam/Quyển thứ hai/36",
+        "Tiếu lâm An Nam/Quyển thứ hai/37",
+        "Tiếu lâm An Nam/Quyển thứ hai/38",
+        "Tiếu lâm An Nam/Quyển thứ hai/39",
+        "Tiếu lâm An Nam/Quyển thứ hai/40",
+        "Tiếu lâm An Nam/Quyển thứ hai/41",
+        "Tiếu lâm An Nam/Quyển thứ hai/42",
+        "Tiếu lâm An Nam/Quyển thứ hai/43",
+        "Tiếu lâm An Nam/Quyển thứ hai/44",
+        "Tiếu lâm An Nam/Quyển thứ hai/45",
+        "Tiếu lâm An Nam/Quyển thứ hai/46",
+        "Tiếu lâm An Nam/Quyển thứ hai/47",
+        "Tiếu lâm An Nam/Quyển thứ hai/48",
+        "Tiếu lâm An Nam/Quyển thứ hai/49",
+        "Tiếu lâm An Nam/Quyển thứ hai/50",
+        "Tiếu lâm An Nam/Quyển thứ hai/51",
+        "Tiếu lâm An Nam/Quyển thứ hai/52",
+        "Tiếu lâm An Nam/Quyển thứ hai/53",
+        "Tiếu lâm An Nam/Quyển thứ hai/54",
+        "Tiếu lâm An Nam/Quyển thứ hai/55",
+        "Tiếu lâm An Nam/Quyển thứ hai/56",
+        "Tiếu lâm An Nam/Quyển thứ hai/57",
+        "Tiếu lâm An Nam/Quyển thứ hai/58",
+        "Tiếu lâm An Nam/Quyển thứ hai/59",
+        "Tiếu lâm An Nam/Quyển thứ hai/60",
+        "Tiếu lâm An Nam/Quyển thứ hai/61",
+        "Tiếu lâm An Nam/Quyển thứ hai/62",
+        "Tiếu lâm An Nam/Quyển thứ hai/63",
+        "Tiếu lâm An Nam/Quyển thứ hai/64"
+      ],
+      "headings": false,
+      "drop": [
+        "^Chú thích\\n?",
+        "^Quyển thứ (nhì|ba) (sắp in )?tiếp theo\\.?\\n?"
+      ],
+      "replace": [
+        [
+          "([^\\n])\\n(?=[^\\n])",
+          "\\1 "
+        ],
+        [
+          "(?<=[^\\W\\d_])-(?=[^\\W\\d_])",
+          " "
+        ],
+        [
+          "[\\u3400-\\u9fff\\uf900-\\ufaff\\U00020000-\\U0003ffff]+(?:\\s*[\\u3400-\\u9fff\\uf900-\\ufaff\\U00020000-\\U0003ffff]+)*",
+          ""
+        ],
+        [
+          "\\(\\s*\\)",
+          ""
+        ],
+        [
+          "[ \\t]{2,}",
+          " "
+        ],
+        [
+          " +([,.;:!?»)])",
+          "\\1"
+        ]
+      ],
+      "append": "Nguồn: Wikisource tiếng Việt (https://vi.wikisource.org/wiki/Tiếu_lâm_An_Nam/Quyển_thứ_nhất). Tác phẩm thuộc phạm vi công cộng."
+    },
+    {
+      "id": "vi-viet-nam-bach-khoa",
+      "level": "B1",
+      "title": "Việt Nam qua các bài viết",
+      "author": "Wikipedia",
+      "summary": "Forty-two short encyclopedia entries on Vietnam: its cities and landscapes, Tết, phở and bún chả, the áo dài, water puppets and folk songs, its legends, heroes and poets.",
+      "url": "https://vi.wikipedia.org/",
+      "license": "CC BY-SA 4.0",
+      "tags": [
+        "culture",
+        "travel",
+        "history"
+      ],
+      "source": "wikipedia",
+      "pages": [
+        "Việt Nam",
+        "Hà Nội",
+        "Hồ Hoàn Kiếm",
+        "Văn Miếu – Quốc Tử Giám",
+        "Chùa Một Cột",
+        "Thành phố Hồ Chí Minh",
+        "Huế",
+        "Kinh thành Huế",
+        "Hội An",
+        "Thánh địa Mỹ Sơn",
+        "Đà Lạt",
+        "Vịnh Hạ Long",
+        "Sa Pa",
+        "Vườn quốc gia Phong Nha – Kẻ Bàng",
+        "Sông Hồng",
+        "Đồng bằng sông Cửu Long",
+        "Tết Nguyên Đán",
+        "Tết Trung thu",
+        "Phở",
+        "Bún chả",
+        "Gỏi cuốn",
+        "Bánh mì Việt Nam",
+        "Bánh chưng",
+        "Nước mắm",
+        "Áo dài",
+        "Nón lá",
+        "Múa rối nước",
+        "Đàn bầu",
+        "Ca trù",
+        "Quan họ",
+        "Con Rồng cháu Tiên",
+        "Thánh Gióng",
+        "Sơn Tinh – Thủy Tinh",
+        "Trống đồng Đông Sơn",
+        "Hai Bà Trưng",
+        "Trần Hưng Đạo",
+        "Lê Thái Tổ",
+        "Nguyễn Du",
+        "Truyện Kiều",
+        "Hồ Xuân Hương",
+        "Chữ Quốc ngữ",
+        "Tiếng Việt"
+      ],
+      "drop": [
+        "^Theo dữ liệu Sáp nhập tỉnh.*\\n?",
+        "^Về mặt quốc phòng.*\\n?"
+      ],
+      "replace": [
+        [
+          "([^\\n])[ \\t]*\\n(?=[^\\n])",
+          "\\1\\n\\n"
+        ],
+        [
+          "[\\u3400-\\u9fff\\uf900-\\ufaff\\U00020000-\\U0003ffff]+(?:\\s*[\\u3400-\\u9fff\\uf900-\\ufaff\\U00020000-\\U0003ffff]+)*",
+          ""
+        ],
+        [
+          "\\(\\s*(?:Hán[ -]Nôm|chữ Hán|chữ Nôm|Hán tự)?\\s*:?\\s*[,;]?\\s*\\)",
+          ""
+        ],
+        [
+          "[ \\t]{2,}",
+          " "
+        ],
+        [
+          " +([,.;:!?)])",
+          "\\1"
+        ]
+      ],
+      "append": "Nguồn: Wikipedia tiếng Việt, bách khoa toàn thư mở (https://vi.wikipedia.org/), phần mở đầu của các bài đã dẫn, giấy phép CC BY-SA 4.0."
+    },
+    {
+      "id": "vi-pham-duy-ton-truyen-ngan",
+      "level": "B2",
+      "title": "Sống chết mặc bay và các truyện khác",
+      "author": "Phạm Duy Tốn",
+      "summary": "Four early short stories of the 1910s: a mandarin plays cards while the river dike breaks, a seducer, the ups and downs of life and a sad tale.",
+      "url": "https://vi.wikisource.org/wiki/Tác_gia:Phạm_Duy_Tốn",
+      "license": "Public domain",
+      "tags": [
+        "short stories",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Sống chết mặc bay",
+        "Con người Sở Khanh",
+        "Nước đời lắm nỗi",
+        "Câu chuyện thương tâm"
+      ],
+      "drop": [
+        "^Chú thích\\n?",
+        "^Tạp chí Nam Phong,\\n\\n[Ss]ố .*\\n?"
+      ],
+      "replace": [
+        [
+          "([^\\n])\\n(?=[^\\n])",
+          "\\1 "
+        ],
+        [
+          "(?<=[^\\W\\d_])-(?=[^\\W\\d_])",
+          " "
+        ],
+        [
+          "[\\u3400-\\u9fff\\uf900-\\ufaff\\U00020000-\\U0003ffff]+(?:\\s*[\\u3400-\\u9fff\\uf900-\\ufaff\\U00020000-\\U0003ffff]+)*",
+          ""
+        ],
+        [
+          "\\(\\s*\\)",
+          ""
+        ],
+        [
+          "[ \\t]{2,}",
+          " "
+        ],
+        [
+          " +([,.;:!?»)])",
+          "\\1"
+        ]
+      ],
+      "append": "Nguồn: Wikisource tiếng Việt (https://vi.wikisource.org/wiki/Tác_gia:Phạm_Duy_Tốn). Tác phẩm thuộc phạm vi công cộng."
+    },
+    {
+      "id": "vi-chuyen-the-gian",
+      "level": "B2",
+      "title": "Chuyện thế gian",
+      "author": "Tản Đà",
+      "summary": "Tản Đà's tales of 1922: a tiger spirit, a frog daughter-in-law, a mermaid, a peach-blossom village and a mysterious stranger.",
+      "url": "https://vi.wikisource.org/wiki/Chuyện_thế_gian/Quyển_thứ_nhất",
+      "license": "Public domain",
+      "tags": [
+        "short stories",
+        "fairy tales",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Chuyện thế gian/Quyển thứ nhất/1",
+        "Chuyện thế gian/Quyển thứ nhất/2",
+        "Chuyện thế gian/Quyển thứ nhất/3",
+        "Chuyện thế gian/Quyển thứ nhất/4",
+        "Chuyện thế gian/Quyển thứ nhất/5",
+        "Chuyện thế gian/Quyển thứ nhất/6",
+        "Chuyện thế gian/Quyển thứ nhất/7",
+        "Chuyện thế gian/Quyển thứ nhất/8"
+      ],
+      "headings": false,
+      "drop": [
+        "^Chú thích\\n?"
+      ],
+      "replace": [
+        [
+          "([^\\n])\\n(?=[^\\n])",
+          "\\1 "
+        ],
+        [
+          "(?<=[^\\W\\d_])-(?=[^\\W\\d_])",
+          " "
+        ],
+        [
+          "[\\u3400-\\u9fff\\uf900-\\ufaff\\U00020000-\\U0003ffff]+(?:\\s*[\\u3400-\\u9fff\\uf900-\\ufaff\\U00020000-\\U0003ffff]+)*",
+          ""
+        ],
+        [
+          "\\(\\s*\\)",
+          ""
+        ],
+        [
+          "[ \\t]{2,}",
+          " "
+        ],
+        [
+          " +([,.;:!?»)])",
+          "\\1"
+        ]
+      ],
+      "append": "Nguồn: Wikisource tiếng Việt (https://vi.wikisource.org/wiki/Chuyện_thế_gian/Quyển_thứ_nhất). Tác phẩm thuộc phạm vi công cộng."
+    },
+    {
+      "id": "vi-nguyen-ba-hoc",
+      "level": "B2",
+      "title": "Truyện ngắn Nguyễn Bá Học",
+      "author": "Nguyễn Bá Học",
+      "summary": "Two short stories of 1921: a newly-wed bride hiding a maimed hand, and the life of Miss Chiêu Nhì.",
+      "url": "https://vi.wikisource.org/wiki/Tác_gia:Nguyễn_Bá_Học",
+      "license": "Public domain",
+      "tags": [
+        "short stories",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Câu chuyện một tối của người tân hôn",
+        "Chuyện cô Chiêu Nhì"
+      ],
+      "drop": [
+        "^Chú thích\\n?",
+        "^Nguyễn Bá Học\\n\\n(?=Nam Phong)",
+        "^Nam Phong số \\d+\\n?"
+      ],
+      "replace": [
+        [
+          "([^\\n])\\n(?=[^\\n])",
+          "\\1 "
+        ],
+        [
+          "(?<=[^\\W\\d_])-(?=[^\\W\\d_])",
+          " "
+        ],
+        [
+          "[\\u3400-\\u9fff\\uf900-\\ufaff\\U00020000-\\U0003ffff]+(?:\\s*[\\u3400-\\u9fff\\uf900-\\ufaff\\U00020000-\\U0003ffff]+)*",
+          ""
+        ],
+        [
+          "\\(\\s*\\)",
+          ""
+        ],
+        [
+          "[ \\t]{2,}",
+          " "
+        ],
+        [
+          " +([,.;:!?»)])",
+          "\\1"
+        ]
+      ],
+      "append": "Nguồn: Wikisource tiếng Việt (https://vi.wikisource.org/wiki/Tác_gia:Nguyễn_Bá_Học). Tác phẩm thuộc phạm vi công cộng."
+    },
+    {
+      "id": "vi-thay-lazaro-phien",
+      "level": "C1",
+      "title": "Truyện thầy Lazaro Phiền",
+      "author": "Nguyễn Trọng Quản",
+      "summary": "A guilt-ridden man confesses his story to a traveller on a night boat from Saigon, in the first Vietnamese novella in the Latin script (1887).",
+      "url": "https://vi.wikisource.org/wiki/Truyện_thầy_Lazaro_Phiền",
+      "license": "Public domain",
+      "tags": [
+        "novella",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Truyện thầy Lazaro Phiền"
+      ],
+      "drop": [
+        "^Chú thích\\n?"
+      ],
+      "replace": [
+        [
+          "([^\\n])\\n(?=[^\\n])",
+          "\\1 "
+        ],
+        [
+          "(?<=[^\\W\\d_])-(?=[^\\W\\d_])",
+          " "
+        ],
+        [
+          "[\\u3400-\\u9fff\\uf900-\\ufaff\\U00020000-\\U0003ffff]+(?:\\s*[\\u3400-\\u9fff\\uf900-\\ufaff\\U00020000-\\U0003ffff]+)*",
+          ""
+        ],
+        [
+          "\\(\\s*\\)",
+          ""
+        ],
+        [
+          "[ \\t]{2,}",
+          " "
+        ],
+        [
+          " +([,.;:!?»)])",
+          "\\1"
+        ]
+      ],
+      "append": "Nguồn: Wikisource tiếng Việt (https://vi.wikisource.org/wiki/Truyện_thầy_Lazaro_Phiền). Tác phẩm thuộc phạm vi công cộng."
+    },
+    {
+      "id": "vi-giac-mong-con",
+      "level": "C1",
+      "title": "Giấc mộng con",
+      "author": "Tản Đà",
+      "summary": "The poet dreams himself on a journey around the world and up to heaven, meeting Thúy Kiều and the famous beauties of the past (1916).",
+      "url": "https://vi.wikisource.org/wiki/Giấc_mộng_con",
+      "license": "Public domain",
+      "tags": [
+        "novel",
+        "adventure",
+        "travel",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Giấc mộng con/I",
+        "Giấc mộng con/II",
+        "Giấc mộng con/III",
+        "Giấc mộng con/IV",
+        "Giấc mộng con/V",
+        "Giấc mộng con/VI",
+        "Giấc mộng con/VII",
+        "Giấc mộng con/VIII",
+        "Giấc mộng con/IX",
+        "Giấc mộng con/X"
+      ],
+      "headings": false,
+      "replace": [
+        [
+          "([^\\n])\\n(?=[^\\n])",
+          "\\1 "
+        ],
+        [
+          "(?<=[^\\W\\d_])-(?=[^\\W\\d_])",
+          " "
+        ],
+        [
+          "[\\u3400-\\u9fff\\uf900-\\ufaff\\U00020000-\\U0003ffff]+(?:\\s*[\\u3400-\\u9fff\\uf900-\\ufaff\\U00020000-\\U0003ffff]+)*",
+          ""
+        ],
+        [
+          "\\(\\s*\\)",
+          ""
+        ],
+        [
+          "[ \\t]{2,}",
+          " "
+        ],
+        [
+          " +([,.;:!?»)])",
+          "\\1"
+        ]
+      ],
+      "append": "Nguồn: Wikisource tiếng Việt (https://vi.wikisource.org/wiki/Giấc_mộng_con). Tác phẩm thuộc phạm vi công cộng."
+    },
+    {
+      "id": "vi-viet-nam-phong-tuc",
+      "level": "C1",
+      "title": "Việt Nam phong tục",
+      "author": "Phan Kế Bính",
+      "summary": "The first part of Phan Kế Bính's classic survey of Vietnamese customs (1915): parents and children, kinship, ancestor worship, funerals, Tết and the year's festivals, marriage and adoption.",
+      "url": "https://vi.wikisource.org/wiki/Việt_Nam_phong_tục",
+      "license": "Public domain",
+      "tags": [
+        "nonfiction",
+        "culture",
+        "history",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Việt Nam phong tục/I.1",
+        "Việt Nam phong tục/I.2",
+        "Việt Nam phong tục/I.3",
+        "Việt Nam phong tục/I.4",
+        "Việt Nam phong tục/I.5",
+        "Việt Nam phong tục/I.6",
+        "Việt Nam phong tục/I.7",
+        "Việt Nam phong tục/I.8",
+        "Việt Nam phong tục/I.9",
+        "Việt Nam phong tục/I.10",
+        "Việt Nam phong tục/I.11",
+        "Việt Nam phong tục/I.12",
+        "Việt Nam phong tục/I.13",
+        "Việt Nam phong tục/I.14",
+        "Việt Nam phong tục/I.15",
+        "Việt Nam phong tục/I.16",
+        "Việt Nam phong tục/I.17"
+      ],
+      "headings": false,
+      "replace": [
+        [
+          "([^\\n])\\n(?=[^\\n])",
+          "\\1 "
+        ],
+        [
+          "(?<=[^\\W\\d_])-(?=[^\\W\\d_])",
+          " "
+        ],
+        [
+          "[\\u3400-\\u9fff\\uf900-\\ufaff\\U00020000-\\U0003ffff]+(?:\\s*[\\u3400-\\u9fff\\uf900-\\ufaff\\U00020000-\\U0003ffff]+)*",
+          ""
+        ],
+        [
+          "\\(\\s*\\)",
+          ""
+        ],
+        [
+          "[ \\t]{2,}",
+          " "
+        ],
+        [
+          " +([,.;:!?»)])",
+          "\\1"
+        ]
+      ],
+      "append": "Nguồn: Wikisource tiếng Việt (https://vi.wikisource.org/wiki/Việt_Nam_phong_tục). Tác phẩm thuộc phạm vi công cộng."
+    },
+    {
+      "id": "vi-viet-nam-su-luoc",
+      "level": "C2",
+      "title": "Việt Nam sử lược: Nam Bắc phân tranh",
+      "author": "Trần Trọng Kim",
+      "summary": "From the classic history of Vietnam (1928 edition): the Mạc usurpation and the long wars between the Trịnh lords of the North and the Nguyễn lords of the South.",
+      "url": "https://vi.wikisource.org/wiki/Việt_Nam_sử_lược/Quyển_II/1928",
+      "license": "Public domain",
+      "tags": [
+        "nonfiction",
+        "history",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Việt Nam sử lược/Quyển II/1928/Quyển IV/Chương I",
+        "Việt Nam sử lược/Quyển II/1928/Quyển IV/Chương II",
+        "Việt Nam sử lược/Quyển II/1928/Quyển IV/Chương III",
+        "Việt Nam sử lược/Quyển II/1928/Quyển IV/Chương IV"
+      ],
+      "headings": false,
+      "drop": [
+        "^Chú thích\\n?"
+      ],
+      "replace": [
+        [
+          "([^\\n])\\n(?=[^\\n])",
+          "\\1 "
+        ],
+        [
+          "(?<=[^\\W\\d_])-(?=[^\\W\\d_])",
+          " "
+        ],
+        [
+          "[\\u3400-\\u9fff\\uf900-\\ufaff\\U00020000-\\U0003ffff]+(?:\\s*[\\u3400-\\u9fff\\uf900-\\ufaff\\U00020000-\\U0003ffff]+)*",
+          ""
+        ],
+        [
+          "\\(\\s*\\)",
+          ""
+        ],
+        [
+          "[ \\t]{2,}",
+          " "
+        ],
+        [
+          " +([,.;:!?»)])",
+          "\\1"
+        ]
+      ],
+      "append": "Nguồn: Wikisource tiếng Việt (https://vi.wikisource.org/wiki/Việt_Nam_sử_lược/Quyển_II/1928). Tác phẩm thuộc phạm vi công cộng."
+    },
+    {
+      "id": "vi-truyen-kieu",
+      "level": "C2",
+      "title": "Truyện Kiều",
+      "author": "Nguyễn Du",
+      "summary": "The national epic in verse: the beautiful, gifted Thúy Kiều sells herself to save her father and endures fifteen years of misfortune (Trương Vĩnh Ký's edition).",
+      "url": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Trương_Vĩnh_Ký_1911)",
+      "license": "Public domain",
+      "tags": [
+        "poetry",
+        "novel",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Truyện Kiều (bản Trương Vĩnh Ký 1911)/Kim, Vân, Kiều truyện"
+      ],
+      "headings": false,
+      "drop": [
+        "^Chú thích\\n?"
+      ],
+      "to": "^KIM, VÂN, KIỀU, TRUYỆN\\.$",
+      "replace": [
+        [
+          "(?<=[^\\W\\d_])-(?=[^\\W\\d_])",
+          " "
+        ],
+        [
+          "[\\u3400-\\u9fff\\uf900-\\ufaff\\U00020000-\\U0003ffff]+(?:\\s*[\\u3400-\\u9fff\\uf900-\\ufaff\\U00020000-\\U0003ffff]+)*",
+          ""
+        ],
+        [
+          "\\(\\s*\\)",
+          ""
+        ],
+        [
+          "[ \\t]{2,}",
+          " "
+        ],
+        [
+          " +([,.;:!?»)])",
+          "\\1"
+        ],
+        [
+          "^((?:\\S+ ){5}\\S+)\\n\\n((?:\\S+ ){7}\\S+)$",
+          "\\1\\n\\2"
+        ]
+      ],
+      "append": "Nguồn: Wikisource tiếng Việt (https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Trương_Vĩnh_Ký_1911)). Tác phẩm thuộc phạm vi công cộng."
+    }
+  ]
+}
