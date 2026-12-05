@@ -270,6 +270,14 @@ object BookPacks {
             downloadSize = 52_082,
         ),
         BookPack(
+            id = "books-haw",
+            languageCode = "haw",
+            title = "Hawaiian",
+            summary = "Classic Hawaiian prose from B2 to C2: legends, hero tales and histories from the Fornander Collection, and Laieikawai, the first Hawaiian novel.",
+            url = "$BASE_URL/books-haw.sqlite.gzip",
+            downloadSize = 364_184,
+        ),
+        BookPack(
             id = "books-he",
             languageCode = "he",
             title = "Hebrew",

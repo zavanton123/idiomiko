@@ -1,0 +1,873 @@
+{
+  "language": "haw",
+  "books": [
+    {
+      "id": "haw-kaao-pokole",
+      "level": "B2",
+      "title": "Na Kaao Pokole",
+      "author": "Abraham Fornander",
+      "summary": "Ten short Hawaiian folk tales: a dog who steals a chief's awa, a fisherman's son, a runner who races a ghost and the clever trickster Hanaaumoe.",
+      "url": "https://www.gutenberg.org/ebooks/72686",
+      "license": "Public domain",
+      "tags": [
+        "legends",
+        "short stories",
+        "culture"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 72686,
+      "lines": true,
+      "parts": [
+        {
+          "from": "^KAAO NO PUPUALENALENA\\.$",
+          "to": "^\\s*LEGEND OF KAULANAPOKII\\."
+        },
+        {
+          "from": "^KAAO NO AIAI\\.$",
+          "to": "^\\s*LEGEND OF PUPUALENALENA\\."
+        },
+        {
+          "from": "^KAAO NO KAWAUNUIAOLA\\.$",
+          "to": "^\\s*LEGEND OF AIAI\\."
+        },
+        {
+          "from": "^KAAO NO KALANIMANUIA\\.$",
+          "to": "^\\s*LEGEND OF KAWAUNUIAOLA\\."
+        },
+        {
+          "from": "^KAAO NO PUPUHULUENA\\.$",
+          "to": "^\\s*LEGEND OF KAIPALAOA"
+        },
+        {
+          "from": "^KAAO NO HANAAUMOE\\.$",
+          "to": "^\\s*LEGEND OF ELEIO\\."
+        },
+        {
+          "from": "^KAAO NO ELEIO\\.$",
+          "to": "^\\s*LEGEND OF NIHOOLEKI\\."
+        },
+        {
+          "from": "^KAAO NO PUMAIA\\.$",
+          "to": "^\\s*LEGEND OF HANAAUMOE\\."
+        },
+        {
+          "from": "^KAAO NO KALELEALUAKA A ME KEINOHOOMANAWANUI\\.$",
+          "to": "^\\s*LEGEND OF PUMAIA\\."
+        },
+        {
+          "from": "^KAAO NO WAHANUI\\.$",
+          "to": "^\\s*LEGEND OF KAULU\\."
+        }
+      ],
+      "drop": [
+        " ?\\[\\d+\\]"
+      ],
+      "replace": [
+        [
+          "^([^\\n]*\\.—[^\\n]*)\\n(?=[ \\t]*\\S)",
+          "\\1 "
+        ],
+        [
+          "(?<=\\S)\\n(?=\\S)",
+          " "
+        ],
+        [
+          "^[ \\t]+",
+          ""
+        ],
+        [
+          "[ \\t]+$",
+          ""
+        ],
+        [
+          "(?<=\\S)[ \\t]{2,}(?=\\S)",
+          " "
+        ],
+        [
+          "\\[([a-z][^\\]\\n]{0,40})\\]",
+          "\\1"
+        ]
+      ]
+    },
+    {
+      "id": "haw-kaao-maalea",
+      "level": "B2",
+      "title": "Na Kaao o na Kanaka Maalea",
+      "author": "Abraham Fornander",
+      "summary": "Short tales of tricksters, ghosts, lovers and strong men from old Hawaii, among them the love story of Hiku and Kawelu and the girl Kahalaopuna.",
+      "url": "https://www.gutenberg.org/ebooks/73166",
+      "license": "Public domain",
+      "tags": [
+        "legends",
+        "short stories",
+        "humour"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 73166,
+      "lines": true,
+      "parts": [
+        {
+          "from": "^HE KAAO NO MANINIHOLOKUAUA A ME KELIIMALOLO\\.$",
+          "to": "^\\s*LEGEND OF OPELEMOEMOE\\."
+        },
+        {
+          "from": "^HE KAAO NO OPELEMOEMOE\\.$",
+          "to": "^\\s*LEGEND OF KULEPE\\."
+        },
+        {
+          "from": "^HE KAAO NO KULEPE\\.$",
+          "to": "^\\s*LEGEND OF KIHAPIILANI\\."
+        },
+        {
+          "from": "^HE KAAO NO HIKU A ME KAWELU\\.$",
+          "to": "^\\s*LEGEND OF KAHALAOPUNA\\."
+        },
+        {
+          "from": "^HE KAAO NO KAHALAOPUNA\\.$",
+          "to": "^\\s*LEGEND OF UWEUWELEKEHAU\\."
+        },
+        {
+          "from": "^HE KAAO NO UWEUWELEKEHAU\\.$",
+          "to": "^\\s*LEGEND OF KALAEPUNI"
+        },
+        {
+          "from": "^KAAO NO KAPAKOHANA\\.$",
+          "to": "^\\s*LEGEND OF KAPUNOHU\\."
+        },
+        {
+          "from": "^KAAO NO KEAWEIKEKAHIALII\\.$",
+          "to": "^\\s*LEGEND OF HINAAIMALAMA\\."
+        },
+        {
+          "from": "^KAAO NO HINAAIMALAMA\\.$",
+          "to": "^\\s*LEGEND OF MAIKOHA\\."
+        },
+        {
+          "from": "^KAAO NO MAIKOHA\\.$",
+          "to": "^\\s*LEGEND OF NAMAKAOKAPAOO\\."
+        },
+        {
+          "from": "^MOOLELO POKOLE NO NA UHANE LAPU AME NA HANA MAALEA\\.$",
+          "to": "^\\s*LEGEND OF PUPUKEA\\."
+        }
+      ],
+      "drop": [
+        " ?\\[\\d+\\]"
+      ],
+      "replace": [
+        [
+          "^([^\\n]*\\.—[^\\n]*)\\n(?=[ \\t]*\\S)",
+          "\\1 "
+        ],
+        [
+          "(?<=\\S)\\n(?=\\S)",
+          " "
+        ],
+        [
+          "^[ \\t]+",
+          ""
+        ],
+        [
+          "[ \\t]+$",
+          ""
+        ],
+        [
+          "(?<=\\S)[ \\t]{2,}(?=\\S)",
+          " "
+        ],
+        [
+          "\\[([a-z][^\\]\\n]{0,40})\\]",
+          "\\1"
+        ]
+      ]
+    },
+    {
+      "id": "haw-kamehameha",
+      "level": "B2",
+      "title": "Kamehameha a me na Kanaka Kaulana o Kona Wa",
+      "author": "Abraham Fornander",
+      "summary": "Short accounts of the wars of Kamehameha I and of the famous warriors, runners and strong men of his time.",
+      "url": "https://www.gutenberg.org/ebooks/73166",
+      "license": "Public domain",
+      "tags": [
+        "history",
+        "nonfiction",
+        "culture"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 73166,
+      "lines": true,
+      "parts": [
+        {
+          "from": "^MOOLELO POKOLE NO KAMEHAMEHA I\\.$",
+          "to": "^\\s*FAMOUS MEN OF EARLY DAYS\\."
+        },
+        {
+          "from": "^POE KAULANA O KA WA I HALA\\.$",
+          "to": "^\\s*FORNANDER COLLECTION"
+        }
+      ],
+      "drop": [
+        " ?\\[\\d+\\]"
+      ],
+      "replace": [
+        [
+          "^([^\\n]*\\.—[^\\n]*)\\n(?=[ \\t]*\\S)",
+          "\\1 "
+        ],
+        [
+          "(?<=\\S)\\n(?=\\S)",
+          " "
+        ],
+        [
+          "^[ \\t]+",
+          ""
+        ],
+        [
+          "[ \\t]+$",
+          ""
+        ],
+        [
+          "(?<=\\S)[ \\t]{2,}(?=\\S)",
+          " "
+        ],
+        [
+          "\\[([a-z][^\\]\\n]{0,40})\\]",
+          "\\1"
+        ]
+      ]
+    },
+    {
+      "id": "haw-hana-kahiko",
+      "level": "B2",
+      "title": "Na Hana a ka Poe Kahiko",
+      "author": "Abraham Fornander",
+      "summary": "How the old Hawaiians played, farmed and fished: surfing, sledding, konane, hula, taro and sweet-potato planting, and the ways of fishing.",
+      "url": "https://www.gutenberg.org/ebooks/74570",
+      "license": "Public domain",
+      "tags": [
+        "culture",
+        "nonfiction",
+        "history"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 74570,
+      "lines": true,
+      "parts": [
+        {
+          "from": "^E PILI ANA I NA MEA PAANI\\.$",
+          "to": "^\\s*FORNANDER COLLECTION"
+        },
+        {
+          "from": "^HE MOOLELO NO KA MAHIAI\\.$",
+          "to": "^\\s*NA INOA O KELA A ME KEIA\\."
+        },
+        {
+          "from": "^HE MOOLELO NO KA LAWAIA\\.$",
+          "to": "^\\s*RELATING TO AMUSEMENTS\\."
+        }
+      ],
+      "drop": [
+        " ?\\[\\d+\\]"
+      ],
+      "replace": [
+        [
+          "^[ \\t]*KA LA\\.[ \\t]+INOA\\.[ \\t]+ANO KUHIKUHI\\.\\n\\n?",
+          ""
+        ],
+        [
+          "^[ \\t]*(\\d+\\.)[ \\t]{2,}(.+?\\.)[ \\t]{2,}",
+          "\\n\\1 \\2 "
+        ],
+        [
+          "pau\\n[ \\t]+(ka hele ana o ke akua)",
+          "pau \\1"
+        ],
+        [
+          "^([^\\n]*\\.—[^\\n]*)\\n(?=[ \\t]*\\S)",
+          "\\1 "
+        ],
+        [
+          "(?<=\\S)\\n(?=\\S)",
+          " "
+        ],
+        [
+          "^[ \\t]+",
+          ""
+        ],
+        [
+          "[ \\t]+$",
+          ""
+        ],
+        [
+          "(?<=\\S)[ \\t]{2,}(?=\\S)",
+          " "
+        ],
+        [
+          "\\[([a-z][^\\]\\n]{0,40})\\]",
+          "\\1"
+        ]
+      ]
+    },
+    {
+      "id": "haw-kaao-koa",
+      "level": "C1",
+      "title": "Na Kaao o na Koa Kupua",
+      "author": "Abraham Fornander",
+      "summary": "Four hero legends: the giant Kana and his brother Niheu, the archer Pikoiakaalala, Kepakailiula and his fight for his wife, and Kaulu who conquered the gods.",
+      "url": "https://www.gutenberg.org/ebooks/72686",
+      "license": "Public domain",
+      "tags": [
+        "legends",
+        "adventure",
+        "classic"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 72686,
+      "lines": true,
+      "parts": [
+        {
+          "from": "^KAAO NO KANA A ME NIHEU\\.$",
+          "to": "^\\s*STORY OF PIKOIAKAALALA\\."
+        },
+        {
+          "from": "^KAAO NO PIKOIAKAALALA\\.$",
+          "to": "^\\s*LEGEND OF KALELEALUAKA"
+        },
+        {
+          "from": "^KAAO NO KEPAKAILIULA\\.$",
+          "to": "^\\s*LEGEND OF WAHANUI\\."
+        },
+        {
+          "from": "^KAAO NO KAULU\\.$",
+          "to": "^\\s*LEGEND OF HOAMAKEIKEKULA\\."
+        }
+      ],
+      "drop": [
+        " ?\\[\\d+\\]"
+      ],
+      "replace": [
+        [
+          "^([^\\n]*\\.—[^\\n]*)\\n(?=[ \\t]*\\S)",
+          "\\1 "
+        ],
+        [
+          "(?<=\\S)\\n(?=\\S)",
+          " "
+        ],
+        [
+          "^[ \\t]+",
+          ""
+        ],
+        [
+          "[ \\t]+$",
+          ""
+        ],
+        [
+          "(?<=\\S)[ \\t]{2,}(?=\\S)",
+          " "
+        ],
+        [
+          "\\[([a-z][^\\]\\n]{0,40})\\]",
+          "\\1"
+        ]
+      ]
+    },
+    {
+      "id": "haw-kaao-kahiko",
+      "level": "C1",
+      "title": "Na Kaao Kahiko",
+      "author": "Abraham Fornander",
+      "summary": "Six longer folk tales: the ghost of the great fisherman Nihooleki, the beauty Hoamakeikekula, the kapu-raised Kapuaokaoheloai, Kaulanapokii and her sisters, the riddling boy Kaipalaoa who avenges his father, and Laukiamanuikahiki's voyage to find hers.",
+      "url": "https://www.gutenberg.org/ebooks/72686",
+      "license": "Public domain",
+      "tags": [
+        "legends",
+        "short stories",
+        "classic"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 72686,
+      "lines": true,
+      "parts": [
+        {
+          "from": "^KAAO NO NIHOOLEKI\\.$",
+          "to": "^\\s*LEGEND OF KEPAKAILIULA\\."
+        },
+        {
+          "from": "^KAAO NO HOAMAKEIKEKULA\\.$",
+          "to": "^\\s*LEGEND OF KAPUAOKAOHELOAI\\."
+        },
+        {
+          "from": "^KAAO NO KAPUAOKAOHELOAI\\.$",
+          "to": "^\\s*LEGEND OF KALANIMANUIA\\."
+        },
+        {
+          "from": "^KAAO NO KAULANAPOKII\\.$",
+          "to": "^\\s*LEGEND OF PUPUHULUENA\\."
+        },
+        {
+          "from": "^KAAO NO KAIPALAOA, KE KEIKI HOOPAPA\\.$",
+          "to": "^\\s*LEGEND OF LAUKIAMANUIKAHIKI\\."
+        },
+        {
+          "from": "^KAAO NO LAUKIAMANUIKAHIKI\\.$",
+          "to": "^\\s*NOTES"
+        }
+      ],
+      "drop": [
+        " ?\\[\\d+\\]"
+      ],
+      "replace": [
+        [
+          "^([^\\n]*\\.—[^\\n]*)\\n(?=[ \\t]*\\S)",
+          "\\1 "
+        ],
+        [
+          "(?<=\\S)\\n(?=\\S)",
+          " "
+        ],
+        [
+          "^[ \\t]+",
+          ""
+        ],
+        [
+          "[ \\t]+$",
+          ""
+        ],
+        [
+          "(?<=\\S)[ \\t]{2,}(?=\\S)",
+          " "
+        ],
+        [
+          "\\[([a-z][^\\]\\n]{0,40})\\]",
+          "\\1"
+        ]
+      ]
+    },
+    {
+      "id": "haw-kamapuaa",
+      "level": "C1",
+      "title": "Kaao no Kamapuaa",
+      "author": "Abraham Fornander",
+      "summary": "The legend of Kamapuaa, the pig-man demigod of Oahu, his raids, his exile and his battle with the volcano goddess Pele.",
+      "url": "https://www.gutenberg.org/ebooks/73166",
+      "license": "Public domain",
+      "tags": [
+        "legends",
+        "adventure",
+        "classic"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 73166,
+      "lines": true,
+      "parts": [
+        {
+          "from": "^KAAO NO KAMAPUAA\\.$",
+          "to": "^\\s*LEGEND OF KAULU\\."
+        }
+      ],
+      "drop": [
+        " ?\\[\\d+\\]"
+      ],
+      "replace": [
+        [
+          "^([^\\n]*\\.—[^\\n]*)\\n(?=[ \\t]*\\S)",
+          "\\1 "
+        ],
+        [
+          "(?<=\\S)\\n(?=\\S)",
+          " "
+        ],
+        [
+          "^[ \\t]+",
+          ""
+        ],
+        [
+          "[ \\t]+$",
+          ""
+        ],
+        [
+          "(?<=\\S)[ \\t]{2,}(?=\\S)",
+          " "
+        ],
+        [
+          "\\[([a-z][^\\]\\n]{0,40})\\]",
+          "\\1"
+        ]
+      ]
+    },
+    {
+      "id": "haw-kuapakaa",
+      "level": "C1",
+      "title": "Kaao no Pakaa a me Kuapakaa",
+      "author": "Abraham Fornander",
+      "summary": "Pakaa, the chief's banished steward, and his son Kuapakaa, who calls up the winds from a famous gourd to wreck the canoes of their enemies.",
+      "url": "https://www.gutenberg.org/ebooks/73166",
+      "license": "Public domain",
+      "tags": [
+        "legends",
+        "adventure",
+        "classic"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 73166,
+      "lines": true,
+      "parts": [
+        {
+          "from": "^HE KAAO NO PAKAA\\.$",
+          "to": "^\\s*LEGEND OF KUAPAKAA\\."
+        },
+        {
+          "from": "^HE KAAO NO KUAPAKAA\\.$",
+          "to": "^\\s*LEGEND OF PALILA\\."
+        }
+      ],
+      "drop": [
+        " ?\\[\\d+\\]"
+      ],
+      "replace": [
+        [
+          "^([^\\n]*\\.—[^\\n]*)\\n(?=[ \\t]*\\S)",
+          "\\1 "
+        ],
+        [
+          "(?<=\\S)\\n(?=\\S)",
+          " "
+        ],
+        [
+          "^[ \\t]+",
+          ""
+        ],
+        [
+          "[ \\t]+$",
+          ""
+        ],
+        [
+          "(?<=\\S)[ \\t]{2,}(?=\\S)",
+          " "
+        ],
+        [
+          "\\[([a-z][^\\]\\n]{0,40})\\]",
+          "\\1"
+        ]
+      ]
+    },
+    {
+      "id": "haw-kawelo",
+      "level": "C1",
+      "title": "He Moolelo no Kawelo",
+      "author": "Abraham Fornander",
+      "summary": "The saga of Kawelo, the Kauai warrior who wins back his island from the usurper Aikanaka.",
+      "url": "https://www.gutenberg.org/ebooks/73166",
+      "license": "Public domain",
+      "tags": [
+        "legends",
+        "adventure",
+        "classic"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 73166,
+      "lines": true,
+      "parts": [
+        {
+          "from": "^HE MOOLELO NO KAWELO\\.$",
+          "to": "^\\s*STORY OF PAKAA\\."
+        }
+      ],
+      "drop": [
+        " ?\\[\\d+\\]"
+      ],
+      "replace": [
+        [
+          "^([^\\n]*\\.—[^\\n]*)\\n(?=[ \\t]*\\S)",
+          "\\1 "
+        ],
+        [
+          "(?<=\\S)\\n(?=\\S)",
+          " "
+        ],
+        [
+          "^[ \\t]+",
+          ""
+        ],
+        [
+          "[ \\t]+$",
+          ""
+        ],
+        [
+          "(?<=\\S)[ \\t]{2,}(?=\\S)",
+          " "
+        ],
+        [
+          "\\[([a-z][^\\]\\n]{0,40})\\]",
+          "\\1"
+        ]
+      ]
+    },
+    {
+      "id": "haw-aukelenuiaiku",
+      "level": "C1",
+      "title": "He Moolelo no Aukelenuiaiku",
+      "author": "Abraham Fornander",
+      "summary": "The wanderings of Aukelenuiaiku, the youngest of twelve brothers, who marries the goddess Namakaokahai and seeks the water of life of Kane.",
+      "url": "https://www.gutenberg.org/ebooks/72686",
+      "license": "Public domain",
+      "tags": [
+        "legends",
+        "adventure",
+        "classic"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 72686,
+      "lines": true,
+      "parts": [
+        {
+          "from": "^HE MOOLELO NO AUKELENUIAIKU\\.$",
+          "to": "^\\s*THE HISTORY OF MOIKEHA\\."
+        }
+      ],
+      "drop": [
+        " ?\\[\\d+\\]"
+      ],
+      "replace": [
+        [
+          "^([^\\n]*\\.—[^\\n]*)\\n(?=[ \\t]*\\S)",
+          "\\1 "
+        ],
+        [
+          "(?<=\\S)\\n(?=\\S)",
+          " "
+        ],
+        [
+          "^[ \\t]+",
+          ""
+        ],
+        [
+          "[ \\t]+$",
+          ""
+        ],
+        [
+          "(?<=\\S)[ \\t]{2,}(?=\\S)",
+          " "
+        ],
+        [
+          "\\[([a-z][^\\]\\n]{0,40})\\]",
+          "\\1"
+        ]
+      ]
+    },
+    {
+      "id": "haw-moikeha",
+      "level": "C1",
+      "title": "Ka Moolelo o Moikeha a me Kila",
+      "author": "Abraham Fornander",
+      "summary": "Moikeha's voyage from Tahiti to Kauai and the adventures of his youngest son Kila, sent back across the ocean to Tahiti.",
+      "url": "https://www.gutenberg.org/ebooks/72686",
+      "license": "Public domain",
+      "tags": [
+        "legends",
+        "history",
+        "adventure"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 72686,
+      "lines": true,
+      "parts": [
+        {
+          "from": "^KA MOOLELO O MOIKEHA\\.$",
+          "to": "^\\s*THE LEGEND OF KILA\\."
+        },
+        {
+          "from": "^HE KAAO NO KILA\\.$",
+          "to": "^\\s*FORNANDER COLLECTION"
+        }
+      ],
+      "drop": [
+        " ?\\[\\d+\\]",
+        "^[ \\t]*KANE\\.[ \\t]+WAHINE\\.[ \\t]+KEIKI\\.\\n\\n(?:[^\\n]+\\n)+"
+      ],
+      "replace": [
+        [
+          "^([^\\n]*\\.—[^\\n]*)\\n(?=[ \\t]*\\S)",
+          "\\1 "
+        ],
+        [
+          "(?<=\\S)\\n(?=\\S)",
+          " "
+        ],
+        [
+          "^[ \\t]+",
+          ""
+        ],
+        [
+          "[ \\t]+$",
+          ""
+        ],
+        [
+          "(?<=\\S)[ \\t]{2,}(?=\\S)",
+          " "
+        ],
+        [
+          "\\[([a-z][^\\]\\n]{0,40})\\]",
+          "\\1"
+        ]
+      ]
+    },
+    {
+      "id": "haw-umi",
+      "level": "C1",
+      "title": "Ka Moolelo no Umi",
+      "author": "Abraham Fornander",
+      "summary": "How Umi, a chief's son raised in humble circumstances, became king of Hawaii island, followed by the story of Kihapiilani of Maui.",
+      "url": "https://www.gutenberg.org/ebooks/72686",
+      "license": "Public domain",
+      "tags": [
+        "history",
+        "legends",
+        "classic"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 72686,
+      "lines": true,
+      "parts": [
+        {
+          "from": "^KA MOOLELO NO UMI: KEKAHI ALII KAULANA O KO HAWAII NEI PAEAINA\\.$",
+          "to": "^\\s*KIHAPIILANI\\."
+        },
+        {
+          "from": "^KIHAPIILANI\\.\\n\\nMOKUNA I\\.",
+          "to": "^STORY OF LONOIKAMAKAHIKI\\."
+        }
+      ],
+      "drop": [
+        " ?\\[\\d+\\]",
+        "^[ \\t]*KANE\\.[ \\t]+WAHINE\\.[ \\t]+KEIKI\\.\\n\\n(?:[^\\n]+\\n)+",
+        " ?\\[Ma keia wahi ua hookomoia[^\\]]*\\]",
+        "^\\[Olelo hoakaka:[^\\]]*\\]\\n"
+      ],
+      "replace": [
+        [
+          "^([^\\n]*\\.—[^\\n]*)\\n(?=[ \\t]*\\S)",
+          "\\1 "
+        ],
+        [
+          "(?<=\\S)\\n(?=\\S)",
+          " "
+        ],
+        [
+          "^[ \\t]+",
+          ""
+        ],
+        [
+          "[ \\t]+$",
+          ""
+        ],
+        [
+          "(?<=\\S)[ \\t]{2,}(?=\\S)",
+          " "
+        ],
+        [
+          "\\[([a-z][^\\]\\n]{0,40})\\]",
+          "\\1"
+        ]
+      ]
+    },
+    {
+      "id": "haw-lonoikamakahiki",
+      "level": "C1",
+      "title": "Ka Moolelo o Lonoikamakahiki",
+      "author": "Abraham Fornander",
+      "summary": "The life of Lonoikamakahiki, king of Hawaii island: his contests of wit with Kakuhihewa of Oahu, his wars and his faithful minister Kapaihiahilina.",
+      "url": "https://www.gutenberg.org/ebooks/72686",
+      "license": "Public domain",
+      "tags": [
+        "history",
+        "legends",
+        "classic"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 72686,
+      "lines": true,
+      "parts": [
+        {
+          "from": "^KA MOOLELO O LONOIKAMAKAHIKI\\.$",
+          "to": "^\\s*HISTORY OF KUALII\\."
+        }
+      ],
+      "drop": [
+        " ?\\[\\d+\\]"
+      ],
+      "replace": [
+        [
+          "^([^\\n]*\\.—[^\\n]*)\\n(?=[ \\t]*\\S)",
+          "\\1 "
+        ],
+        [
+          "(?<=\\S)\\n(?=\\S)",
+          " "
+        ],
+        [
+          "^[ \\t]+",
+          ""
+        ],
+        [
+          "[ \\t]+$",
+          ""
+        ],
+        [
+          "(?<=\\S)[ \\t]{2,}(?=\\S)",
+          " "
+        ],
+        [
+          "\\[([a-z][^\\]\\n]{0,40})\\]",
+          "\\1"
+        ]
+      ]
+    },
+    {
+      "id": "haw-laieikawai",
+      "level": "C2",
+      "title": "Laieikawai",
+      "author": "S. N. Haleole",
+      "summary": "The first Hawaiian novel (1863): the beautiful twin Laieikawai, hidden in the uplands of Paliuli, and the chiefs, sisters and gods drawn into her story.",
+      "url": "https://www.gutenberg.org/ebooks/13603",
+      "license": "Public domain",
+      "tags": [
+        "novel",
+        "legends",
+        "classic"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 13603,
+      "lines": true,
+      "from": "^MOKUNA I$",
+      "replace": [
+        [
+          "^([^\\n]*\\.—[^\\n]*)\\n(?=[ \\t]*\\S)",
+          "\\1 "
+        ],
+        [
+          "(?<=\\S)\\n(?=\\S)",
+          " "
+        ],
+        [
+          "^[ \\t]+",
+          ""
+        ],
+        [
+          "[ \\t]+$",
+          ""
+        ],
+        [
+          "(?<=\\S)[ \\t]{2,}(?=\\S)",
+          " "
+        ],
+        [
+          "\\[([a-z][^\\]\\n]{0,40})\\]",
+          "\\1"
+        ]
+      ]
+    }
+  ]
+}
