@@ -582,6 +582,14 @@ object BookPacks {
             downloadSize = 951_596,
         ),
         BookPack(
+            id = "books-ur",
+            languageCode = "ur",
+            title = "Urdu",
+            summary = "Authentic texts from B1 to C2: Wikipedia reads on Pakistan and Urdu culture, Aesop and Iqbal, and the classic prose of Mir Amman, Nazir Ahmad, Sharar and Azad.",
+            url = "$BASE_URL/books-ur.sqlite.gzip",
+            downloadSize = 893_706,
+        ),
+        BookPack(
             id = "books-vi",
             languageCode = "vi",
             title = "Vietnamese",
