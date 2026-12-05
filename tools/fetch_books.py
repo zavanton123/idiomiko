@@ -27,6 +27,10 @@ Then, for every source, in this order:
   "parts": [{"from": …, "to": …, "title": "…"}, …]   instead of from/to, several pieces of the text joined
   "variant": "zh-hans"   on wiki sources, the script the wiki converts the page into (zh-hans, sr-ec, kk-cyrl…)
   "unwrap": true   lines broken inside paragraphs joined (Wikisource pages from scans), before the cuts
+  "tables": true   on wikisource, wikibooks, wikipedia and html url sources, the text inside tables kept (left out
+      otherwise): each cell a paragraph, its line breaks kept, such as verse in a centred block ({{block center}})
+      or a work set in a header template («Заглавје»); the page's navigation and licence tables come with it, to cut
+      with from/drop. Wikipedia then reads the article's HTML (its lead, or all with "full") instead of the extract
   "drop": [regex, …]       every match removed (multi-line; such as "\\[Illustration[^\\]]*\\]")
   "replace": [[regex, replacement], …]
   "append": "…"   a line added at the end, such as the source's credit
@@ -84,14 +88,16 @@ def cached(url):
 
 
 class WikiText(HTMLParser):
-    """The readable text of a MediaWiki page's HTML: no headers, navigation, references, tables or edit links."""
+    """The readable text of a MediaWiki page's HTML: no headers, navigation, references, tables (unless asked for) or edit links."""
 
     SKIP_CLASSES = ("ws-noexport", "noprint", "mw-editsection", "reference", "mw-ref", "navbox", "toc", "headertemplate", "navigation", "mw-headline-number", "printfooter", "catlinks", "thumb", "gallery", "wikitable", "infobox", "metadata", "ambox", "hatnote", "mbox", "mw-jump", "shortdescription", "mw-cite")
     SKIP_TAGS = ("style", "script", "table", "sup", "figure", "img", "noscript")
     BLOCKS = ("p", "div", "h1", "h2", "h3", "h4", "h5", "li", "br", "blockquote", "dd", "dt", "tr", "center", "section")
+    CELLS = ("td", "th", "caption")  # paragraphs of their own when tables are read
 
-    def __init__(self):
+    def __init__(self, tables=False):
         super().__init__()
+        self.tables = tables
         self.out = []
         self.stack = []  # (tag, skipped)
 
@@ -99,7 +105,7 @@ class WikiText(HTMLParser):
         a = dict(attrs)
         classes = (a.get("class") or "").split()
         ids = a.get("id") or ""
-        skipped = tag in self.SKIP_TAGS or any(c.startswith(self.SKIP_CLASSES) for c in classes) or ids in ("toc", "navigationHeader")
+        skipped = (tag in self.SKIP_TAGS and not (self.tables and tag == "table")) or any(c.startswith(self.SKIP_CLASSES) for c in classes) or ids in ("toc", "navigationHeader")
         if tag in ("br", "img"):
             if tag == "br" and not self.skipping():
                 self.out.append("\n")
@@ -107,20 +113,30 @@ class WikiText(HTMLParser):
         self.stack.append((tag, skipped))
         if tag in self.BLOCKS and not self.skipping():
             self.out.append("\n")
+        if self.tables and tag in self.CELLS and not self.skipping():
+            self.out.append("\n\n")
 
     def handle_endtag(self, tag):
         for i in range(len(self.stack) - 1, -1, -1):
             if self.stack[i][0] == tag:
                 del self.stack[i:]
                 break
-        if tag in self.BLOCKS and not self.skipping():
+        if tag in self.BLOCKS and not self.skipping() and not (tag == "br" and self.in_cell()):
             self.out.append("\n")
+        if self.tables and tag in self.CELLS and not self.skipping():
+            self.out.append("\n\n")
 
     def skipping(self):
         return any(skipped for _, skipped in self.stack)
 
+    def in_cell(self):
+        """In a table cell, read only with tables: there a <br> breaks a line once and source newlines are spaces, so verse keeps its lines."""
+        return self.tables and any(tag in self.CELLS for tag, _ in self.stack)
+
     def handle_data(self, data):
         if not self.skipping():
+            if self.in_cell():
+                data = data.replace("\n", " ")
             self.out.append(data)
 
     def text(self):
@@ -148,14 +164,14 @@ def wiki_api(site, params, tries=6):
     raise RuntimeError(f"{site}: no usable reply after {tries} tries for {params}")
 
 
-def wiki_page_text(site, page, heading=True, variant=None):
+def wiki_page_text(site, page, heading=True, variant=None, tables=False):
     params = {"action": "parse", "page": page, "prop": "text|displaytitle", "disabletoc": 1}
     if variant:
         params["variant"] = variant
     reply = wiki_api(site, params)
     if "error" in reply:
         raise RuntimeError(f"{site}: {page}: {reply['error'].get('info')}")
-    parser = WikiText()
+    parser = WikiText(tables)
     parser.feed(reply["parse"]["text"]["*"])
     text = parser.text()
     if not heading:
@@ -171,8 +187,13 @@ def site_of(book, kind):
     return book.get("site") or f"{LANGUAGE}.{kind}.org"
 
 
-def wikipedia_intro(page, site=None, full=False, variant=None):
+REFERENCE_HEADINGS = "Referências|References|Einzelnachweise|Références|Referencias|Riferimenti|Ver também|See also|Siehe auch|Voir aussi|Véase también|Weblinks|Liens externes|Enlaces externos|Ligações externas|External links|Bibliografia|Bibliography|Notas|Notes"
+
+
+def wikipedia_intro(page, site=None, full=False, variant=None, tables=False):
     site = site or f"{LANGUAGE}.wikipedia.org"
+    if tables:
+        return wikipedia_html(page, site, full, variant)
     params = {"action": "query", "prop": "extracts", "explaintext": 1, "redirects": 1, "titles": page}
     if variant:
         params["variant"] = variant
@@ -184,10 +205,28 @@ def wikipedia_intro(page, site=None, full=False, variant=None):
     if not text:
         raise RuntimeError(f"{site}: {page}: no extract")
     # Whole articles end on their lists of references and links, which are not reading.
-    text = re.split(r"\n=+ *(Referências|References|Einzelnachweise|Références|Referencias|Riferimenti|Ver também|See also|Siehe auch|Voir aussi|Véase también|Weblinks|Liens externes|Enlaces externos|Ligações externas|External links|Bibliografia|Bibliography|Notas|Notes) *=+", text)[0]
+    text = re.split(rf"\n=+ *({REFERENCE_HEADINGS}) *=+", text)[0]
     text = re.sub(r"\n=+ *([^=\n]+?) *=+\n", r"\n\n\1\n\n", text)
     text = re.sub(r"\n{3,}", "\n\n", text)
     return f"{p['title']}\n\n{text}"
+
+
+def wikipedia_html(page, site, full, variant):
+    """An article read from its HTML, which keeps its tables: the extracts API removes them on the server."""
+    params = {"action": "parse", "page": page, "prop": "text", "redirects": 1, "disabletoc": 1}
+    if variant:
+        params["variant"] = variant
+    if not full:
+        params["section"] = 0
+    reply = wiki_api(site, params)
+    if "error" in reply:
+        raise RuntimeError(f"{site}: {page}: {reply['error'].get('info')}")
+    parser = WikiText(tables=True)
+    parser.feed(reply["parse"]["text"]["*"])
+    text = re.split(rf"\n(?:{REFERENCE_HEADINGS})\n", "\n" + parser.text() + "\n")[0].strip()
+    if not text:
+        raise RuntimeError(f"{site}: {page}: no text")
+    return f"{reply['parse']['title']}\n\n{text}"
 
 
 def machado_corpus():
@@ -366,10 +405,10 @@ def storyweaver(files):
     return "\n\n".join(stories)
 
 
-def from_url(url, form):
+def from_url(url, form, tables=False):
     data = cached(url).decode("utf-8", errors="replace")
     if form == "html":
-        parser = WikiText()
+        parser = WikiText(tables)
         parser.feed(data)
         return parser.text()
     return unwrap(data.replace("\r\n", "\n"))
@@ -426,19 +465,19 @@ def text_for(book):
         return "\n\n".join(machado_story(file, story) for file, story in book["stories"])
     if source in ("wikisource", "wikibooks"):
         site = site_of(book, source)
-        parts = [found for found in (attempt(wiki_page_text, site, page, heading=book.get("headings", True), variant=book.get("variant")) for page in book["pages"]) if found]
+        parts = [found for found in (attempt(wiki_page_text, site, page, heading=book.get("headings", True), variant=book.get("variant"), tables=book.get("tables", False)) for page in book["pages"]) if found]
         return "\n\n".join(parts)
     if source == "wikipedia":
         site = site_of(book, "wikipedia")
-        return "\n\n".join(found for found in (attempt(wikipedia_intro, page, site, book.get("full", False), book.get("variant")) for page in book["pages"]) if found)
+        return "\n\n".join(found for found in (attempt(wikipedia_intro, page, site, book.get("full", False), book.get("variant"), book.get("tables", False)) for page in book["pages"]) if found)
     if source == "gutenberg":
         return gutenberg(book["gutenberg"], lines=book.get("lines", False))
     if source == "storyweaver":
         return storyweaver(book["files"])
     if source == "url":
         if "text_urls" in book:
-            return "\n\n".join(from_url(u, book.get("format", "text")) for u in book["text_urls"])
-        return from_url(book["text_url"], book.get("format", "text"))
+            return "\n\n".join(from_url(u, book.get("format", "text"), book.get("tables", False)) for u in book["text_urls"])
+        return from_url(book["text_url"], book.get("format", "text"), book.get("tables", False))
     raise RuntimeError(f"unknown source {source!r}")
 
 
