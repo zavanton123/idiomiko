@@ -1,0 +1,320 @@
+{
+  "language": "kw",
+  "books": [
+    {
+      "id": "kw-kernow",
+      "level": "B1",
+      "title": "Kernow",
+      "author": "Wikipedia",
+      "summary": "Cornwall in Cornish Wikipedia articles: the land and its capital Truro, its saints Piran and Petroc, the pasty and stargazy pie, King Arthur's Hall, Tristan and Iseult, and the Gorsedh.",
+      "url": "https://kw.wikipedia.org/wiki/Kernow",
+      "license": "CC BY-SA 4.0",
+      "tags": [
+        "nonfiction",
+        "culture",
+        "travel"
+      ],
+      "source": "wikipedia",
+      "full": true,
+      "pages": [
+        "Kernow",
+        "Truru",
+        "Duketh Kernow",
+        "Konsel Kernow",
+        "Peran",
+        "Petrek",
+        "Hogen Ster-Lagatta",
+        "Hel Myghtern Arthur",
+        "Tristan hag Isolt",
+        "Gorsedh Kernow",
+        "Gool Pan-Geltek",
+        "Kan Rag Kernow",
+        "Pibow sagh kernewek"
+      ],
+      "drop": [
+        "^Kevrennow Pervedhel$[\\s\\S]*?(?=^Truru\\n\\n)",
+        "^Komposyans$[\\s\\S]*?(?=^Gwelowgh ynwedh$)",
+        "^Omriansow Plyw$[\\s\\S]*?(?=^Hogen Ster-Lagatta\\n\\n)",
+        "^Berdh Meur ha Kannasow$[\\s\\S]*?(?=^Pewasow$)",
+        "^Tylleryow yn Kernow a-dhia 1928\\n\\n",
+        "^Dewisyow kenedhlek$[\\s\\S]*?(?=^Ostys an Gool$)",
+        "^Rol a waynoryon$[\\s\\S]*?(?=^Kan Rag Kernow\\n\\n)",
+        "^Gwaynoryon$[\\s\\S]*?(?=^Pibow sagh kernewek\\n\\n)",
+        "^Receytyow$[\\s\\S]*?(?=^Yn ilow$)",
+        "^Dukys Kernow\\n\\n",
+        "^(?:== )?(?:Kampollow|Dustuniow|Rol a dhevynnow|Kevrennow yn-mes|Kevrenn yn-mes|Kevrednow a-ves|Kevrennow yn mes|Gwelowgh ynwedh|Gwelewgh ynwedh|Gweller ynwedh|Mires ynwedh|Devynnow|Footnotes|Kampollansow|Kampollans|Dervynnow|Gwiasva|Mirva|An tekst kowal|Gweler ynwedh|Gweler ewedh|Gweles ynwedh|Gweles ewedh|Kevrennow a-ves|Kevrennow ves|Kevrennow aves|Kevrennow|Daveansow|Daveow|Notennow|Notyansow|Lyvryow|Lyvrow|Pennfentynnyow|Pennfentennyow|Fentynnyow|Kevrennow a-ves ha daveansow|Redya moy|Lennow moy)(?: ==)?$[\\s\\S]*?(?=^(?:Kernow|Truru|Duketh\\ Kernow|Konsel\\ Kernow|Peran|Petrek|Hogen\\ Ster\\-Lagatta|Hel\\ Myghtern\\ Arthur|Tristan\\ hag\\ Isolt|Gorsedh\\ Kernow|Gool\\ Pan\\-Geltek|Kan\\ Rag\\ Kernow|Pibow\\ sagh\\ kernewek)\\n\\n[^\\n]{40,}|\\Z)",
+        "^Erthyg(?:el|low) leun a vanylyon:[^\\n]*\\n",
+        " ?\\[\\d+\\]",
+        "^(?:Yma'n erthygel ma owth usya|An erthygel ma yw skrifys yn)[^\\n]*\\n",
+        "^Gweler [^\\n]{0,80}\\n",
+        "^Rag an den, gweler[^\\n]*\\n"
+      ],
+      "replace": [
+        [
+          "^=+ (.*?) =+$",
+          "\\1"
+        ],
+        [
+          "  +",
+          " "
+        ],
+        [
+          " +([.,;])",
+          "\\1"
+        ]
+      ],
+      "append": "Dhyworth Wikipedia yn Kernewek (https://kw.wikipedia.org/), an erthyglow henwys; CC BY-SA 4.0."
+    },
+    {
+      "id": "kw-enyvales-ha-natur",
+      "level": "B1",
+      "title": "Enyvales ha natur",
+      "author": "Wikipedia",
+      "summary": "Short Cornish Wikipedia articles on animals and nature: bears, dogs, bees and beetles, the giant panda, the blue shark, the Arctic fox, birds, mountains and stars.",
+      "url": "https://kw.wikipedia.org/wiki/Arth",
+      "license": "CC BY-SA 4.0",
+      "tags": [
+        "nonfiction",
+        "animals",
+        "nature",
+        "science"
+      ],
+      "source": "wikipedia",
+      "full": true,
+      "pages": [
+        "Arth",
+        "Ki",
+        "Gwenenen",
+        "Hwilen",
+        "Kelyonen",
+        "Moskito",
+        "Termit",
+        "Edhen",
+        "Panda bras",
+        "Jiraff",
+        "Bual Afrika",
+        "Kowrvargh",
+        "Lowarn Arktek",
+        "Morvil",
+        "Morgi glas",
+        "Menydh",
+        "Steren"
+      ],
+      "drop": [
+        "^Ehennow$[\\s\\S]*?(?=^Ki\\n\\n)",
+        "^Isurdhow a gelyon$[\\s\\S]*?(?=^Moskito\\n\\n)",
+        "^Teyluyow$[\\s\\S]*?(?=^Panda bras\\n\\n)",
+        "^Taksonomieth\\n\\nUrdh Cetacea[\\s\\S]*?(?=^Morgi glas\\n\\n)",
+        "^(?:== )?(?:Kampollow|Dustuniow|Rol a dhevynnow|Kevrennow yn-mes|Kevrenn yn-mes|Kevrednow a-ves|Kevrennow yn mes|Gwelowgh ynwedh|Gwelewgh ynwedh|Gweller ynwedh|Mires ynwedh|Devynnow|Footnotes|Kampollansow|Kampollans|Dervynnow|Gwiasva|Mirva|An tekst kowal|Gweler ynwedh|Gweler ewedh|Gweles ynwedh|Gweles ewedh|Kevrennow a-ves|Kevrennow ves|Kevrennow aves|Kevrennow|Daveansow|Daveow|Notennow|Notyansow|Lyvryow|Lyvrow|Pennfentynnyow|Pennfentennyow|Fentynnyow|Kevrennow a-ves ha daveansow|Redya moy|Lennow moy)(?: ==)?$[\\s\\S]*?(?=^(?:Arth|Ki|Gwenenen|Hwilen|Kelyonen|Moskito|Termit|Edhen|Panda\\ bras|Jiraff|Bual\\ Afrika|Kowrvargh|Lowarn\\ Arktek|Morvil|Morgi\\ glas|Menydh|Steren)\\n\\n[^\\n]{40,}|\\Z)",
+        "^Erthyg(?:el|low) leun a vanylyon:[^\\n]*\\n",
+        " ?\\[\\d+\\]",
+        "^(?:Yma'n erthygel ma owth usya|An erthygel ma yw skrifys yn)[^\\n]*\\n",
+        "^Gweler [^\\n]{0,80}\\n",
+        "^Rag an den, gweler[^\\n]*\\n"
+      ],
+      "replace": [
+        [
+          "^=+ (.*?) =+$",
+          "\\1"
+        ],
+        [
+          "  +",
+          " "
+        ],
+        [
+          " +([.,;])",
+          "\\1"
+        ]
+      ],
+      "append": "Dhyworth Wikipedia yn Kernewek (https://kw.wikipedia.org/), an erthyglow henwys; CC BY-SA 4.0."
+    },
+    {
+      "id": "kw-yeth-ha-lien",
+      "level": "B2",
+      "title": "An yeth ha'y lien",
+      "author": "Wikipedia",
+      "summary": "The Cornish language and its literature from Cornish Wikipedia: the medieval plays and poems, Edward Lhuyd and William Scawen, and the revival of Henry Jenner, Robert Morton Nance and Richard Gendall.",
+      "url": "https://kw.wikipedia.org/wiki/Kernewek",
+      "license": "CC BY-SA 4.0",
+      "tags": [
+        "nonfiction",
+        "culture",
+        "history"
+      ],
+      "source": "wikipedia",
+      "full": true,
+      "pages": [
+        "Kernewek",
+        "Lien Kernowek",
+        "Ordinali",
+        "Pascon agan Arluth",
+        "Beunans Meriasek",
+        "William Scawen",
+        "Edward Lhuyd",
+        "Dasserghyans Kernewek",
+        "Henry Jenner",
+        "Robert Morton Nance",
+        "Kernewek Kemmyn",
+        "Richard Gendall",
+        "Yeth an Werin"
+      ],
+      "drop": [
+        "^Fonologieth$[\\s\\S]*?(?=^Gramasek$)",
+        "^Lien hengovek$[\\s\\S]*?(?=^Ordinali\\n\\n)",
+        "^Vershion en Kern[^\\n]*$[\\s\\S]*?(?=^Kevrenn yn-mes$)",
+        "^Rol a'y Skrifennow$[\\s\\S]*?(?=^Yeth an Werin\\n\\n)",
+        "^Kehevelepter tekstennow[\\s\\S]*?(?=^Wella Brown)",
+        "^Iwan Wmffre\\. 1998[^\\n]*\\n",
+        "^(?:== )?(?:Kampollow|Dustuniow|Rol a dhevynnow|Kevrennow yn-mes|Kevrenn yn-mes|Kevrednow a-ves|Kevrennow yn mes|Gwelowgh ynwedh|Gwelewgh ynwedh|Gweller ynwedh|Mires ynwedh|Devynnow|Footnotes|Kampollansow|Kampollans|Dervynnow|Gwiasva|Mirva|An tekst kowal|Gweler ynwedh|Gweler ewedh|Gweles ynwedh|Gweles ewedh|Kevrennow a-ves|Kevrennow ves|Kevrennow aves|Kevrennow|Daveansow|Daveow|Notennow|Notyansow|Lyvryow|Lyvrow|Pennfentynnyow|Pennfentennyow|Fentynnyow|Kevrennow a-ves ha daveansow|Redya moy|Lennow moy)(?: ==)?$[\\s\\S]*?(?=^(?:Kernewek|Lien\\ Kernowek|Ordinali|Pascon\\ agan\\ Arluth|Beunans\\ Meriasek|William\\ Scawen|Edward\\ Lhuyd|Dasserghyans\\ Kernewek|Henry\\ Jenner|Robert\\ Morton\\ Nance|Kernewek\\ Kemmyn|Richard\\ Gendall|Yeth\\ an\\ Werin)\\n\\n[^\\n]{40,}|\\Z)",
+        "^Erthyg(?:el|low) leun a vanylyon:[^\\n]*\\n",
+        " ?\\[\\d+\\]",
+        "^(?:Yma'n erthygel ma owth usya|An erthygel ma yw skrifys yn)[^\\n]*\\n",
+        "^Gweler [^\\n]{0,80}\\n",
+        "^Rag an den, gweler[^\\n]*\\n"
+      ],
+      "replace": [
+        [
+          "^=+ (.*?) =+$",
+          "\\1"
+        ],
+        [
+          "  +",
+          " "
+        ],
+        [
+          " +([.,;])",
+          "\\1"
+        ]
+      ],
+      "append": "Dhyworth Wikipedia yn Kernewek (https://kw.wikipedia.org/), an erthyglow henwys; CC BY-SA 4.0."
+    },
+    {
+      "id": "kw-istori-kernow",
+      "level": "B2",
+      "title": "Istori ha tus Kernow",
+      "author": "Wikipedia",
+      "summary": "Cornish history and people from Cornish Wikipedia: the Prayer Book Rebellion, tin mining and Levant Mine, Richard Trevithick, the painters Opie and Lanyon, Barbara Hepworth, Jack Clemo, and Cornish wrestling.",
+      "url": "https://kw.wikipedia.org/wiki/Omsav_an_Lyver_Pysadow",
+      "license": "CC BY-SA 4.0",
+      "tags": [
+        "nonfiction",
+        "history"
+      ],
+      "source": "wikipedia",
+      "full": true,
+      "pages": [
+        "Omsav an Lyver Pysadow",
+        "Balweyth yn Kernow",
+        "Bal Levant",
+        "Richard Trevithick",
+        "Ponsfordh Treffry",
+        "John Opie",
+        "Peter Lanyon",
+        "Barbara Hepworth",
+        "Jack Clemo",
+        "Omdowl Kernewek"
+      ],
+      "drop": [
+        "^Penn arenebedhow balweyth yn Kernow$[\\s\\S]*?(?=^Ertachva an Bys$)",
+        "^Rol a nebes balyow Kernewek$[\\s\\S]*?(?=^Gwelewgh ynwedh$)",
+        "^Mirvaow ha leow erell[\\s\\S]*?(?=^Jack Clemo\\n\\n)",
+        "^His Highness York[\\s\\S]*?ended\\.\\n",
+        "^Oberow$[\\s\\S]*?(?=^Omdowl Kernewek\\n\\n)",
+        "^Korfow rewlya$[\\s\\S]*\\Z",
+        "^(?:== )?(?:Kampollow|Dustuniow|Rol a dhevynnow|Kevrennow yn-mes|Kevrenn yn-mes|Kevrednow a-ves|Kevrennow yn mes|Gwelowgh ynwedh|Gwelewgh ynwedh|Gweller ynwedh|Mires ynwedh|Devynnow|Footnotes|Kampollansow|Kampollans|Dervynnow|Gwiasva|Mirva|An tekst kowal|Gweler ynwedh|Gweler ewedh|Gweles ynwedh|Gweles ewedh|Kevrennow a-ves|Kevrennow ves|Kevrennow aves|Kevrennow|Daveansow|Daveow|Notennow|Notyansow|Lyvryow|Lyvrow|Pennfentynnyow|Pennfentennyow|Fentynnyow|Kevrennow a-ves ha daveansow|Redya moy|Lennow moy)(?: ==)?$[\\s\\S]*?(?=^(?:Omsav\\ an\\ Lyver\\ Pysadow|Balweyth\\ yn\\ Kernow|Bal\\ Levant|Richard\\ Trevithick|Ponsfordh\\ Treffry|John\\ Opie|Peter\\ Lanyon|Barbara\\ Hepworth|Jack\\ Clemo|Omdowl\\ Kernewek)\\n\\n[^\\n]{40,}|\\Z)",
+        "^Erthyg(?:el|low) leun a vanylyon:[^\\n]*\\n",
+        " ?\\[\\d+\\]",
+        "^(?:Yma'n erthygel ma owth usya|An erthygel ma yw skrifys yn)[^\\n]*\\n",
+        "^Gweler [^\\n]{0,80}\\n",
+        "^Rag an den, gweler[^\\n]*\\n"
+      ],
+      "replace": [
+        [
+          "^=+ (.*?) =+$",
+          "\\1"
+        ],
+        [
+          "  +",
+          " "
+        ],
+        [
+          " +([.,;])",
+          "\\1"
+        ]
+      ],
+      "append": "Dhyworth Wikipedia yn Kernewek (https://kw.wikipedia.org/), an erthyglow henwys; CC BY-SA 4.0."
+    },
+    {
+      "id": "kw-jowan-chi-an-hordh",
+      "level": "C2",
+      "title": "Jowan Chi an Hordh ha skrifow Kernewek Diwedhes",
+      "author": "Nicholas Boson, Edward Lhuyd, William Bodinar",
+      "summary": "Late Cornish prose in its own 1700s spelling: the folk tale of John of Chyanhor and his three wise sayings, a Mousehole fisherman's letter of 1776, and Edward Lhuyd's 1707 preface to the Cornish gentry.",
+      "url": "https://wikisource.org/wiki/Dzhuan_Tshei_an_Hor",
+      "license": "Public domain",
+      "tags": [
+        "story",
+        "fairy tales",
+        "classic",
+        "history"
+      ],
+      "source": "wikisource",
+      "site": "wikisource.org",
+      "pages": [
+        "Dzhuan Tshei an Hor",
+        "Lyther William Bodinar",
+        "Archaeologia Britannica"
+      ],
+      "drop": [
+        "^From Eduard Lhuyd's[^\\n]*\\n",
+        "^As Eduard Lhuyd himself notes[^\\n]*\\n",
+        "\\ADzhuan Tshei an Hor\\n\\n",
+        "^Lyther William Bodinar \\(1776\\)\\n",
+        "^\\([a-j]\\) [^\\n]*(?:\\n|\\Z)",
+        " ?\\([a-j]\\)(?=[\\s.,;:])"
+      ],
+      "replace": [
+        [
+          "ſ",
+          "s"
+        ],
+        [
+          "ᵹ",
+          "g"
+        ],
+        [
+          "δ",
+          "dh"
+        ],
+        [
+          "τ",
+          "th"
+        ],
+        [
+          "ẏ",
+          "y"
+        ],
+        [
+          "ụ",
+          "u"
+        ],
+        [
+          "Ụ",
+          "U"
+        ],
+        [
+          "ʼ",
+          "'"
+        ],
+        [
+          "Į",
+          "lh"
+        ],
+        [
+          "  +",
+          " "
+        ]
+      ]
+    }
+  ]
+}

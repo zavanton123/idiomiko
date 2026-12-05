@@ -398,6 +398,14 @@ object BookPacks {
             downloadSize = 466_733,
         ),
         BookPack(
+            id = "books-kw",
+            languageCode = "kw",
+            title = "Cornish",
+            summary = "Cornish from B1 to C2: Wikipedia reads on Cornwall, its nature, history, language and literature, and the Late Cornish folk tale of John of Chyanhor in its own 1700s spelling.",
+            url = "$BASE_URL/books-kw.sqlite.gzip",
+            downloadSize = 80_394,
+        ),
+        BookPack(
             id = "books-la",
             languageCode = "la",
             title = "Latin",
