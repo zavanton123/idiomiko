@@ -737,7 +737,7 @@ object CoursePacks {
             title = "Sinhala",
             summary = "100 courses, 1000 lessons: graded mini stories from A1 to C2, built on the 8,683 most common words.",
             url = "$BASE_URL/courses-si.sqlite.gzip",
-            downloadSize = 1_369_556,
+            downloadSize = 1_369_809,
         ),
     )
 
