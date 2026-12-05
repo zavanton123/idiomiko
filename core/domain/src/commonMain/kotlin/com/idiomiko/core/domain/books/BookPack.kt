@@ -326,6 +326,14 @@ object BookPacks {
             downloadSize = 931_692,
         ),
         BookPack(
+            id = "books-km",
+            languageCode = "km",
+            title = "Khmer",
+            summary = "Encyclopedia reads from B1 to C1 on Cambodia: its food, festivals and wildlife, the Khmer New Year, dance and theatre, the Angkor temples and the history of the Khmer Empire.",
+            url = "$BASE_URL/books-km.sqlite.gzip",
+            downloadSize = 236_443,
+        ),
+        BookPack(
             id = "books-kn",
             languageCode = "kn",
             title = "Kannada",
