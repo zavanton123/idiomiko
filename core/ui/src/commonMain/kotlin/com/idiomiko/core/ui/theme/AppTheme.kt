@@ -36,6 +36,12 @@ data class AppTheme(
 ) {
     /** The name in the interface language. */
     val label: String get() = tr(englishLabel)
+
+    /** The page's colour, for what is drawn before the app is (the web app's loader). */
+    val pageBackground: Color get() = colorScheme.background
+
+    /** The text colour on [pageBackground]. */
+    val pageText: Color get() = colorScheme.onBackground
 }
 
 object AppThemes {
