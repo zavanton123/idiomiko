@@ -52,6 +52,7 @@ class AppUpdatesTest {
           {"tag_name": "v0.6.0", "draft": false, "prerelease": false, "html_url": "https://example/v0.6.0", "body": "Better reading",
            "assets": [
              {"name": "Idiomiko-0.6.0-macos-arm64.dmg", "size": ${installer.size}, "digest": "sha256:$digest", "browser_download_url": "https://example/download/Idiomiko-0.6.0-macos-arm64.dmg"},
+             {"name": "Idiomiko-0.6.0-macos-x64.dmg", "size": ${installer.size}, "digest": "sha256:$digest", "browser_download_url": "https://example/download/Idiomiko-0.6.0-macos-x64.dmg"},
              {"name": "Idiomiko-0.6.0-windows-x64.msi", "size": 10, "digest": "sha256:00", "browser_download_url": "https://example/download/Idiomiko-0.6.0-windows-x64.msi"},
              {"name": "Idiomiko-0.6.0-linux-amd64.deb", "size": ${installer.size}, "digest": "sha256:$digest", "browser_download_url": "https://example/download/Idiomiko-0.6.0-linux-amd64.deb"},
              {"name": "Idiomiko-0.6.0-linux-x86_64.rpm", "size": ${installer.size}, "digest": "sha256:$digest", "browser_download_url": "https://example/download/Idiomiko-0.6.0-linux-x86_64.rpm"}
@@ -101,14 +102,14 @@ class AppUpdatesTest {
 
         assertNull(updater(version = "0.6.0").check(), "the running version is the newest")
         assertNull(updater(version = null).check(), "a run from the sources is never offered one")
-        // An Intel Mac has no installer of its own: the release is offered, to download by hand.
-        assertNull(updater(arch = "x86_64").check()!!.installer)
+        assertEquals("Idiomiko-0.6.0-macos-x64.dmg", updater(arch = "x86_64").check()!!.installer!!.name, "an Intel Mac gets the Intel DMG")
         assertEquals("Idiomiko-0.6.0-windows-x64.msi", updater(launcher = File(dir, "Idiomiko.exe").apply { writeText("") }, os = "windows 11", arch = "amd64").check()!!.installer!!.name)
     }
 
     @Test
     fun eachInstallationIsTold() {
         assertEquals(Installation.MAC_APP, updater().installation)
+        assertEquals(Installation.MAC_INTEL_APP, updater(arch = "x86_64").installation)
         assertNull(updater(launcher = null).installation, "a run from the sources")
         val opt = File("/opt/idiomiko/bin/idiomiko")
         assertNull(updater(launcher = opt, os = "linux").installation, "no launcher there on this computer")

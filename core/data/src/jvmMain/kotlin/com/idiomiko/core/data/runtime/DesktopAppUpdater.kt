@@ -38,8 +38,10 @@ enum class Installation(
     /** The end of the release asset's name that updates this kind of installation. */
     val assetSuffix: String,
 ) {
-    /** An app bundle from the DMG, anywhere its folder can be written to. */
+    /** An app bundle from the Apple silicon DMG, anywhere its folder can be written to. */
     MAC_APP("-macos-arm64.dmg"),
+    /** An app bundle from the Intel DMG, anywhere its folder can be written to. */
+    MAC_INTEL_APP("-macos-x64.dmg"),
     /** Installed from the MSI, for this user. */
     WINDOWS_MSI("-windows-x64.msi"),
     /** The Debian package, under /opt. */
@@ -98,12 +100,12 @@ class DesktopAppUpdater(
     /** The SHA-256 of each installer downloaded, by its path. */
     private val downloaded = ConcurrentHashMap<String, String>()
 
-    /** How this copy was installed, or null when it cannot update itself (a run from the sources, an Intel Mac, a folder it cannot write to). */
+    /** How this copy was installed, or null when it cannot update itself (a run from the sources, a folder it cannot write to). */
     val installation: Installation? by lazy { detectInstallation() }
 
     /** The folder or bundle the update replaces: the .app on macOS, the app's folder from the tarball. */
     private val installedRoot: File? get() = when (installation) {
-        Installation.MAC_APP -> appLauncher?.parentFile?.parentFile?.parentFile
+        Installation.MAC_APP, Installation.MAC_INTEL_APP -> appLauncher?.parentFile?.parentFile?.parentFile
         Installation.LINUX_TAR -> appLauncher?.parentFile?.parentFile
         else -> null
     }
@@ -190,7 +192,7 @@ class DesktopAppUpdater(
         val pid = ProcessHandle.current().pid().toString()
         Logger.i { "Installing ${file.name} as $kind" }
         when (kind) {
-            Installation.MAC_APP -> {
+            Installation.MAC_APP, Installation.MAC_INTEL_APP -> {
                 val script = script("install-mac.sh", MAC_SCRIPT)
                 start(listOf("/bin/bash", script.absolutePath, pid, file.absolutePath, installedRoot!!.absolutePath, "open"), log)
             }
@@ -241,7 +243,12 @@ class DesktopAppUpdater(
         return when {
             os.contains("mac") -> {
                 val bundle = launcher.parentFile?.parentFile?.parentFile
-                Installation.MAC_APP.takeIf { arch == "aarch64" && bundle?.name?.endsWith(".app") == true && writable(bundle.parentFile) }
+                val kind = when (arch) {
+                    "aarch64", "arm64" -> Installation.MAC_APP
+                    "x86_64", "amd64" -> Installation.MAC_INTEL_APP
+                    else -> null
+                }
+                kind?.takeIf { bundle?.name?.endsWith(".app") == true && writable(bundle.parentFile) }
             }
             os.contains("win") -> Installation.WINDOWS_MSI
             os.contains("linux") && arch in setOf("amd64", "x86_64") -> {
