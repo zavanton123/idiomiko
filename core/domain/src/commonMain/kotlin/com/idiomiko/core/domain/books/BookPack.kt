@@ -366,6 +366,14 @@ object BookPacks {
             downloadSize = 350_194,
         ),
         BookPack(
+            id = "books-mr",
+            languageCode = "mr",
+            title = "Marathi",
+            summary = "Marathi from A2 to C2: a 1907 school reader, Wikipedia reads on Maharashtra, Hari Narayan Apte's stories, modern fiction by Jai Nimbkar and Shaila Lohiya, Irawati Karve's essays including Yuganta, and Jyotirao Phule's Shetkaryacha Asud.",
+            url = "$BASE_URL/books-mr.sqlite.gzip",
+            downloadSize = 863_937,
+        ),
+        BookPack(
             id = "books-ms",
             languageCode = "ms",
             title = "Malay",
