@@ -70,6 +70,14 @@ object BookPacks {
             downloadSize = 566_566,
         ),
         BookPack(
+            id = "books-arz",
+            languageCode = "arz",
+            title = "Egyptian Arabic",
+            summary = "Egyptian Arabic texts from B1 to C1: Egyptian Wikipedia reads on food, cities, Cairo, customs, ancient and modern history and famous Egyptians, plus longer pieces on the 1919 revolution and Naguib Mahfouz.",
+            url = "$BASE_URL/books-arz.sqlite.gzip",
+            downloadSize = 77_940,
+        ),
+        BookPack(
             id = "books-az",
             languageCode = "az",
             title = "Azerbaijani",
