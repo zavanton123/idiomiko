@@ -1,0 +1,841 @@
+{
+  "language": "af",
+  "books": [
+    {
+      "id": "af-eerste-stories",
+      "level": "A1",
+      "title": "Eerste stories",
+      "author": "StoryWeaver",
+      "summary": "Fifteen very short picture-book stories for first readers: colours on the street, life on a farm, the seasons, a tiger under the bed and the cat who gets the blame.",
+      "url": "https://storyweaver.org.in/",
+      "license": "CC BY 4.0",
+      "tags": [
+        "children",
+        "story"
+      ],
+      "source": "storyweaver",
+      "files": [
+        "247e2ccb7d9f4a92c656e6879b03336b",
+        "e1105945dba70a74885103c9cff8ee53",
+        "91aad47ea71e16e5c0454af4a7eb28b7",
+        "c2868aafdef753552336cd57dc042fcc",
+        "9a4f51cc83ec6ab37a22c888b19d2cf8",
+        "0267edc7dd0ea0fdc54d283ca8eb3ab7",
+        "ebe4532758334f30729845af86d47bce",
+        "e94f69d58db505b6cbf56ae077e59f68",
+        "78ea291c23d559364cda4ad8c4fa08f9",
+        "55976f194b1c4534298f5e82e7a81a2c",
+        "5f371e5ff5149df6f27d820d06745a79",
+        "89504c05a1ef781ec4bfe86caadc4c54",
+        "c334135cb88df699ff1b55089603c146",
+        "2b025f4f4f401b9856a6ce32543b4a09",
+        "932a7bf5aab158c3553c9a939c7c271d"
+      ],
+      "drop": [
+        "^Disclaimer: .*\\n?",
+        "^This story: .*\\n?",
+        "^(Cover page|Page \\d+): .*\\n?",
+        "^Some rights reserved\\..*\\n?",
+        "^[^\\n]*\\(Afrikaans\\)\\n\\n[^\\n]*\\n?",
+        "^This is a Level \\d book.*\\n?",
+        "^The (Concept|Project|Partners) .*\\n?",
+        "^(Story|Images?|Illustration) Attributions?:.*\\n?",
+        "^Verma 'Banjara'.*\\n?",
+        "^Irawati, Sanjay Sarkar.*\\n?",
+        "^My huis\\.\\n?",
+        "^gelukkig\\n?"
+      ],
+      "replace": [
+        [
+          "(\\A|\\)\\n\\n)([^\\n]*?(\\S[^\\n]{0,30}))\\n\\n\\3\\n\\n",
+          "\\1\\2\\n\\n"
+        ],
+        [
+          "​",
+          ""
+        ],
+        [
+          "  +",
+          " "
+        ],
+        [
+          " ([,.!?])",
+          "\\1"
+        ],
+        [
+          "na sy bad a 'n",
+          "na sy bad 'n"
+        ],
+        [
+          "bloue kouse",
+          "blou kouse"
+        ],
+        [
+          "eendag seun Boet",
+          "eendag 'n seuntjie, Boet,"
+        ],
+        [
+          "vier seisoen in",
+          "vier seisoene in"
+        ],
+        [
+          "Die hond sien 'n voel\\. Die hond hardloop agter die voel na",
+          "Die hond sien 'n voël. Die hond hardloop agter die voël aan"
+        ],
+        [
+          "Dis nie altyd blou nie,is dit",
+          "Dis nie altyd blou nie, is dit"
+        ],
+        [
+          "\"Die is nie 'n tier nie\" sê mamma\\. Dis",
+          "\"Dit is nie 'n tier nie,\" sê mamma. \"Dis"
+        ],
+        [
+          "soos ń tier se oë\\.",
+          "soos 'n tier se oë.\""
+        ],
+        [
+          "Mamma en ek, kos koop by",
+          "Mamma en ek kos by"
+        ],
+        [
+          "Meneer Feb's se",
+          "Meneer Feb se"
+        ],
+        [
+          "daarrond",
+          "daar rond"
+        ],
+        [
+          "\"Ja \" sê Bossie en ek",
+          "\"Ja,\" sê Bossie, \"en ek"
+        ],
+        [
+          "Mamma weet ons huis",
+          "Mamma sê ons huis"
+        ],
+        [
+          "Ek het wakker geword in die nag, ek het so dors gevoel",
+          "Ek het in die nag wakker geword en ek was so dors"
+        ],
+        [
+          "Saartjie Slang se droom\\.\\n",
+          "Saartjie Slang se droom\\n"
+        ],
+        [
+          "Die muis familie",
+          "Die muisfamilie"
+        ],
+        [
+          "hoender kerrie",
+          "hoenderkerrie"
+        ],
+        [
+          "\" Nou gaan",
+          "\"Nou gaan"
+        ],
+        [
+          "word nie!\\n",
+          "word nie!\"\\n"
+        ],
+        [
+          "'n Bossie die hond",
+          "Bossie die hond"
+        ],
+        [
+          "Dood moeg",
+          "Doodmoeg"
+        ],
+        [
+          "hond!!",
+          "hond!"
+        ],
+        [
+          "Buksie\\.{3,} almal",
+          "Buksie ... almal"
+        ],
+        [
+          "geen plek vir 'n muis\\.",
+          "geen plek vir 'n muis nie."
+        ],
+        [
+          "nie daar rond\\.",
+          "nie daar rond nie."
+        ],
+        [
+          "agter die hond na\\.",
+          "agter die hond aan."
+        ],
+        [
+          "het ek nooit die baba wakker gemaak nie",
+          "sou ek nooit die baba wakker gemaak het nie"
+        ],
+        [
+          "\"Wat het gebeur my liefie\\?\" \"Het jy",
+          "\"Wat het gebeur, my liefie? Het jy"
+        ],
+        [
+          "\"Muismaats\", sê",
+          "\"Muismaats,\" sê"
+        ],
+        [
+          "saam\\. Nou sal ons hom altyd hoor as hy aankom\\.",
+          "saam. \"Nou sal ons hom altyd hoor as hy aankom.\""
+        ],
+        [
+          " +$",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": "af-storieboek",
+      "level": "A2",
+      "title": "Stories uit Afrika",
+      "author": "African Storybook",
+      "summary": "Nineteen short children's stories from the African Storybook: a canoe crossing, a mosquito hunt, a singing bird, a holiday at Granny's and a hungry dog who steals crocodile eggs.",
+      "url": "https://www.africanstorybook.org/",
+      "license": "CC BY 4.0",
+      "tags": [
+        "children",
+        "story",
+        "animals"
+      ],
+      "source": "url",
+      "format": "html",
+      "text_urls": [
+        "https://www.africanstorybook.org/newviewer/index.php?id=37090&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=37089&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=36759&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=35792&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=11509&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=11518&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=37411&bt=2",
+        "https://www.africanstorybook.org/newviewer/index.php?id=49503&bt=1",
+        "https://www.africanstorybook.org/newviewer/index.php?id=37401&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=37398&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=37409&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=37098&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=37099&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=37091&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=35008&bt=2",
+        "https://www.africanstorybook.org/newviewer/index.php?id=53277&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=49532&bt=1",
+        "https://www.africanstorybook.org/newviewer/index.php?id=33067&bt=1",
+        "https://www.africanstorybook.org/newviewer/index.php?id=37410&bt=2"
+      ],
+      "drop": [
+        "^\\d{1,2}\\n"
+      ],
+      "replace": [
+        [
+          "Document\\n\\nPlease view the book\\nin landscape mode\\.\\n\\n([^\\n]+)\\n\\n(?:[^\\n]+\\n\\n){0,4}?Afrikaans\\n\\n",
+          "\\1\\n\\n"
+        ],
+        [
+          "Ã«",
+          "ë"
+        ],
+        [
+          "Ãª",
+          "ê"
+        ],
+        [
+          "Ã¨",
+          "è"
+        ],
+        [
+          "Ã©",
+          "é"
+        ],
+        [
+          "Ã³",
+          "ó"
+        ],
+        [
+          "Ã´",
+          "ô"
+        ],
+        [
+          "Ã¶",
+          "ö"
+        ],
+        [
+          "Ã¯",
+          "ï"
+        ],
+        [
+          "Ã»",
+          "û"
+        ],
+        [
+          "Ã¼",
+          "ü"
+        ],
+        [
+          "Ã¢",
+          "â"
+        ],
+        [
+          "Å‰",
+          "'n"
+        ],
+        [
+          "È…",
+          "ë"
+        ],
+        [
+          "â€¦",
+          "…"
+        ],
+        [
+          "â€™",
+          "’"
+        ],
+        [
+          "â€˜",
+          "‘"
+        ],
+        [
+          "â€œ",
+          "“"
+        ],
+        [
+          "â€",
+          "”"
+        ],
+        [
+          "Â ",
+          " "
+        ],
+        [
+          "Â",
+          ""
+        ],
+        [
+          "You are free to download[^\\n]*\\n\\n[^\\n]*\\n\\nAuthor - ",
+          "(African Storybook, CC BY 4.0: "
+        ],
+        [
+          "^Illustration - *\\n",
+          ""
+        ],
+        [
+          "\\nTranslation - ([^\\n]*)",
+          ", vert. \\1"
+        ],
+        [
+          "\\nAdaptation - ([^\\n]*)",
+          ", verwerk deur \\1"
+        ],
+        [
+          "\\nIllustration - ([^\\n]*)",
+          "; illustrasies: \\1"
+        ],
+        [
+          "\\nLanguage - [^\\n]*\\nLevel - [^\\n]*\\n\\n©[^\\n]*\\nCreative Commons: Attribution 4\\.0\\nSource [^\\n]*\\nOriginal source[^\\n]*",
+          ")"
+        ],
+        [
+          "[ \\t\\u00a0]+",
+          " "
+        ],
+        [
+          " +$",
+          ""
+        ],
+        [
+          "^ +",
+          ""
+        ],
+        [
+          "Sara neem die vrou oor",
+          "Sara neem die vroue oor"
+        ],
+        [
+          "Koning Seep \\.",
+          "Koning Seep."
+        ],
+        [
+          "Dit is 'n slang op daardie tak",
+          "Daar is 'n slang op daardie tak"
+        ],
+        [
+          "Probeer nog net een tak Mnr\\. Luiheid! Het almal gesê\\. En daardie laaste tak, was",
+          "\"Probeer nog net een tak, Mnr. Luiheid!\" het almal gesê. En daardie laaste tak was"
+        ],
+        [
+          "van waar die mooi musiek vanaf kom",
+          "waar die mooi musiek vandaan kom"
+        ],
+        [
+          "klaar gesing is kom",
+          "klaar gesing het, kom"
+        ],
+        [
+          "Perfekte Troeteldier\\.\\n",
+          "Perfekte Troeteldier\\n"
+        ],
+        [
+          "maatjie wees!!!",
+          "maatjie wees!"
+        ],
+        [
+          "as van te vore",
+          "as tevore"
+        ],
+        [
+          "gaan sit die lig aan",
+          "skakel die lig aan"
+        ],
+        [
+          "Dembe het n groot",
+          "Dembe het 'n groot"
+        ],
+        [
+          "'n huis en 'n motor\\n",
+          "'n huis en 'n motor.\\n"
+        ],
+        [
+          "Maar, hulle moet",
+          "Maar hulle moet"
+        ],
+        [
+          "wie die sterkte is",
+          "wie die sterkste is"
+        ],
+        [
+          "Dit het begin ook koud raak",
+          "Dit begin ook koud word"
+        ],
+        [
+          "gewassse",
+          "gewasse"
+        ],
+        [
+          "dis warm Mama!",
+          "dis warm, Mama!"
+        ],
+        [
+          "afkoel !",
+          "afkoel!"
+        ],
+        [
+          "van kleur te verander word",
+          "van kleur te verander"
+        ],
+        [
+          "Daar reën die alweer",
+          "Daar reën dit alweer"
+        ],
+        [
+          "Al reën dit ookal",
+          "Al reën dit ook al"
+        ],
+        [
+          "\" Nomvula my kind",
+          "\"Nomvula, my kind"
+        ],
+        [
+          "Waarookal Sima",
+          "Waar Sima ook al"
+        ],
+        [
+          "hou nie vir Siza nie",
+          "hou nie van Siza nie"
+        ],
+        [
+          "gaan speel, sê Pappa\\.",
+          "gaan speel,\" sê Pappa."
+        ],
+        [
+          "nogsteeds nie met die poppe gespeel nie\\n",
+          "nog steeds nie met die poppe gespeel nie.\\n"
+        ],
+        [
+          "Eendag speel Sime",
+          "Eendag speel Sima"
+        ],
+        [
+          "vir jou in die parkie\\.\\n",
+          "vir jou in die parkie!\"\\n"
+        ],
+        [
+          "alles reg gedoen Sima",
+          "alles reg gedoen, Sima"
+        ],
+        [
+          "sê Pappa, Nou speel",
+          "sê Pappa. Nou speel"
+        ],
+        [
+          "Kikki giggel",
+          "Kiki giggel"
+        ],
+        [
+          "help om agter die klip te soek \\?",
+          "help om agter die klip te soek?"
+        ],
+        [
+          "Ek het jou gevind Tilly",
+          "Ek het jou gevind, Tilly"
+        ],
+        [
+          "Een sonnige oggend, het",
+          "Een sonnige oggend het"
+        ],
+        [
+          "weg is jy\" raas",
+          "weg is jy!\" raas"
+        ],
+        [
+          "en luiperd se sy het nie",
+          "en luiperd sê sy het nie"
+        ],
+        [
+          "is sy seker dat hy dief is",
+          "is sy seker dat hy die dief is"
+        ],
+        [
+          "sien hy dat dat hulle",
+          "sien hy dat hulle"
+        ],
+        [
+          "volgende oomblik\\n\\nis die mamma",
+          "volgende oomblik is die mamma"
+        ],
+        [
+          "'n pakslae te gee",
+          "'n pak slae te gee"
+        ],
+        [
+          "babas uit te los\"!",
+          "babas uit te los!\""
+        ],
+        [
+          "kom hulle tot stilstand",
+          "kom tot stilstand"
+        ],
+        [
+          "krokodil se dat sy",
+          "krokodil sê dat sy"
+        ],
+        [
+          "Van daardie dag vang",
+          "Van daardie dag af vang"
+        ],
+        [
+          "begin hy 'n vuur toe maak",
+          "begin hy 'n vuur maak"
+        ],
+        [
+          "kokosneut rys",
+          "kokosneutrys"
+        ],
+        [
+          "Ouma leer haar kinders",
+          "Ouma leer haar kleinkinders"
+        ]
+      ],
+      "append": "Bron: African Storybook (https://www.africanstorybook.org), lisensie CC BY 4.0."
+    },
+    {
+      "id": "af-suid-afrika",
+      "level": "B1",
+      "title": "Suid-Afrika in artikels",
+      "author": "Wikipedia",
+      "summary": "Short encyclopedia entries on South Africa: the Afrikaans language, Cape Town and Table Mountain, its cities and landscapes, the Kruger Park, the Great Trek and Nelson Mandela.",
+      "url": "https://af.wikipedia.org/wiki/Suid-Afrika",
+      "license": "CC BY-SA 4.0",
+      "tags": [
+        "culture",
+        "travel",
+        "history"
+      ],
+      "source": "wikipedia",
+      "pages": [
+        "Suid-Afrika",
+        "Afrikaans",
+        "Afrikaanse Taalmonument",
+        "Kaapstad",
+        "Tafelberg",
+        "Robbeneiland",
+        "Kaap die Goeie Hoop",
+        "Kaapse Klopse",
+        "Stellenbosch",
+        "Paarl",
+        "Johannesburg",
+        "Pretoria",
+        "Durban",
+        "Bloemfontein",
+        "Karoo",
+        "Namakwaland",
+        "Kalahari",
+        "Drakensberge",
+        "Oranjerivier",
+        "Krugerwildtuin",
+        "Groot Trek",
+        "Nelson Mandela",
+        "Springbokke"
+      ],
+      "drop": [
+        "^Hierdie artikel handel oor [^\\n]*\\n?",
+        "\\s*\\[[^\\]\\n]*ˈ[^\\]\\n]*\\]",
+        " ?\\(IFA:[^)]*\\)"
+      ],
+      "replace": [
+        [
+          "km2\\b",
+          "km²"
+        ],
+        [
+          "  +",
+          " "
+        ]
+      ],
+      "append": "Bron: Wikipedia, die vrye ensiklopedie (https://af.wikipedia.org), lisensie CC BY-SA 4.0."
+    },
+    {
+      "id": "af-kos-en-diere",
+      "level": "B1",
+      "title": "Kos, diere en plante",
+      "author": "Wikipedia",
+      "summary": "Short encyclopedia entries on South African food, from braai and biltong to melktert, and on its plants and animals, from fynbos and the protea to the Big Five.",
+      "url": "https://af.wikipedia.org/wiki/Braai",
+      "license": "CC BY-SA 4.0",
+      "tags": [
+        "culture",
+        "nature",
+        "animals"
+      ],
+      "source": "wikipedia",
+      "pages": [
+        "Braai",
+        "Biltong",
+        "Boerewors",
+        "Droëwors",
+        "Potjiekos",
+        "Bobotie",
+        "Sosatie",
+        "Pap",
+        "Vetkoek",
+        "Beskuit",
+        "Melktert",
+        "Malvapoeding",
+        "Waterblommetjiebredie",
+        "Rooibos",
+        "Fynbos",
+        "Koningsprotea",
+        "Kremetart",
+        "Groot vyf",
+        "Olifant",
+        "Leeu",
+        "Renoster",
+        "Buffel",
+        "Luiperd",
+        "Jagluiperd",
+        "Kameelperd",
+        "Seekoei",
+        "Sebra",
+        "Springbok",
+        "Koedoe",
+        "Wildebees",
+        "Volstruis",
+        "Graatjiemeerkat",
+        "Dassie",
+        "Erdvark",
+        "Bobbejaan",
+        "Brilpikkewyn",
+        "Kaapse suikervoël"
+      ],
+      "drop": [
+        "^Hierdie artikel handel oor [^\\n]*\\n?",
+        "\\s*\\[[^\\]\\n]*ˈ[^\\]\\n]*\\]",
+        " ?\\(IFA:[^)]*\\)"
+      ],
+      "replace": [
+        [
+          "km2\\b",
+          "km²"
+        ],
+        [
+          "  +",
+          " "
+        ]
+      ],
+      "append": "Bron: Wikipedia, die vrye ensiklopedie (https://af.wikipedia.org), lisensie CC BY-SA 4.0."
+    },
+    {
+      "id": "af-kampstories",
+      "level": "B1",
+      "title": "Kampstories",
+      "author": "C. Louis Leipoldt",
+      "summary": "Eleven stories told to children at school camps, of clever crows, a blind man, a poor ghost and a foolish farm boy, published in 1924.",
+      "url": "https://www.gutenberg.org/ebooks/77225",
+      "license": "Public domain",
+      "tags": [
+        "children",
+        "short stories",
+        "fables",
+        "classic"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 77225,
+      "from": "^I\\.\\n\\nDIE EEN WAT BLIND WAS",
+      "drop": [
+        "^[IVX]+\\.\\n\\n"
+      ]
+    },
+    {
+      "id": "af-boesman-dierstories",
+      "level": "B2",
+      "title": "Boesman-Stories: Dierstories",
+      "author": "G. R. von Wielligh",
+      "summary": "San animal tales of the lion, the jackal, the crow and the tortoise, retold in Afrikaans in 1919 with notes on how and why they were told.",
+      "url": "https://www.gutenberg.org/ebooks/63493",
+      "license": "Public domain",
+      "tags": [
+        "fables",
+        "animals",
+        "legends",
+        "classic"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 63493,
+      "from": "^NO\\. 26\\.$",
+      "drop": [
+        "^NO\\. \\d+\\.\\n\\n",
+        "^\\(Stories No\\. 1 tot 25 vind ons in Deel I\\.\\)\\n?",
+        "\\[\\d+\\]"
+      ],
+      "replace": [
+        [
+          " ?--+ ?",
+          " — "
+        ],
+        [
+          " — ([,.;:!?])",
+          " —\\1"
+        ],
+        [
+          "  +",
+          " "
+        ]
+      ]
+    },
+    {
+      "id": "af-boesman-mitologie",
+      "level": "B2",
+      "title": "Boesman-Stories: Mitologie en legendes",
+      "author": "G. R. von Wielligh",
+      "summary": "San myths of the night and her three daughters, the rain bull, the moon and the stars, retold in Afrikaans in 1919 in the older spelling of the time.",
+      "url": "https://www.gutenberg.org/ebooks/62330",
+      "license": "Public domain",
+      "tags": [
+        "legends",
+        "culture",
+        "classic"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 62330,
+      "from": "^NO\\. 1\\.$",
+      "to": "^NOTAS$",
+      "drop": [
+        "^NO\\. \\d+\\.\\n\\n",
+        "\\[\\d+\\]"
+      ],
+      "replace": [
+        [
+          " ?--+ ?",
+          " — "
+        ],
+        [
+          " — ([,.;:!?])",
+          " —\\1"
+        ],
+        [
+          "  +",
+          " "
+        ]
+      ]
+    },
+    {
+      "id": "af-loeloeraai",
+      "level": "C1",
+      "title": "Loeloeraai",
+      "author": "C. J. Langenhoven",
+      "summary": "A visitor from Venus lands in an Oudtshoorn garden and takes a farming family to the Moon, in Langenhoven's comic science-fiction novella of 1923.",
+      "url": "https://wikisource.org/wiki/Loeloeraai",
+      "license": "Public domain",
+      "tags": [
+        "novella",
+        "humour",
+        "adventure",
+        "classic"
+      ],
+      "source": "wikisource",
+      "site": "wikisource.org",
+      "pages": [
+        "Loeloeraai/Toewyding",
+        "Loeloeraai/Voorwoord",
+        "Loeloeraai/Twee besoekers",
+        "Loeloeraai/Twee leerlinge",
+        "Loeloeraai/Sware verantwoordelikheid",
+        "Loeloeraai/Afspraak vir ’n tremreis",
+        "Loeloeraai/Belemmerings",
+        "Loeloeraai/’n Hoë bod",
+        "Loeloeraai/’n Smeekstem om hulp",
+        "Loeloeraai/Twee verowerings nodig",
+        "Loeloeraai/Afskeidstoesprake",
+        "Loeloeraai/Takhaar-opleiding",
+        "Loeloeraai/Die aarde van uit die hemel",
+        "Loeloeraai/Die afgronde in",
+        "Loeloeraai/Afgesonderde lewe",
+        "Loeloeraai/Vaarwel",
+        "Loeloeraai/Die Twee Susters"
+      ],
+      "replace": [
+        [
+          ",,",
+          "„"
+        ],
+        [
+          " ([?!;:])",
+          "\\1"
+        ],
+        [
+          "([^.]) ?\\. \\. \\.",
+          "\\1 …"
+        ]
+      ]
+    },
+    {
+      "id": "af-oom-gert-vertel",
+      "level": "C1",
+      "title": "Oom Gert vertel en ander gedigte",
+      "author": "C. Louis Leipoldt",
+      "summary": "Leipoldt's first book of poems (1911): an old man's tale of the Boer War, poems of the Karoo, and the short songs called Slampamperliedjies.",
+      "url": "https://www.gutenberg.org/ebooks/19729",
+      "license": "Public domain",
+      "tags": [
+        "poetry",
+        "classic"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 19729,
+      "lines": true,
+      "from": "^\\s*Oom Gert vertel\\.$",
+      "to": "^BY ONS IS OOK TE KRY",
+      "replace": [
+        [
+          "^[ \\t]+",
+          ""
+        ],
+        [
+          "--",
+          "—"
+        ]
+      ]
+    }
+  ]
+}

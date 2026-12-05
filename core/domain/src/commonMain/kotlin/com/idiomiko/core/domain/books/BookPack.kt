@@ -46,6 +46,14 @@ object BookPacks {
 
     val all: List<BookPack> = listOf(
         BookPack(
+            id = "books-af",
+            languageCode = "af",
+            title = "Afrikaans",
+            summary = "Authentic Afrikaans texts from A1 to C1: children's stories, Wikipedia reads on South Africa, Leipoldt's camp stories, Von Wielligh's Bushman tales and legends, Langenhoven's Loeloeraai and Leipoldt's poems.",
+            url = "$BASE_URL/books-af.sqlite.gzip",
+            downloadSize = 311_771,
+        ),
+        BookPack(
             id = "books-bg",
             languageCode = "bg",
             title = "Bulgarian",
