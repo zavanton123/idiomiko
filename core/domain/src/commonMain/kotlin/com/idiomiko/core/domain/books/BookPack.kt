@@ -342,6 +342,14 @@ object BookPacks {
             downloadSize = 350_194,
         ),
         BookPack(
+            id = "books-ms",
+            languageCode = "ms",
+            title = "Malay",
+            summary = "Authentic Malay texts from B1 to C2: Wikipedia reads on Malaysia's food, nature, culture, places and history, retold folk tales and legends, and Munshi Abdullah's 1838 voyage to Kelantan.",
+            url = "$BASE_URL/books-ms.sqlite.gzip",
+            downloadSize = 109_771,
+        ),
+        BookPack(
             id = "books-mt",
             languageCode = "mt",
             title = "Maltese",

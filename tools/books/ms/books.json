@@ -1,0 +1,1479 @@
+{
+  "language": "ms",
+  "books": [
+    {
+      "id": "ms-cerita-rakyat",
+      "level": "B1",
+      "title": "Cerita Rakyat dan Legenda Melayu",
+      "author": "Wikipedia",
+      "summary": "Malay folk tales and legends retold: the ungrateful son Si Tanggang, the swallowing rock, Mahsuri's curse, the strongman Badang, Hang Tuah and the foolish Pak Kadok.",
+      "url": "https://ms.wikipedia.org/",
+      "license": "CC BY-SA 4.0",
+      "tags": [
+        "legends",
+        "fairy tales",
+        "culture"
+      ],
+      "source": "wikipedia",
+      "full": true,
+      "pages": [
+        "Si Tanggang",
+        "Batu Belah Batu Bertangkup",
+        "Mahsuri",
+        "Badang",
+        "Hang Tuah",
+        "Pak Kaduk",
+        "Puteri Gunung Ledang",
+        "Merong Mahawangsa"
+      ],
+      "parts": [
+        {
+          "title": "Si Tanggang",
+          "from": "^Si Talang dan Si Deruma merupakan",
+          "to": "^Senarai watak utama$"
+        },
+        {
+          "title": "Batu Belah Batu Bertangkup",
+          "from": "^Kisah Batu Belah Batu Bertangkup merupakan sebuah kisah lagenda yang terkenal buat masyarakat Melayu, khususnya",
+          "to": "^Dalam budaya masyhur$"
+        },
+        {
+          "title": "Mahsuri",
+          "from": "^Mahsuri binti Pandak Mayah",
+          "to": "^Dalam budaya masyhur$"
+        },
+        {
+          "title": "Badang",
+          "from": "^Badang adalah seorang budak",
+          "to": "^Dalam budaya masyhur$"
+        },
+        {
+          "title": "Puteri Gunung Ledang",
+          "from": "^Puteri Gunung Ledang ialah nama",
+          "to": "^Dalam budaya masyhur$"
+        },
+        {
+          "title": "Merong Mahawangsa",
+          "from": "^Merong Mahawangsa ialah seorang pahlawan",
+          "to": "^Merong dan pewarisnya$"
+        },
+        {
+          "title": "Hang Tuah",
+          "from": "^Hang Tuah ialah seorang tokoh legenda",
+          "to": "^Hikayat Hang Tuah$"
+        },
+        {
+          "title": "Pak Kadok",
+          "from": "^Pak Kadok atau juga",
+          "to": "^Penjelasan klinikal$"
+        }
+      ],
+      "drop": [
+        "[\\u200b\\u200e\\u200f\\u202a-\\u202e\\u2066-\\u2069\\ufeff]",
+        "^Untuk (?:kegunaan|maksud|rencana) lain[^\\n]*\\n?",
+        "^Jenama Maggi[^\\n]*\\n?",
+        " ?\\[\\d+\\]"
+      ],
+      "replace": [
+        [
+          "([^\\n])[ \\t]*\\n(?=[^\\n])",
+          "\\1\\n\\n"
+        ],
+        [
+          "Mat Kilau \\(Jawi: [^;]*; lahir ",
+          "Mat Kilau (lahir "
+        ],
+        [
+          ", Jawi: [^;]*; (1865 - 16 Ogos 1970),",
+          "; \\1),"
+        ],
+        [
+          " ?\\((?:[^()\\n]|\\([^()\\n]*\\))*(?:[\\u0590-\\u08FF\\u0900-\\u0DFF\\u0E00-\\u0EFF\\u1000-\\u109F\\u1780-\\u17FF\\u2E80-\\u9FFF\\uA980-\\uA9DF\\uAC00-\\uD7AF\\uFB50-\\uFEFC\\U00020000-\\U0002FFFF]|Jawi|[Nn]ama (?:botani|saintifik)|[Ss]ebutan|loghat|[Bb]ahasa (?!Melayu\\))|Inggeris|pinyin|[Dd]isebut|Cina|Tamil|Sanskrit|Arab:|Pe̍h)(?:[^()\\n]|\\([^()\\n]*\\))*\\)",
+          " "
+        ],
+        [
+          "  +",
+          " "
+        ],
+        [
+          "،",
+          ","
+        ],
+        [
+          "^Silat Silat ",
+          "Silat "
+        ],
+        [
+          "\\( - ",
+          " - "
+        ],
+        [
+          "Srivijayaorang",
+          "Srivijaya, orang"
+        ],
+        [
+          "(?<=[,a-z])\\n\\n(?=[a-z])",
+          " "
+        ],
+        [
+          "(?<=[a-z]{2})\\.(?=[A-Z][a-z])",
+          ". "
+        ],
+        [
+          "  +",
+          " "
+        ],
+        [
+          "^ +",
+          ""
+        ],
+        [
+          " +([,.;:])",
+          "\\1"
+        ],
+        [
+          "\\( *\\)",
+          ""
+        ],
+        [
+          ",(?=[^\\s\\d])",
+          ", "
+        ]
+      ],
+      "append": "Sumber: Wikipedia Bahasa Melayu (https://ms.wikipedia.org/), petikan daripada rencana yang disebut, lesen CC BY-SA 4.0."
+    },
+    {
+      "id": "ms-makanan",
+      "level": "B1",
+      "title": "Makanan Malaysia",
+      "author": "Wikipedia",
+      "summary": "Short encyclopedia entries on Malaysian food and drink: nasi lemak, rendang, satay, roti canai, laksa, durian, cendol, teh tarik and more.",
+      "url": "https://ms.wikipedia.org/",
+      "license": "CC BY-SA 4.0",
+      "tags": [
+        "culture"
+      ],
+      "source": "wikipedia",
+      "pages": [
+        "Nasi lemak",
+        "Rendang",
+        "Sate",
+        "Roti canai",
+        "Laksa",
+        "Nasi kerabu",
+        "Nasi dagang",
+        "Nasi kandar",
+        "Nasi goreng",
+        "Asam pedas",
+        "Sambal",
+        "Belacan",
+        "Budu",
+        "Tempoyak",
+        "Ketupat",
+        "Lemang",
+        "Pulut kuning",
+        "Roti jala",
+        "Karipap",
+        "Keropok lekor",
+        "Pisang goreng",
+        "Dodol",
+        "Kek lapis Sarawak",
+        "Bubur lambuk",
+        "Bak kut teh",
+        "Cendol",
+        "Ais kacang",
+        "Teh tarik",
+        "Kopi",
+        "Durian",
+        "Rambutan",
+        "Manggis",
+        "Cempedak",
+        "Mangga"
+      ],
+      "drop": [
+        "[\\u200b\\u200e\\u200f\\u202a-\\u202e\\u2066-\\u2069\\ufeff]",
+        "^Untuk (?:kegunaan|maksud|rencana) lain[^\\n]*\\n?",
+        "^Jenama Maggi[^\\n]*\\n?",
+        " ?\\[\\d+\\]"
+      ],
+      "replace": [
+        [
+          "([^\\n])[ \\t]*\\n(?=[^\\n])",
+          "\\1\\n\\n"
+        ],
+        [
+          "Mat Kilau \\(Jawi: [^;]*; lahir ",
+          "Mat Kilau (lahir "
+        ],
+        [
+          ", Jawi: [^;]*; (1865 - 16 Ogos 1970),",
+          "; \\1),"
+        ],
+        [
+          " ?\\((?:[^()\\n]|\\([^()\\n]*\\))*(?:[\\u0590-\\u08FF\\u0900-\\u0DFF\\u0E00-\\u0EFF\\u1000-\\u109F\\u1780-\\u17FF\\u2E80-\\u9FFF\\uA980-\\uA9DF\\uAC00-\\uD7AF\\uFB50-\\uFEFC\\U00020000-\\U0002FFFF]|Jawi|[Nn]ama (?:botani|saintifik)|[Ss]ebutan|loghat|[Bb]ahasa (?!Melayu\\))|Inggeris|pinyin|[Dd]isebut|Cina|Tamil|Sanskrit|Arab:|Pe̍h)(?:[^()\\n]|\\([^()\\n]*\\))*\\)",
+          " "
+        ],
+        [
+          "  +",
+          " "
+        ],
+        [
+          "،",
+          ","
+        ],
+        [
+          "^Silat Silat ",
+          "Silat "
+        ],
+        [
+          "\\( - ",
+          " - "
+        ],
+        [
+          "Srivijayaorang",
+          "Srivijaya, orang"
+        ],
+        [
+          "(?<=[,a-z])\\n\\n(?=[a-z])",
+          " "
+        ],
+        [
+          "(?<=[a-z]{2})\\.(?=[A-Z][a-z])",
+          ". "
+        ],
+        [
+          "  +",
+          " "
+        ],
+        [
+          "^ +",
+          ""
+        ],
+        [
+          " +([,.;:])",
+          "\\1"
+        ],
+        [
+          "\\( *\\)",
+          ""
+        ],
+        [
+          ",(?=[^\\s\\d])",
+          ", "
+        ]
+      ],
+      "append": "Sumber: Wikipedia Bahasa Melayu (https://ms.wikipedia.org/), pengenalan rencana yang disebut, lesen CC BY-SA 4.0."
+    },
+    {
+      "id": "ms-alam",
+      "level": "B1",
+      "title": "Alam dan Haiwan Malaysia",
+      "author": "Wikipedia",
+      "summary": "Short encyclopedia entries on the animals, plants, mountains, rivers and islands of Malaysia, from the Malayan tiger and the orang-utan to Mount Kinabalu.",
+      "url": "https://ms.wikipedia.org/",
+      "license": "CC BY-SA 4.0",
+      "tags": [
+        "nature",
+        "animals"
+      ],
+      "source": "wikipedia",
+      "pages": [
+        "Harimau Malaya",
+        "Orang utan",
+        "Gajah Asia",
+        "Seladang",
+        "Beruang matahari",
+        "Badak sumbu Sumatera",
+        "Kancil",
+        "Pelanduk",
+        "Bekantan",
+        "Burung enggang",
+        "Burung merak",
+        "Buaya tembaga",
+        "Penyu belimbing",
+        "Kerengga",
+        "Kucing",
+        "Kerbau",
+        "Rafflesia",
+        "Kelapa",
+        "Padi",
+        "Hutan hujan tropika",
+        "Monsun",
+        "Gunung Kinabalu",
+        "Gunung Tahan",
+        "Taman Negara Gunung Mulu",
+        "Gua Niah",
+        "Sungai Rajang",
+        "Sungai Pahang",
+        "Tasik Chini",
+        "Tasik Kenyir",
+        "Pulau Sipadan",
+        "Pulau Tioman",
+        "Bukit Fraser"
+      ],
+      "drop": [
+        "[\\u200b\\u200e\\u200f\\u202a-\\u202e\\u2066-\\u2069\\ufeff]",
+        "^Untuk (?:kegunaan|maksud|rencana) lain[^\\n]*\\n?",
+        "^Jenama Maggi[^\\n]*\\n?",
+        " ?\\[\\d+\\]"
+      ],
+      "replace": [
+        [
+          "([^\\n])[ \\t]*\\n(?=[^\\n])",
+          "\\1\\n\\n"
+        ],
+        [
+          "Mat Kilau \\(Jawi: [^;]*; lahir ",
+          "Mat Kilau (lahir "
+        ],
+        [
+          ", Jawi: [^;]*; (1865 - 16 Ogos 1970),",
+          "; \\1),"
+        ],
+        [
+          " ?\\((?:[^()\\n]|\\([^()\\n]*\\))*(?:[\\u0590-\\u08FF\\u0900-\\u0DFF\\u0E00-\\u0EFF\\u1000-\\u109F\\u1780-\\u17FF\\u2E80-\\u9FFF\\uA980-\\uA9DF\\uAC00-\\uD7AF\\uFB50-\\uFEFC\\U00020000-\\U0002FFFF]|Jawi|[Nn]ama (?:botani|saintifik)|[Ss]ebutan|loghat|[Bb]ahasa (?!Melayu\\))|Inggeris|pinyin|[Dd]isebut|Cina|Tamil|Sanskrit|Arab:|Pe̍h)(?:[^()\\n]|\\([^()\\n]*\\))*\\)",
+          " "
+        ],
+        [
+          "  +",
+          " "
+        ],
+        [
+          "،",
+          ","
+        ],
+        [
+          "^Silat Silat ",
+          "Silat "
+        ],
+        [
+          "\\( - ",
+          " - "
+        ],
+        [
+          "Srivijayaorang",
+          "Srivijaya, orang"
+        ],
+        [
+          "(?<=[,a-z])\\n\\n(?=[a-z])",
+          " "
+        ],
+        [
+          "(?<=[a-z]{2})\\.(?=[A-Z][a-z])",
+          ". "
+        ],
+        [
+          "  +",
+          " "
+        ],
+        [
+          "^ +",
+          ""
+        ],
+        [
+          " +([,.;:])",
+          "\\1"
+        ],
+        [
+          "\\( *\\)",
+          ""
+        ],
+        [
+          ",(?=[^\\s\\d])",
+          ", "
+        ]
+      ],
+      "append": "Sumber: Wikipedia Bahasa Melayu (https://ms.wikipedia.org/), pengenalan rencana yang disebut, lesen CC BY-SA 4.0."
+    },
+    {
+      "id": "ms-budaya",
+      "level": "B1",
+      "title": "Budaya dan Perayaan",
+      "author": "Wikipedia",
+      "summary": "Short encyclopedia entries on Malaysian culture: shadow puppets, silat, batik and songket, kites and tops, dances, dress, houses and the festivals of the year.",
+      "url": "https://ms.wikipedia.org/",
+      "license": "CC BY-SA 4.0",
+      "tags": [
+        "culture"
+      ],
+      "source": "wikipedia",
+      "pages": [
+        "Bahasa Melayu",
+        "Tulisan Jawi",
+        "Pantun",
+        "Wayang kulit",
+        "Wayang kulit Kelantan",
+        "Silat",
+        "Keris",
+        "Batik",
+        "Songket",
+        "Baju kurung",
+        "Baju Melayu",
+        "Rumah Melayu",
+        "Rumah panjang",
+        "Wau",
+        "Wau bulan",
+        "Gasing",
+        "Congkak",
+        "Sepak takraw",
+        "Kompang",
+        "Gamelan Melayu",
+        "Dikir barat",
+        "Zapin",
+        "Joget",
+        "Ghazal",
+        "Bersanding",
+        "Hari Raya Aidilfitri",
+        "Tahun Baru Cina",
+        "Deepavali",
+        "Hari Gawai",
+        "Pesta Kaamatan"
+      ],
+      "drop": [
+        "[\\u200b\\u200e\\u200f\\u202a-\\u202e\\u2066-\\u2069\\ufeff]",
+        "^Untuk (?:kegunaan|maksud|rencana) lain[^\\n]*\\n?",
+        "^Jenama Maggi[^\\n]*\\n?",
+        " ?\\[\\d+\\]"
+      ],
+      "replace": [
+        [
+          "([^\\n])[ \\t]*\\n(?=[^\\n])",
+          "\\1\\n\\n"
+        ],
+        [
+          "Mat Kilau \\(Jawi: [^;]*; lahir ",
+          "Mat Kilau (lahir "
+        ],
+        [
+          ", Jawi: [^;]*; (1865 - 16 Ogos 1970),",
+          "; \\1),"
+        ],
+        [
+          " ?\\((?:[^()\\n]|\\([^()\\n]*\\))*(?:[\\u0590-\\u08FF\\u0900-\\u0DFF\\u0E00-\\u0EFF\\u1000-\\u109F\\u1780-\\u17FF\\u2E80-\\u9FFF\\uA980-\\uA9DF\\uAC00-\\uD7AF\\uFB50-\\uFEFC\\U00020000-\\U0002FFFF]|Jawi|[Nn]ama (?:botani|saintifik)|[Ss]ebutan|loghat|[Bb]ahasa (?!Melayu\\))|Inggeris|pinyin|[Dd]isebut|Cina|Tamil|Sanskrit|Arab:|Pe̍h)(?:[^()\\n]|\\([^()\\n]*\\))*\\)",
+          " "
+        ],
+        [
+          "  +",
+          " "
+        ],
+        [
+          "،",
+          ","
+        ],
+        [
+          "^Silat Silat ",
+          "Silat "
+        ],
+        [
+          "\\( - ",
+          " - "
+        ],
+        [
+          "Srivijayaorang",
+          "Srivijaya, orang"
+        ],
+        [
+          "(?<=[,a-z])\\n\\n(?=[a-z])",
+          " "
+        ],
+        [
+          "(?<=[a-z]{2})\\.(?=[A-Z][a-z])",
+          ". "
+        ],
+        [
+          "  +",
+          " "
+        ],
+        [
+          "^ +",
+          ""
+        ],
+        [
+          " +([,.;:])",
+          "\\1"
+        ],
+        [
+          "\\( *\\)",
+          ""
+        ],
+        [
+          ",(?=[^\\s\\d])",
+          ", "
+        ]
+      ],
+      "append": "Sumber: Wikipedia Bahasa Melayu (https://ms.wikipedia.org/), pengenalan rencana yang disebut, lesen CC BY-SA 4.0."
+    },
+    {
+      "id": "ms-negeri",
+      "level": "B2",
+      "title": "Negeri dan Bandar",
+      "author": "Wikipedia",
+      "summary": "Encyclopedia entries on Malaysia, its states and cities, and its neighbours Brunei and Singapore.",
+      "url": "https://ms.wikipedia.org/",
+      "license": "CC BY-SA 4.0",
+      "tags": [
+        "travel",
+        "culture"
+      ],
+      "source": "wikipedia",
+      "pages": [
+        "Malaysia",
+        "Semenanjung Malaysia",
+        "Kuala Lumpur",
+        "Menara Berkembar Petronas",
+        "Batu Caves",
+        "Putrajaya",
+        "Selangor",
+        "Melaka",
+        "Negeri Sembilan",
+        "Johor",
+        "Johor Bahru",
+        "Pahang",
+        "Tanah Tinggi Cameron",
+        "Perak",
+        "Ipoh",
+        "Pulau Pinang",
+        "George Town",
+        "Kedah",
+        "Langkawi",
+        "Perlis",
+        "Kelantan",
+        "Kota Bharu",
+        "Terengganu",
+        "Sabah",
+        "Kota Kinabalu",
+        "Labuan",
+        "Sarawak",
+        "Kuching",
+        "Singapura"
+      ],
+      "drop": [
+        "[\\u200b\\u200e\\u200f\\u202a-\\u202e\\u2066-\\u2069\\ufeff]",
+        "^Untuk (?:kegunaan|maksud|rencana) lain[^\\n]*\\n?",
+        "^Jenama Maggi[^\\n]*\\n?",
+        " ?\\[\\d+\\]"
+      ],
+      "replace": [
+        [
+          "([^\\n])[ \\t]*\\n(?=[^\\n])",
+          "\\1\\n\\n"
+        ],
+        [
+          "Mat Kilau \\(Jawi: [^;]*; lahir ",
+          "Mat Kilau (lahir "
+        ],
+        [
+          ", Jawi: [^;]*; (1865 - 16 Ogos 1970),",
+          "; \\1),"
+        ],
+        [
+          " ?\\((?:[^()\\n]|\\([^()\\n]*\\))*(?:[\\u0590-\\u08FF\\u0900-\\u0DFF\\u0E00-\\u0EFF\\u1000-\\u109F\\u1780-\\u17FF\\u2E80-\\u9FFF\\uA980-\\uA9DF\\uAC00-\\uD7AF\\uFB50-\\uFEFC\\U00020000-\\U0002FFFF]|Jawi|[Nn]ama (?:botani|saintifik)|[Ss]ebutan|loghat|[Bb]ahasa (?!Melayu\\))|Inggeris|pinyin|[Dd]isebut|Cina|Tamil|Sanskrit|Arab:|Pe̍h)(?:[^()\\n]|\\([^()\\n]*\\))*\\)",
+          " "
+        ],
+        [
+          "  +",
+          " "
+        ],
+        [
+          "،",
+          ","
+        ],
+        [
+          "^Silat Silat ",
+          "Silat "
+        ],
+        [
+          "\\( - ",
+          " - "
+        ],
+        [
+          "Srivijayaorang",
+          "Srivijaya, orang"
+        ],
+        [
+          "(?<=[,a-z])\\n\\n(?=[a-z])",
+          " "
+        ],
+        [
+          "(?<=[a-z]{2})\\.(?=[A-Z][a-z])",
+          ". "
+        ],
+        [
+          "  +",
+          " "
+        ],
+        [
+          "^ +",
+          ""
+        ],
+        [
+          " +([,.;:])",
+          "\\1"
+        ],
+        [
+          "\\( *\\)",
+          ""
+        ],
+        [
+          ",(?=[^\\s\\d])",
+          ", "
+        ]
+      ],
+      "append": "Sumber: Wikipedia Bahasa Melayu (https://ms.wikipedia.org/), pengenalan rencana yang disebut, lesen CC BY-SA 4.0."
+    },
+    {
+      "id": "ms-sejarah-tokoh",
+      "level": "B2",
+      "title": "Sejarah dan Tokoh",
+      "author": "Wikipedia",
+      "summary": "Encyclopedia entries on the history of Malaysia, from Srivijaya and the Malacca Sultanate to independence, and on its writers, singers and sports heroes.",
+      "url": "https://ms.wikipedia.org/",
+      "license": "CC BY-SA 4.0",
+      "tags": [
+        "history",
+        "nonfiction"
+      ],
+      "source": "wikipedia",
+      "pages": [
+        "Lembah Bujang",
+        "Srivijaya",
+        "Kesultanan Melayu Melaka",
+        "Parameswara",
+        "Tun Perak",
+        "Tun Fatimah",
+        "Kota A Famosa",
+        "Kesultanan Johor",
+        "Negeri-Negeri Selat",
+        "Tanah Melayu British",
+        "Mat Kilau",
+        "Tok Janggut",
+        "Mat Salleh",
+        "Pendudukan Jepun di Tanah Melayu",
+        "Darurat Tanah Melayu",
+        "Rosli Dhobi",
+        "Persekutuan Tanah Melayu",
+        "Tunku Abdul Rahman",
+        "Hari Merdeka",
+        "Hari Malaysia",
+        "Tun Abdul Razak",
+        "Jalur Gemilang",
+        "Negaraku",
+        "Rukun Negara",
+        "Yang di-Pertuan Agong",
+        "Abdullah Munsyi",
+        "Raja Ali Haji",
+        "Za'ba",
+        "Usman Awang",
+        "A. Samad Said",
+        "P. Ramlee",
+        "Sudirman Arshad",
+        "Siti Nurhaliza",
+        "Lee Chong Wei",
+        "Nicol David"
+      ],
+      "drop": [
+        "[\\u200b\\u200e\\u200f\\u202a-\\u202e\\u2066-\\u2069\\ufeff]",
+        "^Untuk (?:kegunaan|maksud|rencana) lain[^\\n]*\\n?",
+        "^Jenama Maggi[^\\n]*\\n?",
+        " ?\\[\\d+\\]"
+      ],
+      "replace": [
+        [
+          "([^\\n])[ \\t]*\\n(?=[^\\n])",
+          "\\1\\n\\n"
+        ],
+        [
+          "Mat Kilau \\(Jawi: [^;]*; lahir ",
+          "Mat Kilau (lahir "
+        ],
+        [
+          ", Jawi: [^;]*; (1865 - 16 Ogos 1970),",
+          "; \\1),"
+        ],
+        [
+          " ?\\((?:[^()\\n]|\\([^()\\n]*\\))*(?:[\\u0590-\\u08FF\\u0900-\\u0DFF\\u0E00-\\u0EFF\\u1000-\\u109F\\u1780-\\u17FF\\u2E80-\\u9FFF\\uA980-\\uA9DF\\uAC00-\\uD7AF\\uFB50-\\uFEFC\\U00020000-\\U0002FFFF]|Jawi|[Nn]ama (?:botani|saintifik)|[Ss]ebutan|loghat|[Bb]ahasa (?!Melayu\\))|Inggeris|pinyin|[Dd]isebut|Cina|Tamil|Sanskrit|Arab:|Pe̍h)(?:[^()\\n]|\\([^()\\n]*\\))*\\)",
+          " "
+        ],
+        [
+          "  +",
+          " "
+        ],
+        [
+          "،",
+          ","
+        ],
+        [
+          "^Silat Silat ",
+          "Silat "
+        ],
+        [
+          "\\( - ",
+          " - "
+        ],
+        [
+          "Srivijayaorang",
+          "Srivijaya, orang"
+        ],
+        [
+          "(?<=[,a-z])\\n\\n(?=[a-z])",
+          " "
+        ],
+        [
+          "(?<=[a-z]{2})\\.(?=[A-Z][a-z])",
+          ". "
+        ],
+        [
+          "  +",
+          " "
+        ],
+        [
+          "^ +",
+          ""
+        ],
+        [
+          " +([,.;:])",
+          "\\1"
+        ],
+        [
+          "\\( *\\)",
+          ""
+        ],
+        [
+          ",(?=[^\\s\\d])",
+          ", "
+        ]
+      ],
+      "append": "Sumber: Wikipedia Bahasa Melayu (https://ms.wikipedia.org/), pengenalan rencana yang disebut, lesen CC BY-SA 4.0."
+    },
+    {
+      "id": "ms-pelayaran-abdullah",
+      "level": "C2",
+      "title": "Kisah Pelayaran Abdullah ke Kelantan",
+      "author": "Abdullah bin Abdul Kadir Munsyi",
+      "summary": "The first part of Munshi Abdullah's account of his 1838 voyage from Singapore to war-torn Kelantan, carrying a letter from the British governor; respelled from the 1893 Leiden edition.",
+      "url": "https://ms.wikisource.org/wiki/Kesah_Pelajaran_Abdoellah",
+      "license": "Public domain",
+      "tags": [
+        "travel",
+        "history",
+        "nonfiction",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Kesah Pelajaran Abdoellah"
+      ],
+      "unwrap": true,
+      "from": "^KESAH PELAJARAN ABDOELLAH\\.$",
+      "to": "^Hata berdjalanlah sahaja sekalijan serta membawa soerat",
+      "drop": [
+        "^(?:\\d\\) [^.\\n]*\\. ?)+\\n*",
+        " ?[¹²³⁴⁵⁶⁷⁸⁹]\\)",
+        "(?<=\\w) \\d\\)(?=[ ,.;])"
+      ],
+      "replace": [
+        [
+          "-\\n\\n+(?:\\d{1,3}\\n\\n+)*",
+          ""
+        ],
+        [
+          "\\n\\n+(?:\\d{1,3}\\n\\n+)+",
+          "\\n\\n"
+        ],
+        [
+          "(?<=[a-z,;])\\n\\n+(?=[A-Za-z])",
+          " "
+        ],
+        [
+          " \\d{1,3}\\n\\n(?=[a-z])",
+          " "
+        ],
+        [
+          "\\bJi kalau\\b",
+          "Jikalau"
+        ],
+        [
+          "\\bbu kannya\\b",
+          "bukannya"
+        ],
+        [
+          "\\bapa bila\\b",
+          "apabila"
+        ],
+        [
+          "\\b(\\w+)- (\\1)",
+          "\\1-\\2"
+        ],
+        [
+          "(\\w)- (\\w)",
+          "\\1\\2"
+        ],
+        [
+          "oew(?=[aeiou])",
+          "u"
+        ],
+        [
+          "Oew(?=[aeiou])",
+          "U"
+        ],
+        [
+          "oe",
+          "u"
+        ],
+        [
+          "Oe",
+          "U"
+        ],
+        [
+          "OE",
+          "U"
+        ],
+        [
+          "dj",
+          "\u0001"
+        ],
+        [
+          "Dj",
+          "\u0002"
+        ],
+        [
+          "DJ",
+          "\u0002"
+        ],
+        [
+          "tj",
+          "c"
+        ],
+        [
+          "Tj",
+          "C"
+        ],
+        [
+          "TJ",
+          "C"
+        ],
+        [
+          "ij(?=[aeiou])",
+          "i"
+        ],
+        [
+          "ch",
+          "kh"
+        ],
+        [
+          "Ch",
+          "Kh"
+        ],
+        [
+          "j",
+          "y"
+        ],
+        [
+          "J",
+          "Y"
+        ],
+        [
+          "\u0001",
+          "j"
+        ],
+        [
+          "\u0002",
+          "J"
+        ],
+        [
+          "[äÄ]",
+          "a"
+        ],
+        [
+          "ï",
+          "i"
+        ],
+        [
+          "ë",
+          "e"
+        ],
+        [
+          "é",
+          "e"
+        ],
+        [
+          "(?<=\\w)ken(?=(?:nya|lah|pun|kah)?\\b)",
+          "kan"
+        ],
+        [
+          "(?<=\\w)pon\\b",
+          "pun"
+        ],
+        [
+          "\\bpon\\b",
+          "pun"
+        ],
+        [
+          "\\baedikit\\b",
+          "sedikit"
+        ],
+        [
+          "\\baegala\\b",
+          "segala"
+        ],
+        [
+          "\\bairopsh\\b",
+          "airopah"
+        ],
+        [
+          "\\bataa\\b",
+          "atas"
+        ],
+        [
+          "\\bbadanaoya\\b",
+          "badannya"
+        ],
+        [
+          "\\bbanyakiah\\b",
+          "banyaklah"
+        ],
+        [
+          "\\bbanyakieh\\b",
+          "banyaklah"
+        ],
+        [
+          "\\bbebasiah\\b",
+          "bebaslah"
+        ],
+        [
+          "\\bbeharve\\b",
+          "beharu"
+        ],
+        [
+          "\\bberhuat\\b",
+          "berbuat"
+        ],
+        [
+          "\\bberjoowal\\b",
+          "berjual"
+        ],
+        [
+          "\\bberobalahlah\\b",
+          "berobahlah"
+        ],
+        [
+          "\\bbertemee\\b",
+          "bertemu"
+        ],
+        [
+          "\\bberviaga\\b",
+          "berniaga"
+        ],
+        [
+          "\\bbijakeana\\b",
+          "bijaksana"
+        ],
+        [
+          "\\bbodob\\b",
+          "bodoh"
+        ],
+        [
+          "\\bbuays\\b",
+          "buaya"
+        ],
+        [
+          "\\bbukanksh\\b",
+          "bukankah"
+        ],
+        [
+          "\\bbukanuya\\b",
+          "bukannya"
+        ],
+        [
+          "\\bbukum\\b",
+          "hukum"
+        ],
+        [
+          "\\bdeugan\\b",
+          "dengan"
+        ],
+        [
+          "\\bdelam\\b",
+          "dalam"
+        ],
+        [
+          "\\bdelamnya\\b",
+          "dalamnya"
+        ],
+        [
+          "\\bdiakapada\\b",
+          "dia kepada"
+        ],
+        [
+          "\\bdiikatuya\\b",
+          "diikatnya"
+        ],
+        [
+          "\\bdisceruhnya\\b",
+          "disuruhnya"
+        ],
+        [
+          "\\bduscen\\b",
+          "dusun"
+        ],
+        [
+          "\\bengkan\\b",
+          "engkau"
+        ],
+        [
+          "\\bSeb ermula\\b",
+          "Sebermula"
+        ],
+        [
+          "\\bgsbab\\b",
+          "sebab"
+        ],
+        [
+          "\\bhegeri\\b",
+          "negeri"
+        ],
+        [
+          "\\bherlayar\\b",
+          "berlayar"
+        ],
+        [
+          "\\bhihat\\b",
+          "lihat"
+        ],
+        [
+          "\\bhuloa\\b",
+          "hulu"
+        ],
+        [
+          "\\biimu\\b",
+          "ilmu"
+        ],
+        [
+          "\\bitcelah\\b",
+          "itulah"
+        ],
+        [
+          "\\bitose\\b",
+          "itu"
+        ],
+        [
+          "\\bites\\b",
+          "itu"
+        ],
+        [
+          "\\bitce\\b",
+          "itu"
+        ],
+        [
+          "\\bitee\\b",
+          "itu"
+        ],
+        [
+          "\\bitoa\\b",
+          "itu"
+        ],
+        [
+          "\\bitos\\b",
+          "itu"
+        ],
+        [
+          "\\bjacehnya\\b",
+          "jauhnya"
+        ],
+        [
+          "\\bjcewal\\b",
+          "jual"
+        ],
+        [
+          "\\bjerenih\\b",
+          "jernih"
+        ],
+        [
+          "\\bjikalan\\b",
+          "jikalau"
+        ],
+        [
+          "\\bjikaleu\\b",
+          "jikalau"
+        ],
+        [
+          "\\bjikelan\\b",
+          "jikalau"
+        ],
+        [
+          "\\bkadcewapun\\b",
+          "kaduapun"
+        ],
+        [
+          "\\bkahidcepannya\\b",
+          "kahidupannya"
+        ],
+        [
+          "\\bkahidospan\\b",
+          "kahidupan"
+        ],
+        [
+          "\\bkaloowar\\b",
+          "kaluar"
+        ],
+        [
+          "\\bkaluarlak\\b",
+          "kaluarlah"
+        ],
+        [
+          "\\bkamuliain\\b",
+          "kamuliaan"
+        ],
+        [
+          "\\bkarajaiinnya\\b",
+          "karajaannya"
+        ],
+        [
+          "\\bkarajain\\b",
+          "karajaan"
+        ],
+        [
+          "\\bkasantausain\\b",
+          "kasantausaan"
+        ],
+        [
+          "\\bkepdanya\\b",
+          "kepadanya"
+        ],
+        [
+          "\\bMake\\b",
+          "Maka"
+        ],
+        [
+          "\\bmariks\\b",
+          "marika"
+        ],
+        [
+          "\\bMeka\\b",
+          "Maka"
+        ],
+        [
+          "\\bmelibat\\b",
+          "melihat"
+        ],
+        [
+          "\\bmenengarkhabar\\b",
+          "menengar khabar"
+        ],
+        [
+          "\\bmenjunjosng\\b",
+          "menjunjung"
+        ],
+        [
+          "\\bmesehi\\b",
+          "masehi"
+        ],
+        [
+          "\\bmnaka\\b",
+          "maka"
+        ],
+        [
+          "\\bmnanis\\b",
+          "manis"
+        ],
+        [
+          "\\bmonganiayai\\b",
+          "menganiayai"
+        ],
+        [
+          "\\bmunurcet\\b",
+          "menurut"
+        ],
+        [
+          "\\bocewang\\b",
+          "uang"
+        ],
+        [
+          "\\bombsk\\b",
+          "ombak"
+        ],
+        [
+          "\\boranpnya\\b",
+          "orangnya"
+        ],
+        [
+          "\\bpekerjadnnya\\b",
+          "pekerjaannya"
+        ],
+        [
+          "\\bpekerjaiin\\b",
+          "pekerjaan"
+        ],
+        [
+          "\\bpekerjain\\b",
+          "pekerjaan"
+        ],
+        [
+          "\\bpenokh\\b",
+          "penuh"
+        ],
+        [
+          "\\bpenosh\\b",
+          "penuh"
+        ],
+        [
+          "\\bpenuhleh\\b",
+          "penuhlah"
+        ],
+        [
+          "\\bperahos\\b",
+          "perahu"
+        ],
+        [
+          "\\bperkakes\\b",
+          "perkakas"
+        ],
+        [
+          "\\bperkatain\\b",
+          "perkataan"
+        ],
+        [
+          "\\bperniagainaya\\b",
+          "perniagaannya"
+        ],
+        [
+          "\\bpergunain\\b",
+          "pergunaan"
+        ],
+        [
+          "\\bpobon\\b",
+          "pohon"
+        ],
+        [
+          "\\bposluh\\b",
+          "puluh"
+        ],
+        [
+          "\\bpulokh\\b",
+          "puluh"
+        ],
+        [
+          "\\breboss\\b",
+          "ribu"
+        ],
+        [
+          "\\bringit\\b",
+          "ringgit"
+        ],
+        [
+          "\\bditu runkanlah\\b",
+          "diturunkanlah"
+        ],
+        [
+          "\\bsabhaya\\b",
+          "sahaya"
+        ],
+        [
+          "\\bsshaya\\b",
+          "sahaya"
+        ],
+        [
+          "\\bsabaya\\b",
+          "sahaya"
+        ],
+        [
+          "\\bsampaileh\\b",
+          "sampailah"
+        ],
+        [
+          "\\bsebuwsh\\b",
+          "sebuah"
+        ],
+        [
+          "\\bsemcewanya\\b",
+          "semuanya"
+        ],
+        [
+          "\\bsepulosh\\b",
+          "sepuluh"
+        ],
+        [
+          "\\bseribos\\b",
+          "seribu"
+        ],
+        [
+          "\\bsesocewatu\\b",
+          "sesuatu"
+        ],
+        [
+          "\\bsescewatu\\b",
+          "sesuatu"
+        ],
+        [
+          "\\bsesunggoshnya\\b",
+          "sesungguhnya"
+        ],
+        [
+          "\\bsitos\\b",
+          "situ"
+        ],
+        [
+          "\\bsostera\\b",
+          "sutera"
+        ],
+        [
+          "\\bssbagainya\\b",
+          "sebagainya"
+        ],
+        [
+          "\\btempusrung\\b",
+          "tempurung"
+        ],
+        [
+          "\\btersembuni\\b",
+          "tersembunyi"
+        ],
+        [
+          "\\btoama\\b",
+          "tuma"
+        ],
+        [
+          "\\burti\\b",
+          "erti"
+        ],
+        [
+          "\\bvegeri\\b",
+          "negeri"
+        ],
+        [
+          "\\bwaktoa\\b",
+          "waktu"
+        ],
+        [
+          "\\byalan\\b",
+          "jalan"
+        ],
+        [
+          "\\byepas\\b",
+          "lepas"
+        ],
+        [
+          "\\btrenggance\\b",
+          "Trengganu"
+        ],
+        [
+          "\\bturunleh\\b",
+          "turunlah"
+        ],
+        [
+          "\\bkali-hatanlah\\b",
+          "kalihatanlah"
+        ],
+        [
+          "\\bpe-rahu\\b",
+          "perahu"
+        ],
+        [
+          "\\bmembu-wang\\b",
+          "membuang"
+        ],
+        [
+          "\\bKemu-dian\\b",
+          "Kemudian"
+        ],
+        [
+          "\\bsemu-wanya\\b",
+          "semuanya"
+        ],
+        [
+          "\\bmem-bayar\\b",
+          "membayar"
+        ],
+        [
+          "\\bterbuang-dengan\\b",
+          "terbuang dengan"
+        ],
+        [
+          "\\bYaki-laki\\b",
+          "laki-laki"
+        ],
+        [
+          "\\bku-litnya\\b",
+          "kulitnya"
+        ],
+        [
+          "\\bkescemba\\b",
+          "kesumba"
+        ],
+        [
+          "\\bden tepung\\b",
+          "dan tepung"
+        ],
+        [
+          "\\bbetingaya\\b",
+          "betingnya"
+        ],
+        [
+          "\\bburoak\\b",
+          "buruk"
+        ],
+        [
+          "\\bie lagi\\b",
+          "ia lagi"
+        ],
+        [
+          "\\bmace\\b",
+          "mau"
+        ],
+        [
+          "\\bgaceh\\b",
+          "sauh"
+        ],
+        [
+          "\\blikat\\b",
+          "lihat"
+        ],
+        [
+          "\\bIalai\\b",
+          "lalai"
+        ],
+        [
+          "\\bYada hitam\\b",
+          "Lada hitam"
+        ],
+        [
+          "\\bKeii\\b",
+          "Kecil"
+        ],
+        [
+          "\\bpulan\\b",
+          "pulau"
+        ],
+        [
+          "\\bkapada(?=(?:nya|lah)?\\b)",
+          "kepada"
+        ],
+        [
+          "ḥ",
+          "h"
+        ],
+        [
+          "([.,;:!?])(?=[A-Za-z])",
+          "\\1 "
+        ],
+        [
+          "\\bKapada\\b",
+          "Kepada"
+        ],
+        [
+          "\\bka\\b",
+          "ke"
+        ],
+        [
+          "„|,,",
+          "“"
+        ],
+        [
+          "  +",
+          " "
+        ]
+      ],
+      "append": "Sumber: Wikisumber (https://ms.wikisource.org/wiki/Kesah_Pelajaran_Abdoellah), daripada edisi Leiden 1893 (E. J. Brill), ejaan disesuaikan dengan ejaan Rumi sekarang. Karya domain awam."
+    }
+  ]
+}
