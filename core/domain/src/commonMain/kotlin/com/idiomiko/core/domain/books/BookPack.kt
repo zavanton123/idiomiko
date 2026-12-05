@@ -254,6 +254,14 @@ object BookPacks {
             downloadSize = 777_746,
         ),
         BookPack(
+            id = "books-hi",
+            languageCode = "hi",
+            title = "Hindi",
+            summary = "Authentic texts from B1 to C2: a children's fairy tale, Wikipedia reads on India, the stories and the novel Nirmala of Premchand, Jaishankar Prasad's stories, Bharatendu's comic play and a thriller by Devaki Nandan Khatri.",
+            url = "$BASE_URL/books-hi.sqlite.gzip",
+            downloadSize = 675_811,
+        ),
+        BookPack(
             id = "books-hr",
             languageCode = "hr",
             title = "Croatian",
