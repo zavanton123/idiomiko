@@ -36,6 +36,9 @@ import com.idiomiko.core.data.export.readable.ExportDecks
 import com.idiomiko.core.data.export.readable.ReadableExportRepositoryImpl
 import com.idiomiko.core.data.bookpack.BookPackRepository
 import com.idiomiko.core.data.coursepack.CoursePackRepository
+import com.idiomiko.core.data.coursepack.PicturePackRepository
+import com.idiomiko.core.domain.courses.PictureService
+import com.idiomiko.core.domain.courses.PictureStore
 import com.idiomiko.core.data.db.DatabaseProvider
 import com.idiomiko.core.data.dictionary.DictionaryDatabaseProvider
 import com.idiomiko.core.data.dictionary.DictionaryDownloader
@@ -334,7 +337,9 @@ val dataModule: Module = module {
     single { CourseService(get(), get(), get(), get(), get()) }
     single { CourseKnowledge(get(), get()) }
     single { LessonSummaries(get(), get(), get()) }
-    single { CoursePackService(get(), get(), get()) }
+    single<PictureStore> { PicturePackRepository(get()) }
+    single { PictureService(get()) }
+    single { CoursePackService(get(), get(), get(), get()) }
     single<PlaylistRepository> { PlaylistRepositoryImpl(get()) }
     single { ListeningTime(get()) }
     single { PlaylistService(get(), get(), get(), get()) }

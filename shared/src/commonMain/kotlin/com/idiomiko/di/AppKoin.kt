@@ -33,6 +33,7 @@ private val appModule = module {
             get(), get(), get(), get(), get(), get(), get(), get(), get(), get(), get(), getOrNull(), getOrNull(), getOrNull(), getOrNull(),
             // Only the desktop app has a command-line tool.
             commandLineSetup = getOrNull<CommandLineTool>()?.let { CommandLineSetup(it, get()) },
+            pictures = getOrNull(),
         )
     }
 }

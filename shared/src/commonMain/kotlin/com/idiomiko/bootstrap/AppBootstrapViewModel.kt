@@ -16,6 +16,8 @@ import com.idiomiko.core.domain.account.AccountRepository
 import com.idiomiko.core.domain.service.LearningTranslations
 import com.idiomiko.core.domain.service.LearningLanguageService
 import com.idiomiko.core.domain.courses.CoursePackService
+import com.idiomiko.core.domain.courses.PictureService
+import com.idiomiko.core.domain.dictionary.PackState
 import com.idiomiko.core.domain.books.BookPackService
 import com.idiomiko.core.domain.courses.CourseService
 import kotlinx.coroutines.CancellationException
@@ -59,6 +61,8 @@ class AppBootstrapViewModel(
     private val accounts: AccountRepository? = null,
     /** On the desktop, puts the `idiomiko` command on the PATH the first time the installed app runs. */
     private val commandLineSetup: CommandLineSetup? = null,
+    /** The courses' photos, fetched for the course packs installed before pictures existed. */
+    private val pictures: PictureService? = null,
 ) : ViewModel() {
 
     private val _state = MutableStateFlow<BootstrapState>(BootstrapState.Loading)
@@ -80,6 +84,7 @@ class AppBootstrapViewModel(
                 emptyExceptions?.migrate()
                 _state.value = BootstrapState.Ready
                 commandLineSetup?.let { viewModelScope.launch { setUpCommandLine(it) } }
+                pictures?.let { viewModelScope.launch { fetchPictures(it) } }
                 bookStats.refreshAll()
                 dictionaries.refresh()
                 translationLanguages.start(viewModelScope)
@@ -92,6 +97,10 @@ class AppBootstrapViewModel(
                 _state.value = BootstrapState.Failed(e.message ?: e.toString())
             }
         }
+    }
+
+    private suspend fun fetchPictures(pictures: PictureService) {
+        coursePacks.packs.value.filter { it.state is PackState.Installed }.forEach { pictures.ensureInstalled(it.pack.languageCode) }
     }
 
     /** Failures are only logged: the command is a convenience, and the app asks nothing about it. */

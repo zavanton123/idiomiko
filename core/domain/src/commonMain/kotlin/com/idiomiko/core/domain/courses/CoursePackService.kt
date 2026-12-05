@@ -12,7 +12,13 @@ import kotlinx.coroutines.flow.update
  * every language it teaches; removing deletes them again, with the texts read from their lessons.
  * Both are noted in [choices], for the account's other devices to follow.
  */
-class CoursePackService(private val store: CoursePackStore, private val courses: CourseService, private val choices: PackChoices? = null) {
+class CoursePackService(
+    private val store: CoursePackStore,
+    private val courses: CourseService,
+    private val choices: PackChoices? = null,
+    /** The courses' photos, which come and go with their pack. */
+    private val pictures: PictureService? = null,
+) {
     private val _packs = MutableStateFlow(CoursePacks.all.map { CoursePackStatus(it, PackState.NotInstalled) })
 
     /** Every known pack with its current state, in catalog order. */
@@ -50,6 +56,7 @@ class CoursePackService(private val store: CoursePackStore, private val courses:
             courses.seedSamples()
             setState(pack, PackState.Installed(store.installedSize(pack) ?: 0))
             choices?.chose(PackChoices.coursePack(pack.id), installed = true)
+            pictures?.ensureInstalled(pack.languageCode)
         } catch (e: Exception) {
             setState(pack, PackState.Failed(e.message ?: "Download failed"))
         }
@@ -63,6 +70,7 @@ class CoursePackService(private val store: CoursePackStore, private val courses:
         // The database's own sample courses too, which outlive the file in a restored backup.
         courses.removeSamples(store.courseIds(pack) + courses.sampleCourseIds(pack.languageCode))
         store.remove(pack)
+        pictures?.remove(pack.languageCode)
         setState(pack, PackState.NotInstalled)
         if (everywhere) choices?.chose(PackChoices.coursePack(pack.id), installed = false)
     }

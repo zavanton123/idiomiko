@@ -1,0 +1,27 @@
+-- A downloaded picture pack, read only: the photos of one language's courses, written by
+-- tools/build_pictures.py. It lives with the course packs, at the same format.
+CREATE TABLE pictures (
+    scene TEXT NOT NULL PRIMARY KEY,
+    -- A WebP photo, about 480 pixels wide.
+    image BLOB NOT NULL,
+    title TEXT NOT NULL,
+    author TEXT NOT NULL,
+    license TEXT NOT NULL,
+    license_url TEXT NOT NULL,
+    source_url TEXT NOT NULL
+);
+
+-- The scene of each course and lesson id.
+CREATE TABLE picture_items (
+    item_id TEXT NOT NULL PRIMARY KEY,
+    scene TEXT NOT NULL
+);
+
+selectPictureItems:
+SELECT item_id, scene FROM picture_items;
+
+selectPictureImages:
+SELECT scene, image FROM pictures;
+
+selectPictureCredits:
+SELECT title, author, license, license_url, source_url FROM pictures;
