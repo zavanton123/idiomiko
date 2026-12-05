@@ -518,6 +518,14 @@ object BookPacks {
             downloadSize = 946_034,
         ),
         BookPack(
+            id = "books-si",
+            languageCode = "si",
+            title = "Sinhala",
+            summary = "Authentic Sinhala from B1 to C2: Wikipedia reads on Sri Lanka, and ten novels by Piyadasa Sirisena, from Jayatissa and Roslin to the cases of the detective Vikramapala.",
+            url = "$BASE_URL/books-si.sqlite.gzip",
+            downloadSize = 1_369_468,
+        ),
+        BookPack(
             id = "books-sk",
             languageCode = "sk",
             title = "Slovak",
