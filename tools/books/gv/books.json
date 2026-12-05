@@ -1,0 +1,340 @@
+{
+  "language": "gv",
+  "books": [
+    {
+      "id": "gv-skeealyn-aesop",
+      "level": "B1",
+      "title": "Skeealyn Æsop",
+      "author": "Edward Faragher",
+      "summary": "Twenty-five of Aesop's fables told in Manx by Ned Beg Hom Ruy, the Cregneish fisherman-poet, from the 1901 Examiner edition.",
+      "url": "https://wikisource.org/wiki/Skeealyn_Aesop",
+      "license": "Public domain",
+      "tags": [
+        "fables",
+        "classic"
+      ],
+      "source": "wikisource",
+      "site": "wikisource.org",
+      "pages": [
+        "Skeealyn Aesop"
+      ],
+      "unwrap": true,
+      "from": "^Yn lion as yn lugh",
+      "to": "^This page contains an image",
+      "drop": [
+        "^THE [^\\n]*\\n[\\s\\S]*?(?=^(?:YN|NY) |\\Z)",
+        " ?\\(illegible text\\)"
+      ],
+      "replace": [
+        [
+          "(?<=[a-z,;'])\\n\\n(?=[a-z])",
+          " "
+        ],
+        [
+          "\\AYn lion as yn lugh$",
+          "YN LION AS YN LUGH."
+        ],
+        [
+          "^Vn lughthie",
+          "Yn lughthie"
+        ],
+        [
+          "^YN TORTOISE AS TN URLEY",
+          "YN TORTOISE AS YN URLEY"
+        ],
+        [
+          "\\bLnrg\\b",
+          "Lurg"
+        ],
+        [
+          "\\bharriah\\b",
+          "harrish"
+        ],
+        [
+          "\\blioriah\\b",
+          "liorish"
+        ],
+        [
+          "\\bavns\\b",
+          "ayns"
+        ],
+        [
+          "\\bren eb\\b",
+          "ren eh"
+        ],
+        [
+          "\\bunnanc\\b",
+          "unnane"
+        ],
+        [
+          "\\bcurrrit\\b",
+          "currit"
+        ],
+        [
+          "\\btortoisu\\b",
+          "tortoise"
+        ],
+        [
+          "ny lurg shell haink",
+          "ny lurg shen haink"
+        ],
+        [
+          "dooyrt yn moddey-oaldey,\" ta",
+          "dooyrt yn moddey-oaldey, \"ta"
+        ],
+        [
+          "  +",
+          " "
+        ]
+      ]
+    },
+    {
+      "id": "gv-ellan-vannin",
+      "level": "B1",
+      "title": "Ellan Vannin",
+      "author": "Wikipedia",
+      "summary": "The Isle of Man in Manx Wikipedia articles: the island and its towns, Snaefell and the Laxey Wheel, its railways, and Tynwald Day at St John's.",
+      "url": "https://gv.wikipedia.org/wiki/Mannin",
+      "license": "CC BY-SA 4.0",
+      "tags": [
+        "nonfiction",
+        "travel",
+        "culture"
+      ],
+      "source": "wikipedia",
+      "full": true,
+      "pages": [
+        "Mannin",
+        "Doolish",
+        "Purt ny h-Inshey",
+        "Rhumsaa",
+        "Laksaa",
+        "Purt Çhiarn",
+        "Purt le Moirrey",
+        "Balley Chashtal",
+        "Creneash",
+        "Sniaul",
+        "Skeerey Maghal",
+        "Tinvaal",
+        "Cronk Keeill Eoin",
+        "Stashoonyn Raad-Yiarn Vannin"
+      ],
+      "drop": [
+        "^Cummaltee ard-ghooagh$[\\s\\S]*?(?=^Artyn elley$)",
+        "^Ta [^\\n]* F\\.C\\. cloie[^\\n]*\\n",
+        "^Rolley Captanyn Skyll Maghal$[\\s\\S]*?(?=^Imraaghyn$)",
+        "^(?:== )?(?:Jeeagh er neesht|Imraaghyn|Kianglaghyn magh|Kianglaghyn mooie|Noteyn|Notyn|Obbraghyn|Lioaryn|Galleree|Screeuyn moyllee|Artyn elley|=== Teksyn ymmydoil ===|Jallooyn jeh napinyn grainnit Hop-tu-naa)(?: ==)?$[\\s\\S]*?(?=^(?:Mannin|Doolish|Purt\\ ny\\ h\\-Inshey|Rhumsaa|Laksaa|Purt\\ Çhiarn|Purt\\ le\\ Moirrey|Balley\\ Chashtal|Creneash|Sniaul|Skeerey\\ Maghal|Tinvaal|Cronk\\ Keeill\\ Eoin|Stashoonyn\\ Raad\\-Yiarn\\ Vannin)\\n\\n[^\\n]{60,}|\\Z)",
+        "^Son ny smoo fys jeeagh-shiu er:.*\\n",
+        "^Clowan:.*\\n",
+        "^\\[\\[.*\\n",
+        "\\s*\\[[^\\]\\n]*[ˈɯɲɨʲṽɬṃṇŋʁõɛəɑːˠʊ][^\\]\\n]*\\]",
+        " ?\\(graït: /[^/\\n]*/\\)",
+        " ?/[^/\\n]*[ˈːɡʊɔɪ][^/\\n]*/"
+      ],
+      "replace": [
+        [
+          "\\[([^\\]\\n]+)\\] Error: \\{\\{Lang\\}\\}: text has italic markup \\(help\\)",
+          "\\1"
+        ],
+        [
+          "^=+ (.*?) =+$",
+          "\\1"
+        ],
+        [
+          "  +",
+          " "
+        ],
+        [
+          " +([.,;])",
+          "\\1"
+        ],
+        [
+          "\\.\\.(?!\\.)",
+          "."
+        ]
+      ],
+      "append": "Veih Wikipedia ayns Gaelg (https://gv.wikipedia.org/), ny h-artyn enmyssit; CC BY-SA 4.0."
+    },
+    {
+      "id": "gv-cultoor-vannin",
+      "level": "B1",
+      "title": "Cultoor Vannin",
+      "author": "Wikipedia",
+      "summary": "Manx customs and culture from Manx Wikipedia: Hop-tu-Naa, Halloween and Christmas, music and dance, the giant Finn MacCooil, and the explorer William Gill.",
+      "url": "https://gv.wikipedia.org/wiki/Hop-tu-Naa",
+      "license": "CC BY-SA 4.0",
+      "tags": [
+        "nonfiction",
+        "culture",
+        "legends"
+      ],
+      "source": "wikipedia",
+      "full": true,
+      "pages": [
+        "Hop-tu-Naa",
+        "Oie Houney",
+        "Yn Nollick",
+        "Kiaull Vannin",
+        "Yn Chruinnaght",
+        "Mona Douglas",
+        "Finn Mac Cooil",
+        "William Gill (marrinagh)"
+      ],
+      "drop": [
+        "^\\[\\n\\(Loayrt\\)[\\s\\S]*?Trol-la-laa\\.\\n\\n?(?=== Imraaghyn|Imraaghyn)",
+        "^(?:== )?(?:Jeeagh er neesht|Imraaghyn|Kianglaghyn magh|Kianglaghyn mooie|Noteyn|Notyn|Obbraghyn|Lioaryn|Galleree|Screeuyn moyllee|Artyn elley|=== Teksyn ymmydoil ===|Jallooyn jeh napinyn grainnit Hop-tu-naa)(?: ==)?$[\\s\\S]*?(?=^(?:Hop\\-tu\\-Naa|Oie\\ Houney|Yn\\ Nollick|Kiaull\\ Vannin|Yn\\ Chruinnaght|Mona\\ Douglas|Finn\\ Mac\\ Cooil|William\\ Gill\\ \\(marrinagh\\))\\n\\n[^\\n]{60,}|\\Z)",
+        "^Son ny smoo fys jeeagh-shiu er:.*\\n",
+        "^Clowan:.*\\n",
+        "^\\[\\[.*\\n",
+        "\\s*\\[[^\\]\\n]*[ˈɯɲɨʲṽɬṃṇŋʁõɛəɑːˠʊ][^\\]\\n]*\\]",
+        " ?\\(graït: /[^/\\n]*/\\)",
+        " ?/[^/\\n]*[ˈːɡʊɔɪ][^/\\n]*/"
+      ],
+      "replace": [
+        [
+          "\\[([^\\]\\n]+)\\] Error: \\{\\{Lang\\}\\}: text has italic markup \\(help\\)",
+          "\\1"
+        ],
+        [
+          "^=+ (.*?) =+$",
+          "\\1"
+        ],
+        [
+          "  +",
+          " "
+        ],
+        [
+          " +([.,;])",
+          "\\1"
+        ],
+        [
+          "\\.\\.(?!\\.)",
+          "."
+        ]
+      ],
+      "append": "Veih Wikipedia ayns Gaelg (https://gv.wikipedia.org/), ny h-artyn enmyssit; CC BY-SA 4.0."
+    },
+    {
+      "id": "gv-shennaghys-gaelg",
+      "level": "B2",
+      "title": "Shennaghys Vannin as y Ghaelg",
+      "author": "Wikipedia",
+      "summary": "The history of the Isle of Man and of the Manx language, from the Norse king Godred Crovan to Ned Maddrell and the revival, in Manx Wikipedia articles.",
+      "url": "https://gv.wikipedia.org/wiki/Shennaghys_Vannin",
+      "license": "CC BY-SA 4.0",
+      "tags": [
+        "nonfiction",
+        "history",
+        "culture"
+      ],
+      "source": "wikipedia",
+      "full": true,
+      "pages": [
+        "Shennaghys Vannin",
+        "Gorree Crovan",
+        "Illiam Dhone",
+        "Lhiass-chiannoort Vannin",
+        "Gaelg",
+        "Ned Maddrell",
+        "Edward Faragher",
+        "Aavioghey ny Gaelgey",
+        "Brian Stowell",
+        "Mooinjer Veggey"
+      ],
+      "drop": [
+        "^Çhengoaylleeaght y Ghaelg$[\\s\\S]*?(?=^Ned Maddrell\\n\\n)",
+        "^throw off apathy[^\\n]*\\n",
+        "^(?:== )?(?:Jeeagh er neesht|Imraaghyn|Kianglaghyn magh|Kianglaghyn mooie|Noteyn|Notyn|Obbraghyn|Lioaryn|Galleree|Screeuyn moyllee|Artyn elley|=== Teksyn ymmydoil ===|Jallooyn jeh napinyn grainnit Hop-tu-naa)(?: ==)?$[\\s\\S]*?(?=^(?:Shennaghys\\ Vannin|Gorree\\ Crovan|Illiam\\ Dhone|Lhiass\\-chiannoort\\ Vannin|Gaelg|Ned\\ Maddrell|Edward\\ Faragher|Aavioghey\\ ny\\ Gaelgey|Brian\\ Stowell|Mooinjer\\ Veggey)\\n\\n[^\\n]{60,}|\\Z)",
+        "^Son ny smoo fys jeeagh-shiu er:.*\\n",
+        "^Clowan:.*\\n",
+        "^\\[\\[.*\\n",
+        "\\s*\\[[^\\]\\n]*[ˈɯɲɨʲṽɬṃṇŋʁõɛəɑːˠʊ][^\\]\\n]*\\]",
+        " ?\\(graït: /[^/\\n]*/\\)",
+        " ?/[^/\\n]*[ˈːɡʊɔɪ][^/\\n]*/"
+      ],
+      "replace": [
+        [
+          "\\[([^\\]\\n]+)\\] Error: \\{\\{Lang\\}\\}: text has italic markup \\(help\\)",
+          "\\1"
+        ],
+        [
+          "^=+ (.*?) =+$",
+          "\\1"
+        ],
+        [
+          "  +",
+          " "
+        ],
+        [
+          " +([.,;])",
+          "\\1"
+        ],
+        [
+          "\\.\\.(?!\\.)",
+          "."
+        ]
+      ],
+      "append": "Veih Wikipedia ayns Gaelg (https://gv.wikipedia.org/), ny h-artyn enmyssit; CC BY-SA 4.0."
+    },
+    {
+      "id": "gv-chengaghyn-celtiagh",
+      "level": "B2",
+      "title": "Ny çhengaghyn Celtiagh",
+      "author": "Wikipedia",
+      "summary": "Manx Wikipedia on the Isle of Man's Celtic cousins: Irish, Welsh and Wales, Cornish and Breton, and the scholar Edward Lhuyd who first compared them.",
+      "url": "https://gv.wikipedia.org/wiki/Yernish",
+      "license": "CC BY-SA 4.0",
+      "tags": [
+        "nonfiction",
+        "culture",
+        "history"
+      ],
+      "source": "wikipedia",
+      "full": true,
+      "pages": [
+        "Yernish",
+        "Bretnish",
+        "Bretyn",
+        "Cornish",
+        "Britaanish",
+        "Edward Lhuyd"
+      ],
+      "drop": [
+        "^Grammeydys$[\\s\\S]*?(?=^Bretnish\\n\\n)",
+        "^Çhengoaylleeaght y Vretnish$[\\s\\S]*?(?=^Bretyn\\n\\n)",
+        "^Sheeanaghtys as sheeanchoryssaghtys$[\\s\\S]*?(?=^Britaanish\\n\\n)",
+        "^Sheeanaghtys$[\\s\\S]*?(?=^Edward Lhuyd\\n\\n)",
+        "^(?:== )?(?:Jeeagh er neesht|Imraaghyn|Kianglaghyn magh|Kianglaghyn mooie|Noteyn|Notyn|Obbraghyn|Lioaryn|Galleree|Screeuyn moyllee|Artyn elley|=== Teksyn ymmydoil ===|Jallooyn jeh napinyn grainnit Hop-tu-naa)(?: ==)?$[\\s\\S]*?(?=^(?:Yernish|Bretnish|Bretyn|Cornish|Britaanish|Edward\\ Lhuyd)\\n\\n[^\\n]{60,}|\\Z)",
+        "^Son ny smoo fys jeeagh-shiu er:.*\\n",
+        "^Clowan:.*\\n",
+        "^\\[\\[.*\\n",
+        "\\s*\\[[^\\]\\n]*[ˈɯɲɨʲṽɬṃṇŋʁõɛəɑːˠʊ][^\\]\\n]*\\]",
+        " ?\\(graït: /[^/\\n]*/\\)",
+        " ?/[^/\\n]*[ˈːɡʊɔɪ][^/\\n]*/"
+      ],
+      "replace": [
+        [
+          "\\[([^\\]\\n]+)\\] Error: \\{\\{Lang\\}\\}: text has italic markup \\(help\\)",
+          "\\1"
+        ],
+        [
+          "^=+ (.*?) =+$",
+          "\\1"
+        ],
+        [
+          "  +",
+          " "
+        ],
+        [
+          " +([.,;])",
+          "\\1"
+        ],
+        [
+          "\\.\\.(?!\\.)",
+          "."
+        ]
+      ],
+      "append": "Veih Wikipedia ayns Gaelg (https://gv.wikipedia.org/), ny h-artyn enmyssit; CC BY-SA 4.0."
+    }
+  ]
+}

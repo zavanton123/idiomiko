@@ -262,6 +262,14 @@ object BookPacks {
             downloadSize = 1_986_459,
         ),
         BookPack(
+            id = "books-gv",
+            languageCode = "gv",
+            title = "Manx",
+            summary = "Manx from B1 to B2: Aesop's fables told by the Cregneish fisherman-poet Ned Beg Hom Ruy, and Wikipedia reads on the Isle of Man, its customs, its history and the Manx language revival.",
+            url = "$BASE_URL/books-gv.sqlite.gzip",
+            downloadSize = 81_870,
+        ),
+        BookPack(
             id = "books-ha",
             languageCode = "ha",
             title = "Hausa",
