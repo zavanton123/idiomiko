@@ -62,6 +62,14 @@ object BookPacks {
             downloadSize = 566_566,
         ),
         BookPack(
+            id = "books-be",
+            languageCode = "be",
+            title = "Belarusian",
+            summary = "Classic Belarusian texts from A2 to C2: folk tales, Andersen in Lastouski's translation, Kupala's comedy Paulinka, and the stories and novels of Biadulia, Haretski, Chorny and Jadvihin Sh.",
+            url = "$BASE_URL/books-be.sqlite.gzip",
+            downloadSize = 842_809,
+        ),
+        BookPack(
             id = "books-bg",
             languageCode = "bg",
             title = "Bulgarian",
