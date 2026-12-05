@@ -1,0 +1,1618 @@
+{
+  "language": "uz",
+  "books": [
+    {
+      "id": "uz-bolalar-hikoyalari",
+      "level": "B1",
+      "title": "Bolalar uchun hikoyalar",
+      "author": "Munavvarqori Abdurashidxonov, Abdurauf Fitrat, Mahmudxoʻja Behbudiy",
+      "summary": "Short moral stories for children from the school readers and papers of the Jadid reformers, 1914–1917.",
+      "url": "https://wikisource.org/wiki/Author%3AMunavvarqori_Abdurashidxon_o%CA%BBg%CA%BBli",
+      "license": "Public domain",
+      "tags": [
+        "children",
+        "short stories",
+        "classic"
+      ],
+      "source": "wikisource",
+      "site": "wikisource.org",
+      "pages": [
+        "Tug‘ishganlik sevgisi",
+        "Devpechak",
+        "Qanday qullik tushdi?",
+        "Musulmon sevgisi",
+        "Bir a’mo bolaning hasrati",
+        "Bizda hamiyat"
+      ],
+      "drop": [
+        "^Muharram$\\n",
+        "^«Sadoyi Turkiston» №58.*$",
+        "^«Oyna» j\\., 1914.*$",
+        "^Abdurauf Fitrat$\\n",
+        "^“O.?qi” kitobi, Boku, 1917 yil$"
+      ],
+      "replace": [
+        [
+          "&#039;",
+          "'"
+        ],
+        [
+          "­",
+          ""
+        ],
+        [
+          "([Oo])‘’",
+          "\\1ʻ"
+        ],
+        [
+          "([Oo])‘(?=[\\s.,…!?;:»)-]|$)",
+          "\\1ʻ"
+        ],
+        [
+          "([Gg])[‘’'`ʼ′]",
+          "\\1ʻ"
+        ],
+        [
+          "([Oo])[‘’'`ʼ′](?=[A-Za-zʻ])",
+          "\\1ʻ"
+        ],
+        [
+          "(?<=[A-Za-z])[‘’'`′](?=[A-Za-z])",
+          "ʼ"
+        ],
+        [
+          "(?<=[A-Za-z])ʻ(?=[A-Za-z])(?<![OoGg]ʻ)",
+          "ʼ"
+        ],
+        [
+          "(?<=[A-Za-z])[’'](?=[ ,.;:!?-]|$)",
+          "ʼ"
+        ],
+        [
+          "Sh(?=[ʻʼ]?[A-Z])",
+          "SH"
+        ],
+        [
+          "(?<=[A-Zʻʼ])Sh(?![a-z])",
+          "SH"
+        ],
+        [
+          "Ch(?=[ʻʼ]?[A-Z])",
+          "CH"
+        ],
+        [
+          "(?<=[A-Zʻʼ])Ch(?![a-z])",
+          "CH"
+        ],
+        [
+          "Yo(?=[ʻʼ]?[A-Z])",
+          "YO"
+        ],
+        [
+          "(?<=[A-Zʻʼ])Yo(?![a-z])",
+          "YO"
+        ],
+        [
+          "Yu(?=[ʻʼ]?[A-Z])",
+          "YU"
+        ],
+        [
+          "(?<=[A-Zʻʼ])Yu(?![a-z])",
+          "YU"
+        ],
+        [
+          "Ya(?=[ʻʼ]?[A-Z])",
+          "YA"
+        ],
+        [
+          "(?<=[A-Zʻʼ])Ya(?![a-z])",
+          "YA"
+        ],
+        [
+          "Ye(?=[ʻʼ]?[A-Z])",
+          "YE"
+        ],
+        [
+          "(?<=[A-Zʻʼ])Ye(?![a-z])",
+          "YE"
+        ],
+        [
+          "\\bchi-qib\\b",
+          "chiqib"
+        ],
+        [
+          "\\bkir-di\\b",
+          "kirdi"
+        ],
+        [
+          "\\bin-sonlarning\\b",
+          "insonlarning"
+        ],
+        [
+          "\\bhamiyat-siz\\b",
+          "hamiyatsiz"
+        ],
+        [
+          "\\bmil-latning\\b",
+          "millatning"
+        ],
+        [
+          "\\bOta-si\\b",
+          "Otasi"
+        ],
+        [
+          "\\bIoʻq\\b",
+          "Yoʻq"
+        ],
+        [
+          "\\.(?=[A-Z])",
+          ". "
+        ],
+        [
+          "—(?=[A-Z])",
+          "— "
+        ],
+        [
+          "\\bUriklarning\\b",
+          "Oʻriklarning"
+        ],
+        [
+          "\\bOgochga\\b",
+          "Ogʻochga"
+        ],
+        [
+          "Bizlar ham ittifoq birlan har birimiz har tarafgʻa,\\n\\nA\\. afandini",
+          "Bizlar ham ittifoq birlan har birimiz har tarafgʻa, A. afandini"
+        ]
+      ],
+      "append": "Manba: Vikimanba (https://wikisource.org/wiki/Category:O‘zbek). Jamoat mulki boʻlgan asarlar."
+    },
+    {
+      "id": "uz-ozbekiston-haqida",
+      "level": "B2",
+      "title": "Oʻzbekiston haqida",
+      "author": "Vikipediya",
+      "summary": "Encyclopedia introductions to Uzbek food, customs and nature, its old cities and monuments, and the scholars, rulers and poets of its past.",
+      "url": "https://uz.wikipedia.org/",
+      "license": "CC BY-SA 4.0",
+      "tags": [
+        "culture",
+        "travel",
+        "history",
+        "nature",
+        "nonfiction"
+      ],
+      "source": "wikipedia",
+      "replace": [
+        [
+          "&#039;",
+          "'"
+        ],
+        [
+          "­",
+          ""
+        ],
+        [
+          "([Oo])‘’",
+          "\\1ʻ"
+        ],
+        [
+          "([Oo])‘(?=[\\s.,…!?;:»)-]|$)",
+          "\\1ʻ"
+        ],
+        [
+          "([Gg])[‘’'`ʼ′]",
+          "\\1ʻ"
+        ],
+        [
+          "([Oo])[‘’'`ʼ′](?=[A-Za-zʻ])",
+          "\\1ʻ"
+        ],
+        [
+          "(?<=[A-Za-z])[‘’'`′](?=[A-Za-z])",
+          "ʼ"
+        ],
+        [
+          "(?<=[A-Za-z])ʻ(?=[A-Za-z])(?<![OoGg]ʻ)",
+          "ʼ"
+        ],
+        [
+          "(?<=[A-Za-z])[’'](?=[ ,.;:!?-]|$)",
+          "ʼ"
+        ],
+        [
+          "Sh(?=[ʻʼ]?[A-Z])",
+          "SH"
+        ],
+        [
+          "(?<=[A-Zʻʼ])Sh(?![a-z])",
+          "SH"
+        ],
+        [
+          "Ch(?=[ʻʼ]?[A-Z])",
+          "CH"
+        ],
+        [
+          "(?<=[A-Zʻʼ])Ch(?![a-z])",
+          "CH"
+        ],
+        [
+          "Yo(?=[ʻʼ]?[A-Z])",
+          "YO"
+        ],
+        [
+          "(?<=[A-Zʻʼ])Yo(?![a-z])",
+          "YO"
+        ],
+        [
+          "Yu(?=[ʻʼ]?[A-Z])",
+          "YU"
+        ],
+        [
+          "(?<=[A-Zʻʼ])Yu(?![a-z])",
+          "YU"
+        ],
+        [
+          "Ya(?=[ʻʼ]?[A-Z])",
+          "YA"
+        ],
+        [
+          "(?<=[A-Zʻʼ])Ya(?![a-z])",
+          "YA"
+        ],
+        [
+          "Ye(?=[ʻʼ]?[A-Z])",
+          "YE"
+        ],
+        [
+          "(?<=[A-Zʻʼ])Ye(?![a-z])",
+          "YE"
+        ],
+        [
+          "\\b(aso|chor|na|po|sat)-(san|vachilik|tijasida|syolkasida|hi)\\b",
+          "\\1\\2"
+        ]
+      ],
+      "pages": [
+        "Non",
+        "Palov",
+        "Halim",
+        "Choyxona",
+        "Navroʻz",
+        "Mahalla",
+        "Kurash",
+        "Afandi",
+        "Alpomish",
+        "Fargʻona vodiysi",
+        "Amudaryo",
+        "Orol dengizi",
+        "Chorvoq suv ombori",
+        "Jayron",
+        "Qor qoploni",
+        "Xongul",
+        "Toshkent",
+        "Samarqand",
+        "Buxoro",
+        "Xiva",
+        "Shahrisabz",
+        "Fargʻona",
+        "Qoʻqon",
+        "Nukus",
+        "Registon",
+        "Ichan qalʼa",
+        "Shohizinda",
+        "Minorai Kalon",
+        "Bibixonim jome masjidi",
+        "Al-Xorazmiy",
+        "Abu Rayhon Beruniy",
+        "Abu Ali ibn Sino",
+        "Imom al-Buxoriy",
+        "Amir Temur",
+        "Temuriylar",
+        "Mirzo Ulugʻbek",
+        "Alisher Navoiy",
+        "Bobur",
+        "Buyuk Ipak yoʻli"
+      ],
+      "drop": [
+        "^Vikipediyada ismi Alisher.*$",
+        "^Hozirgi kunda, mustaqil Oʻzbekiston poytaxti sifatida[\\s\\S]*?koʻpchilikni tashkil qiladi\\. ",
+        "\\(Siz ham Xivaga[^)\\n]*\\)?.*$",
+        "\\[manba kerak\\]",
+        "alpomishning suyukli tori barchinligi hammaga maʼlumdir\\.",
+        "^(Sulton Xolnazarov|Abdusattor Amirov|Toʻra Mirzayev)\\.?$\\n?",
+        " \\(forscha: پلو[^\\n]*?uygʻurcha: [^)]*\\)"
+      ],
+      "append": "Manba: Vikipediya, ochiq ensiklopediya (https://uz.wikipedia.org/), keltirilgan maqolalar, CC BY-SA 4.0 litsenziyasi."
+    },
+    {
+      "id": "uz-qodiriy-hikoyalar",
+      "level": "B2",
+      "title": "Uloqda va boshqa hikoyalar",
+      "author": "Abdulla Qodiriy",
+      "summary": "Three early stories by the father of the Uzbek novel: a boy at the buzkashi game, a night of jinn, and a mullah who gives up politics.",
+      "url": "https://wikisource.org/wiki/Author%3AAbdulla_Qodiriy",
+      "license": "Public domain",
+      "tags": [
+        "short stories",
+        "classic",
+        "humour"
+      ],
+      "source": "wikisource",
+      "site": "wikisource.org",
+      "pages": [
+        "Uloqda",
+        "Jinlar bazmi",
+        "Tinch ish"
+      ],
+      "drop": [
+        "^Julqunboy$\\n"
+      ],
+      "replace": [
+        [
+          "&#039;",
+          "'"
+        ],
+        [
+          "­",
+          ""
+        ],
+        [
+          "([Oo])‘’",
+          "\\1ʻ"
+        ],
+        [
+          "([Oo])‘(?=[\\s.,…!?;:»)-]|$)",
+          "\\1ʻ"
+        ],
+        [
+          "([Gg])[‘’'`ʼ′]",
+          "\\1ʻ"
+        ],
+        [
+          "([Oo])[‘’'`ʼ′](?=[A-Za-zʻ])",
+          "\\1ʻ"
+        ],
+        [
+          "(?<=[A-Za-z])[‘’'`′](?=[A-Za-z])",
+          "ʼ"
+        ],
+        [
+          "(?<=[A-Za-z])ʻ(?=[A-Za-z])(?<![OoGg]ʻ)",
+          "ʼ"
+        ],
+        [
+          "(?<=[A-Za-z])[’'](?=[ ,.;:!?-]|$)",
+          "ʼ"
+        ],
+        [
+          "Sh(?=[ʻʼ]?[A-Z])",
+          "SH"
+        ],
+        [
+          "(?<=[A-Zʻʼ])Sh(?![a-z])",
+          "SH"
+        ],
+        [
+          "Ch(?=[ʻʼ]?[A-Z])",
+          "CH"
+        ],
+        [
+          "(?<=[A-Zʻʼ])Ch(?![a-z])",
+          "CH"
+        ],
+        [
+          "Yo(?=[ʻʼ]?[A-Z])",
+          "YO"
+        ],
+        [
+          "(?<=[A-Zʻʼ])Yo(?![a-z])",
+          "YO"
+        ],
+        [
+          "Yu(?=[ʻʼ]?[A-Z])",
+          "YU"
+        ],
+        [
+          "(?<=[A-Zʻʼ])Yu(?![a-z])",
+          "YU"
+        ],
+        [
+          "Ya(?=[ʻʼ]?[A-Z])",
+          "YA"
+        ],
+        [
+          "(?<=[A-Zʻʼ])Ya(?![a-z])",
+          "YA"
+        ],
+        [
+          "Ye(?=[ʻʼ]?[A-Z])",
+          "YE"
+        ],
+        [
+          "(?<=[A-Zʻʼ])Ye(?![a-z])",
+          "YE"
+        ],
+        [
+          "\\bioʻda\\b",
+          "toʻda"
+        ]
+      ],
+      "append": "Manba: Vikimanba (https://wikisource.org/wiki/Author:Abdulla_Qodiriy). Jamoat mulki boʻlgan asarlar."
+    },
+    {
+      "id": "uz-qodiriy-hajviyalar",
+      "level": "C1",
+      "title": "Hajviyalar",
+      "author": "Abdulla Qodiriy",
+      "summary": "Qodiriy's comic sketches and feuilletons from the papers of 1919–1925, signed Julqunboy: meat queues, rich men, sheikhs and his own mock autobiography.",
+      "url": "https://wikisource.org/wiki/Author%3AAbdulla_Qodiriy",
+      "license": "Public domain",
+      "tags": [
+        "humour",
+        "short stories",
+        "classic"
+      ],
+      "source": "wikisource",
+      "site": "wikisource.org",
+      "pages": [
+        "Tarjimai holim",
+        "Otam va bolshevik",
+        "Dumbasi tushib qolgan emish",
+        "Kula-kula o‘lasan",
+        "Tilanchilik yoxud yengil kasb",
+        "Bozor surishtirmaydir",
+        "Pastu baland dunyoda",
+        "Davosiz dardlar",
+        "Nahs bosqan ekan",
+        "Yomon ko‘z",
+        "Sho‘x baytal",
+        "Toshkand boylari",
+        "Hoy, yer yutkur",
+        "Olti yillik bazm",
+        "Eshonlarimiz"
+      ],
+      "replace": [
+        [
+          "&#039;",
+          "'"
+        ],
+        [
+          "­",
+          ""
+        ],
+        [
+          "([Oo])‘’",
+          "\\1ʻ"
+        ],
+        [
+          "([Oo])‘(?=[\\s.,…!?;:»)-]|$)",
+          "\\1ʻ"
+        ],
+        [
+          "([Gg])[‘’'`ʼ′]",
+          "\\1ʻ"
+        ],
+        [
+          "([Oo])[‘’'`ʼ′](?=[A-Za-zʻ])",
+          "\\1ʻ"
+        ],
+        [
+          "(?<=[A-Za-z])[‘’'`′](?=[A-Za-z])",
+          "ʼ"
+        ],
+        [
+          "(?<=[A-Za-z])ʻ(?=[A-Za-z])(?<![OoGg]ʻ)",
+          "ʼ"
+        ],
+        [
+          "(?<=[A-Za-z])[’'](?=[ ,.;:!?-]|$)",
+          "ʼ"
+        ],
+        [
+          "Sh(?=[ʻʼ]?[A-Z])",
+          "SH"
+        ],
+        [
+          "(?<=[A-Zʻʼ])Sh(?![a-z])",
+          "SH"
+        ],
+        [
+          "Ch(?=[ʻʼ]?[A-Z])",
+          "CH"
+        ],
+        [
+          "(?<=[A-Zʻʼ])Ch(?![a-z])",
+          "CH"
+        ],
+        [
+          "Yo(?=[ʻʼ]?[A-Z])",
+          "YO"
+        ],
+        [
+          "(?<=[A-Zʻʼ])Yo(?![a-z])",
+          "YO"
+        ],
+        [
+          "Yu(?=[ʻʼ]?[A-Z])",
+          "YU"
+        ],
+        [
+          "(?<=[A-Zʻʼ])Yu(?![a-z])",
+          "YU"
+        ],
+        [
+          "Ya(?=[ʻʼ]?[A-Z])",
+          "YA"
+        ],
+        [
+          "(?<=[A-Zʻʼ])Ya(?![a-z])",
+          "YA"
+        ],
+        [
+          "Ye(?=[ʻʼ]?[A-Z])",
+          "YE"
+        ],
+        [
+          "(?<=[A-Zʻʼ])Ye(?![a-z])",
+          "YE"
+        ],
+        [
+          "\\bfaroyiz1\\b",
+          "faroyiz"
+        ],
+        [
+          "\\bmasruf2\\b",
+          "masruf"
+        ]
+      ],
+      "drop": [
+        "^(?:O.g.li )?(?:Julqunboy|Mushtum|Kalvak Maxzum|Toshpo.lat tajang|Juboy|Kalvak maxzumning jiyani|Jiyan)[.,]?$\\n?",
+        "^\\(Yana bor\\)$\\n?",
+        "^[«“\\\"][^\\n]{2,40}[»”\\\"][^\\n]{0,15}\\d{4}[^\\n]{0,60}$\\n?"
+      ],
+      "append": "Manba: Vikimanba (https://wikisource.org/wiki/Author:Abdulla_Qodiriy). Jamoat mulki boʻlgan asarlar."
+    },
+    {
+      "id": "uz-jadid-dramalari",
+      "level": "C1",
+      "title": "Padarkush. Baxtsiz kuyov",
+      "author": "Mahmudxoʻja Behbudiy, Abdulla Qodiriy",
+      "summary": "The first Uzbek play, Behbudiy's tragedy of an uneducated son (1913), and Qodiriy's drama of a ruinous wedding (1915).",
+      "url": "https://wikisource.org/wiki/Padarkush",
+      "license": "Public domain",
+      "tags": [
+        "plays",
+        "classic"
+      ],
+      "source": "wikisource",
+      "site": "wikisource.org",
+      "pages": [
+        "Padarkush",
+        "Baxtsiz kuyov"
+      ],
+      "drop": [
+        "^KERAK NIMARSALAR$[\\s\\S]*?(?=^BIRINCHI PARDA$)",
+        "^1915 yil$\\n"
+      ],
+      "replace": [
+        [
+          "&#039;",
+          "'"
+        ],
+        [
+          "­",
+          ""
+        ],
+        [
+          "([Oo])‘’",
+          "\\1ʻ"
+        ],
+        [
+          "([Oo])‘(?=[\\s.,…!?;:»)-]|$)",
+          "\\1ʻ"
+        ],
+        [
+          "([Gg])[‘’'`ʼ′]",
+          "\\1ʻ"
+        ],
+        [
+          "([Oo])[‘’'`ʼ′](?=[A-Za-zʻ])",
+          "\\1ʻ"
+        ],
+        [
+          "(?<=[A-Za-z])[‘’'`′](?=[A-Za-z])",
+          "ʼ"
+        ],
+        [
+          "(?<=[A-Za-z])ʻ(?=[A-Za-z])(?<![OoGg]ʻ)",
+          "ʼ"
+        ],
+        [
+          "(?<=[A-Za-z])[’'](?=[ ,.;:!?-]|$)",
+          "ʼ"
+        ],
+        [
+          "Sh(?=[ʻʼ]?[A-Z])",
+          "SH"
+        ],
+        [
+          "(?<=[A-Zʻʼ])Sh(?![a-z])",
+          "SH"
+        ],
+        [
+          "Ch(?=[ʻʼ]?[A-Z])",
+          "CH"
+        ],
+        [
+          "(?<=[A-Zʻʼ])Ch(?![a-z])",
+          "CH"
+        ],
+        [
+          "Yo(?=[ʻʼ]?[A-Z])",
+          "YO"
+        ],
+        [
+          "(?<=[A-Zʻʼ])Yo(?![a-z])",
+          "YO"
+        ],
+        [
+          "Yu(?=[ʻʼ]?[A-Z])",
+          "YU"
+        ],
+        [
+          "(?<=[A-Zʻʼ])Yu(?![a-z])",
+          "YU"
+        ],
+        [
+          "Ya(?=[ʻʼ]?[A-Z])",
+          "YA"
+        ],
+        [
+          "(?<=[A-Zʻʼ])Ya(?![a-z])",
+          "YA"
+        ],
+        [
+          "Ye(?=[ʻʼ]?[A-Z])",
+          "YE"
+        ],
+        [
+          "(?<=[A-Zʻʼ])Ye(?![a-z])",
+          "YE"
+        ],
+        [
+          "B o y b u ch ch a",
+          "Boybuchcha"
+        ],
+        [
+          "B o y —",
+          "Boy —"
+        ],
+        [
+          "T o sh m u r o d",
+          "Toshmurod"
+        ],
+        [
+          "D o m u l l o",
+          "Domullo"
+        ],
+        [
+          "Z i yo l i",
+          "Ziyoli"
+        ],
+        [
+          "X a y r u l l o",
+          "Xayrullo"
+        ],
+        [
+          "T a n g r i q u l",
+          "Tangriqul"
+        ],
+        [
+          "D a v l a t ila N o r",
+          "Davlat ila Nor"
+        ],
+        [
+          "L i z a",
+          "Liza"
+        ],
+        [
+          "A r t u n",
+          "Artun"
+        ],
+        [
+          "P r i s t u f",
+          "Pristuf"
+        ],
+        [
+          "\\bsoʻig\\b",
+          "soʻng"
+        ],
+        [
+          "\\biiyurat\\b",
+          "ishorat"
+        ],
+        [
+          "Hol-ahvolimoʻzingga",
+          "Hol-ahvolim oʻzingga"
+        ],
+        [
+          "^([A-ZʻʼOʻ-]{3,})—",
+          "\\1 — "
+        ],
+        [
+          "^'(?=Parda)",
+          ""
+        ],
+        [
+          " —(?=\\S)",
+          " — "
+        ]
+      ],
+      "append": "Manba: Vikimanba (https://wikisource.org/wiki/Padarkush, https://wikisource.org/wiki/Baxtsiz_kuyov). Jamoat mulki boʻlgan asarlar."
+    },
+    {
+      "id": "uz-cholpon-hikoyalar",
+      "level": "C1",
+      "title": "Hikoyalar",
+      "author": "Abdulhamid Choʻlpon",
+      "summary": "Short stories and sketches by Cholpon, the great poet of the 1920s, written between 1914 and 1926.",
+      "url": "https://wikisource.org/wiki/Author%3AAbdulhamid_Cho%CA%BBlpon",
+      "license": "Public domain",
+      "tags": [
+        "short stories",
+        "classic"
+      ],
+      "source": "wikisource",
+      "site": "wikisource.org",
+      "pages": [
+        "Do‘xtur Muhammaddiyor",
+        "Kileo‘patra",
+        "Yo’l estaligi",
+        "Oydin kechalarda",
+        "Qurbonliq",
+        "Nonushta",
+        "Seni ko‘b ko‘rmasun",
+        "Taraqqiy",
+        "Toʻy chiqib qoldi"
+      ],
+      "drop": [
+        "^1924$\\n",
+        "^Choʻlpon$\\n",
+        "^1923 – 30-iyun\\. Andijon\\.$",
+        "^…{5,}\\.*$\\n"
+      ],
+      "append": "Manba: Vikimanba (https://wikisource.org/wiki/Author:Abdulhamid_Choʻlpon). Jamoat mulki boʻlgan asarlar.",
+      "replace": [
+        [
+          "&#039;",
+          "'"
+        ],
+        [
+          "­",
+          ""
+        ],
+        [
+          "([Oo])‘’",
+          "\\1ʻ"
+        ],
+        [
+          "([Oo])‘(?=[\\s.,…!?;:»)-]|$)",
+          "\\1ʻ"
+        ],
+        [
+          "([Gg])[‘’'`ʼ′]",
+          "\\1ʻ"
+        ],
+        [
+          "([Oo])[‘’'`ʼ′](?=[A-Za-zʻ])",
+          "\\1ʻ"
+        ],
+        [
+          "(?<=[A-Za-z])[‘’'`′](?=[A-Za-z])",
+          "ʼ"
+        ],
+        [
+          "(?<=[A-Za-z])ʻ(?=[A-Za-z])(?<![OoGg]ʻ)",
+          "ʼ"
+        ],
+        [
+          "(?<=[A-Za-z])[’'](?=[ ,.;:!?-]|$)",
+          "ʼ"
+        ],
+        [
+          "Sh(?=[ʻʼ]?[A-Z])",
+          "SH"
+        ],
+        [
+          "(?<=[A-Zʻʼ])Sh(?![a-z])",
+          "SH"
+        ],
+        [
+          "Ch(?=[ʻʼ]?[A-Z])",
+          "CH"
+        ],
+        [
+          "(?<=[A-Zʻʼ])Ch(?![a-z])",
+          "CH"
+        ],
+        [
+          "Yo(?=[ʻʼ]?[A-Z])",
+          "YO"
+        ],
+        [
+          "(?<=[A-Zʻʼ])Yo(?![a-z])",
+          "YO"
+        ],
+        [
+          "Yu(?=[ʻʼ]?[A-Z])",
+          "YU"
+        ],
+        [
+          "(?<=[A-Zʻʼ])Yu(?![a-z])",
+          "YU"
+        ],
+        [
+          "Ya(?=[ʻʼ]?[A-Z])",
+          "YA"
+        ],
+        [
+          "(?<=[A-Zʻʼ])Ya(?![a-z])",
+          "YA"
+        ],
+        [
+          "Ye(?=[ʻʼ]?[A-Z])",
+          "YE"
+        ],
+        [
+          "(?<=[A-Zʻʼ])Ye(?![a-z])",
+          "YE"
+        ]
+      ]
+    },
+    {
+      "id": "uz-cholpon-sherlar",
+      "level": "C1",
+      "title": "Sheʼrlar",
+      "author": "Abdulhamid Choʻlpon",
+      "summary": "Fifty-eight poems by Cholpon from 1918 to 1930: spring, love, freedom and the homeland.",
+      "url": "https://wikisource.org/wiki/Author%3AAbdulhamid_Cho%CA%BBlpon",
+      "license": "Public domain",
+      "tags": [
+        "poetry",
+        "classic"
+      ],
+      "source": "wikisource",
+      "site": "wikisource.org",
+      "pages": [
+        "Sharq nuri",
+        "Goʻzal",
+        "Oʻzbegim",
+        "Mahmudxo‘ja Behbudiy xotirasi",
+        "Sharq qizi",
+        "Tabiatga",
+        "Yorugʻ yulduzga",
+        "Zarafshon",
+        "Buzilgan Oʻlkaga",
+        "Goʻzal Fargʻona",
+        "Kurash",
+        "Kuz (I)",
+        "Men va boshqalar",
+        "Navro’z kunida",
+        "Uyqu",
+        "Xalq",
+        "Yongʻin",
+        "Binafsha",
+        "Erkinlik istagi",
+        "Goʻzal Turkiston",
+        "Ishq",
+        "Kaptar",
+        "Kishan",
+        "Ko'ngil",
+        "Koʻklam Qaygʻusi",
+        "Odam va qush",
+        "Oppoq oy",
+        "Qish kechalari",
+        "Qish oldida",
+        "Toʻfon",
+        "Tun",
+        "Vijdon erki",
+        "Chechak",
+        "Jar bo‘ylarida",
+        "Kech kirish",
+        "Oy qo‘ynida",
+        "Qiz qo‘shig‘i",
+        "Sezgi",
+        "Uch-to‘rtta yulduz",
+        "Xazon",
+        "Bahor va Men",
+        "Bahorda",
+        "Ey bulut",
+        "Ko‘klam keladir",
+        "Paranji",
+        "Qirdan ayrilish",
+        "Qushning hadigi",
+        "Shaftoliga",
+        "Yana ko‘klam",
+        "Yana qor",
+        "Yashayish",
+        "Boychechak",
+        "Galdir",
+        "Kelinchak",
+        "Ko‘klam yomg‘iri",
+        "Ko‘klamdan xabar",
+        "Kuz yomg'iri",
+        "Oʻrdak ovozi"
+      ],
+      "headings": true,
+      "append": "Manba: Vikimanba (https://wikisource.org/wiki/Author:Abdulhamid_Choʻlpon). Jamoat mulki boʻlgan asarlar.",
+      "replace": [
+        [
+          "&#039;",
+          "'"
+        ],
+        [
+          "­",
+          ""
+        ],
+        [
+          "([Oo])‘’",
+          "\\1ʻ"
+        ],
+        [
+          "([Oo])‘(?=[\\s.,…!?;:»)-]|$)",
+          "\\1ʻ"
+        ],
+        [
+          "([Gg])[‘’'`ʼ′]",
+          "\\1ʻ"
+        ],
+        [
+          "([Oo])[‘’'`ʼ′](?=[A-Za-zʻ])",
+          "\\1ʻ"
+        ],
+        [
+          "(?<=[A-Za-z])[‘’'`′](?=[A-Za-z])",
+          "ʼ"
+        ],
+        [
+          "(?<=[A-Za-z])ʻ(?=[A-Za-z])(?<![OoGg]ʻ)",
+          "ʼ"
+        ],
+        [
+          "(?<=[A-Za-z])[’'](?=[ ,.;:!?-]|$)",
+          "ʼ"
+        ],
+        [
+          "Sh(?=[ʻʼ]?[A-Z])",
+          "SH"
+        ],
+        [
+          "(?<=[A-Zʻʼ])Sh(?![a-z])",
+          "SH"
+        ],
+        [
+          "Ch(?=[ʻʼ]?[A-Z])",
+          "CH"
+        ],
+        [
+          "(?<=[A-Zʻʼ])Ch(?![a-z])",
+          "CH"
+        ],
+        [
+          "Yo(?=[ʻʼ]?[A-Z])",
+          "YO"
+        ],
+        [
+          "(?<=[A-Zʻʼ])Yo(?![a-z])",
+          "YO"
+        ],
+        [
+          "Yu(?=[ʻʼ]?[A-Z])",
+          "YU"
+        ],
+        [
+          "(?<=[A-Zʻʼ])Yu(?![a-z])",
+          "YU"
+        ],
+        [
+          "Ya(?=[ʻʼ]?[A-Z])",
+          "YA"
+        ],
+        [
+          "(?<=[A-Zʻʼ])Ya(?![a-z])",
+          "YA"
+        ],
+        [
+          "Ye(?=[ʻʼ]?[A-Z])",
+          "YE"
+        ],
+        [
+          "(?<=[A-Zʻʼ])Ye(?![a-z])",
+          "YE"
+        ],
+        [
+          "^Kuz \\(I\\)$",
+          "Kuz"
+        ],
+        [
+          "(sellari!\\.\\.\\n\\n1922-yil\\n\\n)\\(Anatoʻli[\\s\\S]*?sellari!\\.\\.\\n\\n1922-yil\\n\\n",
+          "\\1"
+        ],
+        [
+          "^(?:[^\\n,.]{1,20}[,.] )?\\d{4}\\b[^\\n]{0,25}$",
+          ""
+        ],
+        [
+          "\\n{2,}",
+          "\n"
+        ],
+        [
+          "\\n(?=(?:Sharq\\ nuri|Goʻzal|Oʻzbegim|Mahmudxoʻja\\ Behbudiy\\ xotirasi|Sharq\\ qizi|Tabiatga|Yorugʻ\\ yulduzga|Zarafshon|Buzilgan\\ Oʻlkaga|Goʻzal\\ Fargʻona|Kurash|Kuz|Men\\ va\\ boshqalar|Navroʻz\\ kunida|Uyqu|Xalq|Yongʻin|Binafsha|Erkinlik\\ istagi|Goʻzal\\ Turkiston|Ishq|Kaptar|Kishan|Koʻngil|Koʻklam\\ Qaygʻusi|Odam\\ va\\ qush|Oppoq\\ oy|Qish\\ kechalari|Qish\\ oldida|Toʻfon|Tun|Vijdon\\ erki|Chechak|Jar\\ boʻylarida|Kech\\ kirish|Oy\\ qoʻynida|Qiz\\ qoʻshigʻi|Sezgi|Uch\\-toʻrtta\\ yulduz|Xazon|Bahor\\ va\\ Men|Bahorda|Ey\\ bulut|Koʻklam\\ keladir|Paranji|Qirdan\\ ayrilish|Qushning\\ hadigi|Shaftoliga|Yana\\ koʻklam|Yana\\ qor|Yashayish|Boychechak|Galdir|Kelinchak|Koʻklam\\ yomgʻiri|Koʻklamdan\\ xabar|Kuz\\ yomgʻiri|Oʻrdak\\ ovozi)$)",
+          "\n\n"
+        ],
+        [
+          "^(Sharq\\ nuri|Goʻzal|Oʻzbegim|Mahmudxoʻja\\ Behbudiy\\ xotirasi|Sharq\\ qizi|Tabiatga|Yorugʻ\\ yulduzga|Zarafshon|Buzilgan\\ Oʻlkaga|Goʻzal\\ Fargʻona|Kurash|Kuz|Men\\ va\\ boshqalar|Navroʻz\\ kunida|Uyqu|Xalq|Yongʻin|Binafsha|Erkinlik\\ istagi|Goʻzal\\ Turkiston|Ishq|Kaptar|Kishan|Koʻngil|Koʻklam\\ Qaygʻusi|Odam\\ va\\ qush|Oppoq\\ oy|Qish\\ kechalari|Qish\\ oldida|Toʻfon|Tun|Vijdon\\ erki|Chechak|Jar\\ boʻylarida|Kech\\ kirish|Oy\\ qoʻynida|Qiz\\ qoʻshigʻi|Sezgi|Uch\\-toʻrtta\\ yulduz|Xazon|Bahor\\ va\\ Men|Bahorda|Ey\\ bulut|Koʻklam\\ keladir|Paranji|Qirdan\\ ayrilish|Qushning\\ hadigi|Shaftoliga|Yana\\ koʻklam|Yana\\ qor|Yashayish|Boychechak|Galdir|Kelinchak|Koʻklam\\ yomgʻiri|Koʻklamdan\\ xabar|Kuz\\ yomgʻiri|Oʻrdak\\ ovozi)\\n",
+          "\\1\n\n"
+        ]
+      ]
+    },
+    {
+      "id": "uz-turkiy-guliston",
+      "level": "C1",
+      "title": "Turkiy Guliston yoxud axloq",
+      "author": "Abdulla Avloniy",
+      "summary": "The first part of Avloniy's school book of ethics (1913): upbringing and the good habits, explained with sayings and verses.",
+      "url": "https://wikisource.org/wiki/Turkiy_Guliston_yoxud_axloq",
+      "license": "Public domain",
+      "tags": [
+        "nonfiction",
+        "classic",
+        "culture"
+      ],
+      "source": "wikisource",
+      "site": "wikisource.org",
+      "pages": [
+        "Turkiy Guliston yoxud axloq"
+      ],
+      "replace": [
+        [
+          "&#039;",
+          "'"
+        ],
+        [
+          "­",
+          ""
+        ],
+        [
+          "([Oo])‘’",
+          "\\1ʻ"
+        ],
+        [
+          "([Oo])‘(?=[\\s.,…!?;:»)-]|$)",
+          "\\1ʻ"
+        ],
+        [
+          "([Gg])[‘’'`ʼ′]",
+          "\\1ʻ"
+        ],
+        [
+          "([Oo])[‘’'`ʼ′](?=[A-Za-zʻ])",
+          "\\1ʻ"
+        ],
+        [
+          "(?<=[A-Za-z])[‘’'`′](?=[A-Za-z])",
+          "ʼ"
+        ],
+        [
+          "(?<=[A-Za-z])ʻ(?=[A-Za-z])(?<![OoGg]ʻ)",
+          "ʼ"
+        ],
+        [
+          "(?<=[A-Za-z])[’'](?=[ ,.;:!?-]|$)",
+          "ʼ"
+        ],
+        [
+          "Sh(?=[ʻʼ]?[A-Z])",
+          "SH"
+        ],
+        [
+          "(?<=[A-Zʻʼ])Sh(?![a-z])",
+          "SH"
+        ],
+        [
+          "Ch(?=[ʻʼ]?[A-Z])",
+          "CH"
+        ],
+        [
+          "(?<=[A-Zʻʼ])Ch(?![a-z])",
+          "CH"
+        ],
+        [
+          "Yo(?=[ʻʼ]?[A-Z])",
+          "YO"
+        ],
+        [
+          "(?<=[A-Zʻʼ])Yo(?![a-z])",
+          "YO"
+        ],
+        [
+          "Yu(?=[ʻʼ]?[A-Z])",
+          "YU"
+        ],
+        [
+          "(?<=[A-Zʻʼ])Yu(?![a-z])",
+          "YU"
+        ],
+        [
+          "Ya(?=[ʻʼ]?[A-Z])",
+          "YA"
+        ],
+        [
+          "(?<=[A-Zʻʼ])Ya(?![a-z])",
+          "YA"
+        ],
+        [
+          "Ye(?=[ʻʼ]?[A-Z])",
+          "YE"
+        ],
+        [
+          "(?<=[A-Zʻʼ])Ye(?![a-z])",
+          "YE"
+        ],
+        [
+          "Qur ‘oni",
+          "Qurʼoni"
+        ],
+        [
+          "af ‘olini",
+          "afʼolini"
+        ],
+        [
+          "^(?![^a-z]+$)([^\\n]{5,75})\\n\\n(?=(?![^a-z]+$)[^\\n]{5,75}$)",
+          "\\1\n"
+        ]
+      ],
+      "drop": [
+        "^Noshiri va shoiri Abdulla Avloniy$\\n",
+        "^2-tab.i, sana.*$\\n",
+        "^Tip\\. Lit\\..*$\\n"
+      ],
+      "append": "Manba: Vikimanba (https://wikisource.org/wiki/Turkiy_Guliston_yoxud_axloq). Jamoat mulki boʻlgan asar."
+    },
+    {
+      "id": "uz-otkan-kunlar",
+      "level": "C2",
+      "title": "Oʻtkan kunlar",
+      "author": "Abdulla Qodiriy",
+      "summary": "The first Uzbek novel (1926): the love of Otabek and Kumush amid the feuds of the Kokand khanate in the 1840s.",
+      "url": "https://wikisource.org/wiki/O%27tkan_kunlar",
+      "license": "Public domain",
+      "tags": [
+        "novel",
+        "classic",
+        "history"
+      ],
+      "source": "wikisource",
+      "site": "wikisource.org",
+      "pages": [
+        "O'tkan kunlar/Yozg'uchidan",
+        "O'tkan kunlar/01",
+        "O'tkan kunlar/02",
+        "O'tkan kunlar/03",
+        "O'tkan kunlar/04",
+        "O'tkan kunlar/05",
+        "O'tkan kunlar/06",
+        "O'tkan kunlar/07",
+        "O'tkan kunlar/08",
+        "O'tkan kunlar/09",
+        "O'tkan kunlar/10",
+        "O'tkan kunlar/11",
+        "O'tkan kunlar/12",
+        "O'tkan kunlar/13",
+        "O'tkan kunlar/14",
+        "O'tkan kunlar/15",
+        "O'tkan kunlar/16",
+        "O'tkan kunlar/17",
+        "O'tkan kunlar/18",
+        "O'tkan kunlar/19",
+        "O'tkan kunlar/20",
+        "O'tkan kunlar/21",
+        "O'tkan kunlar/22",
+        "O'tkan kunlar/23",
+        "O'tkan kunlar/24",
+        "O'tkan kunlar/25",
+        "O'tkan kunlar/26",
+        "O'tkan kunlar/27",
+        "O'tkan kunlar/28",
+        "O'tkan kunlar/29",
+        "O'tkan kunlar/30",
+        "O'tkan kunlar/31",
+        "O'tkan kunlar/32",
+        "O'tkan kunlar/33",
+        "O'tkan kunlar/34",
+        "O'tkan kunlar/35",
+        "O'tkan kunlar/36",
+        "O'tkan kunlar/37",
+        "O'tkan kunlar/38",
+        "O'tkan kunlar/39",
+        "O'tkan kunlar/40",
+        "O'tkan kunlar/41",
+        "O'tkan kunlar/42",
+        "O'tkan kunlar/43",
+        "O'tkan kunlar/44",
+        "O'tkan kunlar/45",
+        "O'tkan kunlar/46",
+        "O'tkan kunlar/47",
+        "O'tkan kunlar/48",
+        "O'tkan kunlar/49",
+        "O'tkan kunlar/50",
+        "O'tkan kunlar/51",
+        "O'tkan kunlar/52",
+        "O'tkan kunlar/53",
+        "O'tkan kunlar/54",
+        "O'tkan kunlar/55",
+        "O'tkan kunlar/56",
+        "O'tkan kunlar/57"
+      ],
+      "drop": [
+        "^Yozg&#039;uchidan$\\n"
+      ],
+      "replace": [
+        [
+          "&#039;",
+          "'"
+        ],
+        [
+          "­",
+          ""
+        ],
+        [
+          "([Oo])‘’",
+          "\\1ʻ"
+        ],
+        [
+          "([Oo])‘(?=[\\s.,…!?;:»)-]|$)",
+          "\\1ʻ"
+        ],
+        [
+          "([Gg])[‘’'`ʼ′]",
+          "\\1ʻ"
+        ],
+        [
+          "([Oo])[‘’'`ʼ′](?=[A-Za-zʻ])",
+          "\\1ʻ"
+        ],
+        [
+          "(?<=[A-Za-z])[‘’'`′](?=[A-Za-z])",
+          "ʼ"
+        ],
+        [
+          "(?<=[A-Za-z])ʻ(?=[A-Za-z])(?<![OoGg]ʻ)",
+          "ʼ"
+        ],
+        [
+          "(?<=[A-Za-z])[’'](?=[ ,.;:!?-]|$)",
+          "ʼ"
+        ],
+        [
+          "Sh(?=[ʻʼ]?[A-Z])",
+          "SH"
+        ],
+        [
+          "(?<=[A-Zʻʼ])Sh(?![a-z])",
+          "SH"
+        ],
+        [
+          "Ch(?=[ʻʼ]?[A-Z])",
+          "CH"
+        ],
+        [
+          "(?<=[A-Zʻʼ])Ch(?![a-z])",
+          "CH"
+        ],
+        [
+          "Yo(?=[ʻʼ]?[A-Z])",
+          "YO"
+        ],
+        [
+          "(?<=[A-Zʻʼ])Yo(?![a-z])",
+          "YO"
+        ],
+        [
+          "Yu(?=[ʻʼ]?[A-Z])",
+          "YU"
+        ],
+        [
+          "(?<=[A-Zʻʼ])Yu(?![a-z])",
+          "YU"
+        ],
+        [
+          "Ya(?=[ʻʼ]?[A-Z])",
+          "YA"
+        ],
+        [
+          "(?<=[A-Zʻʼ])Ya(?![a-z])",
+          "YA"
+        ],
+        [
+          "Ye(?=[ʻʼ]?[A-Z])",
+          "YE"
+        ],
+        [
+          "(?<=[A-Zʻʼ])Ye(?![a-z])",
+          "YE"
+        ],
+        [
+          "^01$",
+          "1. Otabek Yusufbek hoji oʻgʻli"
+        ],
+        [
+          "^02$",
+          "2. Xon qizigʻa loyiq bir yigit"
+        ],
+        [
+          "^03$",
+          "3. Bek oshiq"
+        ],
+        [
+          "^04$",
+          "4. Margʻilon havosi yoqmadi"
+        ],
+        [
+          "^05$",
+          "5. Kiroyi kuyaving shundogʻ boʻlsa"
+        ],
+        [
+          "^06$",
+          "6. Toshkand ustida qonliq bulutlar"
+        ],
+        [
+          "^07$",
+          "7. Majburiyat"
+        ],
+        [
+          "^08$",
+          "8. Qutlugʻ boʻlsin"
+        ],
+        [
+          "^09$",
+          "9. Qarshilash"
+        ],
+        [
+          "^10$",
+          "10. Toʻy, qizlar majlisi"
+        ],
+        [
+          "^11$",
+          "11. Kutilmagan baxt"
+        ],
+        [
+          "^12$",
+          "12. Chaqimchiliq"
+        ],
+        [
+          "^13$",
+          "13. Qamoq"
+        ],
+        [
+          "^14$",
+          "14. Najot istab Toshkandga"
+        ],
+        [
+          "^15$",
+          "15. Toshkand qamalda"
+        ],
+        [
+          "^16$",
+          "16. Azizbek"
+        ],
+        [
+          "^17$",
+          "17. Yusufbek hoji"
+        ],
+        [
+          "^18$",
+          "18. Jar"
+        ],
+        [
+          "^19$",
+          "19. Hukmnoma"
+        ],
+        [
+          "^20$",
+          "20. Istiqlol dardi"
+        ],
+        [
+          "^21$",
+          "21. Inqilob"
+        ],
+        [
+          "^22$",
+          "22. Bir gʻaribi beshora"
+        ],
+        [
+          "^23$",
+          "23. Musulmonqul"
+        ],
+        [
+          "^24$",
+          "24. Ota-ona orzusi"
+        ],
+        [
+          "^25$",
+          "25. Unutmaysizmi?.."
+        ],
+        [
+          "^26$",
+          "26. Qovoq devonaning belbogʻi"
+        ],
+        [
+          "^27$",
+          "27. Jodugar hindi"
+        ],
+        [
+          "^28$",
+          "28. Xiyonat"
+        ],
+        [
+          "^29$",
+          "29. Isitma orasida"
+        ],
+        [
+          "^30$",
+          "30. Quvlanish"
+        ],
+        [
+          "^31$",
+          "31. Baxt va baxtsizlik"
+        ],
+        [
+          "^32$",
+          "32. Unutolmasa nima qilsin"
+        ],
+        [
+          "^33$",
+          "33. Bizda kim koʻp yigʻlaydir"
+        ],
+        [
+          "^34$",
+          "34. \"Navo\" kuyi"
+        ],
+        [
+          "^35$",
+          "35. Jonsoʻz bir xabar va qoʻrqunch bir kecha"
+        ],
+        [
+          "^36$",
+          "36. Kelib qaramagʻan baxt"
+        ],
+        [
+          "^37$",
+          "37. Raqib izidan"
+        ],
+        [
+          "^38$",
+          "38. Dushanba kun kechasi"
+        ],
+        [
+          "^39$",
+          "39. Oʻzni tanitish"
+        ],
+        [
+          "^40$",
+          "40. Xayrixon qotil"
+        ],
+        [
+          "^41$",
+          "41. Musulmonqul istibdodiga xotima"
+        ],
+        [
+          "^42$",
+          "42. Qorongʻi kunlar"
+        ],
+        [
+          "^43$",
+          "43. Qipchoqqa qirgʻin"
+        ],
+        [
+          "^44$",
+          "44. Oy etak bilan yopilmas"
+        ],
+        [
+          "^45$",
+          "45. Maktub"
+        ],
+        [
+          "^46$",
+          "46. Oʻzbek oyim - ogʻma Zaynabning dardi"
+        ],
+        [
+          "^47$",
+          "47. Qudalarni kutib olish"
+        ],
+        [
+          "^48$",
+          "48. Zimnan adovat"
+        ],
+        [
+          "^49$",
+          "49. Hoji etak silkkan"
+        ],
+        [
+          "^50$",
+          "50. Hasanalining hiylasi"
+        ],
+        [
+          "^51$",
+          "51. Kumushning soʻz oʻyuni"
+        ],
+        [
+          "^52$",
+          "52. Kundash - kundashdir"
+        ],
+        [
+          "^53$",
+          "53. Eson boʻsaq koʻrisharmiz"
+        ],
+        [
+          "^54$",
+          "54. Xushroʻybibi va Zaynab"
+        ],
+        [
+          "^55$",
+          "55. Esini kirgizdi"
+        ],
+        [
+          "^56$",
+          "56. Oy-kuni yaqin edi"
+        ],
+        [
+          "^57$",
+          "57. Xotima"
+        ],
+        [
+          "\\b(?=(?:Bora-bora|Boʻl-masa|Gunoh-korlarni|Ha-sanali|Ha-sanaliga|Hasan-ali|Hasan-alining|Ho-midga|Hush-tagingni|Ke-kirdagiga|Le-kin|Maqtul-larning|Mar-gʻilon|Mar-gʻilondagʻi|Mar-gʻilonga|Margʻi-lon|Margʻi-longʻa|Margʻi-lonni|Margʻilon-dan|Mehmon-xonada|Mu-sulmonqul|Muham-madrahim|Musul-monqul|Musul-monqulgʻa|Musul-monqulning|Musulmon-qulning|Nor-muhammad|Normu-hammad|Normuham-madning|Ota-bekni|Ota-bekning|Otabek-ni|Otabek-ning|Oybo-doqqa|Oʻgʻlingiz-ning|Oʻltu-ring|Oʻtab-boy|Oʻz-bek|Parvar-digoro|Qo-rongʻida|Qoʻling-dagʻini|Qoʻrboshi-ning|Samar-qand|Shamshodbek-ning|So-diqning|Sov-chim|Tosh-kand|Tosh-kandning|Toʻybe-kaning|Uchra-shaturgʻan|Un-dan|Xudo-yorning|Xush-roʻy|Xush-roʻybibi|Xush-roʻyning|Yusuf-bek|Zay-nab|Zay-nabka|aka-ning|al-lanarsa|al-laqachon|alay-hissalom|allaqa-yoqlarda|an-duhlar|ancha-gina|as-bobi|asno-sida|astagʻ-firulloh|ay-tingchi|ba-robari|bek-ning|ber-masdan|berar-miz|beril-sin|bi-lamiz|bi-lish|bi-rinchi|bi-rinchidan|bil-dirdi|bila-miz|bilan-gina|bilsan-giz|birav-ning|birin-chidek|biz-ning|bo-rish|borli-gʻigʻa|bosh-ladi|bosh-lagʻan|bosh-qa|boshqalar-ning|boʻ-gʻildilar|boʻ-ladir|boʻ-lasan|boʻ-shab|boʻgʻil-gʻangʻa|boʻl-di|boʻl-gʻan|boʻl-gʻani|boʻl-maydir|boʻl-sa|boʻl-sin|boʻla-dirgʻan|boʻlgʻan-ligʻingizni|boʻlgʻan-liqdan|boʻli-shib|boʻlmoq-qa|boʻyun-cha|buyur-magʻuncha|buzilma-gʻanini|buzu-qilar|chalgʻi-tadi|chi-qarib|chiqa-rish|chiqabe-ringiz|chiqi-lishini|cho-yingdan|choʻk-kalashini|dahboshilari-mizga|darbo-zabonlarga|darboza-ning|darichasi-dan|dastur-xon|davla-tingiz|de-ganlar|de-yishingiz|deganla-ridek|dir-dir|dod-xoh|dom-lasi|dom-laxoʻjaning|dun-yoda|dunyo-dan|eri-ning|erta-lab|eshik-ning|eshit-dim|eshit-kan|eshit-maganga|eshiti-ladir|farq-lik|fav-qulodda|fik-riga|gapla-ridan|gapla-ringiz|gi-yohlar|gunoh-sizning|gunohkor-larni|gʻayratlarin-gizga|hazratlari-ning|hikoyala-ridagi|hiqil-dogʻida|hissiyo-tini|hoji-ning|holsiz-lanib|hozir-langʻandek|hoʻl-lamagʻaningda|hukmdorligʻi-mizni|hushsiz-larcha|ik-kingizning|ikkimiz-ning|ikrom-laringiz|ilga-riga|is-tiqboligʻa|ishla-riga|ishla-ringni|isteh-zo|isteh-zolanib|isteh-zolarini|isteh-zolik|itbachchala-ringni|ix-tiyor|ixti-yorsiz|ja-zolari|janobla-ridin|jasorat-landi|joʻna-magʻanmi|joʻrt-taga|kamchilik-lar|kampir-ning|kasa-lingni|kashfi-yotdan|ke-ladir|ke-lish|ke-lishiga|ke-yin|ke-yingi|kechi-radir|kechi-rilib|kel-dingmi|kel-madi|kelishla-ridan|ki-yimlar|kich-kinagina|kim-ningdir|kimsa-ning|kir-dilar|kirgu-zib|kishi-lar|kishi-ning|koʻcha-ning|koʻng-lingizga|koʻr-satdi|koʻri-shib|koʻrin-dimi|koʻrin-gan|koʻrin-guchi|koʻta-rilib|koʻtari-lib|ku-lish|ku-lishdilar|kulimsi-rar|kunla-rini|lovullatmoq-qa|ma-ning|magʻru-riyat|maj-hul|majbu-riyat|majburi-yati|man-sab|margʻilonliq-ning|mash-gʻullar|mashaq-qatlari|masla-hatdir|masla-hatingizni|maʼ-qul|maʼyusi-yat|meh-monlar|meh-monxonada|meh-monxonaga|mehmon-larga|mehmon-xonada|mehmon-xonadan|mehmon-xonagʻa|mehmonxo-nada|mi-yonasidagi|moyla-gʻandek|mu-solahadan|mu-taassir|mubo-rak|muhab-bati|mulo-yimgʻina|muloha-zasida|mulohazala-rigacha|munaq-qash|murojaatnoma-larda|muvaffaqi-yati|na-moyish|naf-silamrga|nar-sa|narsa-ning|niho-yat|niho-yatda|nikoh-ni|no-nishtani|nursiz-lansa|ochiq-qina|ogʻri-tishgʻa|ol-dingʻi|olabay-roq|oldir-gʻan|omilla-ridan|ona-ning|ona-si|onasi-ning|ongla-gʻangʻa|ora-sidagʻi|orala-rida|orqa-sini|otam-ning|otan-gizning|oti-ning|oyim-ning|oyoqla-rigʻa|oʻchoq-boshi|oʻgʻ-lim|oʻgʻ-rini|oʻl-turgan|oʻlim-dan|oʻltu-radilar|oʻltu-radir|oʻnggʻay-siz|oʻngʻaysiz-lanib|oʻqu-gʻuchigʻa|oʻrda-ning|oʻrtoqla-ridan|oʻtmas-danmi|oʻx-shaydir|oʻxsha-tib|oʻxshat-qan|oʻyla-magʻan|oʻyla-tib|oʻylay-man|oʻzi-ning|oʻzlari-ning|pari-shon|pay-qamay|pi-ching|pi-yolani|piyo-lasini|qa-ramogʻida|qa-yoqqa|qabi-lidan|qada-lib|qar-shi|qara-gʻan|qara-gʻanda|qarash-dilar|qay-tardim|qaygʻin-gizdan|qayt-di|qi-lamiz|qi-lin|qi-lingʻach|qi-lingʻan|qi-lishdan|qi-lishmoqchi|qi-lishni|qi-yofada|qi-zimnikiga|qi-ziqsindi|qich-qirdi|qil-gʻandek|qila-dirgʻan|qila-turgʻan|qili-nishidir|qilin-gʻandan|qilmoqchi-siz|qip-choqlarning|qisti-rilgʻan|qo-lishgʻa|qo-lishi|qo-lishingiz|qo-lishmaydir|qol-di|qol-magʻaykim|qolgʻan-dan|qoron-gʻulatadirgʻan|qoʻ-yishga|qoʻr-boshining|qoʻrqdin-gizmi|qoʻy-mayman|qoʻygʻa-nidek|qoʻzgʻal-dilar|qu-lidan|qucho-gʻigʻa|quchoq-lasha|qudala-ringninggina|qus-moqda|qushbegi-ning|quti-dorgʻa|quti-laman|quti-lish|qutidor-ning|quvo-naymi|quvondi-rishgʻacha|ra-vishda|ravi-shida|sa-ning|sansi-ragan|sansi-ray|saq-langʻan|saqlagʻa-ningiz|sar-xonani|say-ridan|se-ning|sekin-gina|shahan-shohi|shahar-larga|shaharlari-mizni|sharbatdor-ning|shikoyatla-rini|sho-pirinib|shu-ning|shu-ningdek|shuna-qangi|shundoq-ki|si-qilgʻan|si-ringni|sich-qonni|sigʻdi-radir|sipo-rishlar|siril-gan|siz-ning|so-lingʻan|so-yasida|sogʻi-nibqina|sov-chilarning|sov-chingizga|sov-gʻasini|soʻ-radi|soʻ-radim|soʻ-ragʻandagʻina|soʻ-roqqa|soʻra-di|soʻra-gʻuchigʻa|soʻra-sam|soʻrash-moqqa|soʻz-lari|soʻz-lashdik|soʻz-layman|soʻzla-ringizni|soʻzlagʻa-nim|soʻzlashqa-ningizda|ta-nishdirilgʻan|ta-rafni|ta-yin|taaj-jubda|talta-yishib|tan-gani|taq-sir|taraf-lardan|tari-ximizning|tash-viqotlari|tashqarin-gizdan|tavanxo-naga|taxtla-rini|te-rakka|ti-kilgan|tiki-lib|tinch-likmi|tiqiladir-gʻan|to-mongʻa|tolala-rini|tomo-nidan|tor-tib|toʻgʻri-sida|toʻgʻrila-rida|toʻl-dirib|toʻqunish-mamizda|toʻxta-di|toʻxta-tib|toʻxtat-moqqa|tu-rishimgʻa|tu-rishimni|tur-sin|tush-kan|tushayoz-gʻan|tushi-rilib|tushun-maguchi|uchun-gina|ular-ning|umi-dingni|umidsiz-lanib|uqdir-moqchi|ustila-riga|uyi-miz|uyla-nishdayoq|uyla-riga|uza-tib|uzatmoq-chidirlar|uzogʻlash-qandan|uzoq-dan|uzoq-roqda|vah-shiyni|vaqtla-rida|vazi-fangdir|vijir-vijir|xa-yoliylik|xalo-yiqning|xalq-ning|xayol-lar|xiyo-nat|xiyo-natnomasini|xo-nimgʻa|xo-tingʻa|xo-tinigʻa|xoti-nimni|xoti-nimnigʻina|xotinlar-ning|xoʻroz-lardek|xudo-ning|xunxoʻrlik-larim|yashi-ringʻan|yashi-ringʻandek|yashi-rinib|ye-dingmi|yerda-gi|yi-gitlari|yigi-ti|yigit-ka|yigʻishtiril-gʻanligʻidan|yil-lab|yiqi-lib|yogʻochi-ning|yolgʻon-lashidan|yoqil-gʻandan|yoqim-liq|yosh-ning|yozil-gʻanidan|yoʻl-doshim|yoʻla-gʻanda|yoʻlak-dan|yoʻqo-tib|yu-rishingiz|yubo-rish|yuqo-ridagʻi|yuqo-riligʻidan|yuv-di|zanji-rini|zar-ra|zavqlan-gʻandirsiz|zimman-gizga)\\b)([A-Za-zʻʼ]+)-",
+          "\\1"
+        ],
+        [
+          "\\b([Uu])chtoʻ rt",
+          "\\1ch-toʻrt"
+        ],
+        [
+          "toʻlatoʻ kis",
+          "toʻla-toʻkis"
+        ],
+        [
+          "qoʻyardaqoʻ ymay",
+          "qoʻyarda-qoʻymay"
+        ],
+        [
+          "pushtigoʻ las",
+          "pushti-goʻlas"
+        ],
+        [
+          "Qoʻlmaqoʻ l\\b",
+          "Qoʻlma-qoʻl"
+        ],
+        [
+          "oʻzingoʻ zingga",
+          "oʻzing-oʻzingga"
+        ],
+        [
+          "qoʻliniqoʻ ligʻa",
+          "qoʻlini qoʻligʻa"
+        ],
+        [
+          "Oʻqudimoʻ qudimda",
+          "Oʻqudim-oʻqudimda"
+        ],
+        [
+          "\\bQur ʼoni\\b",
+          "Qurʼoni"
+        ]
+      ],
+      "append": "Manba: Vikimanba (https://wikisource.org/wiki/O%27tkan_kunlar). Jamoat mulki boʻlgan asar."
+    }
+  ]
+}

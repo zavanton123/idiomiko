@@ -622,6 +622,14 @@ object BookPacks {
             downloadSize = 893_706,
         ),
         BookPack(
+            id = "books-uz",
+            languageCode = "uz",
+            title = "Uzbek",
+            summary = "Classics of early Uzbek literature from B1 to C2: Jadid children's stories, encyclopedia reads on Uzbekistan, Cholpon's stories and poems, the first Uzbek plays, and Abdulla Qodiriy's stories, comic sketches and his novel Oʻtkan kunlar.",
+            url = "$BASE_URL/books-uz.sqlite.gzip",
+            downloadSize = 423_610,
+        ),
+        BookPack(
             id = "books-vi",
             languageCode = "vi",
             title = "Vietnamese",
