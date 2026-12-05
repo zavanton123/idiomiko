@@ -1,0 +1,433 @@
+{
+  "language": "gl",
+  "books": [
+    {
+      "id": "gl-galicia-artigos",
+      "level": "B1",
+      "title": "Galicia en artigos",
+      "author": "Wikipedia",
+      "summary": "Short encyclopedia entries on Galicia's cities, coasts, monuments and the Way of St James.",
+      "url": "https://gl.wikipedia.org/",
+      "license": "CC BY-SA 4.0",
+      "tags": [
+        "culture",
+        "travel",
+        "history"
+      ],
+      "source": "wikipedia",
+      "pages": [
+        "Galicia",
+        "Santiago de Compostela",
+        "Catedral de Santiago de Compostela",
+        "Pórtico da Gloria",
+        "Camiño de Santiago",
+        "A Coruña",
+        "Torre de Hércules",
+        "Vigo",
+        "Cíes",
+        "Lugo",
+        "Ourense",
+        "Pontevedra",
+        "Rías Baixas",
+        "Costa da Morte",
+        "Fisterra",
+        "Cabo Ortegal",
+        "Praia de Augas Santas",
+        "Ribeira Sacra",
+        "Miño",
+        "Castro de Baroña"
+      ],
+      "append": "Fonte: Wikipedia, a enciclopedia libre (https://gl.wikipedia.org/), introducións dos artigos citados, licenza CC BY-SA 4.0.",
+      "replace": [
+        [
+          " \\( pronunciación \\)",
+          ""
+        ],
+        [
+          " \\(\\[ɡaˈleɣo̝\\]\\)",
+          ""
+        ],
+        [
+          " \\(véxase[^)]*\\)",
+          ""
+        ],
+        [
+          "  +",
+          " "
+        ]
+      ]
+    },
+    {
+      "id": "gl-tradicions-artigos",
+      "level": "B1",
+      "title": "Tradicións galegas",
+      "author": "Wikipedia",
+      "summary": "Short encyclopedia entries on Galician language, music, festivals, legends and food.",
+      "url": "https://gl.wikipedia.org/",
+      "license": "CC BY-SA 4.0",
+      "tags": [
+        "culture",
+        "legends"
+      ],
+      "source": "wikipedia",
+      "pages": [
+        "Lingua galega",
+        "Día das Letras Galegas",
+        "Rosalía de Castro",
+        "Alfonso Daniel Rodríguez Castelao",
+        "Cantigas de Santa María",
+        "Gaita galega",
+        "Muiñeira",
+        "Cultura castrexa",
+        "Hórreo",
+        "Cruceiro",
+        "Pazo",
+        "Meiga",
+        "Santa Compaña",
+        "Queimada",
+        "Entroido",
+        "Magosto",
+        "Noite de san Xoán",
+        "Romaría",
+        "Caldo galego",
+        "Polbo á feira",
+        "Empanada",
+        "Lacón con grelos",
+        "Filloa",
+        "Queixo Tetilla",
+        "Albariño",
+        "Lobo ibérico"
+      ],
+      "append": "Fonte: Wikipedia, a enciclopedia libre (https://gl.wikipedia.org/), introducións dos artigos citados, licenza CC BY-SA 4.0.",
+      "replace": [
+        [
+          " \\( pronunciación \\)",
+          ""
+        ],
+        [
+          " \\(\\[ɡaˈleɣo̝\\]\\)",
+          ""
+        ],
+        [
+          " \\(véxase[^)]*\\)",
+          ""
+        ],
+        [
+          "  +",
+          " "
+        ]
+      ]
+    },
+    {
+      "id": "gl-contos-labarta",
+      "level": "B2",
+      "title": "O tío Miseria e outros contos",
+      "author": "Enrique Labarta Pose",
+      "summary": "Two humorous tales of 1897 from the Galician countryside: a poor peasant's journey to heaven and hell, and the exorcisms at the Barca pilgrimage.",
+      "url": "https://gl.wikisource.org/wiki/O_tío_Miseria_e_outros_contos",
+      "license": "Public domain",
+      "tags": [
+        "short stories",
+        "fairy tales",
+        "humour",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "O tío Miseria. Conto metá deste mundo, e metá do outro",
+        "Na romaría da Barca. Como se sacan os demos do corpo"
+      ],
+      "append": "Fonte: Wikisource (https://gl.wikisource.org/wiki/O_tío_Miseria_e_outros_contos). Obra no dominio público.",
+      "parts": [
+        {
+          "from": "^I\\n\\nEra o tío Miseria",
+          "to": "^Notas$",
+          "title": "O tío Miseria"
+        },
+        {
+          "from": "^I\\n\\nO meu sobriño Xan de Outeda",
+          "title": "Na romaría da Barca"
+        }
+      ],
+      "drop": [
+        "^R\\. I \\.P\\n"
+      ]
+    },
+    {
+      "id": "gl-contos-galegos",
+      "level": "B2",
+      "title": "Contos galegos",
+      "author": "Varios autores",
+      "summary": "Nine short stories of the Galician revival, 1864–1928: Rosalía de Castro's tale of a cunning suitor, village children, sailors, emigrants and the Napoleonic war.",
+      "url": "https://gl.wikisource.org/wiki/Categoría:Contos",
+      "license": "Public domain",
+      "tags": [
+        "short stories",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Contos da miña terra",
+        "Polos niños",
+        "Truada de rapaces",
+        "Xavier",
+        "A peneda negra",
+        "Conto vello...",
+        "Conto sinxelo",
+        "Home viaxeiro",
+        "Conto de guerra"
+      ],
+      "append": "Fonte: Wikisource (https://gl.wikisource.org/wiki/Categoría:Contos). Obra no dominio público.",
+      "parts": [
+        {
+          "from": "^Un día de inverno ó caer",
+          "to": "^FIN$",
+          "title": "Conto gallego (Rosalía de Castro)"
+        },
+        {
+          "from": "^— Eu ben sei dun niño de melro",
+          "to": "^Amador Montenegro Saavedra$",
+          "title": "Polos niños (Amador Montenegro)"
+        },
+        {
+          "from": "^Avocar o nome de Lugrís",
+          "to": "^Véxase tamén$",
+          "title": "Truada de rapaces (Luís Otero Pimentel)"
+        },
+        {
+          "from": "^Era Mariquiñas unha rapaza",
+          "to": "^Buenos Aires\\.$",
+          "title": "Xavier (Alfredo Nan de Allariz)"
+        },
+        {
+          "from": "^—Non o doides, miña Rosiña",
+          "to": "^Buenos Aires, enero",
+          "title": "A peneda negra (Alfredo Nan de Allariz)"
+        },
+        {
+          "from": "^Contáronme o caso",
+          "to": "^Publicado en$",
+          "title": "Conto vello (Alfredo Nan de Allariz)"
+        },
+        {
+          "from": "^Conocín o máis forte boxeador",
+          "to": "^Antón LOSADA DIÉGUEZ$",
+          "title": "Conto sinxelo (Antón Losada Diéguez)"
+        },
+        {
+          "from": "^Boteime a camiñar pol-o Ceo",
+          "to": "^Notas$",
+          "title": "Home viaxeiro (Antón Losada Diéguez)"
+        },
+        {
+          "from": "^O redor da lareira do vello pazo",
+          "title": "Conto de guerra (Camilo Díaz Baliño)"
+        }
+      ],
+      "drop": [
+        "^\\* \\*\\n\\n\\*\\n",
+        "^\\*+\\n"
+      ]
+    },
+    {
+      "id": "gl-ana-maria",
+      "level": "B2",
+      "title": "Ana María",
+      "author": "Xoán Xesús González",
+      "summary": "A short novel of 1925: a country doctor tells how he loved and lost Ana María, whom the village believed bewitched.",
+      "url": "https://gl.wikisource.org/wiki/Ana_María",
+      "license": "Public domain",
+      "tags": [
+        "novella",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Ana María"
+      ],
+      "append": "Fonte: Wikisource (https://gl.wikisource.org/wiki/Ana_María). Obra no dominio público.",
+      "from": "^ANA MARIA\\n\\nI\\n",
+      "to": "^Compostela 13 de San Xoan",
+      "drop": [
+        "^\\[p\\. \\d+\\]\\n"
+      ],
+      "replace": [
+        [
+          "(?<=[a-záéíóúñ])I(?=[a-záéíóúñI]|\\b)",
+          "l"
+        ],
+        [
+          "\\bIle(s?)\\b",
+          "lle\\1"
+        ]
+      ]
+    },
+    {
+      "id": "gl-probes-de-deus",
+      "level": "B2",
+      "title": "Os probes de Deus",
+      "author": "Luís Amado Carballo",
+      "summary": "A novella of 1925 about Pedro Lueiro, an old peasant who escapes the poorhouse to wander the roads with the beggars and blind singers of Galicia.",
+      "url": "https://gl.wikisource.org/wiki/Os_probes_de_Deus",
+      "license": "Public domain",
+      "tags": [
+        "novella",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Os probes de Deus"
+      ],
+      "append": "Fonte: Wikisource (https://gl.wikisource.org/wiki/Os_probes_de_Deus). Obra no dominio público.",
+      "from": "^I\\n\\n\\.\\.\\.Aos poucos",
+      "to": "^L\\. Amado Carballo\\.$"
+    },
+    {
+      "id": "gl-nino-de-pombas",
+      "level": "C1",
+      "title": "O niño de pombas",
+      "author": "Antonio López Ferreiro",
+      "summary": "A historical novel of 1905 set in twelfth-century Compostela, in the days of Archbishop Gelmírez and the Count of Traba.",
+      "url": "https://gl.wikisource.org/wiki/O_niño_de_pombas",
+      "license": "Public domain",
+      "tags": [
+        "novel",
+        "history",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "O niño de pombas"
+      ],
+      "append": "Fonte: Wikisource (https://gl.wikisource.org/wiki/O_niño_de_pombas). Obra no dominio público.",
+      "from": "^I\\n\\nQué carreira",
+      "to": "^\\(1\\) Bendoiro",
+      "drop": [
+        " ?\\(\\d{1,2}\\)"
+      ],
+      "replace": [
+        [
+          "(\\w)-\\n\\n(?=[a-záéíóúñç])",
+          "\\1"
+        ],
+        [
+          "^([^\\n]{45,}[^.!?:…»\"”\\n])\\n\\n(?=[^\\n])",
+          "\\1 "
+        ],
+        [
+          "(?<=[a-záéíóúñ])I(?=[a-záéíóúñI]|\\b)",
+          "l"
+        ],
+        [
+          "Bendoiro \\?\\.",
+          "Bendoiro."
+        ],
+        [
+          "\\bIle(s?)\\b",
+          "lle\\1"
+        ]
+      ]
+    },
+    {
+      "id": "gl-castelo-de-pambre",
+      "level": "C1",
+      "title": "O Castelo de Pambre",
+      "author": "Antonio López Ferreiro",
+      "summary": "A historical novel of 1895 about Galician nobles and the civil war of the fourteenth century around the castle of Pambre.",
+      "url": "https://gl.wikisource.org/wiki/O_Castelo_de_Pambre",
+      "license": "Public domain",
+      "tags": [
+        "novel",
+        "history",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "O Castelo de Pambre"
+      ],
+      "append": "Fonte: Wikisource (https://gl.wikisource.org/wiki/O_Castelo_de_Pambre). Obra no dominio público.",
+      "from": "^I\\n\\nSACRETO",
+      "to": "^Agora pra poñer o ramo",
+      "drop": [
+        "^\\[\\d+\\] .*\\n?",
+        "\\[\\d+\\]"
+      ],
+      "replace": [
+        [
+          "Gonealo",
+          "Gonçalo"
+        ]
+      ]
+    },
+    {
+      "id": "gl-catecismo-labrego",
+      "level": "C1",
+      "title": "Catecismo do labrego",
+      "author": "Valentín Lamas Carvajal",
+      "summary": "A satirical catechism of 1889 in which a Galician peasant answers questions on taxes, landlords, lawyers and priests.",
+      "url": "https://gl.wikisource.org/wiki/Catecismo_d'a_Doutrina_Labrega",
+      "license": "Public domain",
+      "tags": [
+        "humour",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Catecismo d'a Doutrina Labrega"
+      ],
+      "append": "Fonte: Wikisource (https://gl.wikisource.org/wiki/Catecismo_d'a_Doutrina_Labrega). Obra no dominio público.",
+      "from": "^Decraracion da doutrina labrega",
+      "replace": [
+        [
+          "(\\w)-\\n\\n(?=[a-záéíóúñç])",
+          "\\1"
+        ],
+        [
+          "^([^\\n]{45,}[^.!?:…»\"”\\n])\\n\\n(?=[^\\n])",
+          "\\1 "
+        ],
+        [
+          "(?<=[a-záéíóúñ])I(?=[a-záéíóúñI]|\\b)",
+          "l"
+        ],
+        [
+          "\\bIle(s?)\\b",
+          "lle\\1"
+        ]
+      ]
+    },
+    {
+      "id": "gl-cantares-gallegos",
+      "level": "C1",
+      "title": "Cantares gallegos",
+      "author": "Rosalía de Castro",
+      "summary": "Rosalía de Castro's 1863 book of poems in the voice of Galician folk song, the founding work of modern Galician literature.",
+      "url": "https://www.gutenberg.org/ebooks/59037",
+      "license": "Public domain",
+      "tags": [
+        "poetry",
+        "classic"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 59037,
+      "lines": true,
+      "from": "^I\\n\\n +As de cantar",
+      "to": "^GLOSARIO",
+      "drop": [
+        "^LA GAITA GALLEGA\\n[\\s\\S]*?(?=^Á GAITA GALLEGA)",
+        "^  \\[\\d\\][^\\n]*\\n(  [^\\n]+\\n)*",
+        "\\[\\d\\]"
+      ],
+      "replace": [
+        [
+          "--",
+          "—"
+        ],
+        [
+          "=([^=\\n]+)=",
+          "\\1"
+        ]
+      ]
+    }
+  ]
+}

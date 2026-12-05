@@ -158,6 +158,14 @@ object BookPacks {
             downloadSize = 669_397,
         ),
         BookPack(
+            id = "books-gl",
+            languageCode = "gl",
+            title = "Galician",
+            summary = "Authentic Galician texts from B1 to C1: Wikipedia reads on Galicia and its traditions, folk tales and classic stories, novels by López Ferreiro, Lamas Carvajal's Catecismo do labrego and Rosalía de Castro's Cantares gallegos.",
+            url = "$BASE_URL/books-gl.sqlite.gzip",
+            downloadSize = 297_588,
+        ),
+        BookPack(
             id = "books-he",
             languageCode = "he",
             title = "Hebrew",
