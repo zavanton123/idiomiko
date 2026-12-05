@@ -326,6 +326,14 @@ object BookPacks {
             downloadSize = 931_692,
         ),
         BookPack(
+            id = "books-kn",
+            languageCode = "kn",
+            title = "Kannada",
+            summary = "Authentic texts from B1 to C2: Wikipedia and encyclopedia reads on Karnataka, North Karnataka folk tales, Panje's Tulu legend of Koti and Chennaya, Niranjana's stories and novel, and the classic novels of Galaganatha and Devudu.",
+            url = "$BASE_URL/books-kn.sqlite.gzip",
+            downloadSize = 746_854,
+        ),
+        BookPack(
             id = "books-ko",
             languageCode = "ko",
             title = "Korean",
