@@ -1,0 +1,661 @@
+{
+  "language": "is",
+  "books": [
+    {
+      "id": "is-mjallhvit",
+      "level": "B1",
+      "title": "Mjallhvít",
+      "author": "Grimmsbræður (M. Grímsson íslenskaði)",
+      "summary": "Snow White, the Grimm fairy tale, in Magnús Grímsson's Icelandic translation for children (1852).",
+      "url": "https://www.gutenberg.org/ebooks/16846",
+      "license": "Public domain",
+      "tags": [
+        "fairy tales",
+        "children",
+        "classic"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 16846,
+      "drop": [
+        "^ÆFINTÝRI HANDA BÖRNUM,[\\s\\S]*?1852\\.\\n",
+        "^\\[Footnote[^\\]]*\\]\\n?",
+        "\\[\\d+\\]"
+      ],
+      "replace": [
+        [
+          "\\s*--\\s*",
+          " – "
+        ]
+      ]
+    },
+    {
+      "id": "is-aevintyri",
+      "level": "B1",
+      "title": "Íslensk ævintýri",
+      "author": "Jón Árnason",
+      "summary": "Icelandic fairy tales from Jón Árnason's great collection: Búkolla, Gilitrutt, Kolrassa, Hlinur the king's son and the foolish Bakki brothers.",
+      "url": "https://is.wikisource.org/wiki/%C3%8Dslenzkar_%C3%BEj%C3%B3%C3%B0s%C3%B6gur_og_%C3%A6fint%C3%BDri",
+      "license": "Public domain",
+      "tags": [
+        "fairy tales",
+        "humour",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Íslenzkar þjóðsögur og æfintýri/Ævintýri/Búkolla",
+        "Íslenzkar þjóðsögur og æfintýri/Goðfræðisögur/Gilitrutt",
+        "Íslenzkar þjóðsögur og æfintýri/Ævintýri/Sagan af Kolrössu krókríðandi",
+        "Íslenzkar þjóðsögur og æfintýri/Ævintýri/Velvakandi og bræður hans (1)",
+        "Íslenzkar þjóðsögur og æfintýri/Ævintýri/Sagan af Hlini kóngssyni",
+        "Íslenzkar þjóðsögur og æfintýri/Ævintýri/Karlssonur, Lítill, Trítill og fuglarnir",
+        "Íslenzkar þjóðsögur og æfintýri/Ævintýri/Sagan af Fóu feykirófu",
+        "Íslenzkar þjóðsögur og æfintýri/Ævintýri/Kiðuvaldi",
+        "Íslenzkar þjóðsögur og æfintýri/Ævintýri/Smjörkvartilið",
+        "Íslenzkar þjóðsögur og æfintýri/Ævintýri/Hálfdan heimski",
+        "Íslenzkar þjóðsögur og æfintýri/Ævintýri/Þú ert mitt ofurefli",
+        "Íslenzkar þjóðsögur og æfintýri/Kímnisögur/Bakkabræður (1)"
+      ],
+      "drop": [
+        "^Höfundur: .*\\n?",
+        "^Þýðing: .*\\n?",
+        "^.*→\\s*$",
+        "^←.*$",
+        "^Íslenzkar þjóðsögur og æ[fv]intýri( \\(\\d{4}\\))?\\s*$"
+      ],
+      "replace": [
+        [
+          "^([^\\n]+?)(?: \\(\\d+\\))?\\n+\\1$",
+          "\\1"
+        ],
+        [
+          "\\s*\\[aðrir:[^\\]]*\\]",
+          ""
+        ],
+        [
+          "\\[([^\\]\\n]{1,40})\\]",
+          "\\1"
+        ],
+        [
+          "[\\[\\]]",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": "is-island",
+      "level": "B1",
+      "title": "Ísland: land og þjóð",
+      "author": "Wikipedia",
+      "summary": "Short encyclopedia reads on Iceland: its history, volcanoes, glaciers and geysers, horses and sheep, Christmas lads and winter feasts.",
+      "url": "https://is.wikipedia.org/wiki/%C3%8Dsland",
+      "license": "CC BY-SA 4.0",
+      "tags": [
+        "nonfiction",
+        "culture",
+        "nature",
+        "history"
+      ],
+      "source": "wikipedia",
+      "pages": [
+        "Ísland",
+        "Landnámsöld",
+        "Ingólfur Arnarson",
+        "Alþingi",
+        "Íslendingasögur",
+        "Snorri Sturluson",
+        "Leifur heppni",
+        "Íslenska",
+        "Reykjavík",
+        "Akureyri",
+        "Vestmannaeyjar",
+        "Surtsey",
+        "Hekla",
+        "Eyjafjallajökull",
+        "Skaftáreldar",
+        "Vatnajökull",
+        "Jökulsárlón",
+        "Geysir",
+        "Þingvellir",
+        "Mývatn",
+        "Bláa lónið",
+        "Segulljós",
+        "Íslenski hesturinn",
+        "Íslenska sauðkindin",
+        "Íslenskur fjárhundur",
+        "Lundi",
+        "Álfar",
+        "Grýla",
+        "Jólasveinarnir",
+        "Þorrablót",
+        "Þorramatur",
+        "Bóndadagur",
+        "Sprengidagur",
+        "Lopapeysa",
+        "Íslenski þjóðhátíðardagurinn",
+        "Halldór Laxness",
+        "Þorskastríðin",
+        "Hallgrímskirkja"
+      ],
+      "append": "Heimild: Wikipedia, frjálsa alfræðiritið (https://is.wikipedia.org), með leyfinu CC BY-SA 4.0.",
+      "drop": [
+        "^Tilurð og jarðsjór\\n",
+        "^Vistkerfi\\n",
+        "\\[heimild vantar\\]"
+      ],
+      "replace": [
+        [
+          "Reykjavík \\(/reiːcaviːk/\\n\\) er",
+          "Reykjavík er"
+        ],
+        [
+          " manns júní 2026\\.\\)",
+          " manns (júní 2026)."
+        ],
+        [
+          "[ \\t]{2,}",
+          " "
+        ],
+        [
+          " +([.,])",
+          "\\1"
+        ],
+        [
+          " +$",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": "is-alfar-og-troll",
+      "level": "B2",
+      "title": "Álfar og tröll",
+      "author": "Jón Árnason",
+      "summary": "Folk tales of the hidden people, trolls, Grýla and the Yule Lads, from Jón Árnason's Icelandic folk tales (1862–64).",
+      "url": "https://is.wikisource.org/wiki/%C3%8Dslenzkar_%C3%BEj%C3%B3%C3%B0s%C3%B6gur_og_%C3%A6fint%C3%BDri",
+      "license": "Public domain",
+      "tags": [
+        "legends",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Íslenzkar þjóðsögur og æfintýri/Uppruni álfa",
+        "Íslenzkar þjóðsögur og æfintýri/Goðfræðisögur/Una álfkona",
+        "Íslenzkar þjóðsögur og æfintýri/Goðfræðisögur/Tungustapi",
+        "Íslenzkar þjóðsögur og æfintýri/Goðfræðisögur/Hildur álfadrottning",
+        "Íslenzkar þjóðsögur og æfintýri/Goðfræðisögur/Selmatseljan",
+        "Íslenzkar þjóðsögur og æfintýri/Goðfræðisögur/Átján barna faðir í álfheimum (1)",
+        "Íslenzkar þjóðsögur og æfintýri/Goðfræðisögur/Jólanóttin",
+        "Íslenzkar þjóðsögur og æfintýri/Goðfræðisögur/Marbendill",
+        "Íslenzkar þjóðsögur og æfintýri/Goðfræðisögur/Trunt, trunt og tröllin í fjöllunum",
+        "Íslenzkar þjóðsögur og æfintýri/Goðfræðisögur/Nátttröllið",
+        "Íslenzkar þjóðsögur og æfintýri/Goðfræðisögur/Gellivör",
+        "Íslenzkar þjóðsögur og æfintýri/Goðfræðisögur/Grýla",
+        "Íslenzkar þjóðsögur og æfintýri/Goðfræðisögur/Jólasveinar",
+        "Íslenzkar þjóðsögur og æfintýri/Goðfræðisögur/Bergþór Bláfellingur",
+        "Íslenzkar þjóðsögur og æfintýri/Djúpir eru Íslands álar"
+      ],
+      "drop": [
+        "^Höfundur: .*\\n?",
+        "^Þýðing: .*\\n?",
+        "^.*→\\s*$",
+        "^←.*$",
+        "^Íslenzkar þjóðsögur og æ[fv]intýri( \\(\\d{4}\\))?\\s*$"
+      ],
+      "replace": [
+        [
+          "^([^\\n]+?)(?: \\(\\d+\\))?\\n+\\1$",
+          "\\1"
+        ],
+        [
+          "\\s*\\[aðrir:[^\\]]*\\]",
+          ""
+        ],
+        [
+          "\\[([^\\]\\n]{1,40})\\]",
+          "\\1"
+        ],
+        [
+          "[\\[\\]]",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": "is-draugar",
+      "level": "B2",
+      "title": "Draugar, galdramenn og útilegumenn",
+      "author": "Jón Árnason",
+      "summary": "Ghost stories, sorcerers and outlaws from Jón Árnason's collection: the Deacon of Myrká, Galdra-Loftur, Sæmundur the Learned and Fjalla-Eyvindur.",
+      "url": "https://is.wikisource.org/wiki/%C3%8Dslenzkar_%C3%BEj%C3%B3%C3%B0s%C3%B6gur_og_%C3%A6fint%C3%BDri",
+      "license": "Public domain",
+      "tags": [
+        "legends",
+        "mystery",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Íslenzkar þjóðsögur og æfintýri/Draugasögur/Djákninn á Myrká",
+        "Íslenzkar þjóðsögur og æfintýri/Draugasögur/Móðir mín í kví, kví (1)",
+        "Íslenzkar þjóðsögur og æfintýri/Draugasögur/Þorgeirsboli",
+        "Íslenzkar þjóðsögur og æfintýri/Galdrasögur/Galdra-Loftur",
+        "Íslenzkar þjóðsögur og æfintýri/Galdrasögur/Nám Sæmundar",
+        "Íslenzkar þjóðsögur og æfintýri/Galdrasögur/Sæmundur fer úr Svartaskóla",
+        "Íslenzkar þjóðsögur og æfintýri/Galdrasögur/Sæmundur fróði fær Oddann",
+        "Íslenzkar þjóðsögur og æfintýri/Galdrasögur/Kölski mokar Oddafjósið",
+        "Íslenzkar þjóðsögur og æfintýri/Galdrasögur/Sæmundur og Líkaböng",
+        "Íslenzkar þjóðsögur og æfintýri/Galdrasögur/Sæmundur á banasænginni",
+        "Íslenzkar þjóðsögur og æfintýri/Útilegumannasögur/Fjalla-Eyvindur (1)",
+        "Íslenzkar þjóðsögur og æfintýri/Útilegumannasögur/Eyvindur og Halla",
+        "Íslenzkar þjóðsögur og æfintýri/Útilegumannasögur/Hellismanna saga"
+      ],
+      "drop": [
+        "^Höfundur: .*\\n?",
+        "^Þýðing: .*\\n?",
+        "^.*→\\s*$",
+        "^←.*$",
+        "^Íslenzkar þjóðsögur og æ[fv]intýri( \\(\\d{4}\\))?\\s*$"
+      ],
+      "replace": [
+        [
+          "^([^\\n]+?)(?: \\(\\d+\\))?\\n+\\1$",
+          "\\1"
+        ],
+        [
+          "\\s*\\[aðrir:[^\\]]*\\]",
+          ""
+        ],
+        [
+          "\\[([^\\]\\n]{1,40})\\]",
+          "\\1"
+        ],
+        [
+          "[\\[\\]]",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": "is-thusund-og-ein-nott",
+      "level": "B2",
+      "title": "Þúsund og ein nótt",
+      "author": "Steingrímur Thorsteinsson íslenskaði",
+      "summary": "Tales from the Arabian Nights in Steingrímur Thorsteinsson's classic translation: Scheherazade, the merchant and the genie, the fisherman and the genie, and Sindbad's seven voyages.",
+      "url": "https://is.wikisource.org/wiki/%C3%9E%C3%BAsund_og_ein_n%C3%B3tt",
+      "license": "Public domain",
+      "tags": [
+        "fairy tales",
+        "adventure",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Þúsund og ein nótt/Inngangur",
+        "Þúsund og ein nótt/Asninn, uxinn og bóndinn",
+        "Þúsund og ein nótt/Kaupmaðurinn og andinn",
+        "Þúsund og ein nótt/Sagan af fyrsta karlinum og hindinni",
+        "Þúsund og ein nótt/Sagan af öðrum karlinum og báðum svörtu hundunum",
+        "Þúsund og ein nótt/Sagan af þriðja karlinum með múlinn",
+        "Þúsund og ein nótt/Sagan af fiskimanninum og andanum",
+        "Þúsund og ein nótt/Sagan af gríska konunginum og Dúban lækni",
+        "Þúsund og ein nótt/Framhald sögunnar af fiskimanninum og andanum",
+        "Þúsund og ein nótt/Sagan af hinum unga konungi á svörtu eyjunum",
+        "Þúsund og ein nótt/Saga Sindbaðs farmanns",
+        "Þúsund og ein nótt/Fyrsta ferð Sindbaðs",
+        "Þúsund og ein nótt/Önnur ferð Sindbaðs farmanns",
+        "Þúsund og ein nótt/Þriðja ferð Sindbaðs farmanns",
+        "Þúsund og ein nótt/Fjórða ferð Sindbaðs farmanns",
+        "Þúsund og ein nótt/Fimmta ferð Sindbaðs farmanns",
+        "Þúsund og ein nótt/Sjötta ferð Sindbaðs farmanns",
+        "Þúsund og ein nótt/Sjöunda og síðasta ferð Sindbaðs farmanns"
+      ],
+      "drop": [
+        "^Höfundur: .*\\n?",
+        "^Þýðing: .*\\n?",
+        "^.*→\\s*$",
+        "^←.*$",
+        "^Af því Sjerasade sá að dagur var enn þá ekki kominn, byrjaði hún á nýrri sögu\\.\\s*\\Z"
+      ],
+      "unwrap": true,
+      "replace": [
+        [
+          "“?\\s*Ég man of vel hvað vezírarnir sögðu[\\s\\S]*?sagði honum þessa sögu:",
+          "“"
+        ]
+      ]
+    },
+    {
+      "id": "is-tomas-fraendi",
+      "level": "B2",
+      "title": "Tómas frændi",
+      "author": "Harriet Beecher Stowe (Guðrún Lárusdóttir íslenskaði)",
+      "summary": "Uncle Tom's Cabin in a shortened Icelandic version by Guðrún Lárusdóttir.",
+      "url": "https://is.wikisource.org/wiki/T%C3%B3mas_fr%C3%A6ndi",
+      "license": "Public domain",
+      "tags": [
+        "novel",
+        "classic",
+        "history"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Tómas frændi/I",
+        "Tómas frændi/II",
+        "Tómas frændi/III",
+        "Tómas frændi/IV",
+        "Tómas frændi/V",
+        "Tómas frændi/VI",
+        "Tómas frændi/VII",
+        "Tómas frændi/VIII",
+        "Tómas frændi/IX",
+        "Tómas frændi/X",
+        "Tómas frændi/XI",
+        "Tómas frændi/XII",
+        "Tómas frændi/XIII",
+        "Tómas frændi/XIV",
+        "Tómas frændi/XV",
+        "Tómas frændi/XVI",
+        "Tómas frændi/XVII",
+        "Tómas frændi/XVIII",
+        "Tómas frændi/XIX",
+        "Tómas frændi/XX"
+      ],
+      "drop": [
+        "^Höfundur: .*\\n?",
+        "^Þýðing: .*\\n?",
+        "^.*→\\s*$",
+        "^←.*$",
+        "^[IVXL]+\\s*\\n+Tómas frændi\\s*\\n"
+      ]
+    },
+    {
+      "id": "is-grasaferd",
+      "level": "B2",
+      "title": "Grasaferð og aðrar sögur",
+      "author": "Jónas Hallgrímsson, Jón Trausti, Benedikt Gröndal",
+      "summary": "Three short stories: Jónas Hallgrímsson's Moss-Gathering Trip, Jón Trausti's old night watchman on the shore, and Gröndal's retelling of Irving's Spectre Bridegroom.",
+      "url": "https://is.wikisource.org/wiki/Grasafer%C3%B0",
+      "license": "Public domain",
+      "tags": [
+        "short stories",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Grasaferð",
+        "Á fjörunni",
+        "Brúðardraugurinn"
+      ],
+      "drop": [
+        "^Höfundur: .*\\n?",
+        "^Þýðing: .*\\n?",
+        "^.*→\\s*$",
+        "^←.*$",
+        "^Lausleg þýðing Benedikts Gröndal á sögunni .*\\n?"
+      ]
+    },
+    {
+      "id": "is-thorgils-gjallandi",
+      "level": "C1",
+      "title": "Sögur úr sveitinni",
+      "author": "Þorgils gjallandi",
+      "summary": "Five realist stories of farm life in north Iceland around 1900 by Þorgils gjallandi.",
+      "url": "https://is.wikisource.org/wiki/H%C3%B6fundur:%C3%9Eorgils_gjallandi",
+      "license": "Public domain",
+      "tags": [
+        "short stories",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Bernskuminning",
+        "Brestur",
+        "Einar Andrésson",
+        "Ef Guð lofar",
+        "Aftanskin"
+      ],
+      "drop": [
+        "^Höfundur: .*\\n?",
+        "^Þýðing: .*\\n?",
+        "^.*→\\s*$",
+        "^←.*$"
+      ]
+    },
+    {
+      "id": "is-piltur-og-stulka",
+      "level": "C1",
+      "title": "Piltur og stúlka",
+      "author": "Jón Thoroddsen",
+      "summary": "Lad and Lass (1850), the first Icelandic novel: young love between Indriði and Sigríður, between the farm and Reykjavík.",
+      "url": "https://is.wikisource.org/wiki/Piltur_og_st%C3%BAlka",
+      "license": "Public domain",
+      "tags": [
+        "novel",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Piltur og stúlka/1",
+        "Piltur og stúlka/2",
+        "Piltur og stúlka/3",
+        "Piltur og stúlka/4",
+        "Piltur og stúlka/5",
+        "Piltur og stúlka/6",
+        "Piltur og stúlka/7",
+        "Piltur og stúlka/8"
+      ],
+      "drop": [
+        "^Höfundur: .*\\n?",
+        "^Þýðing: .*\\n?",
+        "^.*→\\s*$",
+        "^←.*$",
+        "\\A1\\s*\\n",
+        "^\\d+\\s*\\n+Piltur og stúlka\\s*\\n(?!\\n*\\[1\\. kafli\\])"
+      ],
+      "replace": [
+        [
+          "^\\[(\\d+\\. kafli)\\]$",
+          "\\1"
+        ]
+      ]
+    },
+    {
+      "id": "is-halla",
+      "level": "C1",
+      "title": "Halla",
+      "author": "Jón Trausti",
+      "summary": "Halla (1906), Jón Trausti's novel of a young woman's hard life on a heath farm in north Iceland.",
+      "url": "https://is.wikisource.org/wiki/Halla",
+      "license": "Public domain",
+      "tags": [
+        "novel",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Halla/1",
+        "Halla/2",
+        "Halla/3",
+        "Halla/4",
+        "Halla/5",
+        "Halla/6",
+        "Halla/7",
+        "Halla/8",
+        "Halla/9",
+        "Halla/10",
+        "Halla/11",
+        "Halla/12"
+      ],
+      "drop": [
+        "^Höfundur: .*\\n?",
+        "^Þýðing: .*\\n?",
+        "^.*→\\s*$",
+        "^←.*$",
+        "\\A1\\s*\\n",
+        "^\\d+\\s*\\n+Halla\\s*\\n(?=\\n*\\d+\\. kafli)"
+      ]
+    },
+    {
+      "id": "is-thaettir",
+      "level": "C1",
+      "title": "Íslendingaþættir",
+      "author": "Höfundar ókunnir",
+      "summary": "Short medieval tales of Icelanders abroad and at home: Auðun and his polar bear, Þorsteinn Staff-Struck, Þorsteinn and the ghost in the privy, Hreiðar the Fool, and more.",
+      "url": "https://is.wikisource.org/wiki/Au%C3%B0unar_%C3%BE%C3%A1ttur_vestfirska",
+      "license": "Public domain",
+      "tags": [
+        "short stories",
+        "history",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Auðunar þáttur vestfirska",
+        "Þorsteins þáttur stangarhöggs",
+        "Þorsteins þáttur skelks",
+        "Hreiðars þáttur",
+        "Þorsteins þáttur Austfirðings",
+        "Íslendings þáttur sögufróða",
+        "Stúfs þáttur hinn meiri",
+        "Odds þáttur Ófeigssonar"
+      ],
+      "drop": [
+        "^Höfundur: .*\\n?",
+        "^Þýðing: .*\\n?",
+        "^.*→\\s*$",
+        "^←.*$"
+      ]
+    },
+    {
+      "id": "is-njala-gunnar",
+      "level": "C2",
+      "title": "Brennu-Njáls saga: Gunnar á Hlíðarenda",
+      "author": "Höfundur ókunnur",
+      "summary": "The first half of Njáls saga, the greatest of the Icelandic sagas: Hallgerður, the friendship of Gunnar and Njáll, and Gunnar's last stand.",
+      "url": "https://is.wikisource.org/wiki/Brennu-Nj%C3%A1ls_saga",
+      "license": "Public domain",
+      "tags": [
+        "novel",
+        "history",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Brennu-Njáls saga/1",
+        "Brennu-Njáls saga/2",
+        "Brennu-Njáls saga/3",
+        "Brennu-Njáls saga/4",
+        "Brennu-Njáls saga/5",
+        "Brennu-Njáls saga/6",
+        "Brennu-Njáls saga/7",
+        "Brennu-Njáls saga/8",
+        "Brennu-Njáls saga/9",
+        "Brennu-Njáls saga/10",
+        "Brennu-Njáls saga/11",
+        "Brennu-Njáls saga/12",
+        "Brennu-Njáls saga/13",
+        "Brennu-Njáls saga/14",
+        "Brennu-Njáls saga/15",
+        "Brennu-Njáls saga/16",
+        "Brennu-Njáls saga/17",
+        "Brennu-Njáls saga/18",
+        "Brennu-Njáls saga/19",
+        "Brennu-Njáls saga/20",
+        "Brennu-Njáls saga/21",
+        "Brennu-Njáls saga/22",
+        "Brennu-Njáls saga/23",
+        "Brennu-Njáls saga/24",
+        "Brennu-Njáls saga/25",
+        "Brennu-Njáls saga/26",
+        "Brennu-Njáls saga/27",
+        "Brennu-Njáls saga/28",
+        "Brennu-Njáls saga/29",
+        "Brennu-Njáls saga/30",
+        "Brennu-Njáls saga/31",
+        "Brennu-Njáls saga/32",
+        "Brennu-Njáls saga/33",
+        "Brennu-Njáls saga/34",
+        "Brennu-Njáls saga/35",
+        "Brennu-Njáls saga/36",
+        "Brennu-Njáls saga/37",
+        "Brennu-Njáls saga/38",
+        "Brennu-Njáls saga/39",
+        "Brennu-Njáls saga/40",
+        "Brennu-Njáls saga/41",
+        "Brennu-Njáls saga/42",
+        "Brennu-Njáls saga/43",
+        "Brennu-Njáls saga/44",
+        "Brennu-Njáls saga/45",
+        "Brennu-Njáls saga/46",
+        "Brennu-Njáls saga/47",
+        "Brennu-Njáls saga/48",
+        "Brennu-Njáls saga/49",
+        "Brennu-Njáls saga/50",
+        "Brennu-Njáls saga/51",
+        "Brennu-Njáls saga/52",
+        "Brennu-Njáls saga/53",
+        "Brennu-Njáls saga/54",
+        "Brennu-Njáls saga/55",
+        "Brennu-Njáls saga/56",
+        "Brennu-Njáls saga/57",
+        "Brennu-Njáls saga/58",
+        "Brennu-Njáls saga/59",
+        "Brennu-Njáls saga/60",
+        "Brennu-Njáls saga/61",
+        "Brennu-Njáls saga/62",
+        "Brennu-Njáls saga/63",
+        "Brennu-Njáls saga/64",
+        "Brennu-Njáls saga/65",
+        "Brennu-Njáls saga/66",
+        "Brennu-Njáls saga/67",
+        "Brennu-Njáls saga/68",
+        "Brennu-Njáls saga/69",
+        "Brennu-Njáls saga/70",
+        "Brennu-Njáls saga/71",
+        "Brennu-Njáls saga/72",
+        "Brennu-Njáls saga/73",
+        "Brennu-Njáls saga/74",
+        "Brennu-Njáls saga/75",
+        "Brennu-Njáls saga/76",
+        "Brennu-Njáls saga/77"
+      ],
+      "drop": [
+        "^Höfundur: .*\\n?",
+        "^Þýðing: .*\\n?",
+        "^.*→\\s*$",
+        "^←.*$",
+        "\\A1\\s*\\n",
+        "^\\d+\\s*\\n+Brennu-Njáls saga\\s*\\n(?!\\n*1\\. kafli)"
+      ]
+    },
+    {
+      "id": "is-heljarslod",
+      "level": "C2",
+      "title": "Sagan af Heljarslóðarorrustu",
+      "author": "Benedikt Gröndal",
+      "summary": "Gröndal's comic mock-saga (1861) of the battle of Solferino, told in the high style of the old sagas.",
+      "url": "https://is.wikisource.org/wiki/Sagan_af_Heljarsl%C3%B3%C3%B0arorrustu",
+      "license": "Public domain",
+      "tags": [
+        "humour",
+        "novella",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Sagan af Heljarslóðarorrustu"
+      ],
+      "unwrap": true,
+      "drop": [
+        "^Höfundur: .*\\n?",
+        "^Þýðing: .*\\n?",
+        "^.*→\\s*$",
+        "^←.*$",
+        "^eftir Benedikt Gröndal\\s*$"
+      ],
+      "to": "^Heimild\\s*$"
+    }
+  ]
+}

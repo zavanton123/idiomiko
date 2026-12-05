@@ -206,6 +206,14 @@ object BookPacks {
             downloadSize = 1_880_609,
         ),
         BookPack(
+            id = "books-is",
+            languageCode = "is",
+            title = "Icelandic",
+            summary = "Authentic texts from B1 to C2: Icelandic fairy tales, ghost and troll stories, Wikipedia reads on Iceland, the first Icelandic novels, Jón Trausti's Halla, and the medieval tales and Njáls saga.",
+            url = "$BASE_URL/books-is.sqlite.gzip",
+            downloadSize = 740_117,
+        ),
+        BookPack(
             id = "books-it",
             languageCode = "it",
             title = "Italian",
