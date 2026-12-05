@@ -2674,10 +2674,10 @@ OVERRIDES["br"].update({"ra": ["ober"], "ran": ["ober"]})
 OVERRIDES["br"]["c'hall"] = ["gallout"]
 # deus is kaout's (en deus "he has"), which texts write far more than dont's "come!".
 OVERRIDES["br"]["deus"] = ["kaout"]
-# Noise: fed "fact" (no word of the pack, else filed under pediñ), a number, a name, a misspelling filed under genver; and
-# words of no entry filed under look-alikes (framm "frame" under bramm, plas "place" under blaz), Paris and Mari under
-# parañ, English new under nev.
-EXCLUDE["br"] = {"fed", "1añ", "james", "kenver", "framm", "plas", "paris", "vari", "new", "fedoù"}
+# Noise: a number, a name, a misspelling filed under genver; and words of no entry filed under look-alikes (framm "frame"
+# under bramm), Paris and Mari under parañ, English new under nev. (fed "fact" and plas "place" are words of their own:
+# frequency_breton.EVERYDAY.)
+EXCLUDE["br"] = {"1añ", "james", "kenver", "framm", "paris", "vari", "new"}
 # Ordinals written with digits (5vet, 3e), which the reader and the checker read as numbers.
 EXCLUDE["br"] |= {"2l", "3e", "4e", "5vet", "6vet", "7vet", "8vet", "9vet", "10vet"}
 # Hawaiian (build_frequency_list.py's hawaiian_words adds the words its pack lacks). The Niʻihau spellings with t go to the

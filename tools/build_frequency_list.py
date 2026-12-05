@@ -200,8 +200,12 @@ SOURCE_WEIGHTS = {"ga": {"leipzig": 0.375, "wikipedia": 0.375, "everyday": 0.25}
 SOURCE_ORDER["cy"] = ["leipzig", "everyday_mixed", "everyday"]
 BLEND.add("cy")
 SOURCE_WEIGHTS["cy"] = {"leipzig": 0.4, "everyday_mixed": 0.25, "everyday": 0.35}
-# Breton is counted from Leipzig's Wikipedia sentences alone, as its list was first built: its subtitles are 7,000 forms.
-SOURCE_ORDER["br"] = ["leipzig"]
+# Breton is counted from its Wikipedia: Leipzig's 100,000 sentences (1.8 million words), as its list was first built, and the
+# articles (15 million), without which every word past the 8,500th was written once and the list's last thousand was the pack's
+# words in the order of the alphabet. Its subtitles are 7,000 forms.
+SOURCE_ORDER["br"] = ["leipzig", "breton_wikipedia"]
+BLEND.add("br")
+SOURCE_WEIGHTS["br"] = {"leipzig": 0.3, "breton_wikipedia": 0.7}
 # Georgian is counted from news and Wikipedia alone: FrequencyWords' ka file is Bulgarian subtitles, misdecoded into
 # Georgian letters (ეა is да, თმა is има, ნალთ is нали), which put თმა "hair" 24th and ნალი "horseshoe" 140th.
 # Everyday words ranked far down in them (შენ 1823, ჭამს 3198, გამარჯობა 4639), so everyday sentences are blended in
@@ -3825,6 +3829,42 @@ def wikipedia_counts(language, limit, separated=None, joined=None):
     return dict(top), f"{wiki}.wikipedia.org articles"
 
 
+def breton_wikipedia_counts(language, limit):
+    """
+    The Breton Wikipedia's articles counted as wikipedia_counts counts them, the [limit] commonest, and how they write each
+    word: with a capital, in headings, beside foreign words (frequency_breton.USAGE).
+    """
+    path = download("https://dumps.wikimedia.org/brwiki/latest/brwiki-latest-pages-articles.xml.bz2", "wikipedia-br.xml.bz2")
+    if path is None:
+        return None
+    import bz2
+    counts = defaultdict(int)
+    frequency_breton.USAGE.clear()
+    page = []
+    in_text = False
+    with bz2.open(path, "rt", encoding="utf-8") as f:
+        for line in f:
+            if "<text" in line:
+                in_text = True
+                line = line[line.index(">", line.index("<text")) + 1:]
+            if in_text:
+                end = line.find("</text>")
+                page.append(line if end < 0 else line[:end])
+                if end >= 0:
+                    in_text = False
+                    text = "".join(page)
+                    page = []
+                    if text.lstrip().lower().startswith("#redirect"):
+                        continue
+                    text = html.unescape(strip_templates(text))
+                    for noise in WIKI_NOISE:
+                        text = noise.sub(" ", text)
+                    text = WIKI_LINK.sub(r"\1", text)
+                    frequency_breton.count_page(text, counts, WIKI_WORD, lambda w: lower(language, w))
+    top = sorted(counts.items(), key=lambda kv: -kv[1])[:limit]
+    return dict(top), "br.wikipedia.org articles"
+
+
 # Ancient Greek is the New Testament as MorphGNT parses the SBLGNT, each word with its lemma given by hand; MorphGNT writes a
 # name's lemma with a capital. A lemma written with a letter in brackets (οὕτω(ς), ἔξεστι(ν)) is cited without it, or as
 # GREEK_LEMMAS has it.
@@ -4084,6 +4124,8 @@ SOURCE_ORDER["gd"] = ["gaelic_wikipedia", "gaelic_everyday", "gaelic_rest"]
 BLEND.add("gd")
 SOURCE_WEIGHTS["gd"] = {"gaelic_wikipedia": 0.495, "gaelic_everyday": 0.495, "gaelic_rest": 0.01}
 SOURCE_LICENCES["gaelic_wikipedia"] = SOURCE_LICENCES["wikipedia"]
+SOURCES["breton_wikipedia"] = breton_wikipedia_counts
+SOURCE_LICENCES["breton_wikipedia"] = SOURCE_LICENCES["wikipedia"]
 SOURCE_LICENCES["gaelic_rest"] = SOURCE_LICENCES["wikipedia"]
 GAELIC_REST = {}
 SOURCE_LICENCES["gaelic_everyday"] = "Tatoeba CC BY 2.0 FR, Wiktionary CC BY-SA 4.0"
@@ -8156,6 +8198,9 @@ def build_list(language, found, size, required=frozenset(), verbal_nouns=None, c
     if language == "ur":
         # An Urdu word's count is only its own uses; names and other spellings go (frequency_urdu.fold).
         frequency_urdu.fold(scores, forms, pos)
+    if language == "br":
+        # A Breton word's count is only its uses as that word: not in names, headings or foreign titles (frequency_breton.fold).
+        frequency_breton.fold(scores, forms)
     if language == "sq":
         # An Albanian word's count is only its own uses: names, dialect words and noise go, forms join their word (frequency_albanian.fold).
         frequency_albanian.fold(scores, forms, DICTIONARIES, CACHE, FALLBACKS["sq"]["leipzig"])
