@@ -654,6 +654,14 @@ object BookPacks {
             downloadSize = 273_540,
         ),
         BookPack(
+            id = "books-yi",
+            languageCode = "yi",
+            title = "Yiddish",
+            summary = "Authentic texts from B1 to C1: Wikipedia reads on Jewish holidays, food, shtetl life and Yiddish literature, folk songs, Rabbi Nachman's tales and An-sky's Dybbuk.",
+            url = "$BASE_URL/books-yi.sqlite.gzip",
+            downloadSize = 175_768,
+        ),
+        BookPack(
             id = "books-yo",
             languageCode = "yo",
             title = "Yoruba",
