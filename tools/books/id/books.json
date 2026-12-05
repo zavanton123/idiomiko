@@ -1,0 +1,911 @@
+{
+  "language": "id",
+  "books": [
+    {
+      "id": "id-cerita-pertama",
+      "level": "A1",
+      "title": "Cerita Pertama",
+      "author": "StoryWeaver",
+      "summary": "Eighteen very short picture-book stories for first readers: two boys and a clever fish, a fat king and his thin dog, a lost yo-yo and a cat that keeps itself clean.",
+      "url": "https://storyweaver.org.in/",
+      "license": "CC BY 4.0",
+      "tags": [
+        "children",
+        "story"
+      ],
+      "source": "storyweaver",
+      "files": [
+        "eaa1edcb80960fd063c43bdd590b426c",
+        "6418dc241bf85b304df92b4fcf4bd392",
+        "9afbac1c8a7e36e82b06f1d6156af23b",
+        "f8f378e864118760f23d4b1b6f907a25",
+        "326d5d765b9f51c3f1b9c723bbbc8f18",
+        "10dfda835c40bededab050fbfb96d516",
+        "cfbf23899eb1e166b03b3f09b9159072",
+        "a611b5ff4516fe2e99a72a33405f59a9",
+        "e5a8849f3e0c567b8edb28a7c92b278f",
+        "1b77b8a06e9a0898ad2d75d5fce158c4",
+        "586d051d50ae9f294d5341c05b168d00",
+        "adb08a67f8cdc993344c355e01e37a9d",
+        "0113c06571c284516c7b37d01174ccaa",
+        "4ce6241ca89ecdb599b1e6977fe8f0e8",
+        "7d404d781da42db91b9e2ae8bc4e336f",
+        "c5b2d3f1aed1db68e17b5395748bd4ee",
+        "16a66a2c2ceb019415a8ba26c7f4b0c8",
+        "af3660b92952488da4a19f93a6a4aede"
+      ],
+      "drop": [
+        "^([^\\n]+)\\n\\n\\((Indonesian|Bahasa Indonesia)\\)\\n\\n[^\\n]*\\n?",
+        "^[^\\n]*\\((Indonesian|Bahasa Indonesia)\\)\\n\\n[^\\n]*\\n?",
+        "^Disclaimer: .*\\n?",
+        "^This story: .*\\n?",
+        "^(Cover page|Page \\d+): .*\\n?",
+        "^Some rights reserved\\..*\\n?",
+        "^This is a Level \\d book.*\\n?",
+        "^The (Concept|Project|Partners) .*\\n?",
+        "^(Story|Images?|Illustration) Attributions?:.*\\n?",
+        "^Created by .*\\n?",
+        "^Ilustrasi dalam buku ini dibuat dalam rangka kampanye.*\\n?",
+        "^Dari Rukmini Banerji untuk .*\\n?",
+        "^Vartika Sharma , Vishnu M Nair\\n?",
+        "^KUIS TEMAN[\\s\\S]*?(?=^\\(StoryWeaver)",
+        " \\*\\w+ = [^\\n]*",
+        " \\* Kain yang dipakai seperti memakai syal",
+        "^\\*kudapan dari susu masak pekat\\n?"
+      ],
+      "replace": [
+        [
+          "(\\A|\\)\\n\\n)([^\\n]*?(\\S[^\\n]{0,30}))\\n\\n\\3\\n\\n",
+          "\\1\\2\\n\\n"
+        ],
+        [
+          "\\b(ber|me|di|se)?(burung|senang|jalan|mangga|pohon|biji|benda|masing|teman|sampah|bintang|dalam|ngais|langit|orang|ulat|ular|benar|kata|bunga|tengah|batu|ikan|mainan|lalat|anting|kadang|monyet|hati|gosok)\\2",
+          "\\1\\2-\\2"
+        ],
+        [
+          "ITU\\n\\nIKANKU!",
+          "ITU IKANKU!"
+        ],
+        [
+          "(\\w)\\*",
+          "\\1"
+        ]
+      ]
+    },
+    {
+      "id": "id-cerita-sehari-hari",
+      "level": "A1",
+      "title": "Cerita Sehari-hari",
+      "author": "StoryWeaver",
+      "summary": "Thirteen short picture-book stories: a red raincoat waiting for rain, a lion with toothache, a hungry sea and a grandmother with a tail.",
+      "url": "https://storyweaver.org.in/",
+      "license": "CC BY 4.0",
+      "tags": [
+        "children",
+        "story"
+      ],
+      "source": "storyweaver",
+      "files": [
+        "dae7d5bfed6661d45938bcbd4206a6ad",
+        "60788e71f9dea6f9fcae238f5aec5d89",
+        "9eebefc319f63dcafa76eaf8f6fa1f09",
+        "6e7b57f4f3acfb253eb9ec9ae58d69c0",
+        "64e1c62cbbf9c8438299e8c9bee20a3e",
+        "5d3fd55b88e9af22382169e1b98f8206",
+        "6ba0bf0d13a5b7f87065af30fb93eaec",
+        "a5f4a5f15543f23611474b53b3be55c8",
+        "78671802ceeb800c8beb85c717b77cd3",
+        "956004bafeb2292b08f09d5178a441b5",
+        "1e749947001baf6773703d3466a1e78c",
+        "816d90675d3ac1a4632eaf572e044689",
+        "30b680b61a43b2120d95fa64a9620f51"
+      ],
+      "drop": [
+        "^([^\\n]+)\\n\\n\\((Indonesian|Bahasa Indonesia)\\)\\n\\n[^\\n]*\\n?",
+        "^[^\\n]*\\((Indonesian|Bahasa Indonesia)\\)\\n\\n[^\\n]*\\n?",
+        "^Disclaimer: .*\\n?",
+        "^This story: .*\\n?",
+        "^(Cover page|Page \\d+): .*\\n?",
+        "^Some rights reserved\\..*\\n?",
+        "^This is a Level \\d book.*\\n?",
+        "^The (Concept|Project|Partners) .*\\n?",
+        "^(Story|Images?|Illustration) Attributions?:.*\\n?",
+        "^Created by .*\\n?",
+        "^Ilustrasi dalam buku ini dibuat dalam rangka kampanye.*\\n?",
+        "^Dari Rukmini Banerji untuk .*\\n?",
+        "^Vartika Sharma , Vishnu M Nair\\n?",
+        "^KUIS TEMAN[\\s\\S]*?(?=^\\(StoryWeaver)",
+        " \\*\\w+ = [^\\n]*",
+        " \\* Kain yang dipakai seperti memakai syal",
+        "^\\*kudapan dari susu masak pekat\\n?"
+      ],
+      "replace": [
+        [
+          "(\\A|\\)\\n\\n)([^\\n]*?(\\S[^\\n]{0,30}))\\n\\n\\3\\n\\n",
+          "\\1\\2\\n\\n"
+        ],
+        [
+          "\\b(ber|me|di|se)?(burung|senang|jalan|mangga|pohon|biji|benda|masing|teman|sampah|bintang|dalam|ngais|langit|orang|ulat|ular|benar|kata|bunga|tengah|batu|ikan|mainan|lalat|anting|kadang|monyet|hati|gosok)\\2",
+          "\\1\\2-\\2"
+        ],
+        [
+          "ITU\\n\\nIKANKU!",
+          "ITU IKANKU!"
+        ],
+        [
+          "(\\w)\\*",
+          "\\1"
+        ]
+      ]
+    },
+    {
+      "id": "id-gajah-di-dalam-rumah",
+      "level": "A2",
+      "title": "Gajah di Dalam Rumah dan cerita lainnya",
+      "author": "StoryWeaver",
+      "summary": "Fifteen children's stories: an elephant nobody else can see, a rooster and a mother hen, a rain of fish, a missing gorilla and a schoolbag that grows too heavy.",
+      "url": "https://storyweaver.org.in/",
+      "license": "CC BY 4.0",
+      "tags": [
+        "children",
+        "story"
+      ],
+      "source": "storyweaver",
+      "files": [
+        "d7de8c0f4ba7870038f00b863439415e",
+        "db44c289218dd8836d4a40464cc2d76e",
+        "a038c20d2453dac9965a8d200ea5fcd8",
+        "b573a7c1bace5a46f6f8f0e4dbe67867",
+        "3e76a35c7f439101550db4286248fa37",
+        "58576f59e7ac3a8ac01b9390ef33831c",
+        "c45a48582e13a24b016a2ab41740c25d",
+        "1ae4513029d5ce20380a1148aacf7de8",
+        "826c399e1aa4b1095338410125bf5750",
+        "bc61de6146f0cc0ef92914638b108fa0",
+        "b4a96e2cbf7839ba58d83a7b3e56b8fb",
+        "968c94e8640acfb6649c073c89897fb9",
+        "d8f0db454edd58d05799eed605915beb",
+        "501a21bb9039dd5932fc32bc34f11bda",
+        "3a950df11fadabf6851d1f8a86742cb2"
+      ],
+      "drop": [
+        "^([^\\n]+)\\n\\n\\((Indonesian|Bahasa Indonesia)\\)\\n\\n[^\\n]*\\n?",
+        "^[^\\n]*\\((Indonesian|Bahasa Indonesia)\\)\\n\\n[^\\n]*\\n?",
+        "^Disclaimer: .*\\n?",
+        "^This story: .*\\n?",
+        "^(Cover page|Page \\d+): .*\\n?",
+        "^Some rights reserved\\..*\\n?",
+        "^This is a Level \\d book.*\\n?",
+        "^The (Concept|Project|Partners) .*\\n?",
+        "^(Story|Images?|Illustration) Attributions?:.*\\n?",
+        "^Created by .*\\n?",
+        "^Ilustrasi dalam buku ini dibuat dalam rangka kampanye.*\\n?",
+        "^Dari Rukmini Banerji untuk .*\\n?",
+        "^Vartika Sharma , Vishnu M Nair\\n?",
+        "^KUIS TEMAN[\\s\\S]*?(?=^\\(StoryWeaver)",
+        " \\*\\w+ = [^\\n]*",
+        " \\* Kain yang dipakai seperti memakai syal",
+        "^\\*kudapan dari susu masak pekat\\n?"
+      ],
+      "replace": [
+        [
+          "(\\A|\\)\\n\\n)([^\\n]*?(\\S[^\\n]{0,30}))\\n\\n\\3\\n\\n",
+          "\\1\\2\\n\\n"
+        ],
+        [
+          "\\b(ber|me|di|se)?(burung|senang|jalan|mangga|pohon|biji|benda|masing|teman|sampah|bintang|dalam|ngais|langit|orang|ulat|ular|benar|kata|bunga|tengah|batu|ikan|mainan|lalat|anting|kadang|monyet|hati|gosok)\\2",
+          "\\1\\2-\\2"
+        ],
+        [
+          "ITU\\n\\nIKANKU!",
+          "ITU IKANKU!"
+        ],
+        [
+          "(\\w)\\*",
+          "\\1"
+        ]
+      ]
+    },
+    {
+      "id": "id-raja-para-burung",
+      "level": "A2",
+      "title": "Raja Para Burung dan cerita lainnya",
+      "author": "StoryWeaver",
+      "summary": "Thirteen longer children's stories and folk tales, from the birds choosing their king to Wangari Maathai's trees and a girl sent out to buy flour.",
+      "url": "https://storyweaver.org.in/",
+      "license": "CC BY 4.0",
+      "tags": [
+        "children",
+        "story",
+        "fables"
+      ],
+      "source": "storyweaver",
+      "files": [
+        "7043066038e0aca33aac488502f4cead",
+        "cf8ec4710670a397d2eed55499353800",
+        "63ca5c8900642441ed5704f6d96b378e",
+        "103c5327efc647453b2f8df3378c8839",
+        "c6806b973d44272a3d8c8f5c873c679e",
+        "3dda89c1f3a546cbcded009742c6a0d1",
+        "29d6f8108546527520b5e71ea573a69e",
+        "c3041e2e5f1f7620a2e26ecfbf7693ee",
+        "6fcda12898f8738ff01b0365c3f6fb84",
+        "b3bd6b74193b3fa9372695db87871493",
+        "c109b92dac4b5b4fba8a610b98e50791",
+        "978945d1ef632fe7c23d195d721512ec",
+        "50f489076b3c1cf8a59bc05ecd9a8c85"
+      ],
+      "drop": [
+        "^([^\\n]+)\\n\\n\\((Indonesian|Bahasa Indonesia)\\)\\n\\n[^\\n]*\\n?",
+        "^[^\\n]*\\((Indonesian|Bahasa Indonesia)\\)\\n\\n[^\\n]*\\n?",
+        "^Disclaimer: .*\\n?",
+        "^This story: .*\\n?",
+        "^(Cover page|Page \\d+): .*\\n?",
+        "^Some rights reserved\\..*\\n?",
+        "^This is a Level \\d book.*\\n?",
+        "^The (Concept|Project|Partners) .*\\n?",
+        "^(Story|Images?|Illustration) Attributions?:.*\\n?",
+        "^Created by .*\\n?",
+        "^Ilustrasi dalam buku ini dibuat dalam rangka kampanye.*\\n?",
+        "^Dari Rukmini Banerji untuk .*\\n?",
+        "^Vartika Sharma , Vishnu M Nair\\n?",
+        "^KUIS TEMAN[\\s\\S]*?(?=^\\(StoryWeaver)",
+        " \\*\\w+ = [^\\n]*",
+        " \\* Kain yang dipakai seperti memakai syal",
+        "^\\*kudapan dari susu masak pekat\\n?"
+      ],
+      "replace": [
+        [
+          "(\\A|\\)\\n\\n)([^\\n]*?(\\S[^\\n]{0,30}))\\n\\n\\3\\n\\n",
+          "\\1\\2\\n\\n"
+        ],
+        [
+          "\\b(ber|me|di|se)?(burung|senang|jalan|mangga|pohon|biji|benda|masing|teman|sampah|bintang|dalam|ngais|langit|orang|ulat|ular|benar|kata|bunga|tengah|batu|ikan|mainan|lalat|anting|kadang|monyet|hati|gosok)\\2",
+          "\\1\\2-\\2"
+        ],
+        [
+          "ITU\\n\\nIKANKU!",
+          "ITU IKANKU!"
+        ],
+        [
+          "(\\w)\\*",
+          "\\1"
+        ]
+      ]
+    },
+    {
+      "id": "id-kota-dongeng",
+      "level": "B1",
+      "title": "Kota Dongeng dan cerita lainnya",
+      "author": "StoryWeaver",
+      "summary": "Ten longer stories for young readers: a city that stops to tell stories, a mango giant, butterflies in Bengaluru, the man who planted a forest and a parrot set free.",
+      "url": "https://storyweaver.org.in/",
+      "license": "CC BY 4.0",
+      "tags": [
+        "children",
+        "story",
+        "nature"
+      ],
+      "source": "storyweaver",
+      "files": [
+        "9f8a02150d3aeadcd24c9f7adad084de",
+        "fc4695431f9bc054cdc2f7753329f7d8",
+        "d854c5010a494ee9beb42b8abb9c6f52",
+        "02a8de717b13bbcf35b1db67e5efe1dd",
+        "44dd834683c3061836760ad732afdd7d",
+        "e7ce62cc329d5d52d9b87d4d3289f3fd",
+        "09c83263b91f8e251c04f7ca8969b5d9",
+        "e92ea8c561098288acfc5ed19cd95dff",
+        "eb22afe9697702a8af6a24710d7f13e7",
+        "29649d3d986b924e8f9d62df44857289"
+      ],
+      "drop": [
+        "^([^\\n]+)\\n\\n\\((Indonesian|Bahasa Indonesia)\\)\\n\\n[^\\n]*\\n?",
+        "^[^\\n]*\\((Indonesian|Bahasa Indonesia)\\)\\n\\n[^\\n]*\\n?",
+        "^Disclaimer: .*\\n?",
+        "^This story: .*\\n?",
+        "^(Cover page|Page \\d+): .*\\n?",
+        "^Some rights reserved\\..*\\n?",
+        "^This is a Level \\d book.*\\n?",
+        "^The (Concept|Project|Partners) .*\\n?",
+        "^(Story|Images?|Illustration) Attributions?:.*\\n?",
+        "^Created by .*\\n?",
+        "^Ilustrasi dalam buku ini dibuat dalam rangka kampanye.*\\n?",
+        "^Dari Rukmini Banerji untuk .*\\n?",
+        "^Vartika Sharma , Vishnu M Nair\\n?",
+        "^KUIS TEMAN[\\s\\S]*?(?=^\\(StoryWeaver)",
+        " \\*\\w+ = [^\\n]*",
+        " \\* Kain yang dipakai seperti memakai syal",
+        "^\\*kudapan dari susu masak pekat\\n?"
+      ],
+      "replace": [
+        [
+          "(\\A|\\)\\n\\n)([^\\n]*?(\\S[^\\n]{0,30}))\\n\\n\\3\\n\\n",
+          "\\1\\2\\n\\n"
+        ],
+        [
+          "\\b(ber|me|di|se)?(burung|senang|jalan|mangga|pohon|biji|benda|masing|teman|sampah|bintang|dalam|ngais|langit|orang|ulat|ular|benar|kata|bunga|tengah|batu|ikan|mainan|lalat|anting|kadang|monyet|hati|gosok)\\2",
+          "\\1\\2-\\2"
+        ],
+        [
+          "ITU\\n\\nIKANKU!",
+          "ITU IKANKU!"
+        ],
+        [
+          "(\\w)\\*",
+          "\\1"
+        ]
+      ]
+    },
+    {
+      "id": "id-cerita-rakyat",
+      "level": "B1",
+      "title": "Kumpulan Cerita Rakyat",
+      "author": "Wikibuku",
+      "summary": "Twenty-one folk tales from across Indonesia, from Malin Kundang and Lake Toba to Bawang Merah and Bawang Putih and the golden snail.",
+      "url": "https://id.wikibooks.org/wiki/Kumpulan_Cerita_Rakyat",
+      "license": "CC BY-SA 4.0",
+      "tags": [
+        "legends",
+        "fairy tales",
+        "culture"
+      ],
+      "source": "wikibooks",
+      "pages": [
+        "Kumpulan Cerita Rakyat/Malin Kundang",
+        "Kumpulan Cerita Rakyat/Asal-Usul Danau Toba",
+        "Kumpulan Cerita Rakyat/Bawang Merah dan Bawang Putih",
+        "Kumpulan Cerita Rakyat/Keong Mas",
+        "Kumpulan Cerita Rakyat/Lutung Kasarung",
+        "Kumpulan Cerita Rakyat/Ande Ande Lumut",
+        "Kumpulan Cerita Rakyat/Dongeng Cindelaras",
+        "Kumpulan Cerita Rakyat/Asal Mula Huruf Jawa",
+        "Kumpulan Cerita Rakyat/Si Pitung",
+        "Kumpulan Cerita Rakyat/Klenteng Ancol",
+        "Kumpulan Cerita Rakyat/Si Pahit Lidah",
+        "Kumpulan Cerita Rakyat/Putri Junjung Buih",
+        "Kumpulan Cerita Rakyat/Kisah Ayam dan Musang",
+        "Kumpulan Cerita Rakyat/Telur Elang",
+        "Kumpulan Cerita Rakyat/Sayembara Pandai Tidur",
+        "Kumpulan Cerita Rakyat/Asal Mula Pohon Enau",
+        "Kumpulan Cerita Rakyat/Buaya Sungai Musi",
+        "Kumpulan Cerita Rakyat/Asal Usul Nama Pempek",
+        "Kumpulan Cerita Rakyat/Si Rusa dan Kulomang",
+        "Kumpulan Cerita Rakyat/Asal Mula Telaga Biru",
+        "Kumpulan Cerita Rakyat/Asal Usul Watu Ulo"
+      ],
+      "drop": [
+        "^Pranala luar\\n(\\nhttps?://[^\\n]*\\n?)*",
+        "^https?://\\S+\\n?",
+        "^(Sinopsis|Deskripsi|Daftar [Pp]ustaka|Referensi|Rujukan|Epilog|Cerita rakyat Betawi)\\n?",
+        "^Baca juga .*\\n?"
+      ],
+      "replace": [
+        [
+          "\\bla\\b",
+          "Ia"
+        ]
+      ],
+      "append": "Sumber: Wikibuku, «Kumpulan Cerita Rakyat» (https://id.wikibooks.org/wiki/Kumpulan_Cerita_Rakyat), lisensi CC BY-SA 4.0."
+    },
+    {
+      "id": "id-indonesia-artikel",
+      "level": "B1",
+      "title": "Indonesia dalam Artikel",
+      "author": "Wikipedia",
+      "summary": "Twenty-eight short encyclopedia entries on Indonesia: its language, islands and volcanoes, temples, animals, music, food and the people who founded the nation.",
+      "url": "https://id.wikipedia.org/",
+      "license": "CC BY-SA 4.0",
+      "tags": [
+        "culture",
+        "nature",
+        "history",
+        "travel"
+      ],
+      "source": "wikipedia",
+      "pages": [
+        "Indonesia",
+        "Bahasa Indonesia",
+        "Jakarta",
+        "Yogyakarta",
+        "Bali",
+        "Candi Borobudur",
+        "Candi Prambanan",
+        "Danau Toba",
+        "Gunung Bromo",
+        "Krakatau",
+        "Kepulauan Raja Ampat",
+        "Biawak komodo",
+        "Orang utan",
+        "Rafflesia arnoldii",
+        "Batik",
+        "Wayang",
+        "Gamelan",
+        "Angklung",
+        "Pencak silat",
+        "Rendang",
+        "Nasi goreng",
+        "Sate",
+        "Tempe",
+        "Sumpah Pemuda",
+        "Proklamasi Kemerdekaan Indonesia",
+        "Soekarno",
+        "Kartini",
+        "Bhinneka Tunggal Ika"
+      ],
+      "replace": [
+        [
+          "\\s*\\([^()\\n]*[\\u0250-\\u02FF\\u0600-\\u06FF\\uA980-\\uA9DF\\u1B80-\\u1BBF\\u1BC0-\\u1BFF][^()\\n]*\\)",
+          ""
+        ],
+        [
+          ", danau ini membentang dari \\S+ \\S+ / \\S+ \\S+ hingga \\S+ \\S+ / \\S+ \\S+(?=\\.)",
+          ""
+        ],
+        [
+          " \\([^()\\n]*(?:\\bft|°F)\\)",
+          ""
+        ],
+        [
+          "\\ufeff",
+          ""
+        ],
+        [
+          " ?[\\uA980-\\uA9DF]+",
+          ""
+        ],
+        [
+          "(\\w)- (\\w)",
+          "\\1-\\2"
+        ],
+        [
+          "  +",
+          " "
+        ]
+      ],
+      "append": "Sumber: Wikipedia bahasa Indonesia (https://id.wikipedia.org/), bagian pembuka artikel-artikel di atas, lisensi CC BY-SA 4.0."
+    },
+    {
+      "id": "id-nakoda-tenggang",
+      "level": "B1",
+      "title": "Nakoda Tenggang",
+      "author": "A. Damhoeri",
+      "summary": "A poor boy of the forest becomes a rich ship's captain and denies his own parents, in A. Damhoeri's retelling of the Malay legend (1977).",
+      "url": "https://id.wikisource.org/wiki/Nakoda_Tenggang",
+      "license": "CC BY-SA 4.0",
+      "tags": [
+        "legends",
+        "novella",
+        "children"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Nakoda Tenggang/Bab 1",
+        "Nakoda Tenggang/Bab 2",
+        "Nakoda Tenggang/Bab 3",
+        "Nakoda Tenggang/Bab 4",
+        "Nakoda Tenggang/Bab 5",
+        "Nakoda Tenggang/Bab 6",
+        "Nakoda Tenggang/Bab 7",
+        "Nakoda Tenggang/Bab 8",
+        "Nakoda Tenggang/Bab 9",
+        "Nakoda Tenggang/Bab 10",
+        "Nakoda Tenggang/Bab 11"
+      ],
+      "unwrap": true,
+      "drop": [
+        "^Bab \\d+\\n",
+        "^\\d{1,3}\\n"
+      ],
+      "replace": [
+        [
+          "’’",
+          "“"
+        ],
+        [
+          "(^|[\\s(])”(?=\\w)",
+          "\\1“"
+        ],
+        [
+          "\\bla\\b",
+          "Ia"
+        ],
+        [
+          "([a-z,])\\n{2,}\\d{1,3} (?=[a-z])",
+          "\\1 "
+        ],
+        [
+          "(?i)\\b(\\w*?)(\\w{3,})-(?: |\\n{2,})(\\2\\w*)",
+          "\\1\\2-\\3"
+        ],
+        [
+          "(\\w)-(?: |\\n{2,})(\\w)",
+          "\\1\\2"
+        ],
+        [
+          "([a-z,])\\n{2,}([a-z])",
+          "\\1 \\2"
+        ],
+        [
+          "(?<=\\w) +([,;:!?]|\\.(?!\\.))",
+          "\\1"
+        ],
+        [
+          "\\b([Pp])emah\\b",
+          "\\1ernah"
+        ],
+        [
+          "\\b([Aa])khimya\\b",
+          "\\1khirnya"
+        ],
+        [
+          "\\baimya\\b",
+          "airnya"
+        ],
+        [
+          "\\bjemih\\b",
+          "jernih"
+        ],
+        [
+          "\\btemama\\b",
+          "ternama"
+        ],
+        [
+          "\\bbemafas\\b",
+          "bernafas"
+        ],
+        [
+          "\\bbemama\\b",
+          "bernama"
+        ],
+        [
+          "kata si\\n\\nTenggang",
+          "kata si Tenggang"
+        ],
+        [
+          "Malahan\\n\\nTenggang",
+          "Malahan Tenggang"
+        ],
+        [
+          "\\bduma ini\\b",
+          "dunia ini"
+        ]
+      ],
+      "append": "Sumber: Wikisource bahasa Indonesia (https://id.wikisource.org/wiki/Nakoda_Tenggang), karya A. Damhoeri yang dilepas ahli warisnya dengan lisensi CC BY-SA 4.0."
+    },
+    {
+      "id": "id-balerina",
+      "level": "B2",
+      "title": "Balerina: Antologi Cerpen Remaja Sumatra Barat",
+      "author": "Joni Syahputra dkk. (penyunting)",
+      "summary": "Sixteen short stories by young writers of West Sumatra (2007): a ballerina, a greedy uncle, a hundred-year-old house and friendships at school.",
+      "url": "https://id.wikisource.org/wiki/Balerina_(Antologi)",
+      "license": "CC BY-SA 4.0",
+      "tags": [
+        "short stories"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Paman Pemakan Tanah",
+        "Akhir Hidupku",
+        "Karen",
+        "Hingga Senja di Gunung",
+        "Angin, Sampaikan Maafku",
+        "Mak Umar",
+        "Balerina",
+        "Saat Qahar Dewasa",
+        "Sembilan Belas Tahun",
+        "Menjelang Senja di Pantai Padang",
+        "Surat Pelembut Hati",
+        "Aku, Amak, dan Reyna",
+        "Rahasia Doni",
+        "Surat untuk Bu Andhini",
+        "Selamat Jalan, Yo",
+        "Kesetiaan"
+      ],
+      "unwrap": true,
+      "drop": [
+        "^Menjelang Senja\\n\\ndi Pantai Padang\\n\\n",
+        "^=== Surat Pelembut Hati ===\\n\\n",
+        "(?:^| )(SMA N 1 Situjuh Limo Nagari Kab\\. 50 Kota|MTsN 1 Bukittingi|SMPN 7 Padang|SMAN 2 Payakumbuh|SMP N 41 Lembah Malintang Kab\\. Pasbar|SMAN 1 Padang|SMAN 10 Padang|PGSD UNP|SMA Don Bosco|Fak\\. Sastra Universitas Bung Hatta|Usuhuluddin IAIN IB|SMA N 1 Pariaman|SMA 3 Bukittinggi|SMPN 7 Payakumbuh|MTs N Penampung Kab\\. Agam|SMA Semen Padang)$",
+        "^Catatan:\\n\\n[\\s\\S]*?(?=^Rahasia Doni$)",
+        "^\\d{1,3}\\n"
+      ],
+      "replace": [
+        [
+          "’’",
+          "“"
+        ],
+        [
+          "(^|[\\s(])”(?=\\w)",
+          "\\1“"
+        ],
+        [
+          "\\bla\\b",
+          "Ia"
+        ],
+        [
+          "([a-z,])\\n{2,}\\d{1,3} (?=[a-z])",
+          "\\1 "
+        ],
+        [
+          "(?i)\\b(\\w*?)(\\w{3,})-(?: |\\n{2,})(\\2\\w*)",
+          "\\1\\2-\\3"
+        ],
+        [
+          "(\\w)-(?: |\\n{2,})(\\w)",
+          "\\1\\2"
+        ],
+        [
+          "([a-z,])\\n{2,}([a-z])",
+          "\\1 \\2"
+        ],
+        [
+          "(?<=\\w) +([,;:!?]|\\.(?!\\.))",
+          "\\1"
+        ],
+        [
+          "\\b([Pp])emah\\b",
+          "\\1ernah"
+        ],
+        [
+          "\\b([Aa])khimya\\b",
+          "\\1khirnya"
+        ],
+        [
+          "\\baimya\\b",
+          "airnya"
+        ],
+        [
+          "\\bjemih\\b",
+          "jernih"
+        ],
+        [
+          "\\btemama\\b",
+          "ternama"
+        ],
+        [
+          "\\bbemafas\\b",
+          "bernafas"
+        ],
+        [
+          "\\bbemama\\b",
+          "bernama"
+        ],
+        [
+          "kukembalikan pada\\n{2,}73 Pearse",
+          "kukembalikan pada Pearse"
+        ]
+      ],
+      "append": "Sumber: Wikisource bahasa Indonesia (https://id.wikisource.org/wiki/Balerina_(Antologi)), terbitan Balai Bahasa Padang, lisensi CC BY-SA 4.0."
+    },
+    {
+      "id": "id-pengawal-tambang-emas",
+      "level": "B2",
+      "title": "Pengawal Tambang Emas",
+      "author": "A. Damhoeri",
+      "summary": "A young man back from Malaya joins a hunt for gold in the forests of West Sumatra, in A. Damhoeri's adventure novel (1993).",
+      "url": "https://id.wikisource.org/wiki/Pengawal_Tambang_Emas",
+      "license": "CC BY-SA 4.0",
+      "tags": [
+        "novel",
+        "adventure"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Pengawal Tambang Emas/Bab 1",
+        "Pengawal Tambang Emas/Bab 2",
+        "Pengawal Tambang Emas/Bab 3",
+        "Pengawal Tambang Emas/Bab 4",
+        "Pengawal Tambang Emas/Bab 5",
+        "Pengawal Tambang Emas/Bab 6",
+        "Pengawal Tambang Emas/Bab 7"
+      ],
+      "unwrap": true,
+      "drop": [
+        "^Bab \\d+\\n",
+        "^\\*\\)\\. Bacalah: .*\\n?",
+        "^\\.///\\.\\n",
+        "^(- )?(\\* )+\\*( \\d+)?\\n",
+        "^- -+oOo-+\\n?",
+        " ?\\*\\)",
+        "^\\d{1,3}\\n"
+      ],
+      "replace": [
+        [
+          "’’",
+          "“"
+        ],
+        [
+          "(^|[\\s(])”(?=\\w)",
+          "\\1“"
+        ],
+        [
+          "\\bla\\b",
+          "Ia"
+        ],
+        [
+          "([a-z,])\\n{2,}\\d{1,3} (?=[a-z])",
+          "\\1 "
+        ],
+        [
+          "(?i)\\b(\\w*?)(\\w{3,})-(?: |\\n{2,})(\\2\\w*)",
+          "\\1\\2-\\3"
+        ],
+        [
+          "(\\w)-(?: |\\n{2,})(\\w)",
+          "\\1\\2"
+        ],
+        [
+          "([a-z,])\\n{2,}([a-z])",
+          "\\1 \\2"
+        ],
+        [
+          "(?<=\\w) +([,;:!?]|\\.(?!\\.))",
+          "\\1"
+        ],
+        [
+          "\\b([Pp])emah\\b",
+          "\\1ernah"
+        ],
+        [
+          "\\b([Aa])khimya\\b",
+          "\\1khirnya"
+        ],
+        [
+          "\\baimya\\b",
+          "airnya"
+        ],
+        [
+          "\\bjemih\\b",
+          "jernih"
+        ],
+        [
+          "\\btemama\\b",
+          "ternama"
+        ],
+        [
+          "\\bbemafas\\b",
+          "bernafas"
+        ],
+        [
+          "\\bbemama\\b",
+          "bernama"
+        ],
+        [
+          "D I P O N D O K G A M B I R",
+          "DI PONDOK GAMBIR"
+        ],
+        [
+          "^P E N G A W A L T A M B A N G E M A S\\.?",
+          "7. PENGAWAL TAMBANG EMAS"
+        ],
+        [
+          "^P E R S I A P A N",
+          "6. PERSIAPAN"
+        ],
+        [
+          "B E S O K N Y A",
+          "BESOKNYA"
+        ],
+        [
+          "S I B A R A N I",
+          "SIBARANI"
+        ],
+        [
+          "L E W A T",
+          "LEWAT"
+        ],
+        [
+          "B E S O K",
+          "BESOK"
+        ],
+        [
+          "P U K U L",
+          "PUKUL"
+        ],
+        [
+          "S E L A M A",
+          "SELAMA"
+        ],
+        [
+          "ME MATA-MATAI",
+          "MEMATA-MATAI"
+        ],
+        [
+          "teman-tem temannya",
+          "teman-temannya"
+        ]
+      ],
+      "append": "Sumber: Wikisource bahasa Indonesia (https://id.wikisource.org/wiki/Pengawal_Tambang_Emas), karya A. Damhoeri yang dilepas ahli warisnya dengan lisensi CC BY-SA 4.0."
+    },
+    {
+      "id": "id-azab-dan-sengsara",
+      "level": "C1",
+      "title": "Azab dan Sengsara",
+      "author": "Merari Siregar",
+      "summary": "Mariamin and her childhood friend Aminuddin are kept apart by money and custom in Sipirok, in the first modern Indonesian novel (1920).",
+      "url": "https://id.wikisource.org/wiki/Azab_dan_Sengsara",
+      "license": "Public domain",
+      "tags": [
+        "novel",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Azab dan Sengsara/Bab 1",
+        "Azab dan Sengsara/Bab 2",
+        "Azab dan Sengsara/Bab 3",
+        "Azab dan Sengsara/Bab 4",
+        "Azab dan Sengsara/Bab 5",
+        "Azab dan Sengsara/Bab 6",
+        "Azab dan Sengsara/Bab 7",
+        "Azab dan Sengsara/Bab 8",
+        "Azab dan Sengsara/Bab 9"
+      ],
+      "unwrap": true,
+      "drop": [
+        "^Catatan kaki\\n?",
+        "\\[\\d+\\]",
+        "\\s*\\*\\) Menurut adat orang Batak,[^\\n]*?nasi bungkus\\.",
+        "==\\s*Catatan kaki\\s*==",
+        " ?\\*+\\)"
+      ],
+      "replace": [
+        [
+          "^Bab 1$",
+          "Bab 1: Waktu Senja"
+        ],
+        [
+          "^Bab 2$",
+          "Bab 2: Tali Persahabatan dan Perkauman"
+        ],
+        [
+          "^Bab 3$",
+          "Bab 3: Banjir"
+        ],
+        [
+          "^Bab 4$",
+          "Bab 4: Laki-Istri dan Anak-Beranak"
+        ],
+        [
+          "^Bab 5$",
+          "Bab 5: Jatuh Melarat"
+        ],
+        [
+          "^Bab 6$",
+          "Bab 6: Makin Jauh"
+        ],
+        [
+          "^Bab 7$",
+          "Bab 7: Dalam Rumah Bambu Mariamin"
+        ],
+        [
+          "^Bab 8$",
+          "Bab 8: Di Tanah Asing"
+        ],
+        [
+          "^Bab 9$",
+          "Bab 9: Penutup Kalam"
+        ],
+        [
+          "\\bla\\b",
+          "Ia"
+        ],
+        [
+          "Mariarnin",
+          "Mariamin"
+        ],
+        [
+          "(?i)\\b(\\w*?)(\\w{3,})- (\\2\\w*)",
+          "\\1\\2-\\3"
+        ],
+        [
+          "(\\w)- (\\w)",
+          "\\1-\\2"
+        ]
+      ],
+      "append": "Sumber: Wikisource bahasa Indonesia (https://id.wikisource.org/wiki/Azab_dan_Sengsara). Karya domain publik."
+    }
+  ]
+}

@@ -286,6 +286,14 @@ object BookPacks {
             downloadSize = 737_443,
         ),
         BookPack(
+            id = "books-id",
+            languageCode = "id",
+            title = "Indonesian",
+            summary = "Texts from A1 to C1: picture books and children's stories, Indonesian folk tales and encyclopedia reads, A. Damhoeri's legend and adventure novel, teenage short stories from West Sumatra, and Merari Siregar's classic novel Azab dan Sengsara.",
+            url = "$BASE_URL/books-id.sqlite.gzip",
+            downloadSize = 321_479,
+        ),
+        BookPack(
             id = "books-is",
             languageCode = "is",
             title = "Icelandic",
