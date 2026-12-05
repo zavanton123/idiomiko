@@ -1,0 +1,1250 @@
+{
+  "language": "ar",
+  "books": [
+    {
+      "id": "ar-hikayat-afriqiya",
+      "level": "A2",
+      "title": "حكايات أفريقية قصيرة",
+      "author": "African Storybook",
+      "summary": "Thirteen short children's stories from the African Storybook: a hungry crocodile, a very tall man, a banana seller, the goat who never paid the taxi, the wax children, Anansi and the pot of wisdom, and the hen and the eagle.",
+      "url": "https://www.africanstorybook.org/",
+      "license": "CC BY 4.0",
+      "tags": [
+        "children",
+        "story",
+        "fables"
+      ],
+      "source": "url",
+      "format": "html",
+      "text_urls": [
+        "https://www.africanstorybook.org/newviewer/index.php?id=18188&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=10122&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=21857&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=21874&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=21823&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=21881&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=21885&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=34532&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=21846&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=21813&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=21824&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=21853&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=21855&bt=3"
+      ],
+      "drop": [
+        "^\\d{1,2}\\n"
+      ],
+      "replace": [
+        [
+          "â€“",
+          "–"
+        ],
+        [
+          "Ø©",
+          "ة"
+        ],
+        [
+          "Ù†",
+          "ن"
+        ],
+        [
+          "Ø§",
+          "ا"
+        ],
+        [
+          "Ø®",
+          "خ"
+        ],
+        [
+          "Ù\\x90",
+          "ِ"
+        ],
+        [
+          "Ù‹",
+          "ً"
+        ],
+        [
+          "Ø¢",
+          "آ"
+        ],
+        [
+          "Ø«",
+          "ث"
+        ],
+        [
+          "Ø²",
+          "ز"
+        ],
+        [
+          "Ø±",
+          "ر"
+        ],
+        [
+          "Ø¨",
+          "ب"
+        ],
+        [
+          "Ø¬",
+          "ج"
+        ],
+        [
+          "ÙŽ",
+          "َ"
+        ],
+        [
+          "Ø¤",
+          "ؤ"
+        ],
+        [
+          "Ùˆ",
+          "و"
+        ],
+        [
+          "Øº",
+          "غ"
+        ],
+        [
+          "Ø¡",
+          "ء"
+        ],
+        [
+          "Ù\\x8f",
+          "ُ"
+        ],
+        [
+          "Ø·",
+          "ط"
+        ],
+        [
+          "Ø£",
+          "أ"
+        ],
+        [
+          "Ù\\x8d",
+          "ٍ"
+        ],
+        [
+          "Ù‰",
+          "ى"
+        ],
+        [
+          "Ù‘",
+          "ّ"
+        ],
+        [
+          "Ù’",
+          "ْ"
+        ],
+        [
+          "Ù„",
+          "ل"
+        ],
+        [
+          "Ø°",
+          "ذ"
+        ],
+        [
+          "Ø¯",
+          "د"
+        ],
+        [
+          "ÙŠ",
+          "ي"
+        ],
+        [
+          "Øª",
+          "ت"
+        ],
+        [
+          "Ø¦",
+          "ئ"
+        ],
+        [
+          "Ù\\x81",
+          "ف"
+        ],
+        [
+          "Ø¹",
+          "ع"
+        ],
+        [
+          "Ø¥",
+          "إ"
+        ],
+        [
+          "Ù‡",
+          "ه"
+        ],
+        [
+          "Øµ",
+          "ص"
+        ],
+        [
+          "Ùƒ",
+          "ك"
+        ],
+        [
+          "Ù‚",
+          "ق"
+        ],
+        [
+          "ØŸ",
+          "؟"
+        ],
+        [
+          "Ø³",
+          "س"
+        ],
+        [
+          "Ø¸",
+          "ظ"
+        ],
+        [
+          "Ø\\xad",
+          "ح"
+        ],
+        [
+          "ÙŒ",
+          "ٌ"
+        ],
+        [
+          "Ø´",
+          "ش"
+        ],
+        [
+          "Ø¶",
+          "ض"
+        ],
+        [
+          "Ù…",
+          "م"
+        ],
+        [
+          "ØŒ",
+          "،"
+        ],
+        [
+          "Document\\n\\nPlease view the book\\nin landscape mode\\.\\n\\n([^\\n]+)\\n\\n(?:[^\\n]+\\n\\n){0,4}?Arabic\\n\\n",
+          "\\1\\n\\n"
+        ],
+        [
+          "You are free to download[^\\n]*\\n+[^\\n]*\\n+Author - ",
+          "(African Storybook، CC BY 4.0: تأليف "
+        ],
+        [
+          "^Illustration - *\\n",
+          ""
+        ],
+        [
+          "\\nTranslation - ([^\\n]*)",
+          "، ترجمة \\1"
+        ],
+        [
+          "\\nAdaptation - ([^\\n]*)",
+          "، إعداد \\1"
+        ],
+        [
+          "\\nIllustration - ([^\\n]*)",
+          "؛ رسوم \\1"
+        ],
+        [
+          "\\nLanguage - [^\\n]*\\nLevel - [^\\n]*\\n+©[^\\n]*\\nCreative Commons: Attribution 4\\.0\\nSource [^\\n]*\\nOriginal source[^\\n]*",
+          ")"
+        ],
+        [
+          "تأليف Ghanaian folktale",
+          "حكاية شعبية غانية"
+        ],
+        [
+          "تأليف Southern African Folktale",
+          "حكاية شعبية من جنوب أفريقيا"
+        ],
+        [
+          " +([،؛:؟!.])",
+          "\\1"
+        ],
+        [
+          "([،؛])(?=[^\\s\\d.،؛:؟!])",
+          "\\1 "
+        ],
+        [
+          "(^|[ \"])و (?=[ء-ي])",
+          "\\1و"
+        ],
+        [
+          "^!طجججج! قفز التمساح\\.",
+          "طجججج! قفز التمساح!"
+        ],
+        [
+          "^وفجأة\\.$",
+          "وفجأة..."
+        ],
+        [
+          "ًكما قام",
+          "كما قام"
+        ],
+        [
+          "وجدته بعيدا واختبؤا\\.",
+          "وجدته بعيداً واختبآ."
+        ],
+        [
+          "^واختبؤا بين",
+          "اختبآ بين"
+        ],
+        [
+          "اخبئت الجدة",
+          "خبّأت الجدة"
+        ],
+        [
+          "قدمه على يمينه",
+          "قدمه على يده"
+        ],
+        [
+          "وتسللوا إلى بيتهم ببطئ",
+          "وتسللا إلى بيتهما ببطء"
+        ],
+        [
+          "كان سبت حارا للغاية من شهر ديسمبر$",
+          "كان يوم سبت حاراً للغاية من شهر ديسمبر."
+        ],
+        [
+          "وهكذا جرينا خارجين من المنزل$",
+          "وهكذا جرينا خارجين من المنزل."
+        ],
+        [
+          "فقال له بونتل: \"لن نسبح، نحن فقط سنلعب تحت الظل بجانب الماء$",
+          "فقال له لراتو: \"لن نسبح، نحن فقط سنلعب تحت الظل بجانب الماء.\""
+        ],
+        [
+          "ما نزال نشعر بالحرارة$",
+          "ما نزال نشعر بالحرارة."
+        ],
+        [
+          "علي بعضنا",
+          "على بعضنا"
+        ],
+        [
+          "وبحثنا في كل مكان$",
+          "وبحثنا في كل مكان."
+        ],
+        [
+          "التي شيرت خاصتك$",
+          "التي شيرت خاصتك!\""
+        ],
+        [
+          "بقرة أخري تمضغ شيء أزرق",
+          "بقرة أخرى تمضغ شيئاً أزرق"
+        ],
+        [
+          "\"تلك تنورتي$",
+          "\"تلك تنورتي!\""
+        ],
+        [
+          "إلي البيت",
+          "إلى البيت"
+        ],
+        [
+          "الأبقار أكلت ملابسنا$",
+          "الأبقار أكلت ملابسنا!\""
+        ],
+        [
+          "لم يكن الخطأ خطأ الشمس$",
+          "لم يكن الخطأ خطأ الشمس."
+        ],
+        [
+          "أجرة رحلتهما",
+          "أجرة رحلتهم"
+        ],
+        [
+          "كثل وقتها",
+          "كل وقتها"
+        ],
+        [
+          "ماعليها",
+          "ما عليها"
+        ],
+        [
+          "لاتهتم",
+          "لا تهتم"
+        ],
+        [
+          "(ولكن أحد الأولاد كان يتوق إلى الخروج في ضوء الشمس\\.)\\n+\\1",
+          "\\1"
+        ],
+        [
+          "انظرماذا",
+          "انظر ماذا"
+        ],
+        [
+          "تؤلموني",
+          "تؤلمني"
+        ],
+        [
+          "صنبورواحد",
+          "صنبور واحد"
+        ],
+        [
+          "الأخرين",
+          "الآخرين"
+        ],
+        [
+          "الأخرون",
+          "الآخرون"
+        ],
+        [
+          "المكسورالمهمل",
+          "المكسور المهمل"
+        ],
+        [
+          "المحصيل",
+          "المحاصيل"
+        ],
+        [
+          "أنا استطيع",
+          "أنا أستطيع"
+        ],
+        [
+          "الإنضمام",
+          "الانضمام"
+        ],
+        [
+          "تغير حياتنا",
+          "تغيير حياتنا"
+        ],
+        [
+          "يدعا في لغتها",
+          "يُدعى في لغتها"
+        ],
+        [
+          "أرجوكي",
+          "أرجوكِ"
+        ],
+        [
+          "ولاتجف",
+          "ولا تجف"
+        ],
+        [
+          "البرتقال بقي أخضرا",
+          "البرتقال بقي أخضر"
+        ],
+        [
+          "الدجاج والديدان الأعداء",
+          "الدجاج والديدان أعداء"
+        ],
+        [
+          "لا يستطيع أياً منهما",
+          "لا يستطيع أيٌّ منهما"
+        ],
+        [
+          "كثمن للإبرة\\.",
+          "كثمن للإبرة.\""
+        ],
+        [
+          "ونسج خيط طويل",
+          "ونسج خيطاً طويلاً"
+        ],
+        [
+          "كان أنانسي غاضب جدا",
+          "كان أنانسي غاضباً جداً"
+        ]
+      ],
+      "append": "المصدر: African Storybook (https://www.africanstorybook.org)، بترخيص المشاع الإبداعي CC BY 4.0."
+    },
+    {
+      "id": "ar-qisas-afriqiya",
+      "level": "B1",
+      "title": "قصص من أفريقيا",
+      "author": "African Storybook",
+      "summary": "Ten longer stories from the African Storybook in fluent Arabic: Nozibele and the three hairs, Wangari Maathai's trees, a blind boy's song, a holiday at Granny's, a street boy who learns to read and a fisher boy who saves the turtles.",
+      "url": "https://www.africanstorybook.org/",
+      "license": "CC BY 4.0",
+      "tags": [
+        "children",
+        "story",
+        "fairy tales"
+      ],
+      "source": "url",
+      "format": "html",
+      "text_urls": [
+        "https://www.africanstorybook.org/newviewer/index.php?id=21829&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=21872&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=21848&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=21877&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=21873&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=21862&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=21856&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=34921&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=21870&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=21835&bt=3"
+      ],
+      "drop": [
+        "^\\d{1,2}\\n"
+      ],
+      "replace": [
+        [
+          "â€“",
+          "–"
+        ],
+        [
+          "Ø©",
+          "ة"
+        ],
+        [
+          "Ù†",
+          "ن"
+        ],
+        [
+          "Ø§",
+          "ا"
+        ],
+        [
+          "Ø®",
+          "خ"
+        ],
+        [
+          "Ù\\x90",
+          "ِ"
+        ],
+        [
+          "Ù‹",
+          "ً"
+        ],
+        [
+          "Ø¢",
+          "آ"
+        ],
+        [
+          "Ø«",
+          "ث"
+        ],
+        [
+          "Ø²",
+          "ز"
+        ],
+        [
+          "Ø±",
+          "ر"
+        ],
+        [
+          "Ø¨",
+          "ب"
+        ],
+        [
+          "Ø¬",
+          "ج"
+        ],
+        [
+          "ÙŽ",
+          "َ"
+        ],
+        [
+          "Ø¤",
+          "ؤ"
+        ],
+        [
+          "Ùˆ",
+          "و"
+        ],
+        [
+          "Øº",
+          "غ"
+        ],
+        [
+          "Ø¡",
+          "ء"
+        ],
+        [
+          "Ù\\x8f",
+          "ُ"
+        ],
+        [
+          "Ø·",
+          "ط"
+        ],
+        [
+          "Ø£",
+          "أ"
+        ],
+        [
+          "Ù\\x8d",
+          "ٍ"
+        ],
+        [
+          "Ù‰",
+          "ى"
+        ],
+        [
+          "Ù‘",
+          "ّ"
+        ],
+        [
+          "Ù’",
+          "ْ"
+        ],
+        [
+          "Ù„",
+          "ل"
+        ],
+        [
+          "Ø°",
+          "ذ"
+        ],
+        [
+          "Ø¯",
+          "د"
+        ],
+        [
+          "ÙŠ",
+          "ي"
+        ],
+        [
+          "Øª",
+          "ت"
+        ],
+        [
+          "Ø¦",
+          "ئ"
+        ],
+        [
+          "Ù\\x81",
+          "ف"
+        ],
+        [
+          "Ø¹",
+          "ع"
+        ],
+        [
+          "Ø¥",
+          "إ"
+        ],
+        [
+          "Ù‡",
+          "ه"
+        ],
+        [
+          "Øµ",
+          "ص"
+        ],
+        [
+          "Ùƒ",
+          "ك"
+        ],
+        [
+          "Ù‚",
+          "ق"
+        ],
+        [
+          "ØŸ",
+          "؟"
+        ],
+        [
+          "Ø³",
+          "س"
+        ],
+        [
+          "Ø¸",
+          "ظ"
+        ],
+        [
+          "Ø\\xad",
+          "ح"
+        ],
+        [
+          "ÙŒ",
+          "ٌ"
+        ],
+        [
+          "Ø´",
+          "ش"
+        ],
+        [
+          "Ø¶",
+          "ض"
+        ],
+        [
+          "Ù…",
+          "م"
+        ],
+        [
+          "ØŒ",
+          "،"
+        ],
+        [
+          "Document\\n\\nPlease view the book\\nin landscape mode\\.\\n\\n([^\\n]+)\\n\\n(?:[^\\n]+\\n\\n){0,4}?Arabic\\n\\n",
+          "\\1\\n\\n"
+        ],
+        [
+          "You are free to download[^\\n]*\\n+[^\\n]*\\n+Author - ",
+          "(African Storybook، CC BY 4.0: تأليف "
+        ],
+        [
+          "^Illustration - *\\n",
+          ""
+        ],
+        [
+          "\\nTranslation - ([^\\n]*)",
+          "، ترجمة \\1"
+        ],
+        [
+          "\\nAdaptation - ([^\\n]*)",
+          "، إعداد \\1"
+        ],
+        [
+          "\\nIllustration - ([^\\n]*)",
+          "؛ رسوم \\1"
+        ],
+        [
+          "\\nLanguage - [^\\n]*\\nLevel - [^\\n]*\\n+©[^\\n]*\\nCreative Commons: Attribution 4\\.0\\nSource [^\\n]*\\nOriginal source[^\\n]*",
+          ")"
+        ],
+        [
+          "تأليف Ghanaian folktale",
+          "حكاية شعبية غانية"
+        ],
+        [
+          "تأليف Southern African Folktale",
+          "حكاية شعبية من جنوب أفريقيا"
+        ],
+        [
+          " +([،؛:؟!.])",
+          "\\1"
+        ],
+        [
+          "([،؛])(?=[^\\s\\d.،؛:؟!])",
+          "\\1 "
+        ],
+        [
+          "(^|[ \"])و (?=[ء-ي])",
+          "\\1و"
+        ],
+        [
+          "ويلتقطان الخضار من\\.",
+          "ويلتقطان الخضار من الحديقة."
+        ],
+        [
+          "تتسبب في أي\\.",
+          "تتسبب في أي ضرر."
+        ],
+        [
+          "أودنقور",
+          "أودنقو"
+        ],
+        [
+          "أدنقو",
+          "أودنقو"
+        ],
+        [
+          "اودنقو وابيو",
+          "أودنقو وأبيو"
+        ],
+        [
+          "وقالت ابيو",
+          "وقالت أبيو"
+        ],
+        [
+          "من نومه،\\.\\n+وجد",
+          "من نومه، وجد"
+        ],
+        [
+          "ملقا على",
+          "ملقًى على"
+        ],
+        [
+          "وكانت شقيقه الصغيرة",
+          "وكانت شقيقته الصغيرة"
+        ],
+        [
+          "ماقروي",
+          "ماقزوي"
+        ],
+        [
+          "فاجئني",
+          "فاجأني"
+        ],
+        [
+          "دعونني",
+          "دعواني"
+        ],
+        [
+          "أحفادا كثيرين",
+          "أحفاد كثيرون"
+        ],
+        [
+          "حطباً لطهي",
+          "حطب لطهي"
+        ],
+        [
+          "سَوفَ أُنقِذُكَ\" ارَكَبْ",
+          "سَوفَ أُنقِذُكَ. ارْكَبْ"
+        ],
+        [
+          "يا سَليم\\n",
+          "يا سَليم\"\\n"
+        ],
+        [
+          "أُخَرِى",
+          "أُخْرَى"
+        ],
+        [
+          "مميزهذه",
+          "مميز. هذه"
+        ],
+        [
+          "كان عزاءها",
+          "كان عزاؤها"
+        ],
+        [
+          "ما ما، ماما، ماما",
+          "ماما، ماما، ماما"
+        ],
+        [
+          "وفي إحدى الأيام",
+          "وفي أحد الأيام"
+        ]
+      ],
+      "append": "المصدر: African Storybook (https://www.africanstorybook.org)، بترخيص المشاع الإبداعي CC BY 4.0."
+    },
+    {
+      "id": "ar-mudun-wa-maalim",
+      "level": "B1",
+      "title": "مدن ومعالم عربية",
+      "author": "ويكيبيديا",
+      "summary": "Short encyclopedia entries on the cities, rivers, deserts and ancient sites of the Arab world, from Cairo and the pyramids to Petra and Marrakesh.",
+      "url": "https://ar.wikipedia.org/",
+      "license": "CC BY-SA 4.0",
+      "tags": [
+        "culture",
+        "travel",
+        "history"
+      ],
+      "source": "wikipedia",
+      "pages": [
+        "القاهرة",
+        "الإسكندرية",
+        "نهر النيل",
+        "أهرامات الجيزة",
+        "أبو الهول",
+        "الأقصر",
+        "دمشق",
+        "حلب",
+        "بيروت",
+        "بغداد",
+        "بابل",
+        "القدس",
+        "البتراء",
+        "البحر الميت",
+        "وادي رم",
+        "مكة",
+        "الرياض",
+        "دبي",
+        "مسقط",
+        "صنعاء",
+        "مراكش",
+        "فاس",
+        "تونس (مدينة)",
+        "قرطاج",
+        "الجزائر (مدينة)",
+        "الصحراء الكبرى",
+        "الربع الخالي"
+      ],
+      "replace": [
+        [
+          "\\s*\\(تلفظ عربي:.*?«بَوَّابَة الْإلِه»\\)",
+          ""
+        ],
+        [
+          "\\s*\\((?:الاسم العلمي|بالإنجليزية|بالفرنسية|بالإسبانية|بالإيطالية|باللاتينية|بالألمانية)[^)]*\\)",
+          ""
+        ],
+        [
+          "\\s*\\([^()\\n]*[A-Za-z][^()\\n]*\\)",
+          ""
+        ],
+        [
+          "^تونس \\(مدينة\\)$",
+          "تونس"
+        ],
+        [
+          "^الجزائر \\(مدينة\\)$",
+          "الجزائر"
+        ]
+      ],
+      "append": "المصدر: ويكيبيديا، الموسوعة الحرة (https://ar.wikipedia.org/)، مقدمات المقالات المذكورة، بترخيص المشاع الإبداعي CC BY-SA 4.0."
+    },
+    {
+      "id": "ar-thaqafa-wa-tabia",
+      "level": "B1",
+      "title": "من الثقافة العربية",
+      "author": "ويكيبيديا",
+      "summary": "Short encyclopedia entries on Arabic language and calligraphy, coffee, dates and favourite dishes, the camel, the Arabian horse and the falcon, music and feasts.",
+      "url": "https://ar.wikipedia.org/",
+      "license": "CC BY-SA 4.0",
+      "tags": [
+        "culture",
+        "nature",
+        "animals"
+      ],
+      "source": "wikipedia",
+      "pages": [
+        "اللغة العربية",
+        "الخط العربي",
+        "القهوة العربية",
+        "تمر",
+        "نخلة التمر",
+        "فلافل",
+        "حمص بالطحينة",
+        "كسكسي",
+        "كنافة",
+        "منسف",
+        "كبسة",
+        "جمل عربي",
+        "حصان عربي",
+        "صقر",
+        "المها العربي",
+        "عود (آلة موسيقية)",
+        "دبكة",
+        "حناء",
+        "بدو",
+        "رمضان",
+        "عيد الفطر",
+        "عيد الأضحى",
+        "ألف ليلة وليلة"
+      ],
+      "replace": [
+        [
+          "\\s*\\((?:الاسم العلمي|بالإنجليزية|بالفرنسية|بالإسبانية|بالإيطالية|باللاتينية|بالألمانية)[^)]*\\)",
+          ""
+        ],
+        [
+          "\\s*\\([^()\\n]*[A-Za-z][^()\\n]*\\)",
+          ""
+        ],
+        [
+          "\\(\\d+\\)",
+          ""
+        ],
+        [
+          "آخرون،\\n+وكان",
+          "آخرون، وكان"
+        ],
+        [
+          "^عود \\(آلة موسيقية\\)$",
+          "العود"
+        ]
+      ],
+      "append": "المصدر: ويكيبيديا، الموسوعة الحرة (https://ar.wikipedia.org/)، مقدمات المقالات المذكورة، بترخيص المشاع الإبداعي CC BY-SA 4.0."
+    },
+    {
+      "id": "ar-aalam-wa-tarikh",
+      "level": "B1",
+      "title": "أعلام من التاريخ العربي",
+      "author": "ويكيبيديا",
+      "summary": "Short encyclopedia entries on the House of Wisdom, al-Andalus and the great scholars, travellers, poets and singers of Arab history.",
+      "url": "https://ar.wikipedia.org/",
+      "license": "CC BY-SA 4.0",
+      "tags": [
+        "history",
+        "culture",
+        "science"
+      ],
+      "source": "wikipedia",
+      "pages": [
+        "بيت الحكمة",
+        "هارون الرشيد",
+        "الأندلس",
+        "قصر الحمراء",
+        "صلاح الدين الأيوبي",
+        "الخوارزمي",
+        "ابن سينا",
+        "ابن الهيثم",
+        "الإدريسي",
+        "ابن رشد",
+        "ابن بطوطة",
+        "ابن خلدون",
+        "عنترة بن شداد",
+        "المتنبي",
+        "أم كلثوم (مطربة)",
+        "طه حسين",
+        "نجيب محفوظ",
+        "جبران خليل جبران"
+      ],
+      "replace": [
+        [
+          "\\s*\\((?:الاسم العلمي|بالإنجليزية|بالفرنسية|بالإسبانية|بالإيطالية|باللاتينية|بالألمانية)[^)]*\\)",
+          ""
+        ],
+        [
+          "\\s*\\([^()\\n]*[A-Za-z][^()\\n]*\\)",
+          ""
+        ],
+        [
+          "^أم كلثوم \\(مطربة\\)$",
+          "أم كلثوم"
+        ]
+      ],
+      "append": "المصدر: ويكيبيديا، الموسوعة الحرة (https://ar.wikipedia.org/)، مقدمات المقالات المذكورة، بترخيص المشاع الإبداعي CC BY-SA 4.0."
+    },
+    {
+      "id": "ar-sindbad",
+      "level": "B2",
+      "title": "السندباد البحري",
+      "author": "ألف ليلة وليلة",
+      "summary": "Sindbad the Sailor tells Sindbad the Porter of his seven voyages, with the giant roc, the valley of diamonds and the old man of the sea, from the Thousand and One Nights.",
+      "url": "https://ar.wikisource.org/wiki/ألف_ليلة_وليلة/السندباد_البحري",
+      "license": "Public domain",
+      "tags": [
+        "fairy tales",
+        "adventure",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "ألف ليلة وليلة/السندباد البحري"
+      ],
+      "append": "المصدر: ويكي مصدر (https://ar.wikisource.org/wiki/ألف_ليلة_وليلة/السندباد_البحري). عمل في الملكية العامة.",
+      "drop": [
+        "^<ألف ليلة وليلة\\n"
+      ]
+    },
+    {
+      "id": "ar-alf-layla",
+      "level": "C1",
+      "title": "ألف ليلة وليلة: الليالي الأولى",
+      "author": "ألف ليلة وليلة",
+      "summary": "How Shahrazad began telling stories to King Shahriyar, and the tales of the first nineteen nights: the merchant and the jinni, the fisherman and the jinni, King Yunan and the sage, and the porter and the three ladies of Baghdad.",
+      "url": "https://ar.wikisource.org/wiki/ألف_ليلة_وليلة/الجزء_الأول",
+      "license": "Public domain",
+      "tags": [
+        "fairy tales",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "ألف ليلة وليلة/الجزء الأول"
+      ],
+      "append": "المصدر: ويكي مصدر (https://ar.wikisource.org/wiki/ألف_ليلة_وليلة/الجزء_الأول). عمل في الملكية العامة.",
+      "from": "^حكايات الملك شهريار",
+      "to": "ثم قال لجعفر ليلة من الليالي",
+      "replace": [
+        [
+          "^\\.\\. حكي",
+          "حكي"
+        ],
+        [
+          "وشيد لها قصرا$",
+          "وشيد لها قصراً."
+        ]
+      ]
+    },
+    {
+      "id": "ar-nazarat",
+      "level": "C1",
+      "title": "النظرات: مختارات",
+      "author": "مصطفى لطفي المنفلوطي",
+      "summary": "Twenty of al-Manfaluti's best-loved sketches and tales from al-Nazarat (1910–1921): the first glass, the little buried one, the hunter, the two wives and the foundling girl.",
+      "url": "https://ar.wikisource.org/wiki/النظرات",
+      "license": "Public domain",
+      "tags": [
+        "short stories",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "النظرات/الغد",
+        "النظرات/الكأس الأولى",
+        "النظرات/الدفين الصغير",
+        "النظرات/مناجاة القمر",
+        "النظرات/الغني والفقير",
+        "النظرات/مدينة السعادة",
+        "النظرات/أيها المحزون",
+        "النظرات/الرحمة",
+        "النظرات/عبرة الدهر",
+        "النظرات/يوم الحساب",
+        "النظرات/الشعرة البيضاء",
+        "النظرات/الصياد",
+        "النظرات/غرفة الأحزان",
+        "النظرات/الزوجتان",
+        "النظرات/في سبيل الإحسان",
+        "النظرات/البائسات",
+        "النظرات/العبرات",
+        "النظرات/اللقيطة",
+        "النظرات/الصندوق",
+        "النظرات/الشهيدتان",
+        "النظرات/الكوخ والقصر",
+        "النظرات/على سرير الموت"
+      ],
+      "replace": [
+        [
+          " +([،؛:؟!.])",
+          "\\1"
+        ]
+      ],
+      "append": "المصدر: ويكي مصدر (https://ar.wikisource.org/wiki/النظرات). عمل في الملكية العامة."
+    },
+    {
+      "id": "ar-ajniha-mutakassira",
+      "level": "C1",
+      "title": "الأجنحة المتكسرة",
+      "author": "جبران خليل جبران",
+      "summary": "Gibran's short novel of 1912: a young man in Beirut loves Salma Karama, who is married off to a bishop's nephew.",
+      "url": "https://ar.wikisource.org/wiki/الأجنحة_المتكسرة",
+      "license": "Public domain",
+      "tags": [
+        "novella",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "الأجنحة المتكسرة/توطئة",
+        "الأجنحة المتكسرة/الكآبة الخرساء",
+        "الأجنحة المتكسرة/يد القضاء",
+        "الأجنحة المتكسرة/في باب الهيكل",
+        "الأجنحة المتكسرة/الشعلة البيضاء",
+        "الأجنحة المتكسرة/العاصفة",
+        "الأجنحة المتكسرة/بحيرة النار",
+        "الأجنحة المتكسرة/أمام عرش الموت",
+        "الأجنحة المتكسرة/بين عشتروت والمسيح",
+        "الأجنحة المتكسرة/التضحية",
+        "الأجنحة المتكسرة/المنقذ"
+      ],
+      "replace": [
+        [
+          " +([،؛:؟!.])",
+          "\\1"
+        ]
+      ],
+      "append": "المصدر: ويكي مصدر (https://ar.wikisource.org/wiki/الأجنحة_المتكسرة). عمل في الملكية العامة."
+    },
+    {
+      "id": "ar-kalila-wa-dimna",
+      "level": "C1",
+      "title": "كليلة ودمنة",
+      "author": "عبد الله بن المقفع",
+      "summary": "The classic animal fables a philosopher tells a king, in Ibn al-Muqaffa's Arabic of the eighth century: the lion and the bull, the ring-dove, the owls and the crows, the monkey and the tortoise.",
+      "url": "https://ar.wikisource.org/wiki/كليلة_ودمنة",
+      "license": "Public domain",
+      "tags": [
+        "fables",
+        "animals",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "كليلة ودمنة/باب الأسد والثور وهو أول الكتاب",
+        "كليلة ودمنة/باب الفحص عن أمر دمنة",
+        "كليلة ودمنة/باب الحمامة المطوقة",
+        "كليلة ودمنة/باب البوم والغربان",
+        "كليلة ودمنة/باب القرد والغيلم",
+        "كليلة ودمنة/الناسك وابن عرس",
+        "كليلة ودمنة/باب الجرذ والسنور",
+        "كليلة ودمنة/باب ابن الملك والطائر فنزة",
+        "كليلة ودمنة/باب الأسد والشغبر الناسك وهو ابن آوى",
+        "كليلة ودمنة/باب اللبوة والإسوار والشغبر",
+        "كليلة ودمنة/باب الناسك والضيف",
+        "كليلة ودمنة/باب السائح والصائغ",
+        "كليلة ودمنة/باب ابن الملك وأصحابه",
+        "كليلة ودمنة/باب الحمامة والثعلب ومالك الحزين"
+      ],
+      "replace": [
+        [
+          " +([،؛:؟!.])",
+          "\\1"
+        ]
+      ],
+      "append": "المصدر: ويكي مصدر (https://ar.wikisource.org/wiki/كليلة_ودمنة). عمل في الملكية العامة."
+    },
+    {
+      "id": "ar-hayy-ibn-yaqzan",
+      "level": "C2",
+      "title": "حي بن يقظان",
+      "author": "ابن طفيل",
+      "summary": "A child grows up alone on a desert island, raised by a gazelle, and reasons his way to the truths of nature and God, in Ibn Tufayl's philosophical tale of the twelfth century.",
+      "url": "https://ar.wikisource.org/wiki/حي_بن_يقظان",
+      "license": "Public domain",
+      "tags": [
+        "novella",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "حي بن يقظان"
+      ],
+      "replace": [
+        [
+          " +([،؛:؟!.])",
+          "\\1"
+        ],
+        [
+          "ذاتهوعن جميع وعن جميع",
+          "ذاته وعن جميع"
+        ]
+      ],
+      "append": "المصدر: ويكي مصدر (https://ar.wikisource.org/wiki/حي_بن_يقظان). عمل في الملكية العامة."
+    },
+    {
+      "id": "ar-bukhala",
+      "level": "C2",
+      "title": "البخلاء",
+      "author": "الجاحظ",
+      "summary": "Al-Jahiz's ninth-century book of misers: the merchants of Khurasan and the misers of Basra's mosques, and their witty defences of thrift.",
+      "url": "https://ar.wikisource.org/wiki/البخلاء",
+      "license": "Public domain",
+      "tags": [
+        "humour",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "البخلاء"
+      ],
+      "from": "^أهل خراسان\\n\\nنبدأ",
+      "to": "^قصة أسد بن جاني\\n\\nفأما",
+      "replace": [
+        [
+          " +([،؛:؟!.])",
+          "\\1"
+        ]
+      ],
+      "append": "المصدر: ويكي مصدر (https://ar.wikisource.org/wiki/البخلاء). عمل في الملكية العامة."
+    },
+    {
+      "id": "ar-takhlis-al-ibriz",
+      "level": "C2",
+      "title": "تخليص الإبريز في تلخيص باريز",
+      "author": "رفاعة رافع الطهطاوي",
+      "summary": "An Egyptian scholar's account of his journey to Paris in 1826 and of the city he lived in for five years: its streets and climate, its people and their manners, their houses and their dress, from the first Arabic book about modern Europe.",
+      "url": "https://ar.wikisource.org/wiki/تخليص_الإبريز_في_تلخيص_باريز",
+      "license": "Public domain",
+      "tags": [
+        "travel",
+        "nonfiction",
+        "history",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "تخليص الإبريز في تلخيص باريز/المقالة الثانية/الفصل الأول",
+        "تخليص الإبريز في تلخيص باريز/المقالة الثانية/الفصل الثاني",
+        "تخليص الإبريز في تلخيص باريز/المقالة الثالثة/الفصل الأول",
+        "تخليص الإبريز في تلخيص باريز/المقالة الثالثة/الفصل الثاني",
+        "تخليص الإبريز في تلخيص باريز/المقالة الثالثة/الفصل الرابع",
+        "تخليص الإبريز في تلخيص باريز/المقالة الثالثة/الفصل السادس"
+      ],
+      "replace": [
+        [
+          "^الفصل الأول\\n\\nفي مدة إقامتنا",
+          "المقالة الثانية\\n\\nالفصل الأول\\n\\nفي مدة إقامتنا"
+        ],
+        [
+          "^الفصل الأول\\n\\nفي تخطيط",
+          "المقالة الثالثة\\n\\nالفصل الأول\\n\\nفي تخطيط"
+        ],
+        [
+          " +([،؛:؟!.])",
+          "\\1"
+        ]
+      ],
+      "append": "المصدر: ويكي مصدر (https://ar.wikisource.org/wiki/تخليص_الإبريز_في_تلخيص_باريز). عمل في الملكية العامة."
+    }
+  ]
+}

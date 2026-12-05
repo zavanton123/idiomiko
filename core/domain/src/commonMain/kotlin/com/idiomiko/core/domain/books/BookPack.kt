@@ -54,6 +54,14 @@ object BookPacks {
             downloadSize = 311_771,
         ),
         BookPack(
+            id = "books-ar",
+            languageCode = "ar",
+            title = "Arabic",
+            summary = "Authentic texts from A2 to C2: African children's stories, Wikipedia reads on Arab cities, culture and history, and classics from Sindbad, the Thousand and One Nights and Kalila wa Dimna to Gibran, al-Manfaluti, al-Jahiz and Ibn Tufayl.",
+            url = "$BASE_URL/books-ar.sqlite.gzip",
+            downloadSize = 566_566,
+        ),
+        BookPack(
             id = "books-bg",
             languageCode = "bg",
             title = "Bulgarian",
