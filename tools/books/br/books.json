@@ -1,0 +1,750 @@
+{
+  "language": "br",
+  "books": [
+    {
+      "id": "br-breizh-pennadou",
+      "level": "B1",
+      "title": "Breizh e berr gomzoù",
+      "author": "Wikipedia",
+      "summary": "Short encyclopedia reads on Brittany: its towns and old provinces, islands and hills, the Breton language, legends, music, wrestling, crêpes and cider.",
+      "url": "https://br.wikipedia.org/",
+      "license": "CC BY-SA 4.0",
+      "tags": [
+        "nonfiction",
+        "culture",
+        "history",
+        "travel"
+      ],
+      "source": "wikipedia",
+      "pages": [
+        "Breizh",
+        "Breizh-Izel",
+        "Brezhoneg",
+        "Yezhoù keltiek",
+        "Kelted",
+        "Kembraeg",
+        "Gallaoueg",
+        "Naoned",
+        "Roazhon",
+        "Brest",
+        "An Oriant",
+        "Kemper",
+        "Gwened",
+        "Sant-Brieg",
+        "Sant-Maloù",
+        "Menez Mikael ar Mor",
+        "Penn-ar-Bed",
+        "Aodoù-an-Arvor",
+        "Il-ha-Gwilen",
+        "Mor-Bihan",
+        "Liger-Atlantel",
+        "Bro-Leon",
+        "Bro-Dreger",
+        "Eusa",
+        "Enez-Sun",
+        "Menez Are",
+        "Steudadoù Karnag",
+        "Nevenoe",
+        "Anna Breizh",
+        "Erwan Helouri",
+        "Banniel Breizh",
+        "Kêr-Is",
+        "Ankoù",
+        "Korrigan",
+        "Tristan hag Izold",
+        "Barzhaz Breizh",
+        "Gwerz",
+        "Kan-ha-diskan",
+        "Fest-noz",
+        "Bombard",
+        "Binioù kozh",
+        "Gouren breizhek",
+        "Koef",
+        "Krampouezh",
+        "Kouign-amann",
+        "Sistr",
+        "Diwan",
+        "Añjela Duval",
+        "Pêr-Jakez Heliaz"
+      ],
+      "append": "Mammenn : Wikipedia, an holloueziadur digor (https://br.wikipedia.org/), digoradurioù ar pennadoù meneget, aotre-implijout CC BY-SA 4.0.",
+      "drop": [
+        "^(Ar pennad-mañ|Diwar-benn) [^\\n]*\\n?",
+        " ?\\((distaget|Daveoù a vank)[^()]*(\\([^()]*\\)[^()]*)*\\)",
+        " ?\\(\\[[^\\]]*\\][^()]*\\)",
+        " \\(/bʁɛjs/[^\\n]*?/bʁəˈtaɲ/\\)",
+        " <q>"
+      ],
+      "replace": [
+        [
+          " \\n(?=\\S)",
+          "\\n"
+        ],
+        [
+          "(?<=\\S)\\n(?=\\S)",
+          "\\n\\n"
+        ],
+        [
+          "  +",
+          " "
+        ],
+        [
+          " (?=[.,;])",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": "br-e-korn-an-oaled",
+      "level": "B1",
+      "title": "E korn an oaled",
+      "author": "Kristof Jezegou",
+      "summary": "Twenty folk tales from Léon as a farmhand told them by the fireside: clever saints, a tailor who cheats the devil, a giant-killer with an iron staff.",
+      "url": "https://br.wikisource.org/wiki/E_korn_an_oaled",
+      "license": "Public domain",
+      "tags": [
+        "fairy tales",
+        "legends",
+        "humour",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "E korn an oaled/Sant Alar ha Nonna goz",
+        "E korn an oaled/Yan e vaz houarn",
+        "E korn an oaled/An higen vurzudus",
+        "E korn an oaled/Boulou glas ar roue Salomon",
+        "E korn an oaled/Ar Sorser",
+        "E korn an oaled/Ar C’housker",
+        "E korn an oaled/Perik filhor ar roue",
+        "E korn an oaled/Ar C’hlapez",
+        "E korn an oaled/Niz Sant Per",
+        "E korn an oaled/Ar Bigouden hag an diaoul",
+        "E korn an oaled/Eur C’hastellinad o kas an amzer en dro",
+        "E korn an oaled/Ar Manac’h Dom Yan",
+        "E korn an oaled/Fantig",
+        "E korn an oaled/Charlankik hag an diaoul",
+        "E korn an oaled/Yeunik hag e gazez",
+        "E korn an oaled/Ar C’herniel",
+        "E korn an oaled/Ar Zarpant milliget",
+        "E korn an oaled/Ar Blogorn",
+        "E korn an oaled/Ian al laer",
+        "E korn an oaled/Ar C’hemener hag an diaoul"
+      ],
+      "drop": [
+        "^[IVXL]+$\\n?",
+        "^[—―⁂◆ ]+$\\n?",
+        "^[. ]{10,}$\\n?"
+      ],
+      "replace": [
+        [
+          "\\{\\{Reizh\\|\\|",
+          ""
+        ],
+        [
+          "\\n\\n(?=[a-zàâäéèêëîïñôöùûüç])",
+          " "
+        ],
+        [
+          "(?<=[^\\n])\\n(?=[a-zàâäéèêëîïñôöùûüç])",
+          " "
+        ],
+        [
+          "\\[([^\\]\\n/]{1,15})\\]",
+          "\\1"
+        ],
+        [
+          "(?<=[^\\n.!?…»:;,)—])\\n(?=[A-ZÀ-ÝÇ«(—])",
+          " "
+        ],
+        [
+          "(?<=\\S)\\n(?=\\S)",
+          "\\n\\n"
+        ],
+        [
+          "[′']",
+          "’"
+        ]
+      ],
+      "append": "Mammenn : Wikimammenn (https://br.wikisource.org/wiki/E_korn_an_oaled). Oberenn en domani foran."
+    },
+    {
+      "id": "br-danevellou-a-vreiz",
+      "level": "B2",
+      "title": "Danevellou a Vreiz",
+      "author": "Adrien de Carné",
+      "summary": "Four Breton legends retold in the Léon dialect: Mariannig, the ghostly ride of Yann Postik, Peronik the simpleton who wins the golden basin, and the death of Tristan.",
+      "url": "https://br.wikisource.org/wiki/Danevellou_a_Vreiz",
+      "license": "Public domain",
+      "tags": [
+        "legends",
+        "fairy tales",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Danevellou a Vreiz/Mariannig",
+        "Danevellou a Vreiz/Yann Postik",
+        "Danevellou a Vreiz/Peronik",
+        "Danevellou a Vreiz/Maro Tristan"
+      ],
+      "headings": false,
+      "drop": [
+        "^[IVXL]+\\.?$\\n?",
+        "^[—―⁂◆ ]+$\\n?",
+        "^[. ]{10,}$\\n?"
+      ],
+      "replace": [
+        [
+          "^PÉRONIK\\n\\nPERONIG$",
+          "PERONIG"
+        ],
+        [
+          "\\n\\n(?=[a-zàâäéèêëîïñôöùûüç])",
+          " "
+        ],
+        [
+          "(?<=[^\\n])\\n(?=[a-zàâäéèêëîïñôöùûüç])",
+          " "
+        ],
+        [
+          "\\[([^\\]\\n/]{1,15})\\]",
+          "\\1"
+        ],
+        [
+          "[′']",
+          "’"
+        ]
+      ],
+      "append": "Mammenn : Wikimammenn (https://br.wikisource.org/wiki/Danevellou_a_Vreiz). Oberenn en domani foran."
+    },
+    {
+      "id": "br-marvailhou-kerne",
+      "level": "B2",
+      "title": "Marvailhou Kerne",
+      "author": "Ivon Krog",
+      "summary": "Comic tales from Cornouaille: the misadventures of Kolaïg Dorndu the horse dealer and his stolen goat, a bombarde player, a deaf man's cure and other village jokes.",
+      "url": "https://br.wikisource.org/wiki/Marvailhou_Kerne",
+      "license": "Public domain",
+      "tags": [
+        "short stories",
+        "humour",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Marvailhou Kerne/a-bezh"
+      ],
+      "headings": false,
+      "unwrap": true,
+      "from": "^Al Laer a zo laer$",
+      "to": "^\\{\\{Kreizañ\\|TAOLENN",
+      "drop": [
+        "^[IVXL]+\\.?$\\n?",
+        "^[—―⁂◆ ]+$\\n?",
+        "^[. ]{10,}$\\n?",
+        "^Eostig Kerineg\\.?$\\n?"
+      ],
+      "replace": [
+        [
+          "d’eoc’h\\}",
+          "d’eoc’h)"
+        ],
+        [
+          "\\n\\n(?=[a-zàâäéèêëîïñôöùûüç])",
+          " "
+        ],
+        [
+          "(?<=[^\\n])\\n(?=[a-zàâäéèêëîïñôöùûüç])",
+          " "
+        ],
+        [
+          "\\[([^\\]\\n/]{1,15})\\]",
+          "\\1"
+        ],
+        [
+          "[′']",
+          "’"
+        ]
+      ],
+      "append": "Mammenn : Wikimammenn (https://br.wikisource.org/wiki/Marvailhou_Kerne). Oberenn en domani foran."
+    },
+    {
+      "id": "br-marvailler-brezounek",
+      "level": "B2",
+      "title": "Ar Marvailler brezounek",
+      "author": "Amable Troude, Gab Milin",
+      "summary": "Long wonder tales collected in Léon in the 1860s and told over several evenings: the bird of truth, King Fortunatus's purse, Yann and his iron staff, the golden cockerel.",
+      "url": "https://br.wikisource.org/wiki/Ar_Marvailler_brezounek",
+      "license": "Public domain",
+      "tags": [
+        "fairy tales",
+        "legends",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Ar Marvailler brezounek/a-bezh"
+      ],
+      "headings": false,
+      "unwrap": true,
+      "from": "^LABOUS AR WIRIONEZ$",
+      "to": "^TAOLENN AR MARVAILLOU$",
+      "drop": [
+        "^[IVXL]+\\.?$\\n?",
+        "^[—―⁂◆ ]+$\\n?",
+        "^[. ]{10,}$\\n?",
+        "­"
+      ],
+      "replace": [
+        [
+          "^BARVOUSKENN\\n\\nAR ROUE FORTUNATUS$",
+          "BARVOUSKENN AR ROUE FORTUNATUS"
+        ],
+        [
+          "^AR C’HILLEK AOUR\\n\\nAR IAR ARC’HANT HAG ANN DELIENN EUZ AL LORE\\n\\nA GAN$",
+          "AR C’HILLEK AOUR, AR IAR ARC’HANT HAG ANN DELIENN EUZ AL LORE A GAN"
+        ],
+        [
+          "^ANN DIAOUL\\n\\nO TONT DA VREST$",
+          "ANN DIAOUL O TONT DA VREST"
+        ],
+        [
+          "\\n\\n(?=[a-zàâäéèêëîïñôöùûüç])",
+          " "
+        ],
+        [
+          "(?<=[^\\n])\\n(?=[a-zàâäéèêëîïñôöùûüç])",
+          " "
+        ],
+        [
+          "\\[([^\\]\\n/]{1,15})\\]",
+          "\\1"
+        ],
+        [
+          "[′']",
+          "’"
+        ]
+      ],
+      "append": "Mammenn : Wikimammenn (https://br.wikisource.org/wiki/Ar_Marvailler_brezounek). Oberenn en domani foran."
+    },
+    {
+      "id": "br-gwechall-goz-e-oa",
+      "level": "B2",
+      "title": "Gwechall-goz e oa…",
+      "author": "Gab Milin",
+      "summary": "Four long fairy tales from Léon gathered by Gabriel Milin: the son of the king of Ireland, the little fisherman, the magic booklet and the four cow's feet.",
+      "url": "https://br.wikisource.org/wiki/Gwechall-goz_e_oa…",
+      "license": "Public domain",
+      "tags": [
+        "fairy tales",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Gwechall-goz e oa…/a-bezh"
+      ],
+      "headings": false,
+      "unwrap": true,
+      "from": "^MAP ROUE AN HIBERNI$",
+      "to": "^TAOLENN$",
+      "drop": [
+        "^[IVXL]+\\.?$\\n?",
+        "^[—―⁂◆ ]+$\\n?",
+        "^[. ]{10,}$\\n?",
+        "^\\*( \\*)*$\\n?"
+      ],
+      "replace": [
+        [
+          "an n\\[env\\.\\]",
+          "an noz."
+        ],
+        [
+          "^(.+)\\n\\n+\\1$",
+          "\\1"
+        ],
+        [
+          "vab- kaer",
+          "vab-kaer"
+        ],
+        [
+          "penn- da-benn",
+          "penn-da-benn"
+        ],
+        [
+          "diga- nen",
+          "diganen"
+        ],
+        [
+          "\\n\\n(?=[a-zàâäéèêëîïñôöùûüç])",
+          " "
+        ],
+        [
+          "(?<=[^\\n])\\n(?=[a-zàâäéèêëîïñôöùûüç])",
+          " "
+        ],
+        [
+          "\\[([^\\]\\n/]{1,15})\\]",
+          "\\1"
+        ],
+        [
+          "[′']",
+          "’"
+        ]
+      ],
+      "append": "Mammenn : Wikimammenn (https://br.wikisource.org/wiki/Gwechall-goz_e_oa…). Oberenn en domani foran."
+    },
+    {
+      "id": "br-nozveziou-an-arvor",
+      "level": "B2",
+      "title": "Nozveziou an Arvor",
+      "author": "Klaoda ar Prat",
+      "summary": "Fireside stories of the Breton coast: how the Plougastel calvary was built, a beggar's confession, the witch of the shore, King Conan's ermine and the last korrigans.",
+      "url": "https://br.wikisource.org/wiki/Nozveziou_an_Arvor",
+      "license": "Public domain",
+      "tags": [
+        "legends",
+        "short stories",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Nozveziou an Arvor/a-bezh"
+      ],
+      "headings": false,
+      "unwrap": true,
+      "from": "^Penaos e oe savet Kalvar kaer Plougastell$",
+      "to": "^DIVEZ$",
+      "drop": [
+        "^[IVXL]+\\.?$\\n?",
+        "^[—―⁂◆ ]+$\\n?",
+        "^[. ]{10,}$\\n?"
+      ],
+      "replace": [
+        [
+          "\\[a/e\\]",
+          "e"
+        ],
+        [
+          "\\n\\n(?=[a-zàâäéèêëîïñôöùûüç])",
+          " "
+        ],
+        [
+          "(?<=[^\\n])\\n(?=[a-zàâäéèêëîïñôöùûüç])",
+          " "
+        ],
+        [
+          "\\[([^\\]\\n/]{1,15})\\]",
+          "\\1"
+        ],
+        [
+          "[′']",
+          "’"
+        ]
+      ],
+      "append": "Mammenn : Wikimammenn (https://br.wikisource.org/wiki/Nozveziou_an_Arvor). Oberenn en domani foran."
+    },
+    {
+      "id": "br-ger-villiget",
+      "level": "C1",
+      "title": "Ar Gêr Villiget",
+      "author": "Loeiz ar Moal",
+      "summary": "A short novel of a young Breton couple who leave Guingamp for Paris and are ruined by the 'cursed city'.",
+      "url": "https://br.wikisource.org/wiki/Ar_Gêr_Villiget",
+      "license": "Public domain",
+      "tags": [
+        "novella",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Ar Gêr Villiget/a-bezh"
+      ],
+      "headings": false,
+      "unwrap": true,
+      "from": "^AR GER VILLIGET$",
+      "drop": [
+        "^[IVXL]+\\.?$\\n?",
+        "^[—―⁂◆ ]+$\\n?",
+        "^[. ]{10,}$\\n?",
+        "^LAOUIK\\.$"
+      ],
+      "replace": [
+        [
+          "^AR GER VILLIGET\\n\\nGANT\\n\\nLAOUIK$",
+          "AR GER VILLIGET"
+        ],
+        [
+          "\\n\\n(?=[a-zàâäéèêëîïñôöùûüç])",
+          " "
+        ],
+        [
+          "(?<=[^\\n])\\n(?=[a-zàâäéèêëîïñôöùûüç])",
+          " "
+        ],
+        [
+          "\\[([^\\]\\n/]{1,15})\\]",
+          "\\1"
+        ],
+        [
+          "[′']",
+          "’"
+        ]
+      ],
+      "append": "Mammenn : Wikimammenn (https://br.wikisource.org/wiki/Ar_Gêr_Villiget). Oberenn en domani foran."
+    },
+    {
+      "id": "br-kabiten-bimbao",
+      "level": "C1",
+      "title": "Ar C’habiten Bimbao",
+      "author": "Loeiz ar Floc’h",
+      "summary": "A grandfather's comic adventure yarn about Bimbao, a Trégor boy who becomes captain of a pirate ship and comes home rich.",
+      "url": "https://br.wikisource.org/wiki/Ar_C’habiten_Bimbao",
+      "license": "Public domain",
+      "tags": [
+        "novel",
+        "adventure",
+        "humour"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Ar C’habiten Bimbao/a-bezh"
+      ],
+      "headings": false,
+      "unwrap": true,
+      "from": "^Histor fentus hag estlammus$",
+      "drop": [
+        "^[IVXL]+\\.?$\\n?",
+        "^[—―⁂◆ ]+$\\n?",
+        "^[. ]{10,}$\\n?"
+      ],
+      "replace": [
+        [
+          "\\AHistor\\s+fentus\\s+hag\\s+estlammus\\s+AR\\s+C’HABITEN\\s+BIMBAO\\s+mestr\\s+al\\s+Laëron-Vor\\s+GANT\\s+Loeiz\\s+AR\\s+FLOC’H$",
+          "AR C’HABITEN BIMBAO\\n\\nMestr al Laëron-Vor"
+        ],
+        [
+          "\\n\\n(?=[a-zàâäéèêëîïñôöùûüç])",
+          " "
+        ],
+        [
+          "(?<=[^\\n])\\n(?=[a-zàâäéèêëîïñôöùûüç])",
+          " "
+        ],
+        [
+          "\\[([^\\]\\n/]{1,15})\\]",
+          "\\1"
+        ],
+        [
+          "[′']",
+          "’"
+        ]
+      ],
+      "append": "Mammenn : Wikimammenn (https://br.wikisource.org/wiki/Ar_C’habiten_Bimbao). Oberenn en domani foran."
+    },
+    {
+      "id": "br-skrabelaou",
+      "level": "C1",
+      "title": "Avanturiou an aotrou Skrabelaou",
+      "author": "Loeiz ar Floc’h",
+      "summary": "A comic novel about a miserly Lamballe gentleman, his nephews and their onion-selling ventures in Southampton and London.",
+      "url": "https://br.wikisource.org/wiki/Avanturiou_an_aotrou_Skrabelaou",
+      "license": "Public domain",
+      "tags": [
+        "novel",
+        "humour",
+        "adventure"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Avanturiou an aotrou Skrabelaou/a-bezh"
+      ],
+      "headings": false,
+      "unwrap": true,
+      "from": "^Aventuriou$",
+      "to": "^FIN$",
+      "drop": [
+        "^[IVXL]+\\.?$\\n?",
+        "^[—―⁂◆ ]+$\\n?",
+        "^[. ]{10,}$\\n?"
+      ],
+      "replace": [
+        [
+          "\\AAventuriou\\s+an\\s+Aotrou\\s+Skrabelaou\\s+GANT\\s+Loeiz\\s+AR\\s+FLOC’H$",
+          "Aventuriou an Aotrou Skrabelaou"
+        ],
+        [
+          "war rib\\] kae",
+          "war rib kae"
+        ],
+        [
+          "\\{\\{Reizh\\[traou\\|(traon)\\}\\}",
+          "\\1"
+        ],
+        [
+          "\\n\\n(?=[a-zàâäéèêëîïñôöùûüç])",
+          " "
+        ],
+        [
+          "(?<=[^\\n])\\n(?=[a-zàâäéèêëîïñôöùûüç])",
+          " "
+        ],
+        [
+          "\\[([^\\]\\n/]{1,15})\\]",
+          "\\1"
+        ],
+        [
+          "[′']",
+          "’"
+        ]
+      ],
+      "append": "Mammenn : Wikimammenn (https://br.wikisource.org/wiki/Avanturiou_an_aotrou_Skrabelaou). Oberenn en domani foran."
+    },
+    {
+      "id": "br-garantez-maro",
+      "level": "C1",
+      "title": "Deuz ar garantez d’ar maro",
+      "author": "Loeiz ar Floc’h",
+      "summary": "A dark eighteenth-century romance from the Huelgoat woods: the love of Herry and Gwennola, a mysterious death and a murder trial in Quimper.",
+      "url": "https://br.wikisource.org/wiki/Deuz_ar_garantez_d’ar_maro",
+      "license": "Public domain",
+      "tags": [
+        "novel",
+        "mystery",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Deuz ar garantez d’ar maro/a-bezh"
+      ],
+      "headings": false,
+      "unwrap": true,
+      "from": "^I\\. — Herry ha Gwennola$",
+      "to": "^\\(PENNDIVEZA\\)$",
+      "drop": [
+        "^[IVXL]+\\.?$\\n?",
+        "^[—―⁂◆ ]+$\\n?",
+        "^[. ]{10,}$\\n?",
+        "­"
+      ],
+      "replace": [
+        [
+          "’’",
+          ""
+        ],
+        [
+          "\\n\\n(?=[a-zàâäéèêëîïñôöùûüç])",
+          " "
+        ],
+        [
+          "(?<=[^\\n])\\n(?=[a-zàâäéèêëîïñôöùûüç])",
+          " "
+        ],
+        [
+          "\\[([^\\]\\n/]{1,15})\\]",
+          "\\1"
+        ],
+        [
+          "[′']",
+          "’"
+        ]
+      ],
+      "append": "Mammenn : Wikimammenn (https://br.wikisource.org/wiki/Deuz_ar_garantez_d’ar_maro). Oberenn en domani foran."
+    },
+    {
+      "id": "br-ene-naounek",
+      "level": "C1",
+      "title": "Marvaill ann Ene naounek",
+      "author": "Tangi Malmanch",
+      "summary": "A verse play in two nights: on All Souls' Eve a widow lays the table for the dead, and Death comes to her son's door as an old man.",
+      "url": "https://br.wikisource.org/wiki/Marvaill_ann_ene_naounek",
+      "license": "Public domain",
+      "tags": [
+        "plays",
+        "legends",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Marvaill ann ene naounek"
+      ],
+      "headings": false,
+      "from": "^AR C’HOARIERIEN :$",
+      "drop": [
+        "^[IVXL]+\\.?$\\n?",
+        "^[—―⁂◆ ]+$\\n?",
+        "^[. ]{10,}$\\n?",
+        "^MARVAILL ANN ENE NAOUNEK a zo bet c’hoariet :\\n\\n[^\\n]*\\n\\n[^\\n]*\\n?"
+      ],
+      "append": "Mammenn : Wikimammenn (https://br.wikisource.org/wiki/Marvaill_ann_ene_naounek). Oberenn en domani foran.",
+      "replace": [
+        [
+          "\\AAR C’HOARIERIEN :",
+          "Marvaill ann Ene Naounek\\n\\nMarvaill dramatik rimadellet e diou nozvez\\n\\nAR C’HOARIERIEN :"
+        ],
+        [
+          "^(\\([^()\\n]*)\\n\\n([^()\\n]*)\\n\\n([^()\\n]*\\)\\.?)$",
+          "\\1 \\2 \\3"
+        ],
+        [
+          "^(\\([^()\\n]*)\\n\\n([^()\\n]*\\)\\.?)$",
+          "\\1 \\2"
+        ],
+        [
+          "(?<=\\S)\\n(?=\\S)",
+          "\\n\\n"
+        ],
+        [
+          "[′']",
+          "’"
+        ]
+      ]
+    },
+    {
+      "id": "br-emgann-kergidu",
+      "level": "C2",
+      "title": "Emgann Kergidu",
+      "author": "Lan Inizan",
+      "summary": "The first chapters of the classic Breton historical novel of the 1793 peasant rising in Léon against the Revolution, told by the old Yann Pennors.",
+      "url": "https://br.wikisource.org/wiki/Emgann_Kergidu",
+      "license": "Public domain",
+      "tags": [
+        "novel",
+        "history",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Emgann Kergidu/a-bezh"
+      ],
+      "headings": false,
+      "unwrap": true,
+      "from": "^EMGANN KERGIDU$",
+      "to": "^UNNEKVET PENNAD$",
+      "drop": [
+        "^[IVXL]+\\.?$\\n?",
+        "^[—―⁂◆ ]+$\\n?",
+        "^[. ]{10,}$\\n?"
+      ],
+      "replace": [
+        [
+          "\\n\\n(?=[a-zàâäéèêëîïñôöùûüç])",
+          " "
+        ],
+        [
+          "(?<=[^\\n])\\n(?=[a-zàâäéèêëîïñôöùûüç])",
+          " "
+        ],
+        [
+          "\\[([^\\]\\n/]{1,15})\\]",
+          "\\1"
+        ],
+        [
+          "[′']",
+          "’"
+        ]
+      ],
+      "append": "Mammenn : Wikimammenn (https://br.wikisource.org/wiki/Emgann_Kergidu). Oberenn en domani foran."
+    }
+  ]
+}

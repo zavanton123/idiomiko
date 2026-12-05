@@ -62,6 +62,14 @@ object BookPacks {
             downloadSize = 1_013_092,
         ),
         BookPack(
+            id = "books-br",
+            languageCode = "br",
+            title = "Breton",
+            summary = "Authentic Breton from B1 to C2: Wikipedia reads on Brittany, folk and fairy tales from Léon and Cornouaille, and early-1900s novels by Loeiz ar Floc’h, Loeiz ar Moal and Lan Inizan.",
+            url = "$BASE_URL/books-br.sqlite.gzip",
+            downloadSize = 620_365,
+        ),
+        BookPack(
             id = "books-ca",
             languageCode = "ca",
             title = "Catalan",
