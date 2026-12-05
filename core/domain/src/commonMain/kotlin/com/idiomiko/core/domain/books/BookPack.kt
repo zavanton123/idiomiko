@@ -62,6 +62,14 @@ object BookPacks {
             downloadSize = 1_013_092,
         ),
         BookPack(
+            id = "books-bn",
+            languageCode = "bn",
+            title = "Bengali",
+            summary = "Classic Bengali from A1 to C2: Vidyasagar's primer and fables, Upendrakishore's folk tales, Sukumar Ray's nonsense, Wikipedia reads on Bengal, and the stories and novels of Tagore, Sarat Chandra, Bibhutibhushan and Bankim.",
+            url = "$BASE_URL/books-bn.sqlite.gzip",
+            downloadSize = 757_275,
+        ),
+        BookPack(
             id = "books-br",
             languageCode = "br",
             title = "Breton",
