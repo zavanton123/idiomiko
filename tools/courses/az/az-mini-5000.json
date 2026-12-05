@@ -1,0 +1,210 @@
+{
+  "id": "az-mini-5000",
+  "rankUpTo": 5000,
+  "level": "C1",
+  "title": "Qısa esselər",
+  "description": "Ten short essays: a programmer asks whether robots can think, a sociologist in Berlin on how a diaspora lives, a columnist on the new coffee shops of Bakı, a film critic on the dark cinema hall, an economist on reading big numbers, a lyceum teacher on the test system, a neighbour on a courtyard dispute, a journalist on translating official language, a physics teacher on satellites, and a retired investigator on patience and the law.",
+  "topic": "Short essays",
+  "names": [
+    "Səbuhi",
+    "Məlikov",
+    "Ceyhun",
+    "Sultanov",
+    "Berlin",
+    "Almaniya",
+    "Azərbaycan",
+    "Novruz",
+    "Şəki",
+    "Bakı",
+    "Şəhla",
+    "Heydərova",
+    "İçərişəhər",
+    "Ramiz",
+    "Cəfərov",
+    "Fuad",
+    "Kərimli",
+    "Kəmalə",
+    "Rəhimova",
+    "Nazlı",
+    "Kazımova",
+    "Rafiq",
+    "Eldar",
+    "Ağalarov",
+    "Validə",
+    "Nəsibova",
+    "Lənkəran",
+    "Turan",
+    "Əlizadə"
+  ],
+  "lessons": [
+    {
+      "title": "Robot düşünə bilərmi?",
+      "summary": "In a short essay, the programmer Səbuhi Məlikov explains how a robot works through electronic signals and code, compares the fixed structure of a robot's brain with a human brain that takes shape over years, weighs the claim that robots will soon have real feelings, and ends with his daughter's question whether his robot loves him.",
+      "newWords": [
+        "robot",
+        "elektron",
+        "kod",
+        "siqnal",
+        "struktur",
+        "formalaşmaq",
+        "reallıq",
+        "real",
+        "onsuz",
+        "şübhəsiz"
+      ],
+      "text": "Mən 15 ildir proqramçı işləyirəm. Dostlarım tez-tez məndən soruşur: \"Robotlar nə vaxt bizim kimi düşünəcək?\" Bu sual sadə görünür, amma ona cavab vermək çətindir. Bu qısa yazıda öz fikrimi bölüşmək istəyirəm.\n\nƏvvəlcə robotun nə olduğunu xatırlayaq. Robot elektron beyni olan bir maşındır. Onun gözləri, qulaqları və əlləri var, amma bunlar dəmirdən və plastikdən düzəlib. Robotun hər hərəkəti koddan asılıdır. Kod isə insanın yazdığı göstərişlərdir: \"Qapı açıqdırsa, içəri gir. Qarşında divar varsa, dayan.\" Robot bu kodu oxuyur və ona əməl edir. Kodda səhv varsa, robot da səhv edir.\n\nRobot ətrafdakı dünyanı siqnallar vasitəsilə tanıyır. İşıq, səs, istilik onun üçün yalnız elektron siqnaldır. Siqnal gəlir, kod onu yoxlayır, robot hərəkət edir. Bütün bunlar bir anda baş verir, amma bunun arxasında heç bir hiss yoxdur.\n\nİnsan beyni də siqnallarla işləyir. Gözümüz işığı görür, siqnal beyinə gedir, biz qərar veririk. Bəs onda fərq nədir? Mənə elə gəlir ki, əsas fərq beynin strukturundadır. Robotun beyninin strukturunu mühəndis qurur, hər hissə əvvəlcədən hazırlanmış plana görə yerləşir. İnsan beyninin strukturu isə illər boyu formalaşır. Uşaq doğulanda onun beyni hələ tam formalaşmayıb. O, oynayır, səhv edir, ağlayır, gülür və bu təcrübədən onun şəxsiyyəti formalaşır.\n\nRobotun reallığı ilə insanın reallığı da fərqlidir. Robot üçün reallıq rəqəmlərdən ibarətdir: məsafə, temperatur, sürət. İnsan üçün isə reallıq həm də xatirələr, qorxular və ümidlərdir. Mən səhər pəncərədən dənizə baxanda yalnız suyu görmürəm, uşaqlığımı da xatırlayıram. Robot isə yalnız suyu \"görür\".\n\nBəziləri deyir ki, bu fərq onsuz da tezliklə yox olacaq. Onların fikrincə, gələcəkdə robotlar real hisslər yaşayacaq. Mən bununla razı deyiləm. Şübhəsiz, robotlar getdikcə daha ağıllı olur. Onlar artıq maşın sürür, xəstəxanada həkimə kömək edir, zavodda ağır işləri görür. Bu, şübhəsiz, real bir uğurdur və onu inkar etmək olmaz. Amma ağıllı olmaq hiss etmək demək deyil.\n\nBu yaxınlarda qızım məndən soruşdu: \"Ata, sənin robotun səni sevir?\" Gülüb dedim ki, yox, robot onsuz da heç kimi sevə bilməz. Qızım bir az fikirləşib dedi: \"Yazıq robot. Onda o, çox tənhadır.\" Bəlkə də robot barədə ən doğru sözü uşaq dedi: robotun tənhalığı onun özünə yox, bizə görünür.\n\nŞübhəsiz, texnika irəli gedəcək və robotlar həyatımızda daha çox yer tutacaq. Amma mən inanıram ki, insanı insan edən şey kod deyil, onun yaşadığı həyatdır.\n\nSəbuhi Məlikov\n\nSuallar:\nMüəllif neçə ildir proqramçı işləyir?\nMüəllif 15 ildir proqramçı işləyir.\nRobot ətrafdakı dünyanı necə tanıyır?\nRobot dünyanı elektron siqnallar vasitəsilə tanıyır.\nMüəllifə görə, robotun beyni ilə insan beyni arasında əsas fərq nədir?\nƏsas fərq beynin strukturundadır: robotun beynini mühəndis qurur, insan beyni isə illər boyu formalaşır.\nRobot üçün reallıq nədən ibarətdir?\nRobot üçün reallıq rəqəmlərdən ibarətdir: məsafə, temperatur və sürət.\nBəziləri robotlar barədə nə deyir?\nBəziləri deyir ki, fərq onsuz da tezliklə yox olacaq və robotlar real hisslər yaşayacaq.\nQızı müəllifdən nə soruşdu?\nQızı soruşdu ki, robot onu sevirmi.\nMüəllif nəyə inanır?\nO, inanır ki, insanı insan edən şey kod deyil, onun yaşadığı həyatdır."
+    },
+    {
+      "title": "Uzaqdakı vətən",
+      "summary": "In a short essay, the sociologist Ceyhun Sultanov, who has lived in Berlin for twelve years, describes how a diaspora takes shape through small acts of help and trust, sees two ways of keeping ties with the homeland, tells of a friend whose dream of going back came true, and warns emigrants not to know their country only from old memories.",
+      "newWords": [
+        "diaspor",
+        "bəhs",
+        "rast",
+        "müəyyənləşmək",
+        "əsaslanmaq",
+        "möhkəmlənmək",
+        "variant",
+        "reallaşmaq",
+        "xəbərdarlıq",
+        "barəsində"
+      ],
+      "text": "Mən 12 ildir Berlində yaşayıram. Bu illərdə Almaniyadakı Azərbaycan diasporu haqqında çoxlu yazı oxumuşam. Onların bəziləri diasporu tərif edir, bəziləri isə onu tənqid edir. Bu qısa yazıda mən başqa bir şeydən bəhs etmək istəyirəm: diaspor necə yaranır və necə yaşayır?\n\nDiaspor vətəndən uzaqda yaşayan, amma onunla əlaqəni kəsməyən insanlardır. Berlində bu insanlara hər yerdə rast gəlmək olar: metroda, bazarda, universitetdə. Bəzən küçədə azərbaycanca söhbət eşidirəm və dönüb baxıram. Belə gözlənilməz görüşlər həmişə məni sevindirir.\n\nDiaspor bir gündə yaranmır, onun həyatı uzun illər ərzində müəyyənləşir. Əvvəlcə bir neçə tələbə gəlir, sonra işçilər, daha sonra isə ailələr. Hər yeni gələn öz yerini axtarır. Bəzilərinin yolu tez müəyyənləşir, bəzilərininki isə illər çəkir. Mən buraya gələndə həyatım hələ müəyyənləşməmişdi. Harada yaşayacağam, harada işləyəcəyəm — heç nə bilmirdim. Elə ilk ayda bir azərbaycanlı ailəyə rast gəldim və onlar mənə çox kömək etdilər.\n\nMənə görə, diasporun gücü məhz belə kiçik yaxşılıqlara əsaslanır. Böyük təşkilatlar və rəsmi tədbirlər də vacibdir, amma diaspor hər şeydən əvvəl insanların qarşılıqlı etibarına əsaslanır. Bir ailə yeni gələnə ev tapır, başqası uşaqlar üçün azərbaycanca dərs təşkil edir. Beləliklə, insanlar arasındakı əlaqələr möhkəmlənir.\n\nBəs vətənlə əlaqə necə möhkəmlənir? Burada iki variant görürəm. Birinci variant keçmişə baxır: insanlar Novruzu qeyd edir, köhnə mahnıları oxuyur, plov bişirir. İkinci variant isə bugünə baxır: insanlar indiki Azərbaycanla iş qurur, ticarət edir, gənclər üçün təcrübə proqramları açır. Məncə, hər iki variant lazımdır. Birinci variant kökləri qoruyur, ikinci variant isə gələcəyi qurur.\n\nÇoxlarımızın bir arzusu var: bir gün vətənə qayıtmaq. Bəzilərinin bu arzusu reallaşır, bəzilərininki isə reallaşmır. Mənim bir dostum 20 il Berlində işlədi, sonra Şəkiyə qayıdıb orada kiçik bir mehmanxana açdı. Onun arzusu reallaşdı. Başqa bir dostum isə hər il \"gələn il qayıdacağam\" deyir, amma onun uşaqları artıq burada böyüyüb.\n\nBurada bir xəbərdarlıq da etmək istəyirəm. Vətəndən uzaqda yaşayan insanlar bəzən vətəni yalnız öz xatirələrinə əsaslanaraq təsəvvür edirlər. Onlar 20 il əvvəlki Bakını xatırlayır və bugünkü Bakıya gələndə təəccüblənirlər. Bu xəbərdarlıq sadədir: vətəni sevmək onu tanımaq deməkdir. Onun barəsində yeni kitablar oxuyun, oraya tez-tez gedin, oradakı gənclərlə danışın.\n\nSonda bir şeyi də deyim. Diaspor barəsində danışanda çox vaxt rəqəmlərdən bəhs edirlər: neçə nəfər, neçə təşkilat, neçə tədbir. Amma diaspor rəqəm deyil. O, uşağına azərbaycanca nağıl danışan anadır, qonşusuna dolma aparan kişidir, Berlində Novruz tonqalı yandıran tələbədir.\n\nCeyhun Sultanov\n\nSuallar:\nMüəllif neçə ildir Berlində yaşayır?\nMüəllif 12 ildir Berlində yaşayır.\nMüəllif Berlinə gələn ilk ayda kimə rast gəldi?\nO, bir azərbaycanlı ailəyə rast gəldi və onlar ona çox kömək etdilər.\nMüəllifə görə, diasporun gücü nəyə əsaslanır?\nDiasporun gücü kiçik yaxşılıqlara və insanların qarşılıqlı etibarına əsaslanır.\nMüəllif vətənlə əlaqənin hansı iki variantını görür?\nBirinci variant keçmişə baxır, ikinci variant isə bugünə baxır.\nMüəllifin hansı dostunun arzusu reallaşdı?\nBerlində 20 il işləyib Şəkiyə qayıdan və orada mehmanxana açan dostunun arzusu reallaşdı.\nMüəllif vətəndən uzaqda yaşayanlara hansı xəbərdarlığı edir?\nO deyir ki, vətəni sevmək onu tanımaq deməkdir və onun barəsində yeni şeylər öyrənmək lazımdır."
+    },
+    {
+      "title": "Kofe, yoxsa qəhvə?",
+      "summary": "In a light column, Şəhla Heydərova looks at the new coffee shops of Bakı: the two words for the same drink, the calm design, the big coffee machine and paying by card, the advertising, the tourists, the fun evenings, and whether coffee is an alternative to the teahouse or a new habit beside it.",
+      "newWords": [
+        "kofe",
+        "xoşlamaq",
+        "maraqlanmaq",
+        "dizayn",
+        "aparat",
+        "kart",
+        "reklam",
+        "turist",
+        "əyləncəli",
+        "alternativ"
+      ],
+      "text": "Son illərdə Bakıda maraqlı bir dəyişiklik baş verir. Keçmişdə şəhərin hər məhəlləsində çayxana var idi, indi isə onların yanında kiçik kofe dükanları açılır. Gənclər belə yerlərdə oturub kofe içməyi xoşlayır. Mən bir neçə ay bu dəyişikliyi izlədim və özümə sual verdim: bu, sadəcə bir dəbdir, yoxsa həyatımızda nəsə həqiqətən dəyişir?\n\nƏvvəlcə sözün özü ilə maraqlandım. Bu içkinin köhnə adı qəhvədir. Nənəm həmişə \"qəhvə\" deyirdi və onu kiçik fincanlarda, şəkər qoymadan içirdi. \"Kofe\" sözü isə dilimizə rus dilindən gəlib. Bu gün gənclər çox vaxt \"kofe\" deyir, yaşlılar isə \"qəhvə\". Eyni içkinin iki adı var və hər ad ayrı bir dünyadan xəbər verir.\n\nYeni kofe dükanlarının dizaynı ayrıca söhbətin mövzusudur. Divarlar sadədir, işıq yumşaqdır, masalar taxtadandır, pəncərənin qabağında güllər var. Belə dizayn insana rahatlıq verir. Piştaxtanın arxasında böyük bir kofe aparatı dayanır. Aparat işləyəndə onun səsi bütün dükanı doldurur, süd isə ağ bulud kimi qalxır. Müştərilər bu mənzərəni xoşlayırlar, sanki bir tamaşaya baxırlar.\n\nBurada demək olar ki, hamı kartla ödəyir. Kartı kiçik bir aparata yaxınlaşdırırsan və iş bitir. Nağd pul gəzdirən adamlar azalıb. Bir dəfə nağd pulla ödəmək istədim, satıcı qız bir az təəccüblə xırda pul axtarmağa başladı.\n\nKofe dükanları reklama çox pul xərcləyir. Şəhərin hər yerində onların reklamını görürsən: gülümsəyən gənclər, isti fincanlar, \"Gününü kofe ilə başla!\" sözləri. Reklam bizə deyir ki, kofe insanı enerjili və müasir edir. Mən reklamlara tam inanmıram, amma onların təsirini də inkar etmirəm.\n\nİçərişəhərdəki kofe dükanlarında turistlər də çox olur. Maraqlıdır ki, turistlər bizim çayla maraqlanır, armudu stəkanları alıb evlərinə aparırlar, bizim gənclər isə onların yanında oturub kofe içir. Bir turist mənə dedi: \"Mən bura kofe içməyə yox, çay içməyə gəlmişəm.\"\n\nBəzi kofe dükanları axşamlar əyləncəli gecələr keçirir: musiqi, masa oyunları, kitab müzakirələri. Belə əyləncəli gecələrdə tələbələr, gənc qadınlar və kişilər bir masa arxasında otururlar. Köhnə çayxanalarda isə çox vaxt yalnız kişilər olurdu.\n\nBəs kofe çaya alternativdirmi? Bəziləri qorxur ki, kofe dükanları çayxanaları sıxışdıracaq. Mən belə düşünmürəm. Kofe çaya alternativ deyil, onun yanında yer tapan yeni bir adətdir. Mənə görə, gənclər üçün kofe dükanı evə və işə alternativ olan üçüncü bir yerdir: orada oxumaq, işləmək, dostlarla görüşmək olur.\n\nMən özüm səhərlər kofe içməyi xoşlayıram, axşamlar isə çay. Nənəmin dediyi kimi, hər içkinin öz vaxtı var.\n\nŞəhla Heydərova\n\nSuallar:\n\"Kofe\" sözü dilimizə haradan gəlib?\n\"Kofe\" sözü dilimizə rus dilindən gəlib.\nYeni kofe dükanlarının dizaynı necədir?\nDivarlar sadədir, işıq yumşaqdır, masalar taxtadandır və belə dizayn insana rahatlıq verir.\nBu dükanlarda müştərilər necə ödəyir?\nDemək olar ki, hamı kartla ödəyir.\nTuristlər nə ilə maraqlanır?\nTuristlər bizim çayla maraqlanır və armudu stəkanları alıb aparırlar.\nAxşamlar bəzi kofe dükanlarında nə olur?\nAxşamlar orada musiqi, masa oyunları və kitab müzakirələri olan əyləncəli gecələr keçirirlər.\nMüəllifə görə, kofe çaya alternativdirmi?\nXeyr, müəllifə görə, kofe çaya alternativ deyil, onun yanında yer tapan yeni bir adətdir."
+    },
+    {
+      "title": "Kino zalının qaranlığı",
+      "summary": "In a short essay, the film critic Ramiz Cəfərov asks why people still go to the cinema when films can be watched as videos on a phone: a frame on the big screen shows every detail, an actor's role and the character he builds need attention, a channel of short videos trains the eye to hurry, and the shared surprise of a dark hall cannot be had at home.",
+      "newWords": [
+        "kino",
+        "video",
+        "kanal",
+        "kadr",
+        "detal",
+        "kamera",
+        "rol",
+        "obraz",
+        "xarakter",
+        "sürpriz"
+      ],
+      "text": "Bu gün istənilən filmə telefonda baxmaq olar. Yolda, avtobusda, növbədə dayananda insanlar ekrana əyilib video izləyirlər. Belə olan halda sual yaranır: kino zalına getməyə nə ehtiyac var? Mən 30 ildir kino haqqında yazıram və bu sualı özümə də tez-tez verirəm.\n\nKino ilə video arasında fərq yalnız ekranın ölçüsündə deyil. Kino zalında hər kadr böyük bir şəkil kimi qarşına çıxır. Rejissor və operator bir kadrı bəzən bütün bir gün hazırlayırlar. Onlar işığı, rəngi, aktyorun yerini, divardakı saatı, masanın üstündəki stəkanı düşünürlər. Kamera hər detalı görür. Kiçik telefonda isə bu detalların çoxu itir. Tamaşaçı süjeti başa düşür, amma kadrın gözəlliyini görmür.\n\nYaxşı aktyor da rolunu detallarla qurur. O, bir baxışla, bir əl hərəkəti ilə öz obrazını yaradır. Məsələn, köhnə filmlərimizdə ata rolunu oynayan bir aktyor heç nə demədən stəkandakı çayı qarışdırır və biz onun nə qədər yorğun olduğunu anlayırıq. Bu, obrazın dilidir. Kiçik bir rol da belə detallarla böyüyür. Obrazın xarakteri sözlərdən çox, belə kiçik hərəkətlərdə görünür. Kamera aktyorun üzünə yaxınlaşanda zalda hamı susur, çünki hamı bu xarakteri birlikdə oxuyur.\n\nİnternetdə isə vərdişlər başqadır. İnsanlar video kanallara abunə olur və günün sonunda onlarla qısa video izləyirlər. Belə bir kanalda hər video bir-iki dəqiqə çəkir və sürətlə dəyişir. Göz tələsməyə öyrəşir. Uzun, sakit bir kadr belə adama darıxdırıcı görünür. Amma kino sakit kadrdan qorxmur. Rejissor bizə deyir: dayan, bax, bu detalı gör.\n\nƏlbəttə, video kanalların da faydası var. Mən özüm köhnə filmləri çox vaxt internetdə tapıram. Bəzi gənc rejissorlar ilk filmlərini öz kanallarında göstərirlər və belə yolla tanınırlar. Mən onlara qarşı deyiləm. Sadəcə, hər şeyin öz yeri var.\n\nKino zalının bir sirri də var: orada biz tək deyilik. Film gözlənilməz bir sürprizlə bitəndə yüz nəfər birlikdə nəfəsini saxlayır. Evdə belə sürpriz də olur, amma onu bölüşən adam yoxdur. Mən uşaq olanda atamla kinoya gedərdim. Bir filmdə qəhrəman sonda evinə qayıdırdı və zal ayağa qalxıb əl çaldı. O sürprizi hələ də xatırlayıram, filmin adını isə çoxdan unutmuşam.\n\nMənə görə, kino zalı yalnız film göstərən yer deyil. O, insanların birlikdə susduğu, birlikdə güldüyü yerdir. Buna görə də telefon nə qədər rahat olsa da, mən ayda bir dəfə kinoya getməyi məsləhət görürəm.\n\nRamiz Cəfərov\n\nSuallar:\nMüəllif neçə ildir kino haqqında yazır?\nMüəllif 30 ildir kino haqqında yazır.\nKiçik telefonda film izləyəndə nə itir?\nKiçik telefonda kadrın detallarının çoxu itir.\nAktyor obrazını necə yaradır?\nAktyor obrazını bir baxışla, bir əl hərəkəti ilə, yəni kiçik detallarla yaradır.\nVideo kanallarda izləmək gözə necə təsir edir?\nGöz tələsməyə öyrəşir və uzun, sakit kadr darıxdırıcı görünür.\nMüəllif uşaqlıqdan hansı sürprizi xatırlayır?\nO, qəhrəmanın sonda evinə qayıtdığı və bütün zalın ayağa qalxıb əl çaldığı anı xatırlayır.\nMüəllif nəyi məsləhət görür?\nO, ayda bir dəfə kinoya getməyi məsləhət görür."
+    },
+    {
+      "title": "Böyük rəqəmlərin kiçik mənası",
+      "summary": "In a short essay, the economist Fuad Kərimli explains how to read the huge numbers in the news: a million and a billion manat of investment, tonnes of grain, kilometres of road and metres of bridge, a bank's credit and an annual report, and why a careful analysis divides each number by the people and sectors it is meant for.",
+      "newWords": [
+        "milyon",
+        "milyard",
+        "investisiya",
+        "ton",
+        "kilometr",
+        "metr",
+        "hesabat",
+        "kredit",
+        "analiz",
+        "sektor"
+      ],
+      "text": "Hər gün xəbərlərdə böyük rəqəmlər eşidirik. \"Bölgəyə 200 milyon manat investisiya qoyulub.\" \"Bu il 3 milyon ton taxıl yığılıb.\" \"Yeni yolun uzunluğu 120 kilometrdir.\" Belə rəqəmlər böyük səslənir, amma çox vaxt heç nə demir. Mən iqtisadçıyam və bu yazıda böyük rəqəmləri necə oxumağı izah etmək istəyirəm.\n\nBirinci qayda sadədir: rəqəmi insana bölün. Məsələn, deyirlər ki, ölkə xəstəxanalara 1 milyard manat xərcləyir. Bir milyard min milyon deməkdir və bu, böyük puldur. Amma ölkədə 10 milyondan çox insan yaşayır. Deməli, hər adama ildə təxminən 100 manat düşür. İndi bu rəqəm başqa cür görünür, elə deyilmi? Milyard sözü qulağa böyük gəlir, amma onu milyonlarla insana böləndə kiçilir.\n\nİkinci qayda: rəqəmi müqayisə edin. 3 milyon ton taxıl çoxdur, yoxsa azdır? Buna cavab vermək üçün keçən ilin rəqəminə, ölkənin ehtiyacına baxmaq lazımdır. Əgər ölkəyə 4 milyon ton lazımdırsa, demək, bir milyon tonu xaricdən almaq lazım gələcək. Tək bir rəqəm heç vaxt tam şəkil vermir.\n\nÜçüncü qayda: ölçü vahidinə diqqət edin. Deyirlər ki, 120 kilometr yeni yol açılıb. Amma bu yol neçə metr enindədir? Neçə körpüsü var? Mən bir dəfə xəbərdə oxudum ki, kənddə \"böyük körpü\" tikildi. Sonra məlum oldu ki, körpünün uzunluğu cəmi 15 metrdir. Kilometr də, metr də doğru idi, amma söz şəkli dəyişirdi.\n\nDördüncü qayda: hesabatı sonuna qədər oxuyun. Hər il nazirliklər və şirkətlər hesabat hazırlayır. Hesabatın birinci səhifəsində həmişə gözəl rəqəmlər olur. Ən maraqlı rəqəmlər isə adətən hesabatın sonunda, kiçik cədvəllərdə gizlənir.\n\nKreditlə bağlı rəqəmlər xüsusilə diqqət tələb edir. Banklar deyir ki, bu il 2 milyard manat kredit veriblər. Bu, ilk baxışdan yaxşı xəbərdir. Amma kreditin çox hissəsi istehlak kreditidirsə, yəni insanlar telefon və paltar almaq üçün borc götürürsə, bu, yaxşı xəbər deyil. Burada sektorlara baxmaq lazımdır: kredit hansı sektora gedir? Kənd təsərrüfatı sektoruna, tikinti sektoruna, yoxsa ticarətə? İnvestisiya haqqında da eyni sualı vermək olar. 200 milyon manat investisiya hansı sektora qoyulub və neçə yeni iş yeri açıb? Bu suala cavab olmayanda investisiya rəqəmi də boş səs olaraq qalır.\n\nYaxşı analiz məhz bu suallardan başlayır. Analiz rəqəmi parçalara ayırmaq, onu başqa rəqəmlərlə müqayisə etmək deməkdir. Hər kəs iqtisadçı olmaya bilər, amma hər kəs kiçik bir analiz apara bilər: kimə, nə qədər, nə üçün?\n\nBöyük rəqəmlərdən qorxmayın, amma onlara asanlıqla da inanmayın. Hər milyonun arxasında insanlar, yollar və tarlalar var.\n\nFuad Kərimli\n\nSuallar:\nMüəllifin birinci qaydası nədir?\nBirinci qayda budur ki, rəqəmi insana bölmək lazımdır.\nXəstəxanalara xərclənən 1 milyard manat hər adama nə qədər düşür?\nHər adama ildə təxminən 100 manat düşür.\nKənddəki \"böyük körpünün\" uzunluğu nə qədər idi?\nKörpünün uzunluğu cəmi 15 metr idi.\nHesabatın ən maraqlı rəqəmləri harada olur?\nƏn maraqlı rəqəmlər adətən hesabatın sonunda, kiçik cədvəllərdə olur.\nKredit haqqında hansı sualı vermək lazımdır?\nKreditin hansı sektora getdiyini soruşmaq lazımdır.\nMüəllifə görə, analiz nə deməkdir?\nAnaliz rəqəmi parçalara ayırmaq və onu başqa rəqəmlərlə müqayisə etmək deməkdir."
+    },
+    {
+      "title": "Testdən böyük uşaq",
+      "summary": "In a short essay, the lyceum teacher Kəmalə Rəhimova weighs the test system: the lyceum's high status, pupils who spend their evenings at preparation courses out of a sense of compulsion, a single standard that cannot show every child's potential, the risk of turning school into a test factory, and the principle that a good model of education must also teach children to think.",
+      "newWords": [
+        "lisey",
+        "status",
+        "test",
+        "kurs",
+        "məcburiyyət",
+        "standart",
+        "potensial",
+        "risk",
+        "model",
+        "prinsip"
+      ],
+      "text": "Mən 18 ildir Bakıda bir liseydə ədəbiyyat müəllimiyəm. Bizim liseyin şəhərdə yüksək statusu var. Valideynlər uşaqlarını buraya qəbul etdirmək üçün çox çalışırlar, çünki liseyin məzunları adətən universitetə yaxşı ballarla daxil olurlar. Bu status bizə həm fəxr, həm də ağır yük verir.\n\nQəbul imtahanı da, universitetə imtahan da testlə keçir. Hər sualın dörd cavabı var və şagird onlardan birini seçir. Test sistemi ədalətlidir, bunu inkar etmirəm. Keçmişdə imtahanlarda çox şey müəllimdən asılı idi, indi isə hamı eyni testi yazır və nəticəni kompüter yoxlayır. Bu, böyük irəliləyişdir.\n\nAmma testin də öz qiyməti var. Mənim şagirdlərimin çoxu dərsdən sonra hazırlıq kurslarına gedir. Səhər liseydə, axşam kursda, gecə evdə yenə test həll edirlər. Bir şagirdim mənə etiraf etdi ki, kursa həvəslə yox, məcburiyyətdən gedir. \"Hamı gedir, mən getməsəm, geri qalaram,\" dedi. Bu məcburiyyət hissi uşaqları yorur. Kurslar ailələr üçün də ağır xərcdir.\n\nTestin ən böyük problemi isə budur: o, hamını eyni standartla ölçür. Standart lazımdır, çünki onsuz müqayisə etmək mümkün deyil. Amma heç bir standart uşağın bütün potensialını göstərə bilmir. Mənim bir şagirdim test suallarında tez-tez səhv edirdi, amma çox gözəl hekayələr yazırdı. Onun potensialı testdə görünmürdü. Bu gün o, tanınmış jurnalistdir.\n\nBurada bir risk görürəm. Əgər məktəbin yeganə məqsədi testə hazırlıq olarsa, məktəb fabrikə çevrilər. Şagird sual oxuyur, cavabı seçir və düşünməyə vaxt tapmır. Bu riski həm müəllimlər, həm valideynlər görür, amma hamı imtahan gününə qədər susmağı seçir.\n\nBəs hansı təhsil modeli daha yaxşıdır? Bəzi ölkələrin modelində testlə yanaşı inşa, layihə və şifahi imtahan da var. Belə bir modeldə şagird həm bilik göstərir, həm də fikrini sübut etməyi öyrənir. Bizim sistemimiz də yavaş-yavaş dəyişir, amma əsas dəyişiklik siniflərdə, müəllimin öz dərsində baş verməlidir.\n\nMənim bir prinsipim var: dərsdə ən azı bir sual testə aid olmamalıdır. Məsələn, şeiri oxuduqdan sonra soruşuram: \"Sən şairin yerində olsaydın, nə yazardın?\" Bu sualın düzgün cavabı yoxdur və şagirdlər əvvəlcə təəccüblənirlər. Sonra isə ən maraqlı fikirlər məhz belə suallardan çıxır. Bu prinsip mənə öz işimi sevməyə kömək edir.\n\nTest şagirdin nə bildiyini yoxlayır, amma onun kim olduğunu göstərmir. Uşaq testdən böyükdür.\n\nKəmalə Rəhimova\n\nSuallar:\nMüəllifin işlədiyi liseyin necə statusu var?\nBu liseyin şəhərdə yüksək statusu var.\nBir şagird kursa niyə getdiyini necə izah etdi?\nO dedi ki, kursa həvəslə yox, məcburiyyətdən gedir, çünki hamı gedir.\nMüəllifə görə, testin ən böyük problemi nədir?\nTest hamını eyni standartla ölçür və uşağın bütün potensialını göstərə bilmir.\nMüəllif hansı riski görür?\nO görür ki, məktəbin yeganə məqsədi testə hazırlıq olarsa, məktəb fabrikə çevrilər.\nBəzi ölkələrin təhsil modelində testdən başqa nə var?\nO modeldə inşa, layihə və şifahi imtahan da var.\nMüəllifin dərsdə hansı prinsipi var?\nOnun prinsipi budur ki, dərsdə ən azı bir sual testə aid olmamalıdır."
+    },
+    {
+      "title": "Həyətdəki narazılıq",
+      "summary": "In a short essay, Nazlı Kazımova tells how the neighbours of a Bakı courtyard gathered when a company wanted to turn their playground into a car park: the dissatisfaction, a quiet retired engineer who became their leader, a signature campaign and a tree-planting action, talks with the company's director and the head of the housing office, and her thoughts on why both sides were partly right and how they reached an agreement.",
+      "newWords": [
+        "toplaşmaq",
+        "narazılıq",
+        "lider",
+        "kampaniya",
+        "aksiya",
+        "klub",
+        "direktor",
+        "rəis",
+        "haqlı",
+        "anlaşmaq"
+      ],
+      "text": "Keçən yaz bizim həyətdə kiçik bir hadisə baş verdi. Bu hadisə mənə çox şey öyrətdi və onu sizinlə bölüşmək istəyirəm.\n\nBir səhər həyətə işçilər gəldi və uşaq meydançasının ətrafında ölçü götürməyə başladılar. Məlum oldu ki, yaxındakı yeni binanı tikən şirkət burada avtomobil dayanacağı salmaq istəyir. Bu xəbər bir saatın içində bütün binaya yayıldı. Axşam qonşular həyətdə toplaşdılar. Mən bu həyətdə 25 ildir yaşayıram, amma qonşuların belə toplaşdığını ilk dəfə görürdüm.\n\nNarazılıq böyük idi. Analar deyirdi ki, uşaqların oynamaq üçün başqa yeri yoxdur. Yaşlılar həyətdəki köhnə tut ağacını xatırlayırdılar. Bəziləri qışqırırdı, bəziləri isə susurdu. Amma narazılıq tək başına heç nəyi dəyişmir. Kiminsə bu narazılığı bir işə çevirməsi lazım idi.\n\nBelə bir adam tapıldı. Üçüncü mərtəbədə yaşayan təqaüdçü mühəndis Rafiq müəllim heç vaxt çox danışmazdı. O, hər axşam həyətdəki şahmat klubunda oturardı. Bu \"klub\" bir masa və dörd skamyadan ibarət idi, amma ona hamı klub deyirdi. Həmin axşam Rafiq müəllim ayağa qalxdı və sakit səslə dedi: \"Qışqırmaqla heç nə olmayacaq. Gəlin plan quraq.\" O axşam o, həyətin lideri oldu. Maraqlıdır ki, onu heç kim lider seçmədi. İnsanlar sadəcə onun sözünə qulaq asdılar.\n\nRafiq müəllim iki şey təklif etdi. Birinci təklif imza kampaniyası idi. Bir həftə ərzində gənclər qapı-qapı gəzib 300 imza topladılar. Kampaniya internetdə də yayıldı. İkinci təklif ağac əkmək aksiyası idi. Bazar günü uşaqlar, valideynlər və babalar meydançanın kənarında on ağac əkdilər. Bu aksiya həm etiraz idi, həm də bayram.\n\nSonra danışıqlar başladı. Şirkətin direktoru həyətə gəldi və klubun masası arxasında oturdu. Mənzil-istismar sahəsinin rəisi də orada idi. Direktor izah etdi ki, yeni binanın sakinlərinin də maşınlarını qoymaq üçün yeri yoxdur. Rəis isə dedi ki, həyət heç kimin şəxsi mülkü deyil və hər iki tərəfin ehtiyacını nəzərə almaq lazımdır.\n\nO axşam mən başa düşdüm ki, hər iki tərəf müəyyən qədər haqlı idi. Biz haqlı idik, çünki uşaqların oynamaq hüququ var. Direktor da haqlı idi, çünki maşınlar havada dayana bilməz. Bəs kimin haqlı olduğunu kim müəyyən edir? Məncə, bu sualdan daha vacibi başqa sualdır: necə anlaşmaq olar?\n\nVə biz anlaşdıq. Dayanacaq həyətin arxa tərəfində, köhnə qarajların yerində tikildi. Meydança və ağaclar yerində qaldı. Direktor hətta meydança üçün yeni oyuncaqlar da aldı.\n\nBu hadisədən sonra həyətimiz dəyişdi. Qonşular indi bir-birini adla tanıyır, klubun masası yanında hər axşam beş-altı nəfər toplaşır. Anlaşmaq üçün əvvəlcə bir yerə toplaşmaq lazımdır.\n\nNazlı Kazımova\n\nSuallar:\nQonşular niyə həyətdə toplaşdılar?\nÇünki şirkət uşaq meydançasının yerində avtomobil dayanacağı salmaq istəyirdi.\nRafiq müəllim necə həyətin lideri oldu?\nO, sakit səslə plan qurmağı təklif etdi və insanlar onun sözünə qulaq asdılar.\nHansı kampaniya və hansı aksiya keçirildi?\nİmza kampaniyası keçirildi və meydançanın kənarında ağac əkmək aksiyası oldu.\nDirektor dayanacağın nə üçün lazım olduğunu necə izah etdi?\nO dedi ki, yeni binanın sakinlərinin maşınlarını qoymaq üçün yeri yoxdur.\nMüəllifə görə, kim haqlı idi?\nMüəllifə görə, hər iki tərəf müəyyən qədər haqlı idi.\nQonşular necə anlaşdılar?\nDayanacaq həyətin arxa tərəfində tikildi, meydança və ağaclar isə yerində qaldı."
+    },
+    {
+      "title": "Rəsmi dilin tərcüməsi",
+      "summary": "In a short essay, the journalist Eldar Ağalarov describes a press conference about an old school building: a deputy's statement, a commission's inspection report, the minutes of a meeting, a presidential order and a resolution, all in heavy official language, and argues that the media's job is to translate such documents into plain words before they are published.",
+      "newWords": [
+        "konfrans",
+        "deputat",
+        "bəyanat",
+        "komissiya",
+        "akt",
+        "protokol",
+        "sərəncam",
+        "qətnamə",
+        "media",
+        "dərc"
+      ],
+      "text": "Jurnalist kimi 20 il ərzində çoxlu mətbuat konfransında olmuşam. Bu yazıda onlardan yalnız birini xatırlamaq istəyirəm, çünki o, mənə öz peşəmin mənasını yenidən göstərdi.\n\nKonfrans bir rayon mərkəzindəki köhnə məktəb binası barədə idi. Binanın divarları çatlamışdı və valideynlər bir neçə ay idi ki, şikayət edirdilər. Konfransa yerli deputat, rayon rəhbərliyinin nümayəndələri və təxminən 15 jurnalist gəlmişdi.\n\nƏvvəlcə deputat bəyanatla çıxış etdi. Bəyanat 10 dəqiqə çəkdi və mən onu diqqətlə dinlədim. Orada belə cümlələr var idi: \"Təhsil müəssisəsinin maddi-texniki bazasının möhkəmləndirilməsi istiqamətində müvafiq tədbirlər görülür.\" Bəyanat bitəndə yanımdakı gənc jurnalist yavaşca soruşdu: \"Yəni məktəbi təmir edəcəklər, ya yox?\"\n\nBu sual konfransın əsas sualı idi. Sonra məlum oldu ki, binanı yoxlamaq üçün xüsusi komissiya yaradılıb. Komissiya binaya baxıb akt hazırlayıb. Aktda yazılıb ki, binanın bir hissəsi təhlükəlidir və orada dərs keçmək olmaz. Komissiyanın iclası da olub və iclasın protokolunda qərar yazılıb: yeni bina hazır olanda uşaqlar ora qayıdacaqlar, o vaxta qədər isə yaxındakı başqa məktəbdə oxuyacaqlar.\n\nDeputat həmçinin bildirdi ki, prezidentin sərəncamı ilə rayondakı məktəblərin təmiri üçün vəsait ayrılıb. Bu sərəncam bir ay əvvəl dərc edilmişdi, amma valideynlərin çoxu onun barəsində heç nə bilmirdi. Bir neçə il əvvəl parlament də təhsil binalarının təhlükəsizliyi haqqında qətnamə qəbul etmişdi. Qətnamənin mətni rəsmi qəzetdə dərc edilmişdi, amma onu kim oxuyur?\n\nKonfransdan sonra mən iki saat oturub bütün sənədləri oxudum: bəyanatı, komissiyanın aktını, iclasın protokolunu, sərəncamı və qətnaməni. Sonra sadə bir məqalə yazdım. Birinci cümləm belə idi: \"Məktəbin binası təhlükəlidir, uşaqlar sentyabrdan qonşu məktəbdə oxuyacaq, yeni bina üçün pul ayrılıb.\" Məqalə ertəsi gün dərc olundu və valideynlər ilk dəfə nə baş verdiyini aydın başa düşdülər.\n\nMən rəsmi dilə qarşı deyiləm. Akt, protokol, qətnamə dəqiq olmalıdır, çünki onlar hüquqi sənədlərdir. Amma media ilə rəsmi sənəd arasında fərq var. Medianın vəzifəsi sənədi olduğu kimi vermək yox, onu insanların dilinə tərcümə etməkdir. Media bunu etməyəndə rəsmi sözlər kağızda qalır, insanlar isə qaranlıqda.\n\nO konfransdan sonra öz qaydamı yazdım: hər məqalənin birinci cümləsi qonşuma aydın olmalıdır. Əgər qonşum onu başa düşmürsə, deməli, mən işimi görməmişəm.\n\nEldar Ağalarov\n\nSuallar:\nMətbuat konfransı nə barədə idi?\nKonfrans bir rayon mərkəzindəki köhnə məktəb binası barədə idi.\nDeputatın bəyanatından sonra gənc jurnalist nə soruşdu?\nO soruşdu ki, məktəbi təmir edəcəklər, ya yox.\nKomissiyanın aktında nə yazılmışdı?\nAktda yazılmışdı ki, binanın bir hissəsi təhlükəlidir və orada dərs keçmək olmaz.\nİclasın protokolunda hansı qərar var idi?\nUşaqlar o vaxta qədər yaxındakı başqa məktəbdə oxuyacaqlar, yeni bina hazır olanda isə ora qayıdacaqlar.\nMüəllifə görə, medianın vəzifəsi nədir?\nMedianın vəzifəsi sənədi insanların dilinə tərcümə etməkdir.\nMüəllifin qaydası nədir?\nHər məqalənin birinci cümləsi onun qonşusuna aydın olmalıdır."
+    },
+    {
+      "title": "Göydə yeriyən ulduz",
+      "summary": "In a short essay, the physics teacher Validə Nəsibova tells how she showed her pupils a satellite crossing the night sky over the Caspian shore and explains what a satellite is: the rocket and the launch complex, the satellite's mission, its blocks and special materials, the zone it serves, and why the bright new points rising against the dark background of the sky please some people and worry astronomers.",
+      "newWords": [
+        "peyk",
+        "parlaq",
+        "yüksəlmək",
+        "fon",
+        "raket",
+        "kompleks",
+        "missiya",
+        "blok",
+        "material",
+        "zona"
+      ],
+      "text": "Keçən payız bir axşam şagirdlərimi Lənkəranın dəniz sahilinə apardım. Biz göyə baxmaq istəyirdik. Gecə aydın idi, şəhərin işıqları uzaqda qalmışdı. Saat 9 olanda qərb tərəfdə kiçik, parlaq bir nöqtə göründü. O, yavaş-yavaş yüksəlirdi. Uşaqlardan biri qışqırdı: \"Müəllim, ulduz yeriyir!\" Mən gülümsədim: \"Bu, ulduz deyil, peykdir.\"\n\nHəmin gecə uşaqlar məni suallara tutdular. Bu yazıda onların suallarına bir daha, bu dəfə yazılı şəkildə cavab vermək istəyirəm.\n\nPeyk nədir? Peyk Yerin ətrafında fırlanan cihazdır. O, öz işığı ilə parlamır, Günəşin işığını əks etdirir. Buna görə də peyki yalnız axşam və səhər erkən görmək olar: biz qaranlıqda oluruq, peyk isə yuxarıda hələ Günəşin işığındadır. Qara fonda o, parlaq bir nöqtə kimi görünür. Göyün qaranlıq fonu nə qədər təmiz olsa, peyk də o qədər aydın görünür.\n\nPeyk göyə necə yüksəlir? Onu raket qaldırır. Raket böyük bir kompleksdən buraxılır. Belə kompleksdə raketi yığan binalar, idarə mərkəzi və xüsusi meydança var. Raket yüksəldikcə onun hissələri bir-bir ayrılır və sonda peyk orbitdə tək qalır. Azərbaycanın da öz peykləri var. Onlar başqa ölkənin kompleksindən buraxılıb, amma Bakı yaxınlığındakı mərkəzdən idarə edilir.\n\nHər peykin öz missiyası var. Birinin missiyası televiziya və internet siqnalı ötürməkdir. Başqasının missiyası Yerin şəkillərini çəkməkdir: meşələri, tarlaları, şəhərləri. Bu şəkillər kənd təsərrüfatına, xəritə hazırlamaq və havanı öyrənmək işinə kömək edir. Peyk öz missiyasını illər boyu yerinə yetirir.\n\nPeyk bir neçə blokdan ibarətdir. Bir blok enerji verir: onun böyük lövhələri Günəş işığını elektrikə çevirir. Başqa blok siqnalları qəbul edir və göndərir. Üçüncü blok peykin istiqamətini saxlayır. Mühəndislər bütün bu blokları xüsusi materialdan hazırlayırlar. Kosmosda gün tərəfi çox isti, kölgə tərəfi isə çox soyuqdur. Adi material belə fərqə dözməz, ona görə də mühəndislər yüngül və möhkəm material axtarırlar.\n\nSiqnal ötürən peykin bir xidmət zonası olur. Bizim peyklərin zonası təkcə Azərbaycanı deyil, qonşu ölkələri də əhatə edir. Bu zonada yaşayan insanlar televizora baxanda çox vaxt bilmirlər ki, şəkil 36 min kilometr uzaqdan gəlir.\n\nAmma peyklərin sayı artdıqca yeni bir problem yaranır. Göydə minlərlə peyk var və onların sayı hər il artır. Astronomlar narahatdır: parlaq peyklər teleskopun fonunda iz qoyur və uzaq ulduzları öyrənməyə mane olur. Bir tərəfdən peyklər həyatımızı rahat edir, digər tərəfdən isə gecə göyünü bizdən alır.\n\nHəmin gecə dəniz sahilində uşaqlar peykin gözdən itməsinə qədər baxdılar. Sonra biri dedi: \"Müəllim, əsl ulduzlar daha gözəldir.\" Məncə, o haqlı idi.\n\nValidə Nəsibova\n\nSuallar:\nMüəllif şagirdləri ilə harada göyə baxdı?\nO, şagirdləri ilə Lənkəranın dəniz sahilində göyə baxdı.\nPeyk niyə yalnız axşam və səhər erkən görünür?\nÇünki o vaxt biz qaranlıqda oluruq, peyk isə yuxarıda hələ Günəşin işığındadır.\nPeyki göyə nə qaldırır?\nPeyki göyə raket qaldırır.\nPeykin missiyası nə ola bilər?\nSiqnal ötürmək və ya Yerin şəkillərini çəkmək ola bilər.\nMühəndislər peykin bloklarını niyə xüsusi materialdan hazırlayırlar?\nÇünki kosmosda gün tərəfi çox isti, kölgə tərəfi isə çox soyuqdur və adi material buna dözməz.\nAstronomlar niyə narahatdır?\nParlaq peyklər fonda iz qoyur və uzaq ulduzları öyrənməyə mane olur."
+    },
+    {
+      "title": "Otuz ilin dərsi",
+      "summary": "In a reflective essay, the retired investigator Turan Əlizadə looks back on thirty years of work: his faith as a young communist that crime could be ended quickly, the first drug cases of the 1990s, a long case of cocaine hidden in a port warehouse in which the suspects were followed for weeks and the evidence long remained insufficient, a year-long trial, cooperation against terror across the region, and why he came to value patience and the law over quick results.",
+      "newWords": [
+        "kommunist",
+        "region",
+        "narkotik",
+        "kokain",
+        "anbar",
+        "təqib",
+        "kifayət",
+        "proses",
+        "terror"
+      ],
+      "text": "Mən polisdə 30 il işləmişəm, onun 25 ilini müstəntiq kimi. İndi təqaüddəyəm və tez-tez keçmiş işlərimi xatırlayıram. Bu yazıda o illərdən öyrəndiyim əsas dərsdən bəhs etmək istəyirəm: ədalət tələsik iş sevmir.\n\nİşə 1985-ci ildə başladım. O vaxt mən gənc kommunist idim. Kommunist partiyasının üzvü olmaq çox adam üçün adi bir şey idi, amma mən həqiqətən inanırdım ki, cinayəti tezliklə tamamilə yox etmək olar. Bizim regionda, yəni cənub rayonlarında, cinayət az idi və mənə elə gəlirdi ki, bir az da çalışsaq, o tam yox olacaq. Gənc kommunist kimi hər şeyi sadə görürdüm.\n\n90-cı illərdə hər şey dəyişdi. Sərhədlər açıldı, ticarət artdı və bizim regiona narkotik gəlməyə başladı. Narkotik ilə bağlı ilk işlərimi yaxşı xatırlayıram. Biz onları necə aparmağı hələ bilmirdik. Tez nəticə istəyirdik, bəzən tələsirdik və səhv edirdik.\n\nƏn uzun işim 2000-ci illərin əvvəlində oldu. Bir xəbər aldıq ki, limandakı anbarlardan birində kokain saxlanılır. Kokaini banan qutularının arasında gizlətmişdilər. Anbar böyük idi, orada çoxlu qutu var idi. Biz dərhal anbara girmək istəyirdik, amma rəisim dedi: \"Tələsmə. Kokaini tapacağıq, amma onu kimin gətirdiyini bilməyəcəyik.\"\n\nBeləliklə, təqib başladı. Üç həftə ərzində anbara gələn və gedən maşınları təqib etdik. Təqib yorucu idi: gecələr maşında oturur, səhərə qədər gözləyirdik. Nəhayət, kokainin hara getdiyini və kimin ona sahib olduğunu müəyyən etdik.\n\nAmma bu da kifayət deyildi. Prokuror bizə dedi ki, sübutlar məhkəmə üçün kifayət etmir. Bir neçə həftə də sənədlər, telefon danışıqları və şahid ifadələri topladıq. Həbslər yalnız sübutlar kifayət edəndə başladı.\n\nMəhkəmə prosesi bir il davam etdi. Proses çox ağır keçdi, vəkillər hər sözümüzü yoxlayırdı. O vaxt bu, məni əsəbiləşdirirdi. İndi isə başa düşürəm ki, ədalətli proses belə olmalıdır. Biz səhv etsəydik, günahsız bir insan həbsə düşə bilərdi.\n\nSon illərdə terror təhlükəsi ilə mübarizə aparan qrupda işlədim. Terror bir ölkənin problemi deyil, bütün regionun problemidir. Ona görə də qonşu ölkələrin həmkarları ilə məlumat bölüşürdük. Burada da eyni qayda keçərli idi: tələsik qərar faydadan çox ziyan verə bilər.\n\nBəziləri deyir ki, polis daha sərt və daha sürətli olmalıdır. Onları başa düşürəm, çünki cinayət qorxusu insanı tələsik qərarlara aparır. Amma 30 il mənə göstərdi ki, sürətli nəticə ilə doğru nəticə eyni şey deyil. Gənc kommunist kimi mən sürət istəyirdim. Yaşlı müstəntiq kimi isə yavaş, amma doğru addımlara inanıram.\n\nTuran Əlizadə\n\nSuallar:\nMüəllif işə başlayanda nəyə inanırdı?\nO inanırdı ki, cinayəti tezliklə tamamilə yox etmək olar.\n90-cı illərdə müəllifin regionunda nə dəyişdi?\nSərhədlər açıldı və regiona narkotik gəlməyə başladı.\nKokaini harada gizlətmişdilər?\nKokaini limandakı anbarda, banan qutularının arasında gizlətmişdilər.\nRəis niyə anbara dərhal girməyə icazə vermədi?\nÇünki o, kokaini kimin gətirdiyini öyrənmək istəyirdi.\nProkuror nə dedi?\nProkuror dedi ki, sübutlar məhkəmə üçün kifayət etmir.\nMüəllif indi məhkəmə prosesi barədə nə düşünür?\nO düşünür ki, ədalətli proses ağır və uzun olmalıdır, çünki səhv günahsız insanı həbsə sala bilər."
+    }
+  ]
+}
