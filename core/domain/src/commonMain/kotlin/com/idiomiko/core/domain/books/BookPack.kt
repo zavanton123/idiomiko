@@ -454,6 +454,14 @@ object BookPacks {
             downloadSize = 985_749,
         ),
         BookPack(
+            id = "books-sq",
+            languageCode = "sq",
+            title = "Albanian",
+            summary = "Authentic texts from B1 to C2: encyclopedia reads on Albania and Kosovo, Mihal Grameno's novella Oxhaku, Çajupi's fables and comedy, and the history and poetry of Naim Frashëri.",
+            url = "$BASE_URL/books-sq.sqlite.gzip",
+            downloadSize = 105_218,
+        ),
+        BookPack(
             id = "books-sr",
             languageCode = "sr",
             title = "Serbian",

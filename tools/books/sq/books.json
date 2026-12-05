@@ -1,0 +1,535 @@
+{
+  "language": "sq",
+  "books": [
+    {
+      "id": "sq-shqiperia-kosova",
+      "level": "B1",
+      "title": "Shqipëria dhe Kosova në artikuj",
+      "author": "Wikipedia",
+      "summary": "Short encyclopedia entries on the cities, castles, lakes, mountains and rivers of Albania and Kosovo.",
+      "url": "https://sq.wikipedia.org/",
+      "license": "CC BY-SA 4.0",
+      "tags": [
+        "travel",
+        "culture",
+        "nature"
+      ],
+      "source": "wikipedia",
+      "pages": [
+        "Shqipëria",
+        "Tirana",
+        "Durrësi",
+        "Kruja",
+        "Shkodra",
+        "Kalaja e Shkodrës",
+        "Liqeni i Shkodrës",
+        "Alpet Shqiptare",
+        "Thethi",
+        "Lugina e Valbonës",
+        "Elbasani",
+        "Berati",
+        "Korça",
+        "Liqeni i Ohrit",
+        "Vlora",
+        "Apolonia",
+        "Gjirokastra",
+        "Kalaja e Gjirokastrës",
+        "Saranda",
+        "Ksamili",
+        "Butrinti",
+        "Mali i Tomorit",
+        "Korabi",
+        "Vjosa",
+        "Kosova",
+        "Prishtina",
+        "Prizreni",
+        "Peja",
+        "Gjakova"
+      ],
+      "append": "Burimi: Wikipedia, enciklopedia e lirë (https://sq.wikipedia.org/), hyrjet e artikujve të përmendur, licenca CC BY-SA 4.0.",
+      "drop": [
+        "\\[\\[Butrinti\\|[^\\n]*",
+        " \\[skâdar[^\\]]*\\]",
+        " ?\\((?:pashq\\. [^,()]*, )?(?:malazisht|maqedonisht|serbisht)[^()]*\\)"
+      ],
+      "replace": [
+        [
+          "  +",
+          " "
+        ]
+      ]
+    },
+    {
+      "id": "sq-historia-artikuj",
+      "level": "B1",
+      "title": "Historia e shqiptarëve në artikuj",
+      "author": "Wikipedia",
+      "summary": "Short encyclopedia entries on Albanian history and its people, from the Illyrians and Skanderbeg to independence, Mother Teresa and Ismail Kadare.",
+      "url": "https://sq.wikipedia.org/",
+      "license": "CC BY-SA 4.0",
+      "tags": [
+        "history",
+        "nonfiction",
+        "culture"
+      ],
+      "source": "wikipedia",
+      "pages": [
+        "Ilirët",
+        "Teuta",
+        "Skënderbeu",
+        "Lidhja e Lezhës",
+        "Ali Pashë Tepelena",
+        "Rilindja Kombëtare Shqiptare",
+        "Lidhja e Prizrenit",
+        "Naim Frashëri",
+        "Sami Frashëri",
+        "Andon Zako Çajupi",
+        "Kongresi i Manastirit",
+        "Isa Boletini",
+        "Ismail Qemali",
+        "Shpallja e Pavarësisë së Shqipërisë",
+        "Kongresi i Lushnjes",
+        "Fan Noli",
+        "Gjergj Fishta",
+        "Migjeni",
+        "Nënë Tereza",
+        "Ismail Kadare"
+      ],
+      "append": "Burimi: Wikipedia, enciklopedia e lirë (https://sq.wikipedia.org/), hyrjet e artikujve të përmendur, licenca CC BY-SA 4.0.",
+      "replace": [
+        [
+          "  +",
+          " "
+        ]
+      ]
+    },
+    {
+      "id": "sq-kultura",
+      "level": "B1",
+      "title": "Kultura shqiptare në artikuj",
+      "author": "Wikipedia",
+      "summary": "Short encyclopedia entries on Albanian language, customs, food, music, epic songs and legends, and folk costume.",
+      "url": "https://sq.wikipedia.org/",
+      "license": "CC BY-SA 4.0",
+      "tags": [
+        "culture",
+        "legends",
+        "nonfiction"
+      ],
+      "source": "wikipedia",
+      "pages": [
+        "Gjuha shqipe",
+        "Alfabeti shqip",
+        "Flamuri i Shqipërisë",
+        "Dita e Pavarësisë (Shqipëri)",
+        "Besa",
+        "Kanuni i Lekë Dukagjinit",
+        "Gjakmarrja",
+        "Burrneshat",
+        "Kulla",
+        "Oda",
+        "Dasma shqiptare",
+        "Dita e Verës",
+        "Kuzhina shqiptare",
+        "Byreku",
+        "Pitja",
+        "Tavë kosi",
+        "Flia",
+        "Bakllavaja",
+        "Muzika shqiptare",
+        "Iso-Polifonia",
+        "Lahuta",
+        "Eposi i kreshnikëve",
+        "Muji dhe Halili",
+        "Gjergj Elez Alia",
+        "Kostandini dhe Doruntina",
+        "Xhubleta",
+        "Qeleshja",
+        "Xhamadani",
+        "Fustanella",
+        "Arbëreshët në Itali",
+        "Kombëtarja shqiptare e futbollit"
+      ],
+      "drop": [
+        "^Shënim: zanoret.*\\n?",
+        "^ ?shqiptimin e 36 shkronjave\\.\\n?",
+        "^[-\\d.]+°[NS].*\\n?"
+      ],
+      "replace": [
+        [
+          "  +",
+          " "
+        ]
+      ],
+      "append": "Burimi: Wikipedia, enciklopedia e lirë (https://sq.wikipedia.org/), hyrjet e artikujve të përmendur, licenca CC BY-SA 4.0."
+    },
+    {
+      "id": "sq-natyra",
+      "level": "B1",
+      "title": "Natyra e Shqipërisë në artikuj",
+      "author": "Wikipedia",
+      "summary": "Short encyclopedia entries on the lakes, gorges, springs and caves of Albania and Kosovo and on the wild and farm animals and trees found there.",
+      "url": "https://sq.wikipedia.org/",
+      "license": "CC BY-SA 4.0",
+      "tags": [
+        "nature",
+        "animals",
+        "science"
+      ],
+      "source": "wikipedia",
+      "pages": [
+        "Liqeni i Prespës",
+        "Malet e Sharrit",
+        "Gryka e Rugovës",
+        "Ujëvarat e Mirushës",
+        "Syri i kaltër, Delvinë",
+        "Shpella e Pëllumbasit",
+        "Mali i Dajtit",
+        "Laguna e Karavastasë",
+        "Laguna e Nartës",
+        "Parku Kombëtar i Llogarasë",
+        "Shqiponja",
+        "Shqiponja e malit",
+        "Rrëqebulli",
+        "Ariu i murrmë",
+        "Ujku",
+        "Dhelpra",
+        "Dreri",
+        "Dhia e egër",
+        "Iriqi",
+        "Pelikani dalmat",
+        "Flamingot",
+        "Lejleku",
+        "Bufi",
+        "Breshka",
+        "Nepërka",
+        "Delfini",
+        "Foka e Mesdheut",
+        "Bleta",
+        "Delja",
+        "Dhia",
+        "Ulliri",
+        "Dushku",
+        "Rrapi"
+      ],
+      "drop": [
+        "^[-\\d.]+°[NS].*\\n?",
+        " ?\\((?:pashq\\. [^,()]*, )?(?:malazisht|maqedonisht|serbisht)[^()]*\\)"
+      ],
+      "replace": [
+        [
+          "  +",
+          " "
+        ]
+      ],
+      "append": "Burimi: Wikipedia, enciklopedia e lirë (https://sq.wikipedia.org/), hyrjet e artikujve të përmendur, licenca CC BY-SA 4.0."
+    },
+    {
+      "id": "sq-oxhaku",
+      "level": "C1",
+      "title": "Oxhaku",
+      "author": "Mihal Grameno",
+      "summary": "A family saga of fire, revenge and love in Korçë in the days of Ali Pasha, in Mihal Grameno's novella of 1908.",
+      "url": "https://archive.org/details/grameno-oxhaku",
+      "license": "Public domain",
+      "tags": [
+        "novella",
+        "history",
+        "classic"
+      ],
+      "source": "url",
+      "text_url": "https://archive.org/download/grameno-oxhaku/grameno%20oxhaku_djvu.txt",
+      "format": "text",
+      "from": "^OXHAKU$",
+      "to": "^\\(1\\) ta laknjë",
+      "drop": [
+        " ?\\(\\d{1,2}\\) ?(?=[ ,.;:!?”])",
+        "^MIHAL GRAMENO\\n"
+      ],
+      "replace": [
+        [
+          "^Kryel$",
+          "Krye I"
+        ],
+        [
+          "^Krye ILI$",
+          "Krye III"
+        ],
+        [
+          "^PJESA E (?:PARË|DYTË)\\n\\n(Krye (?!I$)[IVX]+)$",
+          "\\1"
+        ],
+        [
+          "(Perëndisë|është|vrarë|tënde|tonë|shpëtonjë|prehje|njerëzia|ligave|jetë|herë|gruaja|fatbardhësi|drejtë|detyronji|bëni|botë|arratinë|Konstandinopojë|Frashriti|trak-trak)l(?=\\s|$)",
+          "\\1!"
+        ],
+        [
+          "nuk l kishin",
+          "nuk i kishin"
+        ],
+        [
+          "([^.!?:;»”\"…\\n])\\n\\n(?=[a-zëç])",
+          "\\1 "
+        ],
+        [
+          "“([^“”\\n]{1,80})”",
+          "«\\1»"
+        ],
+        [
+          "”'?(?=[a-zëç])",
+          "'"
+        ],
+        [
+          "” (?=[a-zëç])",
+          "' "
+        ],
+        [
+          "”",
+          "?"
+        ],
+        [
+          "«([^«»\\n]*)»",
+          "“\\1”"
+        ],
+        [
+          "e dashuri Që sot",
+          "e dashur! Që sot"
+        ],
+        [
+          "(?<![\\d.,])\\b0 (?=[A-ZË])",
+          "o "
+        ],
+        [
+          " ,",
+          ","
+        ],
+        [
+          "  +",
+          " "
+        ]
+      ]
+    },
+    {
+      "id": "sq-baba-tomorri",
+      "level": "C1",
+      "title": "Baba Tomorri: vjersha, përralla dhe një komedi",
+      "author": "Andon Zako Çajupi",
+      "summary": "Patriotic and village poems, verse fables after La Fontaine and the comedy of a fourteen-year-old bridegroom, by Andon Zako Çajupi.",
+      "url": "https://wikisource.org/wiki/Author:Andon_Zako_%C3%87ajupi",
+      "license": "Public domain",
+      "tags": [
+        "poetry",
+        "fables",
+        "plays",
+        "humour",
+        "classic"
+      ],
+      "source": "wikisource",
+      "site": "wikisource.org",
+      "pages": [
+        "Korbi dhe Dhelpra",
+        "Ujku dhe Qengji",
+        "Luani dhe Miu",
+        "Bretkosa që deshi të trashej sa një Ka",
+        "Lopa, Dhija, Delja dhe Luani",
+        "Maçoku dhe Miu plak",
+        "Millonai, i Biri dhe një Gomar",
+        "Ujku që gjykohet me Dhelprën përpara Majmunit",
+        "Baba Tomori",
+        "Mëmëdheu",
+        "Shqipëtar",
+        "Robëria",
+        "Fshati im",
+        "Kurbeti",
+        "Zolejka",
+        "Katërmbëdhjetë vjeç dhëndër"
+      ],
+      "replace": [
+        [
+          "se jam trim\\. Ndë kohë të vjetër,[\\s\\S]*?se jam trim\\.",
+          "se jam trim.\""
+        ],
+        [
+          "^([A-ZÇË][a-zëç]+)\\.(?=[A-ZÇË(])",
+          "\\1. "
+        ]
+      ]
+    },
+    {
+      "id": "sq-istori-e-shqiperise",
+      "level": "C2",
+      "title": "Istori e Shqipërisë",
+      "author": "Naim Frashëri",
+      "summary": "Naim Frashëri's short patriotic history of Albania from 1899, from the Pelasgians to Skanderbeg, in its original spelling.",
+      "url": "https://wikisource.org/wiki/Index:Istori_e_Shqip%C3%ABris%C3%AB_(1899).djvu",
+      "license": "Public domain",
+      "tags": [
+        "history",
+        "nonfiction",
+        "classic"
+      ],
+      "source": "wikisource",
+      "site": "wikisource.org",
+      "headings": false,
+      "unwrap": true,
+      "pages": [
+        "Page:Istori e Shqipërisë (1899).djvu/5",
+        "Page:Istori e Shqipërisë (1899).djvu/6",
+        "Page:Istori e Shqipërisë (1899).djvu/7",
+        "Page:Istori e Shqipërisë (1899).djvu/8",
+        "Page:Istori e Shqipërisë (1899).djvu/9",
+        "Page:Istori e Shqipërisë (1899).djvu/10",
+        "Page:Istori e Shqipërisë (1899).djvu/11",
+        "Page:Istori e Shqipërisë (1899).djvu/12",
+        "Page:Istori e Shqipërisë (1899).djvu/13",
+        "Page:Istori e Shqipërisë (1899).djvu/14",
+        "Page:Istori e Shqipërisë (1899).djvu/15",
+        "Page:Istori e Shqipërisë (1899).djvu/16",
+        "Page:Istori e Shqipërisë (1899).djvu/17",
+        "Page:Istori e Shqipërisë (1899).djvu/18",
+        "Page:Istori e Shqipërisë (1899).djvu/19",
+        "Page:Istori e Shqipërisë (1899).djvu/20",
+        "Page:Istori e Shqipërisë (1899).djvu/21",
+        "Page:Istori e Shqipërisë (1899).djvu/22",
+        "Page:Istori e Shqipërisë (1899).djvu/23",
+        "Page:Istori e Shqipërisë (1899).djvu/24",
+        "Page:Istori e Shqipërisë (1899).djvu/25",
+        "Page:Istori e Shqipërisë (1899).djvu/26",
+        "Page:Istori e Shqipërisë (1899).djvu/27",
+        "Page:Istori e Shqipërisë (1899).djvu/29",
+        "Page:Istori e Shqipërisë (1899).djvu/30",
+        "Page:Istori e Shqipërisë (1899).djvu/31",
+        "Page:Istori e Shqipërisë (1899).djvu/32",
+        "Page:Istori e Shqipërisë (1899).djvu/33",
+        "Page:Istori e Shqipërisë (1899).djvu/34",
+        "Page:Istori e Shqipërisë (1899).djvu/35",
+        "Page:Istori e Shqipërisë (1899).djvu/36",
+        "Page:Istori e Shqipërisë (1899).djvu/37",
+        "Page:Istori e Shqipërisë (1899).djvu/38",
+        "Page:Istori e Shqipërisë (1899).djvu/39",
+        "Page:Istori e Shqipërisë (1899).djvu/41",
+        "Page:Istori e Shqipërisë (1899).djvu/42",
+        "Page:Istori e Shqipërisë (1899).djvu/43",
+        "Page:Istori e Shqipërisë (1899).djvu/44",
+        "Page:Istori e Shqipërisë (1899).djvu/45",
+        "Page:Istori e Shqipërisë (1899).djvu/47",
+        "Page:Istori e Shqipërisë (1899).djvu/48",
+        "Page:Istori e Shqipërisë (1899).djvu/49"
+      ],
+      "from": "^ISTORI$",
+      "to": "^MBAJTJE$",
+      "drop": [
+        "^This page (has|has not) been proofread\\.\\n?",
+        "^This page (does not need to be proofread|contains an image)[^\\n]*\\n?",
+        "^— ?\\d+ ?—\\n?",
+        "^\\d{1,2}\\n"
+      ],
+      "replace": [
+        [
+          "^ISTORI\\n\\ne\\n\\nSHQIPËRISË$",
+          "Istori e Shqipërisë"
+        ],
+        [
+          "([a-zëç])-\\n\\s*\\n\\s*([a-zëç])",
+          "\\1\\2"
+        ],
+        [
+          "([^.!?:;»“\"\\n])\\n\\s*\\n\\s*(?=[a-zëçéáíóú])",
+          "\\1 "
+        ],
+        [
+          "[́̂̉]",
+          ""
+        ],
+        [
+          "[áâả]",
+          "a"
+        ],
+        [
+          "[éê]",
+          "e"
+        ],
+        [
+          "[íî]",
+          "i"
+        ],
+        [
+          "[óô]",
+          "o"
+        ],
+        [
+          "[úûủ]",
+          "u"
+        ],
+        [
+          "[ýŷ]",
+          "y"
+        ],
+        [
+          "·",
+          ""
+        ],
+        [
+          "  +",
+          " "
+        ]
+      ]
+    },
+    {
+      "id": "sq-bageti-e-bujqesija",
+      "level": "C2",
+      "title": "Bagëti e Bujqësija",
+      "author": "Naim Frashëri",
+      "summary": "Naim Frashëri's long poem of 1886 in praise of Albania's flocks, fields and mountains, the best-loved poem of the Albanian national revival.",
+      "url": "https://wikisource.org/wiki/Bag%C3%ABti_e_Bujq%C3%ABsija",
+      "license": "Public domain",
+      "tags": [
+        "poetry",
+        "nature",
+        "classic"
+      ],
+      "source": "wikisource",
+      "site": "wikisource.org",
+      "pages": [
+        "Bagëti e Bujqësija"
+      ],
+      "drop": [
+        " +\\d+$"
+      ],
+      "replace": [
+        [
+          "[́̂̉]",
+          ""
+        ],
+        [
+          "[áâả]",
+          "a"
+        ],
+        [
+          "[éê]",
+          "e"
+        ],
+        [
+          "[íî]",
+          "i"
+        ],
+        [
+          "[óô]",
+          "o"
+        ],
+        [
+          "[úûủ]",
+          "u"
+        ],
+        [
+          "[ýŷ]",
+          "y"
+        ],
+        [
+          "·",
+          ""
+        ]
+      ]
+    }
+  ]
+}
