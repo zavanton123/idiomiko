@@ -1,0 +1,1040 @@
+{
+  "language": "zu",
+  "books": [
+    {
+      "id": "zu-izindaba-zokuqala",
+      "level": "A1",
+      "title": "Izindaba zokuqala",
+      "author": "African Storybook",
+      "summary": "Thirty-seven very short picture-book stories for first readers: a red ball, a lost cat, a trip to the zoo, school clothes, feelings, colours and children's own stories of home.",
+      "url": "https://www.africanstorybook.org/",
+      "license": "CC BY 4.0",
+      "tags": [
+        "children",
+        "story"
+      ],
+      "source": "url",
+      "format": "html",
+      "text_urls": [
+        "https://www.africanstorybook.org/newviewer/index.php?id=17101&bt=2",
+        "https://www.africanstorybook.org/newviewer/index.php?id=13536&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=13322&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=1744&bt=1",
+        "https://www.africanstorybook.org/newviewer/index.php?id=2762&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=13325&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=32235&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=8075&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=31806&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=2822&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=1929&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=49521&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=33778&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=33776&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=13596&bt=2",
+        "https://www.africanstorybook.org/newviewer/index.php?id=17305&bt=2",
+        "https://www.africanstorybook.org/newviewer/index.php?id=13903&bt=2",
+        "https://www.africanstorybook.org/newviewer/index.php?id=8088&bt=1",
+        "https://www.africanstorybook.org/newviewer/index.php?id=32637&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=20679&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=33780&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=33781&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=33774&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=33775&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=33777&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=33773&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=33779&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=19595&bt=2",
+        "https://www.africanstorybook.org/newviewer/index.php?id=49985&bt=1",
+        "https://www.africanstorybook.org/newviewer/index.php?id=33917&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=21562&bt=2",
+        "https://www.africanstorybook.org/newviewer/index.php?id=15053&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=31790&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=32161&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=37718&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=13537&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=37716&bt=3"
+      ],
+      "drop": [
+        "^\\d{1,2}\\n"
+      ],
+      "replace": [
+        [
+          "Document\\n\\nPlease view the book\\nin landscape mode\\.\\n\\n([^\\n]+)\\n\\n(?:[^\\n]+\\n\\n){0,4}?isiZulu\\n\\n",
+          "\\1\\n\\n"
+        ],
+        [
+          "â€¦",
+          "…"
+        ],
+        [
+          "â€“",
+          "–"
+        ],
+        [
+          "â€”",
+          "—"
+        ],
+        [
+          "â€™",
+          "’"
+        ],
+        [
+          "â€˜",
+          "‘"
+        ],
+        [
+          "â€œ",
+          "“"
+        ],
+        [
+          "â€",
+          "”"
+        ],
+        [
+          "â€",
+          "”"
+        ],
+        [
+          "áº¸",
+          "Ẹ"
+        ],
+        [
+          "áº¹",
+          "ẹ"
+        ],
+        [
+          "Ã¡",
+          "á"
+        ],
+        [
+          "Ã©",
+          "é"
+        ],
+        [
+          "Ã¨",
+          "è"
+        ],
+        [
+          "Â ",
+          " "
+        ],
+        [
+          "Â",
+          ""
+        ],
+        [
+          "You are free to download[^\\n]*\\n\\n[^\\n]*\\n\\nAuthor - ",
+          "(African Storybook, CC BY 4.0: "
+        ],
+        [
+          "\\nIllustration - *(?=\\n)",
+          ""
+        ],
+        [
+          "\\nTranslation - ([^\\n]*)",
+          "; umhumushi: \\1"
+        ],
+        [
+          "\\nAdaptation - ([^\\n]*)",
+          "; umlungisi: \\1"
+        ],
+        [
+          "\\nIllustration - ([^\\n]*)",
+          "; imifanekiso: \\1"
+        ],
+        [
+          "\\nLanguage - [^\\n]*\\nLevel - [^\\n]*\\n\\n©[^\\n]*\\nCreative Commons: Attribution 4\\.0\\nSource [^\\n]*\\nOriginal source[^\\n]*",
+          ")"
+        ],
+        [
+          "\\\\'",
+          "'"
+        ],
+        [
+          "[ \\t\\u00a0\\u200b]+",
+          " "
+        ],
+        [
+          " +$",
+          ""
+        ],
+        [
+          "^ +",
+          ""
+        ],
+        [
+          "nezinhlanzi\\n\\neziyishiyagalolunye",
+          "nezinhlanzi eziyishiyagalolunye"
+        ]
+      ],
+      "append": "Umthombo: African Storybook (https://www.africanstorybook.org), ilayisensi CC BY 4.0."
+    },
+    {
+      "id": "zu-ekhaya-nesikoleni",
+      "level": "A2",
+      "title": "Ekhaya nasesikoleni",
+      "author": "African Storybook",
+      "summary": "Twenty-seven short stories of everyday life: a greedy brother and the fruit, a lost cap and the moon, a late bus, a girl who talks to trees and a very tall man.",
+      "url": "https://www.africanstorybook.org/",
+      "license": "CC BY 4.0",
+      "tags": [
+        "children",
+        "story"
+      ],
+      "source": "url",
+      "format": "html",
+      "text_urls": [
+        "https://www.africanstorybook.org/newviewer/index.php?id=16089&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=3491&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=37711&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=16358&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=2225&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=7305&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=31799&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=2910&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=20588&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=20589&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=15049&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=15353&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=34945&bt=1",
+        "https://www.africanstorybook.org/newviewer/index.php?id=32234&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=49518&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=33772&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=33782&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=33784&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=21407&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=21560&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=21563&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=16092&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=15441&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=17335&bt=2",
+        "https://www.africanstorybook.org/newviewer/index.php?id=17338&bt=2",
+        "https://www.africanstorybook.org/newviewer/index.php?id=20717&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=15357&bt=3"
+      ],
+      "drop": [
+        "^\\d{1,2}\\n",
+        "^Imibuzo\\n\\n(?:\\d\\.[^\\n]*\\n*)+"
+      ],
+      "replace": [
+        [
+          "Document\\n\\nPlease view the book\\nin landscape mode\\.\\n\\n([^\\n]+)\\n\\n(?:[^\\n]+\\n\\n){0,4}?isiZulu\\n\\n",
+          "\\1\\n\\n"
+        ],
+        [
+          "â€¦",
+          "…"
+        ],
+        [
+          "â€“",
+          "–"
+        ],
+        [
+          "â€”",
+          "—"
+        ],
+        [
+          "â€™",
+          "’"
+        ],
+        [
+          "â€˜",
+          "‘"
+        ],
+        [
+          "â€œ",
+          "“"
+        ],
+        [
+          "â€",
+          "”"
+        ],
+        [
+          "â€",
+          "”"
+        ],
+        [
+          "áº¸",
+          "Ẹ"
+        ],
+        [
+          "áº¹",
+          "ẹ"
+        ],
+        [
+          "Ã¡",
+          "á"
+        ],
+        [
+          "Ã©",
+          "é"
+        ],
+        [
+          "Ã¨",
+          "è"
+        ],
+        [
+          "Â ",
+          " "
+        ],
+        [
+          "Â",
+          ""
+        ],
+        [
+          "You are free to download[^\\n]*\\n\\n[^\\n]*\\n\\nAuthor - ",
+          "(African Storybook, CC BY 4.0: "
+        ],
+        [
+          "\\nIllustration - *(?=\\n)",
+          ""
+        ],
+        [
+          "\\nTranslation - ([^\\n]*)",
+          "; umhumushi: \\1"
+        ],
+        [
+          "\\nAdaptation - ([^\\n]*)",
+          "; umlungisi: \\1"
+        ],
+        [
+          "\\nIllustration - ([^\\n]*)",
+          "; imifanekiso: \\1"
+        ],
+        [
+          "\\nLanguage - [^\\n]*\\nLevel - [^\\n]*\\n\\n©[^\\n]*\\nCreative Commons: Attribution 4\\.0\\nSource [^\\n]*\\nOriginal source[^\\n]*",
+          ")"
+        ],
+        [
+          "\\\\'",
+          "'"
+        ],
+        [
+          "[ \\t\\u00a0\\u200b]+",
+          " "
+        ],
+        [
+          " +$",
+          ""
+        ],
+        [
+          "^ +",
+          ""
+        ]
+      ],
+      "append": "Umthombo: African Storybook (https://www.africanstorybook.org), ilayisensi CC BY 4.0."
+    },
+    {
+      "id": "zu-izinganekwane-zezilwane",
+      "level": "A2",
+      "title": "Izinganekwane zezilwane",
+      "author": "African Storybook",
+      "summary": "Seventeen short African animal fables: the monkey and the crocodile, lazy Anansi, the rooster's fire, the elephant's trunk and the children made of candle wax.",
+      "url": "https://www.africanstorybook.org/",
+      "license": "CC BY 4.0",
+      "tags": [
+        "children",
+        "fables",
+        "animals"
+      ],
+      "source": "url",
+      "format": "html",
+      "text_urls": [
+        "https://www.africanstorybook.org/newviewer/index.php?id=2499&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=20716&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=20718&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=20721&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=20722&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=20724&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=20725&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=17359&bt=2",
+        "https://www.africanstorybook.org/newviewer/index.php?id=11190&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=15052&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=16359&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=19469&bt=1",
+        "https://www.africanstorybook.org/newviewer/index.php?id=8211&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=2853&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=9786&bt=1",
+        "https://www.africanstorybook.org/newviewer/index.php?id=19468&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=20006&bt=3"
+      ],
+      "drop": [
+        "^\\d{1,2}\\n"
+      ],
+      "replace": [
+        [
+          "Document\\n\\nPlease view the book\\nin landscape mode\\.\\n\\n([^\\n]+)\\n\\n(?:[^\\n]+\\n\\n){0,4}?isiZulu\\n\\n",
+          "\\1\\n\\n"
+        ],
+        [
+          "â€¦",
+          "…"
+        ],
+        [
+          "â€“",
+          "–"
+        ],
+        [
+          "â€”",
+          "—"
+        ],
+        [
+          "â€™",
+          "’"
+        ],
+        [
+          "â€˜",
+          "‘"
+        ],
+        [
+          "â€œ",
+          "“"
+        ],
+        [
+          "â€",
+          "”"
+        ],
+        [
+          "â€",
+          "”"
+        ],
+        [
+          "áº¸",
+          "Ẹ"
+        ],
+        [
+          "áº¹",
+          "ẹ"
+        ],
+        [
+          "Ã¡",
+          "á"
+        ],
+        [
+          "Ã©",
+          "é"
+        ],
+        [
+          "Ã¨",
+          "è"
+        ],
+        [
+          "Â ",
+          " "
+        ],
+        [
+          "Â",
+          ""
+        ],
+        [
+          "You are free to download[^\\n]*\\n\\n[^\\n]*\\n\\nAuthor - ",
+          "(African Storybook, CC BY 4.0: "
+        ],
+        [
+          "\\nIllustration - *(?=\\n)",
+          ""
+        ],
+        [
+          "\\nTranslation - ([^\\n]*)",
+          "; umhumushi: \\1"
+        ],
+        [
+          "\\nAdaptation - ([^\\n]*)",
+          "; umlungisi: \\1"
+        ],
+        [
+          "\\nIllustration - ([^\\n]*)",
+          "; imifanekiso: \\1"
+        ],
+        [
+          "\\nLanguage - [^\\n]*\\nLevel - [^\\n]*\\n\\n©[^\\n]*\\nCreative Commons: Attribution 4\\.0\\nSource [^\\n]*\\nOriginal source[^\\n]*",
+          ")"
+        ],
+        [
+          "\\\\'",
+          "'"
+        ],
+        [
+          "[ \\t\\u00a0\\u200b]+",
+          " "
+        ],
+        [
+          " +$",
+          ""
+        ],
+        [
+          "^ +",
+          ""
+        ]
+      ],
+      "append": "Umthombo: African Storybook (https://www.africanstorybook.org), ilayisensi CC BY 4.0."
+    },
+    {
+      "id": "zu-izinganekwane",
+      "level": "B1",
+      "title": "Izinganekwane zakudala",
+      "author": "African Storybook",
+      "summary": "Twenty-four longer folk tales from South Africa and the rest of the continent: Demane and Demazane and the cannibal, Nonkungu and the tailed imbulu, the king of the birds and the honeyguide's revenge.",
+      "url": "https://www.africanstorybook.org/",
+      "license": "CC BY 4.0",
+      "tags": [
+        "fairy tales",
+        "fables",
+        "legends"
+      ],
+      "source": "url",
+      "format": "html",
+      "text_urls": [
+        "https://www.africanstorybook.org/newviewer/index.php?id=10130&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=10672&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=12170&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=12645&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=13535&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=14188&bt=2",
+        "https://www.africanstorybook.org/newviewer/index.php?id=16090&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=16091&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=17461&bt=2",
+        "https://www.africanstorybook.org/newviewer/index.php?id=2098&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=3176&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=3896&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=50576&bt=1",
+        "https://www.africanstorybook.org/newviewer/index.php?id=9207&bt=1",
+        "https://www.africanstorybook.org/newviewer/index.php?id=2345&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=7664&bt=1",
+        "https://www.africanstorybook.org/newviewer/index.php?id=16094&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=20669&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=37712&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=14189&bt=2",
+        "https://www.africanstorybook.org/newviewer/index.php?id=16472&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=17134&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=32018&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=20687&bt=3"
+      ],
+      "drop": [
+        "^\\d{1,2}\\n"
+      ],
+      "replace": [
+        [
+          "Document\\n\\nPlease view the book\\nin landscape mode\\.\\n\\n([^\\n]+)\\n\\n(?:[^\\n]+\\n\\n){0,4}?isiZulu\\n\\n",
+          "\\1\\n\\n"
+        ],
+        [
+          "â€¦",
+          "…"
+        ],
+        [
+          "â€“",
+          "–"
+        ],
+        [
+          "â€”",
+          "—"
+        ],
+        [
+          "â€™",
+          "’"
+        ],
+        [
+          "â€˜",
+          "‘"
+        ],
+        [
+          "â€œ",
+          "“"
+        ],
+        [
+          "â€",
+          "”"
+        ],
+        [
+          "â€",
+          "”"
+        ],
+        [
+          "áº¸",
+          "Ẹ"
+        ],
+        [
+          "áº¹",
+          "ẹ"
+        ],
+        [
+          "Ã¡",
+          "á"
+        ],
+        [
+          "Ã©",
+          "é"
+        ],
+        [
+          "Ã¨",
+          "è"
+        ],
+        [
+          "Â ",
+          " "
+        ],
+        [
+          "Â",
+          ""
+        ],
+        [
+          "You are free to download[^\\n]*\\n\\n[^\\n]*\\n\\nAuthor - ",
+          "(African Storybook, CC BY 4.0: "
+        ],
+        [
+          "\\nIllustration - *(?=\\n)",
+          ""
+        ],
+        [
+          "\\nTranslation - ([^\\n]*)",
+          "; umhumushi: \\1"
+        ],
+        [
+          "\\nAdaptation - ([^\\n]*)",
+          "; umlungisi: \\1"
+        ],
+        [
+          "\\nIllustration - ([^\\n]*)",
+          "; imifanekiso: \\1"
+        ],
+        [
+          "\\nLanguage - [^\\n]*\\nLevel - [^\\n]*\\n\\n©[^\\n]*\\nCreative Commons: Attribution 4\\.0\\nSource [^\\n]*\\nOriginal source[^\\n]*",
+          ")"
+        ],
+        [
+          "\\\\'",
+          "'"
+        ],
+        [
+          "[ \\t\\u00a0\\u200b]+",
+          " "
+        ],
+        [
+          " +$",
+          ""
+        ],
+        [
+          "^ +",
+          ""
+        ]
+      ],
+      "append": "Umthombo: African Storybook (https://www.africanstorybook.org), ilayisensi CC BY 4.0."
+    },
+    {
+      "id": "zu-izindaba-zezingane",
+      "level": "B1",
+      "title": "Izindaba zezingane",
+      "author": "African Storybook",
+      "summary": "Thirteen stories about children growing up: a holiday at Granny's, clothes eaten by cows, a boy's spear, Wangari Maathai's trees, a magic bracelet and a game of chess.",
+      "url": "https://www.africanstorybook.org/",
+      "license": "CC BY 4.0",
+      "tags": [
+        "children",
+        "short stories"
+      ],
+      "source": "url",
+      "format": "html",
+      "text_urls": [
+        "https://www.africanstorybook.org/newviewer/index.php?id=14085&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=18956&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=20330&bt=1",
+        "https://www.africanstorybook.org/newviewer/index.php?id=21375&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=21509&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=21534&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=32233&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=32236&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=32237&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=33783&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=6716&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=50674&bt=1",
+        "https://www.africanstorybook.org/newviewer/index.php?id=37714&bt=3"
+      ],
+      "drop": [
+        "^\\d{1,2}\\n"
+      ],
+      "replace": [
+        [
+          "Document\\n\\nPlease view the book\\nin landscape mode\\.\\n\\n([^\\n]+)\\n\\n(?:[^\\n]+\\n\\n){0,4}?isiZulu\\n\\n",
+          "\\1\\n\\n"
+        ],
+        [
+          "â€¦",
+          "…"
+        ],
+        [
+          "â€“",
+          "–"
+        ],
+        [
+          "â€”",
+          "—"
+        ],
+        [
+          "â€™",
+          "’"
+        ],
+        [
+          "â€˜",
+          "‘"
+        ],
+        [
+          "â€œ",
+          "“"
+        ],
+        [
+          "â€",
+          "”"
+        ],
+        [
+          "â€",
+          "”"
+        ],
+        [
+          "áº¸",
+          "Ẹ"
+        ],
+        [
+          "áº¹",
+          "ẹ"
+        ],
+        [
+          "Ã¡",
+          "á"
+        ],
+        [
+          "Ã©",
+          "é"
+        ],
+        [
+          "Ã¨",
+          "è"
+        ],
+        [
+          "Â ",
+          " "
+        ],
+        [
+          "Â",
+          ""
+        ],
+        [
+          "You are free to download[^\\n]*\\n\\n[^\\n]*\\n\\nAuthor - ",
+          "(African Storybook, CC BY 4.0: "
+        ],
+        [
+          "\\nIllustration - *(?=\\n)",
+          ""
+        ],
+        [
+          "\\nTranslation - ([^\\n]*)",
+          "; umhumushi: \\1"
+        ],
+        [
+          "\\nAdaptation - ([^\\n]*)",
+          "; umlungisi: \\1"
+        ],
+        [
+          "\\nIllustration - ([^\\n]*)",
+          "; imifanekiso: \\1"
+        ],
+        [
+          "\\nLanguage - [^\\n]*\\nLevel - [^\\n]*\\n\\n©[^\\n]*\\nCreative Commons: Attribution 4\\.0\\nSource [^\\n]*\\nOriginal source[^\\n]*",
+          ")"
+        ],
+        [
+          "\\\\'",
+          "'"
+        ],
+        [
+          "[ \\t\\u00a0\\u200b]+",
+          " "
+        ],
+        [
+          " +$",
+          ""
+        ],
+        [
+          "^ +",
+          ""
+        ]
+      ],
+      "append": "Umthombo: African Storybook (https://www.africanstorybook.org), ilayisensi CC BY 4.0."
+    },
+    {
+      "id": "zu-izindaba-ezinde",
+      "level": "B1",
+      "title": "Izindaba ezinde",
+      "author": "African Storybook",
+      "summary": "Eighteen longer stories from the African Storybook: a kidnapping, street children in Durban, Miriam Makeba's life, a wedding and the washed chickens, and a bus that never comes on time.",
+      "url": "https://www.africanstorybook.org/",
+      "license": "CC BY 4.0",
+      "tags": [
+        "short stories",
+        "children"
+      ],
+      "source": "url",
+      "format": "html",
+      "text_urls": [
+        "https://www.africanstorybook.org/newviewer/index.php?id=2573&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=15292&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=15440&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=16407&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=36025&bt=1",
+        "https://www.africanstorybook.org/newviewer/index.php?id=11291&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=37717&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=21459&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=34654&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=16093&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=15745&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=14807&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=15051&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=20685&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=20688&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=36039&bt=1",
+        "https://www.africanstorybook.org/newviewer/index.php?id=37715&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=21458&bt=3"
+      ],
+      "drop": [
+        "^\\d{1,2}\\n"
+      ],
+      "replace": [
+        [
+          "Document\\n\\nPlease view the book\\nin landscape mode\\.\\n\\n([^\\n]+)\\n\\n(?:[^\\n]+\\n\\n){0,4}?isiZulu\\n\\n",
+          "\\1\\n\\n"
+        ],
+        [
+          "â€¦",
+          "…"
+        ],
+        [
+          "â€“",
+          "–"
+        ],
+        [
+          "â€”",
+          "—"
+        ],
+        [
+          "â€™",
+          "’"
+        ],
+        [
+          "â€˜",
+          "‘"
+        ],
+        [
+          "â€œ",
+          "“"
+        ],
+        [
+          "â€",
+          "”"
+        ],
+        [
+          "â€",
+          "”"
+        ],
+        [
+          "áº¸",
+          "Ẹ"
+        ],
+        [
+          "áº¹",
+          "ẹ"
+        ],
+        [
+          "Ã¡",
+          "á"
+        ],
+        [
+          "Ã©",
+          "é"
+        ],
+        [
+          "Ã¨",
+          "è"
+        ],
+        [
+          "Â ",
+          " "
+        ],
+        [
+          "Â",
+          ""
+        ],
+        [
+          "You are free to download[^\\n]*\\n\\n[^\\n]*\\n\\nAuthor - ",
+          "(African Storybook, CC BY 4.0: "
+        ],
+        [
+          "\\nIllustration - *(?=\\n)",
+          ""
+        ],
+        [
+          "\\nTranslation - ([^\\n]*)",
+          "; umhumushi: \\1"
+        ],
+        [
+          "\\nAdaptation - ([^\\n]*)",
+          "; umlungisi: \\1"
+        ],
+        [
+          "\\nIllustration - ([^\\n]*)",
+          "; imifanekiso: \\1"
+        ],
+        [
+          "\\nLanguage - [^\\n]*\\nLevel - [^\\n]*\\n\\n©[^\\n]*\\nCreative Commons: Attribution 4\\.0\\nSource [^\\n]*\\nOriginal source[^\\n]*",
+          ")"
+        ],
+        [
+          "\\\\'",
+          "'"
+        ],
+        [
+          "[ \\t\\u00a0\\u200b]+",
+          " "
+        ],
+        [
+          " +$",
+          ""
+        ],
+        [
+          "^ +",
+          ""
+        ]
+      ],
+      "append": "Umthombo: African Storybook (https://www.africanstorybook.org), ilayisensi CC BY 4.0."
+    },
+    {
+      "id": "zu-amazulu",
+      "level": "B2",
+      "title": "AmaZulu: umlando namasiko",
+      "author": "Wikipedia",
+      "summary": "Encyclopedia articles on the Zulu people and their language, the kings Shaka and Dingane, Shaka's praise poem, ubuntu, amasi and umqombothi, isicathamiya and the singers Miriam Makeba and Brenda Fassie.",
+      "url": "https://zu.wikipedia.org/wiki/AmaZulu",
+      "license": "CC BY-SA 4.0",
+      "tags": [
+        "culture",
+        "history",
+        "nonfiction"
+      ],
+      "source": "wikipedia",
+      "full": true,
+      "pages": [
+        "AmaZulu",
+        "IsiZulu",
+        "ISilo uShaka kaSenzangakhona",
+        "Izibongo zenkosi uShaka",
+        "ISilo uDingane kaSenzangakhona",
+        "Inkosi",
+        "Injulalwazi yobuntu",
+        "Umqombothi",
+        "Amasi",
+        "Isicathamiya",
+        "Nkosi Sikelel' iAfrika",
+        "Miriam Makeba",
+        "Brenda Fassie"
+      ],
+      "drop": [
+        "^== [^\\n]* ==\\n?",
+        "\\[\\d+\\]",
+        "\\[citation needed\\]",
+        "\\[Ukucashunwa okudingekayo\\]",
+        "^Igalari\\n[\\s\\S]*?(?=^IsiZulu$)",
+        "^Izibonelo ezilimini zesiBantu\\n[\\s\\S]*?(?=^Ngokwezindawo$)",
+        "^Geographical distribution\\n[\\s\\S]*?(?=^Umlando$)",
+        "^Bhekafuthi\\n[\\s\\S]*?(?=^ISilo uShaka kaSenzangakhona$)",
+        "^Shaka Zulu King\\n",
+        "^Wena ka Thess\\n?",
+        "Following the death of Nandi, ",
+        "^Izithombe\\n",
+        "^Abantu abaphethe noma abake bathwala isihloko\\n[\\s\\S]*?(?=^Injulalwazi yobuntu$)",
+        "^Amagama ahlukene e-Afrika\\n[\\s\\S]*?(?=^Izincasiselo$)",
+        "^UMQOMBOTHI\\n",
+        "^Izinkomba\\n\\n\\.\\n?",
+        "^Kwzentengiselwano,[^\\n]*\\n",
+        "\\]\\]"
+      ],
+      "replace": [
+        [
+          "1787\\}\\}",
+          "1787"
+        ],
+        [
+          "Ubuntu \\(\\s+igama",
+          "Ubuntu yigama"
+        ],
+        [
+          "  +",
+          " "
+        ],
+        [
+          " +$",
+          ""
+        ],
+        [
+          " ([,.;:])",
+          "\\1"
+        ],
+        [
+          "\\.\\.(?=\\s)",
+          "."
+        ]
+      ],
+      "append": "Umthombo: Wikipedia, i-enkhesayiklophidiya ekhululekile (https://zu.wikipedia.org), ilayisensi CC BY-SA 4.0."
+    },
+    {
+      "id": "zu-iningizimu-afrika",
+      "level": "B2",
+      "title": "INingizimu Afrika",
+      "author": "Wikipedia",
+      "summary": "Encyclopedia articles on South Africa's history, culture and public holidays, the province of KwaZulu-Natal, the city of Durban and the life of Nelson Mandela.",
+      "url": "https://zu.wikipedia.org/wiki/IRiphabhuliki_yaseNingizimu_Afrika",
+      "license": "CC BY-SA 4.0",
+      "tags": [
+        "history",
+        "culture",
+        "travel",
+        "nonfiction"
+      ],
+      "source": "wikipedia",
+      "full": true,
+      "pages": [
+        "IRiphabhuliki yaseNingizimu Afrika",
+        "IKwaZulu-Natali",
+        "ITheku",
+        "Nelson Mandela"
+      ],
+      "drop": [
+        "^== [^\\n]* ==\\n?",
+        "\\[\\d+\\]",
+        "\\[citation needed\\]",
+        "\\[Ukucashunwa okudingekayo\\]",
+        "^uHulumeni\\n[\\s\\S]*?(?=^Ezamasiko nobuciko$)",
+        "^Izimpawu\\n",
+        "^Ezombusazwe\\n[\\s\\S]*?(?=^Izilimi$)",
+        "^Ezemfundo\\n[\\s\\S]*?(?=^Ezemidlalo$)"
+      ],
+      "replace": [
+        [
+          "  +",
+          " "
+        ],
+        [
+          " +$",
+          ""
+        ],
+        [
+          " ([,.;:])",
+          "\\1"
+        ],
+        [
+          "\\.\\.(?=\\s)",
+          "."
+        ]
+      ],
+      "append": "Umthombo: Wikipedia, i-enkhesayiklophidiya ekhululekile (https://zu.wikipedia.org), ilayisensi CC BY-SA 4.0."
+    }
+  ]
+}

@@ -645,6 +645,14 @@ object BookPacks {
             url = "$BASE_URL/books-zh.sqlite.gzip",
             downloadSize = 601_998,
         ),
+        BookPack(
+            id = "books-zu",
+            languageCode = "zu",
+            title = "Zulu",
+            summary = "Children's picture books, African folk tales and longer stories from the African Storybook, from A1 to B1, with Zulu Wikipedia reads on Zulu history, culture and South Africa.",
+            url = "$BASE_URL/books-zu.sqlite.gzip",
+            downloadSize = 113_388,
+        ),
     )
 
     fun forLanguage(code: String): List<BookPack> = all.filter { it.languageCode == code }
