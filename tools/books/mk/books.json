@@ -1,0 +1,2786 @@
+{
+  "language": "mk",
+  "books": [
+    {
+      "id": "mk-makedonija-mesta",
+      "level": "B1",
+      "title": "Македонија: градови и природа",
+      "author": "Википедија",
+      "summary": "Short encyclopedia entries on North Macedonia's cities, lakes, mountains, national parks and ancient sites.",
+      "url": "https://mk.wikipedia.org/",
+      "license": "CC BY-SA 4.0",
+      "tags": [
+        "travel",
+        "nature",
+        "culture"
+      ],
+      "source": "wikipedia",
+      "pages": [
+        "Македонија",
+        "Скопје",
+        "Стара скопска чаршија",
+        "Камен мост (Скопје)",
+        "Матка (кањон)",
+        "Охрид",
+        "Охридско Езеро",
+        "Охридска пастрмка",
+        "Плаошник",
+        "Свети Наум (манастир)",
+        "Струга",
+        "Битола",
+        "Хераклеја Линкестис",
+        "Прилеп",
+        "Велес",
+        "Куманово",
+        "Штип",
+        "Крушево",
+        "Стоби",
+        "Пелагонија",
+        "Преспанско Езеро",
+        "Мавровско Езеро",
+        "Национален парк Маврово",
+        "Галичица",
+        "Баба (планина)",
+        "Бистра (планина)",
+        "Кораб",
+        "Шар Планина",
+        "Вардар"
+      ],
+      "replace": [
+        [
+          "^За (?:останати|други|статистички)[^\\n]*видете[^\\n]*\\n?",
+          ""
+        ],
+        [
+          "^На Балканот, постојат и неколку индустриски производители[\\s\\S]*?Penguen, Турција\\n?",
+          ""
+        ],
+        [
+          "\\s*\\(погл\\.[^)]*\\)",
+          ""
+        ],
+        [
+          "\\(старомакедонски:\\s*-\\s*гулаб\\)",
+          "(„гулаб“)"
+        ],
+        [
+          "\\s*\\(науч\\. [^)]*\\)",
+          ""
+        ],
+        [
+          "(?:на латиница|старословенски|црковнословенски|латински|грчки|старогрчки|албански|турски|влашки|науч\\.): [^;,)]+(?:, (?:во превод|се чита:) [^;,)]*)?[;,]?\\s*",
+          ""
+        ],
+        [
+          "\\(\\s*\\)\\s*",
+          ""
+        ],
+        [
+          "\\(\\s+",
+          "("
+        ],
+        [
+          "\\s+\\)",
+          ")"
+        ],
+        [
+          " +([,.])",
+          "\\1"
+        ],
+        [
+          "  +",
+          " "
+        ]
+      ],
+      "append": "Извор: Википедија, слободната енциклопедија (https://mk.wikipedia.org/), воведи на наведените статии, лиценца CC BY-SA 4.0."
+    },
+    {
+      "id": "mk-makedonija-kultura",
+      "level": "B1",
+      "title": "Македонија: јазик, историја и обичаи",
+      "author": "Википедија",
+      "summary": "Short encyclopedia entries on the Macedonian language and alphabet, saints and rebels, writers, food, music, dress and holidays.",
+      "url": "https://mk.wikipedia.org/",
+      "license": "CC BY-SA 4.0",
+      "tags": [
+        "culture",
+        "history"
+      ],
+      "source": "wikipedia",
+      "pages": [
+        "Македонски јазик",
+        "Македонска азбука",
+        "Свети Кирил и Методиј",
+        "Свети Климент Охридски",
+        "Цар Самоил",
+        "Крал Марко",
+        "Илинденско востание",
+        "Крушевска Република",
+        "Гоце Делчев",
+        "Крсте Петков Мисирков",
+        "Марко Цепенков",
+        "Браќа Миладиновци",
+        "Кочо Рацин",
+        "Македонска кујна",
+        "Ајвар",
+        "Тавче-гравче",
+        "Пастрмалија",
+        "Шопска салата",
+        "Тешкото",
+        "Кавал",
+        "Македонски народни носии",
+        "Галичка свадба",
+        "Бадник",
+        "Водици",
+        "Велигден",
+        "Скокалче",
+        "Струшки вечери на поезијата",
+        "Тоше Проески"
+      ],
+      "replace": [
+        [
+          "^За (?:останати|други|статистички)[^\\n]*видете[^\\n]*\\n?",
+          ""
+        ],
+        [
+          "^На Балканот, постојат и неколку индустриски производители[\\s\\S]*?Penguen, Турција\\n?",
+          ""
+        ],
+        [
+          "\\s*\\(погл\\.[^)]*\\)",
+          ""
+        ],
+        [
+          "\\(старомакедонски:\\s*-\\s*гулаб\\)",
+          "(„гулаб“)"
+        ],
+        [
+          "\\s*\\(науч\\. [^)]*\\)",
+          ""
+        ],
+        [
+          "(?:на латиница|старословенски|црковнословенски|латински|грчки|старогрчки|албански|турски|влашки|науч\\.): [^;,)]+(?:, (?:во превод|се чита:) [^;,)]*)?[;,]?\\s*",
+          ""
+        ],
+        [
+          "\\(\\s*\\)\\s*",
+          ""
+        ],
+        [
+          "\\(\\s+",
+          "("
+        ],
+        [
+          "\\s+\\)",
+          ")"
+        ],
+        [
+          " +([,.])",
+          "\\1"
+        ],
+        [
+          "  +",
+          " "
+        ]
+      ],
+      "append": "Извор: Википедија, слободната енциклопедија (https://mk.wikipedia.org/), воведи на наведените статии, лиценца CC BY-SA 4.0."
+    },
+    {
+      "id": "mk-prikazni-zivotni",
+      "level": "B1",
+      "title": "Приказни за животни",
+      "author": "Македонски народни приказни",
+      "summary": "Short Macedonian animal tales and fables: the fox and the wolf, the lion and the mouse, the bear and the charcoal burner, and why dogs and hares are enemies.",
+      "url": "https://mk.wikisource.org/wiki/Категорија:Македонски_народни_приказни",
+      "license": "Public domain",
+      "tags": [
+        "fables",
+        "animals",
+        "children",
+        "story"
+      ],
+      "source": "url",
+      "format": "text",
+      "text_urls": [
+        "https://mk.wikisource.org/w/index.php?title=%D0%A7%D0%BE%D0%B2%D0%B5%D0%BA%D0%BE%D1%82_%D1%88%D1%82%D0%BE_%D1%81%D0%B5%D0%B4%D0%B5%D0%BB_%D0%BD%D0%B0_%D0%BA%D0%B0%D0%BC%D0%B5%D0%BD_%D0%B8_%D0%B7%D0%BC%D0%B8%D1%98%D0%B0%D1%82%D0%B0&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%A2%D0%B8%D0%BA%D0%B2%D0%B0%D1%82%D0%B0_%D0%B8_%D1%82%D0%BE%D0%BF%D0%BE%D0%BB%D0%B0%D1%82%D0%B0&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%9B%D0%B8%D1%81%D0%B8%D1%86%D0%B0%D1%82%D0%B0_%D0%B8_%D0%BC%D0%B0%D1%87%D0%BE%D1%80%D0%BE%D1%82&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%9C%D0%B5%D1%87%D0%BA%D0%B0%D1%82%D0%B0_%D0%B8_%D0%BC%D1%80%D0%B0%D0%B2%D0%B8%D1%82%D0%B5&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%9F%D0%B8%D0%BB%D0%B5%D1%82%D0%BE_%D0%B8_%D0%BB%D0%BE%D0%B2%D1%9F%D0%B8%D1%98%D0%B0%D1%82%D0%B0&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%9C%D0%B5%D1%87%D0%BA%D0%B0_%D0%B8_%D0%B4%D0%B5%D1%82%D0%B5&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%92%D1%80%D0%B0%D0%BF%D1%87%D0%B5%D1%82%D0%BE&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%92%D1%80%D0%B0%D0%BF%D1%86%D0%B8%D1%82%D0%B5_%D0%BA%D0%BE%D0%B3%D0%B0_%D1%81%D0%B5_%D0%BF%D1%80%D0%B0%D0%B2%D0%B5%D0%B0_%D1%86%D0%B0%D1%80%D0%B5%D0%B8&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%88%D0%B0%D0%B3%D0%BB%D0%B5%D0%BD%D0%B0%D1%80%D0%BE%D1%82_%D0%B8_%D0%BC%D0%B5%D1%87%D0%BA%D0%B0%D1%82%D0%B0&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%90%D1%80%D1%81%D0%BB%D0%B0%D0%BD%D0%BE%D1%82_%D0%B8_%D0%B3%D0%BB%D1%83%D1%88%D0%B5%D1%86%D0%BE%D1%82&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%A1%D1%82%D1%80%D0%B0%D1%87%D0%BA%D0%B0%D1%82%D0%B0_%D1%81%D0%BE_%D1%81%D1%82%D1%80%D0%B0%D1%87%D0%B8%D1%9A%D0%B0%D1%82%D0%B0&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%95%D0%B4%D0%BD%D0%BE_%D0%BF%D0%B5%D1%82%D0%BB%D0%B5_%D0%B8_%D0%B5%D0%B4%D0%BD%D0%BE_%D1%98%D0%B0%D1%80%D0%B8%D1%87%D0%B5&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%94%D0%B2%D0%B5%D1%82%D0%B5_%D0%BC%D0%B0%D0%B3%D0%B0%D1%80%D0%B8%D1%9A%D0%B0&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%92%D0%BE%D0%BB%D0%BA%D0%BE%D1%82%2C_%D0%BB%D0%B8%D1%81%D0%B8%D1%86%D0%B0%D1%82%D0%B0_%D0%B8_%D0%BA%D0%B0%D0%BC%D0%B8%D0%BB%D0%B0%D1%82%D0%B0&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%93%D0%BB%D1%83%D1%88%D0%B5%D1%86%D0%BE%D1%82_%D0%B8_%D0%B6%D0%B0%D0%B1%D0%B0%D1%82%D0%B0&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%90%D1%80%D1%81%D0%BB%D0%B0%D0%BD%D0%BE%D1%82_%D0%BA%D0%BE%D0%B3%D0%B0_%D1%81%D0%BE%D0%B1%D1%80%D0%B0%D0%BB_%D0%B0%D1%81%D0%BA%D0%B5%D1%80&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%9B%D0%B8%D1%81%D0%B8%D1%86%D0%B0%D1%82%D0%B0_%D0%B8_%D0%B2%D0%BE%D0%BB%D0%BA%D0%BE%D1%82&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%93%D0%B0%D1%80%D0%B2%D0%B0%D0%BD%D0%BE%D1%82_%D0%B8_%D0%B4%D0%BE%D0%BC%D0%B0%D0%B7%D0%B5%D1%82%D0%BE%D1%82&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%9B%D0%B8%D1%81%D0%B8%D1%86%D0%B0%D1%82%D0%B0%2C_%D0%B5%D0%B6%D0%BE%D1%82_%D0%B8_%D0%BA%D1%80%D1%82%D0%BE%D1%82&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%97%D0%BC%D0%B8%D1%98%D0%B0%D1%82%D0%B0_%D0%B8_%D0%B3%D1%80%D0%BE%D0%B1%D0%BE%D1%82&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%93%D1%83%D1%81%D0%BA%D0%B0%D1%82%D0%B0_%D0%B8_%D0%BF%D0%B0%D1%98%D0%BA%D0%B0%D1%82%D0%B0&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%97%D0%BC%D0%B8%D1%98%D0%B0%D1%82%D0%B0_%D0%B8_%D1%87%D0%BA%D1%80%D0%B0%D0%BF%D1%98%D0%B0%D1%82%D0%B0&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%27%D0%A0%D1%81%D0%BB%D0%B0%D0%BD%D0%BE_%D0%B8_%D1%87%D0%BE%D0%B5%D0%BA%D0%BE%D1%82&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%9C%D0%B5%D1%87%D0%BA%D0%B0%D1%82%D0%B0%2C_%D0%B2%D0%BE%D0%BB%D0%BA%D0%BE%D1%82%2C_%D0%BB%D0%B8%D1%81%D0%B8%D1%86%D0%B0%D1%82%D0%B0_%D0%B8_%D1%88%D1%82%D1%80%D0%BA%D0%BE%D1%82&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%9B%D0%B0%D1%81%D1%82%D0%BE%D1%98%D1%86%D0%B0%D1%82%D0%B0_%D0%B8_%D0%B2%D1%80%D0%B0%D0%B1%D0%B5%D1%86%D0%BE&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%92%D0%BE%D0%BB%D0%BA%D0%BE%D1%82%2C_%D0%BE%D0%B2%D1%87%D0%B0%D1%80%D0%BE%D1%82_%D0%B8_%D0%BF%D1%86%D0%B8%D1%82%D0%B5&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%93%D0%BB%D1%83%D1%88%D0%B5%D1%86%D0%BE_%D1%81%D0%BE_%D0%BA%D0%BE%D1%88%D0%BD%D0%B8%D1%86%D0%B0%D1%82%D0%B0_%D1%81%D0%BE_%D0%BE%D1%80%D0%B5%D0%B8%D1%82%D0%B5&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%9F%D1%86%D0%B8%D1%82%D0%B5_%D0%BA%D0%BE%D0%B3%D0%B0_%D1%81%D0%B5_%D0%B6%D0%B0%D0%BB%D0%B8%D1%98%D0%B0_%D0%BD%D0%B0_%D1%86%D0%B0%D1%80%D0%BE&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%A2%D1%80%D0%B5%D1%81%D0%BA%D0%B0%D1%82%D0%B0_%D0%B8_%D0%B1%D0%BE%D1%80%D1%9F%D0%BE%D1%82&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%90%D1%80%D1%81%D0%BB%D0%B0%D0%BD%D0%BE%D1%82%2C_%D0%B6%D0%B8%D0%B2%D0%BE%D1%82%D0%BD%D0%B8%D1%82%D0%B5_%D0%B8_%D1%87%D0%BE%D0%B2%D0%B5%D0%BA%D0%BE%D1%82&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%96%D0%B8%D0%B2%D0%BE%D1%82%D0%BD%D0%B8%D1%82%D0%B5_%D0%B8_%D1%87%D0%BE%D0%B2%D0%B5%D0%BA%D0%BE%D1%82&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%A1%D1%82%D0%B0%D1%80%D0%B0_%D0%B2%D1%80%D0%B0%D0%B6%D0%B4%D0%B0_%D0%BC%D0%B5%D1%93%D1%83_%D0%BA%D1%83%D1%87%D0%B5%D1%82%D0%BE_%D0%B8_%D0%B7%D0%B0%D1%98%D0%B0%D0%BA%D0%BE&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%92%D0%BE%D0%BB%D0%BA%D0%BE%D1%82_%D0%B8_%D0%BC%D0%B0%D0%B3%D0%B0%D1%80%D0%B5%D1%82%D0%BE&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%9B%D0%B8%D1%81%D0%B8%D1%86%D0%B0%D1%82%D0%B0&action=raw"
+      ],
+      "replace": [
+        [
+          "\\{\\{Квалитет[^}]*\\}\\}",
+          ""
+        ],
+        [
+          "\\{\\{(?:ЈС|PD|Автор-ЈС)[^}]*\\}\\}",
+          "@@END@@"
+        ],
+        [
+          "\\{\\{Заглавје.*?\\|\\s*заглавје\\s*=\\s*([^|]*?)\\s*\\|.*?\\|\\s*текст\\s*=\\s*",
+          "\\1\n\n"
+        ],
+        [
+          "\\}\\}[\\s\\S]*?@@END@@",
+          ""
+        ],
+        [
+          "@@END@@",
+          ""
+        ],
+        [
+          "</?poem>",
+          ""
+        ],
+        [
+          "^\\}\\}$",
+          ""
+        ],
+        [
+          "\\}\\}\\s*$",
+          ""
+        ],
+        [
+          "\\[\\[Категорија:[^\\]]*\\]\\]",
+          ""
+        ],
+        [
+          "\\[\\[[a-z-]+:[^\\]]*\\]\\]",
+          ""
+        ],
+        [
+          "\\[\\[(?:[^|\\]]*\\|)?([^\\]]*)\\]\\]",
+          "\\1"
+        ],
+        [
+          "'''?",
+          ""
+        ],
+        [
+          "<br\\s*/?>",
+          " "
+        ],
+        [
+          "наspe",
+          "наспе"
+        ],
+        [
+          "Haspe",
+          "Наспе"
+        ],
+        [
+          "a",
+          "а"
+        ],
+        [
+          "c",
+          "с"
+        ],
+        [
+          "e",
+          "е"
+        ],
+        [
+          "o",
+          "о"
+        ],
+        [
+          "p",
+          "р"
+        ],
+        [
+          "x",
+          "х"
+        ],
+        [
+          "y",
+          "у"
+        ],
+        [
+          "j",
+          "ј"
+        ],
+        [
+          "s",
+          "с"
+        ],
+        [
+          "A",
+          "А"
+        ],
+        [
+          "B",
+          "В"
+        ],
+        [
+          "C",
+          "С"
+        ],
+        [
+          "E",
+          "Е"
+        ],
+        [
+          "H",
+          "Н"
+        ],
+        [
+          "K",
+          "К"
+        ],
+        [
+          "M",
+          "М"
+        ],
+        [
+          "O",
+          "О"
+        ],
+        [
+          "P",
+          "Р"
+        ],
+        [
+          "T",
+          "Т"
+        ],
+        [
+          "X",
+          "Х"
+        ],
+        [
+          "J",
+          "Ј"
+        ],
+        [
+          "à",
+          "а"
+        ],
+        [
+          " ",
+          " "
+        ],
+        [
+          "([.!?:…“\"])\\s+([—–]) (?=[А-ЯЀ-ЏЅЈЉЊЌЃ])",
+          "\\1\n\n— "
+        ],
+        [
+          "^[—–] ",
+          "— "
+        ],
+        [
+          "  +",
+          " "
+        ],
+        [
+          "\\s*\\*+\\)+",
+          ""
+        ],
+        [
+          "\\*\\(\\d+\\)",
+          ""
+        ],
+        [
+          "\\*+(?=[.,;:!?])",
+          ""
+        ],
+        [
+          "^\\*\\s*\\*?\\s*(Втора верзија)",
+          "\\1"
+        ],
+        [
+          "\\s?\\[[^\\]\\n]{4,40}\\]",
+          ""
+        ],
+        [
+          "\\s?\\[(\\w{1,3})\\]",
+          "\\1"
+        ],
+        [
+          "(?<=\\S)\\*+(?=\\s|$)",
+          ""
+        ],
+        [
+          "[ \\t]+\\*+[ \\t]*$",
+          ""
+        ],
+        [
+          "^ +| +$",
+          ""
+        ],
+        [
+          "^Двајца верни пријатели\\n\\nАднаш адин човек",
+          "Л’жливото пријателство\n\nАднаш адин човек"
+        ]
+      ],
+      "append": "Извор: Викиизвор (https://mk.wikisource.org/wiki/Категорија:Македонски_народни_приказни). Делото е во јавна сопственост."
+    },
+    {
+      "id": "mk-smesni-prikazni",
+      "level": "B1",
+      "title": "Смешни приказни и анегдоти",
+      "author": "Македонски народни приказни",
+      "summary": "Short funny Macedonian folk tales and anecdotes: lazy wives, ignorant priests, the trickster Itar Petar against Nasreddin Hodja, and a foolish devil.",
+      "url": "https://mk.wikisource.org/wiki/Категорија:Македонски_народни_приказни",
+      "license": "Public domain",
+      "tags": [
+        "humour",
+        "short stories",
+        "story"
+      ],
+      "source": "url",
+      "format": "text",
+      "text_urls": [
+        "https://mk.wikisource.org/w/index.php?title=%D0%9D%D0%B0%D1%81%D1%82%D1%80%D0%B0%D0%B4%D0%B8%D0%BD-%D0%BE%D1%9F%D0%B0_%D0%B8_%D0%98%D1%82%D0%B5%D1%80_%D0%9F%D0%B5%D1%82%D1%80%D0%B5_%D0%BB%D0%B0%D0%B3%D0%B8_%D1%81%D0%B5_%D0%B1%D0%B8%D1%98%D0%B0%D1%82&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%9C%D0%B0%D1%80%D0%B8%D1%98%D0%BE%D1%98%D0%B5%D1%86_%D0%B8_%D1%81%D0%B0%D0%BF%D1%83%D0%BD&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%A8%D1%82%D0%BE_%D1%81%D0%B0%D0%BA%D0%B0%D1%88%2C_%D1%82%D0%BE%D0%B0_%D1%82%D0%B8_%D1%81%D0%B5_%D1%81%D0%BB%D1%83%D1%88%D0%B0&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%9C%D1%80%D0%B7%D0%BB%D0%B8%D0%B2%D0%B8%D0%BE%D1%82_%D0%BE%D0%B2%D1%87%D0%B0%D1%80&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%A1%D0%B5%D0%BB%D0%B0%D0%BD%D0%B8%D0%BD_%D0%B8_%D0%BE%D1%9F%D0%B0&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%9F%D1%87%D0%B5%D0%BB%D0%B0%D1%82%D0%B0_%D0%BD%D0%B0_%D0%BA%D0%B0%D0%BF%D0%B0%D1%82%D0%B0&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%A2%D0%B0%D1%82%D0%BA%D0%BE_%D0%B8_%D1%81%D0%B8%D0%BD&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%A1%D1%82%D1%80%D0%B0%D1%88%D0%BB%D0%B8%D0%B2%D0%B5%D1%86%D0%BE%D1%82&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%A1%D0%B5%D0%BB%D0%B0%D0%BD%D0%B5%D1%86%D0%BE%D1%82_%D0%B8_%D0%B0%D0%B3%D0%B0%D1%82%D0%B0&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%9F%D1%80%D0%B0%D0%B2%D0%B5%D0%B4%D0%B5%D0%BD_%D0%B0%D1%80%D0%B0%D0%BC%D0%B8%D1%98%D0%B0&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%9B%D0%B0%D0%B6%D0%BB%D0%B8%D0%B2%D0%BE%D1%82%D0%BE_%D0%B7%D0%B4%D1%80%D0%B0%D0%B2%D1%98%D0%B5&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%9C%D1%80%D0%B7%D0%B5%D0%BB%D0%B8%D0%B2%D0%B0%D1%82%D0%B0_%D0%B6%D0%B5%D0%BD%D0%B0&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%9F%D0%BE%D1%83%D0%BA%D0%B0%D1%82%D0%B0_%D0%BD%D0%B0_%D0%B5%D0%B4%D0%B5%D0%BD_%D0%BF%D0%BE%D0%BF&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%9F%D0%B5%D1%98%D0%BE_%D0%98%D1%82%D1%80%D1%83%D0%BC%D0%B0%D0%BD%D0%B5%D1%86_%D0%B8_%D0%9C%D0%B0%D1%80%D0%B8%D1%98%D0%BE%D0%B2%D1%86%D0%B8_%D0%B4%D0%B0%D0%B1%D0%B8%D1%86%D0%B0_%D1%9C%D0%B5_%D0%BA%D1%80%D1%88%D0%B0%D1%82&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%9E%D0%B1%D0%BB%D0%BE%D0%B3_%D0%BF%D0%BE%D0%BC%D0%B5%D1%93%D1%83_%D0%BD%D0%B5%D0%BC%D0%B5%D1%86_%D0%B8_%D1%88%D0%BE%D0%BF&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%9A%D0%BE%D1%98_%D1%83%D0%BA%D1%80%D0%B0%D0%B4%D0%B5_%D1%81%D0%B5%D0%BD%D0%BE%D1%82%D0%BE%2C_%D1%82%D0%BE%D1%98_%D1%81%D0%B8_%D0%B8%D0%BC%D0%B0_%D0%BC%D1%83%D0%B2%D0%B0%D1%82%D0%B0_%D0%BD%D0%B0_%D0%BA%D0%B0%D0%BF%D0%B0%D1%82%D0%B0&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%9C%D1%80%D0%B7%D0%BB%D0%B8%D0%B2%D0%B0%D1%82%D0%B0_%D0%B6%D0%B5%D0%BD%D0%B0&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%9C%D0%B0%D0%B3%D0%B0%D1%80%D0%B5_%D0%B2%D1%98%D0%B0%D0%B2%D0%B0%D1%98%2C_%D0%BC%D0%B0%D0%B3%D0%B0%D1%80%D0%B5_%D0%B1%D0%B0%D1%80%D0%B0%D1%98&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%9C%D0%B0%D1%98%D1%81%D1%82%D0%BE%D1%80%D0%BE%D1%82_%D1%88%D1%82%D0%BE_%D0%B3%D0%BE_%D1%82%D1%83%D1%80%D0%BD%D0%B0%D0%BB_%D0%BE%D1%9F%D0%B0%D0%BA%D0%BE%D1%82&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%98%D1%82%D0%B5%D1%80_%D0%9F%D0%B5%D1%82%D0%B0%D1%80_%D0%BF%D0%BE%D0%B8%D1%82%D0%B5%D1%80_%D0%BE%D0%B4_%D0%9D%D0%B0%D1%81%D1%82%D1%80%D0%B0%D0%B4%D0%B8%D0%BD-%D0%BE%D1%9F%D0%B0&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%93%D0%BB%D1%83%D0%BF%D0%B0%D0%B2%D0%B8%D1%82%D0%B5_%D0%B2%D0%B8%D0%BD%D0%B0%D1%80%D0%B8_%D1%81%D1%82%D0%B5%D0%B1%D0%BB%D0%B5%D0%B2%D1%86%D0%B8&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%83%D0%B0%D0%B2%D0%BE%D0%BB%D0%BE%D1%82_%D0%B8_%D0%A1%D0%BF%D0%B0%D1%81%D0%B5_%D0%BE%D0%B2%D1%87%D0%B0%D1%80%D0%BE%D1%82&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%A2%D1%80%D0%B0%D1%98%D0%BA%D0%BE_%D0%B1%D0%B5%D0%B7_%D0%B3%D0%BB%D0%B0%D0%B2%D0%B0&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%93%D0%BB%D1%83%D0%B2%D0%B0%D1%82%D0%B0_%D0%B1%D0%B0%D0%B1%D0%B0&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%95%D1%93%D1%83%D0%BF%D1%82%D0%B8%D0%BD_%D0%BF%D1%80%D0%BE%D0%B4%D0%B0%D0%B2%D0%B0_%D0%BA%D0%BE%D1%9A&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%96%D0%B5%D0%BD%D0%B0%D1%82%D0%B0_%D1%88%D1%82%D0%BE_%D1%81%D0%B0%D0%BA%D0%B0%D0%BB%D0%B0_%D0%B4%D0%B0_%D0%BC%D0%B5%D1%81%D0%B8_%D0%B7%D0%B5%D0%BB%D0%BD%D0%B8%D0%BA_%D0%B1%D0%B5%D0%B7_%D0%B1%D1%80%D0%B0%D1%88%D0%BD%D0%BE_%D0%B8_%D0%B1%D0%B5%D0%B7_%D0%BC%D0%B0%D1%81&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%9F%D0%B8%D1%98%D0%B0%D0%BD%D0%B8%D0%BE%D1%82_%D0%BF%D0%BE%D0%BF_%D0%B2%D0%BE_%D0%BA%D0%B0%D0%BB%D1%82%D0%B0&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%95%D1%93%D1%83%D0%BF%D1%82%D0%B8%D0%BD%D0%BE%D1%82_%D1%88%D1%82%D0%BE_%D1%81%D0%B8_%D1%98%D0%B0_%D0%BE%D1%82%D0%B5%D0%BF%D0%B0_%D0%B6%D0%B5%D0%BD%D0%B0%D1%82%D0%B0&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%98%D1%82%D0%B0%D1%80_%D0%9F%D0%B5%D1%82%D0%B0%D1%80&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%9C%D1%80%D0%B7%D0%BB%D0%B8%D0%B2%D0%B8%D0%BE%D1%82_%D1%87%D0%BE%D0%B2%D0%B5%D0%BA&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%95%D0%B4%D0%BD%D0%B0_%D0%BC%D0%BB%D0%B0%D0%B4%D0%B0_%D0%BD%D0%B5%D0%B2%D0%B5%D1%81%D1%82%D0%B0_%D1%88%D1%82%D0%BE_%D0%BD%D0%B5_%D1%80%D1%83%D1%87%D0%B0%D0%BB%D0%B0&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%92%D0%BB%D0%B0%D0%B2%D0%BE%D1%82_%D0%B8_%D1%93%D0%B0%D0%B2%D0%BE%D0%BB%D0%BE%D1%82&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%9A%D0%B0%D1%81%D0%B0%D0%BF%D0%BE%D1%82_%D1%81%D0%BE_%D1%80%D0%B0%D0%BD%D0%B5%D1%82%D0%B8%D0%BE%D1%82_%D0%BF%D1%80%D1%81%D1%82&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%91%D1%80%D0%B1%D0%BE%D1%80%D0%BB%D0%B8%D0%B2%D0%B0%D1%82%D0%B0_%D0%B6%D0%B5%D0%BD%D0%B0_%D0%B8_%D1%83%D0%BC%D0%BD%D0%B0%D1%82%D0%B0_%D0%B1%D0%B0%D0%B1%D0%B0&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%9D%D0%B5%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D0%BE%D1%82_%D0%BF%D0%BE%D0%BF&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%9E%D0%B4_%D0%BA%D0%B0%D0%BC%D1%87%D0%B8%D1%9A%D0%B0_%D0%BC%D0%B0%D0%BD%D1%9F%D0%B0&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%83%D0%B0%D0%BE%D0%BB%D0%BE%D1%82_%D0%B4%D0%B0%D1%81%D0%BA%D0%B0%D0%BB&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%9C%D0%BE%D0%BC%D1%87%D0%B5%D1%82%D0%BE_%D0%90%D0%BD%D0%B4%D1%80%D0%B5%D1%98%D0%B0_%D1%88%D1%82%D0%BE_%D1%98%D0%B0%D0%B4%D0%B5%D0%BB%D0%BE_%D0%BC%D0%BD%D0%BE%D0%B3%D1%83_%D0%BB%D0%B5%D0%B1&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%9C%D0%B0%D1%98%D0%BC%D1%83%D0%BD%D0%BE%D1%82_%D0%B8_%D0%B0%D1%80%D0%B0%D0%BC%D0%B8%D1%98%D0%B0%D1%82%D0%B0&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%9F%D1%80%D0%B2%D0%BE%D1%82%D0%BE_%D0%BE%D1%82%D0%BF%D0%BB%D0%B0%D1%82%D1%83%D0%B5%D1%9A%D0%B5_%D0%98%D1%82%D0%B0%D1%80%D0%BF%D0%B5%D1%82%D1%80%D0%BE%D0%B2%D0%BE&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%92%D1%82%D0%BE%D1%80%D0%BE%D1%82%D0%BE_%D0%BE%D1%82%D0%BF%D0%BB%D0%B0%D1%82%D1%83%D0%B5%D1%9A%D0%B5_%D0%98%D1%82%D0%B0%D1%80%D0%BF%D0%B5%D1%82%D1%80%D0%BE%D0%B2%D0%BE&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%91%D1%80%D0%B0%D0%B2%D0%BE%D1%82_%D1%81%D0%BE_%D0%BF%D0%BE%D0%B7%D0%BB%D0%B0%D1%82%D0%B5%D0%BD%D0%B8_%D1%80%D0%BE%D0%B3%D0%BE%D0%B2%D0%B8&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%A1%D0%B2%D0%B5%D0%BA%D0%BE%D1%80%2C_%D1%81%D0%B2%D0%B5%D0%BA%D1%80%D0%B2%D0%B0_%D0%B8_%D1%81%D0%BD%D0%B0%D0%B0&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%94%D0%B2%D0%B0%D1%98%D1%86%D0%B0_%D0%BB%D0%B0%D0%B6%D0%BE%D0%B8_%E2%80%94_%D0%BE%D1%80%D1%82%D0%B0%D1%86%D0%B8&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%A1%D0%BB%D1%83%D1%87%D0%B0%D1%98%D0%BD%D0%BE_%D0%BE%D0%B1%D0%BE%D0%B3%D0%B0%D1%82%D1%83%D0%B5%D1%9A%D0%B5&action=raw"
+      ],
+      "replace": [
+        [
+          "\\{\\{Квалитет[^}]*\\}\\}",
+          ""
+        ],
+        [
+          "\\{\\{(?:ЈС|PD|Автор-ЈС)[^}]*\\}\\}",
+          "@@END@@"
+        ],
+        [
+          "\\{\\{Заглавје.*?\\|\\s*заглавје\\s*=\\s*([^|]*?)\\s*\\|.*?\\|\\s*текст\\s*=\\s*",
+          "\\1\n\n"
+        ],
+        [
+          "\\}\\}[\\s\\S]*?@@END@@",
+          ""
+        ],
+        [
+          "@@END@@",
+          ""
+        ],
+        [
+          "</?poem>",
+          ""
+        ],
+        [
+          "^\\}\\}$",
+          ""
+        ],
+        [
+          "\\}\\}\\s*$",
+          ""
+        ],
+        [
+          "\\[\\[Категорија:[^\\]]*\\]\\]",
+          ""
+        ],
+        [
+          "\\[\\[[a-z-]+:[^\\]]*\\]\\]",
+          ""
+        ],
+        [
+          "\\[\\[(?:[^|\\]]*\\|)?([^\\]]*)\\]\\]",
+          "\\1"
+        ],
+        [
+          "'''?",
+          ""
+        ],
+        [
+          "<br\\s*/?>",
+          " "
+        ],
+        [
+          "наspe",
+          "наспе"
+        ],
+        [
+          "Haspe",
+          "Наспе"
+        ],
+        [
+          "a",
+          "а"
+        ],
+        [
+          "c",
+          "с"
+        ],
+        [
+          "e",
+          "е"
+        ],
+        [
+          "o",
+          "о"
+        ],
+        [
+          "p",
+          "р"
+        ],
+        [
+          "x",
+          "х"
+        ],
+        [
+          "y",
+          "у"
+        ],
+        [
+          "j",
+          "ј"
+        ],
+        [
+          "s",
+          "с"
+        ],
+        [
+          "A",
+          "А"
+        ],
+        [
+          "B",
+          "В"
+        ],
+        [
+          "C",
+          "С"
+        ],
+        [
+          "E",
+          "Е"
+        ],
+        [
+          "H",
+          "Н"
+        ],
+        [
+          "K",
+          "К"
+        ],
+        [
+          "M",
+          "М"
+        ],
+        [
+          "O",
+          "О"
+        ],
+        [
+          "P",
+          "Р"
+        ],
+        [
+          "T",
+          "Т"
+        ],
+        [
+          "X",
+          "Х"
+        ],
+        [
+          "J",
+          "Ј"
+        ],
+        [
+          "à",
+          "а"
+        ],
+        [
+          " ",
+          " "
+        ],
+        [
+          "([.!?:…“\"])\\s+([—–]) (?=[А-ЯЀ-ЏЅЈЉЊЌЃ])",
+          "\\1\n\n— "
+        ],
+        [
+          "^[—–] ",
+          "— "
+        ],
+        [
+          "  +",
+          " "
+        ],
+        [
+          "\\s*\\*+\\)+",
+          ""
+        ],
+        [
+          "\\*\\(\\d+\\)",
+          ""
+        ],
+        [
+          "\\*+(?=[.,;:!?])",
+          ""
+        ],
+        [
+          "^\\*\\s*\\*?\\s*(Втора верзија)",
+          "\\1"
+        ],
+        [
+          "\\s?\\[[^\\]\\n]{4,40}\\]",
+          ""
+        ],
+        [
+          "\\s?\\[(\\w{1,3})\\]",
+          "\\1"
+        ],
+        [
+          "(?<=\\S)\\*+(?=\\s|$)",
+          ""
+        ],
+        [
+          "[ \\t]+\\*+[ \\t]*$",
+          ""
+        ],
+        [
+          "^ +| +$",
+          ""
+        ],
+        [
+          "^Двајца верни пријатели\\n\\nАднаш адин човек",
+          "Л’жливото пријателство\n\nАднаш адин човек"
+        ]
+      ],
+      "append": "Извор: Викиизвор (https://mk.wikisource.org/wiki/Категорија:Македонски_народни_приказни). Делото е во јавна сопственост."
+    },
+    {
+      "id": "mk-legendi",
+      "level": "B1",
+      "title": "Легенди и преданија",
+      "author": "Македонски народни приказни",
+      "summary": "Macedonian legends and folk beliefs: how the sun, the stars, wolves and bears came to be, saints among the poor, Prince Marko's lost strength and how Demir Kapija got its name.",
+      "url": "https://mk.wikisource.org/wiki/Категорија:Македонски_народни_приказни",
+      "license": "Public domain",
+      "tags": [
+        "legends",
+        "short stories"
+      ],
+      "source": "url",
+      "format": "text",
+      "text_urls": [
+        "https://mk.wikisource.org/w/index.php?title=%D0%9A%D0%B0%D0%BA%D0%BE_%D1%81%D1%82%D0%B0%D0%BD%D0%B0%D0%BB%D0%B0_%D0%94%D0%B5%D0%BC%D0%B8%D1%80_%D0%9A%D0%B0%D0%BF%D0%B8%D1%98%D0%B0&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%A1%D0%B2%D0%B5%D1%82%D0%B8_%D0%9D%D0%B0%D1%83%D0%BC_%D0%B8_%D0%BC%D0%B5%D1%87%D0%BA%D0%B0%D1%82%D0%B0&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%9A%D0%B0%D0%BA%D0%BE_%D0%B5_%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%B4%D0%B5%D0%BD_%D0%B2%D0%BE%D0%BB%D0%BA%D0%BE%D1%82&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%97%D0%B0_%D0%B2%D0%BE%D0%BB%D0%BA%D0%BE%D1%82&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%9A%D0%B0%D0%BA%D0%BE_%D1%98%D0%B0_%D0%B7%D0%B0%D0%B3%D1%83%D0%B1%D0%B8%D0%BB_%D0%9A%D1%80%D0%B0%D0%BB%D0%B5_%D0%9C%D0%B0%D1%80%D0%BA%D0%BE_%D1%81%D0%B8%D0%BB%D0%B0%D1%82%D0%B0&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%9F%D0%BE%D1%82%D0%B5%D0%BA%D0%BB%D0%BE%D1%82%D0%BE_%D0%BD%D0%B0_%D0%BC%D0%B5%D1%87%D0%BA%D0%B8%D1%82%D0%B5&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%A6%D0%B0%D1%80_%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D0%B0%D1%80&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%9A%D0%BE%D1%80%D0%B0%D0%B1-%D0%BF%D0%BB%D0%B0%D0%BD%D0%B8%D0%BD%D0%B0%2C_%D0%9A%D1%80%D1%87%D0%B8%D0%BD%2C_%D0%91%D0%B8%D1%81%D1%82%D1%80%D0%B0%2C_%D0%A8%D0%B0%D1%80_%D0%B8_%D0%9F%D0%B5%D1%81%D0%B0%D0%BA&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%94%D0%B5%D0%B4%D0%BE_%D0%93%D0%BE%D1%81%D0%BF%D0%BE%D0%B4_%D0%B8_%D0%BE%D0%B2%D1%87%D0%B0%D1%80%D0%BE%D1%82&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%A1%D0%B2%D0%B5%D1%82%D0%B8_%D0%A1%D0%BF%D0%B8%D1%80%D0%B8%D0%B4%D0%BE%D0%BD_%D0%B8_%D1%81%D0%B8%D1%80%D0%BE%D0%BC%D0%B0%D1%98%D0%BE%D1%82&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%A2%D1%80%D0%B8%D1%82%D0%B5_%D0%BA%D0%B0%D0%BC%D0%B5%D1%9A%D0%B0_%D0%BE%D0%B4_%D0%9C%D0%B0%D1%80%D0%BA%D0%B0_%D0%9A%D1%80%D0%B0%D0%BB%D0%B5%D1%82%D0%B0&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%92%D0%B5%D1%88%D1%82%D0%B8%D1%86%D0%B8&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%91%D1%80%D0%B5%D1%88%D0%BA%D0%BE_%D0%BC%D0%B0%D0%BA%D0%B5%D0%B4%D0%BE%D0%BD%D1%81%D0%BA%D0%B8_%D1%86%D0%B0%D1%80&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%9C%D0%B0%D1%80%D0%BA%D0%BE_%D0%9A%D1%80%D0%B0%D0%BB%D0%B5_%D0%BD%D0%B0_%D0%A5%D0%B8%D1%81%D0%B0%D1%80%D0%BE%D1%82_%D0%B2%D0%BE_%D0%A8%D1%82%D0%B8%D0%BF&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%8F%D0%B0%D0%BC%D0%B8%D1%98%D0%B0%D1%82%D0%B0_%D0%A1%D1%83%D0%BB%D0%B5%D1%98%D0%BC%D0%B0%D0%BD%D0%B8%D0%B5&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%9F%D1%80%D0%B5%D0%BC%D1%83%D0%B4%D1%80%D0%B8_%D0%A1%D0%BE%D0%BB%D0%BE%D0%BC%D0%BE%D0%BD_%D0%B2_%D0%BC%D0%BE%D1%80%D0%B5&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%A7%D0%BE%D0%B2%D0%B5%D0%BA%D0%BE%D1%82_%D1%88%D1%82%D0%BE_%D0%BD%D0%B0spe_%D0%B2%D0%BE_%D1%80%D0%B0%D1%98%D0%BE%D1%82_%D0%B8_%D0%B2%D0%BE_%D0%B2%D0%B5%D1%87%D0%BD%D0%B0%D1%82%D0%B0&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%9D%D0%B5%D0%B1%D0%B5%D1%81%D0%BD%D0%B8%D1%82%D0%B5_%D1%81%D0%B2%D0%B5%D1%82%D0%B8%D0%BB%D0%B0&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%94%D0%B5%D0%B4%D0%BE_%D0%9D%D0%BE%D1%98%D0%BE_%D0%BA%D0%BE%D0%B3%D0%B0_%D1%81%D0%B5_%D0%BE%D0%BF%D0%B8%D0%BB_%D1%81%D0%BE_%D0%B2%D0%B8%D0%BD%D0%BE&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%9F%D0%BE%D1%82%D0%B5%D0%BA%D0%BB%D0%BE%D1%82%D0%BE_%D0%BD%D0%B0_%D0%BA%D1%83%D0%BA%D0%B0%D0%B2%D0%B8%D1%86%D0%B0%D1%82%D0%B0_%D0%B8_%D0%BA%D1%83%D0%BC%D1%80%D0%B8%D1%98%D0%B0%D1%82%D0%B0&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%9A%D0%B0%D0%BA%D0%BE_%D1%81%D0%B5_%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%B4%D0%B5%D0%BD%D0%B8_%D1%81%D0%BE%D0%BD%D1%86%D0%B5%D1%82%D0%BE_%D0%B8_%D1%95%D0%B2%D0%B5%D0%B7%D0%B4%D0%B8%D1%82%D0%B5&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%97%D0%BC%D0%B5%D1%98%D0%BE%D1%82_%D0%BE%D0%B4_%D0%BF%D0%BB%D0%B0%D0%BD%D0%B8%D0%BD%D0%B0%D1%82%D0%B0_%D0%9F%D0%B5%D0%BB%D0%B8%D1%81%D1%82%D0%B5%D1%80&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%93%D0%BE%D1%81%D0%BF%D0%BE%D0%B4_%D0%BA%D0%BE%D0%B3%D0%B0_%D0%B3%D0%B8_%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%B2%D0%B0%D1%88%D0%B5_%D0%BB%D1%83%D1%93%D0%B5%D1%82%D0%BE&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%93%D0%BE%D1%81%D0%BF%D0%BE%D0%B4_%D0%B3%D0%BE_%D0%B8%D1%81%D0%BF%D0%B0%D0%B4%D0%B8_%D0%90%D0%B4%D0%B0%D0%BC%D0%B0_%D0%BE%D0%B4_%D1%80%D0%B0%D1%98%D0%BE%D1%82&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%9A%D1%83%D0%BB%D0%B0%D1%82%D0%B0_%D0%92%D0%B0%D0%B2%D0%B8%D0%BB%D0%BE%D0%BD%D1%81%D0%BA%D0%B0&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%97%D0%B5%D1%80%D0%B7%D0%B5%D0%B2%D1%83%D0%BB%D0%BE%D1%82_%D0%B8%D1%81%D1%82%D0%B5%D1%80%D0%B0%D0%BD_%D0%BE%D0%B4_%D1%80%D0%B0%D1%98%D0%BE%D1%82&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%9F%D1%80%D0%BE%D0%BA%D0%BE%D0%BB%D0%BD%D0%B0%D1%82%D0%B8%D1%82%D0%B5_%D0%B4%D1%80%D0%B2%D1%98%D0%B0&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%A1%D0%B5%D0%BB%D0%BE_%D0%97%D1%80%D0%B7%D0%B5_%D0%B8_%D0%97%D0%BC%D0%B5%D0%BE%D0%B5%D1%86&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%9B%D0%B8%D1%81%D1%82%D0%BE%D1%82_%D0%BE%D0%B4_%D0%BF%D1%80%D0%B0%D0%B2%D0%B5%D0%B4%D0%BD%D0%B8%D0%BA%D0%BE%D1%82&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%A1%D0%B5%D0%BB%D0%B0%D0%BD%D0%B8%D0%BD%2C_%D0%A0%D0%B8%D1%81%D1%82%D0%BE%D1%81%2C_%D0%A1%D0%B2%D0%B5%D1%82%D0%B8_%D0%9F%D0%B5%D1%82%D0%B0%D1%80_%D0%B8_%D0%90%D1%80%D0%B0%D0%BD%D1%93%D0%B5%D0%BB_%D0%9C%D0%B8%D1%85%D0%B0%D0%B8%D0%BB&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%90%D0%B4%D0%B0%D0%BC_%D0%B8_%D0%95%D0%B2%D0%B0_%D0%B8%D1%81%D0%BF%D0%B0%D0%B4%D0%B5%D0%BD%D0%B8_%D0%BE%D0%B4_%D1%80%D0%B0%D1%98&action=raw"
+      ],
+      "replace": [
+        [
+          "\\{\\{Квалитет[^}]*\\}\\}",
+          ""
+        ],
+        [
+          "\\{\\{(?:ЈС|PD|Автор-ЈС)[^}]*\\}\\}",
+          "@@END@@"
+        ],
+        [
+          "\\{\\{Заглавје.*?\\|\\s*заглавје\\s*=\\s*([^|]*?)\\s*\\|.*?\\|\\s*текст\\s*=\\s*",
+          "\\1\n\n"
+        ],
+        [
+          "\\}\\}[\\s\\S]*?@@END@@",
+          ""
+        ],
+        [
+          "@@END@@",
+          ""
+        ],
+        [
+          "</?poem>",
+          ""
+        ],
+        [
+          "^\\}\\}$",
+          ""
+        ],
+        [
+          "\\}\\}\\s*$",
+          ""
+        ],
+        [
+          "\\[\\[Категорија:[^\\]]*\\]\\]",
+          ""
+        ],
+        [
+          "\\[\\[[a-z-]+:[^\\]]*\\]\\]",
+          ""
+        ],
+        [
+          "\\[\\[(?:[^|\\]]*\\|)?([^\\]]*)\\]\\]",
+          "\\1"
+        ],
+        [
+          "'''?",
+          ""
+        ],
+        [
+          "<br\\s*/?>",
+          " "
+        ],
+        [
+          "наspe",
+          "наспе"
+        ],
+        [
+          "Haspe",
+          "Наспе"
+        ],
+        [
+          "a",
+          "а"
+        ],
+        [
+          "c",
+          "с"
+        ],
+        [
+          "e",
+          "е"
+        ],
+        [
+          "o",
+          "о"
+        ],
+        [
+          "p",
+          "р"
+        ],
+        [
+          "x",
+          "х"
+        ],
+        [
+          "y",
+          "у"
+        ],
+        [
+          "j",
+          "ј"
+        ],
+        [
+          "s",
+          "с"
+        ],
+        [
+          "A",
+          "А"
+        ],
+        [
+          "B",
+          "В"
+        ],
+        [
+          "C",
+          "С"
+        ],
+        [
+          "E",
+          "Е"
+        ],
+        [
+          "H",
+          "Н"
+        ],
+        [
+          "K",
+          "К"
+        ],
+        [
+          "M",
+          "М"
+        ],
+        [
+          "O",
+          "О"
+        ],
+        [
+          "P",
+          "Р"
+        ],
+        [
+          "T",
+          "Т"
+        ],
+        [
+          "X",
+          "Х"
+        ],
+        [
+          "J",
+          "Ј"
+        ],
+        [
+          "à",
+          "а"
+        ],
+        [
+          " ",
+          " "
+        ],
+        [
+          "([.!?:…“\"])\\s+([—–]) (?=[А-ЯЀ-ЏЅЈЉЊЌЃ])",
+          "\\1\n\n— "
+        ],
+        [
+          "^[—–] ",
+          "— "
+        ],
+        [
+          "  +",
+          " "
+        ],
+        [
+          "\\s*\\*+\\)+",
+          ""
+        ],
+        [
+          "\\*\\(\\d+\\)",
+          ""
+        ],
+        [
+          "\\*+(?=[.,;:!?])",
+          ""
+        ],
+        [
+          "^\\*\\s*\\*?\\s*(Втора верзија)",
+          "\\1"
+        ],
+        [
+          "\\s?\\[[^\\]\\n]{4,40}\\]",
+          ""
+        ],
+        [
+          "\\s?\\[(\\w{1,3})\\]",
+          "\\1"
+        ],
+        [
+          "(?<=\\S)\\*+(?=\\s|$)",
+          ""
+        ],
+        [
+          "[ \\t]+\\*+[ \\t]*$",
+          ""
+        ],
+        [
+          "^ +| +$",
+          ""
+        ],
+        [
+          "^Двајца верни пријатели\\n\\nАднаш адин човек",
+          "Л’жливото пријателство\n\nАднаш адин човек"
+        ]
+      ],
+      "append": "Извор: Викиизвор (https://mk.wikisource.org/wiki/Категорија:Македонски_народни_приказни). Делото е во јавна сопственост."
+    },
+    {
+      "id": "mk-lisica-stoumnica",
+      "level": "B1",
+      "title": "Лисицата стоумница",
+      "author": "Македонски народни приказни",
+      "summary": "Longer Macedonian animal tales: the hundred-minded fox and the badger, the cat on pilgrimage, the owl who taught a king, and the donkeys and their saddler.",
+      "url": "https://mk.wikisource.org/wiki/Категорија:Македонски_народни_приказни",
+      "license": "Public domain",
+      "tags": [
+        "fables",
+        "animals",
+        "story"
+      ],
+      "source": "url",
+      "format": "text",
+      "text_urls": [
+        "https://mk.wikisource.org/w/index.php?title=%D0%90%D1%80%D1%81%D0%BB%D0%B0%D0%BD%D0%BE%D1%82%2C_%D0%BC%D0%B0%D1%87%D0%BE%D1%80%D0%BE%D1%82_%D0%B8_%D0%BC%D0%B0%D1%87%D0%BE%D1%80%D1%87%D0%B5%D1%82%D0%BE&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%9F%D0%B5%D1%82%D0%B5%D0%BB%D0%BE%D1%82_%D0%B8_%D1%81%D0%BE%D0%BD%D1%86%D0%B5%D1%82%D0%BE&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%94%D1%80%D0%B0%D0%BD_%D0%BF%D1%80%D1%87%D0%BA%D0%BE%2C_%D0%BD%D0%B5%D0%B4%D0%BE%D0%B4%D1%80%D0%B0%D0%BD%2C_%D0%BB%D0%B8%D1%81%D0%B8%D1%86%D0%B0_%D0%B8_%D0%B1%D1%83%D0%BC%D0%B1%D0%B0%D1%80&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%91%D1%83%D0%B2%D0%BE%D1%82_%D0%B2%D1%80%D0%B0%D0%B7%D1%83%D0%BC%D0%B8%D0%BB_%D0%B5%D0%B4%D0%B5%D0%BD_%D1%86%D0%B0%D1%80&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%9C%D0%B0%D0%B3%D0%B0%D1%80%D0%B8%D1%9A%D0%B0%D1%82%D0%B0_%D0%B8_%D1%81%D0%B0%D0%BC%D0%B0%D1%80%D1%9F%D0%B8%D1%98%D0%B0%D1%82%D0%B0&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%92%D0%BE%D0%BB%D0%BA%D0%BE%D1%82_%D0%B8_%D1%87%D0%B0%D0%BA%D0%B0%D0%BB%D0%BE%D1%82&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%90%D1%80%D1%81%D0%BB%D0%B0%D0%BD%D0%BE_%D1%88%D1%82%D0%BE_%D0%BC%D1%83_%27%D0%B8_%D0%BF%D1%80%D0%B5%D0%BD%D0%B5%D1%81%D0%B5_%D0%BC%D0%B0%D0%B3%D0%B0%D1%80%D0%B8%D1%9A%D0%B0%D1%82%D0%B0_%D0%BD%D0%B0_%D0%B4%D1%80%D0%B2%D0%B0%D1%80%D0%BE_%D0%BF%D1%80%D0%B5%D0%BA%D1%83_%D1%80%D0%B5%D0%BA%D0%B0&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%A1%D0%B0%D0%BC%D0%BE_%D0%BC%D0%B5%D1%81%D0%BE_%D0%B4%D0%BE%D0%BC%D0%B0_%D0%B4%D0%BE%D1%88%D0%BB%D0%BE&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%9B%D0%B8%D1%81%D0%B8%D1%86%D0%B0%D1%82%D0%B0_%D1%81%D1%82%D0%BE%D1%83%D0%BC%D0%BD%D0%B8%D1%86%D0%B0_%D0%B8_%D1%98%D0%B0%D0%B7%D0%BE%D0%B2%D0%B5%D1%86%D0%BE%D1%82_%D0%B4%D0%B2%D0%BE%D1%83%D0%BC%D0%BD%D0%B8%D0%BA&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%9C%D0%B0%D1%87%D0%BE%D1%80%D0%BE%D1%82_%D0%B0%D1%9F%D0%B8%D1%98%D0%B0_%D0%B8_%D0%BA%D0%B0%D0%BB%D1%83%D0%B3%D0%B5%D1%80&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%9B%D0%B8%D1%81%D0%B8%D1%86%D0%B0%D1%82%D0%B0_%D0%B8_%D0%B2%D0%BE%D0%B4%D0%B5%D0%BD%D0%B8%D1%87%D0%B0%D1%80%D0%BE%D1%82&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%9B%D0%B8%D1%81%D0%B8%D1%86%D0%B0%D1%82%D0%B0%2C_%D0%BF%D0%B5%D1%82%D0%BB%D0%B5%D1%82%D0%BE_%D0%B8_%D0%BF%D1%83%D0%BF%D1%83%D0%BD%D0%B5%D1%86%D0%BE%D1%82&action=raw"
+      ],
+      "replace": [
+        [
+          "\\{\\{Квалитет[^}]*\\}\\}",
+          ""
+        ],
+        [
+          "\\{\\{(?:ЈС|PD|Автор-ЈС)[^}]*\\}\\}",
+          "@@END@@"
+        ],
+        [
+          "\\{\\{Заглавје.*?\\|\\s*заглавје\\s*=\\s*([^|]*?)\\s*\\|.*?\\|\\s*текст\\s*=\\s*",
+          "\\1\n\n"
+        ],
+        [
+          "\\}\\}[\\s\\S]*?@@END@@",
+          ""
+        ],
+        [
+          "@@END@@",
+          ""
+        ],
+        [
+          "</?poem>",
+          ""
+        ],
+        [
+          "^\\}\\}$",
+          ""
+        ],
+        [
+          "\\}\\}\\s*$",
+          ""
+        ],
+        [
+          "\\[\\[Категорија:[^\\]]*\\]\\]",
+          ""
+        ],
+        [
+          "\\[\\[[a-z-]+:[^\\]]*\\]\\]",
+          ""
+        ],
+        [
+          "\\[\\[(?:[^|\\]]*\\|)?([^\\]]*)\\]\\]",
+          "\\1"
+        ],
+        [
+          "'''?",
+          ""
+        ],
+        [
+          "<br\\s*/?>",
+          " "
+        ],
+        [
+          "наspe",
+          "наспе"
+        ],
+        [
+          "Haspe",
+          "Наспе"
+        ],
+        [
+          "a",
+          "а"
+        ],
+        [
+          "c",
+          "с"
+        ],
+        [
+          "e",
+          "е"
+        ],
+        [
+          "o",
+          "о"
+        ],
+        [
+          "p",
+          "р"
+        ],
+        [
+          "x",
+          "х"
+        ],
+        [
+          "y",
+          "у"
+        ],
+        [
+          "j",
+          "ј"
+        ],
+        [
+          "s",
+          "с"
+        ],
+        [
+          "A",
+          "А"
+        ],
+        [
+          "B",
+          "В"
+        ],
+        [
+          "C",
+          "С"
+        ],
+        [
+          "E",
+          "Е"
+        ],
+        [
+          "H",
+          "Н"
+        ],
+        [
+          "K",
+          "К"
+        ],
+        [
+          "M",
+          "М"
+        ],
+        [
+          "O",
+          "О"
+        ],
+        [
+          "P",
+          "Р"
+        ],
+        [
+          "T",
+          "Т"
+        ],
+        [
+          "X",
+          "Х"
+        ],
+        [
+          "J",
+          "Ј"
+        ],
+        [
+          "à",
+          "а"
+        ],
+        [
+          " ",
+          " "
+        ],
+        [
+          "([.!?:…“\"])\\s+([—–]) (?=[А-ЯЀ-ЏЅЈЉЊЌЃ])",
+          "\\1\n\n— "
+        ],
+        [
+          "^[—–] ",
+          "— "
+        ],
+        [
+          "  +",
+          " "
+        ],
+        [
+          "\\s*\\*+\\)+",
+          ""
+        ],
+        [
+          "\\*\\(\\d+\\)",
+          ""
+        ],
+        [
+          "\\*+(?=[.,;:!?])",
+          ""
+        ],
+        [
+          "^\\*\\s*\\*?\\s*(Втора верзија)",
+          "\\1"
+        ],
+        [
+          "\\s?\\[[^\\]\\n]{4,40}\\]",
+          ""
+        ],
+        [
+          "\\s?\\[(\\w{1,3})\\]",
+          "\\1"
+        ],
+        [
+          "(?<=\\S)\\*+(?=\\s|$)",
+          ""
+        ],
+        [
+          "[ \\t]+\\*+[ \\t]*$",
+          ""
+        ],
+        [
+          "^ +| +$",
+          ""
+        ],
+        [
+          "^Двајца верни пријатели\\n\\nАднаш адин човек",
+          "Л’жливото пријателство\n\nАднаш адин човек"
+        ]
+      ],
+      "append": "Извор: Викиизвор (https://mk.wikisource.org/wiki/Категорија:Македонски_народни_приказни). Делото е во јавна сопственост."
+    },
+    {
+      "id": "mk-zivotni-prikazni",
+      "level": "B2",
+      "title": "Приказни од животот",
+      "author": "Македонски народни приказни",
+      "summary": "Realistic Macedonian folk tales of false friends, clever girls, kings and old ploughmen, and the old custom of leaving the elderly on the mountain.",
+      "url": "https://mk.wikisource.org/wiki/Категорија:Македонски_народни_приказни",
+      "license": "Public domain",
+      "tags": [
+        "short stories",
+        "story"
+      ],
+      "source": "url",
+      "format": "text",
+      "text_urls": [
+        "https://mk.wikisource.org/w/index.php?title=%D0%9B%E2%80%99%D0%B6%D0%BB%D0%B8%D0%B2%D0%BE%D1%82%D0%BE_%D0%BF%D1%80%D0%B8%D1%98%D0%B0%D1%82%D0%B5%D0%BB%D1%81%D1%82%D0%B2%D0%BE&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%9A%D0%BE%D1%87%D0%B8%D1%9F%D0%B8%D1%98%D0%B0%D1%82%D0%B0_%D0%B8_%D1%81%D0%B5%D0%BB%D0%B0%D0%BD%D0%B8%D0%BD%D0%BE%D1%82&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%9C%D1%80%D0%B7%D0%BB%D0%B8%D0%B2%D0%BE%D1%81%D1%82%D0%B0_%D0%BD%D0%BE%D1%81%D0%B8_%D0%B3%D0%BB%D0%B0%D0%B4%D0%BE%D1%81%D1%82&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%91%D0%B0%D0%BA%D0%BD%D1%83%D0%B5%D1%9A%D0%B5_%D0%BF%D0%BE%D0%BF%D1%81%D0%BA%D0%B0_%D0%BD%D0%BE%D0%B3%D0%B0_%D0%B2%D0%BE_%D1%81%D1%82%D0%B0%D1%80%D0%BE_%D0%B2%D1%80%D0%B5%D0%BC%D0%B5&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%94%D0%B2%D0%B0%D1%98%D1%86%D0%B0_%D0%B1%D1%80%D0%B0%D1%9C%D0%B0_%D0%BD%D0%B0_%D1%82%D1%83%D1%93%D0%B8%D0%BD%D0%B0&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%94%D0%B2%D0%B0%D1%98%D1%86%D0%B0_%D0%B2%D0%B5%D1%80%D0%BD%D0%B8_%D0%BF%D1%80%D0%B8%D1%98%D0%B0%D1%82%D0%B5%D0%BB%D0%B8&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%9F%D0%BB%D0%B0%D1%82%D0%B0_%D1%81%D0%BF%D0%BE%D1%80%D0%B5%D0%B4_%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0%D1%82%D0%B0&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%9F%D1%80%D0%BE%D1%98%D0%BE_%D1%9C%D0%B5_%D0%BE%D1%80%D0%B0%2C_%D0%A0%D1%83%D1%88%D0%B8%D0%B4-%D0%B0%D0%B3%D0%B0_%D1%9C%D0%B5_%D1%98%D0%B0%D0%B4%D0%B5&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%9C%D0%B0%D0%B6%D0%BE%D1%82_%D1%81%D0%BE_%D0%BC%D0%B5%D1%80%D0%B0%D0%BA%D0%BE%D1%82_%D0%B8_%D0%B6%D0%B5%D0%BD%D0%B0%D1%82%D0%B0_%D1%81%D0%BE_%D0%BA%D0%B0%D0%B4%D0%B0%D0%BD%D0%BB%D0%B0%D0%BA%D0%BE%D1%82&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%A2%D1%80%D0%BE%D1%98%D1%86%D0%B0_%D0%B0%D1%80%D0%B0%D0%BC%D0%B8%D0%B8_%D0%B8_%D0%BC%D0%BB%D0%B0%D0%B4%D0%B0_%D0%BD%D0%B5%D0%B2%D0%B5%D1%81%D1%82%D0%B0&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%9E%D0%B4%D0%B2%D1%80%D0%B7%D0%B8_%D0%BC%D0%B5_%D0%BE%D0%B4_%D1%82%D0%BE%D1%98_%D0%BA%D0%BE%D0%BB%D0%B5%D1%86%2C_%D0%BF%D0%B0_%D0%B2%D1%80%D0%B7%D0%B8_%D0%BC%D0%B5_%D0%BD%D0%B0_%D0%BE%D0%BD%D0%BE%D1%98&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%9C%D1%83_%D1%81%D0%B5_%D1%80%D0%B0%D1%81%D0%B8%D0%BF%D0%B0%D0%BB_%D0%BC%D0%B5%D1%80%D0%B0%D0%BA%D0%BE%D1%82_%D0%B2%D0%BE_%D0%9C%D0%B0%D1%80%D0%B8%D1%98%D0%BE%D0%B2%D0%BE&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%9A%D1%83%D0%BC%D0%B5%D0%BD%D1%9F%D0%B8%D1%98%D0%B0%D1%82%D0%B0_%D1%88%D1%82%D0%BE_%D1%81%D0%B8_%D1%81%D0%BA%D1%80%D1%88%D0%B8%D0%BB_%D0%BD%D0%BE%D0%B3%D0%B0%D1%82%D0%B0&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%9A%D0%B0%D0%BB%D1%83%D0%B3%D0%B5%D1%80%D0%B8%D1%82%D0%B5_%D1%81%D0%BE_%D1%87%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D1%82%D0%B5&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%A6%D0%B0%D1%80%D0%BE%D1%82_%D1%88%D1%82%D0%BE_%D1%81%D0%B0%D0%BA%D0%B0%D0%BB_%D0%B4%D0%B0_%D0%BD%D0%B5%D0%BC%D0%B0_%D0%BC%D0%B5%D0%B0%D0%BD%D0%B8&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%A0%D0%B0%D0%BD%D0%B8_%D0%B4%D1%83%D1%88%D0%B0_%D0%B4%D0%B0_%D1%82%D0%B5_%D1%81%D0%BB%D1%83%D1%88%D0%B0&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%94%D0%B5%D1%82%D0%B5%D1%82%D0%BE_%D0%B8_%D0%BC%D0%B0%D1%87%D0%BA%D0%B0%D1%82%D0%B0&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%A3%D1%87%D0%B5%D0%BD%D0%B8%D0%BE%D1%82_%D1%81%D0%B8%D0%BD_%D0%B8_%D0%BD%D0%B5%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D0%BE%D1%82_%D1%82%D0%B0%D1%82%D0%BA%D0%BE&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%91%D0%BE%D0%B3%D0%B0%D1%82%D0%BE%D1%82%D0%BE_%D0%BC%D0%BE%D0%BC%D1%87%D0%B5_%D1%81%D0%BE_%D0%B5%D0%B4%D0%BD%D0%BE_%D0%BE%D0%BA%D0%BE_%D0%B8_%D0%BF%D0%BE%D0%BF%D0%BE%D0%B2%D0%B0%D1%82%D0%B0_%D1%9C%D0%B5%D1%80%D0%BA%D0%B0&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%9F%D1%80%D0%BE%D1%81%D1%82%D0%B8%D0%BE%D1%82_%D1%87%D0%BE%D0%B2%D0%B5%D0%BA_%D0%B8_%D1%81%D0%B2%D0%B5%D1%82%D0%B8_%D0%9D%D0%B8%D0%BA%D0%BE%D0%BB%D0%B0&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%A3%D0%BC%D0%BD%D0%B0%D1%82%D0%B0_%D0%B4%D0%B5%D0%B2%D0%BE%D1%98%D0%BA%D0%B0&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%9B%D0%BE%D1%88%D0%B0%D1%82%D0%B0_%D1%81%D0%BD%D0%B0%D0%B0&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%A6%D0%B0%D1%80%D0%BE%D1%82_%D0%B8_%D1%81%D1%82%D0%B0%D1%80%D0%B8%D0%BE%D1%82_%D1%88%D1%82%D0%BE_%D0%BE%D1%80%D0%B0%D1%88%D0%B5&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%A2%D1%80%D0%B8_%D0%B4%D0%B5%D0%B2%D0%BE%D1%98%D0%BA%D0%B8_%D0%B8_%D1%86%D0%B0%D1%80%D0%BE%D1%82&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%9F%D0%BE%D1%81%D0%BD%D0%B8%D0%BA_%D0%B8_%D0%B2%D0%B4%D0%BE%D0%B2%D0%B8%D1%86%D0%B0_%D0%BF%D1%80%D0%B0%D0%B2%D0%B5%D0%B4%D0%BD%D0%B8%D1%86%D0%B0&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%93%D0%BE%D1%81%D0%BF%D0%BE%D0%B4%D0%B8%2C_%D0%B1%D1%80%D0%B0%D0%BD%D0%B8_%D0%BE%D0%B4_%D0%B6%D0%B5%D0%BD%D1%81%D0%BA%D0%B0_%D0%B1%D0%B5%D0%BB%D1%98%D0%B0%21&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%A6%D0%B0%D1%80%D0%BE%D1%82_%D0%B8_%D1%81%D0%B0%D0%B4%D1%80%D0%B8%D1%98%D0%B0%D0%B7%D0%B0%D0%BC%D0%BE%D1%82_%D0%B2%D0%BE_%D0%A1%D1%82%D0%B0%D0%BC%D0%B1%D0%BE%D0%BB&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%A1%D1%82%D0%B0%D1%80%D0%B8%D1%82%D0%B5_%D0%B3%D0%B8_%D0%BD%D0%BE%D1%81%D0%B5%D0%BB%D0%B5_%D0%B2_%D0%BF%D0%BB%D0%B0%D0%BD%D0%B8%D0%BD%D0%B0_%D0%B4%D0%B0_%D1%83%D0%BC%D1%80%D0%B0%D1%82&action=raw"
+      ],
+      "replace": [
+        [
+          "\\{\\{Квалитет[^}]*\\}\\}",
+          ""
+        ],
+        [
+          "\\{\\{(?:ЈС|PD|Автор-ЈС)[^}]*\\}\\}",
+          "@@END@@"
+        ],
+        [
+          "\\{\\{Заглавје.*?\\|\\s*заглавје\\s*=\\s*([^|]*?)\\s*\\|.*?\\|\\s*текст\\s*=\\s*",
+          "\\1\n\n"
+        ],
+        [
+          "\\}\\}[\\s\\S]*?@@END@@",
+          ""
+        ],
+        [
+          "@@END@@",
+          ""
+        ],
+        [
+          "</?poem>",
+          ""
+        ],
+        [
+          "^\\}\\}$",
+          ""
+        ],
+        [
+          "\\}\\}\\s*$",
+          ""
+        ],
+        [
+          "\\[\\[Категорија:[^\\]]*\\]\\]",
+          ""
+        ],
+        [
+          "\\[\\[[a-z-]+:[^\\]]*\\]\\]",
+          ""
+        ],
+        [
+          "\\[\\[(?:[^|\\]]*\\|)?([^\\]]*)\\]\\]",
+          "\\1"
+        ],
+        [
+          "'''?",
+          ""
+        ],
+        [
+          "<br\\s*/?>",
+          " "
+        ],
+        [
+          "наspe",
+          "наспе"
+        ],
+        [
+          "Haspe",
+          "Наспе"
+        ],
+        [
+          "a",
+          "а"
+        ],
+        [
+          "c",
+          "с"
+        ],
+        [
+          "e",
+          "е"
+        ],
+        [
+          "o",
+          "о"
+        ],
+        [
+          "p",
+          "р"
+        ],
+        [
+          "x",
+          "х"
+        ],
+        [
+          "y",
+          "у"
+        ],
+        [
+          "j",
+          "ј"
+        ],
+        [
+          "s",
+          "с"
+        ],
+        [
+          "A",
+          "А"
+        ],
+        [
+          "B",
+          "В"
+        ],
+        [
+          "C",
+          "С"
+        ],
+        [
+          "E",
+          "Е"
+        ],
+        [
+          "H",
+          "Н"
+        ],
+        [
+          "K",
+          "К"
+        ],
+        [
+          "M",
+          "М"
+        ],
+        [
+          "O",
+          "О"
+        ],
+        [
+          "P",
+          "Р"
+        ],
+        [
+          "T",
+          "Т"
+        ],
+        [
+          "X",
+          "Х"
+        ],
+        [
+          "J",
+          "Ј"
+        ],
+        [
+          "à",
+          "а"
+        ],
+        [
+          " ",
+          " "
+        ],
+        [
+          "([.!?:…“\"])\\s+([—–]) (?=[А-ЯЀ-ЏЅЈЉЊЌЃ])",
+          "\\1\n\n— "
+        ],
+        [
+          "^[—–] ",
+          "— "
+        ],
+        [
+          "  +",
+          " "
+        ],
+        [
+          "\\s*\\*+\\)+",
+          ""
+        ],
+        [
+          "\\*\\(\\d+\\)",
+          ""
+        ],
+        [
+          "\\*+(?=[.,;:!?])",
+          ""
+        ],
+        [
+          "^\\*\\s*\\*?\\s*(Втора верзија)",
+          "\\1"
+        ],
+        [
+          "\\s?\\[[^\\]\\n]{4,40}\\]",
+          ""
+        ],
+        [
+          "\\s?\\[(\\w{1,3})\\]",
+          "\\1"
+        ],
+        [
+          "(?<=\\S)\\*+(?=\\s|$)",
+          ""
+        ],
+        [
+          "[ \\t]+\\*+[ \\t]*$",
+          ""
+        ],
+        [
+          "^ +| +$",
+          ""
+        ],
+        [
+          "^Двајца верни пријатели\\n\\nАднаш адин човек",
+          "Л’жливото пријателство\n\nАднаш адин човек"
+        ]
+      ],
+      "append": "Извор: Викиизвор (https://mk.wikisource.org/wiki/Категорија:Македонски_народни_приказни). Делото е во јавна сопственост."
+    },
+    {
+      "id": "mk-volsebni-prikazni",
+      "level": "B2",
+      "title": "Волшебни приказни",
+      "author": "Македонски народни приказни",
+      "summary": "Macedonian magic tales of a sister and her nine brothers, a mute sea queen, a dervish's apple, a dragon at a sheepfold and the power of fate.",
+      "url": "https://mk.wikisource.org/wiki/Категорија:Македонски_народни_приказни",
+      "license": "Public domain",
+      "tags": [
+        "fairy tales",
+        "story"
+      ],
+      "source": "url",
+      "format": "text",
+      "text_urls": [
+        "https://mk.wikisource.org/w/index.php?title=%D0%9D%D0%B5%D0%B2%D0%B5%D0%BD%D0%B0_%D0%B8_%D0%B4%D0%B5%D0%B2%D0%B5%D1%82%D1%82%D0%B5_%D1%9D_%D0%B1%D1%80%D0%B0%D1%9C%D0%B0&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%94%D0%B5%D0%B2%D0%B5%D1%82%D1%82%D0%B5_%D0%B1%D1%80%D0%B0%D1%9C%D0%B0_%D0%B8_%D0%B5%D0%B4%D0%BD%D0%B0_%D1%81%D0%B5%D1%81%D1%82%D1%80%D0%B0_%D1%88%D1%82%D0%BE_%D1%81%D0%B5_%D1%81%D1%82%D0%BE%D1%80%D0%B8%D0%BB%D0%B0_%D0%B3%D1%83%D0%BB%D0%B0%D0%B1_%D0%B8_%D0%BF%D0%BE%D1%81%D0%BB%D0%B5_%D0%BF%D0%B0%D0%BA_%D1%87%D1%83%D0%BF%D0%B0&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%94%D0%B2%D0%B0%D1%98%D1%86%D0%B0_%D0%B1%D1%80%D0%B0%D1%9C%D0%B0_%D0%B8_%D0%BA%27%D1%81%D0%BC%D0%B5%D1%82%D0%B8%D1%82%D0%B5&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%A2%D1%80%D0%BE%D1%98%D1%86%D0%B0%D1%82%D0%B0_%D0%B1%D1%80%D0%B0%D1%9C%D0%B0_%D1%88%D1%82%D0%BE_%D0%BE%D1%88%D0%BB%D0%B5_%D0%BD%D0%B0_%D1%82%D1%83%D1%93%D0%B8%D0%BD%D0%B0&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%9F%D0%BE%D0%BF%D0%B0%D0%B4%D0%B8%D1%98%D0%B0%D1%82%D0%B0_%D1%88%D1%82%D0%BE_%D1%80%D0%BE%D0%B4%D0%B8_%D1%86%D1%80%D0%BF%D1%87%D0%B5&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%9D%D0%B5%D0%BC%D0%B0%D1%82%D0%B0_%D0%BC%D0%BE%D1%80%D1%81%D0%BA%D0%B0_%D1%86%D0%B0%D1%80%D0%B8%D1%86%D0%B0&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%9B%D0%BE%D1%88%D0%B0%D1%82%D0%B0_%D0%B6%D0%B5%D0%BD%D0%B0_%D1%88%D1%82%D0%BE_%D0%B3%D0%BE_%D0%BD%D0%B0%D1%82%D0%B8%D1%81%D0%BD%D0%B0_%D1%93%D0%B0%D0%BE%D0%BB%D0%BE_%D0%B2%D0%BE_%D0%B1%D1%83%D0%BD%D0%B0%D1%80%D0%BE&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%A6%D0%B0%D1%80%D0%BE_%D1%88%D1%82%D0%BE_%D0%BD%D0%B5%D0%BC%D0%B0%D1%88%D0%B5_%D1%87%D0%B5%D0%BB%D0%B0%D0%B4_%D0%B8_%D0%BC%D1%83_%D0%B4%D0%B0%D0%B4%D0%B5_%D0%B4%D0%B5%D1%80%D0%B2%D0%B8%D1%88%D0%BE_%D1%98%D0%B0%D0%B1%D0%BE%D0%BB%D0%BA%D0%BE%2C_%D1%82%D0%B0_%D0%BC%D1%83_%D1%81%D0%B5_%D1%80%D0%BE%D0%B4%D0%B8_%D0%B4%D0%B5%D0%B2%D0%BE%D1%98%D1%87%D0%B5&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%9B%D0%B0%D0%B6%D0%BB%D0%B8%D0%B2%D0%B8%D0%BE_%D1%98%D1%83%D0%BD%D0%B0%D0%BA&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%A2%27%D0%BA%D0%B0%D0%BD%D0%B4%D0%B8_%28%D1%81%D0%B5_%D0%B7%D0%B0%D1%82%D0%BD%D0%B0%29&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%95%D1%93%D1%83%D0%BF%D1%82%D0%B8%D0%BD%D0%BE%D1%82_%D0%B8_%D0%B7%D0%BC%D0%B5%D0%BE%D1%82_%D0%BD%D0%B0_%D0%B1%D0%B0%D1%87%D0%B8%D0%BB%D0%BE&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%9A%27%D1%81%D0%BC%D0%B5%D1%82%D0%BE%D1%82_%D0%B3%D0%BE_%D0%BF%D1%80%D0%B0%D0%B2%D0%B8_%D0%B8%D0%B7%D0%B1%D0%B0%D0%B2%D0%BD%D0%B8%D0%BA%D0%BE%D1%82_%D1%81%D0%B2%D0%BE%D1%98_%D1%81%D1%80%D0%B5%D1%9C%D0%B5%D0%BD&action=raw"
+      ],
+      "replace": [
+        [
+          "\\{\\{Квалитет[^}]*\\}\\}",
+          ""
+        ],
+        [
+          "\\{\\{(?:ЈС|PD|Автор-ЈС)[^}]*\\}\\}",
+          "@@END@@"
+        ],
+        [
+          "\\{\\{Заглавје.*?\\|\\s*заглавје\\s*=\\s*([^|]*?)\\s*\\|.*?\\|\\s*текст\\s*=\\s*",
+          "\\1\n\n"
+        ],
+        [
+          "\\}\\}[\\s\\S]*?@@END@@",
+          ""
+        ],
+        [
+          "@@END@@",
+          ""
+        ],
+        [
+          "</?poem>",
+          ""
+        ],
+        [
+          "^\\}\\}$",
+          ""
+        ],
+        [
+          "\\}\\}\\s*$",
+          ""
+        ],
+        [
+          "\\[\\[Категорија:[^\\]]*\\]\\]",
+          ""
+        ],
+        [
+          "\\[\\[[a-z-]+:[^\\]]*\\]\\]",
+          ""
+        ],
+        [
+          "\\[\\[(?:[^|\\]]*\\|)?([^\\]]*)\\]\\]",
+          "\\1"
+        ],
+        [
+          "'''?",
+          ""
+        ],
+        [
+          "<br\\s*/?>",
+          " "
+        ],
+        [
+          "наspe",
+          "наспе"
+        ],
+        [
+          "Haspe",
+          "Наспе"
+        ],
+        [
+          "a",
+          "а"
+        ],
+        [
+          "c",
+          "с"
+        ],
+        [
+          "e",
+          "е"
+        ],
+        [
+          "o",
+          "о"
+        ],
+        [
+          "p",
+          "р"
+        ],
+        [
+          "x",
+          "х"
+        ],
+        [
+          "y",
+          "у"
+        ],
+        [
+          "j",
+          "ј"
+        ],
+        [
+          "s",
+          "с"
+        ],
+        [
+          "A",
+          "А"
+        ],
+        [
+          "B",
+          "В"
+        ],
+        [
+          "C",
+          "С"
+        ],
+        [
+          "E",
+          "Е"
+        ],
+        [
+          "H",
+          "Н"
+        ],
+        [
+          "K",
+          "К"
+        ],
+        [
+          "M",
+          "М"
+        ],
+        [
+          "O",
+          "О"
+        ],
+        [
+          "P",
+          "Р"
+        ],
+        [
+          "T",
+          "Т"
+        ],
+        [
+          "X",
+          "Х"
+        ],
+        [
+          "J",
+          "Ј"
+        ],
+        [
+          "à",
+          "а"
+        ],
+        [
+          " ",
+          " "
+        ],
+        [
+          "([.!?:…“\"])\\s+([—–]) (?=[А-ЯЀ-ЏЅЈЉЊЌЃ])",
+          "\\1\n\n— "
+        ],
+        [
+          "^[—–] ",
+          "— "
+        ],
+        [
+          "  +",
+          " "
+        ],
+        [
+          "\\s*\\*+\\)+",
+          ""
+        ],
+        [
+          "\\*\\(\\d+\\)",
+          ""
+        ],
+        [
+          "\\*+(?=[.,;:!?])",
+          ""
+        ],
+        [
+          "^\\*\\s*\\*?\\s*(Втора верзија)",
+          "\\1"
+        ],
+        [
+          "\\s?\\[[^\\]\\n]{4,40}\\]",
+          ""
+        ],
+        [
+          "\\s?\\[(\\w{1,3})\\]",
+          "\\1"
+        ],
+        [
+          "(?<=\\S)\\*+(?=\\s|$)",
+          ""
+        ],
+        [
+          "[ \\t]+\\*+[ \\t]*$",
+          ""
+        ],
+        [
+          "^ +| +$",
+          ""
+        ],
+        [
+          "^Двајца верни пријатели\\n\\nАднаш адин човек",
+          "Л’жливото пријателство\n\nАднаш адин човек"
+        ]
+      ],
+      "append": "Извор: Викиизвор (https://mk.wikisource.org/wiki/Категорија:Македонски_народни_приказни). Делото е во јавна сопственост."
+    },
+    {
+      "id": "mk-fantasticni-prikazni",
+      "level": "B2",
+      "title": "Самовили, ламји и ѓаволи",
+      "author": "Македонски народни приказни",
+      "summary": "Macedonian fairy tales of fairies, ogresses and devils, including the local Cinderella and the girl and the twelve months.",
+      "url": "https://mk.wikisource.org/wiki/Категорија:Македонски_народни_приказни",
+      "license": "Public domain",
+      "tags": [
+        "fairy tales",
+        "story"
+      ],
+      "source": "url",
+      "format": "text",
+      "text_urls": [
+        "https://mk.wikisource.org/w/index.php?title=%D0%94%D0%B5%D0%B2%D0%BE%D1%98%D1%87%D0%B5%D1%82%D0%BE_%D0%B8_%D0%B4%D0%B2%D0%B0%D0%BD%D0%B0%D0%B5%D1%81%D0%B5%D1%82%D1%82%D0%B5_%D0%BC%D0%B5%D1%81%D0%B5%D1%86%D0%B8&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%9D%D0%B0%D1%80%D0%B5%D1%87%D0%BD%D0%B8%D1%86%D0%B8%D1%82%D0%B5&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%A2%D1%80%D0%B8_%D1%81%D0%B5%D1%81%D1%82%D1%80%D0%B8_%D0%BF%D1%80%D0%B5%D0%BB%D0%BA%D0%B8&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%83%D0%B0%D0%B2%D0%BE%D0%BB%D0%BE%D1%82_%D0%B8_%D1%82%D1%80%D0%BE%D1%98%D1%86%D0%B0_%D0%B2%D0%B5%D1%80%D0%BD%D0%B8_%D0%BF%D1%80%D0%B8%D1%98%D0%B0%D1%82%D0%B5%D0%BB%D0%B8&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%9C%D0%B0%D1%80%D0%B0_%D0%9F%D0%B5%D0%BF%D0%B5%D0%BB%D0%B0%D1%88%D0%BA%D0%B0&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%A6%D0%B0%D0%BD%D0%B5_%D0%B8_%D0%BB%D0%B0%D0%BC%D1%98%D0%B0%D1%82%D0%B0&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%83%D0%B0%D0%B2%D0%BE%D0%BB%D0%BE%D1%82_%D1%88%D1%82%D0%BE_%D0%BC%D1%83_%D1%81%D0%B5_%D1%81%D1%82%D0%BE%D1%80%D0%B8_%D0%BC%D0%B0%D1%81%D0%BA%D0%B0_%D0%BD%D0%B0_%D0%B2%D0%BB%D0%B0%D0%B4%D0%B8%D0%BA%D0%B0%D1%82%D0%B0&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%A2%D1%80%D0%BE%D1%98%D1%86%D0%B0%D1%82%D0%B0_%D0%B1%D1%80%D0%B0%D1%9C%D0%B0%2C_%D0%BD%D0%B0%D1%98%D0%BC%D0%B0%D0%BB%D0%B8%D0%BE%D1%82_%D1%9C%D0%B5%D0%BB%D0%B5%D1%88_%D0%B8_%D0%BB%D0%B0%D0%BC%D1%98%D0%B8%D1%82%D0%B5&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%A7%D0%BE%D0%B2%D0%B5%D1%87%D0%BA%D0%BE%D1%82%D0%BE_%D0%BE%D0%BA%D0%BE_%D0%B5_%D0%BD%D0%B5%D0%BD%D0%B0%D1%81%D0%B8%D1%82%D0%BD%D0%BE&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%A1%D0%B8%D1%80%D0%BE%D0%BC%D0%B0%D1%98%D0%BE%D1%82_%D0%B8_%D0%BA%D0%B0%D1%81%D0%BC%D0%B5%D1%82%D0%BE%D1%82&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%9F%D1%80%D0%B0%D0%B2%D0%B8%D0%BD%D0%B0_%D0%B4%D0%BE_%D0%BA%D1%80%D0%B0%D0%B8%D0%BD%D0%B0&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%A1%D0%B0%D0%BC%D0%BE%D0%B2%D0%B8%D0%BB%D0%B8%D1%82%D0%B5_%D1%88%D1%82%D0%BE_%D0%B3%D0%BE_%D1%83%D0%BC%D1%80%D0%B5%D0%B0_%D0%BC%D0%BE%D0%BC%D1%87%D0%B5%D1%82%D0%BE&action=raw"
+      ],
+      "replace": [
+        [
+          "\\{\\{Квалитет[^}]*\\}\\}",
+          ""
+        ],
+        [
+          "\\{\\{(?:ЈС|PD|Автор-ЈС)[^}]*\\}\\}",
+          "@@END@@"
+        ],
+        [
+          "\\{\\{Заглавје.*?\\|\\s*заглавје\\s*=\\s*([^|]*?)\\s*\\|.*?\\|\\s*текст\\s*=\\s*",
+          "\\1\n\n"
+        ],
+        [
+          "\\}\\}[\\s\\S]*?@@END@@",
+          ""
+        ],
+        [
+          "@@END@@",
+          ""
+        ],
+        [
+          "</?poem>",
+          ""
+        ],
+        [
+          "^\\}\\}$",
+          ""
+        ],
+        [
+          "\\}\\}\\s*$",
+          ""
+        ],
+        [
+          "\\[\\[Категорија:[^\\]]*\\]\\]",
+          ""
+        ],
+        [
+          "\\[\\[[a-z-]+:[^\\]]*\\]\\]",
+          ""
+        ],
+        [
+          "\\[\\[(?:[^|\\]]*\\|)?([^\\]]*)\\]\\]",
+          "\\1"
+        ],
+        [
+          "'''?",
+          ""
+        ],
+        [
+          "<br\\s*/?>",
+          " "
+        ],
+        [
+          "наspe",
+          "наспе"
+        ],
+        [
+          "Haspe",
+          "Наспе"
+        ],
+        [
+          "a",
+          "а"
+        ],
+        [
+          "c",
+          "с"
+        ],
+        [
+          "e",
+          "е"
+        ],
+        [
+          "o",
+          "о"
+        ],
+        [
+          "p",
+          "р"
+        ],
+        [
+          "x",
+          "х"
+        ],
+        [
+          "y",
+          "у"
+        ],
+        [
+          "j",
+          "ј"
+        ],
+        [
+          "s",
+          "с"
+        ],
+        [
+          "A",
+          "А"
+        ],
+        [
+          "B",
+          "В"
+        ],
+        [
+          "C",
+          "С"
+        ],
+        [
+          "E",
+          "Е"
+        ],
+        [
+          "H",
+          "Н"
+        ],
+        [
+          "K",
+          "К"
+        ],
+        [
+          "M",
+          "М"
+        ],
+        [
+          "O",
+          "О"
+        ],
+        [
+          "P",
+          "Р"
+        ],
+        [
+          "T",
+          "Т"
+        ],
+        [
+          "X",
+          "Х"
+        ],
+        [
+          "J",
+          "Ј"
+        ],
+        [
+          "à",
+          "а"
+        ],
+        [
+          " ",
+          " "
+        ],
+        [
+          "([.!?:…“\"])\\s+([—–]) (?=[А-ЯЀ-ЏЅЈЉЊЌЃ])",
+          "\\1\n\n— "
+        ],
+        [
+          "^[—–] ",
+          "— "
+        ],
+        [
+          "  +",
+          " "
+        ],
+        [
+          "\\s*\\*+\\)+",
+          ""
+        ],
+        [
+          "\\*\\(\\d+\\)",
+          ""
+        ],
+        [
+          "\\*+(?=[.,;:!?])",
+          ""
+        ],
+        [
+          "^\\*\\s*\\*?\\s*(Втора верзија)",
+          "\\1"
+        ],
+        [
+          "\\s?\\[[^\\]\\n]{4,40}\\]",
+          ""
+        ],
+        [
+          "\\s?\\[(\\w{1,3})\\]",
+          "\\1"
+        ],
+        [
+          "(?<=\\S)\\*+(?=\\s|$)",
+          ""
+        ],
+        [
+          "[ \\t]+\\*+[ \\t]*$",
+          ""
+        ],
+        [
+          "^ +| +$",
+          ""
+        ],
+        [
+          "^Двајца верни пријатели\\n\\nАднаш адин човек",
+          "Л’жливото пријателство\n\nАднаш адин човек"
+        ]
+      ],
+      "append": "Извор: Викиизвор (https://mk.wikisource.org/wiki/Категорија:Македонски_народни_приказни). Делото е во јавна сопственост."
+    },
+    {
+      "id": "mk-nemusten-jazik",
+      "level": "B2",
+      "title": "Немуштен јазик и други приказни",
+      "author": "Македонски народни приказни",
+      "summary": "Six of the best-loved Macedonian fairy tales: the shepherd who understood the language of animals, the girl born of an apple, and the three fairies.",
+      "url": "https://mk.wikisource.org/wiki/Категорија:Македонски_народни_приказни",
+      "license": "Public domain",
+      "tags": [
+        "fairy tales",
+        "story"
+      ],
+      "source": "url",
+      "format": "text",
+      "text_urls": [
+        "https://mk.wikisource.org/w/index.php?title=%D0%9D%D0%B5%D0%BC%D1%83%D1%88%D1%82%D0%B5%D0%BD_%D1%98%D0%B0%D0%B7%D0%B8%D0%BA&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%91%D0%B0%D0%B1%D0%B8%D0%BD%D0%B0%D1%82%D0%B0_%D0%BC%D0%BE%D0%BC%D0%B0_%D0%B7%D0%BB%D0%B0%D1%82%D0%B0_%D0%BF%D0%BE%D0%B7%D0%BB%D0%B0%D1%82%D0%B5%D0%BD%D0%B0&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%9E%D0%B2%D1%87%D0%B0%D1%80%D0%BE%D1%82_%D0%B8_%D1%82%D1%80%D0%B8%D1%82%D0%B5_%D1%81%D0%B0%D0%BC%D0%BE%D0%B2%D0%B8%D0%BB%D0%B8&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%A2%D1%80%D0%B8%D1%82%D0%B5_%D1%81%D0%B0%D0%BC%D0%BE%D0%B2%D0%B8%D0%BB%D0%B8%2C_%D1%81%D1%82%D0%B0%D1%80%D0%B8%D0%BE%D1%82_%D1%81%D0%BB%D0%B5%D0%BF%D0%B5%D1%86_%D0%B8_%D0%BA%D0%B5%D0%BB%D0%B5%D1%88%D0%BE%D1%82&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%9C%D0%BE%D0%BC%D0%B0_%D0%A2%D0%B5%D0%BD%D1%82%D0%B5%D0%BB%D0%B8%D0%BD%D0%B0_%D0%B8_%D0%B2%D0%BE%D0%BB%D1%86%D0%B8&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=%D0%94%D0%B5%D1%82%D0%B5%D1%82%D0%BE_%D1%88%D1%82%D0%BE_%D0%B1%D0%B5%D1%88%D0%B5_%D0%BA%D0%B0%D1%98_%D1%93%D0%B0%D0%B2%D0%BE%D0%BB%D0%BE%D1%82_%D0%BA%D0%B0%D0%BB%D1%84%D0%B0&action=raw"
+      ],
+      "replace": [
+        [
+          "\\{\\{Квалитет[^}]*\\}\\}",
+          ""
+        ],
+        [
+          "\\{\\{(?:ЈС|PD|Автор-ЈС)[^}]*\\}\\}",
+          "@@END@@"
+        ],
+        [
+          "\\{\\{Заглавје.*?\\|\\s*заглавје\\s*=\\s*([^|]*?)\\s*\\|.*?\\|\\s*текст\\s*=\\s*",
+          "\\1\n\n"
+        ],
+        [
+          "\\}\\}[\\s\\S]*?@@END@@",
+          ""
+        ],
+        [
+          "@@END@@",
+          ""
+        ],
+        [
+          "</?poem>",
+          ""
+        ],
+        [
+          "^\\}\\}$",
+          ""
+        ],
+        [
+          "\\}\\}\\s*$",
+          ""
+        ],
+        [
+          "\\[\\[Категорија:[^\\]]*\\]\\]",
+          ""
+        ],
+        [
+          "\\[\\[[a-z-]+:[^\\]]*\\]\\]",
+          ""
+        ],
+        [
+          "\\[\\[(?:[^|\\]]*\\|)?([^\\]]*)\\]\\]",
+          "\\1"
+        ],
+        [
+          "'''?",
+          ""
+        ],
+        [
+          "<br\\s*/?>",
+          " "
+        ],
+        [
+          "наspe",
+          "наспе"
+        ],
+        [
+          "Haspe",
+          "Наспе"
+        ],
+        [
+          "a",
+          "а"
+        ],
+        [
+          "c",
+          "с"
+        ],
+        [
+          "e",
+          "е"
+        ],
+        [
+          "o",
+          "о"
+        ],
+        [
+          "p",
+          "р"
+        ],
+        [
+          "x",
+          "х"
+        ],
+        [
+          "y",
+          "у"
+        ],
+        [
+          "j",
+          "ј"
+        ],
+        [
+          "s",
+          "с"
+        ],
+        [
+          "A",
+          "А"
+        ],
+        [
+          "B",
+          "В"
+        ],
+        [
+          "C",
+          "С"
+        ],
+        [
+          "E",
+          "Е"
+        ],
+        [
+          "H",
+          "Н"
+        ],
+        [
+          "K",
+          "К"
+        ],
+        [
+          "M",
+          "М"
+        ],
+        [
+          "O",
+          "О"
+        ],
+        [
+          "P",
+          "Р"
+        ],
+        [
+          "T",
+          "Т"
+        ],
+        [
+          "X",
+          "Х"
+        ],
+        [
+          "J",
+          "Ј"
+        ],
+        [
+          "à",
+          "а"
+        ],
+        [
+          " ",
+          " "
+        ],
+        [
+          "([.!?:…“\"])\\s+([—–]) (?=[А-ЯЀ-ЏЅЈЉЊЌЃ])",
+          "\\1\n\n— "
+        ],
+        [
+          "^[—–] ",
+          "— "
+        ],
+        [
+          "  +",
+          " "
+        ],
+        [
+          "\\s*\\*+\\)+",
+          ""
+        ],
+        [
+          "\\*\\(\\d+\\)",
+          ""
+        ],
+        [
+          "\\*+(?=[.,;:!?])",
+          ""
+        ],
+        [
+          "^\\*\\s*\\*?\\s*(Втора верзија)",
+          "\\1"
+        ],
+        [
+          "\\s?\\[[^\\]\\n]{4,40}\\]",
+          ""
+        ],
+        [
+          "\\s?\\[(\\w{1,3})\\]",
+          "\\1"
+        ],
+        [
+          "(?<=\\S)\\*+(?=\\s|$)",
+          ""
+        ],
+        [
+          "[ \\t]+\\*+[ \\t]*$",
+          ""
+        ],
+        [
+          "^ +| +$",
+          ""
+        ],
+        [
+          "^Двајца верни пријатели\\n\\nАднаш адин човек",
+          "Л’жливото пријателство\n\nАднаш адин човек"
+        ]
+      ],
+      "append": "Извор: Викиизвор (https://mk.wikisource.org/wiki/Категорија:Македонски_народни_приказни). Делото е во јавна сопственост."
+    },
+    {
+      "id": "mk-siljan-strkot",
+      "level": "B2",
+      "title": "Силјан штркот",
+      "author": "Марко Цепенков",
+      "summary": "Lazy young Siljan runs away from home, is shipwrecked and turned into a stork, in Marko Cepenkov's best-known tale.",
+      "url": "https://mk.wikisource.org/wiki/Марко_Цепенков/_Силјан_штркот",
+      "license": "Public domain",
+      "tags": [
+        "fairy tales",
+        "classic",
+        "story"
+      ],
+      "source": "url",
+      "format": "text",
+      "text_urls": [
+        "https://mk.wikisource.org/w/index.php?title=%D0%9C%D0%B0%D1%80%D0%BA%D0%BE_%D0%A6%D0%B5%D0%BF%D0%B5%D0%BD%D0%BA%D0%BE%D0%B2/_%D0%A1%D0%B8%D0%BB%D1%98%D0%B0%D0%BD_%D1%88%D1%82%D1%80%D0%BA%D0%BE%D1%82&action=raw"
+      ],
+      "replace": [
+        [
+          "\\{\\{Квалитет[^}]*\\}\\}",
+          ""
+        ],
+        [
+          "\\{\\{(?:ЈС|PD|Автор-ЈС)[^}]*\\}\\}",
+          "@@END@@"
+        ],
+        [
+          "\\{\\{Заглавје.*?\\|\\s*заглавје\\s*=\\s*([^|]*?)\\s*\\|.*?\\|\\s*текст\\s*=\\s*",
+          "\\1\n\n"
+        ],
+        [
+          "\\}\\}[\\s\\S]*?@@END@@",
+          ""
+        ],
+        [
+          "@@END@@",
+          ""
+        ],
+        [
+          "</?poem>",
+          ""
+        ],
+        [
+          "^\\}\\}$",
+          ""
+        ],
+        [
+          "\\}\\}\\s*$",
+          ""
+        ],
+        [
+          "\\[\\[Категорија:[^\\]]*\\]\\]",
+          ""
+        ],
+        [
+          "\\[\\[[a-z-]+:[^\\]]*\\]\\]",
+          ""
+        ],
+        [
+          "\\[\\[(?:[^|\\]]*\\|)?([^\\]]*)\\]\\]",
+          "\\1"
+        ],
+        [
+          "'''?",
+          ""
+        ],
+        [
+          "<br\\s*/?>",
+          " "
+        ],
+        [
+          "наspe",
+          "наспе"
+        ],
+        [
+          "Haspe",
+          "Наспе"
+        ],
+        [
+          "a",
+          "а"
+        ],
+        [
+          "c",
+          "с"
+        ],
+        [
+          "e",
+          "е"
+        ],
+        [
+          "o",
+          "о"
+        ],
+        [
+          "p",
+          "р"
+        ],
+        [
+          "x",
+          "х"
+        ],
+        [
+          "y",
+          "у"
+        ],
+        [
+          "j",
+          "ј"
+        ],
+        [
+          "s",
+          "с"
+        ],
+        [
+          "A",
+          "А"
+        ],
+        [
+          "B",
+          "В"
+        ],
+        [
+          "C",
+          "С"
+        ],
+        [
+          "E",
+          "Е"
+        ],
+        [
+          "H",
+          "Н"
+        ],
+        [
+          "K",
+          "К"
+        ],
+        [
+          "M",
+          "М"
+        ],
+        [
+          "O",
+          "О"
+        ],
+        [
+          "P",
+          "Р"
+        ],
+        [
+          "T",
+          "Т"
+        ],
+        [
+          "X",
+          "Х"
+        ],
+        [
+          "J",
+          "Ј"
+        ],
+        [
+          "à",
+          "а"
+        ],
+        [
+          " ",
+          " "
+        ],
+        [
+          "([.!?:…“\"])\\s+([—–]) (?=[А-ЯЀ-ЏЅЈЉЊЌЃ])",
+          "\\1\n\n— "
+        ],
+        [
+          "^[—–] ",
+          "— "
+        ],
+        [
+          "  +",
+          " "
+        ],
+        [
+          "\\s*\\*+\\)+",
+          ""
+        ],
+        [
+          "\\*\\(\\d+\\)",
+          ""
+        ],
+        [
+          "\\*+(?=[.,;:!?])",
+          ""
+        ],
+        [
+          "^\\*\\s*\\*?\\s*(Втора верзија)",
+          "\\1"
+        ],
+        [
+          "\\s?\\[[^\\]\\n]{4,40}\\]",
+          ""
+        ],
+        [
+          "\\s?\\[(\\w{1,3})\\]",
+          "\\1"
+        ],
+        [
+          "(?<=\\S)\\*+(?=\\s|$)",
+          ""
+        ],
+        [
+          "[ \\t]+\\*+[ \\t]*$",
+          ""
+        ],
+        [
+          "^ +| +$",
+          ""
+        ],
+        [
+          "^Двајца верни пријатели\\n\\nАднаш адин човек",
+          "Л’жливото пријателство\n\nАднаш адин човек"
+        ]
+      ],
+      "append": "Извор: Викиизвор (https://mk.wikisource.org/wiki/Марко_Цепенков/_Силјан_штркот). Делото е во јавна сопственост."
+    },
+    {
+      "id": "mk-miladinovci-pesni",
+      "level": "C1",
+      "title": "Т’га за југ и народни песни",
+      "author": "Браќа Миладиновци",
+      "summary": "Konstantin Miladinov's poems, among them the famous longing for the south, with folk songs of Prince Marko from the Miladinov brothers' collection of 1861.",
+      "url": "https://mk.wikisource.org/wiki/Зборник_на_Миладиновци",
+      "license": "Public domain",
+      "tags": [
+        "poetry",
+        "legends",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Константин Миладинов/ Т’га за југ",
+        "Константин Миладинов/ Бисера",
+        "Константин Миладинов/ Голапче",
+        "Константин Миладинов/ Грк владика на Болгарите",
+        "Константин Миладинов/ Думание",
+        "Константин Миладинов/ Еѓуптин делиа",
+        "Константин Миладинов/ Желание",
+        "Константин Миладинов/ Клетва",
+        "Константин Миладинов/ На с’нцето",
+        "Константин Миладинов/ На чуждина",
+        "Константин Миладинов/ Не - непијам",
+        "Константин Миладинов/ Побратимство",
+        "Константин Миладинов/ Сираче",
+        "Константин Миладинов/ Скрсти",
+        "Константин Миладинов/ Шупељка",
+        "Зборник на Миладиновци/ Свадба од раковите",
+        "Зборник на Миладиновци/ Марко, Арапин и Маркоица",
+        "Зборник на Миладиновци/ Марко и Гино арнаутче",
+        "Зборник на Миладиновци/ Марко и дете дукадинче",
+        "Зборник на Миладиновци/ Марко и Мурат-бег",
+        "Зборник на Миладиновци/ Немечка кралица и Марко",
+        "Зборник на Миладиновци/ Марко кум",
+        "Зборник на Миладиновци/ Марко си грабит невеста",
+        "Зборник на Миладиновци/ Марко и Димна Горе",
+        "Зборник на Миладиновци/ Секула детенце и Алтан Ѕвезда",
+        "Зборник на Миладиновци/ Дете малечково и ламиа"
+      ],
+      "replace": [
+        [
+          "a",
+          "а"
+        ],
+        [
+          "c",
+          "с"
+        ],
+        [
+          "e",
+          "е"
+        ],
+        [
+          "o",
+          "о"
+        ],
+        [
+          "p",
+          "р"
+        ],
+        [
+          "x",
+          "х"
+        ],
+        [
+          "y",
+          "у"
+        ],
+        [
+          "j",
+          "ј"
+        ],
+        [
+          "s",
+          "с"
+        ],
+        [
+          "A",
+          "А"
+        ],
+        [
+          "B",
+          "В"
+        ],
+        [
+          "C",
+          "С"
+        ],
+        [
+          "E",
+          "Е"
+        ],
+        [
+          "H",
+          "Н"
+        ],
+        [
+          "K",
+          "К"
+        ],
+        [
+          "M",
+          "М"
+        ],
+        [
+          "O",
+          "О"
+        ],
+        [
+          "P",
+          "Р"
+        ],
+        [
+          "T",
+          "Т"
+        ],
+        [
+          "X",
+          "Х"
+        ],
+        [
+          "J",
+          "Ј"
+        ],
+        [
+          "à",
+          "а"
+        ],
+        [
+          " ",
+          " "
+        ],
+        [
+          "^Наводи\\n\\nПесни, Константин Миладинов[^\\n]*\\n?",
+          ""
+        ],
+        [
+          "^(?:Белешки|Забелешки|↑)\\n?",
+          ""
+        ],
+        [
+          "^(Т’га\\ за\\ југ|Бисера|Голапче|Грк\\ владика\\ на\\ Болгарите|Думание|Еѓуптин\\ делиа|Желание|Клетва|На\\ с’нцето|На\\ чуждина|Не\\ \\-\\ непијам|Побратимство|Сираче|Скрсти|Шупељка|Свадба\\ од\\ раковите|Марко,\\ Арапин\\ и\\ Маркоица|Марко\\ и\\ Гино\\ арнаутче|Марко\\ и\\ дете\\ дукадинче|Марко\\ и\\ Мурат\\-бег|Немечка\\ кралица\\ и\\ Марко|Марко\\ кум|Марко\\ си\\ грабит\\ невеста|Марко\\ и\\ Димна\\ Горе|Секула\\ детенце\\ и\\ Алтан\\ Ѕвезда|Дете\\ малечково\\ и\\ ламиа)$",
+          "@@\\1@@"
+        ],
+        [
+          "\\n\\n",
+          "\n"
+        ],
+        [
+          "\\n?@@([^@\\n]+)@@\\n",
+          "\n\n\\1\n\n"
+        ],
+        [
+          "^[ \\t]+|[ \\t]+$",
+          ""
+        ]
+      ],
+      "append": "Извор: Викиизвор (https://mk.wikisource.org/wiki/Константин_Миладинов и https://mk.wikisource.org/wiki/Зборник_на_Миладиновци). Делата се во јавна сопственост."
+    },
+    {
+      "id": "mk-misirkov-raboti",
+      "level": "C2",
+      "title": "За македонцките работи (избор)",
+      "author": "Крсте Петков Мисирков",
+      "summary": "The preface and the closing chapter on a Macedonian literary language from Misirkov's book of 1903, the founding text of the standard language.",
+      "url": "https://mk.wikisource.org/wiki/За_македонцките_работи",
+      "license": "Public domain",
+      "tags": [
+        "nonfiction",
+        "history",
+        "culture",
+        "classic"
+      ],
+      "source": "url",
+      "format": "text",
+      "text_urls": [
+        "https://mk.wikisource.org/w/index.php?title=Page:%D0%97%D0%B0_%D0%BC%D0%B0%D0%BA%D0%B5%D0%B4%D0%BE%D0%BD%D1%81%D0%BA%D0%B8%D1%82%D0%B5_%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B8_-_%D0%9A%D1%80%D1%81%D1%82%D0%B5_%D0%9F%D0%B5%D1%82%D0%BA%D0%BE%D0%B2_%D0%9C%D0%B8%D1%81%D0%B8%D1%80%D0%BA%D0%BE%D0%B2.djvu/2&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=Page:%D0%97%D0%B0_%D0%BC%D0%B0%D0%BA%D0%B5%D0%B4%D0%BE%D0%BD%D1%81%D0%BA%D0%B8%D1%82%D0%B5_%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B8_-_%D0%9A%D1%80%D1%81%D1%82%D0%B5_%D0%9F%D0%B5%D1%82%D0%BA%D0%BE%D0%B2_%D0%9C%D0%B8%D1%81%D0%B8%D1%80%D0%BA%D0%BE%D0%B2.djvu/3&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=Page:%D0%97%D0%B0_%D0%BC%D0%B0%D0%BA%D0%B5%D0%B4%D0%BE%D0%BD%D1%81%D0%BA%D0%B8%D1%82%D0%B5_%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B8_-_%D0%9A%D1%80%D1%81%D1%82%D0%B5_%D0%9F%D0%B5%D1%82%D0%BA%D0%BE%D0%B2_%D0%9C%D0%B8%D1%81%D0%B8%D1%80%D0%BA%D0%BE%D0%B2.djvu/4&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=Page:%D0%97%D0%B0_%D0%BC%D0%B0%D0%BA%D0%B5%D0%B4%D0%BE%D0%BD%D1%81%D0%BA%D0%B8%D1%82%D0%B5_%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B8_-_%D0%9A%D1%80%D1%81%D1%82%D0%B5_%D0%9F%D0%B5%D1%82%D0%BA%D0%BE%D0%B2_%D0%9C%D0%B8%D1%81%D0%B8%D1%80%D0%BA%D0%BE%D0%B2.djvu/5&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=Page:%D0%97%D0%B0_%D0%BC%D0%B0%D0%BA%D0%B5%D0%B4%D0%BE%D0%BD%D1%81%D0%BA%D0%B8%D1%82%D0%B5_%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B8_-_%D0%9A%D1%80%D1%81%D1%82%D0%B5_%D0%9F%D0%B5%D1%82%D0%BA%D0%BE%D0%B2_%D0%9C%D0%B8%D1%81%D0%B8%D1%80%D0%BA%D0%BE%D0%B2.djvu/6&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=Page:%D0%97%D0%B0_%D0%BC%D0%B0%D0%BA%D0%B5%D0%B4%D0%BE%D0%BD%D1%81%D0%BA%D0%B8%D1%82%D0%B5_%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B8_-_%D0%9A%D1%80%D1%81%D1%82%D0%B5_%D0%9F%D0%B5%D1%82%D0%BA%D0%BE%D0%B2_%D0%9C%D0%B8%D1%81%D0%B8%D1%80%D0%BA%D0%BE%D0%B2.djvu/7&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=Page:%D0%97%D0%B0_%D0%BC%D0%B0%D0%BA%D0%B5%D0%B4%D0%BE%D0%BD%D1%81%D0%BA%D0%B8%D1%82%D0%B5_%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B8_-_%D0%9A%D1%80%D1%81%D1%82%D0%B5_%D0%9F%D0%B5%D1%82%D0%BA%D0%BE%D0%B2_%D0%9C%D0%B8%D1%81%D0%B8%D1%80%D0%BA%D0%BE%D0%B2.djvu/8&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=Page:%D0%97%D0%B0_%D0%BC%D0%B0%D0%BA%D0%B5%D0%B4%D0%BE%D0%BD%D1%81%D0%BA%D0%B8%D1%82%D0%B5_%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B8_-_%D0%9A%D1%80%D1%81%D1%82%D0%B5_%D0%9F%D0%B5%D1%82%D0%BA%D0%BE%D0%B2_%D0%9C%D0%B8%D1%81%D0%B8%D1%80%D0%BA%D0%BE%D0%B2.djvu/9&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=Page:%D0%97%D0%B0_%D0%BC%D0%B0%D0%BA%D0%B5%D0%B4%D0%BE%D0%BD%D1%81%D0%BA%D0%B8%D1%82%D0%B5_%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B8_-_%D0%9A%D1%80%D1%81%D1%82%D0%B5_%D0%9F%D0%B5%D1%82%D0%BA%D0%BE%D0%B2_%D0%9C%D0%B8%D1%81%D0%B8%D1%80%D0%BA%D0%BE%D0%B2.djvu/10&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=Page:%D0%97%D0%B0_%D0%BC%D0%B0%D0%BA%D0%B5%D0%B4%D0%BE%D0%BD%D1%81%D0%BA%D0%B8%D1%82%D0%B5_%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B8_-_%D0%9A%D1%80%D1%81%D1%82%D0%B5_%D0%9F%D0%B5%D1%82%D0%BA%D0%BE%D0%B2_%D0%9C%D0%B8%D1%81%D0%B8%D1%80%D0%BA%D0%BE%D0%B2.djvu/142&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=Page:%D0%97%D0%B0_%D0%BC%D0%B0%D0%BA%D0%B5%D0%B4%D0%BE%D0%BD%D1%81%D0%BA%D0%B8%D1%82%D0%B5_%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B8_-_%D0%9A%D1%80%D1%81%D1%82%D0%B5_%D0%9F%D0%B5%D1%82%D0%BA%D0%BE%D0%B2_%D0%9C%D0%B8%D1%81%D0%B8%D1%80%D0%BA%D0%BE%D0%B2.djvu/143&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=Page:%D0%97%D0%B0_%D0%BC%D0%B0%D0%BA%D0%B5%D0%B4%D0%BE%D0%BD%D1%81%D0%BA%D0%B8%D1%82%D0%B5_%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B8_-_%D0%9A%D1%80%D1%81%D1%82%D0%B5_%D0%9F%D0%B5%D1%82%D0%BA%D0%BE%D0%B2_%D0%9C%D0%B8%D1%81%D0%B8%D1%80%D0%BA%D0%BE%D0%B2.djvu/144&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=Page:%D0%97%D0%B0_%D0%BC%D0%B0%D0%BA%D0%B5%D0%B4%D0%BE%D0%BD%D1%81%D0%BA%D0%B8%D1%82%D0%B5_%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B8_-_%D0%9A%D1%80%D1%81%D1%82%D0%B5_%D0%9F%D0%B5%D1%82%D0%BA%D0%BE%D0%B2_%D0%9C%D0%B8%D1%81%D0%B8%D1%80%D0%BA%D0%BE%D0%B2.djvu/145&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=Page:%D0%97%D0%B0_%D0%BC%D0%B0%D0%BA%D0%B5%D0%B4%D0%BE%D0%BD%D1%81%D0%BA%D0%B8%D1%82%D0%B5_%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B8_-_%D0%9A%D1%80%D1%81%D1%82%D0%B5_%D0%9F%D0%B5%D1%82%D0%BA%D0%BE%D0%B2_%D0%9C%D0%B8%D1%81%D0%B8%D1%80%D0%BA%D0%BE%D0%B2.djvu/146&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=Page:%D0%97%D0%B0_%D0%BC%D0%B0%D0%BA%D0%B5%D0%B4%D0%BE%D0%BD%D1%81%D0%BA%D0%B8%D1%82%D0%B5_%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B8_-_%D0%9A%D1%80%D1%81%D1%82%D0%B5_%D0%9F%D0%B5%D1%82%D0%BA%D0%BE%D0%B2_%D0%9C%D0%B8%D1%81%D0%B8%D1%80%D0%BA%D0%BE%D0%B2.djvu/147&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=Page:%D0%97%D0%B0_%D0%BC%D0%B0%D0%BA%D0%B5%D0%B4%D0%BE%D0%BD%D1%81%D0%BA%D0%B8%D1%82%D0%B5_%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B8_-_%D0%9A%D1%80%D1%81%D1%82%D0%B5_%D0%9F%D0%B5%D1%82%D0%BA%D0%BE%D0%B2_%D0%9C%D0%B8%D1%81%D0%B8%D1%80%D0%BA%D0%BE%D0%B2.djvu/148&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=Page:%D0%97%D0%B0_%D0%BC%D0%B0%D0%BA%D0%B5%D0%B4%D0%BE%D0%BD%D1%81%D0%BA%D0%B8%D1%82%D0%B5_%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B8_-_%D0%9A%D1%80%D1%81%D1%82%D0%B5_%D0%9F%D0%B5%D1%82%D0%BA%D0%BE%D0%B2_%D0%9C%D0%B8%D1%81%D0%B8%D1%80%D0%BA%D0%BE%D0%B2.djvu/149&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=Page:%D0%97%D0%B0_%D0%BC%D0%B0%D0%BA%D0%B5%D0%B4%D0%BE%D0%BD%D1%81%D0%BA%D0%B8%D1%82%D0%B5_%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B8_-_%D0%9A%D1%80%D1%81%D1%82%D0%B5_%D0%9F%D0%B5%D1%82%D0%BA%D0%BE%D0%B2_%D0%9C%D0%B8%D1%81%D0%B8%D1%80%D0%BA%D0%BE%D0%B2.djvu/150&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=Page:%D0%97%D0%B0_%D0%BC%D0%B0%D0%BA%D0%B5%D0%B4%D0%BE%D0%BD%D1%81%D0%BA%D0%B8%D1%82%D0%B5_%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B8_-_%D0%9A%D1%80%D1%81%D1%82%D0%B5_%D0%9F%D0%B5%D1%82%D0%BA%D0%BE%D0%B2_%D0%9C%D0%B8%D1%81%D0%B8%D1%80%D0%BA%D0%BE%D0%B2.djvu/151&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=Page:%D0%97%D0%B0_%D0%BC%D0%B0%D0%BA%D0%B5%D0%B4%D0%BE%D0%BD%D1%81%D0%BA%D0%B8%D1%82%D0%B5_%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B8_-_%D0%9A%D1%80%D1%81%D1%82%D0%B5_%D0%9F%D0%B5%D1%82%D0%BA%D0%BE%D0%B2_%D0%9C%D0%B8%D1%81%D0%B8%D1%80%D0%BA%D0%BE%D0%B2.djvu/152&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=Page:%D0%97%D0%B0_%D0%BC%D0%B0%D0%BA%D0%B5%D0%B4%D0%BE%D0%BD%D1%81%D0%BA%D0%B8%D1%82%D0%B5_%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B8_-_%D0%9A%D1%80%D1%81%D1%82%D0%B5_%D0%9F%D0%B5%D1%82%D0%BA%D0%BE%D0%B2_%D0%9C%D0%B8%D1%81%D0%B8%D1%80%D0%BA%D0%BE%D0%B2.djvu/153&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=Page:%D0%97%D0%B0_%D0%BC%D0%B0%D0%BA%D0%B5%D0%B4%D0%BE%D0%BD%D1%81%D0%BA%D0%B8%D1%82%D0%B5_%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B8_-_%D0%9A%D1%80%D1%81%D1%82%D0%B5_%D0%9F%D0%B5%D1%82%D0%BA%D0%BE%D0%B2_%D0%9C%D0%B8%D1%81%D0%B8%D1%80%D0%BA%D0%BE%D0%B2.djvu/154&action=raw",
+        "https://mk.wikisource.org/w/index.php?title=Page:%D0%97%D0%B0_%D0%BC%D0%B0%D0%BA%D0%B5%D0%B4%D0%BE%D0%BD%D1%81%D0%BA%D0%B8%D1%82%D0%B5_%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B8_-_%D0%9A%D1%80%D1%81%D1%82%D0%B5_%D0%9F%D0%B5%D1%82%D0%BA%D0%BE%D0%B2_%D0%9C%D0%B8%D1%81%D0%B8%D1%80%D0%BA%D0%BE%D0%B2.djvu/155&action=raw"
+      ],
+      "replace": [
+        [
+          "(?<=[\\u0400-\\u04FF])a|a(?=[\\u0400-\\u04FF])",
+          "а"
+        ],
+        [
+          "(?<=[\\u0400-\\u04FF])c|c(?=[\\u0400-\\u04FF])",
+          "с"
+        ],
+        [
+          "(?<=[\\u0400-\\u04FF])e|e(?=[\\u0400-\\u04FF])",
+          "е"
+        ],
+        [
+          "(?<=[\\u0400-\\u04FF])o|o(?=[\\u0400-\\u04FF])",
+          "о"
+        ],
+        [
+          "(?<=[\\u0400-\\u04FF])p|p(?=[\\u0400-\\u04FF])",
+          "р"
+        ],
+        [
+          "(?<=[\\u0400-\\u04FF])x|x(?=[\\u0400-\\u04FF])",
+          "х"
+        ],
+        [
+          "(?<=[\\u0400-\\u04FF])y|y(?=[\\u0400-\\u04FF])",
+          "у"
+        ],
+        [
+          "(?<=[\\u0400-\\u04FF])j|j(?=[\\u0400-\\u04FF])",
+          "ј"
+        ],
+        [
+          "(?<=[\\u0400-\\u04FF])s|s(?=[\\u0400-\\u04FF])",
+          "с"
+        ],
+        [
+          "(?<=[\\u0400-\\u04FF])A|A(?=[\\u0400-\\u04FF])",
+          "А"
+        ],
+        [
+          "(?<=[\\u0400-\\u04FF])B|B(?=[\\u0400-\\u04FF])",
+          "В"
+        ],
+        [
+          "(?<=[\\u0400-\\u04FF])C|C(?=[\\u0400-\\u04FF])",
+          "С"
+        ],
+        [
+          "(?<=[\\u0400-\\u04FF])E|E(?=[\\u0400-\\u04FF])",
+          "Е"
+        ],
+        [
+          "(?<=[\\u0400-\\u04FF])H|H(?=[\\u0400-\\u04FF])",
+          "Н"
+        ],
+        [
+          "(?<=[\\u0400-\\u04FF])K|K(?=[\\u0400-\\u04FF])",
+          "К"
+        ],
+        [
+          "(?<=[\\u0400-\\u04FF])M|M(?=[\\u0400-\\u04FF])",
+          "М"
+        ],
+        [
+          "(?<=[\\u0400-\\u04FF])O|O(?=[\\u0400-\\u04FF])",
+          "О"
+        ],
+        [
+          "(?<=[\\u0400-\\u04FF])P|P(?=[\\u0400-\\u04FF])",
+          "Р"
+        ],
+        [
+          "(?<=[\\u0400-\\u04FF])T|T(?=[\\u0400-\\u04FF])",
+          "Т"
+        ],
+        [
+          "(?<=[\\u0400-\\u04FF])X|X(?=[\\u0400-\\u04FF])",
+          "Х"
+        ],
+        [
+          "(?<=[\\u0400-\\u04FF])J|J(?=[\\u0400-\\u04FF])",
+          "Ј"
+        ],
+        [
+          "<noinclude>[\\s\\S]*?</noinclude>",
+          ""
+        ],
+        [
+          "<ref[^>]*>[\\s\\S]*?</ref>",
+          ""
+        ],
+        [
+          "\\{\\{(?:rule|nop|PageLayout|RunningHeader)[^}]*\\}\\}",
+          ""
+        ],
+        [
+          "\\{\\{frac\\|(\\d+)\\|(\\d+)\\|(\\d+)\\}\\}",
+          "\\1 \\2/\\3"
+        ],
+        [
+          "\\{\\{frac\\|(\\d+)\\|(\\d+)\\}\\}",
+          "\\1/\\2"
+        ],
+        [
+          "\\{\\{lp\\|\\|([^}]*)\\}\\}",
+          "\\1"
+        ],
+        [
+          "\\{\\{(?:center|larger|X-larger block)\\|",
+          ""
+        ],
+        [
+          "\\}\\}",
+          ""
+        ],
+        [
+          "(\\w)-\\n\\n(?=[а-шѓќљњџѕјiі])",
+          "\\1"
+        ],
+        [
+          "([^.!?:;\"“»\\n])\\n\\n(?=[а-шѓќљњџѕјiі])",
+          "\\1 "
+        ],
+        [
+          "(?<=[\\u0400-\\u04FF'’])[iі]|[iі](?=[\\u0400-\\u04FF'’])",
+          "ј"
+        ],
+        [
+          "[IІ](?=[\\u0400-\\u04FF])",
+          "Ј"
+        ],
+        [
+          "н['’]",
+          "њ"
+        ],
+        [
+          "Н['’]",
+          "Њ"
+        ],
+        [
+          "л['’]",
+          "љ"
+        ],
+        [
+          "Л['’]",
+          "Љ"
+        ],
+        [
+          "г['’]",
+          "ѓ"
+        ],
+        [
+          "Г['’]",
+          "Ѓ"
+        ],
+        [
+          "к['’]",
+          "ќ"
+        ],
+        [
+          "К['’]",
+          "Ќ"
+        ],
+        [
+          "\\u00a0",
+          " "
+        ],
+        [
+          "  +",
+          " "
+        ],
+        [
+          "^ +| +$",
+          ""
+        ],
+        [
+          "^ПРЕДГООР\\.$",
+          "Предгоор"
+        ],
+        [
+          "^Неколку зборои за македонцкијот литературен јазик$",
+          "Неколку зборои за македонцкиот литературен јазик"
+        ],
+        [
+          "X[ІЈIі]X",
+          "XIX"
+        ]
+      ],
+      "append": "Извор: Викиизвор (https://mk.wikisource.org/wiki/За_македонцките_работи), текст од првото издание (Софија, 1903), со ј наместо i. Делото е во јавна сопственост."
+    }
+  ]
+}

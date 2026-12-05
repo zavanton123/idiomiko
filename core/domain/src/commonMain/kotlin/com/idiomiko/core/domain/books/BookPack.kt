@@ -318,6 +318,14 @@ object BookPacks {
             downloadSize = 904_956,
         ),
         BookPack(
+            id = "books-mk",
+            languageCode = "mk",
+            title = "Macedonian",
+            summary = "Authentic Macedonian texts from B1 to C2: encyclopedia reads on North Macedonia, folk tales of every kind, Cepenkov's Siljan the Stork, Miladinov's poems and folk songs, and Misirkov's founding essay on the Macedonian language.",
+            url = "$BASE_URL/books-mk.sqlite.gzip",
+            downloadSize = 350_194,
+        ),
+        BookPack(
             id = "books-nl",
             languageCode = "nl",
             title = "Dutch",
