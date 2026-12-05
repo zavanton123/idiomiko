@@ -1,0 +1,225 @@
+{
+  "id": "az-mini-7800",
+  "rankUpTo": 7800,
+  "level": "C1",
+  "title": "Dövlət və vətəndaş",
+  "description": "Ten texts on the state and its citizens: a programmer on the e-government portal, a metro pickpocket caught on camera, a column comparing the state budget with a grandmother's notebook, a journalist on flattery and disrespect in the press, two restored places of worship near Şəki, a visit to a state children's polyclinic, a Quba fruit grower with a subsidy and a hawk, a teacher's jubilee and two olympiad medalists, the reopening of the Bakı opera house, and a day with a village police officer near Lənkəran.",
+  "topic": "State and citizens",
+  "names": [
+    "Sabuhi",
+    "Həmzəyev",
+    "Aqil",
+    "Kazımov",
+    "Şəmsi",
+    "Babayev",
+    "Bakı",
+    "Cəmşid",
+    "Mustafayev",
+    "Rusiya",
+    "Azərbaycan",
+    "Xəzər",
+    "Gülay",
+    "Şirinova",
+    "Füzuli",
+    "Şəki",
+    "Elvira",
+    "Səmədova",
+    "Mirzəli",
+    "Həsənzadə",
+    "Ülkər",
+    "Bağırova",
+    "Sərxan",
+    "Zülfiyyə",
+    "Cəlilova",
+    "Quba",
+    "Rasim",
+    "Cəfərli",
+    "Sumqayıt",
+    "Validə",
+    "Əsgərova",
+    "Nuray",
+    "Samir",
+    "Eldar",
+    "Vəliyev",
+    "Ellada",
+    "Kərimli",
+    "Milan",
+    "YUNESKO",
+    "İlqar",
+    "Əhmədov",
+    "Lənkəran",
+    "Gülnaz",
+    "Zakir",
+    "Mürsəl",
+    "Nailə"
+  ],
+  "lessons": [
+    {
+      "title": "Vətəndaşın rəqəmsal açarı",
+      "summary": "In an interview, the programmer Sabuhi Həmzəyev explains how the state's e-services portal works: how it identifies a citizen, why every citizen has a unique number and personal data is kept encoded, how a flawed system was optimised, how a program now answers simple requests, why his team focuses on one problem a month, and what he says to citizens who doubt that their data is safe.",
+      "newWords": [
+        "identifikasiya",
+        "proqramçı",
+        "kodlaşdırmaq",
+        "optimallaşdırmaq",
+        "şəkk",
+        "naqis",
+        "cavablamaq",
+        "fokuslamaq",
+        "intervü",
+        "təkrarsız"
+      ],
+      "text": "Dövlət xidmətlərinin internetə köçməsi vətəndaşın gündəlik həyatını çox dəyişib. Arayış almaq, vergini ödəmək, uşağı bağçaya yazdırmaq üçün artıq növbəyə durmaq lazım deyil. Bu intervüdə dövlət portalı üzərində işləyən proqramçılar qrupunun rəhbəri Sabuhi Həmzəyevlə bu sistemin necə qurulduğundan danışdıq.\n\n— Sabuhi bəy, adi vətəndaş portala daxil olanda ilk olaraq nə baş verir?\n\n— İlk addım identifikasiyadır. Sistem qarşısındakı adamın həqiqətən o adam olduğunu yoxlamalıdır. Vətəndaş şəxsiyyət vəsiqəsinin nömrəsini yazır, sonra telefonuna gələn kodu daxil edir. Bu identifikasiya bir neçə saniyə çəkir, amma onun arxasında proqramçıların illərlə gördüyü iş dayanır. Etibarlı identifikasiyası olmayan sistemə heç kim pasportunu, evini, pulunu etibar etməz.\n\n— Sistem vətəndaşı nəyə görə tanıyır?\n\n— Hər vətəndaşın sistemdə təkrarsız nömrəsi var. Bu nömrə başqa heç kimə verilmir, insan dünyasını dəyişəndən sonra da başqasına keçmir, yəni həqiqətən təkrarsızdır. Şəxsi məlumatlar isə bazada açıq yazılmır: onlar kodlaşdırılır. Sistem hər məlumatı xüsusi qaydalarla kodlaşdırır və kodlaşdırılmış məlumatı açar olmadan oxumaq mümkün deyil. Bizim proqramçılar arasında belə bir söz var: açıq saxlanan məlumat açıq qalan qapıya bənzəyir.\n\n— Bir neçə il əvvəl vətəndaşlar portalın yavaş işləməsindən çox şikayət edirdi. O şikayətlər haqlı idi?\n\n— Bəli, haqlı idi. O vaxt sistem naqis idi: bəzi xidmətlər işləyirdi, bəziləri yarımçıq qalırdı. Naqis sistem vətəndaşın etibarını tez itirir. Ona görə biz bütün proqramı optimallaşdırmaq qərarına gəldik. Serverlər yeniləndi, artıq addımlar silindi. Bu işin özü bir il çəkdi. İndi sistem optimallaşdırılıb və sorğuya orta hesabla iki saniyədə cavab verir.\n\n— Vətəndaşların müraciətlərinə kim cavab verir?\n\n— Hər gün minlərlə müraciət gəlir. Sadə sualları artıq proqram özü cavablayır. Məsələn, \"Pasportum nə vaxt hazır olacaq?\" sualını cavablamaq üçün insana ehtiyac yoxdur. Mürəkkəb müraciətləri isə əməkdaşlarımız özləri cavablayır. Keçən il gələn müraciətlərin hamısı cavablanıb.\n\n— İşinizdə ən çətin nədir?\n\n— Diqqəti bir yerə yığmaq. Proqramçı hər şeyi eyni anda düzəltmək istəyir, amma belə olanda heç nə düzəlmir. Ona görə qrupumuz hər ay yalnız bir problemə fokuslanır. Bu ay, məsələn, yaşlı vətəndaşlar üçün xidmətlərə fokuslanıb: onlar üçün iri hərfli, sadə ekranlar hazırlayırıq.\n\n— Bəzi vətəndaşlarda şəkk var: məlumatlarımız həqiqətən qorunur?\n\n— Bu şəkk təbiidir, mən onu başa düşürəm. İnsan şəxsi məlumatını kimə verdiyini bilmək istəyir. Amma bir şeydə şəkkim yoxdur: məlumat kodlaşdırılmış saxlanır və onu yalnız vətəndaşın öz icazəsi ilə görmək olar. Hər vətəndaş öz məlumatına kimin baxdığını portalda yoxlaya bilər.\n\nBu intervü portalın yeni versiyası istifadəyə veriləndən bir həftə sonra yazılıb.\n\nSuallar:\nVətəndaş portala daxil olanda ilk addım nədir?\nİlk addım identifikasiyadır: sistem adamın həqiqətən o adam olduğunu yoxlayır.\nVətəndaşın şəxsi məlumatları bazada necə saxlanır?\nOnlar kodlaşdırılır və açar olmadan oxunmur.\nNiyə proqramçılar bütün proqramı optimallaşdırmaq qərarına gəldi?\nÇünki sistem naqis idi və vətəndaşların etibarını itirirdi.\nSadə müraciətləri kim cavablayır?\nSadə müraciətləri proqram özü cavablayır.\nSabuhi bəyin qrupu bu ay nəyə fokuslanıb?\nQrup yaşlı vətəndaşlar üçün xidmətlərə fokuslanıb.\nVətəndaş öz məlumatına kimin baxdığını necə bilə bilər?\nO, bunu portalda yoxlaya bilər."
+    },
+    {
+      "title": "Metroda itən pulqabı",
+      "summary": "Aqil Kazımov tells how his wallet was stolen in a crowded Bakı metro carriage: he could not pay his fare, a woman shouted when she saw the thief, the police inspector Şəmsi Babayev studied the camera footage, recognised a short, left-handed pickpocket he knew, found the wallet, and gently reproached Aqil for keeping it in his back pocket.",
+      "newWords": [
+        "cibgirlik",
+        "pulqabı",
+        "çırpışdırmaq",
+        "gedişhaqqı",
+        "videolent",
+        "hayqırmaq",
+        "gödək",
+        "solaxay",
+        "qism",
+        "məzəmmət"
+      ],
+      "text": "Mənim adım Aqil Kazımovdur, otuz iki yaşım var, Bakıda bir tikinti şirkətində mühasib işləyirəm. Hər səhər işə metro ilə gedirəm. Keçən ay başıma gələn bir hadisəni yazmaq istəyirəm, çünki o, mənə həm polis işi, həm də öz diqqətsizliyim haqqında çox şey öyrətdi.\n\nHəmin səhər vaqon adamla dolu idi. Qapının yanında dayanmışdım, çantam əlimdə, pulqabı isə şalvarımın arxa cibində idi. \"28 May\" stansiyasında çoxlu adam mindi, hamı bir-birinə sıxıldı. Kimsə məni itələdi, mən də bir az yerimdən tərpəndim. O an heç nə hiss etmədim.\n\nİş yerimin yaxınlığındakı stansiyada düşdüm və avtobusa minmək istədim. Kartımda pul qalmamışdı, gedişhaqqını ödəmək üçün əlimi cibimə saldım. Cib boş idi. Pulqabı yox idi! Pulqabının içində şəxsiyyət vəsiqəm, bank kartım və bir az nağd pul vardı. Gedişhaqqı cəmi bir neçə qəpik idi, amma onu ödəməyə pulum yox idi. Sürücü vəziyyətimi başa düşdü və məni pulsuz apardı.\n\nSonra məlum oldu ki, vaqonda bir qadın oğrunu görübmüş. O, kiminsə əlinin mənim cibimə girdiyini görüb hayqırdı: \"Oğru! Cibinə baxın!\" Amma vaqonda o qədər səs-küy var idi ki, qadın hayqıranda mən heç nə eşitmədim. Qadın sonra polisə yaxınlaşıb hər şeyi danışdı. Onun hayqırması oğrunu qorxutmuşdu: o, növbəti stansiyada qaçıb getmişdi.\n\nHəmin gün metro polisinə müraciət etdim. Məni polis kapitanı Şəmsi Babayev qəbul etdi. O dedi ki, metroda cibgirlik ən çox səhər və axşam, adamlar işə gedib-gələndə olur. \"Cibgirlik böyük cinayət sayılmır, amma insanın gününü, bəzən ayını korlayır,\" dedi. \"Bir qism sərnişin isə oğurluğu heç polisə bildirmir.\" Sonra kameraların çəkdiyi videolentə baxmağa başladıq. Videolentdə oğru aydın görünürdü: gödək, enli kürəkli bir kişi idi. Boyu gödək olduğu üçün adamların arasında itirdi. Şəmsi bəy onu dərhal tanıdı. \"Bu adamı tanıyıram,\" dedi, \"solaxaydır. Görürsən, sol əli ilə işləyir. Solaxay cibgirlər azdır, ona görə onu yaxşı xatırlayıram.\" Doğrudan da, videolentdə oğru sol əlini ehmalca mənim cibimə salıb pulqabını çırpışdırırdı.\n\nİki gün sonra Şəmsi bəy mənə zəng etdi: oğru tutulmuşdu, pulqabı da onda idi. Nağd pul yox idi, amma sənədlərim yerindəydi. Polis şöbəsində Şəmsi bəy mənə dedi: \"Bir qism cibgirlər pulu dərhal xərcləyir, sənədləri isə atır. Sənin bəxtin gətirdi.\" Sonra məzəmmətlə başını bulayıb əlavə etdi: \"Pulqabını heç vaxt arxa cibdə saxlama. Arxa cibdən onu çırpışdırmaq uşaq oyunudur.\" Onun məzəmməti haqlı idi və mən etiraz etmədim.\n\nİndi pulqabı həmişə içəri cibimdə olur. Bu hadisə mənə bir şeyi də göstərdi: dövlət hər yerdə bizi qoruya bilməz, bir qism işi vətəndaş özü görməlidir.\n\nSuallar:\nAqilin pulqabı harada idi?\nPulqabı onun şalvarının arxa cibində idi.\nAqil pulqabının itdiyini nə vaxt bildi?\nO, avtobusda gedişhaqqını ödəmək istəyəndə bildi.\nVaqondakı qadın nə etdi?\nO, oğrunu görüb hayqırdı və sonra polisə hər şeyi danışdı.\nVideolentdə oğru necə görünürdü?\nO, gödək, enli kürəkli bir kişi idi və sol əli ilə işləyirdi.\nŞəmsi Babayev oğrunu niyə dərhal tanıdı?\nÇünki o, solaxay idi, solaxay cibgirlər isə azdır.\nŞəmsi bəy Aqili nə üçün məzəmmət etdi?\nÇünki Aqil pulqabını arxa cibində saxlayırdı."
+    },
+    {
+      "title": "Nənəmin dəftəri və dövlət büdcəsi",
+      "summary": "In a column, the economist Cəmşid Mustafayev compares the state budget with the notebook in which his grandmother, the family's treasurer, wrote down income and spending: oil from the Caspian shelf, the hard work of balancing the budget, the Russian default of 1998, the danger of populism, the Soviet \"state of the proletariat\" run by the nomenklatura, the liberalism of the 1990s and its investors, and why Azerbaijan gave up the income casinos could bring.",
+      "newWords": [
+        "mədaxil",
+        "xəzinədar",
+        "şelf",
+        "tarazlaşdırmaq",
+        "defolt",
+        "populizm",
+        "proletariat",
+        "nomenklatura",
+        "liberalizm",
+        "sərmayədar",
+        "qumarxana"
+      ],
+      "text": "Uşaqlığımda ailəmizin xəzinədarı nənəm idi. Babamın təqaüdü də, atamın maaşı da ayın əvvəlində onun əlinə gəlirdi. Nənəm köhnə bir dəftərə bütün mədaxili və bütün xərcləri yazırdı: çörəyə nə qədər, işığa nə qədər, məktəb paltarına nə qədər. \"Mədaxil xərcdən az olsa, evə borc girər,\" deyirdi, \"borc da evin bərəkətini aparar.\" İndi iqtisadçı kimi dövlət büdcəsinə baxanda tez-tez nənəmin dəftəri yadıma düşür.\n\nDövlət də ailə kimidir: onun da mədaxili və xərcləri var, onun da xəzinədarı var — bu, Maliyyə Nazirliyidir. Bizim büdcənin mədaxilinin böyük hissəsi neftdən və qazdan gəlir. Yataqların çoxu Xəzərin şelfində yerləşir. Şelf dənizin sahilə yaxın, dayaz hissəsidir; orada quyu qazmaq açıq dənizdən ucuz başa gəlir. Amma Xəzərin şelfindəki sərvət əbədi deyil, neftin qiyməti də hər il dəyişir.\n\nBüdcəni tarazlaşdırmaq, yəni xərcləri büdcənin mədaxilinə uyğunlaşdırmaq, bütün xəzinədarlar üçün əsas işdir. Neftin qiyməti düşəndə büdcəni tarazlaşdırmaq çətinləşir. Belə vaxtlarda hökumət iki yoldan birini seçir: ya xərcləri azaldır, ya da borc alır. Borcun da həddi var. Borcunu ödəyə bilməyən dövlət defolt elan edir. 1998-ci ildə Rusiyada belə oldu: dövlət borclarını ödəyə bilmədi, rubl bir neçə həftədə dəyərinin üçdə ikisini itirdi. O defoltdan sonra minlərlə ailənin əmanəti yox oldu, onun təsirini qonşu ölkələr də hiss etdi.\n\nƏn təhlükəli yol isə populizmdir. Populizm seçiciyə xoş gələn, amma büdcənin ödəyə bilmədiyi vədlərdir: maaşları bir ildə iki dəfə artırmaq, hər şeyi pulsuz etmək. Populizmin qiymətini həmişə sonra, bəzən uşaqlarımız ödəyir.\n\nTarix hər iki ifratı görüb. Sovet dövründə dövlət özünü proletariatın dövləti adlandırırdı: guya hakimiyyət fəhlələrin əlində idi. Əslində isə qərarları nomenklatura verirdi, yəni partiyanın yuxarıdan təyin etdiyi imtiyazlı məmurlar. Partiya nomenklaturasının öz mağazaları, öz xəstəxanaları vardı, proletariat isə növbədə dayanırdı. Sovet İttifaqı dağılandan sonra bir çox ölkə liberalizmə üz tutdu: dövlət iqtisadiyyatdan çəkilməli, bazar hər şeyi özü tənzimləməli idi. Liberalizm xarici sərmayədarlar üçün qapıları açdı. Sərmayədar ölkəyə pul və texnologiya gətirdi, amma bəzi ölkələrdə zavodlar bağlandı, yoxsulluq artdı. Yaxşı büdcə nə partiya nomenklaturasının, nə də sərmayədarların büdcəsi olmalıdır; o, bütün vətəndaşların büdcəsidir.\n\nBəzi dövlətlər əlavə mədaxil üçün qumarxanalara geniş yol açır. Azərbaycanda isə qumarxanalar uzun illərdir qadağandır. Dövlət bu mədaxildən imtina edib, çünki qumarxana çox vaxt ailələri dağıdır. Mənə elə gəlir ki, bu düzgün qərardır: büdcə yalnız rəqəmlərdən ibarət deyil.\n\nNənəmin dəftərində ən çox təkrarlanan söz \"ehtiyat\" idi. Hər ay nə qədər az olsa da, bir az pulu bir kənara qoyurdu. Neftdən gələn pulun bir hissəsini fonda yığan dövlət də eyni şeyi edir. Nənəm iqtisadiyyat oxumamışdı, amma ən vacib qaydanı bilirdi.\n\nCəmşid Mustafayev, iqtisadçı\n\nSuallar:\nMüəllifin uşaqlığında ailənin xəzinədarı kim idi?\nAilənin xəzinədarı onun nənəsi idi.\nDövlət büdcəsinin mədaxilinin böyük hissəsi haradan gəlir?\nO, əsasən Xəzərin şelfində çıxarılan neftdən və qazdan gəlir.\nBüdcəni tarazlaşdırmaq nə deməkdir?\nBu, xərcləri büdcənin mədaxilinə uyğunlaşdırmaq deməkdir.\n1998-ci ildə Rusiyada nə baş verdi?\nRusiya borclarını ödəyə bilmədi və defolt elan etdi.\nSovet dövründə qərarları kim verirdi?\nQərarları proletariat yox, nomenklatura verirdi.\nAzərbaycan niyə qumarxanalara icazə vermir?\nÇünki qumarxana çox vaxt ailələri dağıdır."
+    },
+    {
+      "title": "Jurnalistin iki xəstəliyi",
+      "summary": "In a column, the journalist Gülay Şirinova describes two illnesses of the press: the flattery of some pro-government papers, with their piles of epithets and facts that run against the truth, and the disrespectful jibes of some opposition sites; she recalls the constitutional ban on censorship, warns that trampling one journalist's rights tramples everyone's and lets lawlessness grow, and explains when foreigners are declared persona non qrata.",
+      "newWords": [
+        "məddahlıq",
+        "hakimiyyətyönlü",
+        "epitet",
+        "xilaf",
+        "atmaca",
+        "hörmətsiz",
+        "yolverilməzliyi",
+        "ayaqlamaq",
+        "hüquqsuzluq",
+        "persona"
+      ],
+      "text": "Otuz ildir ki, jurnalistikada çalışıram. Bu illər ərzində mətbuatımızın iki xəstəliyini görmüşəm: biri məddahlıqdır, o biri hörmətsizlik.\n\nMəddahlıq qədim sözdən gəlir. Məddah vaxtilə bazarlarda, qəhvəxanalarda hekayə danışan, bəzən də varlıları və hökmdarları tərifləyən adam idi. Bugünkü məddahlıq isə jurnalistin oxucu üçün yox, rəisinin xoşuna gəlmək üçün yazmasıdır. Bəzi hakimiyyətyönlü qəzetlər hər məmurun adının qabağına üç-dörd epitet düzür: \"müdrik\", \"yorulmaz\", \"xalqını sevən\". Epitet ədəbiyyatda gözəl vasitədir: Füzulinin şeirində hər epitet kiçik bir rəsmdir. Amma xəbər yazısında epitet çox vaxt həqiqəti gizlədir. Epitetlər faktı örtür və oxucu onu görmür.\n\nHakimiyyətyönlü olmaq özlüyündə ayıb deyil: hər qəzetin öz baxışı ola bilər və hakimiyyətyönlü bir jurnalist də dürüst ola bilər. Ayıb olan, məddahlıq naminə faktları dəyişməkdir. Həqiqətə xilaf yazı, kimin xeyrinə olursa olsun, oxucunu aldadır. Qanun da həqiqətə xilaf məlumat yaymağı qadağan edir, yəni burada jurnalistin vicdanı ilə qanun eyni şeyi tələb edir.\n\nİkinci xəstəlik o biri tərəfdədir. Bəzi müxalif saytlar rəqibi tənqid etmir, onu ələ salır. Onların yazıları atmacalarla doludur: nazirin boyuna, ləhcəsinə, geyiminə atmaca atırlar. Atmaca dost söhbətində yerində ola bilər, amma ciddi mübahisədə arqumentin yerini tutmur. Hörmətsiz dil isə oxucunu da hörmətsiz edir. Hörmətsiz başlıq bir gün çox oxunur, sonra unudulur, saytın adı isə ləkələnir.\n\nBəs jurnalistin öz hüquqları? Konstitusiyamız senzuranın yolverilməzliyi prinsipini təsbit edir: dövlət qəzetə nə yazacağını əmr edə bilməz. Jurnalistə qarşı zorakılığın yolverilməzliyi də qanunda aydın yazılıb. Amma bu prinsiplər kağız üzərində qalmamalıdır. Jurnalistin hüququnu ayaqlayan məmur əslində bütün vətəndaşların hüququnu ayaqlayır, çünki vətəndaş xəbəri jurnalistdən öyrənir. Hüquqsuzluq həmişə kiçik bir addımla başlayır: bir adamın hüququ ayaqlanır, hamı susur, sonra hüquqsuzluq adi hala çevrilir. Hüquqsuzluğa qarşı ən yaxşı dərman qanunun hamı üçün eyni olmasıdır.\n\nXarici jurnalistlər haqqında da bir neçə söz deyim. Ölkəmizin qanunlarını pozan xarici şəxslər, məsələn, Azərbaycanın icazəsi olmadan işğal altında olmuş torpaqlara səfər edənlər, persona non qrata, yəni arzuolunmaz şəxs elan edilir. Dövlətin buna haqqı var. Amma persona non qrata siyahısı tənqidçiləri susdurmaq vasitəsinə çevrilməməlidir.\n\nHər siyasətçinin bir ictimai personası var: xalqa göstərdiyi üz, danışıq tərzi, şəkillərdəki təbəssüm. Məddah bu personası tərifləyir, hörmətsiz jurnalist ona daş atır. Yaxşı jurnalist isə siyasətçinin personasına yox, əməllərinə baxır. Jurnalist nə məddah, nə də qeybətçi olmalıdır; o, vətəndaşın gözü və qulağıdır.\n\nGülay Şirinova, jurnalist\n\nSuallar:\nGülay Şirinovaya görə, mətbuatın iki xəstəliyi hansılardır?\nOnun fikrincə, bu xəstəliklər məddahlıq və hörmətsizlikdir.\nBəzi hakimiyyətyönlü qəzetlər məmurların adının qabağına nə düzür?\nOnlar üç-dörd epitet düzür, məsələn, \"müdrik\" və \"yorulmaz\".\nHəqiqətə xilaf yazı niyə ayıbdır?\nÇünki o, kimin xeyrinə olursa olsun, oxucunu aldadır.\nMüəllif atmacalar haqqında nə deyir?\nO deyir ki, atmaca ciddi mübahisədə arqumentin yerini tutmur.\nKonstitusiya hansı prinsipi təsbit edir?\nO, senzuranın yolverilməzliyi prinsipini təsbit edir.\nHüquqsuzluq necə başlayır?\nBir adamın hüququ ayaqlanır, hamı susur və hüquqsuzluq adi hala çevrilir."
+    },
+    {
+      "title": "Bərpa olunan iki ibadətgah",
+      "summary": "A report on a press trip to two restored places of worship near Şəki: the art historian Elvira Səmədova shows the naves of an ancient Albanian church and explains its origin, the architect Mirzəli Həsənzadə shows the mosque's new glazed tiles, an old treatise found in the mosque explains that \"caliph\" means \"successor\" and what the oath of allegiance meant, and a state official explains why religious communities must register and how unregistered sects once turned young men into suicide bombers.",
+      "newWords": [
+        "ibadətgah",
+        "sənətşünas",
+        "nef",
+        "yaranış",
+        "arxitektor",
+        "kaşı",
+        "risalə",
+        "canişin",
+        "beyət",
+        "sekta",
+        "intiharçı"
+      ],
+      "text": "Ötən həftə Dini Qurumlarla İş üzrə Dövlət Komitəsi jurnalistlər üçün Şəki rayonuna səfər təşkil etdi. Məqsəd dövlətin vəsaiti ilə bərpa olunan iki ibadətgahı göstərmək idi: qədim alban kilsəsini və XIX əsrə aid bir məscidi. Komitənin əməkdaşı yolda dedi: \"Bu iki ibadətgah bir kənddə, bir-birindən üç yüz metr aralıda dayanır. Bizim tariximiz də belədir.\"\n\nKilsədə bizi sənətşünas Elvira Səmədova qarşıladı. Elvira xanım otuz ildir alban memarlığını öyrənir. Bina içəridən uzun və hündür idi. Sənətşünas əli ilə ortadakı geniş hissəni göstərdi: \"Bu, nefdir. Nef kilsənin dua edənlərin dayandığı əsas hissəsidir. Bu binada üç nef var: ortada geniş nef, yanlarda isə iki dar nef. Yan neflər sütunlarla ayrılır.\" Sonra kilsənin yaranışından danışdı. Onun sözlərinə görə, bu yerdə ilk ibadətgah eramızın ilk əsrlərində tikilib, indiki bina isə sonralar onun yerində ucalıb. \"Hər ibadətgahın yaranışı bir əfsanə ilə başlayır,\" dedi Elvira xanım, \"amma sənətşünas əfsanəyə yox, daşa inanmalıdır. Daşlar isə göstərir ki, bina ən azı səkkiz yüz ildir burada dayanır.\"\n\nMəsciddə bizi bərpa işlərinə rəhbərlik edən arxitektor Mirzəli Həsənzadə gözləyirdi. Məscidin divarlarının aşağı hissəsi mavi və yaşıl kaşı ilə örtülmüşdü. \"Köhnə kaşıların çoxu sınmışdı,\" dedi arxitektor. \"Biz onları atmadıq: hər kaşının şəklini çəkdik, rəngini ölçdük, sonra eyni rəngdə yeni kaşılar bişirtdik.\" Arxitektor sözünə davam etdi: \"Arxitektor bərpada yeni bina tikmir, köhnə binanın səsini eşitməyə çalışır.\"\n\nBərpa zamanı məscidin divarındakı bir oyuqdan köhnə bir risalə tapılmışdı. Risalə XIX əsrdə yaşamış yerli bir alim tərəfindən yazılmışdı. Elvira xanım risalənin bir səhifəsini oxudu. Alim yazırdı ki, \"xəlifə\" sözü ərəbcə \"canişin\" deməkdir: ilk xəlifələr Peyğəmbərin canişinləri sayılırdı. Xəlifə isə öz növbəsində uzaq vilayətlərə, o cümlədən bu torpaqlara, canişin təyin edirdi. Müsəlmanlar xəlifəyə beyət edirdilər, yəni ona sədaqət andı içirdilər. Amma risalənin müəllifi bir şeyi xüsusi qeyd edirdi: beyət hökmdara sədaqət vədidir, başqa dindən olan qonşuya düşmənçilik əmri deyil.\n\nAxşam komitənin əməkdaşı bizə dövlətin dinə münasibətindən danışdı. Qanuna görə, hər dini icma dövlət qeydiyyatından keçməlidir. \"Biz heç kimin imanına qarışmırıq,\" dedi o. \"Qeydiyyat ona görə lazımdır ki, dini icmanın arxasında kimin dayandığını bilək.\" O, 2010-cu illəri xatırlatdı: o vaxt qeydiyyatsız bir neçə radikal sekta gəncləri öz sıralarına çəkirdi. Belə sektalar gənclərə dünyanı qara rəngdə göstərir, onları ailələrindən ayırırdı. Sektanın təsiri altına düşən bəzi gənclər xarici ölkələrdəki müharibələrə gedib intiharçı oldu. \"Bir intiharçının arxasında həmişə onu aldadan bir sekta durur,\" dedi əməkdaş. \"Onunla mübarizənin ən yaxşı yolu polis yox, savaddır.\" Komitə indi məktəblərdə və məscidlərdə gənclərlə görüşlər keçirir.\n\nQayıdanda kəndin üstündə iki ibadətgahın qübbəsi və qülləsi yan-yana görünürdü.\n\nSuallar:\nJurnalistlərə hansı iki ibadətgah göstərildi?\nOnlara qədim alban kilsəsi və XIX əsrə aid bir məscid göstərildi.\nSənətşünas Elvira Səmədova nefi necə izah etdi?\nO dedi ki, nef kilsənin dua edənlərin dayandığı əsas hissəsidir.\nArxitektor köhnə kaşılarla nə etdi?\nO, onların şəklini çəkdi, rəngini ölçdü və eyni rəngdə yeni kaşılar bişirtdi.\nRisalənin müəllifinə görə, \"xəlifə\" sözü nə deməkdir?\nBu söz \"canişin\" deməkdir.\nBeyət nədir?\nBeyət hökmdara sədaqət andı içməkdir.\nKomitənin əməkdaşına görə, sektalarla mübarizənin ən yaxşı yolu nədir?\nOnun fikrincə, ən yaxşı yol polis yox, savaddır."
+    },
+    {
+      "title": "Uşaq poliklinikasında bir səhər",
+      "summary": "Ülkər Bağırova takes her six-year-old son Sərxan, whose tummy has been aching and who is constipated, to the pediatrician at their state polyclinic; Dr Zülfiyyə Cəlilova, who has hundreds of young patients under the health insurance scheme, prescribes no medicine but legumes, water, ayran and magnesium-rich food, tells her that a child who has just started school also needs tenderness, and warns her about cheap children's cosmetics that may contain phenol.",
+      "newWords": [
+        "pediatr",
+        "pasient",
+        "göynəmək",
+        "qəbiz",
+        "paxlalı",
+        "ayran",
+        "maqnezium",
+        "nəvaziş",
+        "kosmetika",
+        "fenol"
+      ],
+      "text": "Ülkər Bağırovanın altı yaşlı oğlu Sərxan bir həftə idi ki, qarnından şikayət edirdi. Səhərlər yeməkdən imtina edir, axşamlar isə \"qarnım göynəyir\" deyib divana uzanırdı. Ülkər əvvəlcə bunu məktəb həyəcanına bağladı: Sərxan sentyabrda birinci sinfə getmişdi. Amma qarın ağrısı keçmirdi, ona görə Ülkər oğlunu yaşadıqları məhəllədəki uşaq poliklinikasına, pediatrın qəbuluna apardı.\n\nİcbari tibbi sığorta tətbiq olunandan sonra poliklinikaya müraciət etmək asanlaşmışdı. Ülkər növbəni telefonla, internet vasitəsilə götürmüşdü və qəbul üçün pul ödəmədi. Pediatr Zülfiyyə Cəlilova iyirmi ildir bu poliklinikada işləyirdi. Onun sahəsində səkkiz yüzdən çox kiçik pasient var idi. \"Pasientlərin çoxunu doğulduğu gündən tanıyıram,\" dedi o gülümsəyərək. \"Bəziləri artıq öz uşaqlarını mənə gətirir.\"\n\nHəkim Sərxanın qarnını diqqətlə yoxladı, sonra Ülkərə bir neçə sual verdi: uşaq nə yeyir, nə qədər su içir, tualetə nə vaxt gedir. Məlum oldu ki, Sərxan qəbiz olub. \"Qarnının göynəməsinin səbəbi budur,\" dedi pediatr. \"Narahat olmayın, bu yaşda qəbiz çox olur, xüsusən də uşaq məktəbə yeni gedəndə. Uşaq dərsdə utanır, tualetə getmir, gün ərzində az su içir.\"\n\nÜlkər dərman yazılacağını gözləyirdi, amma pediatr dərman yazmadı. Əvəzində süfrəni dəyişməyi məsləhət gördü. \"Ağ çörəyi və şirniyyatı azaldın,\" dedi. \"Paxlalılar verin: mərci, lobya, noxud. Paxlalılar bağırsaq üçün faydalı liflə zəngindir. Hər gün bir stəkan ayran da içsin. Ayran bağırsağı yaxşı işlədir, həm də yayda susuzluğu yatırır.\" Sonra maqnezium haqqında danışdı: \"Maqnezium bağırsağın işinə kömək edir. Onu aptekdən almağa ehtiyac yoxdur: qoz, badam, ispanaq, qara çörək və elə həmin paxlalılar maqneziumla zəngindir.\"\n\nSonra Zülfiyyə xanım Sərxanın başını sığalladı və Ülkərə alçaq səslə dedi: \"Bir şeyi də unutmayın. Uşaq məktəbə yeni gedib, hər şey ona təzədir. Bu yaşda qarın ağrısının yarısı həyəcandandır. Ona bu günlərdə daha çox nəvaziş lazımdır. Nəvaziş də dərmandır, hətta bəzən ən yaxşı dərmandır.\" Ülkər həmin axşam oğlu ilə uzun müddət söhbət etdi, ona nəvazişlə nağıl oxudu.\n\nQəbulun sonunda Ülkər həkimdən bir məsləhət də istədi. Onun səkkiz yaşlı qızı bazardan ucuz kosmetika — dodaq boyası, dırnaq lakı — almaq istəyirdi. \"Mənim pasientlərim arasında belə kosmetikanın ucbatından dərisi qızaran uşaqlar az deyil,\" dedi pediatr. \"Etiketsiz ucuz kosmetikada fenol və başqa zərərli maddələr ola bilər. Fenol dəriyə hopur, uşağın orqanizmi üçün təhlükəlidir. Alanda tərkibini oxuyun: fenol varsa, o qutunu yerə qoyun.\"\n\nİki həftə sonra Sərxanın qarnı daha göynəmirdi. O, nənəsinin bişirdiyi mərci şorbasını həvəslə yeyir, axşamlar bir stəkan ayran içirdi.\n\nSuallar:\nSərxan nədən şikayət edirdi?\nO deyirdi ki, qarnı göynəyir.\nPediatr Zülfiyyə Cəlilovanın sahəsində neçə pasient var idi?\nOnun sahəsində səkkiz yüzdən çox kiçik pasient var idi.\nSərxanın qarın ağrısının səbəbi nə idi?\nSərxan qəbiz olmuşdu.\nPediatr Ülkərə hansı yeməkləri məsləhət gördü?\nO, paxlalılar, ayran və maqneziumla zəngin yeməklər məsləhət gördü.\nZülfiyyə xanıma görə, Sərxana nə lazımdır?\nOna daha çox nəvaziş lazımdır.\nUcuz kosmetika uşaq üçün niyə təhlükəli ola bilər?\nÇünki onda fenol və başqa zərərli maddələr ola bilər."
+    },
+    {
+      "title": "Qubalı bağban və onun qırğısı",
+      "summary": "A report from Quba: the fruit grower Rasim Cəfərli plants a new apple variety bred at the local research station with a state subsidy, follows the plant protection service's advice against the codling moth (spraying when only the calyx is left on the flowers, scraping the bark in winter to destroy the pupae), and keeps sparrows off his orchard and wheat field not with scarecrows but with a trained hawk.",
+      "newWords": [
+        "meyvəçilik",
+        "seleksiya",
+        "ziyanverici",
+        "kasacıq",
+        "pup",
+        "sünbül",
+        "müqəvva",
+        "qırğı"
+      ],
+      "text": "Quba qədimdən meyvəçilik diyarı sayılır. Burada alma, armud, heyva bağları kilometrlərlə uzanır, Quba alması isə Rusiyanın, Körfəz ölkələrinin bazarlarına qədər gedib çatır. Son illərdə dövlət meyvəçiliyə xüsusi diqqət ayırır: yeni bağ salan fermerə subsidiya verilir, aqrar kreditlərin faizi azaldılır. Rasim Cəfərli bu imkandan istifadə edən fermerlərdən biridir.\n\nRasim kişi əlli yaşındadır. O, atasından qalan köhnə bağın yanında iki hektarlıq yeni bağ salıb. Yeni bağda Qubadakı elmi stansiyanın seleksiya yolu ilə yaratdığı alma sortu əkilib. \"Seleksiya uzun işdir,\" deyir Rasim kişi. \"Alimlər on beş il iki sortu çarpazlaşdırıb, ən yaxşı ağacları seçiblər. Bu sort şaxtaya davamlıdır, alması da qışa qədər xarab olmur. Seleksiyası Qubada aparılıb, yəni bu torpağa öyrəşib.\"\n\nAmma hər bağbanın bir düşməni var: ziyanvericilər. Quba bağlarında ən təhlükəli ziyanverici alma meyvəyeyənidir. Bu kiçik kəpənəyin tırtılı almanın içinə girib onu içəridən yeyir. Bitki mühafizəsi xidmətinin mütəxəssisi Rasimə öyrədib ki, ziyanvericiyə qarşı mübarizənin vaxtı düzgün seçilməlidir. Alma ağacı çiçəkləyəndən sonra ləçəklər tökülür, hər çiçəkdən yalnız yaşıl kasacıq qalır. Tırtıl çox vaxt meyvəyə məhz kasacığın olduğu tərəfdən girir. Ona görə ilk dərmanlama ləçəklər töküləndə, kasacıq hələ açıq olanda aparılır. \"Kasacıq bağlanandan sonra dərman içəri keçmir,\" deyir Rasim kişi.\n\nQışda da iş bitmir. Payızda tırtıllar ağacın qabığının altına girir və orada pup mərhələsinə keçir. Pup tərpənmir, yemir, yazı gözləyir. Yazda pupdan yeni kəpənəklər çıxır. Ona görə qışda Rasim kişi və oğlanları ağacların gövdəsindən köhnə qabığı qaşıyır, altındakı pupları məhv edir. \"Bir qış yüzlərlə pup tapdıq,\" deyir o. \"Hər pup yazda bir kəpənək deməkdir, hər kəpənək də onlarla qurdlu alma.\"\n\nBağın yanında Rasimin kiçik buğda zəmisi də var. İyulda sünbül saralanda zəmiyə sərçələr tökülür. Sərçələr sünbüldən dəni dimdikləyib aparır. Əvvəllər Rasim kişi zəmiyə müqəvva qoyurdu: köhnə şalvar, köhnə papaq, iki ağac. Amma sərçələr bir həftəyə müqəvvaya öyrəşir, sonra müqəvvanın papağının üstünə qonurdu. Üç il əvvəl Rasimin kiçik oğlu bir qırğı ələ öyrətdi. İndi səhərlər o, qırğını əlinə alıb zəmini və bağı gəzir. Qırğı göydə dövrə vuranda sərçələr və sığırçınlar uzaqlaşır. \"Müqəvvadan qorxmurlar, amma qırğı görünəndə qaçırlar,\" deyə Rasim gülür. \"Qırğı onları tutmur da, sadəcə göydə görünür, bu da kifayət edir.\"\n\nBu il Rasimin yeni bağı ilk məhsulunu verdi. Onun sözlərinə görə, dövlətin köməyi olmasa, belə bağ salmağa on il pul yığmalı idi.\n\nSuallar:\nDövlət meyvəçilikdə fermerlərə necə kömək edir?\nDövlət yeni bağ salan fermerə subsidiya verir və aqrar kreditlərin faizini azaldır.\nRasimin yeni bağındakı alma sortu necə yaradılıb?\nO, Qubadakı elmi stansiyada seleksiya yolu ilə yaradılıb.\nİlk dərmanlama niyə kasacıq açıq olanda aparılır?\nÇünki tırtıl meyvəyə çox vaxt kasacığın olduğu tərəfdən girir.\nQışda Rasim kişi və oğlanları nə edir?\nOnlar ağacların köhnə qabığını qaşıyıb altındakı pupları məhv edir.\nRasim niyə müqəvvadan imtina etdi?\nÇünki sərçələr bir həftəyə müqəvvaya öyrəşirdi.\nQırğı zəmini necə qoruyur?\nQırğı göydə dövrə vuranda sərçələr uzaqlaşır."
+    },
+    {
+      "title": "Müəllimin yubileyi və iki medalçı",
+      "summary": "At a Sumqayıt state school, the sixtieth birthday of the chemistry and biology teacher Validə Əsgərova, who has taught there since the nineties, falls in the week her two students come back as medalists from international olympiads: Nuray, who studied oxygen isotopes in the carbonate of Caspian shells with a biologist to trace ancient glaciations, and Samir, who solved a problem on conductors; the team that went as outsiders came home as a source of pride.",
+      "newWords": [
+        "yubilyar",
+        "doxsan",
+        "öyrəncəli",
+        "medalçı",
+        "autsayder",
+        "bioloq",
+        "karbonat",
+        "izotop",
+        "buzlaşma",
+        "keçirici",
+        "qürurverici"
+      ],
+      "text": "Sumqayıtdakı 18 nömrəli məktəbin akt zalı bu cümə axşamı ağzına qədər dolu idi. Məktəb kimya və biologiya müəllimi Validə Əsgərovanın altmış yaşını qeyd edirdi. Yubilyar səhnənin qabağındakı birinci cərgədə oturmuşdu, əlində böyük bir gül dəstəsi vardı. Direktor çıxış edib dedi: \"Bu gün yubilyarı təbrik etməyə yalnız şagirdlər yox, onun keçmiş şagirdləri də gəlib: həkimlər, mühəndislər, müəllimlər.\"\n\nValidə xanım bu məktəbə doxsanlarda gəlib. O vaxt ölkədə çətin illər idi: məktəbdə işıq tez-tez sönür, qışda siniflər soyuq olurdu, laboratoriyada isə reaktiv yox idi. \"Doxsanlarda biz hər şeyə öyrəncəli idik,\" deyə Validə xanım xatırlayır. \"Paltoda dərs keçməyə, şamın işığında dəftər yoxlamağa öyrəncəli idik. Amma uşaqlar yenə də oxumaq istəyirdi.\" O illərdən bəri onun doxsandan çox şagirdi ali məktəblərin kimya və biologiya fakültələrinə daxil olub.\n\nYubileyin ən gözəl hədiyyəsi isə bir həftə əvvəl gəlmişdi. Validə xanımın iki şagirdi beynəlxalq olimpiadalardan medalçı kimi qayıtmışdı. Nuray biologiya olimpiadasında qızıl, Samir isə fizika olimpiadasında gümüş medal qazanmışdı. Məktəbin tarixində ilk dəfə idi ki, bir ildə iki medalçı olurdu. Olimpiadaya gedəndə Azərbaycan komandası autsayder sayılırdı: güclü ölkələrin komandaları ilə müqayisədə onu heç kim ciddi qəbul etmirdi. \"Autsayder olmaq pis deyil,\" demişdi Validə xanım şagirdlərinə yola düşməzdən əvvəl. \"Autsayderə heç kim ümid bağlamır, ona görə də siz sakit işləyə bilərsiniz.\"\n\nNurayın elmi layihəsi Validə xanımın köməyi ilə başlamışdı. Müəllim onu Elmlər Akademiyasında işləyən tanış bir bioloqla tanış etmişdi. Bioloq Nuraya Xəzər sahilindən yığılmış qədim balıqqulaqlarını göstərmişdi. Balıqqulağının qabığı kalsium karbonat adlanan maddədən ibarətdir. Karbonat molekulunda oksigen var, oksigenin isə iki izotopu var: yüngül və ağır izotop. Su soyuq olanda qabıqda ağır izotop çox toplanır. Nuray bu izotopların nisbətini ölçərək dənizin min illər əvvəlki temperaturunu hesablamışdı. Onun nəticələri göstərirdi ki, son buzlaşma dövründə Xəzərin suyu indikindən xeyli soyuq olub. Buzlaşma bitəndən sonra isə dəniz tədricən isinib. Bioloq Nurayın işini oxuyub demişdi: \"Bu, magistr səviyyəsində işdir.\"\n\nSamirin uğuru isə başqa sahədə idi. O, olimpiadada elektrik keçiricisi ilə bağlı ən çətin məsələni həll etmişdi: metal keçirici soyudulanda onun müqavimətinin necə dəyişdiyini hesablamaq lazım idi. \"Keçirici haqqında ilk dəfə Validə xanımın dərsində eşitmişəm,\" dedi Samir səhnədən. \"Kimya dərsində, fizika yox!\" Zalda hamı güldü.\n\nAxşamın sonunda söz yubilyara verildi. Validə xanım həyəcanla dedi: \"Mənim üçün bu medallar çox qürurverici hadisədir. Amma daha qürurverici olan başqa şeydir: bu zalda oturan hər kəs, medalı olsa da, olmasa da, düşünməyi öyrənib.\" Zal ayağa qalxıb onu uzun müddət alqışladı.\n\nSuallar:\nValidə Əsgərova bu məktəbə nə vaxt gəlib?\nO, bu məktəbə doxsanlarda gəlib.\nDoxsanlarda müəllimlər nəyə öyrəncəli idi?\nOnlar paltoda dərs keçməyə və şamın işığında dəftər yoxlamağa öyrəncəli idilər.\nOlimpiadaya gedəndə Azərbaycan komandası necə sayılırdı?\nO, autsayder sayılırdı.\nNuray izotopları ölçərək nəyi hesablamışdı?\nO, dənizin min illər əvvəlki temperaturunu hesablamışdı.\nNurayın nəticələri son buzlaşma dövrü haqqında nə göstərirdi?\nOnlar göstərirdi ki, o dövrdə Xəzərin suyu indikindən xeyli soyuq olub.\nValidə xanım üçün daha qürurverici olan nədir?\nOnun üçün daha qürurverici olan şagirdlərinin düşünməyi öyrənməsidir."
+    },
+    {
+      "title": "Yeni opera, köhnə teatr",
+      "summary": "A report on the premiere of a new opera at the newly repaired state opera house in Bakı: the novelist Eldar Vəliyev, who wrote the libretto from his own novel, the lead singer Ellada Kərimli, who looks for naturalness rather than grand gestures, the old seats of the upper tiers fixed with new screws, the shortcomings that remain, and the minister's words on registering the country's music with UNESCO so that no one else can claim it as their own.",
+      "newWords": [
+        "romançı",
+        "libretto",
+        "vokalist",
+        "təbiilik",
+        "yarus",
+        "şurup",
+        "əskiklik",
+        "özününküləşdirmək"
+      ],
+      "text": "Bakıdakı Opera və Balet Teatrı iki illik təmirdən sonra qapılarını yenidən açdı. Təmirin xərclərini dövlət ödəyib, açılışda isə yeni bir operanın premyerası göstərildi. Opera tanınmış romançı Eldar Vəliyevin eyni adlı romanı əsasında yazılıb. Romançı ilk dəfə opera üçün libretto yazıb.\n\nPremyeradan əvvəl Eldar bəylə qısa söhbət etdik. \"Roman yazmaq ilə libretto yazmaq tamam başqa işlərdir,\" dedi o. \"Romanda bir otağı iki səhifədə təsvir edə bilərsən. Libretto isə qısa olmalıdır: hər söz oxunmalıdır, hər cümlə musiqiyə yer saxlamalıdır. Librettonu yazanda romanımın yarısını özüm kəsdim. Romançı üçün bu, ağrılı əməliyyatdır.\" Onun sözlərinə görə, bəstəkarla birlikdə librettonu altı dəfə yenidən yazıblar.\n\nBaş rolu gənc vokalist Ellada Kərimli ifa edirdi. Ellada Milanda təhsil alıb, amma ilk böyük rolunu Bakıda oxumaq istəyirdi. \"Vokalist yalnız səsi ilə yox, bütün bədəni ilə oxuyur,\" dedi o. \"Köhnə məktəbdə opera müğənnisi böyük jestlərlə oynayırdı. Mən isə səhnədə təbiilik axtarıram. Tamaşaçı inanmalıdır ki, qarşısında adi bir qadın dayanır.\" Elladanın təbiiliyi tamaşada doğrudan da hiss olunurdu: o, ən çətin ariyanı belə sanki öz-özünə danışırmış kimi oxuyurdu. Rejissor da tamaşadan sonra dedi ki, əsas uğur Elladanın təbiiliyidir.\n\nTeatrın binası 1911-ci ildə tikilib. Zal at nalı formasındadır, parterin üstündə yaruslar ucalır. Təmirdən əvvəl yuxarı yarusda oturmaq bir sınaq idi: köhnə kreslolar cırıldayır, bəziləri isə yerindən oynayırdı. Teatrın baş mühəndisi bizə izah etdi ki, kreslolar yüz ildir eyni döşəməyə bərkidilmişdi. Köhnə şurupların çoxu paslanmışdı. Ustalar hər kreslonu söküb təmizləyib, yeni şurup vurub yerinə bərkidiblər. \"Yuxarı yarusda dörd yüz kreslo var,\" dedi mühəndis gülərək, \"hər kresloda səkkiz şurup. Hesablayın.\"\n\nTəbii ki, bəzi əskiklik də qalıb. Yuxarı yarusdan səhnənin bir hissəsi hələ də görünmür, zalın havalandırması isə yayın istisində zəif işləyir. Teatrın direktoru bu əskikliyi gizlətmədi: \"Bunları növbəti mövsümdə düzəldəcəyik. Əskiklik olmayan teatr yoxdur, əsas odur ki, onu görəsən.\"\n\nAçılışda mədəniyyət naziri də çıxış etdi. O, xatırlatdı ki, son illərdə qonşu ölkələrin bəziləri Azərbaycan musiqisini, xalçasını, mətbəxini özününküləşdirməyə çalışır: bizim mahnılar başqa adla yayılır, bizim yeməklər başqa mətbəxin adı ilə satılır. \"Mədəniyyəti özününküləşdirmək olmaz,\" dedi nazir, \"amma onu qorumaq lazımdır.\" Bunun üçün dövlət milli musiqini və xalça sənətini YUNESKO-nun siyahısına saldırıb. Nazirin sözlərinə görə, belə qeydiyyat heç kimin bizim irsimizi özününküləşdirməsinə imkan vermir.\n\nTamaşa bitəndə yuxarı yarusdakı tamaşaçılar da ayağa qalxıb uzun müddət alqışladılar. Yeni kreslolar heç bir səs çıxarmadı.\n\nSuallar:\nOpera kimin romanı əsasında yazılıb?\nOpera romançı Eldar Vəliyevin romanı əsasında yazılıb.\nEldar bəyə görə, libretto romandan nə ilə fərqlənir?\nLibretto qısa olmalıdır, hər cümlə musiqiyə yer saxlamalıdır.\nVokalist Ellada Kərimli səhnədə nə axtarır?\nO, səhnədə təbiilik axtarır.\nUstalar yuxarı yarusdakı kreslolarla nə etdilər?\nOnlar kresloları söküb təmizlədilər və yeni şurup vurub yerinə bərkitdilər.\nTəmirdən sonra hansı əskiklik qalıb?\nYuxarı yarusdan səhnənin bir hissəsi görünmür, havalandırma isə zəif işləyir.\nDövlət irsimizi qorumaq üçün nə edib?\nDövlət milli musiqini və xalça sənətini YUNESKO-nun siyahısına saldırıb."
+    },
+    {
+      "title": "Sahə müvəkkilinin bir günü",
+      "summary": "A day in the life of İlqar Əhmədov, the district police officer of a village near Lənkəran: a sea breeze in the morning, a shopkeeper who has not made her first sale and complains about a stingy neighbour who will not pay his debt, a car stuck in a ditch that old Mürsəl's donkey tows out, and a viper curled up in a woman's barn, which the rescue service carries off to the forest while she watches in her slippers.",
+      "newWords": [
+        "meh",
+        "siftə",
+        "simic",
+        "uzunqulaq",
+        "yedək",
+        "gürzə",
+        "bükülü",
+        "çəkələk"
+      ],
+      "text": "Polis kapitanı İlqar Əhmədov on ildir Lənkəran yaxınlığındakı bir kənddə sahə polis müvəkkili işləyir. Kənddə üç min adam yaşayır və İlqar onların çoxunu adı ilə tanıyır. \"Sahə müvəkkili dövlətin vətəndaşa ən yaxın üzüdür,\" deyir o. \"Nazir uzaqdadır, mən isə burada, küçənin başındayam.\"\n\nSəhər tezdən İlqar kəndin mərkəzinə piyada gedir. Dənizdən sərin bir meh əsir, çay kollarının arasından nəm torpağın iyi gəlir. İlqar bu mehi çox sevir: \"Avqustda bu meh olmasa, buranın istisinə dözmək olmaz,\" deyir.\n\nİlk dayanacaq Gülnaz xalanın dükanıdır. Gülnaz xala qapının ağzında oturub, bir az narazıdır. \"Hələ siftə etməmişəm,\" deyir. \"Səhərdən bir müştəri də gəlməyib.\" Kənddə belə bir inanc var: səhər siftəni kim etsə, günün bərəkəti də ondan asılıdır. Amma siftə bir şeyi bilmək lazımdır: Gülnaz xalanın əsl dərdi müştəri deyil. Qonşusu Zakir kişi bir aydır nisyə çörək, şəkər, yağ aparır və borcunu qaytarmır. \"Pulu var, bilirəm,\" deyir Gülnaz xala. \"Sadəcə simic adamdır. Simic adam başqasının pulunu da öz pulu kimi saxlayır.\" İlqar Zakir kişinin yanına gedir. Zakir əvvəlcə inciyir: \"Bu simicdik deyil, qənaətdir!\" Amma axırda borcunu ödəyir. İlqar dükandan çıxanda Gülnaz xala gülür: \"Siftəni polis gətirdi!\"\n\nGünorta kəndin kənarında bir maşın yağışdan sonra arxa düşüb. Sürücü təkərləri fırladır, maşın isə daha da dərinə batır. Yaxınlıqda yaşlı Mürsəl kişi öz uzunqulağı ilə odun daşıyır. İlqar ona yaxınlaşır: \"Mürsəl dayı, uzunqulağın maşını çəkə bilər?\" Mürsəl kişi gülür: \"Bu uzunqulaq traktordan güclüdür.\" İplə maşını uzunqulağa bağlayırlar. Uzunqulaq maşını yedəyə alır və yavaş-yavaş arxdan çıxarır. Maşını yedəkdə aparan uzunqulağa baxmağa uşaqlar yığılır. Sürücü Mürsəl kişiyə pul vermək istəyir, amma qoca qəbul etmir: \"Yedəyə almaq bizim kənddə pulla deyil.\"\n\nAxşamüstü İlqarın telefonu zəng çalır. Zəng edən Nailə adlı gənc qadındır: onun tövləsində ilan var. İlqar dərhal gəlir. Nailə həyətdə, ayağında çəkələk, əlində süpürgə dayanıb. O, ayaqqabı geyinməyə macal tapmadan, çəkələkləri ilə evdən qaçıb. Tövlədə, ot yığınının altında böyük bir gürzə bükülü halda yatır. Gürzə Azərbaycanın ən təhlükəli ilanıdır, zəhəri insanı öldürə bilər. İlqar qadına deyir: \"Yaxın getmə. Gürzəni öldürmək lazım deyil, onu xüsusi adamlar tutacaq.\" O, Fövqəladə Hallar Nazirliyinin xilasedicilərini çağırır. Yarım saatdan sonra gələn xilasedici uzun çubuqla bükülü gürzəni ehmalca qaldırıb qutuya qoyur. Gürzəni kənddən uzaqdakı meşəyə aparıb buraxırlar.\n\nGecə İlqar evə qayıdıb günün hesabatını yazır: bir borc, bir maşın, bir ilan. \"Bu da sahə müvəkkilinin adi bir günü,\" deyir o, gülümsəyərək.\n\nSuallar:\nİlqar Əhmədov sahə müvəkkilinin işini necə izah edir?\nO deyir ki, sahə müvəkkili dövlətin vətəndaşa ən yaxın üzüdür.\nGülnaz xala niyə narazı idi?\nÇünki hələ siftə etməmişdi və qonşusu Zakir kişi borcunu qaytarmırdı.\nGülnaz xala Zakir kişi haqqında nə deyir?\nO deyir ki, Zakir kişi simic adamdır.\nArxa düşən maşını kim çıxardı?\nMürsəl kişinin uzunqulağı maşını yedəyə alıb arxdan çıxardı.\nNailə həyətdə necə dayanmışdı?\nO, ayağında çəkələk, əlində süpürgə dayanmışdı.\nNailə tövlədə nə gördü?\nO, ot yığınının altında bükülü halda yatan böyük bir gürzə gördü.\nXilasedicilər gürzəni nə etdilər?\nOnlar gürzəni qutuya qoyub kənddən uzaqdakı meşəyə aparıb buraxdılar."
+    }
+  ]
+}
