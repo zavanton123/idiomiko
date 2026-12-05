@@ -430,6 +430,14 @@ object BookPacks {
             downloadSize = 198_446,
         ),
         BookPack(
+            id = "books-my",
+            languageCode = "my",
+            title = "Burmese",
+            summary = "Authentic Burmese texts from B2 to C2: Wikipedia reads on Myanmar's festivals, places, arts, history and peoples, and the classic prose Jatakas of Shin Obhasa together with the poems of U Ponnya.",
+            url = "$BASE_URL/books-my.sqlite.gzip",
+            downloadSize = 711_247,
+        ),
+        BookPack(
             id = "books-ne",
             languageCode = "ne",
             title = "Nepali",
