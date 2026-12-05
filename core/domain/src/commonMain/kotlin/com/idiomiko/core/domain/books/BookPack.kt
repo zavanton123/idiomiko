@@ -662,6 +662,14 @@ object BookPacks {
             downloadSize = 881_666,
         ),
         BookPack(
+            id = "books-tok",
+            languageCode = "tok",
+            title = "Toki Pona",
+            summary = "Free Toki Pona reading from A2 to C1: Beatrix Potter's tales and the complete Wizard of Oz in translation, prize-winning community stories, a horror zine, a screenplay, Wikipedia reads, Bible passages and the lipu tenpo magazine.",
+            url = "$BASE_URL/books-tok.sqlite.gzip",
+            downloadSize = 168_529,
+        ),
+        BookPack(
             id = "books-tr",
             languageCode = "tr",
             title = "Turkish",

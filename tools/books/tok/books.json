@@ -1,0 +1,488 @@
+{
+  "language": "tok",
+  "books": [
+    {
+      "id": "tok-potter-1",
+      "level": "A2",
+      "title": "toki soweli tan jan Beatrix Potter: lipu nanpa wan",
+      "author": "Beatrix Potter",
+      "summary": "Seven of Beatrix Potter's animal tales, from Peter Rabbit and Squirrel Nutkin to the Tailor of Gloucester and Mrs. Tiggy-Winkle, in a Toki Pona translation.",
+      "url": "https://wikisource.org/wiki/Toki_soweli_tan_jan_Beatrix_Potter",
+      "license": "CC0",
+      "tags": [
+        "children",
+        "animals",
+        "classic"
+      ],
+      "source": "wikisource",
+      "site": "wikisource.org",
+      "pages": [
+        "Toki soweli tan jan Beatrix Potter/soweli Pita",
+        "Toki soweli tan jan Beatrix Potter/soweli Kinkili",
+        "Toki soweli tan jan Beatrix Potter/jan pi pali len tan ma Kota",
+        "Toki soweli tan jan Beatrix Potter/soweli Penjamin",
+        "Toki soweli tan jan Beatrix Potter/soweli ike tu pi lili mute",
+        "Toki soweli tan jan Beatrix Potter/meli Kikijete",
+        "Toki soweli tan jan Beatrix Potter/pan en kiwen poki pi selo pan"
+      ],
+      "unwrap": true,
+      "drop": [
+        "^tan jan Beatrix Potter\\n+",
+        "^ante pi toki pona tan jan [^\\n]*\\n+",
+        "^pini\\n+",
+        "^jan lili o sona e ni: lipu ni la, soweli mama li utala[^\\n]*\\n+",
+        "^sina la, ni li ike, li nasin ala\\.\\n+"
+      ],
+      "replace": [
+        [
+          "^(soweli Pita|soweli Kinkili|jan pi pali len tan ma Kota|soweli Penjamin|soweli ike tu pi lili mute|meli Kikijete|pan en kiwen poki pi selo pan)\\n\\n(?:[^\\n.!?:,\"]{1,40}\\n\\n)+",
+          "\\1\\n\\n"
+        ],
+        [
+          "^(?!(?:soweli Pita|soweli Kinkili|jan pi pali len tan ma Kota|soweli Penjamin|soweli ike tu pi lili mute|meli Kikijete|pan en kiwen poki pi selo pan)$)([^\\n]*[^.!?:\"”'\\n])\\n\\n(?!(?:soweli Pita|soweli Kinkili|jan pi pali len tan ma Kota|soweli Penjamin|soweli ike tu pi lili mute|meli Kikijete|pan en kiwen poki pi selo pan)\\n)(?=\\S)",
+          "\\1 "
+        ]
+      ]
+    },
+    {
+      "id": "tok-potter-2",
+      "level": "A2",
+      "title": "toki soweli tan jan Beatrix Potter: lipu nanpa tu",
+      "author": "Beatrix Potter",
+      "summary": "Seven more Beatrix Potter tales in Toki Pona, among them Jeremy Fisher, Tom Kitten, Jemima Puddle-Duck, the Roly-Poly Pudding and the Flopsy Bunnies.",
+      "url": "https://wikisource.org/wiki/Toki_soweli_tan_jan_Beatrix_Potter",
+      "license": "CC0",
+      "tags": [
+        "children",
+        "animals",
+        "classic"
+      ],
+      "source": "wikisource",
+      "site": "wikisource.org",
+      "pages": [
+        "Toki soweli tan jan Beatrix Potter/akesi Kalasa",
+        "Toki soweli tan jan Beatrix Potter/soweli ike pi kute suli",
+        "Toki soweli tan jan Beatrix Potter/soweli Puwan",
+        "Toki soweli tan jan Beatrix Potter/soweli Nija",
+        "Toki soweli tan jan Beatrix Potter/waso Jonken",
+        "Toki soweli tan jan Beatrix Potter/pan suwi sike palisa",
+        "Toki soweli tan jan Beatrix Potter/kulupu soweli Lawako"
+      ],
+      "unwrap": true,
+      "drop": [
+        "^tan jan Beatrix Potter\\n+",
+        "^ante pi toki pona tan jan [^\\n]*\\n+",
+        "^pini\\n+",
+        "^jan lili o sona e ni: lipu ni la, soweli mama li utala[^\\n]*\\n+",
+        "^sina la, ni li ike, li nasin ala\\.\\n+",
+        "^(?:[•⁠] ?)+"
+      ],
+      "replace": [
+        [
+          "^(akesi Kalasa|soweli ike pi kute suli|soweli Puwan|soweli Nija|waso Jonken|pan suwi sike palisa|kulupu soweli Lawako)\\n\\n(?:[^\\n.!?:,\"]{1,40}\\n\\n)+",
+          "\\1\\n\\n"
+        ],
+        [
+          "^(?!(?:akesi Kalasa|soweli ike pi kute suli|soweli Puwan|soweli Nija|waso Jonken|pan suwi sike palisa|kulupu soweli Lawako)$)([^\\n]*[^.!?:\"”'\\n])\\n\\n(?!(?:akesi Kalasa|soweli ike pi kute suli|soweli Puwan|soweli Nija|waso Jonken|pan suwi sike palisa|kulupu soweli Lawako)\\n)(?=\\S)",
+          "\\1 "
+        ]
+      ]
+    },
+    {
+      "id": "tok-waso-kaka",
+      "level": "B1",
+      "title": "mi en waso Kaka en monsuta pi ma kasi",
+      "author": "jan Pensa",
+      "summary": "A child and Kaka, a clever black-and-white bird, follow strange signs through the forest to learn what monster is about, the winning long story of the 2023 Toki Pona writing contest.",
+      "url": "https://utala.pona.la/mamtw/toki-en-lipu/lipu-suli/mi-en-waso-kaka",
+      "license": "CC BY-SA 4.0",
+      "tags": [
+        "story",
+        "adventure",
+        "animals"
+      ],
+      "source": "url",
+      "format": "html",
+      "text_url": "https://utala.pona.la/mamtw/toki-en-lipu/lipu-suli/mi-en-waso-kaka",
+      "from": "^mi lon ma kasi\\n+suno li lon sewi",
+      "to": "^ijo ale pi lipu ni$",
+      "append": "lipu ni li tan utala musi pi toki pona (https://utala.pona.la/mamtw/toki-en-lipu/lipu-suli/mi-en-waso-kaka). nasin lawa ona li CC BY-SA 4.0."
+    },
+    {
+      "id": "tok-mi-jan",
+      "level": "B1",
+      "title": "mi jan",
+      "author": "jan Seko",
+      "summary": "An animal that has become a person learns Toki Pona word by word and, with it, the ways of people, the winning long story of the 2024 Toki Pona writing contest.",
+      "url": "https://utala.pona.la/mamtt/lipu-musi/lipu-suli/mi-jan",
+      "license": "CC BY-SA 4.0",
+      "tags": [
+        "story"
+      ],
+      "source": "url",
+      "format": "html",
+      "text_url": "https://utala.pona.la/mamtt/lipu-musi/lipu-suli/mi-jan",
+      "from": "^mi jan\\n+mi soweli\\.",
+      "to": "^ijo ale pi lipu ni$",
+      "append": "lipu ni li tan utala musi pi toki pona (https://utala.pona.la/mamtt/lipu-musi/lipu-suli/mi-jan). nasin lawa ona li CC BY-SA 4.0."
+    },
+    {
+      "id": "tok-wikipesija",
+      "level": "B1",
+      "title": "lipu Wikipesija: toki pona en ma ale",
+      "author": "lipu Wikipesija",
+      "summary": "Thirty-six short encyclopedia entries from the Toki Pona Wikipedia on the language itself, food and nature, countries of the world and a few famous people.",
+      "url": "https://tok.wikipedia.org/",
+      "license": "CC BY-SA 4.0",
+      "tags": [
+        "nonfiction",
+        "culture",
+        "travel"
+      ],
+      "source": "wikipedia",
+      "pages": [
+        "toki pona",
+        "sitelen pona",
+        "lipu pu",
+        "nimi",
+        "toki sin",
+        "toki Epelanto",
+        "lipu tenpo",
+        "kasi",
+        "pan",
+        "telo",
+        "kili",
+        "moku Sosi",
+        "kala Mola Mola",
+        "ma",
+        "ma Nijon",
+        "ma Sonko",
+        "ma Kanata",
+        "ma Mewika",
+        "ma Mesiko",
+        "ma Pilipina",
+        "ma Sinkapo",
+        "ma Nusilan",
+        "ma Isale",
+        "ma Juke",
+        "ma Epanja",
+        "ma Tuki",
+        "ma Netelan",
+        "ma Palata",
+        "ma Loma majuna",
+        "kulupu Maja pi tenpo pini",
+        "kulupu Mesika",
+        "jan Lejonato pi ma Winsi",
+        "jan Mikelanselo",
+        "sona pi pona sijelo",
+        "musi",
+        "ijo musi"
+      ],
+      "drop": [
+        "\\[nnp\\]",
+        " ?\\(\\?\\)",
+        " ?\\([^()]*/[^()/]+/[^()]*\\)"
+      ],
+      "append": "lipu ni li tan lipu Wikipesija (https://tok.wikipedia.org/), li open pi lipu ni. nasin lawa ona li CC BY-SA 4.0."
+    },
+    {
+      "id": "tok-toki-musi-lili",
+      "level": "B1",
+      "title": "toki musi lili",
+      "author": "kulupu pi toki pona",
+      "summary": "Twelve short stories and story-poems by Toki Pona writers, from an Icelandic fairy tale and a Russian legend retold after Pushkin to fables of animals, love, magic and war.",
+      "url": "https://wikisource.org/wiki/Wikisource:Main_Page/toki_pona",
+      "license": "CC BY-SA 4.0",
+      "tags": [
+        "short stories",
+        "fairy tales"
+      ],
+      "source": "wikisource",
+      "site": "wikisource.org",
+      "pages": [
+        "Soweli Kisa",
+        "Jan lawa Oliki (2022)",
+        "Kasi lili li suli",
+        "Mije pi utala toki",
+        "Pilin pipi",
+        "Akesi li wile lon nena/sitelen Lasina",
+        "Kili",
+        "Jan mun/sitelen Lasina",
+        "Mama sewi pi unpa ala/sitelen Lasina",
+        "Moku pi telo loje",
+        "Ilo wawa pi ma Toli",
+        "Ilo sitelen wawa"
+      ],
+      "append": "toki musi ni li tan lipu Wikisource (https://wikisource.org/). nasin lawa: jan Kita (CC0), soweli Elepanto en jan Pensa (CC BY 4.0), jan Ke Tami (CC BY 4.0), jan Simiman, mun Kekan San, jan Lakuse, jan Wilo, jan Peli, nasa utala (CC BY-SA 4.0). lipu ale ni li kepeken nasin CC BY-SA 4.0.",
+      "replace": [
+        [
+          "^· · · soweli Kisa · · ·\\n+",
+          ""
+        ],
+        [
+          "^· ",
+          ""
+        ],
+        [
+          " ·$",
+          "."
+        ],
+        [
+          " · ",
+          ". "
+        ],
+        [
+          "\" ·",
+          "\"."
+        ],
+        [
+          " → ",
+          ": "
+        ],
+        [
+          "^jan lawa Oliki \\(2022\\)$",
+          "jan lawa Oliki"
+        ],
+        [
+          "^sitelen Lasina\\n\\n(?=mi pi unpa ala li)",
+          "mama sewi pi unpa ala\n\n"
+        ],
+        [
+          "^sitelen Lasina\\n+",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": "tok-lipu-sewi",
+      "level": "B1",
+      "title": "lipu sewi: toki pi tenpo open",
+      "author": "lipu sewi pi toki pona",
+      "summary": "Bible passages in the community's Toki Pona translation: the creation and Eden, the crossing of the sea, the book of Jonah, two psalms and the parables of Luke 15.",
+      "url": "https://github.com/PaulieGlot/lipu-sewi",
+      "license": "CC0",
+      "tags": [
+        "legends",
+        "classic"
+      ],
+      "source": "url",
+      "format": "text",
+      "text_url": "https://raw.githubusercontent.com/PaulieGlot/lipu-sewi/master/bible/full.md",
+      "parts": [
+        {
+          "from": "### genesis 1 1: ",
+          "to": "### genesis 4 ",
+          "title": "open"
+        },
+        {
+          "from": "### exodus 14 10: ",
+          "to": "### exodus 16 ",
+          "title": "telo suli loje"
+        },
+        {
+          "from": "### jonah 1 1: ",
+          "to": "## old_testament: micah",
+          "title": "jan Jonah"
+        },
+        {
+          "from": "### psalms 1 1: ",
+          "to": "### psalms 2 ",
+          "title": "toki musi nanpa wan"
+        },
+        {
+          "from": "### psalms 8 1: ",
+          "to": "### psalms 9 ",
+          "title": "toki musi nanpa luka tu wan"
+        },
+        {
+          "from": "### luke 15 1: ",
+          "to": "### luke 16",
+          "title": "jan Jesu li toki musi"
+        }
+      ],
+      "replace": [
+        [
+          " ?### \\S+ \\d+ ",
+          "\n\n"
+        ],
+        [
+          "^\\d+: [!?] *",
+          ""
+        ],
+        [
+          "  +",
+          " "
+        ],
+        [
+          "@",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": "tok-osawi",
+      "level": "B2",
+      "title": "jan Osawi pi ma Osawi",
+      "author": "L. Frank Baum",
+      "summary": "L. Frank Baum's The Wonderful Wizard of Oz, complete, in jan Ke Tami's Toki Pona translation.",
+      "url": "https://janketami.wordpress.com/2026/02/22/the-wonderful-wizard-of-oz/",
+      "license": "CC0",
+      "tags": [
+        "novel",
+        "children",
+        "fairy tales",
+        "classic"
+      ],
+      "source": "url",
+      "format": "html",
+      "text_urls": [
+        "https://janketami.wordpress.com/2026/02/22/the-wonderful-wizard-of-oz/",
+        "https://janketami.wordpress.com/2026/02/22/the-wonderful-wizard-of-oz/2/",
+        "https://janketami.wordpress.com/2026/02/22/the-wonderful-wizard-of-oz/3/",
+        "https://janketami.wordpress.com/2026/02/22/the-wonderful-wizard-of-oz/4/",
+        "https://janketami.wordpress.com/2026/02/22/the-wonderful-wizard-of-oz/5/",
+        "https://janketami.wordpress.com/2026/02/22/the-wonderful-wizard-of-oz/6/",
+        "https://janketami.wordpress.com/2026/02/22/the-wonderful-wizard-of-oz/7/",
+        "https://janketami.wordpress.com/2026/02/22/the-wonderful-wizard-of-oz/8/",
+        "https://janketami.wordpress.com/2026/02/22/the-wonderful-wizard-of-oz/9/",
+        "https://janketami.wordpress.com/2026/02/22/the-wonderful-wizard-of-oz/10/",
+        "https://janketami.wordpress.com/2026/02/22/the-wonderful-wizard-of-oz/11/",
+        "https://janketami.wordpress.com/2026/02/22/the-wonderful-wizard-of-oz/12/",
+        "https://janketami.wordpress.com/2026/02/22/the-wonderful-wizard-of-oz/13/",
+        "https://janketami.wordpress.com/2026/02/22/the-wonderful-wizard-of-oz/14/",
+        "https://janketami.wordpress.com/2026/02/22/the-wonderful-wizard-of-oz/15/",
+        "https://janketami.wordpress.com/2026/02/22/the-wonderful-wizard-of-oz/16/",
+        "https://janketami.wordpress.com/2026/02/22/the-wonderful-wizard-of-oz/17/",
+        "https://janketami.wordpress.com/2026/02/22/the-wonderful-wizard-of-oz/18/",
+        "https://janketami.wordpress.com/2026/02/22/the-wonderful-wizard-of-oz/19/",
+        "https://janketami.wordpress.com/2026/02/22/the-wonderful-wizard-of-oz/20/",
+        "https://janketami.wordpress.com/2026/02/22/the-wonderful-wizard-of-oz/21/",
+        "https://janketami.wordpress.com/2026/02/22/the-wonderful-wizard-of-oz/22/",
+        "https://janketami.wordpress.com/2026/02/22/the-wonderful-wizard-of-oz/23/",
+        "https://janketami.wordpress.com/2026/02/22/the-wonderful-wizard-of-oz/24/",
+        "https://janketami.wordpress.com/2026/02/22/the-wonderful-wizard-of-oz/25/"
+      ],
+      "from": "^nanpa open: ",
+      "drop": [
+        "^Share this:\\n(?:.*\\n)*?[^\\n]*~ rsamys\\n+",
+        "^Share this:\\n(?:.*\\n?)*\\Z"
+      ],
+      "to": "^lipu mama li tan jan L\\. Frank Baum"
+    },
+    {
+      "id": "tok-lipu-monsuta",
+      "level": "B2",
+      "title": "lipu monsuta",
+      "author": "kulupu pi lipu monsuta",
+      "summary": "Twenty-one horror stories and poems from the first three issues of lipu monsuta, the yearly Toki Pona horror zine.",
+      "url": "https://wikisource.org/wiki/Lipu_monsuta",
+      "license": "CC BY-SA 4.0",
+      "tags": [
+        "short stories",
+        "mystery"
+      ],
+      "source": "wikisource",
+      "site": "wikisource.org",
+      "pages": [
+        "Lipu monsuta/uta monsuta/uta",
+        "Lipu monsuta/uta monsuta/poki wawa",
+        "Lipu monsuta/uta monsuta/luka uta",
+        "Lipu monsuta/uta monsuta/nasin kijetesantakalu pona",
+        "Lipu monsuta/uta monsuta/o lukin ala e monsi",
+        "Lipu monsuta/mun monsuta/o moku pona!",
+        "Lipu monsuta/mun monsuta/moli kiwen",
+        "Lipu monsuta/mun monsuta/kiwen pi jan nasa",
+        "Lipu monsuta/mun monsuta/mun",
+        "Lipu monsuta/mun monsuta/nasin pi jan moli",
+        "Lipu monsuta/mun monsuta/ala suli",
+        "Lipu monsuta/mun monsuta/kasi kiki",
+        "Lipu monsuta/telo monsuta/monsuta moli",
+        "Lipu monsuta/telo monsuta/supa awen",
+        "Lipu monsuta/telo monsuta/anpa telo la",
+        "Lipu monsuta/telo monsuta/tawa musi",
+        "Lipu monsuta/telo monsuta/monsuta pi toki kulupu",
+        "Lipu monsuta/telo monsuta/sike mije",
+        "Lipu monsuta/telo monsuta/kulupu mani",
+        "Lipu monsuta/telo monsuta/mi lape la mi lukin",
+        "Lipu monsuta/telo monsuta/telo poki"
+      ],
+      "append": "toki musi ni li tan lipu monsuta (https://lipumonsuta.neocities.org/) en lipu Wikisource (https://wikisource.org/wiki/Lipu_monsuta). nasin lawa ona li CC BY-SA 4.0 (toki tan jan Sonja en toki «telo poki» li CC0).",
+      "drop": [
+        "^sitelen tan [^\\n]*\\n+"
+      ]
+    },
+    {
+      "id": "tok-tu-kuntu",
+      "level": "B2",
+      "title": "tu kuntu",
+      "author": "kule epiku Atawan, kala pona Tonyu",
+      "summary": "A comic screenplay in five scenes in which two friends and their animal are caught up in a strange adventure, the winner of the 2021 Toki Pona screenwriting contest.",
+      "url": "https://wikisource.org/wiki/Tu_kuntu",
+      "license": "CC0",
+      "tags": [
+        "plays",
+        "adventure",
+        "humour"
+      ],
+      "source": "wikisource",
+      "site": "wikisource.org",
+      "pages": [
+        "Tu kuntu/1",
+        "Tu kuntu/2",
+        "Tu kuntu/3",
+        "Tu kuntu/4",
+        "Tu kuntu/5"
+      ],
+      "unwrap": true,
+      "replace": [
+        [
+          "^(\\d)\\n\\n- ",
+          "\\1 - "
+        ],
+        [
+          "^(ala! o pana e leko pona tawa mi!) SOWELI$",
+          "\\1\n\nSOWELI"
+        ]
+      ]
+    },
+    {
+      "id": "tok-lipu-tenpo",
+      "level": "C1",
+      "title": "lipu tenpo",
+      "author": "kulupu pi lipu tenpo",
+      "summary": "Three issues of lipu tenpo, the community magazine written in Toki Pona: articles on the language, science, places, games and stories.",
+      "url": "https://wikisource.org/wiki/Lipu_tenpo",
+      "license": "CC BY-SA 4.0",
+      "tags": [
+        "nonfiction",
+        "culture"
+      ],
+      "source": "wikisource",
+      "site": "wikisource.org",
+      "pages": [
+        "Lipu tenpo/nanpa akesi",
+        "Lipu tenpo/nanpa kule",
+        "Lipu tenpo/nanpa toki"
+      ],
+      "append": "lipu ni li tan lipu tenpo (https://liputenpo.org/) en lipu Wikisource (https://wikisource.org/wiki/Lipu_tenpo). nasin lawa ona li CC BY-SA 4.0.",
+      "unwrap": true,
+      "drop": [
+        "^Page:Lipu tenpo[^\\n]*\\n+",
+        "^jo\\n\\n(?:[^\\n]{1,80}\\n\\n)*?jan pali\\n\\n(?=kulupu\\n)",
+        "^jo\\n+",
+        "^musi linja\\n(?:.*\\n)*?(?=jan pali\\n\\nsina wile)",
+        "^jan pali\\n\\nsina wile ala wile pali tawa lipu tenpo\\?(?:.*\\n?)*?(?=^nanpa (?:kule|toki)\\n|\\Z)"
+      ],
+      "replace": [
+        [
+          "^(nanpa \\w+)\\n\\nlipu tenpo\\n\\nnanpa \\w+\\n",
+          "lipu tenpo \\1\n"
+        ],
+        [
+          "^([^\\n]{45,}[^.!?:\"”)»\\n])\\n\\n(?!tan jan |tan kulupu )(?=[a-z](?:[^\\n]{39,}|[^\\n]*[.!?])$)",
+          "\\1 "
+        ]
+      ]
+    }
+  ]
+}
