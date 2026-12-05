@@ -1,0 +1,733 @@
+{
+  "language": "mt",
+  "books": [
+    {
+      "id": "mt-gzejjer",
+      "level": "B1",
+      "title": "Il-Gżejjer Maltin",
+      "author": "Wikipedija",
+      "summary": "Maltese Wikipedia articles on the islands of Malta, Gozo and Comino and their islets, bays, valleys and woods, with the story of the Azure Window and a look at the Maltese climate.",
+      "url": "https://mt.wikipedia.org/",
+      "license": "CC BY-SA 4.0",
+      "tags": [
+        "travel",
+        "nature",
+        "nonfiction"
+      ],
+      "source": "wikipedia",
+      "full": true,
+      "pages": [
+        "Ġeografija ta' Malta",
+        "Għawdex",
+        "Kemmuna",
+        "Kemmunett",
+        "Filfla",
+        "Ġebla tal-Ġeneral",
+        "Gżejjer ta' San Pawl",
+        "Gżira Manoel",
+        "Tieqa tad-Dwejra",
+        "Dwejra",
+        "Buskett",
+        "Wied il-Qlejgħa",
+        "Għajn Tuffieħa",
+        "Klima ta' Malta"
+      ],
+      "drop": [
+        "^(?:Biex tapprofondixxi|Artiklu prinċipali|Artiklu ewlieni|Ara (?:wkoll|ukoll) ?:|Mudell:|Kategorija:|Għal aktar informazzjoni).*\\n?",
+        "^Data klimatika\\n"
+      ],
+      "replace": [
+        [
+          "^=+ ?([^=\\n]+?) ?=+ *$",
+          "\\1"
+        ],
+        [
+          "(^Ġeografija\\ ta'\\ Malta\\n\\n(?=[^\\n]{60})(?:(?!^Għawdex\\n\\n(?=[^\\n]{60}))[\\s\\S])*?)^Referenza\\ tal\\-Mappa:\\n[\\s\\S]*?(?=^Għawdex\\n\\n(?=[^\\n]{60}))",
+          "\\1"
+        ],
+        [
+          "(^Tieqa\\ tad\\-Dwejra\\n\\n(?=[^\\n]{60})(?:(?!^Dwejra\\n\\n(?=[^\\n]{60}))[\\s\\S])*?)^Ġeoloġija\\n[\\s\\S]*?(?=^Dehriet\\ fil\\-mezzi\\ tax\\-xandir\\n)",
+          "\\1"
+        ],
+        [
+          "(^Ġeografija\\ ta'\\ Malta\\n\\n(?=[^\\n]{60})(?:(?!^Għawdex\\n\\n(?=[^\\n]{60}))[\\s\\S])*?)^(?:Referenzi|Riferenzi|Referenza|Ara wkoll|Ara ukoll|Links esterni|Links estern|Ħoloq esterni|Ħoloq Esterni|Ħoloq interni|Rabtiet esterni|Bibljografija|Biblijografija|Bibliografija|Noti|Sorsi|Referenzi u noti|Noti u referenzi|Qari ieħor|Aktar qari|Aqra aktar|Għal aktar qari|Għal iktar tagħrif|Aktar tagħrif|Gallerija|Ritratti|Letteratura) *$[\\s\\S]*?(?=^Għawdex\\n\\n(?=[^\\n]{60}))",
+          "\\1"
+        ],
+        [
+          "(^Għawdex\\n\\n(?=[^\\n]{60})(?:(?!^Kemmuna\\n\\n(?=[^\\n]{60}))[\\s\\S])*?)^(?:Referenzi|Riferenzi|Referenza|Ara wkoll|Ara ukoll|Links esterni|Links estern|Ħoloq esterni|Ħoloq Esterni|Ħoloq interni|Rabtiet esterni|Bibljografija|Biblijografija|Bibliografija|Noti|Sorsi|Referenzi u noti|Noti u referenzi|Qari ieħor|Aktar qari|Aqra aktar|Għal aktar qari|Għal iktar tagħrif|Aktar tagħrif|Gallerija|Ritratti|Letteratura) *$[\\s\\S]*?(?=^Kemmuna\\n\\n(?=[^\\n]{60}))",
+          "\\1"
+        ],
+        [
+          "(^Kemmuna\\n\\n(?=[^\\n]{60})(?:(?!^Kemmunett\\n\\n(?=[^\\n]{60}))[\\s\\S])*?)^(?:Referenzi|Riferenzi|Referenza|Ara wkoll|Ara ukoll|Links esterni|Links estern|Ħoloq esterni|Ħoloq Esterni|Ħoloq interni|Rabtiet esterni|Bibljografija|Biblijografija|Bibliografija|Noti|Sorsi|Referenzi u noti|Noti u referenzi|Qari ieħor|Aktar qari|Aqra aktar|Għal aktar qari|Għal iktar tagħrif|Aktar tagħrif|Gallerija|Ritratti|Letteratura) *$[\\s\\S]*?(?=^Kemmunett\\n\\n(?=[^\\n]{60}))",
+          "\\1"
+        ],
+        [
+          "(^Kemmunett\\n\\n(?=[^\\n]{60})(?:(?!^Filfla\\n\\n(?=[^\\n]{60}))[\\s\\S])*?)^(?:Referenzi|Riferenzi|Referenza|Ara wkoll|Ara ukoll|Links esterni|Links estern|Ħoloq esterni|Ħoloq Esterni|Ħoloq interni|Rabtiet esterni|Bibljografija|Biblijografija|Bibliografija|Noti|Sorsi|Referenzi u noti|Noti u referenzi|Qari ieħor|Aktar qari|Aqra aktar|Għal aktar qari|Għal iktar tagħrif|Aktar tagħrif|Gallerija|Ritratti|Letteratura) *$[\\s\\S]*?(?=^Filfla\\n\\n(?=[^\\n]{60}))",
+          "\\1"
+        ],
+        [
+          "(^Filfla\\n\\n(?=[^\\n]{60})(?:(?!^Ġebla\\ tal\\-Ġeneral\\n\\n(?=[^\\n]{60}))[\\s\\S])*?)^(?:Referenzi|Riferenzi|Referenza|Ara wkoll|Ara ukoll|Links esterni|Links estern|Ħoloq esterni|Ħoloq Esterni|Ħoloq interni|Rabtiet esterni|Bibljografija|Biblijografija|Bibliografija|Noti|Sorsi|Referenzi u noti|Noti u referenzi|Qari ieħor|Aktar qari|Aqra aktar|Għal aktar qari|Għal iktar tagħrif|Aktar tagħrif|Gallerija|Ritratti|Letteratura) *$[\\s\\S]*?(?=^Ġebla\\ tal\\-Ġeneral\\n\\n(?=[^\\n]{60}))",
+          "\\1"
+        ],
+        [
+          "(^Ġebla\\ tal\\-Ġeneral\\n\\n(?=[^\\n]{60})(?:(?!^Gżejjer\\ ta'\\ San\\ Pawl\\n\\n(?=[^\\n]{60}))[\\s\\S])*?)^(?:Referenzi|Riferenzi|Referenza|Ara wkoll|Ara ukoll|Links esterni|Links estern|Ħoloq esterni|Ħoloq Esterni|Ħoloq interni|Rabtiet esterni|Bibljografija|Biblijografija|Bibliografija|Noti|Sorsi|Referenzi u noti|Noti u referenzi|Qari ieħor|Aktar qari|Aqra aktar|Għal aktar qari|Għal iktar tagħrif|Aktar tagħrif|Gallerija|Ritratti|Letteratura) *$[\\s\\S]*?(?=^Gżejjer\\ ta'\\ San\\ Pawl\\n\\n(?=[^\\n]{60}))",
+          "\\1"
+        ],
+        [
+          "(^Gżejjer\\ ta'\\ San\\ Pawl\\n\\n(?=[^\\n]{60})(?:(?!^Gżira\\ Manoel\\n\\n(?=[^\\n]{60}))[\\s\\S])*?)^(?:Referenzi|Riferenzi|Referenza|Ara wkoll|Ara ukoll|Links esterni|Links estern|Ħoloq esterni|Ħoloq Esterni|Ħoloq interni|Rabtiet esterni|Bibljografija|Biblijografija|Bibliografija|Noti|Sorsi|Referenzi u noti|Noti u referenzi|Qari ieħor|Aktar qari|Aqra aktar|Għal aktar qari|Għal iktar tagħrif|Aktar tagħrif|Gallerija|Ritratti|Letteratura) *$[\\s\\S]*?(?=^Gżira\\ Manoel\\n\\n(?=[^\\n]{60}))",
+          "\\1"
+        ],
+        [
+          "(^Gżira\\ Manoel\\n\\n(?=[^\\n]{60})(?:(?!^Tieqa\\ tad\\-Dwejra\\n\\n(?=[^\\n]{60}))[\\s\\S])*?)^(?:Referenzi|Riferenzi|Referenza|Ara wkoll|Ara ukoll|Links esterni|Links estern|Ħoloq esterni|Ħoloq Esterni|Ħoloq interni|Rabtiet esterni|Bibljografija|Biblijografija|Bibliografija|Noti|Sorsi|Referenzi u noti|Noti u referenzi|Qari ieħor|Aktar qari|Aqra aktar|Għal aktar qari|Għal iktar tagħrif|Aktar tagħrif|Gallerija|Ritratti|Letteratura) *$[\\s\\S]*?(?=^Tieqa\\ tad\\-Dwejra\\n\\n(?=[^\\n]{60}))",
+          "\\1"
+        ],
+        [
+          "(^Tieqa\\ tad\\-Dwejra\\n\\n(?=[^\\n]{60})(?:(?!^Dwejra\\n\\n(?=[^\\n]{60}))[\\s\\S])*?)^(?:Referenzi|Riferenzi|Referenza|Ara wkoll|Ara ukoll|Links esterni|Links estern|Ħoloq esterni|Ħoloq Esterni|Ħoloq interni|Rabtiet esterni|Bibljografija|Biblijografija|Bibliografija|Noti|Sorsi|Referenzi u noti|Noti u referenzi|Qari ieħor|Aktar qari|Aqra aktar|Għal aktar qari|Għal iktar tagħrif|Aktar tagħrif|Gallerija|Ritratti|Letteratura) *$[\\s\\S]*?(?=^Dwejra\\n\\n(?=[^\\n]{60}))",
+          "\\1"
+        ],
+        [
+          "(^Dwejra\\n\\n(?=[^\\n]{60})(?:(?!^Buskett\\n\\n(?=[^\\n]{60}))[\\s\\S])*?)^(?:Referenzi|Riferenzi|Referenza|Ara wkoll|Ara ukoll|Links esterni|Links estern|Ħoloq esterni|Ħoloq Esterni|Ħoloq interni|Rabtiet esterni|Bibljografija|Biblijografija|Bibliografija|Noti|Sorsi|Referenzi u noti|Noti u referenzi|Qari ieħor|Aktar qari|Aqra aktar|Għal aktar qari|Għal iktar tagħrif|Aktar tagħrif|Gallerija|Ritratti|Letteratura) *$[\\s\\S]*?(?=^Buskett\\n\\n(?=[^\\n]{60}))",
+          "\\1"
+        ],
+        [
+          "(^Buskett\\n\\n(?=[^\\n]{60})(?:(?!^Wied\\ il\\-Qlejgħa\\n\\n(?=[^\\n]{60}))[\\s\\S])*?)^(?:Referenzi|Riferenzi|Referenza|Ara wkoll|Ara ukoll|Links esterni|Links estern|Ħoloq esterni|Ħoloq Esterni|Ħoloq interni|Rabtiet esterni|Bibljografija|Biblijografija|Bibliografija|Noti|Sorsi|Referenzi u noti|Noti u referenzi|Qari ieħor|Aktar qari|Aqra aktar|Għal aktar qari|Għal iktar tagħrif|Aktar tagħrif|Gallerija|Ritratti|Letteratura) *$[\\s\\S]*?(?=^Wied\\ il\\-Qlejgħa\\n\\n(?=[^\\n]{60}))",
+          "\\1"
+        ],
+        [
+          "(^Wied\\ il\\-Qlejgħa\\n\\n(?=[^\\n]{60})(?:(?!^Għajn\\ Tuffieħa\\n\\n(?=[^\\n]{60}))[\\s\\S])*?)^(?:Referenzi|Riferenzi|Referenza|Ara wkoll|Ara ukoll|Links esterni|Links estern|Ħoloq esterni|Ħoloq Esterni|Ħoloq interni|Rabtiet esterni|Bibljografija|Biblijografija|Bibliografija|Noti|Sorsi|Referenzi u noti|Noti u referenzi|Qari ieħor|Aktar qari|Aqra aktar|Għal aktar qari|Għal iktar tagħrif|Aktar tagħrif|Gallerija|Ritratti|Letteratura) *$[\\s\\S]*?(?=^Għajn\\ Tuffieħa\\n\\n(?=[^\\n]{60}))",
+          "\\1"
+        ],
+        [
+          "(^Għajn\\ Tuffieħa\\n\\n(?=[^\\n]{60})(?:(?!^Klima\\ ta'\\ Malta\\n\\n(?=[^\\n]{60}))[\\s\\S])*?)^(?:Referenzi|Riferenzi|Referenza|Ara wkoll|Ara ukoll|Links esterni|Links estern|Ħoloq esterni|Ħoloq Esterni|Ħoloq interni|Rabtiet esterni|Bibljografija|Biblijografija|Bibliografija|Noti|Sorsi|Referenzi u noti|Noti u referenzi|Qari ieħor|Aktar qari|Aqra aktar|Għal aktar qari|Għal iktar tagħrif|Aktar tagħrif|Gallerija|Ritratti|Letteratura) *$[\\s\\S]*?(?=^Klima\\ ta'\\ Malta\\n\\n(?=[^\\n]{60}))",
+          "\\1"
+        ],
+        [
+          "(^Klima\\ ta'\\ Malta\\n\\n(?=[^\\n]{60})[\\s\\S]*?)^(?:Referenzi|Riferenzi|Referenza|Ara wkoll|Ara ukoll|Links esterni|Links estern|Ħoloq esterni|Ħoloq Esterni|Ħoloq interni|Rabtiet esterni|Bibljografija|Biblijografija|Bibliografija|Noti|Sorsi|Referenzi u noti|Noti u referenzi|Qari ieħor|Aktar qari|Aqra aktar|Għal aktar qari|Għal iktar tagħrif|Aktar tagħrif|Gallerija|Ritratti|Letteratura) *$[\\s\\S]*?\\Z",
+          "\\1"
+        ],
+        [
+          " eżattament \\d+°\\S+ \\d+°\\S+",
+          ""
+        ]
+      ],
+      "append": "Sors: Wikipedija, l-enċiklopedija ħielsa (https://mt.wikipedia.org/), artikli msemmija, liċenzja CC BY-SA 4.0."
+    },
+    {
+      "id": "mt-bliet",
+      "level": "B1",
+      "title": "Bliet u rħula",
+      "author": "Wikipedija",
+      "summary": "Maltese Wikipedia articles on Valletta and its city gate, the old capital Mdina, the Three Cities, Mosta, the fishing village of Marsaxlokk and Mellieħa.",
+      "url": "https://mt.wikipedia.org/",
+      "license": "CC BY-SA 4.0",
+      "tags": [
+        "travel",
+        "culture",
+        "history",
+        "nonfiction"
+      ],
+      "source": "wikipedia",
+      "full": true,
+      "pages": [
+        "Valletta",
+        "Bieb il-Belt",
+        "Funtana tat-Tritoni",
+        "L-Imdina",
+        "Birgu",
+        "L-Isla",
+        "Bormla",
+        "Mosta",
+        "Marsaxlokk",
+        "Mellieħa"
+      ],
+      "drop": [
+        "^(?:Biex tapprofondixxi|Artiklu prinċipali|Artiklu ewlieni|Ara (?:wkoll|ukoll) ?:|Mudell:|Kategorija:|Għal aktar informazzjoni).*\\n?",
+        "^Monument tal-iljun\\n"
+      ],
+      "replace": [
+        [
+          "^=+ ?([^=\\n]+?) ?=+ *$",
+          "\\1"
+        ],
+        [
+          "(^Valletta\\n\\n(?=[^\\n]{60})(?:(?!^Bieb\\ il\\-Belt\\n\\n(?=[^\\n]{60}))[\\s\\S])*?)^Toroq\\ u\\ pjazez\\ prinċipali\\n[\\s\\S]*?(?=^Bieb\\ il\\-Belt\\n\\n(?=[^\\n]{60}))",
+          "\\1"
+        ],
+        [
+          "(^L\\-Imdina\\n\\n(?=[^\\n]{60})(?:(?!^Birgu\\n\\n(?=[^\\n]{60}))[\\s\\S])*?)^Postijiet\\ ta'\\ interess\\n[\\s\\S]*?(?=^Birgu\\n\\n(?=[^\\n]{60}))",
+          "\\1"
+        ],
+        [
+          "(^Birgu\\n\\n(?=[^\\n]{60})(?:(?!^L\\-Isla\\n\\n(?=[^\\n]{60}))[\\s\\S])*?)^Nies\\ Magħrufa\\ Ġirbin\\n[\\s\\S]*?(?=^L\\-Isla\\n\\n(?=[^\\n]{60}))",
+          "\\1"
+        ],
+        [
+          "(^L\\-Isla\\n\\n(?=[^\\n]{60})(?:(?!^Bormla\\n\\n(?=[^\\n]{60}))[\\s\\S])*?)^Postijiet\\ ta'\\ interess\\n[\\s\\S]*?(?=^Bormla\\n\\n(?=[^\\n]{60}))",
+          "\\1"
+        ],
+        [
+          "(^Bormla\\n\\n(?=[^\\n]{60})(?:(?!^Mosta\\n\\n(?=[^\\n]{60}))[\\s\\S])*?)^Postijiet\\ ta'\\ interess\\n[\\s\\S]*?(?=^Mosta\\n\\n(?=[^\\n]{60}))",
+          "\\1"
+        ],
+        [
+          "(^Mosta\\n\\n(?=[^\\n]{60})(?:(?!^Marsaxlokk\\n\\n(?=[^\\n]{60}))[\\s\\S])*?)^Edukazzjoni\\n[\\s\\S]*?(?=^Marsaxlokk\\n\\n(?=[^\\n]{60}))",
+          "\\1"
+        ],
+        [
+          "(^Marsaxlokk\\n\\n(?=[^\\n]{60})(?:(?!^Mellieħa\\n\\n(?=[^\\n]{60}))[\\s\\S])*?)^Żoni\\ f'Marsaxlokk\\n[\\s\\S]*?(?=^Mellieħa\\n\\n(?=[^\\n]{60}))",
+          "\\1"
+        ],
+        [
+          "(^Mellieħa\\n\\n(?=[^\\n]{60})[\\s\\S]*?)^Ġemellaġġ\\n[\\s\\S]*?\\Z",
+          "\\1"
+        ],
+        [
+          "(^Valletta\\n\\n(?=[^\\n]{60})(?:(?!^Bieb\\ il\\-Belt\\n\\n(?=[^\\n]{60}))[\\s\\S])*?)^(?:Referenzi|Riferenzi|Referenza|Ara wkoll|Ara ukoll|Links esterni|Links estern|Ħoloq esterni|Ħoloq Esterni|Ħoloq interni|Rabtiet esterni|Bibljografija|Biblijografija|Bibliografija|Noti|Sorsi|Referenzi u noti|Noti u referenzi|Qari ieħor|Aktar qari|Aqra aktar|Għal aktar qari|Għal iktar tagħrif|Aktar tagħrif|Gallerija|Ritratti|Letteratura) *$[\\s\\S]*?(?=^Bieb\\ il\\-Belt\\n\\n(?=[^\\n]{60}))",
+          "\\1"
+        ],
+        [
+          "(^Bieb\\ il\\-Belt\\n\\n(?=[^\\n]{60})(?:(?!^Funtana\\ tat\\-Tritoni\\n\\n(?=[^\\n]{60}))[\\s\\S])*?)^(?:Referenzi|Riferenzi|Referenza|Ara wkoll|Ara ukoll|Links esterni|Links estern|Ħoloq esterni|Ħoloq Esterni|Ħoloq interni|Rabtiet esterni|Bibljografija|Biblijografija|Bibliografija|Noti|Sorsi|Referenzi u noti|Noti u referenzi|Qari ieħor|Aktar qari|Aqra aktar|Għal aktar qari|Għal iktar tagħrif|Aktar tagħrif|Gallerija|Ritratti|Letteratura) *$[\\s\\S]*?(?=^Funtana\\ tat\\-Tritoni\\n\\n(?=[^\\n]{60}))",
+          "\\1"
+        ],
+        [
+          "(^Funtana\\ tat\\-Tritoni\\n\\n(?=[^\\n]{60})(?:(?!^L\\-Imdina\\n\\n(?=[^\\n]{60}))[\\s\\S])*?)^(?:Referenzi|Riferenzi|Referenza|Ara wkoll|Ara ukoll|Links esterni|Links estern|Ħoloq esterni|Ħoloq Esterni|Ħoloq interni|Rabtiet esterni|Bibljografija|Biblijografija|Bibliografija|Noti|Sorsi|Referenzi u noti|Noti u referenzi|Qari ieħor|Aktar qari|Aqra aktar|Għal aktar qari|Għal iktar tagħrif|Aktar tagħrif|Gallerija|Ritratti|Letteratura) *$[\\s\\S]*?(?=^L\\-Imdina\\n\\n(?=[^\\n]{60}))",
+          "\\1"
+        ],
+        [
+          "(^L\\-Imdina\\n\\n(?=[^\\n]{60})(?:(?!^Birgu\\n\\n(?=[^\\n]{60}))[\\s\\S])*?)^(?:Referenzi|Riferenzi|Referenza|Ara wkoll|Ara ukoll|Links esterni|Links estern|Ħoloq esterni|Ħoloq Esterni|Ħoloq interni|Rabtiet esterni|Bibljografija|Biblijografija|Bibliografija|Noti|Sorsi|Referenzi u noti|Noti u referenzi|Qari ieħor|Aktar qari|Aqra aktar|Għal aktar qari|Għal iktar tagħrif|Aktar tagħrif|Gallerija|Ritratti|Letteratura) *$[\\s\\S]*?(?=^Birgu\\n\\n(?=[^\\n]{60}))",
+          "\\1"
+        ],
+        [
+          "(^Birgu\\n\\n(?=[^\\n]{60})(?:(?!^L\\-Isla\\n\\n(?=[^\\n]{60}))[\\s\\S])*?)^(?:Referenzi|Riferenzi|Referenza|Ara wkoll|Ara ukoll|Links esterni|Links estern|Ħoloq esterni|Ħoloq Esterni|Ħoloq interni|Rabtiet esterni|Bibljografija|Biblijografija|Bibliografija|Noti|Sorsi|Referenzi u noti|Noti u referenzi|Qari ieħor|Aktar qari|Aqra aktar|Għal aktar qari|Għal iktar tagħrif|Aktar tagħrif|Gallerija|Ritratti|Letteratura) *$[\\s\\S]*?(?=^L\\-Isla\\n\\n(?=[^\\n]{60}))",
+          "\\1"
+        ],
+        [
+          "(^L\\-Isla\\n\\n(?=[^\\n]{60})(?:(?!^Bormla\\n\\n(?=[^\\n]{60}))[\\s\\S])*?)^(?:Referenzi|Riferenzi|Referenza|Ara wkoll|Ara ukoll|Links esterni|Links estern|Ħoloq esterni|Ħoloq Esterni|Ħoloq interni|Rabtiet esterni|Bibljografija|Biblijografija|Bibliografija|Noti|Sorsi|Referenzi u noti|Noti u referenzi|Qari ieħor|Aktar qari|Aqra aktar|Għal aktar qari|Għal iktar tagħrif|Aktar tagħrif|Gallerija|Ritratti|Letteratura) *$[\\s\\S]*?(?=^Bormla\\n\\n(?=[^\\n]{60}))",
+          "\\1"
+        ],
+        [
+          "(^Bormla\\n\\n(?=[^\\n]{60})(?:(?!^Mosta\\n\\n(?=[^\\n]{60}))[\\s\\S])*?)^(?:Referenzi|Riferenzi|Referenza|Ara wkoll|Ara ukoll|Links esterni|Links estern|Ħoloq esterni|Ħoloq Esterni|Ħoloq interni|Rabtiet esterni|Bibljografija|Biblijografija|Bibliografija|Noti|Sorsi|Referenzi u noti|Noti u referenzi|Qari ieħor|Aktar qari|Aqra aktar|Għal aktar qari|Għal iktar tagħrif|Aktar tagħrif|Gallerija|Ritratti|Letteratura) *$[\\s\\S]*?(?=^Mosta\\n\\n(?=[^\\n]{60}))",
+          "\\1"
+        ],
+        [
+          "(^Mosta\\n\\n(?=[^\\n]{60})(?:(?!^Marsaxlokk\\n\\n(?=[^\\n]{60}))[\\s\\S])*?)^(?:Referenzi|Riferenzi|Referenza|Ara wkoll|Ara ukoll|Links esterni|Links estern|Ħoloq esterni|Ħoloq Esterni|Ħoloq interni|Rabtiet esterni|Bibljografija|Biblijografija|Bibliografija|Noti|Sorsi|Referenzi u noti|Noti u referenzi|Qari ieħor|Aktar qari|Aqra aktar|Għal aktar qari|Għal iktar tagħrif|Aktar tagħrif|Gallerija|Ritratti|Letteratura) *$[\\s\\S]*?(?=^Marsaxlokk\\n\\n(?=[^\\n]{60}))",
+          "\\1"
+        ],
+        [
+          "(^Marsaxlokk\\n\\n(?=[^\\n]{60})(?:(?!^Mellieħa\\n\\n(?=[^\\n]{60}))[\\s\\S])*?)^(?:Referenzi|Riferenzi|Referenza|Ara wkoll|Ara ukoll|Links esterni|Links estern|Ħoloq esterni|Ħoloq Esterni|Ħoloq interni|Rabtiet esterni|Bibljografija|Biblijografija|Bibliografija|Noti|Sorsi|Referenzi u noti|Noti u referenzi|Qari ieħor|Aktar qari|Aqra aktar|Għal aktar qari|Għal iktar tagħrif|Aktar tagħrif|Gallerija|Ritratti|Letteratura) *$[\\s\\S]*?(?=^Mellieħa\\n\\n(?=[^\\n]{60}))",
+          "\\1"
+        ],
+        [
+          "(^Mellieħa\\n\\n(?=[^\\n]{60})[\\s\\S]*?)^(?:Referenzi|Riferenzi|Referenza|Ara wkoll|Ara ukoll|Links esterni|Links estern|Ħoloq esterni|Ħoloq Esterni|Ħoloq interni|Rabtiet esterni|Bibljografija|Biblijografija|Bibliografija|Noti|Sorsi|Referenzi u noti|Noti u referenzi|Qari ieħor|Aktar qari|Aqra aktar|Għal aktar qari|Għal iktar tagħrif|Aktar tagħrif|Gallerija|Ritratti|Letteratura) *$[\\s\\S]*?\\Z",
+          "\\1"
+        ],
+        [
+          "^L-Imdina \\(Feniċju:[^\\n]*?Taljan: Medina\\), ",
+          "L-Imdina, "
+        ]
+      ],
+      "append": "Sors: Wikipedija, l-enċiklopedija ħielsa (https://mt.wikipedia.org/), artikli msemmija, liċenzja CC BY-SA 4.0."
+    },
+    {
+      "id": "mt-kultura",
+      "level": "B1",
+      "title": "Drawwiet u tradizzjonijiet Maltin",
+      "author": "Wikipedija",
+      "summary": "Maltese Wikipedia articles on Maltese food from bread and pastizzi to rabbit stew, the Carnival, the folk singing called għana, old crafts, traditional boats and folklore.",
+      "url": "https://mt.wikipedia.org/",
+      "license": "CC BY-SA 4.0",
+      "tags": [
+        "culture",
+        "nonfiction"
+      ],
+      "source": "wikipedia",
+      "full": true,
+      "pages": [
+        "Kċina Maltija",
+        "Ħobż Malti",
+        "Pastizz",
+        "Imqaret",
+        "Stuffat tal-Fenek",
+        "Figolla",
+        "Karnival ta' Malta",
+        "Għana",
+        "Snajja Maltin",
+        "Dgħajsa tal-latini",
+        "Luzzu",
+        "Xprunara",
+        "Folklor"
+      ],
+      "drop": [
+        "^(?:Biex tapprofondixxi|Artiklu prinċipali|Artiklu ewlieni|Ara (?:wkoll|ukoll) ?:|Mudell:|Kategorija:|Għal aktar informazzjoni).*\\n?",
+        "^Dan l-artiklu huwa dwar il-mużika tradizzjonali Maltija\\..*\\n\\n",
+        "^== Xogħol u Snajja' Maltin ==\\n",
+        "^Il-pastas li kien persuna.*\\n?"
+      ],
+      "replace": [
+        [
+          "^=+ ?([^=\\n]+?) ?=+ *$",
+          "\\1"
+        ],
+        [
+          "(^Għana\\n\\n(?=[^\\n]{60})(?:(?!^Snajja\\ Maltin\\n\\n)[\\s\\S])*?)^Għannejja\\ u\\ Kitarristi\\ li\\ Ħallew\\ Marka\\ fl\\-Istorja\\ ta'\\ l\\-Għana\\n[\\s\\S]*?(?=^Snajja\\ Maltin\\n\\n)",
+          "\\1"
+        ],
+        [
+          "(^Folklor\\n\\n(?=[^\\n]{60})[\\s\\S]*?)^Biblijografija\\ dwar\\ il\\-folkor\\ Malti\\n[\\s\\S]*?\\Z",
+          "\\1"
+        ],
+        [
+          "(^Kċina\\ Maltija\\n\\n(?=[^\\n]{60})(?:(?!^Ħobż\\ Malti\\n\\n(?=[^\\n]{60}))[\\s\\S])*?)^(?:Referenzi|Riferenzi|Referenza|Ara wkoll|Ara ukoll|Links esterni|Links estern|Ħoloq esterni|Ħoloq Esterni|Ħoloq interni|Rabtiet esterni|Bibljografija|Biblijografija|Bibliografija|Noti|Sorsi|Referenzi u noti|Noti u referenzi|Qari ieħor|Aktar qari|Aqra aktar|Għal aktar qari|Għal iktar tagħrif|Aktar tagħrif|Gallerija|Ritratti|Letteratura) *$[\\s\\S]*?(?=^Ħobż\\ Malti\\n\\n(?=[^\\n]{60}))",
+          "\\1"
+        ],
+        [
+          "(^Ħobż\\ Malti\\n\\n(?=[^\\n]{60})(?:(?!^Pastizz\\n\\n(?=[^\\n]{60}))[\\s\\S])*?)^(?:Referenzi|Riferenzi|Referenza|Ara wkoll|Ara ukoll|Links esterni|Links estern|Ħoloq esterni|Ħoloq Esterni|Ħoloq interni|Rabtiet esterni|Bibljografija|Biblijografija|Bibliografija|Noti|Sorsi|Referenzi u noti|Noti u referenzi|Qari ieħor|Aktar qari|Aqra aktar|Għal aktar qari|Għal iktar tagħrif|Aktar tagħrif|Gallerija|Ritratti|Letteratura) *$[\\s\\S]*?(?=^Pastizz\\n\\n(?=[^\\n]{60}))",
+          "\\1"
+        ],
+        [
+          "(^Pastizz\\n\\n(?=[^\\n]{60})(?:(?!^Imqaret\\n\\n(?=[^\\n]{60}))[\\s\\S])*?)^(?:Referenzi|Riferenzi|Referenza|Ara wkoll|Ara ukoll|Links esterni|Links estern|Ħoloq esterni|Ħoloq Esterni|Ħoloq interni|Rabtiet esterni|Bibljografija|Biblijografija|Bibliografija|Noti|Sorsi|Referenzi u noti|Noti u referenzi|Qari ieħor|Aktar qari|Aqra aktar|Għal aktar qari|Għal iktar tagħrif|Aktar tagħrif|Gallerija|Ritratti|Letteratura) *$[\\s\\S]*?(?=^Imqaret\\n\\n(?=[^\\n]{60}))",
+          "\\1"
+        ],
+        [
+          "(^Imqaret\\n\\n(?=[^\\n]{60})(?:(?!^Stuffat\\ tal\\-Fenek\\n\\n(?=[^\\n]{60}))[\\s\\S])*?)^(?:Referenzi|Riferenzi|Referenza|Ara wkoll|Ara ukoll|Links esterni|Links estern|Ħoloq esterni|Ħoloq Esterni|Ħoloq interni|Rabtiet esterni|Bibljografija|Biblijografija|Bibliografija|Noti|Sorsi|Referenzi u noti|Noti u referenzi|Qari ieħor|Aktar qari|Aqra aktar|Għal aktar qari|Għal iktar tagħrif|Aktar tagħrif|Gallerija|Ritratti|Letteratura) *$[\\s\\S]*?(?=^Stuffat\\ tal\\-Fenek\\n\\n(?=[^\\n]{60}))",
+          "\\1"
+        ],
+        [
+          "(^Stuffat\\ tal\\-Fenek\\n\\n(?=[^\\n]{60})(?:(?!^Figolla\\n\\n(?=[^\\n]{60}))[\\s\\S])*?)^(?:Referenzi|Riferenzi|Referenza|Ara wkoll|Ara ukoll|Links esterni|Links estern|Ħoloq esterni|Ħoloq Esterni|Ħoloq interni|Rabtiet esterni|Bibljografija|Biblijografija|Bibliografija|Noti|Sorsi|Referenzi u noti|Noti u referenzi|Qari ieħor|Aktar qari|Aqra aktar|Għal aktar qari|Għal iktar tagħrif|Aktar tagħrif|Gallerija|Ritratti|Letteratura) *$[\\s\\S]*?(?=^Figolla\\n\\n(?=[^\\n]{60}))",
+          "\\1"
+        ],
+        [
+          "(^Figolla\\n\\n(?=[^\\n]{60})(?:(?!^Karnival\\ ta'\\ Malta\\n\\n(?=[^\\n]{60}))[\\s\\S])*?)^(?:Referenzi|Riferenzi|Referenza|Ara wkoll|Ara ukoll|Links esterni|Links estern|Ħoloq esterni|Ħoloq Esterni|Ħoloq interni|Rabtiet esterni|Bibljografija|Biblijografija|Bibliografija|Noti|Sorsi|Referenzi u noti|Noti u referenzi|Qari ieħor|Aktar qari|Aqra aktar|Għal aktar qari|Għal iktar tagħrif|Aktar tagħrif|Gallerija|Ritratti|Letteratura) *$[\\s\\S]*?(?=^Karnival\\ ta'\\ Malta\\n\\n(?=[^\\n]{60}))",
+          "\\1"
+        ],
+        [
+          "(^Karnival\\ ta'\\ Malta\\n\\n(?=[^\\n]{60})(?:(?!^Għana\\n\\n(?=[^\\n]{60}))[\\s\\S])*?)^(?:Referenzi|Riferenzi|Referenza|Ara wkoll|Ara ukoll|Links esterni|Links estern|Ħoloq esterni|Ħoloq Esterni|Ħoloq interni|Rabtiet esterni|Bibljografija|Biblijografija|Bibliografija|Noti|Sorsi|Referenzi u noti|Noti u referenzi|Qari ieħor|Aktar qari|Aqra aktar|Għal aktar qari|Għal iktar tagħrif|Aktar tagħrif|Gallerija|Ritratti|Letteratura) *$[\\s\\S]*?(?=^Għana\\n\\n(?=[^\\n]{60}))",
+          "\\1"
+        ],
+        [
+          "(^Għana\\n\\n(?=[^\\n]{60})(?:(?!^Snajja\\ Maltin\\n\\n)[\\s\\S])*?)^(?:Referenzi|Riferenzi|Referenza|Ara wkoll|Ara ukoll|Links esterni|Links estern|Ħoloq esterni|Ħoloq Esterni|Ħoloq interni|Rabtiet esterni|Bibljografija|Biblijografija|Bibliografija|Noti|Sorsi|Referenzi u noti|Noti u referenzi|Qari ieħor|Aktar qari|Aqra aktar|Għal aktar qari|Għal iktar tagħrif|Aktar tagħrif|Gallerija|Ritratti|Letteratura) *$[\\s\\S]*?(?=^Snajja\\ Maltin\\n\\n)",
+          "\\1"
+        ],
+        [
+          "(^Snajja\\ Maltin\\n\\n(?:(?!^Dgħajsa\\ tal\\-latini\\n\\n(?=[^\\n]{60}))[\\s\\S])*?)^(?:Referenzi|Riferenzi|Referenza|Ara wkoll|Ara ukoll|Links esterni|Links estern|Ħoloq esterni|Ħoloq Esterni|Ħoloq interni|Rabtiet esterni|Bibljografija|Biblijografija|Bibliografija|Noti|Sorsi|Referenzi u noti|Noti u referenzi|Qari ieħor|Aktar qari|Aqra aktar|Għal aktar qari|Għal iktar tagħrif|Aktar tagħrif|Gallerija|Ritratti|Letteratura) *$[\\s\\S]*?(?=^Dgħajsa\\ tal\\-latini\\n\\n(?=[^\\n]{60}))",
+          "\\1"
+        ],
+        [
+          "(^Dgħajsa\\ tal\\-latini\\n\\n(?=[^\\n]{60})(?:(?!^Luzzu\\n\\n(?=[^\\n]{60}))[\\s\\S])*?)^(?:Referenzi|Riferenzi|Referenza|Ara wkoll|Ara ukoll|Links esterni|Links estern|Ħoloq esterni|Ħoloq Esterni|Ħoloq interni|Rabtiet esterni|Bibljografija|Biblijografija|Bibliografija|Noti|Sorsi|Referenzi u noti|Noti u referenzi|Qari ieħor|Aktar qari|Aqra aktar|Għal aktar qari|Għal iktar tagħrif|Aktar tagħrif|Gallerija|Ritratti|Letteratura) *$[\\s\\S]*?(?=^Luzzu\\n\\n(?=[^\\n]{60}))",
+          "\\1"
+        ],
+        [
+          "(^Luzzu\\n\\n(?=[^\\n]{60})(?:(?!^Xprunara\\n\\n(?=[^\\n]{60}))[\\s\\S])*?)^(?:Referenzi|Riferenzi|Referenza|Ara wkoll|Ara ukoll|Links esterni|Links estern|Ħoloq esterni|Ħoloq Esterni|Ħoloq interni|Rabtiet esterni|Bibljografija|Biblijografija|Bibliografija|Noti|Sorsi|Referenzi u noti|Noti u referenzi|Qari ieħor|Aktar qari|Aqra aktar|Għal aktar qari|Għal iktar tagħrif|Aktar tagħrif|Gallerija|Ritratti|Letteratura) *$[\\s\\S]*?(?=^Xprunara\\n\\n(?=[^\\n]{60}))",
+          "\\1"
+        ],
+        [
+          "(^Xprunara\\n\\n(?=[^\\n]{60})(?:(?!^Folklor\\n\\n(?=[^\\n]{60}))[\\s\\S])*?)^(?:Referenzi|Riferenzi|Referenza|Ara wkoll|Ara ukoll|Links esterni|Links estern|Ħoloq esterni|Ħoloq Esterni|Ħoloq interni|Rabtiet esterni|Bibljografija|Biblijografija|Bibliografija|Noti|Sorsi|Referenzi u noti|Noti u referenzi|Qari ieħor|Aktar qari|Aqra aktar|Għal aktar qari|Għal iktar tagħrif|Aktar tagħrif|Gallerija|Ritratti|Letteratura) *$[\\s\\S]*?(?=^Folklor\\n\\n(?=[^\\n]{60}))",
+          "\\1"
+        ],
+        [
+          "(^Folklor\\n\\n(?=[^\\n]{60})[\\s\\S]*?)^(?:Referenzi|Riferenzi|Referenza|Ara wkoll|Ara ukoll|Links esterni|Links estern|Ħoloq esterni|Ħoloq Esterni|Ħoloq interni|Rabtiet esterni|Bibljografija|Biblijografija|Bibliografija|Noti|Sorsi|Referenzi u noti|Noti u referenzi|Qari ieħor|Aktar qari|Aqra aktar|Għal aktar qari|Għal iktar tagħrif|Aktar tagħrif|Gallerija|Ritratti|Letteratura) *$[\\s\\S]*?\\Z",
+          "\\1"
+        ]
+      ],
+      "append": "Sors: Wikipedija, l-enċiklopedija ħielsa (https://mt.wikipedia.org/), artikli msemmija, liċenzja CC BY-SA 4.0."
+    },
+    {
+      "id": "mt-natura",
+      "level": "B1",
+      "title": "In-natura ta' Malta",
+      "author": "Wikipedija",
+      "summary": "Maltese Wikipedia articles on the wild plants of the Maltese islands, the national plant and bird, the caper and wild thyme, the Maltese wall lizard, the Maltese honey bee and the Pharaoh hound.",
+      "url": "https://mt.wikipedia.org/",
+      "license": "CC BY-SA 4.0",
+      "tags": [
+        "nature",
+        "animals",
+        "nonfiction"
+      ],
+      "source": "wikipedia",
+      "full": true,
+      "pages": [
+        "Flora ta' Malta",
+        "Cheirolophus crassifolius",
+        "Kappar",
+        "Thymbra capitata",
+        "Merill",
+        "Gremxula ta' Malta",
+        "Naħla tal-għasel ta' Malta",
+        "Kelb tal-Fenek"
+      ],
+      "drop": [
+        "^(?:Biex tapprofondixxi|Artiklu prinċipali|Artiklu ewlieni|Ara (?:wkoll|ukoll) ?:|Mudell:|Kategorija:|Għal aktar informazzjoni).*\\n?",
+        "^\\(Holqa bl-Ingliż.*\\n?"
+      ],
+      "replace": [
+        [
+          "^=+ ?([^=\\n]+?) ?=+ *$",
+          "\\1"
+        ],
+        [
+          "(^Flora\\ ta'\\ Malta\\n\\n(?=[^\\n]{60})(?:(?!^Cheirolophus\\ crassifolius\\n\\n(?=[^\\n]{60}))[\\s\\S])*?)^Lista\\ tal\\-flora\\ ta'\\ Malta\\n[\\s\\S]*?(?=^Cheirolophus\\ crassifolius\\n\\n(?=[^\\n]{60}))",
+          "\\1"
+        ],
+        [
+          "(^Merill\\n\\n(?=[^\\n]{60})(?:(?!^Gremxula\\ ta'\\ Malta\\n\\n(?=[^\\n]{60}))[\\s\\S])*?)^Hemm\\ ħames\\ sottospeċijiet\\ rikonoxxuti:\\n[\\s\\S]*?(?=^Deskrizzjoni\\n)",
+          "\\1"
+        ],
+        [
+          "(^Flora\\ ta'\\ Malta\\n\\n(?=[^\\n]{60})(?:(?!^Cheirolophus\\ crassifolius\\n\\n(?=[^\\n]{60}))[\\s\\S])*?)^(?:Referenzi|Riferenzi|Referenza|Ara wkoll|Ara ukoll|Links esterni|Links estern|Ħoloq esterni|Ħoloq Esterni|Ħoloq interni|Rabtiet esterni|Bibljografija|Biblijografija|Bibliografija|Noti|Sorsi|Referenzi u noti|Noti u referenzi|Qari ieħor|Aktar qari|Aqra aktar|Għal aktar qari|Għal iktar tagħrif|Aktar tagħrif|Gallerija|Ritratti|Letteratura) *$[\\s\\S]*?(?=^Cheirolophus\\ crassifolius\\n\\n(?=[^\\n]{60}))",
+          "\\1"
+        ],
+        [
+          "(^Cheirolophus\\ crassifolius\\n\\n(?=[^\\n]{60})(?:(?!^Kappar\\n\\n(?=[^\\n]{60}))[\\s\\S])*?)^(?:Referenzi|Riferenzi|Referenza|Ara wkoll|Ara ukoll|Links esterni|Links estern|Ħoloq esterni|Ħoloq Esterni|Ħoloq interni|Rabtiet esterni|Bibljografija|Biblijografija|Bibliografija|Noti|Sorsi|Referenzi u noti|Noti u referenzi|Qari ieħor|Aktar qari|Aqra aktar|Għal aktar qari|Għal iktar tagħrif|Aktar tagħrif|Gallerija|Ritratti|Letteratura) *$[\\s\\S]*?(?=^Kappar\\n\\n(?=[^\\n]{60}))",
+          "\\1"
+        ],
+        [
+          "(^Kappar\\n\\n(?=[^\\n]{60})(?:(?!^Thymbra\\ capitata\\n\\n(?=[^\\n]{60}))[\\s\\S])*?)^(?:Referenzi|Riferenzi|Referenza|Ara wkoll|Ara ukoll|Links esterni|Links estern|Ħoloq esterni|Ħoloq Esterni|Ħoloq interni|Rabtiet esterni|Bibljografija|Biblijografija|Bibliografija|Noti|Sorsi|Referenzi u noti|Noti u referenzi|Qari ieħor|Aktar qari|Aqra aktar|Għal aktar qari|Għal iktar tagħrif|Aktar tagħrif|Gallerija|Ritratti|Letteratura) *$[\\s\\S]*?(?=^Thymbra\\ capitata\\n\\n(?=[^\\n]{60}))",
+          "\\1"
+        ],
+        [
+          "(^Thymbra\\ capitata\\n\\n(?=[^\\n]{60})(?:(?!^Merill\\n\\n(?=[^\\n]{60}))[\\s\\S])*?)^(?:Referenzi|Riferenzi|Referenza|Ara wkoll|Ara ukoll|Links esterni|Links estern|Ħoloq esterni|Ħoloq Esterni|Ħoloq interni|Rabtiet esterni|Bibljografija|Biblijografija|Bibliografija|Noti|Sorsi|Referenzi u noti|Noti u referenzi|Qari ieħor|Aktar qari|Aqra aktar|Għal aktar qari|Għal iktar tagħrif|Aktar tagħrif|Gallerija|Ritratti|Letteratura) *$[\\s\\S]*?(?=^Merill\\n\\n(?=[^\\n]{60}))",
+          "\\1"
+        ],
+        [
+          "(^Merill\\n\\n(?=[^\\n]{60})(?:(?!^Gremxula\\ ta'\\ Malta\\n\\n(?=[^\\n]{60}))[\\s\\S])*?)^(?:Referenzi|Riferenzi|Referenza|Ara wkoll|Ara ukoll|Links esterni|Links estern|Ħoloq esterni|Ħoloq Esterni|Ħoloq interni|Rabtiet esterni|Bibljografija|Biblijografija|Bibliografija|Noti|Sorsi|Referenzi u noti|Noti u referenzi|Qari ieħor|Aktar qari|Aqra aktar|Għal aktar qari|Għal iktar tagħrif|Aktar tagħrif|Gallerija|Ritratti|Letteratura) *$[\\s\\S]*?(?=^Gremxula\\ ta'\\ Malta\\n\\n(?=[^\\n]{60}))",
+          "\\1"
+        ],
+        [
+          "(^Gremxula\\ ta'\\ Malta\\n\\n(?=[^\\n]{60})(?:(?!^Naħla\\ tal\\-għasel\\ ta'\\ Malta\\n\\n(?=[^\\n]{60}))[\\s\\S])*?)^(?:Referenzi|Riferenzi|Referenza|Ara wkoll|Ara ukoll|Links esterni|Links estern|Ħoloq esterni|Ħoloq Esterni|Ħoloq interni|Rabtiet esterni|Bibljografija|Biblijografija|Bibliografija|Noti|Sorsi|Referenzi u noti|Noti u referenzi|Qari ieħor|Aktar qari|Aqra aktar|Għal aktar qari|Għal iktar tagħrif|Aktar tagħrif|Gallerija|Ritratti|Letteratura) *$[\\s\\S]*?(?=^Naħla\\ tal\\-għasel\\ ta'\\ Malta\\n\\n(?=[^\\n]{60}))",
+          "\\1"
+        ],
+        [
+          "(^Naħla\\ tal\\-għasel\\ ta'\\ Malta\\n\\n(?=[^\\n]{60})(?:(?!^Kelb\\ tal\\-Fenek\\n\\n(?=[^\\n]{60}))[\\s\\S])*?)^(?:Referenzi|Riferenzi|Referenza|Ara wkoll|Ara ukoll|Links esterni|Links estern|Ħoloq esterni|Ħoloq Esterni|Ħoloq interni|Rabtiet esterni|Bibljografija|Biblijografija|Bibliografija|Noti|Sorsi|Referenzi u noti|Noti u referenzi|Qari ieħor|Aktar qari|Aqra aktar|Għal aktar qari|Għal iktar tagħrif|Aktar tagħrif|Gallerija|Ritratti|Letteratura) *$[\\s\\S]*?(?=^Kelb\\ tal\\-Fenek\\n\\n(?=[^\\n]{60}))",
+          "\\1"
+        ],
+        [
+          "(^Kelb\\ tal\\-Fenek\\n\\n(?=[^\\n]{60})[\\s\\S]*?)^(?:Referenzi|Riferenzi|Referenza|Ara wkoll|Ara ukoll|Links esterni|Links estern|Ħoloq esterni|Ħoloq Esterni|Ħoloq interni|Rabtiet esterni|Bibljografija|Biblijografija|Bibliografija|Noti|Sorsi|Referenzi u noti|Noti u referenzi|Qari ieħor|Aktar qari|Aqra aktar|Għal aktar qari|Għal iktar tagħrif|Aktar tagħrif|Gallerija|Ritratti|Letteratura) *$[\\s\\S]*?\\Z",
+          "\\1"
+        ]
+      ],
+      "append": "Sors: Wikipedija, l-enċiklopedija ħielsa (https://mt.wikipedia.org/), artikli msemmija, liċenzja CC BY-SA 4.0."
+    },
+    {
+      "id": "mt-preistorja",
+      "level": "B2",
+      "title": "Malta qabel l-istorja",
+      "author": "Wikipedija",
+      "summary": "Maltese Wikipedia articles on prehistoric Malta: the bones of Għar Dalam cave, the megalithic temples older than the pyramids, and the underground Hypogeum of Ħal Saflieni.",
+      "url": "https://mt.wikipedia.org/",
+      "license": "CC BY-SA 4.0",
+      "tags": [
+        "history",
+        "nonfiction"
+      ],
+      "source": "wikipedia",
+      "full": true,
+      "pages": [
+        "Għar Dalam",
+        "Tempji Megalitiċi ta' Malta u Għawdex",
+        "Ipoġew ta' Ħal Saflieni",
+        "Mnajdra",
+        "Tempji ta' Ħal Tarxien",
+        "Ta' Ħaġrat",
+        "Skorba"
+      ],
+      "drop": [
+        "^(?:Biex tapprofondixxi|Artiklu prinċipali|Artiklu ewlieni|Ara (?:wkoll|ukoll) ?:|Mudell:|Kategorija:|Għal aktar informazzjoni).*\\n?"
+      ],
+      "replace": [
+        [
+          "^=+ ?([^=\\n]+?) ?=+ *$",
+          "\\1"
+        ],
+        [
+          "(^Tempji\\ Megalitiċi\\ ta'\\ Malta\\ u\\ Għawdex\\n\\n(?=[^\\n]{60})(?:(?!^Ipoġew\\ ta'\\ Ħal\\ Saflieni\\n\\n(?=[^\\n]{60}))[\\s\\S])*?)^Ta'\\ Ħaġrat\\n[\\s\\S]*?(?=^Ħaġar\\ Qim\\n)",
+          "\\1"
+        ],
+        [
+          "(^Tempji\\ Megalitiċi\\ ta'\\ Malta\\ u\\ Għawdex\\n\\n(?=[^\\n]{60})(?:(?!^Ipoġew\\ ta'\\ Ħal\\ Saflieni\\n\\n(?=[^\\n]{60}))[\\s\\S])*?)^Mnajdra\\n[\\s\\S]*?(?=^Ipoġew\\ ta'\\ Ħal\\ Saflieni\\n\\n(?=[^\\n]{60}))",
+          "\\1"
+        ],
+        [
+          "(^Għar\\ Dalam\\n\\n(?=[^\\n]{60})(?:(?!^Tempji\\ Megalitiċi\\ ta'\\ Malta\\ u\\ Għawdex\\n\\n(?=[^\\n]{60}))[\\s\\S])*?)^(?:Referenzi|Riferenzi|Referenza|Ara wkoll|Ara ukoll|Links esterni|Links estern|Ħoloq esterni|Ħoloq Esterni|Ħoloq interni|Rabtiet esterni|Bibljografija|Biblijografija|Bibliografija|Noti|Sorsi|Referenzi u noti|Noti u referenzi|Qari ieħor|Aktar qari|Aqra aktar|Għal aktar qari|Għal iktar tagħrif|Aktar tagħrif|Gallerija|Ritratti|Letteratura) *$[\\s\\S]*?(?=^Tempji\\ Megalitiċi\\ ta'\\ Malta\\ u\\ Għawdex\\n\\n(?=[^\\n]{60}))",
+          "\\1"
+        ],
+        [
+          "(^Tempji\\ Megalitiċi\\ ta'\\ Malta\\ u\\ Għawdex\\n\\n(?=[^\\n]{60})(?:(?!^Ipoġew\\ ta'\\ Ħal\\ Saflieni\\n\\n(?=[^\\n]{60}))[\\s\\S])*?)^(?:Referenzi|Riferenzi|Referenza|Ara wkoll|Ara ukoll|Links esterni|Links estern|Ħoloq esterni|Ħoloq Esterni|Ħoloq interni|Rabtiet esterni|Bibljografija|Biblijografija|Bibliografija|Noti|Sorsi|Referenzi u noti|Noti u referenzi|Qari ieħor|Aktar qari|Aqra aktar|Għal aktar qari|Għal iktar tagħrif|Aktar tagħrif|Gallerija|Ritratti|Letteratura) *$[\\s\\S]*?(?=^Ipoġew\\ ta'\\ Ħal\\ Saflieni\\n\\n(?=[^\\n]{60}))",
+          "\\1"
+        ],
+        [
+          "(^Ipoġew\\ ta'\\ Ħal\\ Saflieni\\n\\n(?=[^\\n]{60})(?:(?!^Mnajdra\\n\\n(?=[^\\n]{60}))[\\s\\S])*?)^(?:Referenzi|Riferenzi|Referenza|Ara wkoll|Ara ukoll|Links esterni|Links estern|Ħoloq esterni|Ħoloq Esterni|Ħoloq interni|Rabtiet esterni|Bibljografija|Biblijografija|Bibliografija|Noti|Sorsi|Referenzi u noti|Noti u referenzi|Qari ieħor|Aktar qari|Aqra aktar|Għal aktar qari|Għal iktar tagħrif|Aktar tagħrif|Gallerija|Ritratti|Letteratura) *$[\\s\\S]*?(?=^Mnajdra\\n\\n(?=[^\\n]{60}))",
+          "\\1"
+        ],
+        [
+          "(^Mnajdra\\n\\n(?=[^\\n]{60})(?:(?!^Tempji\\ ta'\\ Ħal\\ Tarxien\\n\\n(?=[^\\n]{60}))[\\s\\S])*?)^(?:Referenzi|Riferenzi|Referenza|Ara wkoll|Ara ukoll|Links esterni|Links estern|Ħoloq esterni|Ħoloq Esterni|Ħoloq interni|Rabtiet esterni|Bibljografija|Biblijografija|Bibliografija|Noti|Sorsi|Referenzi u noti|Noti u referenzi|Qari ieħor|Aktar qari|Aqra aktar|Għal aktar qari|Għal iktar tagħrif|Aktar tagħrif|Gallerija|Ritratti|Letteratura) *$[\\s\\S]*?(?=^Tempji\\ ta'\\ Ħal\\ Tarxien\\n\\n(?=[^\\n]{60}))",
+          "\\1"
+        ],
+        [
+          "(^Tempji\\ ta'\\ Ħal\\ Tarxien\\n\\n(?=[^\\n]{60})(?:(?!^Ta'\\ Ħaġrat\\n\\n(?=[^\\n]{60}))[\\s\\S])*?)^(?:Referenzi|Riferenzi|Referenza|Ara wkoll|Ara ukoll|Links esterni|Links estern|Ħoloq esterni|Ħoloq Esterni|Ħoloq interni|Rabtiet esterni|Bibljografija|Biblijografija|Bibliografija|Noti|Sorsi|Referenzi u noti|Noti u referenzi|Qari ieħor|Aktar qari|Aqra aktar|Għal aktar qari|Għal iktar tagħrif|Aktar tagħrif|Gallerija|Ritratti|Letteratura) *$[\\s\\S]*?(?=^Ta'\\ Ħaġrat\\n\\n(?=[^\\n]{60}))",
+          "\\1"
+        ],
+        [
+          "(^Ta'\\ Ħaġrat\\n\\n(?=[^\\n]{60})(?:(?!^Skorba\\n\\n(?=[^\\n]{60}))[\\s\\S])*?)^(?:Referenzi|Riferenzi|Referenza|Ara wkoll|Ara ukoll|Links esterni|Links estern|Ħoloq esterni|Ħoloq Esterni|Ħoloq interni|Rabtiet esterni|Bibljografija|Biblijografija|Bibliografija|Noti|Sorsi|Referenzi u noti|Noti u referenzi|Qari ieħor|Aktar qari|Aqra aktar|Għal aktar qari|Għal iktar tagħrif|Aktar tagħrif|Gallerija|Ritratti|Letteratura) *$[\\s\\S]*?(?=^Skorba\\n\\n(?=[^\\n]{60}))",
+          "\\1"
+        ],
+        [
+          "(^Skorba\\n\\n(?=[^\\n]{60})[\\s\\S]*?)^(?:Referenzi|Riferenzi|Referenza|Ara wkoll|Ara ukoll|Links esterni|Links estern|Ħoloq esterni|Ħoloq Esterni|Ħoloq interni|Rabtiet esterni|Bibljografija|Biblijografija|Bibliografija|Noti|Sorsi|Referenzi u noti|Noti u referenzi|Qari ieħor|Aktar qari|Aqra aktar|Għal aktar qari|Għal iktar tagħrif|Aktar tagħrif|Gallerija|Ritratti|Letteratura) *$[\\s\\S]*?\\Z",
+          "\\1"
+        ]
+      ],
+      "append": "Sors: Wikipedija, l-enċiklopedija ħielsa (https://mt.wikipedia.org/), artikli msemmija, liċenzja CC BY-SA 4.0."
+    },
+    {
+      "id": "mt-storja",
+      "level": "B2",
+      "title": "Ġrajjiet ta' Malta",
+      "author": "Wikipedija",
+      "summary": "Maltese Wikipedia articles on the history of Malta, from the Knights of St John and the Great Siege of 1565 to the French occupation and the riots of 7 June 1919.",
+      "url": "https://mt.wikipedia.org/",
+      "license": "CC BY-SA 4.0",
+      "tags": [
+        "history",
+        "nonfiction"
+      ],
+      "source": "wikipedia",
+      "full": true,
+      "pages": [
+        "Storja ta' Malta",
+        "Ordni ta' San Ġwann",
+        "Invażjoni ta' Għawdex (1551)",
+        "Assedju ta' Malta (1565)",
+        "Konfoffa tal-ilsiera kontra l-Ordni ta' San Ġwann (1749)",
+        "Rewwixta tal-Qassisin",
+        "Malta taħt il-Franċiżi",
+        "Dun Mikiel Xerri",
+        "Sette Giugno"
+      ],
+      "drop": [
+        "^(?:Biex tapprofondixxi|Artiklu prinċipali|Artiklu ewlieni|Ara (?:wkoll|ukoll) ?:|Mudell:|Kategorija:|Għal aktar informazzjoni).*\\n?"
+      ],
+      "replace": [
+        [
+          "^=+ ?([^=\\n]+?) ?=+ *$",
+          "\\1"
+        ],
+        [
+          "(^Ordni\\ ta'\\ San\\ Ġwann\\n\\n(?=[^\\n]{60})(?:(?!^Invażjoni\\ ta'\\ Għawdex\\ \\(1551\\)\\n\\n(?=[^\\n]{60}))[\\s\\S])*?)^Lista\\ ta'\\ Gran\\ Mastri\\ ta'\\ l\\-Ordni\\n[\\s\\S]*?(?=^Invażjoni\\ ta'\\ Għawdex\\ \\(1551\\)\\n\\n(?=[^\\n]{60}))",
+          "\\1"
+        ],
+        [
+          "(^Storja\\ ta'\\ Malta\\n\\n(?=[^\\n]{60})(?:(?!^Ordni\\ ta'\\ San\\ Ġwann\\n\\n(?=[^\\n]{60}))[\\s\\S])*?)^(?:Referenzi|Riferenzi|Referenza|Ara wkoll|Ara ukoll|Links esterni|Links estern|Ħoloq esterni|Ħoloq Esterni|Ħoloq interni|Rabtiet esterni|Bibljografija|Biblijografija|Bibliografija|Noti|Sorsi|Referenzi u noti|Noti u referenzi|Qari ieħor|Aktar qari|Aqra aktar|Għal aktar qari|Għal iktar tagħrif|Aktar tagħrif|Gallerija|Ritratti|Letteratura) *$[\\s\\S]*?(?=^Ordni\\ ta'\\ San\\ Ġwann\\n\\n(?=[^\\n]{60}))",
+          "\\1"
+        ],
+        [
+          "(^Ordni\\ ta'\\ San\\ Ġwann\\n\\n(?=[^\\n]{60})(?:(?!^Invażjoni\\ ta'\\ Għawdex\\ \\(1551\\)\\n\\n(?=[^\\n]{60}))[\\s\\S])*?)^(?:Referenzi|Riferenzi|Referenza|Ara wkoll|Ara ukoll|Links esterni|Links estern|Ħoloq esterni|Ħoloq Esterni|Ħoloq interni|Rabtiet esterni|Bibljografija|Biblijografija|Bibliografija|Noti|Sorsi|Referenzi u noti|Noti u referenzi|Qari ieħor|Aktar qari|Aqra aktar|Għal aktar qari|Għal iktar tagħrif|Aktar tagħrif|Gallerija|Ritratti|Letteratura) *$[\\s\\S]*?(?=^Invażjoni\\ ta'\\ Għawdex\\ \\(1551\\)\\n\\n(?=[^\\n]{60}))",
+          "\\1"
+        ],
+        [
+          "(^Invażjoni\\ ta'\\ Għawdex\\ \\(1551\\)\\n\\n(?=[^\\n]{60})(?:(?!^Assedju\\ ta'\\ Malta\\ \\(1565\\)\\n\\n(?=[^\\n]{60}))[\\s\\S])*?)^(?:Referenzi|Riferenzi|Referenza|Ara wkoll|Ara ukoll|Links esterni|Links estern|Ħoloq esterni|Ħoloq Esterni|Ħoloq interni|Rabtiet esterni|Bibljografija|Biblijografija|Bibliografija|Noti|Sorsi|Referenzi u noti|Noti u referenzi|Qari ieħor|Aktar qari|Aqra aktar|Għal aktar qari|Għal iktar tagħrif|Aktar tagħrif|Gallerija|Ritratti|Letteratura) *$[\\s\\S]*?(?=^Assedju\\ ta'\\ Malta\\ \\(1565\\)\\n\\n(?=[^\\n]{60}))",
+          "\\1"
+        ],
+        [
+          "(^Assedju\\ ta'\\ Malta\\ \\(1565\\)\\n\\n(?=[^\\n]{60})(?:(?!^Konfoffa\\ tal\\-ilsiera\\ kontra\\ l\\-Ordni\\ ta'\\ San\\ Ġwann\\ \\(1749\\)\\n\\n(?=[^\\n]{60}))[\\s\\S])*?)^(?:Referenzi|Riferenzi|Referenza|Ara wkoll|Ara ukoll|Links esterni|Links estern|Ħoloq esterni|Ħoloq Esterni|Ħoloq interni|Rabtiet esterni|Bibljografija|Biblijografija|Bibliografija|Noti|Sorsi|Referenzi u noti|Noti u referenzi|Qari ieħor|Aktar qari|Aqra aktar|Għal aktar qari|Għal iktar tagħrif|Aktar tagħrif|Gallerija|Ritratti|Letteratura) *$[\\s\\S]*?(?=^Konfoffa\\ tal\\-ilsiera\\ kontra\\ l\\-Ordni\\ ta'\\ San\\ Ġwann\\ \\(1749\\)\\n\\n(?=[^\\n]{60}))",
+          "\\1"
+        ],
+        [
+          "(^Konfoffa\\ tal\\-ilsiera\\ kontra\\ l\\-Ordni\\ ta'\\ San\\ Ġwann\\ \\(1749\\)\\n\\n(?=[^\\n]{60})(?:(?!^Rewwixta\\ tal\\-Qassisin\\n\\n(?=[^\\n]{60}))[\\s\\S])*?)^(?:Referenzi|Riferenzi|Referenza|Ara wkoll|Ara ukoll|Links esterni|Links estern|Ħoloq esterni|Ħoloq Esterni|Ħoloq interni|Rabtiet esterni|Bibljografija|Biblijografija|Bibliografija|Noti|Sorsi|Referenzi u noti|Noti u referenzi|Qari ieħor|Aktar qari|Aqra aktar|Għal aktar qari|Għal iktar tagħrif|Aktar tagħrif|Gallerija|Ritratti|Letteratura) *$[\\s\\S]*?(?=^Rewwixta\\ tal\\-Qassisin\\n\\n(?=[^\\n]{60}))",
+          "\\1"
+        ],
+        [
+          "(^Rewwixta\\ tal\\-Qassisin\\n\\n(?=[^\\n]{60})(?:(?!^Malta\\ taħt\\ il\\-Franċiżi\\n\\n(?=[^\\n]{60}))[\\s\\S])*?)^(?:Referenzi|Riferenzi|Referenza|Ara wkoll|Ara ukoll|Links esterni|Links estern|Ħoloq esterni|Ħoloq Esterni|Ħoloq interni|Rabtiet esterni|Bibljografija|Biblijografija|Bibliografija|Noti|Sorsi|Referenzi u noti|Noti u referenzi|Qari ieħor|Aktar qari|Aqra aktar|Għal aktar qari|Għal iktar tagħrif|Aktar tagħrif|Gallerija|Ritratti|Letteratura) *$[\\s\\S]*?(?=^Malta\\ taħt\\ il\\-Franċiżi\\n\\n(?=[^\\n]{60}))",
+          "\\1"
+        ],
+        [
+          "(^Malta\\ taħt\\ il\\-Franċiżi\\n\\n(?=[^\\n]{60})(?:(?!^Dun\\ Mikiel\\ Xerri\\n\\n(?=[^\\n]{60}))[\\s\\S])*?)^(?:Referenzi|Riferenzi|Referenza|Ara wkoll|Ara ukoll|Links esterni|Links estern|Ħoloq esterni|Ħoloq Esterni|Ħoloq interni|Rabtiet esterni|Bibljografija|Biblijografija|Bibliografija|Noti|Sorsi|Referenzi u noti|Noti u referenzi|Qari ieħor|Aktar qari|Aqra aktar|Għal aktar qari|Għal iktar tagħrif|Aktar tagħrif|Gallerija|Ritratti|Letteratura) *$[\\s\\S]*?(?=^Dun\\ Mikiel\\ Xerri\\n\\n(?=[^\\n]{60}))",
+          "\\1"
+        ],
+        [
+          "(^Dun\\ Mikiel\\ Xerri\\n\\n(?=[^\\n]{60})(?:(?!^Sette\\ Giugno\\n\\n(?=[^\\n]{60}))[\\s\\S])*?)^(?:Referenzi|Riferenzi|Referenza|Ara wkoll|Ara ukoll|Links esterni|Links estern|Ħoloq esterni|Ħoloq Esterni|Ħoloq interni|Rabtiet esterni|Bibljografija|Biblijografija|Bibliografija|Noti|Sorsi|Referenzi u noti|Noti u referenzi|Qari ieħor|Aktar qari|Aqra aktar|Għal aktar qari|Għal iktar tagħrif|Aktar tagħrif|Gallerija|Ritratti|Letteratura) *$[\\s\\S]*?(?=^Sette\\ Giugno\\n\\n(?=[^\\n]{60}))",
+          "\\1"
+        ],
+        [
+          "(^Sette\\ Giugno\\n\\n(?=[^\\n]{60})[\\s\\S]*?)^(?:Referenzi|Riferenzi|Referenza|Ara wkoll|Ara ukoll|Links esterni|Links estern|Ħoloq esterni|Ħoloq Esterni|Ħoloq interni|Rabtiet esterni|Bibljografija|Biblijografija|Bibliografija|Noti|Sorsi|Referenzi u noti|Noti u referenzi|Qari ieħor|Aktar qari|Aqra aktar|Għal aktar qari|Għal iktar tagħrif|Aktar tagħrif|Gallerija|Ritratti|Letteratura) *$[\\s\\S]*?\\Z",
+          "\\1"
+        ],
+        [
+          "’''",
+          "’ "
+        ],
+        [
+          "''",
+          ""
+        ]
+      ],
+      "append": "Sors: Wikipedija, l-enċiklopedija ħielsa (https://mt.wikipedia.org/), artikli msemmija, liċenzja CC BY-SA 4.0."
+    },
+    {
+      "id": "mt-stejjer",
+      "level": "B2",
+      "title": "Stejjer famużi",
+      "author": "Wikipedija",
+      "summary": "Maltese Wikipedia articles retelling famous stories: the Thousand and One Nights, Romeo and Juliet, The Merchant of Venice scene by scene, and Ġużè Bonnici's Maltese novel Ħelsien.",
+      "url": "https://mt.wikipedia.org/",
+      "license": "CC BY-SA 4.0",
+      "tags": [
+        "story",
+        "culture",
+        "nonfiction"
+      ],
+      "source": "wikipedia",
+      "full": true,
+      "pages": [
+        "Elf Lejla u Lejla",
+        "Romeo u Ġuljetta",
+        "Il-Merkant ta’ Venezja",
+        "Ħelsien (rumanz)"
+      ],
+      "drop": [
+        "^(?:Biex tapprofondixxi|Artiklu prinċipali|Artiklu ewlieni|Ara (?:wkoll|ukoll) ?:|Mudell:|Kategorija:|Għal aktar informazzjoni).*\\n?",
+        "^.*[\\u0600-\\u06FF].*\\n?"
+      ],
+      "replace": [
+        [
+          "^=+ ?([^=\\n]+?) ?=+ *$",
+          "\\1"
+        ],
+        [
+          "(^Elf\\ Lejla\\ u\\ Lejla\\n\\n(?=[^\\n]{60})(?:(?!^Romeo\\ u\\ Ġuljetta\\n\\n(?=[^\\n]{60}))[\\s\\S])*?)^Kronoloġija\\n[\\s\\S]*?(?=^Romeo\\ u\\ Ġuljetta\\n\\n(?=[^\\n]{60}))",
+          "\\1"
+        ],
+        [
+          "(^Il\\-Merkant\\ ta’\\ Venezja\\n\\n(?=[^\\n]{60})(?:(?!^Ħelsien\\ \\(rumanz\\)\\n\\n(?=[^\\n]{60}))[\\s\\S])*?)^Adazzjonijiet\\ u\\ referenzi\\ kulturali\\n[\\s\\S]*?(?=^Ħelsien\\ \\(rumanz\\)\\n\\n(?=[^\\n]{60}))",
+          "\\1"
+        ],
+        [
+          "(^Elf\\ Lejla\\ u\\ Lejla\\n\\n(?=[^\\n]{60})(?:(?!^Romeo\\ u\\ Ġuljetta\\n\\n(?=[^\\n]{60}))[\\s\\S])*?)^(?:Referenzi|Riferenzi|Referenza|Ara wkoll|Ara ukoll|Links esterni|Links estern|Ħoloq esterni|Ħoloq Esterni|Ħoloq interni|Rabtiet esterni|Bibljografija|Biblijografija|Bibliografija|Noti|Sorsi|Referenzi u noti|Noti u referenzi|Qari ieħor|Aktar qari|Aqra aktar|Għal aktar qari|Għal iktar tagħrif|Aktar tagħrif|Gallerija|Ritratti|Letteratura) *$[\\s\\S]*?(?=^Romeo\\ u\\ Ġuljetta\\n\\n(?=[^\\n]{60}))",
+          "\\1"
+        ],
+        [
+          "(^Romeo\\ u\\ Ġuljetta\\n\\n(?=[^\\n]{60})(?:(?!^Il\\-Merkant\\ ta’\\ Venezja\\n\\n(?=[^\\n]{60}))[\\s\\S])*?)^(?:Referenzi|Riferenzi|Referenza|Ara wkoll|Ara ukoll|Links esterni|Links estern|Ħoloq esterni|Ħoloq Esterni|Ħoloq interni|Rabtiet esterni|Bibljografija|Biblijografija|Bibliografija|Noti|Sorsi|Referenzi u noti|Noti u referenzi|Qari ieħor|Aktar qari|Aqra aktar|Għal aktar qari|Għal iktar tagħrif|Aktar tagħrif|Gallerija|Ritratti|Letteratura) *$[\\s\\S]*?(?=^Il\\-Merkant\\ ta’\\ Venezja\\n\\n(?=[^\\n]{60}))",
+          "\\1"
+        ],
+        [
+          "(^Il\\-Merkant\\ ta’\\ Venezja\\n\\n(?=[^\\n]{60})(?:(?!^Ħelsien\\ \\(rumanz\\)\\n\\n(?=[^\\n]{60}))[\\s\\S])*?)^(?:Referenzi|Riferenzi|Referenza|Ara wkoll|Ara ukoll|Links esterni|Links estern|Ħoloq esterni|Ħoloq Esterni|Ħoloq interni|Rabtiet esterni|Bibljografija|Biblijografija|Bibliografija|Noti|Sorsi|Referenzi u noti|Noti u referenzi|Qari ieħor|Aktar qari|Aqra aktar|Għal aktar qari|Għal iktar tagħrif|Aktar tagħrif|Gallerija|Ritratti|Letteratura) *$[\\s\\S]*?(?=^Ħelsien\\ \\(rumanz\\)\\n\\n(?=[^\\n]{60}))",
+          "\\1"
+        ],
+        [
+          "(^Ħelsien\\ \\(rumanz\\)\\n\\n(?=[^\\n]{60})[\\s\\S]*?)^(?:Referenzi|Riferenzi|Referenza|Ara wkoll|Ara ukoll|Links esterni|Links estern|Ħoloq esterni|Ħoloq Esterni|Ħoloq interni|Rabtiet esterni|Bibljografija|Biblijografija|Bibliografija|Noti|Sorsi|Referenzi u noti|Noti u referenzi|Qari ieħor|Aktar qari|Aqra aktar|Għal aktar qari|Għal iktar tagħrif|Aktar tagħrif|Gallerija|Ritratti|Letteratura) *$[\\s\\S]*?\\Z",
+          "\\1"
+        ],
+        [
+          " u li \"Mill-ġenbejn fatali[^\"]*\"",
+          "."
+        ]
+      ],
+      "append": "Sors: Wikipedija, l-enċiklopedija ħielsa (https://mt.wikipedia.org/), artikli msemmija, liċenzja CC BY-SA 4.0."
+    },
+    {
+      "id": "mt-lingwa",
+      "level": "C1",
+      "title": "Il-lingwa u l-kittieba Maltin",
+      "author": "Wikipedija",
+      "summary": "Maltese Wikipedia articles on the Maltese language and its history, its oldest poem, and the writers who shaped it, from Mikiel Anton Vassalli to Dun Karm and Rużar Briffa.",
+      "url": "https://mt.wikipedia.org/",
+      "license": "CC BY-SA 4.0",
+      "tags": [
+        "culture",
+        "history",
+        "nonfiction"
+      ],
+      "source": "wikipedia",
+      "full": true,
+      "pages": [
+        "Lingwa Maltija",
+        "Storja tal-lingwa Maltija",
+        "Il-Kantilena",
+        "Pietru Caxaro",
+        "Mikiel Anton Vassalli",
+        "Ġan Anton Vassallo",
+        "Ġużè Muscat Azzopardi",
+        "Manwel Magri",
+        "Dun Karm Psaila",
+        "Rużar Briffa"
+      ],
+      "drop": [
+        "^(?:Biex tapprofondixxi|Artiklu prinċipali|Artiklu ewlieni|Ara (?:wkoll|ukoll) ?:|Mudell:|Kategorija:|Għal aktar informazzjoni).*\\n?"
+      ],
+      "replace": [
+        [
+          "^=+ ?([^=\\n]+?) ?=+ *$",
+          "\\1"
+        ],
+        [
+          "(^Lingwa\\ Maltija\\n\\n(?=[^\\n]{60})(?:(?!^Storja\\ tal\\-lingwa\\ Maltija\\n\\n(?=[^\\n]{60}))[\\s\\S])*?)^L\\-Ilsien\\ Malti\\ fil\\-Kostituzzjoni\\ ta'\\ Malta\\n[\\s\\S]*?(?=^Storja\\ tal\\-lingwa\\ Maltija\\n\\n(?=[^\\n]{60}))",
+          "\\1"
+        ],
+        [
+          "(^Il\\-Kantilena\\n\\n(?=[^\\n]{60})(?:(?!^Pietru\\ Caxaro\\n\\n(?=[^\\n]{60}))[\\s\\S])*?)^Test\\n[\\s\\S]*?(?=^Pietru\\ Caxaro\\n\\n(?=[^\\n]{60}))",
+          "\\1"
+        ],
+        [
+          "(^Mikiel\\ Anton\\ Vassalli\\n\\n(?=[^\\n]{60})(?:(?!^Ġan\\ Anton\\ Vassallo\\n\\n(?=[^\\n]{60}))[\\s\\S])*?)^Kronoloġija\\ ta'\\ ġrajjiet\\ minn\\ ħajtu\\n[\\s\\S]*?(?=^Ġan\\ Anton\\ Vassallo\\n\\n(?=[^\\n]{60}))",
+          "\\1"
+        ],
+        [
+          "(^Dun\\ Karm\\ Psaila\\n\\n(?=[^\\n]{60})(?:(?!^Rużar\\ Briffa\\n\\n(?=[^\\n]{60}))[\\s\\S])*?)^Innijiet\\ Reliġjużi\\n[\\s\\S]*?(?=^L\\-Innu\\ Malti\\n)",
+          "\\1"
+        ],
+        [
+          "(^Dun\\ Karm\\ Psaila\\n\\n(?=[^\\n]{60})(?:(?!^Rużar\\ Briffa\\n\\n(?=[^\\n]{60}))[\\s\\S])*?)^Kronoloġija\\ ta'\\ ħajtu\\n[\\s\\S]*?(?=^Rużar\\ Briffa\\n\\n(?=[^\\n]{60}))",
+          "\\1"
+        ],
+        [
+          "(^Rużar\\ Briffa\\n\\n(?=[^\\n]{60})[\\s\\S]*?)^Poeżiji\\ tiegħu\\n[\\s\\S]*?(?=^Mewt\\n)",
+          "\\1"
+        ],
+        [
+          "(^Lingwa\\ Maltija\\n\\n(?=[^\\n]{60})(?:(?!^Storja\\ tal\\-lingwa\\ Maltija\\n\\n(?=[^\\n]{60}))[\\s\\S])*?)^(?:Referenzi|Riferenzi|Referenza|Ara wkoll|Ara ukoll|Links esterni|Links estern|Ħoloq esterni|Ħoloq Esterni|Ħoloq interni|Rabtiet esterni|Bibljografija|Biblijografija|Bibliografija|Noti|Sorsi|Referenzi u noti|Noti u referenzi|Qari ieħor|Aktar qari|Aqra aktar|Għal aktar qari|Għal iktar tagħrif|Aktar tagħrif|Gallerija|Ritratti|Letteratura) *$[\\s\\S]*?(?=^Storja\\ tal\\-lingwa\\ Maltija\\n\\n(?=[^\\n]{60}))",
+          "\\1"
+        ],
+        [
+          "(^Storja\\ tal\\-lingwa\\ Maltija\\n\\n(?=[^\\n]{60})(?:(?!^Il\\-Kantilena\\n\\n(?=[^\\n]{60}))[\\s\\S])*?)^(?:Referenzi|Riferenzi|Referenza|Ara wkoll|Ara ukoll|Links esterni|Links estern|Ħoloq esterni|Ħoloq Esterni|Ħoloq interni|Rabtiet esterni|Bibljografija|Biblijografija|Bibliografija|Noti|Sorsi|Referenzi u noti|Noti u referenzi|Qari ieħor|Aktar qari|Aqra aktar|Għal aktar qari|Għal iktar tagħrif|Aktar tagħrif|Gallerija|Ritratti|Letteratura) *$[\\s\\S]*?(?=^Il\\-Kantilena\\n\\n(?=[^\\n]{60}))",
+          "\\1"
+        ],
+        [
+          "(^Il\\-Kantilena\\n\\n(?=[^\\n]{60})(?:(?!^Pietru\\ Caxaro\\n\\n(?=[^\\n]{60}))[\\s\\S])*?)^(?:Referenzi|Riferenzi|Referenza|Ara wkoll|Ara ukoll|Links esterni|Links estern|Ħoloq esterni|Ħoloq Esterni|Ħoloq interni|Rabtiet esterni|Bibljografija|Biblijografija|Bibliografija|Noti|Sorsi|Referenzi u noti|Noti u referenzi|Qari ieħor|Aktar qari|Aqra aktar|Għal aktar qari|Għal iktar tagħrif|Aktar tagħrif|Gallerija|Ritratti|Letteratura) *$[\\s\\S]*?(?=^Pietru\\ Caxaro\\n\\n(?=[^\\n]{60}))",
+          "\\1"
+        ],
+        [
+          "(^Pietru\\ Caxaro\\n\\n(?=[^\\n]{60})(?:(?!^Mikiel\\ Anton\\ Vassalli\\n\\n(?=[^\\n]{60}))[\\s\\S])*?)^(?:Referenzi|Riferenzi|Referenza|Ara wkoll|Ara ukoll|Links esterni|Links estern|Ħoloq esterni|Ħoloq Esterni|Ħoloq interni|Rabtiet esterni|Bibljografija|Biblijografija|Bibliografija|Noti|Sorsi|Referenzi u noti|Noti u referenzi|Qari ieħor|Aktar qari|Aqra aktar|Għal aktar qari|Għal iktar tagħrif|Aktar tagħrif|Gallerija|Ritratti|Letteratura) *$[\\s\\S]*?(?=^Mikiel\\ Anton\\ Vassalli\\n\\n(?=[^\\n]{60}))",
+          "\\1"
+        ],
+        [
+          "(^Mikiel\\ Anton\\ Vassalli\\n\\n(?=[^\\n]{60})(?:(?!^Ġan\\ Anton\\ Vassallo\\n\\n(?=[^\\n]{60}))[\\s\\S])*?)^(?:Referenzi|Riferenzi|Referenza|Ara wkoll|Ara ukoll|Links esterni|Links estern|Ħoloq esterni|Ħoloq Esterni|Ħoloq interni|Rabtiet esterni|Bibljografija|Biblijografija|Bibliografija|Noti|Sorsi|Referenzi u noti|Noti u referenzi|Qari ieħor|Aktar qari|Aqra aktar|Għal aktar qari|Għal iktar tagħrif|Aktar tagħrif|Gallerija|Ritratti|Letteratura) *$[\\s\\S]*?(?=^Ġan\\ Anton\\ Vassallo\\n\\n(?=[^\\n]{60}))",
+          "\\1"
+        ],
+        [
+          "(^Ġan\\ Anton\\ Vassallo\\n\\n(?=[^\\n]{60})(?:(?!^Ġużè\\ Muscat\\ Azzopardi\\n\\n(?=[^\\n]{60}))[\\s\\S])*?)^(?:Referenzi|Riferenzi|Referenza|Ara wkoll|Ara ukoll|Links esterni|Links estern|Ħoloq esterni|Ħoloq Esterni|Ħoloq interni|Rabtiet esterni|Bibljografija|Biblijografija|Bibliografija|Noti|Sorsi|Referenzi u noti|Noti u referenzi|Qari ieħor|Aktar qari|Aqra aktar|Għal aktar qari|Għal iktar tagħrif|Aktar tagħrif|Gallerija|Ritratti|Letteratura) *$[\\s\\S]*?(?=^Ġużè\\ Muscat\\ Azzopardi\\n\\n(?=[^\\n]{60}))",
+          "\\1"
+        ],
+        [
+          "(^Ġużè\\ Muscat\\ Azzopardi\\n\\n(?=[^\\n]{60})(?:(?!^Manwel\\ Magri\\n\\n(?=[^\\n]{60}))[\\s\\S])*?)^(?:Referenzi|Riferenzi|Referenza|Ara wkoll|Ara ukoll|Links esterni|Links estern|Ħoloq esterni|Ħoloq Esterni|Ħoloq interni|Rabtiet esterni|Bibljografija|Biblijografija|Bibliografija|Noti|Sorsi|Referenzi u noti|Noti u referenzi|Qari ieħor|Aktar qari|Aqra aktar|Għal aktar qari|Għal iktar tagħrif|Aktar tagħrif|Gallerija|Ritratti|Letteratura) *$[\\s\\S]*?(?=^Manwel\\ Magri\\n\\n(?=[^\\n]{60}))",
+          "\\1"
+        ],
+        [
+          "(^Manwel\\ Magri\\n\\n(?=[^\\n]{60})(?:(?!^Dun\\ Karm\\ Psaila\\n\\n(?=[^\\n]{60}))[\\s\\S])*?)^(?:Referenzi|Riferenzi|Referenza|Ara wkoll|Ara ukoll|Links esterni|Links estern|Ħoloq esterni|Ħoloq Esterni|Ħoloq interni|Rabtiet esterni|Bibljografija|Biblijografija|Bibliografija|Noti|Sorsi|Referenzi u noti|Noti u referenzi|Qari ieħor|Aktar qari|Aqra aktar|Għal aktar qari|Għal iktar tagħrif|Aktar tagħrif|Gallerija|Ritratti|Letteratura) *$[\\s\\S]*?(?=^Dun\\ Karm\\ Psaila\\n\\n(?=[^\\n]{60}))",
+          "\\1"
+        ],
+        [
+          "(^Dun\\ Karm\\ Psaila\\n\\n(?=[^\\n]{60})(?:(?!^Rużar\\ Briffa\\n\\n(?=[^\\n]{60}))[\\s\\S])*?)^(?:Referenzi|Riferenzi|Referenza|Ara wkoll|Ara ukoll|Links esterni|Links estern|Ħoloq esterni|Ħoloq Esterni|Ħoloq interni|Rabtiet esterni|Bibljografija|Biblijografija|Bibliografija|Noti|Sorsi|Referenzi u noti|Noti u referenzi|Qari ieħor|Aktar qari|Aqra aktar|Għal aktar qari|Għal iktar tagħrif|Aktar tagħrif|Gallerija|Ritratti|Letteratura) *$[\\s\\S]*?(?=^Rużar\\ Briffa\\n\\n(?=[^\\n]{60}))",
+          "\\1"
+        ],
+        [
+          "(^Rużar\\ Briffa\\n\\n(?=[^\\n]{60})[\\s\\S]*?)^(?:Referenzi|Riferenzi|Referenza|Ara wkoll|Ara ukoll|Links esterni|Links estern|Ħoloq esterni|Ħoloq Esterni|Ħoloq interni|Rabtiet esterni|Bibljografija|Biblijografija|Bibliografija|Noti|Sorsi|Referenzi u noti|Noti u referenzi|Qari ieħor|Aktar qari|Aqra aktar|Għal aktar qari|Għal iktar tagħrif|Aktar tagħrif|Gallerija|Ritratti|Letteratura) *$[\\s\\S]*?\\Z",
+          "\\1"
+        ],
+        [
+          " ?Din li ġejja hija parti mill-poeżija ta’ Ġużè Muscat Azzopardi Il-Baħar, b’xhieda ta’ l-istil tiegħu:",
+          ""
+        ]
+      ],
+      "append": "Sors: Wikipedija, l-enċiklopedija ħielsa (https://mt.wikipedia.org/), artikli msemmija, liċenzja CC BY-SA 4.0."
+    }
+  ]
+}

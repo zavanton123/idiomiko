@@ -326,6 +326,14 @@ object BookPacks {
             downloadSize = 350_194,
         ),
         BookPack(
+            id = "books-mt",
+            languageCode = "mt",
+            title = "Maltese",
+            summary = "Maltese Wikipedia reads from B1 to C1: the islands, towns, food and traditions of Malta, its nature and prehistory, its history from the Knights to 1919, famous stories retold, and the Maltese language and its writers.",
+            url = "$BASE_URL/books-mt.sqlite.gzip",
+            downloadSize = 198_446,
+        ),
+        BookPack(
             id = "books-nl",
             languageCode = "nl",
             title = "Dutch",
