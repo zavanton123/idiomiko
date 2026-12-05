@@ -246,6 +246,14 @@ object BookPacks {
             downloadSize = 297_588,
         ),
         BookPack(
+            id = "books-grc",
+            languageCode = "grc",
+            title = "Ancient Greek",
+            summary = "Authentic Ancient Greek from A2 to C2: the Gospels and Acts in Koine, Aesop's fables, Greek myth from Apollodorus and Lucian, Epictetus, Plato's Apology and Crito, Plutarch's Alexander, Herodotus and Homer's Odyssey.",
+            url = "$BASE_URL/books-grc.sqlite.gzip",
+            downloadSize = 625_830,
+        ),
+        BookPack(
             id = "books-gu",
             languageCode = "gu",
             title = "Gujarati",
