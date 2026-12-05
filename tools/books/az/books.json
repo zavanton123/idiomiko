@@ -1,0 +1,1089 @@
+{
+ "language": "az",
+ "books": [
+  {
+   "id": "az-azerbaycan-dadlari",
+   "level": "B1",
+   "title": "Azərbaycanın dadları, adətləri və təbiəti",
+   "author": "Vikipediya",
+   "summary": "Short encyclopedia reads on Azerbaijani food, tea, Novruz, music, horses, the Caspian and the country's rivers and mountains.",
+   "url": "https://az.wikipedia.org/",
+   "license": "CC BY-SA 4.0",
+   "tags": [
+    "culture",
+    "nature",
+    "nonfiction"
+   ],
+   "source": "wikipedia",
+   "pages": [
+    "Azərbaycan mətbəxi",
+    "Plov",
+    "Qutab",
+    "Xaş",
+    "Paxlava",
+    "Şəkərbura",
+    "Armudu stəkan",
+    "Samovar",
+    "Novruz bayramı",
+    "Toy",
+    "Kəlağayı",
+    "Muğam",
+    "Saz",
+    "Yallı",
+    "Çövkən",
+    "Qarabağ atı",
+    "Molla Nəsrəddin",
+    "Xəzər dənizi",
+    "Kür",
+    "Araz",
+    "Abşeron",
+    "Yanardağ",
+    "Talış dağları"
+   ],
+   "append": "Mənbə: Vikipediya, azad ensiklopediya (https://az.wikipedia.org/), adı çəkilən məqalələrin giriş hissələri, CC BY-SA 4.0 lisenziyası.",
+   "drop": [
+    "\\[(?:mənbə[^\\]\\n]*|neytrallıq\\?|nə vaxt\\?|harada\\?|nə\\?|…)\\]",
+    " ?\\((?:fars|türk|türkm|rus|tal|gürc|erm|osman|azərb|az\\.-əski|q\\.yun|özb|uyğ|qırğ|qaz|başq|krımtat|bosn)\\.[^();\\n]*\\)",
+    " Düyüdən ən mükəmməl[\\s\\S]*?bəlğəmi atır\\."
+   ],
+   "replace": [
+    [
+     "\\((?:fars|türk|türkm|rus|tal|gürc|erm|osman|azərb|az\\.-əski|q\\.yun|özb|uyğ|qırğ|qaz|başq|krımtat|bosn)\\. [^;()]*;\\s*",
+     "("
+    ],
+    [
+     "; az\\.-əski\\. [^;()]*\\)",
+     ")"
+    ],
+    [
+     "\\btəq\\. ",
+     "təqribən "
+    ],
+    [
+     "düşünülhhhən",
+     "düşünülən"
+    ],
+    [
+     "formalaşmışır",
+     "formalaşmışdır"
+    ],
+    [
+     "çay dəstgahının tərkib hissəsi\\n",
+     "çay dəstgahının tərkib hissəsidir.\n"
+    ],
+    [
+     "tərəfindən qeyd edilir\\n",
+     "tərəfindən qeyd edilir.\n"
+    ]
+   ]
+  },
+  {
+   "id": "az-usaq-seirleri",
+   "level": "B1",
+   "title": "Uşaqlar üçün şeirlər və təmsillər",
+   "author": "Abbas Səhhət, Rəşid bəy Əfəndiyev, Əli Nəzmi",
+   "summary": "Lullabies, nature poems and verse fables written for Azerbaijani schoolchildren in the early twentieth century.",
+   "url": "https://az.wikisource.org/wiki/M%C3%BC%C9%99llif:Abbas_S%C9%99hh%C9%99t",
+   "license": "Public domain",
+   "tags": [
+    "children",
+    "poetry",
+    "fables",
+    "classic"
+   ],
+   "source": "wikisource",
+   "pages": [
+    "Ana və bala",
+    "Cücələrim (Abbas Səhhət)",
+    "Qaranquş balaları",
+    "Quşlar (Abbas Səhhət)",
+    "İlk bahar (Abbas Səhhət)",
+    "Yaz (Abbas Səhhət)",
+    "Qış",
+    "Köç (Abbas Səhhət)",
+    "Ot biçini (Abbas Səhhət)",
+    "Əkinçi nəğməsi",
+    "Güllərin bəhsi",
+    "Gün və külək",
+    "İki uşaq",
+    "İki dana",
+    "Tənbəl (Abbas Səhhət)",
+    "Məktəb şagirdi",
+    "Bir məktəbdə imtahan",
+    "Ana və oğul (Abbas Səhhət)",
+    "Ata və oğul (Abbas Səhhət)",
+    "Oğru və anası",
+    "Vətən (Abbas Səhhət)",
+    "İt və kölgəsi",
+    "Ayı və arılar",
+    "Ayı və şir (Abbas Səhhət)",
+    "Qarışqa və milçək",
+    "Sərçə və qırğı",
+    "Tülkü və meymun (Abbas Səhhət)",
+    "Tülkü və qurd (Abbas Səhhət)",
+    "Aşpaz və pişik",
+    "Ana laylası (Rəşid bəy Əfəndiyev)",
+    "Ağlağan uşaq",
+    "Ay qurd",
+    "Durna (Rəşid bəy Əfəndiyev)",
+    "Qırqovul (Rəşid bəy Əfəndiyev)",
+    "Yağış (Rəşid bəy Əfəndiyev)",
+    "İlin fəsilləri dörddür",
+    "Taxıl bitkiləri",
+    "Məktəb uşağı",
+    "Tapmaca",
+    "Çalışqan Cəmal"
+   ],
+   "append": "Mənbə: Vikimənbə (https://az.wikisource.org/). İctimai mülkiyyətdə olan əsərlər.",
+   "replace": [
+    [
+     "ә",
+     "ə"
+    ],
+    [
+     "Ә",
+     "Ə"
+    ],
+    [
+     "к",
+     "k"
+    ],
+    [
+     "К",
+     "K"
+    ],
+    [
+     "о",
+     "o"
+    ],
+    [
+     "О",
+     "O"
+    ],
+    [
+     "а",
+     "a"
+    ],
+    [
+     "А",
+     "A"
+    ],
+    [
+     "у",
+     "y"
+    ],
+    [
+     "с",
+     "c"
+    ],
+    [
+     "Ал ",
+     "Al "
+    ],
+    [
+     "Verməmiєəm",
+     "Verməmişəm"
+    ],
+    [
+     "^Ana\\ və\\ bala$",
+     "@@Ana və bala@@"
+    ],
+    [
+     "^Cücələrim\\ \\(Abbas\\ Səhhət\\)$",
+     "@@Cücələrim@@"
+    ],
+    [
+     "^Qaranquş\\ balaları$",
+     "@@Qaranquş balaları@@"
+    ],
+    [
+     "^Quşlar\\ \\(Abbas\\ Səhhət\\)$",
+     "@@Quşlar@@"
+    ],
+    [
+     "^İlk\\ bahar\\ \\(Abbas\\ Səhhət\\)$",
+     "@@İlk bahar@@"
+    ],
+    [
+     "^Yaz\\ \\(Abbas\\ Səhhət\\)$",
+     "@@Yaz@@"
+    ],
+    [
+     "^Qış$",
+     "@@Qış@@"
+    ],
+    [
+     "^Köç\\ \\(Abbas\\ Səhhət\\)$",
+     "@@Köç@@"
+    ],
+    [
+     "^Ot\\ biçini\\ \\(Abbas\\ Səhhət\\)$",
+     "@@Ot biçini@@"
+    ],
+    [
+     "^Əkinçi\\ nəğməsi$",
+     "@@Əkinçi nəğməsi@@"
+    ],
+    [
+     "^Güllərin\\ bəhsi$",
+     "@@Güllərin bəhsi@@"
+    ],
+    [
+     "^Gün\\ və\\ külək$",
+     "@@Gün və külək@@"
+    ],
+    [
+     "^İki\\ uşaq$",
+     "@@İki uşaq@@"
+    ],
+    [
+     "^İki\\ dana$",
+     "@@İki dana@@"
+    ],
+    [
+     "^Tənbəl\\ \\(Abbas\\ Səhhət\\)$",
+     "@@Tənbəl@@"
+    ],
+    [
+     "^Məktəb\\ şagirdi$",
+     "@@Məktəb şagirdi@@"
+    ],
+    [
+     "^Bir\\ məktəbdə\\ imtahan$",
+     "@@Bir məktəbdə imtahan@@"
+    ],
+    [
+     "^Ana\\ və\\ oğul\\ \\(Abbas\\ Səhhət\\)$",
+     "@@Ana və oğul@@"
+    ],
+    [
+     "^Ata\\ və\\ oğul\\ \\(Abbas\\ Səhhət\\)$",
+     "@@Ata və oğul@@"
+    ],
+    [
+     "^Oğru\\ və\\ anası$",
+     "@@Oğru və anası@@"
+    ],
+    [
+     "^Vətən\\ \\(Abbas\\ Səhhət\\)$",
+     "@@Vətən@@"
+    ],
+    [
+     "^İt\\ və\\ kölgəsi$",
+     "@@İt və kölgəsi@@"
+    ],
+    [
+     "^Ayı\\ və\\ arılar$",
+     "@@Ayı və arılar@@"
+    ],
+    [
+     "^Ayı\\ və\\ şir\\ \\(Abbas\\ Səhhət\\)$",
+     "@@Ayı və şir@@"
+    ],
+    [
+     "^Qarışqa\\ və\\ milçək$",
+     "@@Qarışqa və milçək@@"
+    ],
+    [
+     "^Sərçə\\ və\\ qırğı$",
+     "@@Sərçə və qırğı@@"
+    ],
+    [
+     "^Tülkü\\ və\\ meymun\\ \\(Abbas\\ Səhhət\\)$",
+     "@@Tülkü və meymun@@"
+    ],
+    [
+     "^Tülkü\\ və\\ qurd\\ \\(Abbas\\ Səhhət\\)$",
+     "@@Tülkü və qurd@@"
+    ],
+    [
+     "^Aşpaz\\ və\\ pişik$",
+     "@@Aşpaz və pişik@@"
+    ],
+    [
+     "^Ana\\ laylası\\ \\(Rəşid\\ bəy\\ Əfəndiyev\\)$",
+     "@@Ana laylası@@"
+    ],
+    [
+     "^Ağlağan\\ uşaq$",
+     "@@Ağlağan uşaq@@"
+    ],
+    [
+     "^Ay\\ qurd$",
+     "@@Ay qurd@@"
+    ],
+    [
+     "^Durna\\ \\(Rəşid\\ bəy\\ Əfəndiyev\\)$",
+     "@@Durna@@"
+    ],
+    [
+     "^Qırqovul\\ \\(Rəşid\\ bəy\\ Əfəndiyev\\)$",
+     "@@Qırqovul@@"
+    ],
+    [
+     "^Yağış\\ \\(Rəşid\\ bəy\\ Əfəndiyev\\)$",
+     "@@Yağış@@"
+    ],
+    [
+     "^İlin\\ fəsilləri\\ dörddür$",
+     "@@İlin fəsilləri dörddür@@"
+    ],
+    [
+     "^Taxıl\\ bitkiləri$",
+     "@@Taxıl bitkiləri@@"
+    ],
+    [
+     "^Məktəb\\ uşağı$",
+     "@@Məktəb uşağı@@"
+    ],
+    [
+     "^Tapmaca$",
+     "@@Tapmaca@@"
+    ],
+    [
+     "^Çalışqan\\ Cəmal$",
+     "@@Çalışqan Cəmal@@"
+    ],
+    [
+     "\\n\\n",
+     "\n"
+    ],
+    [
+     "\\n?@@([^@\\n]+)@@\\n",
+     "\\n\\n\\1\\n\\n"
+    ]
+   ]
+  },
+  {
+   "id": "az-sairler-ve-seherler",
+   "level": "B2",
+   "title": "Azərbaycanın şəhərləri və böyük şəxsiyyətləri",
+   "author": "Vikipediya",
+   "summary": "Encyclopedia reads on Baku's old city and other historic towns, and on the poets, writers and composers of Azerbaijan.",
+   "url": "https://az.wikipedia.org/",
+   "license": "CC BY-SA 4.0",
+   "tags": [
+    "history",
+    "culture",
+    "travel",
+    "nonfiction"
+   ],
+   "source": "wikipedia",
+   "pages": [
+    "Bakı",
+    "İçərişəhər",
+    "Qız qalası",
+    "Şirvanşahlar sarayı",
+    "Atəşgah",
+    "Şəki",
+    "Şəki xan sarayı",
+    "Şamaxı",
+    "Lənkəran",
+    "Naxçıvan (şəhər)",
+    "Kitabi-Dədə Qorqud",
+    "Nizami Gəncəvi",
+    "Nəsimi",
+    "Məhəmməd Füzuli",
+    "Molla Pənah Vaqif",
+    "Xurşidbanu Natəvan",
+    "Mirzə Fətəli Axundov",
+    "Həsən bəy Zərdabi",
+    "Cəlil Məmmədquluzadə",
+    "Molla Nəsrəddin (jurnal)",
+    "Üzeyir Hacıbəyov",
+    "Leyli və Məcnun (opera)",
+    "Arşın mal alan (operetta)"
+   ],
+   "append": "Mənbə: Vikipediya, azad ensiklopediya (https://az.wikipedia.org/), adı çəkilən məqalələrin giriş hissələri, CC BY-SA 4.0 lisenziyası.",
+   "drop": [
+    "\\[(?:mənbə[^\\]\\n]*|neytrallıq\\?|nə vaxt\\?|harada\\?|nə\\?|…)\\]",
+    " ?\\((?:fars|türk|türkm|rus|tal|gürc|erm|osman|azərb|az\\.-əski|q\\.yun|özb|uyğ|qırğ|qaz|başq|krımtat|bosn)\\.[^();\\n]*\\)"
+   ],
+   "replace": [
+    [
+     "\\((?:fars|türk|türkm|rus|tal|gürc|erm|osman|azərb|az\\.-əski|q\\.yun|özb|uyğ|qırğ|qaz|başq|krımtat|bosn)\\. [^;()]*;\\s*",
+     "("
+    ],
+    [
+     "; az\\.-əski\\. [^;()]*\\)",
+     ")"
+    ],
+    [
+     "\\btəq\\. ",
+     "təqribən "
+    ],
+    [
+     "^Atəşgah \\(Bakı\\)$",
+     "Atəşgah"
+    ],
+    [
+     "^Naxçıvan \\(şəhər\\)$",
+     "Naxçıvan"
+    ],
+    [
+     "^Arşın mal alan \\(operetta\\)$",
+     "Arşın mal alan"
+    ],
+    [
+     "\\[\\[(?:[^|\\]\\n]*\\|)?([^\\]\\n]*)\\]\\]",
+     "\\1"
+    ],
+    [
+     "1209, təqribən 1202 və ya təqribən 1214",
+     "1209"
+    ]
+   ]
+  },
+  {
+   "id": "az-mirze-celil-hekayeler",
+   "level": "B2",
+   "title": "Hekayələr",
+   "author": "Cəlil Məmmədquluzadə",
+   "summary": "Satirical and tender short stories by the founder of the magazine Molla Nasraddin, from village barbers to Baku porters.",
+   "url": "https://az.wikisource.org/wiki/M%C3%BC%C9%99llif:C%C9%99lil_M%C9%99mm%C9%99dquluzad%C9%99",
+   "license": "Public domain",
+   "tags": [
+    "short stories",
+    "humour",
+    "classic"
+   ],
+   "source": "wikisource",
+   "pages": [
+    "Dəllək (hekayə)",
+    "Qurbanəli bəy",
+    "Xanın təsbehi",
+    "İki alma",
+    "Saqqallı uşaq",
+    "Buz",
+    "Bəlkə də qaytardılar",
+    "Hamballar"
+   ],
+   "append": "Mənbə: Vikimənbə (https://az.wikisource.org/wiki/Müəllif:Cəlil_Məmmədquluzadə). İctimai mülkiyyətdə olan əsərlər.",
+   "replace": [
+    [
+     "ә",
+     "ə"
+    ],
+    [
+     "Ә",
+     "Ə"
+    ],
+    [
+     "к",
+     "k"
+    ],
+    [
+     "К",
+     "K"
+    ],
+    [
+     "о",
+     "o"
+    ],
+    [
+     "О",
+     "O"
+    ],
+    [
+     "а",
+     "a"
+    ],
+    [
+     "А",
+     "A"
+    ],
+    [
+     "у",
+     "y"
+    ],
+    [
+     "с",
+     "c"
+    ],
+    [
+     "Ал ",
+     "Al "
+    ],
+    [
+     "Aл",
+     "Al"
+    ],
+    [
+     "^Dəllək \\(hekayə\\)$",
+     "Dəllək"
+    ],
+    [
+     "(?<=[a-zəğıöüşç]),(?=[a-zəğıöüşçA-ZƏÇŞÖÜĞİ])",
+     ", "
+    ],
+    [
+     "(?<=[a-zəğıöüşç,])\\n\\n(?=[a-zəğıöüşç])",
+     " "
+    ]
+   ]
+  },
+  {
+   "id": "az-nerimanov-hekayeler",
+   "level": "B2",
+   "title": "Bir kəndin sərgüzəşti",
+   "author": "Nəriman Nərimanov",
+   "summary": "Two early stories by Nariman Narimanov: a Caucasian village split between two quarters, and a reverie on the Volga shore.",
+   "url": "https://az.wikisource.org/wiki/M%C3%BC%C9%99llif:N%C9%99riman_N%C9%99rimanov",
+   "license": "Public domain",
+   "tags": [
+    "short stories",
+    "humour",
+    "classic"
+   ],
+   "source": "wikisource",
+   "pages": [
+    "Bir kəndin sərgüzəşti",
+    "İdil kənarında"
+   ],
+   "append": "Mənbə: Vikimənbə (https://az.wikisource.org/wiki/Müəllif:Nəriman_Nərimanov). İctimai mülkiyyətdə olan əsərlər.",
+   "replace": [
+    [
+     "ә",
+     "ə"
+    ],
+    [
+     "Ә",
+     "Ə"
+    ],
+    [
+     "к",
+     "k"
+    ],
+    [
+     "К",
+     "K"
+    ],
+    [
+     "о",
+     "o"
+    ],
+    [
+     "О",
+     "O"
+    ],
+    [
+     "а",
+     "a"
+    ],
+    [
+     "А",
+     "A"
+    ],
+    [
+     "у",
+     "y"
+    ],
+    [
+     "с",
+     "c"
+    ],
+    [
+     "Ал ",
+     "Al "
+    ],
+    [
+     "(?<=[a-zəğıöüşç]),(?=[a-zəğıöüşçA-ZƏÇŞÖÜĞİ])",
+     ", "
+    ],
+    [
+     "(?<=[a-zəğıöüşç,])\\n\\n(?=[a-zəğıöüşç])",
+     " "
+    ]
+   ]
+  },
+  {
+   "id": "az-cabbarli-hekayeler",
+   "level": "B2",
+   "title": "Gülzar, Dilarə, Dilbər",
+   "author": "Cəfər Cabbarlı",
+   "summary": "Three stories of the 1920s about young women's lives and loves by Azerbaijan's best-known playwright.",
+   "url": "https://az.wikisource.org/wiki/M%C3%BC%C9%99llif:C%C9%99f%C9%99r_Cabbarl%C4%B1",
+   "license": "Public domain",
+   "tags": [
+    "short stories",
+    "classic"
+   ],
+   "source": "wikisource",
+   "pages": [
+    "Gülzar",
+    "Dilarə",
+    "Dilbər (Cəfər Cabbarlı)"
+   ],
+   "append": "Mənbə: Vikimənbə (https://az.wikisource.org/wiki/Müəllif:Cəfər_Cabbarlı). İctimai mülkiyyətdə olan əsərlər.",
+   "replace": [
+    [
+     "ә",
+     "ə"
+    ],
+    [
+     "Ә",
+     "Ə"
+    ],
+    [
+     "к",
+     "k"
+    ],
+    [
+     "К",
+     "K"
+    ],
+    [
+     "о",
+     "o"
+    ],
+    [
+     "О",
+     "O"
+    ],
+    [
+     "а",
+     "a"
+    ],
+    [
+     "А",
+     "A"
+    ],
+    [
+     "у",
+     "y"
+    ],
+    [
+     "с",
+     "c"
+    ],
+    [
+     "Ал ",
+     "Al "
+    ],
+    [
+     "^Dilbər \\(Cəfər Cabbarlı\\)$",
+     "Dilbər"
+    ],
+    [
+     "(?<=[a-zəğıöüşç]),(?=[a-zəğıöüşçA-ZƏÇŞÖÜĞİ])",
+     ", "
+    ],
+    [
+     "¬",
+     ""
+    ],
+    [
+     "(?<=[a-zəğıöüşç,])\\n\\n(?=[a-zəğıöüşç])",
+     " "
+    ],
+    [
+     "Qadmlar",
+     "Qadınlar"
+    ],
+    [
+     "qucağma sıxıaraq",
+     "qucağına sıxaraq"
+    ]
+   ]
+  },
+  {
+   "id": "az-pir",
+   "level": "C1",
+   "title": "Pir",
+   "author": "Nəriman Nərimanov",
+   "summary": "A novella of 1917 about villagers who make a shrine of an old grave, and the trickery and grief that follow.",
+   "url": "https://az.wikisource.org/wiki/Pir",
+   "license": "Public domain",
+   "tags": [
+    "novella",
+    "classic"
+   ],
+   "source": "wikisource",
+   "pages": [
+    "Pir"
+   ],
+   "append": "Mənbə: Vikimənbə (https://az.wikisource.org/wiki/Pir). İctimai mülkiyyətdə olan əsər.",
+   "replace": [
+    [
+     "ә",
+     "ə"
+    ],
+    [
+     "Ә",
+     "Ə"
+    ],
+    [
+     "к",
+     "k"
+    ],
+    [
+     "К",
+     "K"
+    ],
+    [
+     "о",
+     "o"
+    ],
+    [
+     "О",
+     "O"
+    ],
+    [
+     "а",
+     "a"
+    ],
+    [
+     "А",
+     "A"
+    ],
+    [
+     "у",
+     "y"
+    ],
+    [
+     "с",
+     "c"
+    ],
+    [
+     "Ал ",
+     "Al "
+    ],
+    [
+     "(?<=[a-zəğıöüşç]),(?=[a-zəğıöüşçA-ZƏÇŞÖÜĞİ])",
+     ", "
+    ],
+    [
+     "(?<=[a-zəğıöüşç,])\\n\\n(?=[a-zəğıöüşç])",
+     " "
+    ]
+   ]
+  },
+  {
+   "id": "az-axundov-komediyalar",
+   "level": "C1",
+   "title": "Komediyalar",
+   "author": "Mirzə Fətəli Axundzadə",
+   "summary": "Three comedies of 1850, the first plays in Azerbaijani: an alchemist swindler, a French botanist and a dervish, and the vizier of Lankaran.",
+   "url": "https://az.wikisource.org/wiki/M%C3%BC%C9%99llif:Mirz%C9%99_F%C9%99t%C9%99li_Axundzad%C9%99",
+   "license": "Public domain",
+   "tags": [
+    "plays",
+    "humour",
+    "classic"
+   ],
+   "source": "wikisource",
+   "pages": [
+    "Hekayəti Molla İbrahim-Xəlil Kimyagər",
+    "Hekayəti Molla İbrahim-Xəlil Kimyagər/Əvvəlinci məclis",
+    "Hekayəti Molla İbrahim-Xəlil Kimyagər/İkinci məclis",
+    "Hekayəti Molla İbrahim-Xəlil Kimyagər/Üçüncü məclis",
+    "Hekayəti Molla İbrahim-Xəlil Kimyagər/Dördüncü məclis",
+    "Hekayəti Müsyö Jordan həkimi-nəbatat və dərviş Məstəli şah cadükuni məşhur",
+    "Hekayəti Müsyö Jordan həkimi-nəbatat və dərviş Məstəli şah cadükuni məşhur/Birinci məclis",
+    "Hekayəti Müsyö Jordan həkimi-nəbatat və dərviş Məstəli şah cadükuni məşhur/İkinci məclis",
+    "Hekayəti Müsyö Jordan həkimi-nəbatat və dərviş Məstəli şah cadükuni məşhur/Üçüncü məclis",
+    "Hekayəti Müsyö Jordan həkimi-nəbatat və dərviş Məstəli şah cadükuni məşhur/Dördüncü məclis",
+    "Sərgüzəşti-vəziri-xani-Lənkəran"
+   ],
+   "append": "Mənbə: Vikimənbə (https://az.wikisource.org/wiki/Müəllif:Mirzə_Fətəli_Axundzadə). İctimai mülkiyyətdə olan əsərlər.",
+   "replace": [
+    [
+     "ә",
+     "ə"
+    ],
+    [
+     "Ә",
+     "Ə"
+    ],
+    [
+     "к",
+     "k"
+    ],
+    [
+     "К",
+     "K"
+    ],
+    [
+     "о",
+     "o"
+    ],
+    [
+     "О",
+     "O"
+    ],
+    [
+     "а",
+     "a"
+    ],
+    [
+     "А",
+     "A"
+    ],
+    [
+     "у",
+     "y"
+    ],
+    [
+     "с",
+     "c"
+    ],
+    [
+     "Ал ",
+     "Al "
+    ],
+    [
+     "(?<=[a-zəğıöüşç])\\d(?=[\\s,.;:!?)])",
+     ""
+    ],
+    [
+     "(?<=[a-zəğıöüşç]),(?=[a-zəğıöüşçA-ZƏÇŞÖÜĞİ])",
+     ", "
+    ],
+    [
+     "bəmücərrədi- məzc",
+     "bəmücərrədi-məzc"
+    ],
+    [
+     "(?<=[a-zəğıöüşç,])\\n\\n(?=[a-zəğıöüşç])",
+     " "
+    ],
+    [
+     "(?<!\\w)L ?ə ?n ?k ?ə ?r ?a ?n ?v ?i ?l ?a ?y ?ə ?t ?i ?n ?i ?n ?x ?a ?n ?ı(?!\\w)",
+     "Lənkəran vilayətinin xanı"
+    ],
+    [
+     "(?<!\\w)E ?ş ?i ?k ?a ?ğ ?a ?s ?ı ?v ?ə ?t ?a ?m ?a ?m ?b ?ə ?y ?l ?ə ?r(?!\\w)",
+     "Eşikağası və tamam bəylər"
+    ],
+    [
+     "(?<!\\w)Ə ?r ?i ?z ?ə ?ç ?i ?l ?ə ?r ?d ?ə ?n ?b ?i ?r ?i ?s ?i(?!\\w)",
+     "Ərizəçilərdən birisi"
+    ],
+    [
+     "(?<!\\w)B ?ə ?y ?l ?ə ?r ?d ?ə ?n ?b ?i ?r ?i ?s ?i(?!\\w)",
+     "Bəylərdən birisi"
+    ],
+    [
+     "(?<!\\w)Ə ?v ?v ?ə ?l ?i ?m ?c ?i ?ə ?r ?i ?z ?ə ?ç ?i(?!\\w)",
+     "Əvvəlimci ərizəçi"
+    ],
+    [
+     "(?<!\\w)I ?k ?i ?m ?c ?i ?ə ?r ?i ?z ?ə ?ç ?i(?!\\w)",
+     "İkimci ərizəçi"
+    ],
+    [
+     "(?<!\\w)A ?ğ ?a ?Z ?a ?m ?a ?n ?h ?ə ?k ?i ?m(?!\\w)",
+     "Ağa Zaman həkim"
+    ],
+    [
+     "(?<!\\w)Q ?ə ?d ?i ?r ?b ?ə ?y(?!\\w)",
+     "Qədir bəy"
+    ],
+    [
+     "(?<!\\w)S ?ə ?l ?i ?m ?b ?ə ?y(?!\\w)",
+     "Səlim bəy"
+    ],
+    [
+     "(?<!\\w)Ş ?ö ?l ?ə ?x ?a ?n ?ı ?m(?!\\w)",
+     "Şölə xanım"
+    ],
+    [
+     "(?<!\\w)Z ?i ?b ?a ?x ?a ?n ?ı ?m(?!\\w)",
+     "Ziba xanım"
+    ],
+    [
+     "(?<!\\w)P ?ə ?r ?i ?x ?a ?n ?ı ?m(?!\\w)",
+     "Pəri xanım"
+    ],
+    [
+     "(?<!\\w)N ?i ?s ?ə ?x ?a ?n ?ı ?m(?!\\w)",
+     "Nisə xanım"
+    ],
+    [
+     "(?<!\\w)H ?a ?c ?ı ?S ?a ?l ?a ?h(?!\\w)",
+     "Hacı Salah"
+    ],
+    [
+     "(?<!\\w)P ?ə ?r ?d ?ə ?s ?a ?l ?ı ?n ?ı ?r(?!\\w)",
+     "Pərdə salınır"
+    ],
+    [
+     "(?<!\\w)Ə ?z ?i ?z ?a ?ğ ?a(?!\\w)",
+     "Əziz ağa"
+    ],
+    [
+     "(?<!\\w)E ?ş ?i ?k ?a ?ğ ?a ?s ?ı(?!\\w)",
+     "Eşikağası"
+    ],
+    [
+     "(?<!\\w)ə ?r ?i ?z ?ə ?ç ?i(?!\\w)",
+     "ərizəçi"
+    ],
+    [
+     "(?<!\\w)M ?e ?h ?t ?ə ?r(?!\\w)",
+     "Mehtər"
+    ],
+    [
+     "(?<!\\w)F ?ə ?r ?r ?a ?ş(?!\\w)",
+     "Fərraş"
+    ],
+    [
+     "(?<!\\w)B ?ə ?y ?l ?ə ?r(?!\\w)",
+     "Bəylər"
+    ],
+    [
+     "(?<!\\w)V ?ə ?z ?i ?r(?!\\w)",
+     "Vəzir"
+    ],
+    [
+     "(?<!\\w)N ?a ?z ?i ?r(?!\\w)",
+     "Nazir"
+    ],
+    [
+     "(?<!\\w)Ş ?ö ?l ?ə(?!\\w)",
+     "Şölə"
+    ],
+    [
+     "(?<!\\w)N ?i ?s ?ə(?!\\w)",
+     "Nisə"
+    ],
+    [
+     "(?<!\\w)Z ?i ?b ?a(?!\\w)",
+     "Ziba"
+    ],
+    [
+     "(?<!\\w)N ?Ə ?Z ?M(?!\\w)",
+     "Nəzm"
+    ],
+    [
+     "(?<=\\w) \\.(?=\\s|$)",
+     "."
+    ],
+    [
+     "^Sərgüzəşti-vəziri-xani-Lənkəran əni ",
+     "Sərgüzəşti-vəziri-xani-Lənkəran\n\nYəni "
+    ],
+    [
+     "^ƏFRADI-ƏHLI-MƏCALIS$|^ƏFRADİ-ƏHLİ-MƏCALİS$",
+     "Əfradi-əhli-məcalis:"
+    ],
+    [
+     "^ƏVVƏLIMCI MƏCLIS$",
+     "Əvvəlimci məclis"
+    ],
+    [
+     "^IKIMCI MƏCLIS$",
+     "İkimci məclis"
+    ],
+    [
+     "^ÜÇÜMCÜ MƏCLIS$",
+     "Üçümcü məclis"
+    ],
+    [
+     "^DÖRDÜMCÜ MƏCLIS$",
+     "Dördümcü məclis"
+    ],
+    [
+     "^Ikimci",
+     "İkimci"
+    ],
+    [
+     "^TAMAM OLUR\\.$",
+     "Tamam olur."
+    ],
+    [
+     "oğlu ki,\\n\\nNisə xanıma",
+     "oğlu ki, Nisə xanıma"
+    ]
+   ],
+   "drop": [
+    "^(?:Əvvəlinci|Birinci) məclis\\n\\nİkinci məclis\\n\\nÜçüncü məclis\\n\\nDördüncü məclis\\n",
+    "^(?:ƏVVƏLİNCİ|BİRİNCİ|İKİNCİ|ÜÇÜNCÜ|DÖRDÜNCÜ) MƏCLİS\\n"
+   ]
+  },
+  {
+   "id": "az-aldanmis-kevakib",
+   "level": "C2",
+   "title": "Aldanmış kəvakib",
+   "author": "Mirzə Fətəli Axundzadə",
+   "summary": "The 1857 tale of a Persian shah who hands his throne to a saddler for a few days to cheat the stars, the first Azerbaijani prose story.",
+   "url": "https://az.wikisource.org/wiki/Aldanm%C4%B1%C5%9F_k%C9%99vakib",
+   "license": "Public domain",
+   "tags": [
+    "novella",
+    "humour",
+    "classic"
+   ],
+   "source": "wikisource",
+   "pages": [
+    "Aldanmış kəvakib"
+   ],
+   "append": "Mənbə: Vikimənbə (https://az.wikisource.org/wiki/Aldanmış_kəvakib). İctimai mülkiyyətdə olan əsər.",
+   "replace": [
+    [
+     "ә",
+     "ə"
+    ],
+    [
+     "Ә",
+     "Ə"
+    ],
+    [
+     "к",
+     "k"
+    ],
+    [
+     "К",
+     "K"
+    ],
+    [
+     "о",
+     "o"
+    ],
+    [
+     "О",
+     "O"
+    ],
+    [
+     "а",
+     "a"
+    ],
+    [
+     "А",
+     "A"
+    ],
+    [
+     "у",
+     "y"
+    ],
+    [
+     "с",
+     "c"
+    ],
+    [
+     "Ал ",
+     "Al "
+    ],
+    [
+     "(?<=[a-zəğıöüşç]),(?=[a-zəğıöüşçA-ZƏÇŞÖÜĞİ])",
+     ", "
+    ],
+    [
+     "(?<=[a-zəğıöüşç])- (?=[a-zəğıöüşç])",
+     ""
+    ],
+    [
+     "^ALDANMIŞ KƏVAKİB \\(H E K A Y Ə T İ - Y U S İ F Ş A H\\)$",
+     "(Hekayəti-Yusif şah)"
+    ],
+    [
+     "(?<=[a-zəğıöüşç,])\\n\\n(?=[a-zəğıöüşç])",
+     " "
+    ]
+   ],
+   "drop": [
+    "^POVEST\\n"
+   ]
+  }
+ ]
+}

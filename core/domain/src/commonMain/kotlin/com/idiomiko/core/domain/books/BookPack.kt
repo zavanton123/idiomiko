@@ -70,6 +70,14 @@ object BookPacks {
             downloadSize = 566_566,
         ),
         BookPack(
+            id = "books-az",
+            languageCode = "az",
+            title = "Azerbaijani",
+            summary = "Authentic texts from B1 to C2: children's verse, Wikipedia reads on Azerbaijani food, places and people, and the stories and comedies of Mammadguluzadeh, Cabbarlı, Narimanov and Akhundzadeh.",
+            url = "$BASE_URL/books-az.sqlite.gzip",
+            downloadSize = 199_662,
+        ),
+        BookPack(
             id = "books-be",
             languageCode = "be",
             title = "Belarusian",
