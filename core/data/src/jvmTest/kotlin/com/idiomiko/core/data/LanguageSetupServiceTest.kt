@@ -280,9 +280,9 @@ class LanguageSetupServiceTest {
 
     @Test
     fun aLanguageWithNothingLeftShowsWhatItHasAndWhatDoesNotExist() = runBlocking {
-        dictionaryStore.installed += DictionaryId("eu", "en")
-        val basque = languages.save(Language(name = "Basque"))
-        val overview = setup.overview(basque)
+        dictionaryStore.installed += DictionaryId("aii", "en")
+        val assyrian = languages.save(Language(name = "Assyrian"))
+        val overview = setup.overview(assyrian)
         assertEquals(
             listOf(
                 SetupKind.COURSES to SetupStatus.UNAVAILABLE,
@@ -292,7 +292,7 @@ class LanguageSetupServiceTest {
             ),
             overview.map { it.kind to it.status },
         )
-        assertEquals(emptyList(), setup.missing(basque))
+        assertEquals(emptyList(), setup.missing(assyrian))
     }
 
     /** Switching between languages that have what they need offers nothing, however often; one that lacks something offers only that. */
