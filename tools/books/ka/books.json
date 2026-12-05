@@ -1,0 +1,644 @@
+{
+  "language": "ka",
+  "books": [
+    {
+      "id": "ka-iavnana",
+      "level": "B1",
+      "title": "იავნანამ რა ჰქმნა? და სხვა მოთხრობები",
+      "author": "იაკობ გოგებაშვილი",
+      "summary": "Iakob Gogebashvili's tales for Georgian children: a girl carried off to Dagestan who remembers home through her mother's lullaby, and stories of kings and heroes of Georgian history.",
+      "url": "https://ka.wikisource.org/wiki/იავნანამ_რა_ჰქმნა%3F",
+      "license": "Public domain",
+      "tags": [
+        "children",
+        "story",
+        "history",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "იავნანამ რა ჰქმნა?/სამშობლო ღვინისა",
+        "იავნანამ რა ჰქმნა?/მდევარი",
+        "იავნანამ რა ჰქმნა?/ქეთო საშინლად იტანჯება",
+        "იავნანამ რა ჰქმნა?/იავნანამ რა ჰქმნა?",
+        "იავნანამ რა ჰქმნა?/ქეთო და მისი დედობილ-მამობილი",
+        "იავნანამ რა ჰქმნა?/ქეთოს ბედნიერება",
+        "ერეკლე მეფე და ინგილო ქალი",
+        "ცოტნე დადიანი",
+        "ცხრა ძმანი ხერხეულიძენი",
+        "მკვეხარა ქოთანი",
+        "ასპინძის ომი"
+      ],
+      "drop": [
+        "^გრ\\. ორბელიანი\\n",
+        "^ამ წერილს საფუძვლად დაედვნენ[^\\n]*\\n?"
+      ],
+      "replace": [
+        [
+          "\\Aსამშობლო ღვინისა\\n\\nბილისიდან",
+          "იავნანამ რა ჰქმნა?\n\nსამშობლო ღვინისა\n\nთბილისიდან"
+        ]
+      ],
+      "append": "წყარო: ვიკიწყარო (https://ka.wikisource.org/). ნაწარმოები საზოგადოებრივ საკუთრებაშია."
+    },
+    {
+      "id": "ka-razikashvili-motkhrobebi",
+      "level": "B1",
+      "title": "მოთხრობები",
+      "author": "თედო რაზიკაშვილი",
+      "summary": "Six stories of the Georgian mountains for young readers: a cuckoo, a little girl and her buffalo, a Khevsur hunter, a vulture, a mistletoe seed and the coming of spring.",
+      "url": "https://ka.wikisource.org/wiki/გუგული",
+      "license": "Public domain",
+      "tags": [
+        "children",
+        "short stories",
+        "nature",
+        "animals",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "გუგული",
+        "მარიამა კამეჩი",
+        "მონადირე",
+        "სვავი (თედო რაზიკაშვილი)",
+        "ფითრი",
+        "გაზაფხული (თედო რაზიკაშვილი)"
+      ],
+      "drop": [
+        "^[^\\n]*ავტორის შე?ნიშვნა\\.?\\n?"
+      ],
+      "replace": [
+        [
+          "^([^\\n]+?) \\((?:ვაჟა-ფშაველა|თედო რაზიკაშვილი|მოთხრობა)\\)\\n\\n(?:\\1\\n\\n)?",
+          "\\1\\n\\n"
+        ]
+      ],
+      "append": "წყარო: ვიკიწყარო (https://ka.wikisource.org/). ნაწარმოები საზოგადოებრივ საკუთრებაშია."
+    },
+    {
+      "id": "ka-magdanas-lurja",
+      "level": "B1",
+      "title": "მაგდანას ლურჯა და სხვა მოთხრობები",
+      "author": "ეკატერინე გაბაშვილი",
+      "summary": "Ekaterine Gabashvili's stories of poor village and city children, led by Magdana's Donkey, the tale of a widow's family and the donkey that feeds it.",
+      "url": "https://ka.wikisource.org/wiki/მაგდანას_ლურჯა",
+      "license": "Public domain",
+      "tags": [
+        "short stories",
+        "children",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "მაგდანას ლურჯა",
+        "ხატაური ჩემია!",
+        "ბაიარახტარი",
+        "როგორ მიეგება სვიმონიკა ახალწელიწადს",
+        "ღვინია გადაიჩეხა",
+        "თინას ლეკური",
+        "უსინათლო ლექსო"
+      ],
+      "replace": [
+        [
+          "[﻿¬]",
+          ""
+        ],
+        [
+          "\\A(მაგდანას ლურჯა)\\n\\n+\\1\\n",
+          "\\1\\n"
+        ],
+        [
+          "^ბაიარახტარი\\n\\nბაირახტარი$",
+          "ბაირახტარი"
+        ],
+        [
+          "^_ ",
+          "– "
+        ],
+        [
+          " _ ",
+          " – "
+        ]
+      ],
+      "append": "წყარო: ვიკიწყარო (https://ka.wikisource.org/). ნაწარმოები საზოგადოებრივ საკუთრებაშია."
+    },
+    {
+      "id": "ka-patsia-megobrebi",
+      "level": "B1",
+      "title": "პაწია მეგობრები",
+      "author": "ნიკო ლომოური",
+      "summary": "Niko Lomouri's story of Babutsa and Maro, two village children, and of the good man whose death the whole village mourns.",
+      "url": "https://ka.wikisource.org/wiki/პაწია_მეგობრები",
+      "license": "Public domain",
+      "tags": [
+        "children",
+        "story",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "პაწია მეგობრები"
+      ],
+      "replace": [
+        [
+          "[​­]",
+          ""
+        ],
+        [
+          "^([^\\n]+)\\n\\n\\1\\n",
+          "\\1\\n"
+        ]
+      ],
+      "append": "წყარო: ვიკიწყარო (https://ka.wikisource.org/). ნაწარმოები საზოგადოებრივ საკუთრებაშია."
+    },
+    {
+      "id": "ka-sakartvelo",
+      "level": "B1",
+      "title": "საქართველო: მოკლე სტატიები",
+      "author": "ვიკიპედია",
+      "summary": "Thirty-four short encyclopedia entries on Georgia: its cities, monasteries and mountains, the language and alphabet, wine, food and dress, and famous kings and writers.",
+      "url": "https://ka.wikipedia.org/",
+      "license": "CC BY-SA 4.0",
+      "tags": [
+        "culture",
+        "travel",
+        "history"
+      ],
+      "source": "wikipedia",
+      "pages": [
+        "საქართველო",
+        "თბილისი",
+        "მცხეთა",
+        "ჯვრის მონასტერი",
+        "სვეტიცხოველი",
+        "ქუთაისი",
+        "გელათის მონასტერი",
+        "ბათუმი",
+        "ბორჯომი",
+        "ვარძია",
+        "კახეთი",
+        "სვანეთი",
+        "უშგულის თემი",
+        "მყინვარწვერი",
+        "კავკასიონი",
+        "მტკვარი",
+        "ქართული ენა",
+        "ქართული დამწერლობა",
+        "ქართული ღვინო",
+        "ქვევრი",
+        "საფერავი",
+        "თამადა",
+        "ხაჭაპური",
+        "ხინკალი",
+        "ჩურჩხელა",
+        "ტყემალი",
+        "ჩოხა",
+        "თამარ მეფე",
+        "დავით IV აღმაშენებელი",
+        "შოთა რუსთაველი",
+        "ვეფხისტყაოსანი",
+        "ნიკო ფიროსმანი",
+        "ილია ჭავჭავაძე",
+        "ვაჟა-ფშაველა"
+      ],
+      "replace": [
+        [
+          "\\s*\\((?:აფხ|სვან|რუს|თურქ|ლათ)\\. [^()\\n]*\\)",
+          ""
+        ],
+        [
+          "^ჩოხა \\(აზერ\\. Çuxa[^\\n]*?цей\\)",
+          "ჩოხა"
+        ],
+        [
+          "  +",
+          " "
+        ]
+      ],
+      "append": "წყარო: ვიკიპედია, თავისუფალი ენციკლოპედია (https://ka.wikipedia.org/), დასახელებული სტატიების შესავლები, ლიცენზია CC BY-SA 4.0."
+    },
+    {
+      "id": "ka-vazha-motkhrobebi",
+      "level": "B2",
+      "title": "მოთხრობები ბუნებაზე",
+      "author": "ვაჟა-ფშაველა",
+      "summary": "Vazha-Pshavela's short prose of the mountains, where an orphaned fawn, a violet, a raspberry bush, a rooster, a wolf and a mountain spring tell their own stories.",
+      "url": "https://ka.wikisource.org/wiki/შვლის_ნუკრის_ნაამბობი",
+      "license": "Public domain",
+      "tags": [
+        "short stories",
+        "nature",
+        "animals",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "შვლის ნუკრის ნაამბობი",
+        "ია",
+        "ჟოლი",
+        "ჩვენი მამალი",
+        "მწყერი",
+        "მგელი (ვაჟა-ფშაველა)",
+        "ხმელი წიფელი",
+        "ფესვები",
+        "წიფლისჩიტა",
+        "ჩხიკვთა ქორწილი",
+        "როგორ გაჩნდენ ბუები ქვეყანაზედ?",
+        "ძაღლმა ციკანი მოიგო",
+        "მთის წყარო",
+        "ქუჩი",
+        "ამირანის ხმალი"
+      ],
+      "replace": [
+        [
+          "^([^\\n]+?) \\((?:ვაჟა-ფშაველა|თედო რაზიკაშვილი|მოთხრობა)\\)\\n\\n(?:\\1\\n\\n)?",
+          "\\1\\n\\n"
+        ]
+      ],
+      "append": "წყარო: ვიკიწყარო (https://ka.wikisource.org/). ნაწარმოები საზოგადოებრივ საკუთრებაშია."
+    },
+    {
+      "id": "ka-aragvispireli-motkhrobebi",
+      "level": "B2",
+      "title": "მოთხრობები",
+      "author": "შიო არაგვისპირელი",
+      "summary": "Six short stories of village life and heartbreak by Shio Aragvispireli: a miller, a New Year's Eve, a mountain girl by the Aragvi, and a boy and his ox.",
+      "url": "https://ka.wikisource.org/wiki/ადე,_ჩამოვიდა",
+      "license": "Public domain",
+      "tags": [
+        "short stories",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "ადე, ჩამოვიდა",
+        "ახალწლის ღამეს",
+        "ის (მოთხრობა)",
+        "მიწაა",
+        "ყველაი დავკარგე",
+        "ჩემო შვინდავ"
+      ],
+      "replace": [
+        [
+          "^([^\\n]+?) \\((?:ვაჟა-ფშაველა|თედო რაზიკაშვილი|მოთხრობა)\\)\\n\\n(?:\\1\\n\\n)?",
+          "\\1\\n\\n"
+        ]
+      ],
+      "append": "წყარო: ვიკიწყარო (https://ka.wikisource.org/). ნაწარმოები საზოგადოებრივ საკუთრებაშია."
+    },
+    {
+      "id": "ka-eliso",
+      "level": "B2",
+      "title": "ელისო",
+      "author": "ალექსანდრე ყაზბეგი",
+      "summary": "A Chechen village is driven from its land to Ottoman Turkey, and a young Christian Georgian loves the daughter of its elder, in Alexander Kazbegi's novella of 1882.",
+      "url": "https://ka.wikisource.org/wiki/ელისო",
+      "license": "Public domain",
+      "tags": [
+        "novella",
+        "history",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "ელისო"
+      ],
+      "drop": [
+        "^\\d+ [^\\n]*[À-ÿ]{2,}[^\\n]*\\n?",
+        "^[^\\nა-ჰ]*[À-ÿ]{3,}[^\\nა-ჰ]*\\n?",
+        "^3 ეს მოთხრობა სიტყვა-სიტყვამდე[^\\n]*\\n?"
+      ],
+      "replace": [
+        [
+          "(?<=[ა-ჰ.!?\\\"”])\\d{1,2}$",
+          ""
+        ],
+        [
+          "სიფრთხი-\\nლით",
+          "სიფრთხილით"
+        ],
+        [
+          "\\\"სმუ-\\nრებით\\\"",
+          "\"სმურებით\""
+        ],
+        [
+          "მოჰქცე\\nოდა",
+          "მოჰქცეოდა"
+        ],
+        [
+          "([,!.])-\\n",
+          "\\1 - "
+        ],
+        [
+          "([ა-ჰ])-\\n(?=[ა-ჰ])",
+          "\\1-"
+        ],
+        [
+          "ბოლოს\\n\\nმოხუცმა",
+          "ბოლოს მოხუცმა"
+        ],
+        [
+          "ჩერბიჟი\\n\\nგეხვეწება",
+          "ჩერბიჟი გეხვეწება"
+        ],
+        [
+          "^((?:[^\\n]{45,}[^\\n.!?…:;\\\"”»])|(?:[^\\n]{70,}))\\n(?=[^\\n\\s\\-–—])",
+          "\\1 "
+        ],
+        [
+          "^-- ?",
+          "- "
+        ],
+        [
+          " -- ",
+          " - "
+        ],
+        [
+          "  +",
+          " "
+        ],
+        [
+          "([^\\n])\\n(?=[^\\n])",
+          "\\1\\n\\n"
+        ]
+      ],
+      "append": "წყარო: ვიკიწყარო (https://ka.wikisource.org/). ნაწარმოები საზოგადოებრივ საკუთრებაშია."
+    },
+    {
+      "id": "ka-suramis-tsikhe",
+      "level": "C1",
+      "title": "სურამის ციხე",
+      "author": "დანიელ ჭონქაძე",
+      "summary": "The legend of Surami fortress, whose walls would only stand once a young man was walled up inside them, told by Daniel Chonkadze in 1859.",
+      "url": "https://ka.wikisource.org/wiki/სურამის_ციხე",
+      "license": "Public domain",
+      "tags": [
+        "novella",
+        "legends",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "სურამის ციხე"
+      ],
+      "append": "წყარო: ვიკიწყარო (https://ka.wikisource.org/). ნაწარმოები საზოგადოებრივ საკუთრებაშია."
+    },
+    {
+      "id": "ka-khevisberi-gocha",
+      "level": "C1",
+      "title": "ხევისბერი გოჩა",
+      "author": "ალექსანდრე ყაზბეგი",
+      "summary": "The old elder of the Khevi valley must judge his own son for treason, in Alexander Kazbegi's tale of 1884.",
+      "url": "https://ka.wikisource.org/wiki/ხევის_ბერი_გოჩა",
+      "license": "Public domain",
+      "tags": [
+        "novella",
+        "history",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "ხევის ბერი გოჩა"
+      ],
+      "drop": [
+        "^\\d+ [^\\n]*[À-ÿ]{2,}[^\\n]*\\n?",
+        "^[^\\nა-ჰ]*[À-ÿ]{3,}[^\\nა-ჰ]*\\n?",
+        "^3 ეს მოთხრობა სიტყვა-სიტყვამდე[^\\n]*\\n?"
+      ],
+      "replace": [
+        [
+          "(?<=[ა-ჰ.!?\\\"”])\\d{1,2}$",
+          ""
+        ],
+        [
+          "სიფრთხი-\\nლით",
+          "სიფრთხილით"
+        ],
+        [
+          "\\\"სმუ-\\nრებით\\\"",
+          "\"სმურებით\""
+        ],
+        [
+          "მოჰქცე\\nოდა",
+          "მოჰქცეოდა"
+        ],
+        [
+          "([,!.])-\\n",
+          "\\1 - "
+        ],
+        [
+          "([ა-ჰ])-\\n(?=[ა-ჰ])",
+          "\\1-"
+        ],
+        [
+          "ბოლოს\\n\\nმოხუცმა",
+          "ბოლოს მოხუცმა"
+        ],
+        [
+          "ჩერბიჟი\\n\\nგეხვეწება",
+          "ჩერბიჟი გეხვეწება"
+        ],
+        [
+          "^((?:[^\\n]{45,}[^\\n.!?…:;\\\"”»])|(?:[^\\n]{70,}))\\n(?=[^\\n\\s\\-–—])",
+          "\\1 "
+        ],
+        [
+          "^-- ?",
+          "- "
+        ],
+        [
+          " -- ",
+          " - "
+        ],
+        [
+          "  +",
+          " "
+        ],
+        [
+          "\\Aხევის ბერი გოჩა",
+          "ხევისბერი გოჩა"
+        ],
+        [
+          "რომლისთვისაც განუწყვეტლივ ზრუნვას\\.\\n+ფიქრს,",
+          "რომლისთვისაც განუწყვეტლივ ზრუნვას, ფიქრს,"
+        ],
+        [
+          "([^\\n])\\n(?=[^\\n])",
+          "\\1\\n\\n"
+        ]
+      ],
+      "append": "წყარო: ვიკიწყარო (https://ka.wikisource.org/). ნაწარმოები საზოგადოებრივ საკუთრებაშია."
+    },
+    {
+      "id": "ka-otaraant-qvrivi",
+      "level": "C1",
+      "title": "ოთარაანთ ქვრივი",
+      "author": "ილია ჭავჭავაძე",
+      "summary": "A proud village widow, her son and a nobleman's daughter, in Ilia Chavchavadze's story of 1887.",
+      "url": "https://ka.wikisource.org/wiki/ოთარაანთ_ქვრივი",
+      "license": "Public domain",
+      "tags": [
+        "novella",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "ოთარაანთ ქვრივი"
+      ],
+      "append": "წყარო: ვიკიწყარო (https://ka.wikisource.org/). ნაწარმოები საზოგადოებრივ საკუთრებაშია."
+    },
+    {
+      "id": "ka-chemi-tavgadasavali",
+      "level": "C1",
+      "title": "ჩემი თავგადასავალი",
+      "author": "აკაკი წერეთელი",
+      "summary": "Akaki Tsereteli recalls his childhood in an Imeretian village, his school days in Kutaisi and his departure for St Petersburg.",
+      "url": "https://ka.wikisource.org/wiki/ჩემი_თავგადასავალი",
+      "license": "Public domain",
+      "tags": [
+        "nonfiction",
+        "humour",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "ჩემი თავგადასავალი"
+      ],
+      "append": "წყარო: ვიკიწყარო (https://ka.wikisource.org/). ნაწარმოები საზოგადოებრივ საკუთრებაშია."
+    },
+    {
+      "id": "ka-samanishvilis-dedinatsvali",
+      "level": "C1",
+      "title": "სამანიშვილის დედინაცვალი",
+      "author": "დავით კლდიაშვილი",
+      "summary": "A poor nobleman's son is sent to find his widowed father a new wife who will bear him no heirs, in David Kldiashvili's comic novella of 1897, with his story Mikela.",
+      "url": "https://ka.wikisource.org/wiki/სამანიშვილის_დედინაცვალი",
+      "license": "Public domain",
+      "tags": [
+        "novella",
+        "humour",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "სამანიშვილის დედინაცვალი",
+        "მიქელა"
+      ],
+      "append": "წყარო: ვიკიწყარო (https://ka.wikisource.org/). ნაწარმოები საზოგადოებრივ საკუთრებაშია.",
+      "replace": [
+        [
+          " ?",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": "ka-katsia-adamiani",
+      "level": "C1",
+      "title": "კაცია-ადამიანი?!",
+      "author": "ილია ჭავჭავაძე",
+      "summary": "Ilia Chavchavadze's satire of 1863 on the idle Kakhetian noble Luarsab Tatkaridze and his wife Darejan, who eat, sleep and quarrel their lives away.",
+      "url": "https://ka.wikisource.org/wiki/კაცია-ადამიანი%3F!",
+      "license": "Public domain",
+      "tags": [
+        "novella",
+        "humour",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "კაცია-ადამიანი?!"
+      ],
+      "to": "^ჩვენში ბევრსა სწამს",
+      "append": "წყარო: ვიკიწყარო (https://ka.wikisource.org/). ნაწარმოები საზოგადოებრივ საკუთრებაშია."
+    },
+    {
+      "id": "ka-jaqos-khiznebi",
+      "level": "C1",
+      "title": "ჯაყოს ხიზნები",
+      "author": "მიხეილ ჯავახიშვილი",
+      "summary": "After the revolution a ruined prince and his wife take refuge with their former servant Jaqo, who takes everything from them, in Mikheil Javakhishvili's novel of 1924.",
+      "url": "https://ka.wikisource.org/wiki/ჯაყოს_ხიზნები",
+      "license": "Public domain",
+      "tags": [
+        "novel",
+        "history",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "ჯაყოს ხიზნები"
+      ],
+      "append": "წყარო: ვიკიწყარო (https://ka.wikisource.org/). ნაწარმოები საზოგადოებრივ საკუთრებაშია.",
+      "replace": [
+        [
+          "фალუ",
+          "ფალუ"
+        ]
+      ]
+    },
+    {
+      "id": "ka-sibrdzne-sitsruisa",
+      "level": "C2",
+      "title": "სიბრძნე სიცრუისა",
+      "author": "სულხან-საბა ორბელიანი",
+      "summary": "A king's vizier and his rivals argue in fables and parables, in Sulkhan-Saba Orbeliani's eighteenth-century Book of Wisdom and Lies.",
+      "url": "https://ka.wikisource.org/wiki/წიგნი_სიბრძნე_სიცრუისა",
+      "license": "Public domain",
+      "tags": [
+        "fables",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "წიგნი სიბრძნე სიცრუისა"
+      ],
+      "append": "წყარო: ვიკიწყარო (https://ka.wikisource.org/). ნაწარმოები საზოგადოებრივ საკუთრებაშია."
+    },
+    {
+      "id": "ka-vazha-poemebi",
+      "level": "C2",
+      "title": "პოემები",
+      "author": "ვაჟა-ფშაველა",
+      "summary": "Four of Vazha-Pshavela's narrative poems of the Khevsur and Kist mountaineers, among them Aluda Ketelauri and Host and Guest.",
+      "url": "https://ka.wikisource.org/wiki/ალუდა_ქეთელაური",
+      "license": "Public domain",
+      "tags": [
+        "poetry",
+        "legends",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "ალუდა ქეთელაური",
+        "სტუმარ-მასპინძელი",
+        "გოგოთურ და აფშინა",
+        "გველის მჭამელი"
+      ],
+      "replace": [
+        [
+          "^([IVXL]+)$",
+          "@@\\1@@"
+        ],
+        [
+          "^(ალუდა ქეთელაური|სტუმარ-მასპინძელი|გოგოთურ და აფშინა|გველის მჭამელი)$(?=\\n\\n(?:\\(|I\\n))",
+          "@@\\1@@"
+        ],
+        [
+          "^(\\([^)\\n]+\\)|\\d{4} წ\\.)$",
+          "@@\\1@@"
+        ],
+        [
+          "\\n\\n",
+          "\n"
+        ],
+        [
+          "\\n?@@([^@\\n]+)@@\\n",
+          "\\n\\n\\1\\n\\n"
+        ]
+      ],
+      "append": "წყარო: ვიკიწყარო (https://ka.wikisource.org/). ნაწარმოები საზოგადოებრივ საკუთრებაშია."
+    }
+  ]
+}

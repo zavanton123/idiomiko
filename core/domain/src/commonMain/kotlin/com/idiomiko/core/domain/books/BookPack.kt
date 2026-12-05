@@ -270,6 +270,14 @@ object BookPacks {
             downloadSize = 565_001,
         ),
         BookPack(
+            id = "books-ka",
+            languageCode = "ka",
+            title = "Georgian",
+            summary = "Georgian classics from B1 to C2: children's stories by Gogebashvili and Gabashvili, Wikipedia reads on Georgia, Vazha-Pshavela's nature tales and poems, and the stories and novels of Ilia Chavchavadze, Kazbegi, Kldiashvili and Javakhishvili.",
+            url = "$BASE_URL/books-ka.sqlite.gzip",
+            downloadSize = 931_692,
+        ),
+        BookPack(
             id = "books-ko",
             languageCode = "ko",
             title = "Korean",
