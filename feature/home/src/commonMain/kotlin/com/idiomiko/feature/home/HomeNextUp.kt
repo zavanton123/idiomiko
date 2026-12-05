@@ -1,5 +1,6 @@
 package com.idiomiko.feature.home
 
+import com.idiomiko.core.ui.components.ItemPicture
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -81,6 +82,8 @@ internal fun NextUpCard(state: HomeUiState, actions: HomeActions, modifier: Modi
     val colors = MaterialTheme.colorScheme
     val next = state.nextUp
     val view = view(next, actions)
+    // The next lesson's photo stands in for the card's icon and picture, where the lesson has one.
+    val lessonId = (next as? NextUp.Lesson)?.lesson?.lesson?.id
     val compact = LocalWindowWidth.current.isCompact
     // What led here: a finished course is said before the next one; a first visit's card needs no label.
     val finished = state.finishedCourse?.takeIf { next is NextUp.Lesson && !next.started }
@@ -127,7 +130,8 @@ internal fun NextUpCard(state: HomeUiState, actions: HomeActions, modifier: Modi
         ) {
             Box(Modifier.padding(horizontal = AppSpacing.xs)) { labelText() }
             Row(Modifier.padding(horizontal = AppSpacing.xs), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(AppSpacing.l)) {
-                IconTile(view.icon, size = 52, tint = view.tint)
+                val icon = @Composable { IconTile(view.icon, size = 52, tint = view.tint) }
+                if (lessonId != null) ItemPicture(lessonId, Modifier.size(52.dp), fallback = icon) else icon()
                 Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(AppSpacing.xxs)) {
                     Text(view.title, style = AppText.headline, maxLines = 2, overflow = TextOverflow.Ellipsis)
                     view.detail?.let { Text(it, style = MaterialTheme.typography.bodyLarge, color = colors.onSurfaceVariant, maxLines = 2, overflow = TextOverflow.Ellipsis) }
@@ -148,7 +152,8 @@ internal fun NextUpCard(state: HomeUiState, actions: HomeActions, modifier: Modi
         // Where the card is narrow, its words need the room more than the picture.
         if (LocalWindowWidth.current.isExpanded) {
             // The mascot with the cards, whatever comes next.
-            FlashcardsIllustration(Modifier.size(ART_SIZE).testTag("next-up-art"))
+            val art = @Composable { FlashcardsIllustration(Modifier.size(ART_SIZE).testTag("next-up-art")) }
+            if (lessonId != null) ItemPicture(lessonId, Modifier.size(ART_SIZE).testTag("next-up-art"), AppShapes.large, fallback = art) else art()
         }
         Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(AppSpacing.s)) {
             labelText()

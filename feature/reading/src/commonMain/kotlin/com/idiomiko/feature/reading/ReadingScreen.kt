@@ -1,5 +1,9 @@
 package com.idiomiko.feature.reading
 
+import com.idiomiko.core.ui.components.rememberPicture
+import androidx.compose.ui.layout.ContentScale
+import androidx.compose.foundation.layout.aspectRatio
+import androidx.compose.foundation.Image
 import com.idiomiko.core.ui.navigation.LocalAnalytics
 import androidx.compose.animation.core.animateFloatAsState
 import com.idiomiko.core.ui.theme.readingFontFamily
@@ -613,6 +617,22 @@ private fun ReadingHeader(state: ReadingUiState, onHome: () -> Unit, onSettings:
     }
 }
 
+/** The lesson's photo over its text, where it has one. */
+@Composable
+private fun LessonPicture(lessonId: String) {
+    val picture = rememberPicture(lessonId) ?: return
+    Image(
+        picture,
+        contentDescription = null,
+        modifier = Modifier.padding(top = AppSpacing.m, bottom = AppSpacing.l).widthIn(max = LESSON_PICTURE_WIDTH).fillMaxWidth()
+            .aspectRatio(LESSON_PICTURE_RATIO).clip(AppShapes.large),
+        contentScale = ContentScale.Crop,
+    )
+}
+
+private val LESSON_PICTURE_WIDTH = 560.dp
+private const val LESSON_PICTURE_RATIO = 16f / 9f
+
 /** Wide-screen breadcrumb above the title in the text's card, with the page position and slider at its end. */
 @Composable
 private fun ReaderBreadcrumb(state: ReadingUiState, viewModel: ReadingViewModel, onHome: () -> Unit, onCourses: () -> Unit) {
@@ -883,6 +903,7 @@ private fun ReadingBody(
                     style = AppText.screenTitle.copy(color = theme.readingText, textDirection = if (state.language?.rightToLeft == true) TextDirection.Rtl else TextDirection.Ltr),
                 )
             }
+            state.lesson?.let { LessonPicture(it.lesson.id) }
             val stats = remember(state.storyPage, state.page) { BookStatsCalculator.calculate(state.storyItems) }
             // The bar of unknown words shows only while some are left.
             val unknownLeft = stats.distinctUnknowns > 0

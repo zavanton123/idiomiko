@@ -1,5 +1,7 @@
 package com.idiomiko
 
+import com.idiomiko.core.domain.courses.PictureService
+import com.idiomiko.core.ui.components.LocalPictures
 import com.idiomiko.core.ui.components.appVersion
 import com.idiomiko.core.domain.analytics.AppBuild
 import com.idiomiko.core.domain.analytics.Analytics
@@ -187,6 +189,7 @@ fun App(titleBarInset: Dp = 0.dp) {
                     LocalContentColor provides MaterialTheme.colorScheme.onBackground, LocalTitleBarInset provides titleBarInset,
                     LocalThemePreview provides { previewThemeId = it },
                     LocalOwnFonts provides koinInject<OwnFontRepository>(),
+                    LocalPictures provides koinInject<PictureService>(),
                 ) {
                 Column {
                     if (titleBarInset > 0.dp) {

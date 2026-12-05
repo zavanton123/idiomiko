@@ -1,5 +1,6 @@
 package com.idiomiko.feature.courses
 
+import com.idiomiko.core.ui.components.ItemPicture
 import androidx.compose.foundation.layout.Row
 import com.idiomiko.core.ui.components.ScrollRow
 import com.idiomiko.core.ui.theme.AppAlpha
@@ -117,7 +118,10 @@ internal fun NextLessonHero(next: NextUp.Lesson, onStart: () -> Unit, onOpenLess
             path()
             buttons()
         }
-        if (picture) JourneyIllustration(Modifier.width(SCENE_WIDTH).fillMaxHeight().testTag("hero-scene"))
+        // The lesson's photo where it has one, the mascot's journey otherwise.
+        if (picture) ItemPicture(next.lesson.lesson.id, Modifier.width(SCENE_WIDTH).fillMaxHeight().testTag("hero-scene"), AppShapes.large) {
+            JourneyIllustration(Modifier.width(SCENE_WIDTH).fillMaxHeight().testTag("hero-scene"))
+        }
     }
 }
 

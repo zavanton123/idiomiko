@@ -1,5 +1,6 @@
 package com.idiomiko.feature.courses
 
+import androidx.compose.foundation.layout.aspectRatio
 import com.idiomiko.core.ui.components.AppProgressBar
 import com.idiomiko.core.ui.components.CoursesLoadingIllustration
 import androidx.compose.runtime.staticCompositionLocalOf
@@ -74,6 +75,7 @@ import com.idiomiko.core.ui.components.ButtonTone
 import com.idiomiko.core.ui.components.CoursesIllustration
 import com.idiomiko.core.ui.components.EmptyState
 import com.idiomiko.core.ui.components.IconTile
+import com.idiomiko.core.ui.components.ItemPicture
 import com.idiomiko.core.ui.components.InfoBanner
 import com.idiomiko.core.ui.components.LinkText
 import com.idiomiko.core.ui.components.LoadingIndicator
@@ -504,6 +506,9 @@ private fun LessonList(progress: CourseProgress, compact: Boolean, onOpenLesson:
 }
 
 private val LESSON_CIRCLE = 48.dp
+private val LESSON_PICTURE_WIDTH = 96.dp
+private val LESSON_PICTURE_HEIGHT = 72.dp
+private const val LESSON_PICTURE_RATIO_COMPACT = 2f
 private val LESSON_STATUS_WIDTH = 128.dp
 private val ROW_STATUS_WIDTH = 120.dp
 private val ILLUSTRATION_SIZE = 220.dp
@@ -567,7 +572,10 @@ private fun LessonRow(
             if (done) Icon(Icons.Default.Check, contentDescription = tr("Completed"), tint = AppAccents.onAccent, modifier = Modifier.size(AppSizes.iconLarge))
             else Text("$number", style = AppText.sectionTitle, color = colors.primary)
         }
+        // A phone has no room beside the words: there the photo goes over them.
+        if (!compact) ItemPicture(lesson.id, Modifier.size(width = LESSON_PICTURE_WIDTH, height = LESSON_PICTURE_HEIGHT))
         Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(AppSpacing.xs)) {
+            if (compact) ItemPicture(lesson.id, Modifier.padding(bottom = AppSpacing.xs).fillMaxWidth().aspectRatio(LESSON_PICTURE_RATIO_COMPACT))
             // The title keeps its width; the tags follow it, or go under it when the line is full.
             FlowRow(itemVerticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(AppSpacing.m), verticalArrangement = Arrangement.spacedBy(AppSpacing.s)) {
                 Text(lesson.title.inLearnedScript(), Modifier.padding(end = AppSpacing.xs), style = AppText.itemTitle)

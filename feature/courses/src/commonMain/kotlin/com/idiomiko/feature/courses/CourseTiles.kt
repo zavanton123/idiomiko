@@ -18,6 +18,9 @@ import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.aspectRatio
+import androidx.compose.foundation.Image
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Check
 import androidx.compose.material.icons.filled.KeyboardArrowDown
@@ -38,6 +41,7 @@ import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.platform.testTag
+import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.text.SpanStyle
 import androidx.compose.ui.text.buildAnnotatedString
 import androidx.compose.ui.text.style.TextOverflow
@@ -53,6 +57,8 @@ import com.idiomiko.core.domain.playlists.PlaylistSource
 import com.idiomiko.core.ui.components.AppIcons
 import com.idiomiko.core.ui.components.AppMenuItem
 import com.idiomiko.core.ui.components.IconTile
+import com.idiomiko.core.ui.components.ItemPicture
+import com.idiomiko.core.ui.components.rememberPicture
 import com.idiomiko.core.ui.components.LinkText
 import com.idiomiko.core.ui.components.LocalWindowWidth
 import com.idiomiko.core.ui.components.OverflowMenu
@@ -166,10 +172,19 @@ internal fun CourseTile(progress: CourseProgress, knownShare: Int?, pin: TilePin
             .hoverable(interaction).clickable(interaction, LocalIndication.current, onClick = { actions.onOpen(course.id) })
             .padding(start = AppSpacing.l, end = AppSpacing.s, top = AppSpacing.l, bottom = AppSpacing.s).testTag("course-${course.id}"),
     ) {
-        Row(Modifier.padding(end = AppSpacing.s), verticalAlignment = Alignment.Top) {
-            IconTile(theme.icon, size = TOPIC_TILE, tint = theme.tint)
-            Spacer(Modifier.weight(1f))
-            pin?.let { PinTag(it) }
+        val picture = rememberPicture(course.id)
+        if (picture != null) {
+            Box(Modifier.padding(end = AppSpacing.s).fillMaxWidth().aspectRatio(TILE_PICTURE_RATIO).clip(AppShapes.panel)) {
+                Image(picture, contentDescription = null, modifier = Modifier.fillMaxSize(), contentScale = ContentScale.Crop)
+                // On a photo the tag needs a ground of its own to be read.
+                pin?.let { Box(Modifier.align(Alignment.TopEnd).padding(AppSpacing.s).clip(AppShapes.pill).background(colors.surface)) { PinTag(it) } }
+            }
+        } else {
+            Row(Modifier.padding(end = AppSpacing.s), verticalAlignment = Alignment.Top) {
+                IconTile(theme.icon, size = TOPIC_TILE, tint = theme.tint)
+                Spacer(Modifier.weight(1f))
+                pin?.let { PinTag(it) }
+            }
         }
         Spacer(Modifier.height(AppSpacing.s))
         Text(course.title.inLearnedScript(), Modifier.padding(end = AppSpacing.s), style = AppText.itemTitle, maxLines = 2, overflow = TextOverflow.Ellipsis)
@@ -267,7 +282,7 @@ private fun CourseRow(progress: CourseProgress, knownShare: Int?, pin: TilePin?,
         verticalAlignment = Alignment.CenterVertically,
         horizontalArrangement = Arrangement.spacedBy(AppSpacing.l),
     ) {
-        IconTile(theme.icon, size = ROW_TILE, tint = theme.tint)
+        ItemPicture(course.id, Modifier.size(width = ROW_PICTURE_WIDTH, height = ROW_PICTURE_HEIGHT)) { IconTile(theme.icon, size = ROW_TILE, tint = theme.tint) }
         Column(Modifier.weight(1.4f), verticalArrangement = Arrangement.spacedBy(AppSpacing.xxs)) {
             Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(AppSpacing.s)) {
                 Text(course.title.inLearnedScript(), Modifier.weight(1f, fill = false), style = AppText.itemTitle, maxLines = 1, overflow = TextOverflow.Ellipsis)
@@ -355,6 +370,9 @@ internal fun FinishedLevelsBar(levels: List<LevelProgress>, expanded: Boolean, o
 private const val TOPIC_TILE = 44
 private const val ROW_TILE = 44
 private val TILE_FOOT = 36.dp
+private const val TILE_PICTURE_RATIO = 16f / 9f
+private val ROW_PICTURE_WIDTH = 64.dp
+private val ROW_PICTURE_HEIGHT = 48.dp
 
 /** A known share from which a course reads comfortably, shown in green. */
 private const val COMFORTABLE_SHARE = 85
