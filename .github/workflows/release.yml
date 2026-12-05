@@ -94,8 +94,10 @@ jobs:
             Idiomiko-*.apk --app "${{ vars.FIREBASE_ANDROID_APP_ID }}" --groups testers \
             --release-notes "Idiomiko ${RELEASE_TAG#v}"
 
+  # jpackage builds for the Mac it runs on, so Apple silicon and Intel Macs each get a DMG built on their own kind of
+  # runner, with their own JetBrains Runtime. They are separate jobs so neither waits for the other to be attached.
   macos:
-    name: macOS DMG
+    name: macOS DMG (Apple silicon)
     if: ${{ startsWith(github.event.release.tag_name || inputs.tag, 'v') }}
     runs-on: macos-latest
     steps:
@@ -125,6 +127,41 @@ jobs:
       - uses: actions/upload-artifact@v4
         with:
           name: macos
+          path: Idiomiko-*.dmg
+          if-no-files-found: error
+          retention-days: 3
+
+  macos-intel:
+    name: macOS DMG (Intel)
+    if: ${{ startsWith(github.event.release.tag_name || inputs.tag, 'v') }}
+    runs-on: macos-15-intel
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.release.tag_name || inputs.tag }}
+          persist-credentials: false
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 21
+      - uses: gradle/actions/setup-gradle@v4
+      - name: Fetch JetBrains Runtime
+        run: |
+          mkdir -p "$RUNNER_TEMP/jbr" && cd "$RUNNER_TEMP/jbr"
+          curl -fsSL "https://cache-redirector.jetbrains.com/intellij-jbr/jbr_jcef-$JBR_JDK-osx-x64-$JBR_BUILD.tar.gz" | tar -xz
+          # The runtime's root: the folder with `release`, or on macOS the bundle around Contents/Home.
+          home=$(dirname "$(find "$PWD" -maxdepth 4 -name release | head -1)")
+          if [ "$(basename "$home")" = Home ]; then home=$(dirname "$(dirname "$home")"); fi
+          if command -v cygpath >/dev/null; then home=$(cygpath -m "$home"); fi
+          echo "IDIOMIKO_JBR=$home" >> "$GITHUB_ENV"
+      - name: Build DMG
+        run: |
+          VERSION="${RELEASE_TAG#v}"
+          ./gradlew --no-daemon :desktopApp:packageDmg -PreleaseVersion="$VERSION"
+          cp desktopApp/build/compose/binaries/main/dmg/*.dmg "Idiomiko-$VERSION-macos-x64.dmg"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: macos-intel
           path: Idiomiko-*.dmg
           if-no-files-found: error
           retention-days: 3
@@ -316,6 +353,19 @@ jobs:
       attestations: write
     with:
       artifact: macos
+      tag: ${{ github.event.release.tag_name || inputs.tag }}
+
+  attach-macos-intel:
+    name: Attach macos-intel
+    needs: macos-intel
+    if: ${{ !inputs.dry_run }}
+    uses: ./.github/workflows/attach.yml
+    permissions:
+      contents: write
+      id-token: write
+      attestations: write
+    with:
+      artifact: macos-intel
       tag: ${{ github.event.release.tag_name || inputs.tag }}
 
   attach-ios:

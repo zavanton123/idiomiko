@@ -33,7 +33,7 @@ sqldelight {
 
 /**
  * Tesseract's native libraries for the computer this builds on: each desktop installer is built on
- * its own system (the release builds a macOS arm64, a Windows x64 and a Linux x64 one).
+ * its own system (the release builds a macOS arm64, a macOS x64, a Windows x64 and a Linux x64 one).
  */
 val javacppDesktopPlatform: String = run {
     val os = System.getProperty("os.name").lowercase()
