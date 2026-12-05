@@ -1,0 +1,587 @@
+{
+  "language": "hr",
+  "books": [
+    {
+      "id": "hr-hlapic",
+      "level": "B1",
+      "title": "Čudnovate zgode šegrta Hlapića",
+      "author": "Ivana Brlić-Mažuranić",
+      "summary": "Little apprentice Hlapić runs away from his grumpy master and has a week of adventures on the road, in the best-loved Croatian children's book (1913).",
+      "url": "https://hr.wikisource.org/wiki/Čudnovate_zgode_šegrta_Hlapića",
+      "license": "Public domain",
+      "tags": [
+        "children",
+        "novel",
+        "adventure",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Čudnovate zgode šegrta Hlapića",
+        "Čudnovate zgode šegrta Hlapića/Kod majstora Mrkonje",
+        "Čudnovate zgode šegrta Hlapića/Kod majstora Mrkonje/I",
+        "Čudnovate zgode šegrta Hlapića/Kod majstora Mrkonje/II",
+        "Čudnovate zgode šegrta Hlapića/Kod majstora Mrkonje/III",
+        "Čudnovate zgode šegrta Hlapića/Prvi dan putovanja",
+        "Čudnovate zgode šegrta Hlapića/Prvi dan putovanja/I",
+        "Čudnovate zgode šegrta Hlapića/Prvi dan putovanja/II",
+        "Čudnovate zgode šegrta Hlapića/Prvi dan putovanja/III",
+        "Čudnovate zgode šegrta Hlapića/Drugi dan putovanja",
+        "Čudnovate zgode šegrta Hlapića/Drugi dan putovanja/I",
+        "Čudnovate zgode šegrta Hlapića/Drugi dan putovanja/II",
+        "Čudnovate zgode šegrta Hlapića/Treći dan putovanja",
+        "Čudnovate zgode šegrta Hlapića/Treći dan putovanja/I",
+        "Čudnovate zgode šegrta Hlapića/Treći dan putovanja/II",
+        "Čudnovate zgode šegrta Hlapića/Treći dan putovanja/III",
+        "Čudnovate zgode šegrta Hlapića/Treći dan putovanja/IV",
+        "Čudnovate zgode šegrta Hlapića/Treći dan putovanja/V",
+        "Čudnovate zgode šegrta Hlapića/Četvrti dan putovanja",
+        "Čudnovate zgode šegrta Hlapića/Četvrti dan putovanja/I",
+        "Čudnovate zgode šegrta Hlapića/Četvrti dan putovanja/II",
+        "Čudnovate zgode šegrta Hlapića/Četvrti dan putovanja/III",
+        "Čudnovate zgode šegrta Hlapića/Četvrti dan putovanja/IV",
+        "Čudnovate zgode šegrta Hlapića/Peti dan putovanja",
+        "Čudnovate zgode šegrta Hlapića/Peti dan putovanja/I",
+        "Čudnovate zgode šegrta Hlapića/Peti dan putovanja/II",
+        "Čudnovate zgode šegrta Hlapića/Peti dan putovanja/III",
+        "Čudnovate zgode šegrta Hlapića/Peti dan putovanja/IV",
+        "Čudnovate zgode šegrta Hlapića/Šesti dan putovanja",
+        "Čudnovate zgode šegrta Hlapića/Šesti dan putovanja/I",
+        "Čudnovate zgode šegrta Hlapića/Šesti dan putovanja/II",
+        "Čudnovate zgode šegrta Hlapića/Šesti dan putovanja/III",
+        "Čudnovate zgode šegrta Hlapića/Šesti dan putovanja/IV",
+        "Čudnovate zgode šegrta Hlapića/Šesti dan putovanja/V",
+        "Čudnovate zgode šegrta Hlapića/Sedma noć putovanja",
+        "Čudnovate zgode šegrta Hlapića/Sedma noć putovanja/I",
+        "Čudnovate zgode šegrta Hlapića/Sedma noć putovanja/II",
+        "Čudnovate zgode šegrta Hlapića/Sedma noć putovanja/III",
+        "Čudnovate zgode šegrta Hlapića/Sedma noć putovanja/IV",
+        "Čudnovate zgode šegrta Hlapića/Sedma noć putovanja/V",
+        "Čudnovate zgode šegrta Hlapića/Sedma noć putovanja/VI",
+        "Čudnovate zgode šegrta Hlapića/Sedma noć putovanja/VII",
+        "Čudnovate zgode šegrta Hlapića/Sedma noć putovanja/VIII",
+        "Čudnovate zgode šegrta Hlapića/Sedma noć putovanja/IX",
+        "Čudnovate zgode šegrta Hlapića/Sedma noć putovanja/X",
+        "Čudnovate zgode šegrta Hlapića/Sedma noć putovanja/XI",
+        "Čudnovate zgode šegrta Hlapića/Sedma noć putovanja/XII",
+        "Čudnovate zgode šegrta Hlapića/Sedma noć putovanja/XIII",
+        "Čudnovate zgode šegrta Hlapića/Sedma noć putovanja/XIV",
+        "Čudnovate zgode šegrta Hlapića/Zaglavak",
+        "Čudnovate zgode šegrta Hlapića/Zaglavak/I",
+        "Čudnovate zgode šegrta Hlapića/Zaglavak/II",
+        "Čudnovate zgode šegrta Hlapića/Zaglavak/III",
+        "Čudnovate zgode šegrta Hlapića/Svršetak"
+      ],
+      "append": "Izvor: Wikizvor (https://hr.wikisource.org/wiki/Čudnovate_zgode_šegrta_Hlapića). Djelo je u javnom vlasništvu."
+    },
+    {
+      "id": "hr-hrvatska-clanci",
+      "level": "B1",
+      "title": "Hrvatska u člancima",
+      "author": "Wikipedija",
+      "summary": "Thirty-three short encyclopedia entries on Croatia: its cities and islands, Plitvice, food, the necktie, the Glagolitic script, history and famous people.",
+      "url": "https://hr.wikipedia.org/",
+      "license": "CC BY-SA 4.0",
+      "tags": [
+        "culture",
+        "travel",
+        "history"
+      ],
+      "source": "wikipedia",
+      "pages": [
+        "Hrvatska",
+        "Hrvatski jezik",
+        "Glagoljica",
+        "Bašćanska ploča",
+        "Zagreb",
+        "Medvednica",
+        "Hrvatsko zagorje",
+        "Rijeka",
+        "Amfiteatar u Puli",
+        "Eufrazijeva bazilika",
+        "Nacionalni park Plitvička jezera",
+        "Zadar",
+        "Kornati",
+        "Dalmacija",
+        "Split",
+        "Dioklecijanova palača",
+        "Trogir",
+        "Sinjska alka",
+        "Dubrovnik",
+        "Mljet",
+        "Jadransko more",
+        "Hrvatska kuhinja",
+        "Paški sir",
+        "Kravata",
+        "Klapsko pjevanje",
+        "Krapinski pračovjek",
+        "Vučedolska golubica",
+        "Hrvatski narodni preporod",
+        "Faust Vrančić",
+        "Nikola Tesla",
+        "Ivan Meštrović",
+        "August Šenoa",
+        "Hrvatska nogometna reprezentacija"
+      ],
+      "append": "Izvor: Wikipedija, slobodna enciklopedija (https://hr.wikipedia.org/), uvodi navedenih članaka, licencija CC BY-SA 4.0.",
+      "drop": [
+        "\\[nedostaje izvor\\]"
+      ]
+    },
+    {
+      "id": "hr-price-iz-davnine",
+      "level": "B2",
+      "title": "Priče iz davnine",
+      "author": "Ivana Brlić-Mažuranić",
+      "summary": "Eight fairy tales of 1916 drawn from Slavic mythology, among them Regoč the giant and Stribor's Forest.",
+      "url": "https://hr.wikisource.org/wiki/Priče_iz_davnine",
+      "license": "Public domain",
+      "tags": [
+        "fairy tales",
+        "legends",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Kako je Potjeh tražio istinu",
+        "Kako je Potjeh tražio istinu/I",
+        "Kako je Potjeh tražio istinu/II",
+        "Kako je Potjeh tražio istinu/III",
+        "Kako je Potjeh tražio istinu/IV",
+        "Kako je Potjeh tražio istinu/V",
+        "Kako je Potjeh tražio istinu/VI",
+        "Kako je Potjeh tražio istinu/VII",
+        "Ribar Palunko i njegova žena",
+        "Ribar Palunko i njegova žena/I",
+        "Ribar Palunko i njegova žena/II",
+        "Ribar Palunko i njegova žena/III",
+        "Regoč",
+        "Regoč/I",
+        "Regoč/II",
+        "Šuma Striborova",
+        "Šuma Striborova/I",
+        "Šuma Striborova/II",
+        "Šuma Striborova/III",
+        "Bratac Jaglenac i sestrica Rutvica",
+        "Bratac Jaglenac i sestrica Rutvica/I",
+        "Bratac Jaglenac i sestrica Rutvica/II",
+        "Bratac Jaglenac i sestrica Rutvica/III",
+        "Bratac Jaglenac i sestrica Rutvica/IV",
+        "Bratac Jaglenac i sestrica Rutvica/V",
+        "Bratac Jaglenac i sestrica Rutvica/VI",
+        "Bratac Jaglenac i sestrica Rutvica/VII",
+        "Bratac Jaglenac i sestrica Rutvica/VIII",
+        "Bratac Jaglenac i sestrica Rutvica/IX",
+        "Bratac Jaglenac i sestrica Rutvica/X",
+        "Bratac Jaglenac i sestrica Rutvica/XI",
+        "Bratac Jaglenac i sestrica Rutvica/XII",
+        "Bratac Jaglenac i sestrica Rutvica/XIII",
+        "Bratac Jaglenac i sestrica Rutvica/XIV",
+        "Bratac Jaglenac i sestrica Rutvica/XV",
+        "Bratac Jaglenac i sestrica Rutvica/XVI",
+        "Bratac Jaglenac i sestrica Rutvica/XVII",
+        "Bratac Jaglenac i sestrica Rutvica/XVIII",
+        "Bratac Jaglenac i sestrica Rutvica/XIX",
+        "Lutonjica Toporko i devet župančića",
+        "Lutonjica Toporko i devet župančića/I",
+        "Lutonjica Toporko i devet župančića/II",
+        "Lutonjica Toporko i devet župančića/III",
+        "Lutonjica Toporko i devet župančića/IV",
+        "Lutonjica Toporko i devet župančića/V",
+        "Lutonjica Toporko i devet župančića/VI",
+        "Lutonjica Toporko i devet župančića/VII",
+        "Lutonjica Toporko i devet župančića/VIII",
+        "Sunce djever i Neva Nevičica",
+        "Sunce djever i Neva Nevičica/Priča",
+        "Jagor",
+        "Jagor/I",
+        "Jagor/II",
+        "Jagor/III",
+        "Jagor/IV"
+      ],
+      "append": "Izvor: Wikizvor (https://hr.wikisource.org/wiki/Priče_iz_davnine). Djelo je u javnom vlasništvu.",
+      "drop": [
+        "^Sunce djever i Neva Nevičica\\n\\nPriča\\n\\n(?=Sunce djever i Neva Nevičica\\n)"
+      ]
+    },
+    {
+      "id": "hr-nazor-price",
+      "level": "B2",
+      "title": "Priče iz djetinjstva i s ostrva",
+      "author": "Vladimir Nazor",
+      "summary": "Three stories of a boyhood on the island of Brač, from Nazor's collections of 1924 and 1927.",
+      "url": "https://hr.wikisource.org/wiki/Priče_s_ostrva,_iz_grada_i_sa_planine",
+      "license": "Public domain",
+      "tags": [
+        "short stories",
+        "children",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Čovjek koji izgubi dugme",
+        "Čovjek koji izgubi dugme/I.",
+        "Čovjek koji izgubi dugme/II.",
+        "Čovjek koji izgubi dugme/III.",
+        "Čovjek koji izgubi dugme/IV.",
+        "Čovjek koji izgubi dugme/V.",
+        "Čovjek koji izgubi dugme/VI.",
+        "Čovjek koji izgubi dugme/VII.",
+        "Čovjek koji izgubi dugme/VIII.",
+        "Čovjek koji izgubi dugme/IX.",
+        "Čovjek koji izgubi dugme/X.",
+        "Čovjek koji izgubi dugme/XI.",
+        "Anđeo u zvoniku",
+        "Anđeo u zvoniku/I.",
+        "Anđeo u zvoniku/II.",
+        "Anđeo u zvoniku/III.",
+        "Anđeo u zvoniku/IV.",
+        "Anđeo u zvoniku/V.",
+        "Zmija",
+        "Zmija/I.",
+        "Zmija/II.",
+        "Zmija/III.",
+        "Zmija/IV.",
+        "Zmija/V.",
+        "Zmija/VI.",
+        "Zmija/VII.",
+        "Zmija/VIII."
+      ],
+      "drop": [
+        "\\[\\s*\\d+\\s*\\] ?",
+        "^Kratka priča[^\\n]*\\n"
+      ],
+      "append": "Izvor: Wikizvor (https://hr.wikisource.org/wiki/Priče_s_ostrva,_iz_grada_i_sa_planine). Djelo je u javnom vlasništvu.",
+      "unwrap": true,
+      "replace": [
+        [
+          "^([^\\n]+)\\n\\n(?:[IVX]+\\.\\n\\n)+(?=I\\.\\n)",
+          "\\1\\n\\n"
+        ],
+        [
+          "^I\\.\\n\\nI\\.\\n",
+          "I.\n"
+        ],
+        [
+          "(\\w)- ([a-zčćšžđ])",
+          "\\1\\2"
+        ],
+        [
+          "  +",
+          " "
+        ]
+      ]
+    },
+    {
+      "id": "hr-sarko",
+      "level": "B2",
+      "title": "Šarko",
+      "author": "Vladimir Nazor",
+      "summary": "A dog tells his own life story, from a puppyhood in an old monastery to the road with a band of beggars, in Nazor's novel of 1930.",
+      "url": "https://hr.wikisource.org/wiki/Šarko",
+      "license": "Public domain",
+      "tags": [
+        "novel",
+        "animals",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Šarko/Uvod",
+        "Šarko/I.",
+        "Šarko/II.",
+        "Šarko/III.",
+        "Šarko/IV.",
+        "Šarko/V.",
+        "Šarko/VI.",
+        "Šarko/VII.",
+        "Šarko/VIII.",
+        "Šarko/IX.",
+        "Šarko/X.",
+        "Šarko/XI.",
+        "Šarko/XII.",
+        "Šarko/XIII.",
+        "Šarko/XIV.",
+        "Šarko/XV.",
+        "Šarko/XVI.",
+        "Šarko/XVII.",
+        "Šarko/XVIII.",
+        "Šarko/XIX.",
+        "Šarko/XX."
+      ],
+      "append": "Izvor: Wikizvor (https://hr.wikisource.org/wiki/Šarko). Djelo je u javnom vlasništvu.",
+      "drop": [
+        "^[IVXL]+\\.\\n\\n(?=[IVXL]+\\. \\S)"
+      ],
+      "replace": [
+        [
+          "(\\w)-\\n(\\w)",
+          "\\1\\2"
+        ],
+        [
+          "([^.!?…:«»\\\"\\n])\\n(?=[^\\n])",
+          "\\1 "
+        ],
+        [
+          "([.!?…:«»\\\"])\\n(?=[a-zčćšžđ(,;])",
+          "\\1 "
+        ],
+        [
+          "(?<=[^\\n])\\n(?=[^\\n])",
+          "\n\n"
+        ],
+        [
+          "  +",
+          " "
+        ],
+        [
+          "u stati park",
+          "u stari park"
+        ]
+      ]
+    },
+    {
+      "id": "hr-simunovic-pripovijetke",
+      "level": "B2",
+      "title": "Alkar i druge pripovijetke",
+      "author": "Dinko Šimunović",
+      "summary": "Five stories of village life in the Dalmatian hinterland, among them Alkar, about a young rider in the Sinj tournament, and Duga.",
+      "url": "https://hr.wikisource.org/wiki/Pripovijetke_(Šimunović)",
+      "license": "Public domain",
+      "tags": [
+        "short stories",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Alkar",
+        "Alkar/1",
+        "Alkar/2",
+        "Alkar/3",
+        "Alkar/4",
+        "Alkar/5",
+        "Alkar/6",
+        "Alkar/7",
+        "Duga",
+        "Duga/I.",
+        "Duga/II.",
+        "Duga/III.",
+        "Duga/IV.",
+        "Muljika",
+        "Đerdan",
+        "Đerdan/I.",
+        "Đerdan/II.",
+        "Đerdan/III.",
+        "Đerdan/IV.",
+        "Đerdan/V.",
+        "Đerdan/VI.",
+        "Đerdan/VII.",
+        "Zvijezde",
+        "Zvijezde/I.",
+        "Zvijezde/II.",
+        "Zvijezde/III."
+      ],
+      "append": "Izvor: Wikizvor (https://hr.wikisource.org/wiki/Pripovijetke_(Šimunović)). Djelo je u javnom vlasništvu."
+    },
+    {
+      "id": "hr-tena",
+      "level": "C1",
+      "title": "Tena",
+      "author": "Josip Kozarac",
+      "summary": "The beautiful Slavonian village girl Tena and the soldiers, officers and admirers who change her life, in Kozarac's novella of 1894.",
+      "url": "https://hr.wikisource.org/wiki/Tena",
+      "license": "Public domain",
+      "tags": [
+        "novella",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Tena/I.",
+        "Tena/II.",
+        "Tena/III.",
+        "Tena/IV."
+      ],
+      "append": "Izvor: Wikizvor (https://hr.wikisource.org/wiki/Tena). Djelo je u javnom vlasništvu."
+    },
+    {
+      "id": "hr-prijan-lovro",
+      "level": "C1",
+      "title": "Prijan Lovro",
+      "author": "August Šenoa",
+      "summary": "On a rainy evening at a country house a young widow tells the sad story of the painter Lovro, in Šenoa's novella of 1873.",
+      "url": "https://hr.wikisource.org/wiki/Prijan_Lovro",
+      "license": "Public domain",
+      "tags": [
+        "novella",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Prijan Lovro/Pripovjetka"
+      ],
+      "append": "Izvor: Wikizvor (https://hr.wikisource.org/wiki/Prijan_Lovro). Djelo je u javnom vlasništvu.",
+      "drop": [
+        "\\APripovjetka\\n\\n"
+      ]
+    },
+    {
+      "id": "hr-matos-pripovijetke",
+      "level": "C1",
+      "title": "Pripovijetke",
+      "author": "Antun Gustav Matoš",
+      "summary": "Twelve short stories by Croatia's great modernist, from village tales to strange encounters in Zagreb, Belgrade and Paris.",
+      "url": "https://hr.wikisource.org/wiki/Pripovijetke_(Matoš)",
+      "license": "Public domain",
+      "tags": [
+        "short stories",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Moć savjesti",
+        "Miš",
+        "Camao",
+        "Božićna priča",
+        "Iglasto čeljade",
+        "Lijepa Jelena",
+        "Balkon",
+        "Vrabac",
+        "Ubio!",
+        "Put u ništa",
+        "Strašna oklada",
+        "Klobuk"
+      ],
+      "append": "Izvor: Wikizvor (https://hr.wikisource.org/wiki/Pripovijetke_(Matoš)). Djelo je u javnom vlasništvu.",
+      "drop": [
+        "^Doch merkt' ich mir[^\\n]*\\n\\nWie unbedingt[^\\n]*\\n\\nDie absolute Liebe sei!\\n\\nGoethe\\n"
+      ]
+    },
+    {
+      "id": "hr-zlatarevo-zlato",
+      "level": "C1",
+      "title": "Zlatarevo zlato",
+      "author": "August Šenoa",
+      "summary": "Love and feuds in sixteenth-century Zagreb between the goldsmith's daughter Dora and the nobleman Pavao, in the first great Croatian novel (1871).",
+      "url": "https://hr.wikisource.org/wiki/Zlatarevo_zlato",
+      "license": "Public domain",
+      "tags": [
+        "novel",
+        "history",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Zlatarevo zlato/I",
+        "Zlatarevo zlato/II",
+        "Zlatarevo zlato/III",
+        "Zlatarevo zlato/IV",
+        "Zlatarevo zlato/V",
+        "Zlatarevo zlato/VI",
+        "Zlatarevo zlato/VII",
+        "Zlatarevo zlato/VIII",
+        "Zlatarevo zlato/IX",
+        "Zlatarevo zlato/X",
+        "Zlatarevo zlato/XI",
+        "Zlatarevo zlato/XII",
+        "Zlatarevo zlato/XIII",
+        "Zlatarevo zlato/XIV",
+        "Zlatarevo zlato/XV",
+        "Zlatarevo zlato/XVI",
+        "Zlatarevo zlato/XVII",
+        "Zlatarevo zlato/XVIII",
+        "Zlatarevo zlato/XIX",
+        "Zlatarevo zlato/XX",
+        "Zlatarevo zlato/XXI",
+        "Zlatarevo zlato/XXII",
+        "Zlatarevo zlato/XXIII",
+        "Zlatarevo zlato/XXIV",
+        "Zlatarevo zlato/XXV",
+        "Zlatarevo zlato/XXVI"
+      ],
+      "append": "Izvor: Wikizvor (https://hr.wikisource.org/wiki/Zlatarevo_zlato). Djelo je u javnom vlasništvu."
+    },
+    {
+      "id": "hr-posljednji-stipancici",
+      "level": "C1",
+      "title": "Posljednji Stipančići",
+      "author": "Vjenceslav Novak",
+      "summary": "The decline of an old patrician family in nineteenth-century Senj, told through a strict father, his wife and their children (1899).",
+      "url": "https://hr.wikisource.org/wiki/Posljednji_Stipančići",
+      "license": "Public domain",
+      "tags": [
+        "novel",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Posljednji Stipančići/I",
+        "Posljednji Stipančići/II",
+        "Posljednji Stipančići/III",
+        "Posljednji Stipančići/IV",
+        "Posljednji Stipančići/V",
+        "Posljednji Stipančići/VI",
+        "Posljednji Stipančići/VII",
+        "Posljednji Stipančići/VIII",
+        "Posljednji Stipančići/IX",
+        "Posljednji Stipančići/X",
+        "Posljednji Stipančići/XI",
+        "Posljednji Stipančići/XII",
+        "Posljednji Stipančići/XIII",
+        "Posljednji Stipančići/XIV",
+        "Posljednji Stipančići/XV",
+        "Posljednji Stipančići/XVI"
+      ],
+      "append": "Izvor: Wikizvor (https://hr.wikisource.org/wiki/Posljednji_Stipančići). Djelo je u javnom vlasništvu."
+    },
+    {
+      "id": "hr-pod-starim-krovovima",
+      "level": "C1",
+      "title": "Pod starim krovovima",
+      "author": "Ksaver Šandor Gjalski",
+      "summary": "Stories of the old Croatian country gentry in their manor houses of the Zagorje, from Gjalski's collection of 1886.",
+      "url": "https://hr.wikisource.org/wiki/Pod_starim_krovovima",
+      "license": "Public domain",
+      "tags": [
+        "short stories",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Pod starim krovovima/Illustrissimus Battorych",
+        "Pod starim krovovima/Perillustris ac generosus Cintek",
+        "Pod starim krovovima/Na Badnjak",
+        "Pod starim krovovima/Na groblju"
+      ],
+      "append": "Izvor: Wikizvor (https://hr.wikisource.org/wiki/Pod_starim_krovovima). Djelo je u javnom vlasništvu."
+    },
+    {
+      "id": "hr-u-registraturi",
+      "level": "C2",
+      "title": "U registraturi",
+      "author": "Ante Kovačić",
+      "summary": "The first part of Kovačić's novel of 1888: the peasant boy Ivica Kičmanović leaves his village to be schooled in town.",
+      "url": "https://hr.wikisource.org/wiki/U_registraturi",
+      "license": "Public domain",
+      "tags": [
+        "novel",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "U registraturi/Prvi dio"
+      ],
+      "append": "Izvor: Wikizvor (https://hr.wikisource.org/wiki/U_registraturi). Djelo je u javnom vlasništvu.",
+      "replace": [
+        [
+          "što \\n?m fali",
+          "što im fali"
+        ],
+        [
+          "^Prvi dio\\n\\n",
+          ""
+        ]
+      ]
+    }
+  ]
+}

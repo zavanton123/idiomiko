@@ -230,6 +230,14 @@ object BookPacks {
             downloadSize = 777_746,
         ),
         BookPack(
+            id = "books-hr",
+            languageCode = "hr",
+            title = "Croatian",
+            summary = "Classic Croatian texts from B1 to C2: Brlić-Mažuranić's Hlapić and fairy tales, Wikipedia reads on Croatia, and the stories and novels of Nazor, Šenoa, Matoš, Kozarac, Novak and Kovačić.",
+            url = "$BASE_URL/books-hr.sqlite.gzip",
+            downloadSize = 1_247_918,
+        ),
+        BookPack(
             id = "books-hu",
             languageCode = "hu",
             title = "Hungarian",
