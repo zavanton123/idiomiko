@@ -1,0 +1,1403 @@
+{
+  "language": "sw",
+  "books": [
+    {
+      "id": "sw-storyweaver",
+      "level": "A1",
+      "title": "Hadithi fupi za picha",
+      "author": "StoryWeaver",
+      "summary": "Eight short picture-book stories from StoryWeaver: a red ball, a fat king and his thin dog, a lost hat and the moon, the wind, and a crybaby crocodile who saves his friends.",
+      "url": "https://storyweaver.org.in/",
+      "license": "CC BY 4.0",
+      "tags": [
+        "children",
+        "story"
+      ],
+      "source": "storyweaver",
+      "files": [
+        "ae41601971f392c1c52b8f65b269979d",
+        "71835909c0246f3ab510be4e0c5a8dff",
+        "280d73c78dc2efd8c45d23d73d710bac",
+        "077b7bf62b52eb2e07c1f8dbb2b7fd07",
+        "02e1a8c9103bf34deffabd639b37a6b6",
+        "3b26c700885e143868be0722bec1c82c",
+        "c7c875bee6c84d653f0584f2afd4da71",
+        "1b8cca3507d41cec103bf4fc08cb579b"
+      ],
+      "drop": [
+        "^Disclaimer: .*\\n?",
+        "^This story: .*\\n?",
+        "^(Cover page|Page \\d+): .*\\n?",
+        "^Some rights reserved\\..*\\n?",
+        "^This is a Level \\d book.*\\n?",
+        "^(Story|Images?|Illustration) Attributions?:.*\\n?",
+        "^Other Credits:.*\\n?",
+        "^[^\\n]*\\(Kiswahili\\)\\n\\n[^\\n]*\\n?"
+      ],
+      "replace": [
+        [
+          "(\\A|\\)\\n\\n)([^\\n]*?(\\S[^\\n]{0,30}))\\n\\n\\3\\n\\n",
+          "\\1\\2\\n\\n"
+        ],
+        [
+          "^Bunty na Bubbly Bunty anapenda",
+          "Bunty anapenda"
+        ],
+        [
+          "mkumbwa",
+          "mkubwa"
+        ],
+        [
+          "mwenkundu",
+          "mwekundu"
+        ],
+        [
+          "Ayanae",
+          "Ayanda"
+        ],
+        [
+          "nyekundi iliyong’ara mano",
+          "nyekundu iliyong’aa mno"
+        ],
+        [
+          "akillia",
+          "akilia"
+        ],
+        [
+          "\\u200b",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": "sw-hadithi-za-mwanzo",
+      "level": "A1",
+      "title": "Hadithi za mwanzo",
+      "summary": "Forty very short African tales for first readers from the African Storybook: clever Hare, greedy Hyena, Anansi the spider, the crocodile and the monkey, and how animals got their legs.",
+      "tags": [
+        "children",
+        "fables",
+        "animals"
+      ],
+      "text_urls": [
+        "https://www.africanstorybook.org/newviewer/index.php?id=20069&bt=1",
+        "https://www.africanstorybook.org/newviewer/index.php?id=21154&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=22000&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=21129&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=20434&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=20437&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=18289&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=21838&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=20439&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=21152&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=21841&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=22004&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=15608&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=21815&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=21999&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=12602&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=21151&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=21124&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=21997&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=21150&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=21842&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=21814&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=21994&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=21127&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=33291&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=20374&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=18342&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=15610&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=21134&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=21138&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=21141&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=2355&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=15615&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=21059&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=22002&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=21130&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=21074&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=20438&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=21995&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=21148&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=21075&bt=3"
+      ],
+      "url": "https://www.africanstorybook.org/",
+      "license": "CC BY 4.0",
+      "author": "African Storybook",
+      "source": "url",
+      "format": "html",
+      "drop": [
+        "^\\d{1,2}\\n"
+      ],
+      "replace": [
+        [
+          "â€œ",
+          "“"
+        ],
+        [
+          "â€\\x9d",
+          "”"
+        ],
+        [
+          "â€¦",
+          "…"
+        ],
+        [
+          "â€™",
+          "’"
+        ],
+        [
+          "â€˜",
+          "‘"
+        ],
+        [
+          "â€“",
+          "–"
+        ],
+        [
+          "â€”",
+          "—"
+        ],
+        [
+          "áº¸",
+          "Ẹ"
+        ],
+        [
+          "áº¹",
+          "ẹ"
+        ],
+        [
+          "áˆ°",
+          "ሰ"
+        ],
+        [
+          "áˆˆ",
+          "ለ"
+        ],
+        [
+          "áˆ™",
+          "ሙ"
+        ],
+        [
+          "áŠ•",
+          "ን"
+        ],
+        [
+          "áŒ\\x8d",
+          "ግ"
+        ],
+        [
+          "á‹°",
+          "ደ"
+        ],
+        [
+          "á‹\\xad",
+          "ይ"
+        ],
+        [
+          "áŒˆ",
+          "ገ"
+        ],
+        [
+          "áŠ£",
+          "ኣ"
+        ],
+        [
+          "áˆ\\x9d",
+          "ም"
+        ],
+        [
+          "áˆ‹",
+          "ላ"
+        ],
+        [
+          "áŠ½",
+          "ኽ"
+        ],
+        [
+          "áˆ˜",
+          "መ"
+        ],
+        [
+          "áˆ…",
+          "ህ"
+        ],
+        [
+          "á‰°",
+          "ተ"
+        ],
+        [
+          "áŠ¹",
+          "ኹ"
+        ],
+        [
+          "áˆ‰",
+          "ሉ"
+        ],
+        [
+          "á‹›",
+          "ዛ"
+        ],
+        [
+          "á‹\\x8d",
+          "ው"
+        ],
+        [
+          "Ã¡",
+          "á"
+        ],
+        [
+          "Ã©",
+          "é"
+        ],
+        [
+          "Ã³",
+          "ó"
+        ],
+        [
+          "Ã¶",
+          "ö"
+        ],
+        [
+          "Ãƒ",
+          "Ã"
+        ],
+        [
+          "Â",
+          ""
+        ],
+        [
+          "Document\\n\\nPlease view the book\\nin landscape mode\\.\\n\\n([^\\n]+)\\n\\n(?:[^\\n]+\\n\\n){0,4}?Kiswahili\\n\\n",
+          "\\1\\n\\n"
+        ],
+        [
+          "You are free to download[^\\n]*\\n\\n[^\\n]*\\n\\nAuthor - ",
+          "(African Storybook, CC BY 4.0: "
+        ],
+        [
+          "^Illustration - *\\n",
+          ""
+        ],
+        [
+          "\\nTranslation - ([^\\n]*)",
+          ", tafsiri: \\1"
+        ],
+        [
+          "\\nAdaptation - ([^\\n]*)",
+          ", kimetoholewa na \\1"
+        ],
+        [
+          "\\nIllustration - ([^\\n]*)",
+          "; michoro: \\1"
+        ],
+        [
+          "\\nLanguage - [^\\n]*\\nLevel - [^\\n]*\\n\\n©[^\\n]*\\nCreative Commons: Attribution 4\\.0\\nSource [^\\n]*\\nOriginal source[^\\n]*",
+          ")"
+        ],
+        [
+          "[ \\t]+\\n",
+          "\\n"
+        ],
+        [
+          "  +",
+          " "
+        ]
+      ],
+      "append": "Chanzo: African Storybook (https://www.africanstorybook.org), leseni CC BY 4.0."
+    },
+    {
+      "id": "sw-hadithi-za-sentensi",
+      "level": "A2",
+      "title": "Hadithi za sentensi fupi",
+      "summary": "Short African children's stories told in simple sentences, from the African Storybook: a big blue bus, a curious baby elephant, a brave girl, Wangari Maathai and many clever animals.",
+      "tags": [
+        "children",
+        "story",
+        "animals"
+      ],
+      "text_urls": [
+        "https://www.africanstorybook.org/newviewer/index.php?id=12925&bt=1",
+        "https://www.africanstorybook.org/newviewer/index.php?id=12428&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=22084&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=8040&bt=1",
+        "https://www.africanstorybook.org/newviewer/index.php?id=16587&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=8706&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=22536&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=17031&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=19360&bt=2",
+        "https://www.africanstorybook.org/newviewer/index.php?id=22087&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=19404&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=17596&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=21635&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=19401&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=22085&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=7618&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=12689&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=19358&bt=2",
+        "https://www.africanstorybook.org/newviewer/index.php?id=1176&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=15712&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=8877&bt=1",
+        "https://www.africanstorybook.org/newviewer/index.php?id=22083&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=23107&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=8712&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=8707&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=17533&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=9480&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=16210&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=19354&bt=2",
+        "https://www.africanstorybook.org/newviewer/index.php?id=2505&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=34075&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=32598&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=50962&bt=3"
+      ],
+      "url": "https://www.africanstorybook.org/",
+      "license": "CC BY 4.0",
+      "author": "African Storybook",
+      "source": "url",
+      "format": "html",
+      "drop": [
+        "^\\d{1,2}\\n"
+      ],
+      "replace": [
+        [
+          "â€œ",
+          "“"
+        ],
+        [
+          "â€\\x9d",
+          "”"
+        ],
+        [
+          "â€¦",
+          "…"
+        ],
+        [
+          "â€™",
+          "’"
+        ],
+        [
+          "â€˜",
+          "‘"
+        ],
+        [
+          "â€“",
+          "–"
+        ],
+        [
+          "â€”",
+          "—"
+        ],
+        [
+          "áº¸",
+          "Ẹ"
+        ],
+        [
+          "áº¹",
+          "ẹ"
+        ],
+        [
+          "áˆ°",
+          "ሰ"
+        ],
+        [
+          "áˆˆ",
+          "ለ"
+        ],
+        [
+          "áˆ™",
+          "ሙ"
+        ],
+        [
+          "áŠ•",
+          "ን"
+        ],
+        [
+          "áŒ\\x8d",
+          "ግ"
+        ],
+        [
+          "á‹°",
+          "ደ"
+        ],
+        [
+          "á‹\\xad",
+          "ይ"
+        ],
+        [
+          "áŒˆ",
+          "ገ"
+        ],
+        [
+          "áŠ£",
+          "ኣ"
+        ],
+        [
+          "áˆ\\x9d",
+          "ም"
+        ],
+        [
+          "áˆ‹",
+          "ላ"
+        ],
+        [
+          "áŠ½",
+          "ኽ"
+        ],
+        [
+          "áˆ˜",
+          "መ"
+        ],
+        [
+          "áˆ…",
+          "ህ"
+        ],
+        [
+          "á‰°",
+          "ተ"
+        ],
+        [
+          "áŠ¹",
+          "ኹ"
+        ],
+        [
+          "áˆ‰",
+          "ሉ"
+        ],
+        [
+          "á‹›",
+          "ዛ"
+        ],
+        [
+          "á‹\\x8d",
+          "ው"
+        ],
+        [
+          "Ã¡",
+          "á"
+        ],
+        [
+          "Ã©",
+          "é"
+        ],
+        [
+          "Ã³",
+          "ó"
+        ],
+        [
+          "Ã¶",
+          "ö"
+        ],
+        [
+          "Ãƒ",
+          "Ã"
+        ],
+        [
+          "Â",
+          ""
+        ],
+        [
+          "Document\\n\\nPlease view the book\\nin landscape mode\\.\\n\\n([^\\n]+)\\n\\n(?:[^\\n]+\\n\\n){0,4}?Kiswahili\\n\\n",
+          "\\1\\n\\n"
+        ],
+        [
+          "You are free to download[^\\n]*\\n\\n[^\\n]*\\n\\nAuthor - ",
+          "(African Storybook, CC BY 4.0: "
+        ],
+        [
+          "^Illustration - *\\n",
+          ""
+        ],
+        [
+          "\\nTranslation - ([^\\n]*)",
+          ", tafsiri: \\1"
+        ],
+        [
+          "\\nAdaptation - ([^\\n]*)",
+          ", kimetoholewa na \\1"
+        ],
+        [
+          "\\nIllustration - ([^\\n]*)",
+          "; michoro: \\1"
+        ],
+        [
+          "\\nLanguage - [^\\n]*\\nLevel - [^\\n]*\\n\\n©[^\\n]*\\nCreative Commons: Attribution 4\\.0\\nSource [^\\n]*\\nOriginal source[^\\n]*",
+          ")"
+        ],
+        [
+          "[ \\t]+\\n",
+          "\\n"
+        ],
+        [
+          "  +",
+          " "
+        ]
+      ],
+      "append": "Chanzo: African Storybook (https://www.africanstorybook.org), leseni CC BY 4.0."
+    },
+    {
+      "id": "sw-hadithi-za-aya",
+      "level": "A2",
+      "title": "Hadithi za aya za kwanza",
+      "summary": "African folk tales and children's stories a paragraph per page, from the African Storybook: Hyena and Tortoise, the three boxes of treasure, the man who grew feathers and the blind boy who sang.",
+      "tags": [
+        "children",
+        "fables",
+        "story"
+      ],
+      "text_urls": [
+        "https://www.africanstorybook.org/newviewer/index.php?id=22806&bt=1",
+        "https://www.africanstorybook.org/newviewer/index.php?id=19094&bt=1",
+        "https://www.africanstorybook.org/newviewer/index.php?id=15613&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=15866&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=12609&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=22081&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=7280&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=18804&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=23035&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=34488&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=22462&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=15611&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=22059&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=22079&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=7860&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=18419&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=16341&bt=2",
+        "https://www.africanstorybook.org/newviewer/index.php?id=14812&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=19400&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=22068&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=15863&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=19092&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=12653&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=22530&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=15616&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=17937&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=13243&bt=1",
+        "https://www.africanstorybook.org/newviewer/index.php?id=51941&bt=1",
+        "https://www.africanstorybook.org/newviewer/index.php?id=13092&bt=1",
+        "https://www.africanstorybook.org/newviewer/index.php?id=22531&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=14412&bt=3"
+      ],
+      "url": "https://www.africanstorybook.org/",
+      "license": "CC BY 4.0",
+      "author": "African Storybook",
+      "source": "url",
+      "format": "html",
+      "drop": [
+        "^\\d{1,2}\\n"
+      ],
+      "replace": [
+        [
+          "â€œ",
+          "“"
+        ],
+        [
+          "â€\\x9d",
+          "”"
+        ],
+        [
+          "â€¦",
+          "…"
+        ],
+        [
+          "â€™",
+          "’"
+        ],
+        [
+          "â€˜",
+          "‘"
+        ],
+        [
+          "â€“",
+          "–"
+        ],
+        [
+          "â€”",
+          "—"
+        ],
+        [
+          "áº¸",
+          "Ẹ"
+        ],
+        [
+          "áº¹",
+          "ẹ"
+        ],
+        [
+          "áˆ°",
+          "ሰ"
+        ],
+        [
+          "áˆˆ",
+          "ለ"
+        ],
+        [
+          "áˆ™",
+          "ሙ"
+        ],
+        [
+          "áŠ•",
+          "ን"
+        ],
+        [
+          "áŒ\\x8d",
+          "ግ"
+        ],
+        [
+          "á‹°",
+          "ደ"
+        ],
+        [
+          "á‹\\xad",
+          "ይ"
+        ],
+        [
+          "áŒˆ",
+          "ገ"
+        ],
+        [
+          "áŠ£",
+          "ኣ"
+        ],
+        [
+          "áˆ\\x9d",
+          "ም"
+        ],
+        [
+          "áˆ‹",
+          "ላ"
+        ],
+        [
+          "áŠ½",
+          "ኽ"
+        ],
+        [
+          "áˆ˜",
+          "መ"
+        ],
+        [
+          "áˆ…",
+          "ህ"
+        ],
+        [
+          "á‰°",
+          "ተ"
+        ],
+        [
+          "áŠ¹",
+          "ኹ"
+        ],
+        [
+          "áˆ‰",
+          "ሉ"
+        ],
+        [
+          "á‹›",
+          "ዛ"
+        ],
+        [
+          "á‹\\x8d",
+          "ው"
+        ],
+        [
+          "Ã¡",
+          "á"
+        ],
+        [
+          "Ã©",
+          "é"
+        ],
+        [
+          "Ã³",
+          "ó"
+        ],
+        [
+          "Ã¶",
+          "ö"
+        ],
+        [
+          "Ãƒ",
+          "Ã"
+        ],
+        [
+          "Â",
+          ""
+        ],
+        [
+          "Document\\n\\nPlease view the book\\nin landscape mode\\.\\n\\n([^\\n]+)\\n\\n(?:[^\\n]+\\n\\n){0,4}?Kiswahili\\n\\n",
+          "\\1\\n\\n"
+        ],
+        [
+          "You are free to download[^\\n]*\\n\\n[^\\n]*\\n\\nAuthor - ",
+          "(African Storybook, CC BY 4.0: "
+        ],
+        [
+          "^Illustration - *\\n",
+          ""
+        ],
+        [
+          "\\nTranslation - ([^\\n]*)",
+          ", tafsiri: \\1"
+        ],
+        [
+          "\\nAdaptation - ([^\\n]*)",
+          ", kimetoholewa na \\1"
+        ],
+        [
+          "\\nIllustration - ([^\\n]*)",
+          "; michoro: \\1"
+        ],
+        [
+          "\\nLanguage - [^\\n]*\\nLevel - [^\\n]*\\n\\n©[^\\n]*\\nCreative Commons: Attribution 4\\.0\\nSource [^\\n]*\\nOriginal source[^\\n]*",
+          ")"
+        ],
+        [
+          "[ \\t]+\\n",
+          "\\n"
+        ],
+        [
+          "  +",
+          " "
+        ]
+      ],
+      "append": "Chanzo: African Storybook (https://www.africanstorybook.org), leseni CC BY 4.0."
+    },
+    {
+      "id": "sw-hadithi-ndefu",
+      "level": "B1",
+      "title": "Hadithi ndefu za Kiafrika",
+      "summary": "Longer African folk tales and true stories from the African Storybook: Anansi and the pot of wisdom, the talking bag, the forest of snakes, the seven suns, Miriam Makeba and a trip to Mombasa.",
+      "tags": [
+        "fairy tales",
+        "fables",
+        "story"
+      ],
+      "text_urls": [
+        "https://www.africanstorybook.org/newviewer/index.php?id=2234&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=21610&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=12899&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=35322&bt=2",
+        "https://www.africanstorybook.org/newviewer/index.php?id=8698&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=22532&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=3127&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=15938&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=15937&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=22043&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=3140&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=2530&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=13309&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=2340&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=12600&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=22061&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=7874&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=22049&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=12687&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=2634&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=3159&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=2987&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=2397&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=12699&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=3083&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=24748&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=36572&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=9684&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=36060&bt=1",
+        "https://www.africanstorybook.org/newviewer/index.php?id=36801&bt=1"
+      ],
+      "url": "https://www.africanstorybook.org/",
+      "license": "CC BY 4.0",
+      "author": "African Storybook",
+      "source": "url",
+      "format": "html",
+      "drop": [
+        "^\\d{1,2}\\n"
+      ],
+      "replace": [
+        [
+          "â€œ",
+          "“"
+        ],
+        [
+          "â€\\x9d",
+          "”"
+        ],
+        [
+          "â€¦",
+          "…"
+        ],
+        [
+          "â€™",
+          "’"
+        ],
+        [
+          "â€˜",
+          "‘"
+        ],
+        [
+          "â€“",
+          "–"
+        ],
+        [
+          "â€”",
+          "—"
+        ],
+        [
+          "áº¸",
+          "Ẹ"
+        ],
+        [
+          "áº¹",
+          "ẹ"
+        ],
+        [
+          "áˆ°",
+          "ሰ"
+        ],
+        [
+          "áˆˆ",
+          "ለ"
+        ],
+        [
+          "áˆ™",
+          "ሙ"
+        ],
+        [
+          "áŠ•",
+          "ን"
+        ],
+        [
+          "áŒ\\x8d",
+          "ግ"
+        ],
+        [
+          "á‹°",
+          "ደ"
+        ],
+        [
+          "á‹\\xad",
+          "ይ"
+        ],
+        [
+          "áŒˆ",
+          "ገ"
+        ],
+        [
+          "áŠ£",
+          "ኣ"
+        ],
+        [
+          "áˆ\\x9d",
+          "ም"
+        ],
+        [
+          "áˆ‹",
+          "ላ"
+        ],
+        [
+          "áŠ½",
+          "ኽ"
+        ],
+        [
+          "áˆ˜",
+          "መ"
+        ],
+        [
+          "áˆ…",
+          "ህ"
+        ],
+        [
+          "á‰°",
+          "ተ"
+        ],
+        [
+          "áŠ¹",
+          "ኹ"
+        ],
+        [
+          "áˆ‰",
+          "ሉ"
+        ],
+        [
+          "á‹›",
+          "ዛ"
+        ],
+        [
+          "á‹\\x8d",
+          "ው"
+        ],
+        [
+          "Ã¡",
+          "á"
+        ],
+        [
+          "Ã©",
+          "é"
+        ],
+        [
+          "Ã³",
+          "ó"
+        ],
+        [
+          "Ã¶",
+          "ö"
+        ],
+        [
+          "Ãƒ",
+          "Ã"
+        ],
+        [
+          "Â",
+          ""
+        ],
+        [
+          "Document\\n\\nPlease view the book\\nin landscape mode\\.\\n\\n([^\\n]+)\\n\\n(?:[^\\n]+\\n\\n){0,4}?Kiswahili\\n\\n",
+          "\\1\\n\\n"
+        ],
+        [
+          "You are free to download[^\\n]*\\n\\n[^\\n]*\\n\\nAuthor - ",
+          "(African Storybook, CC BY 4.0: "
+        ],
+        [
+          "^Illustration - *\\n",
+          ""
+        ],
+        [
+          "\\nTranslation - ([^\\n]*)",
+          ", tafsiri: \\1"
+        ],
+        [
+          "\\nAdaptation - ([^\\n]*)",
+          ", kimetoholewa na \\1"
+        ],
+        [
+          "\\nIllustration - ([^\\n]*)",
+          "; michoro: \\1"
+        ],
+        [
+          "\\nLanguage - [^\\n]*\\nLevel - [^\\n]*\\n\\n©[^\\n]*\\nCreative Commons: Attribution 4\\.0\\nSource [^\\n]*\\nOriginal source[^\\n]*",
+          ")"
+        ],
+        [
+          "[ \\t]+\\n",
+          "\\n"
+        ],
+        [
+          "  +",
+          " "
+        ]
+      ],
+      "append": "Chanzo: African Storybook (https://www.africanstorybook.org), leseni CC BY 4.0."
+    },
+    {
+      "id": "sw-hadithi-za-kusoma",
+      "level": "B1",
+      "title": "Hadithi za kusoma kwa sauti",
+      "summary": "Read-aloud African stories from the African Storybook: Anansi's tricks, the foolish judge, a kidnapping, the bird who took revenge, Mwalimu Goso and a portrait of Tanzania.",
+      "tags": [
+        "fairy tales",
+        "story",
+        "animals"
+      ],
+      "text_urls": [
+        "https://www.africanstorybook.org/newviewer/index.php?id=1978&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=2310&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=1017&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=2305&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=10372&bt=2",
+        "https://www.africanstorybook.org/newviewer/index.php?id=17135&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=19386&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=50099&bt=2",
+        "https://www.africanstorybook.org/newviewer/index.php?id=15934&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=2069&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=22088&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=8431&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=7881&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=19387&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=7158&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=8073&bt=1",
+        "https://www.africanstorybook.org/newviewer/index.php?id=19600&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=2344&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=21621&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=2197&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=39880&bt=1",
+        "https://www.africanstorybook.org/newviewer/index.php?id=23110&bt=1",
+        "https://www.africanstorybook.org/newviewer/index.php?id=22533&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=19384&bt=3"
+      ],
+      "url": "https://www.africanstorybook.org/",
+      "license": "CC BY 4.0",
+      "author": "African Storybook",
+      "source": "url",
+      "format": "html",
+      "drop": [
+        "^\\d{1,2}\\n"
+      ],
+      "replace": [
+        [
+          "â€œ",
+          "“"
+        ],
+        [
+          "â€\\x9d",
+          "”"
+        ],
+        [
+          "â€¦",
+          "…"
+        ],
+        [
+          "â€™",
+          "’"
+        ],
+        [
+          "â€˜",
+          "‘"
+        ],
+        [
+          "â€“",
+          "–"
+        ],
+        [
+          "â€”",
+          "—"
+        ],
+        [
+          "áº¸",
+          "Ẹ"
+        ],
+        [
+          "áº¹",
+          "ẹ"
+        ],
+        [
+          "áˆ°",
+          "ሰ"
+        ],
+        [
+          "áˆˆ",
+          "ለ"
+        ],
+        [
+          "áˆ™",
+          "ሙ"
+        ],
+        [
+          "áŠ•",
+          "ን"
+        ],
+        [
+          "áŒ\\x8d",
+          "ግ"
+        ],
+        [
+          "á‹°",
+          "ደ"
+        ],
+        [
+          "á‹\\xad",
+          "ይ"
+        ],
+        [
+          "áŒˆ",
+          "ገ"
+        ],
+        [
+          "áŠ£",
+          "ኣ"
+        ],
+        [
+          "áˆ\\x9d",
+          "ም"
+        ],
+        [
+          "áˆ‹",
+          "ላ"
+        ],
+        [
+          "áŠ½",
+          "ኽ"
+        ],
+        [
+          "áˆ˜",
+          "መ"
+        ],
+        [
+          "áˆ…",
+          "ህ"
+        ],
+        [
+          "á‰°",
+          "ተ"
+        ],
+        [
+          "áŠ¹",
+          "ኹ"
+        ],
+        [
+          "áˆ‰",
+          "ሉ"
+        ],
+        [
+          "á‹›",
+          "ዛ"
+        ],
+        [
+          "á‹\\x8d",
+          "ው"
+        ],
+        [
+          "Ã¡",
+          "á"
+        ],
+        [
+          "Ã©",
+          "é"
+        ],
+        [
+          "Ã³",
+          "ó"
+        ],
+        [
+          "Ã¶",
+          "ö"
+        ],
+        [
+          "Ãƒ",
+          "Ã"
+        ],
+        [
+          "Â",
+          ""
+        ],
+        [
+          "Document\\n\\nPlease view the book\\nin landscape mode\\.\\n\\n([^\\n]+)\\n\\n(?:[^\\n]+\\n\\n){0,4}?Kiswahili\\n\\n",
+          "\\1\\n\\n"
+        ],
+        [
+          "You are free to download[^\\n]*\\n\\n[^\\n]*\\n\\nAuthor - ",
+          "(African Storybook, CC BY 4.0: "
+        ],
+        [
+          "^Illustration - *\\n",
+          ""
+        ],
+        [
+          "\\nTranslation - ([^\\n]*)",
+          ", tafsiri: \\1"
+        ],
+        [
+          "\\nAdaptation - ([^\\n]*)",
+          ", kimetoholewa na \\1"
+        ],
+        [
+          "\\nIllustration - ([^\\n]*)",
+          "; michoro: \\1"
+        ],
+        [
+          "\\nLanguage - [^\\n]*\\nLevel - [^\\n]*\\n\\n©[^\\n]*\\nCreative Commons: Attribution 4\\.0\\nSource [^\\n]*\\nOriginal source[^\\n]*",
+          ")"
+        ],
+        [
+          "[ \\t]+\\n",
+          "\\n"
+        ],
+        [
+          "  +",
+          " "
+        ]
+      ],
+      "append": "Chanzo: African Storybook (https://www.africanstorybook.org), leseni CC BY 4.0."
+    },
+    {
+      "id": "sw-afrika-mashariki",
+      "level": "B1",
+      "title": "Afrika Mashariki kwa makala",
+      "author": "Wikipedia",
+      "summary": "Encyclopedia introductions from the Swahili Wikipedia on East Africa: Tanzania, Kenya and Zanzibar, Swahili itself, Kilimanjaro and Lake Victoria, the Maasai, ugali and pilau, taarab and Bongo Flava, Nyerere and Wangari Maathai.",
+      "url": "https://sw.wikipedia.org/",
+      "license": "CC BY-SA 4.0",
+      "tags": [
+        "culture",
+        "travel",
+        "history",
+        "nature"
+      ],
+      "source": "wikipedia",
+      "pages": [
+        "Afrika ya Mashariki",
+        "Tanzania",
+        "Kenya",
+        "Uganda",
+        "Kiswahili",
+        "Zanzibar",
+        "Mji Mkongwe",
+        "Pemba (kisiwa)",
+        "Dar es Salaam",
+        "Nairobi",
+        "Mombasa",
+        "Lamu",
+        "Kilwa Kisiwani",
+        "Kilimanjaro (volkeno)",
+        "Mlima Kenya",
+        "Ziwa Viktoria",
+        "Tanganyika (ziwa)",
+        "Bahari ya Hindi",
+        "Nile",
+        "Wamasai",
+        "Ugali",
+        "Pilau",
+        "Chai",
+        "Taarab",
+        "Bongo Flava",
+        "Julius Nyerere",
+        "Wangari Maathai",
+        "Simba",
+        "Ndovu",
+        "Twiga",
+        "Mbuyu"
+      ],
+      "drop": [
+        "^(?:Kwa (?:matumizi mengine|maana tofauti)|Makala hii inahusu)[^\\n]*\\n"
+      ],
+      "replace": [
+        [
+          "^Pemba \\(kisiwa\\)$",
+          "Pemba"
+        ],
+        [
+          "^Kilimanjaro \\(volkeno\\)$",
+          "Kilimanjaro"
+        ],
+        [
+          "^Tanganyika \\(ziwa\\)$",
+          "Ziwa Tanganyika"
+        ],
+        [
+          "^Nile$",
+          "Mto Nile"
+        ],
+        [
+          " \\(pia: Naili; kwa Kiarabu: [^)]*\\)",
+          " (pia: Naili)"
+        ],
+        [
+          " +\\.",
+          "."
+        ],
+        [
+          " +,",
+          ","
+        ],
+        [
+          "\\.\\s*,",
+          ","
+        ],
+        [
+          ",\\s*\\.",
+          "."
+        ],
+        [
+          "\\(\\s*\\)",
+          ""
+        ],
+        [
+          "  +",
+          " "
+        ]
+      ],
+      "append": "Chanzo: Wikipedia, kamusi elezo huru (https://sw.wikipedia.org/), utangulizi wa makala zilizotajwa, leseni CC BY-SA 4.0."
+    },
+    {
+      "id": "sw-hadithi-za-unguja",
+      "level": "B2",
+      "title": "Hadithi za Unguja",
+      "summary": "Folk tales told in Zanzibar in the 1860s: Hare and Lion, the monkey and the shark, the trickster and the porter, Mwalimu Goso, and the legend of the hero-poet Liongo.",
+      "tags": [
+        "fairy tales",
+        "fables",
+        "animals",
+        "classic"
+      ],
+      "pages": [
+        "Swahili Tales/Sungura na simba",
+        "Swahili Tales/Kititi, na fisi, na simba",
+        "Swahili Tales/Nyani, na simba, na nyoka",
+        "Swahili Tales/Kisa cha mwewe na kunguru",
+        "Swahili Tales/Kisa cha punda wa dobi",
+        "Swahili Tales/Mwalimu Goso",
+        "Swahili Tales/Mtu ayari na hamali",
+        "Swahili Tales/Kisa cha Kihindi",
+        "Swahili Tales/Pepo aliyedanganywa na mtoto wa sultani",
+        "Swahili Tales/Ao rathi, ao mali",
+        "Swahili Tales/Uza ghali, si uza rakhisi",
+        "Swahili Tales/Hadithi ya Liongo"
+      ],
+      "author": "Edward Steere (mkusanyaji)",
+      "url": "https://wikisource.org/wiki/Swahili_Tales",
+      "license": "Public domain",
+      "source": "wikisource",
+      "site": "wikisource.org",
+      "replace": [
+        [
+          "^([^\\n]+)\\n\\n[^\\na-z]+\\.?\\n",
+          "\\1\\n"
+        ]
+      ],
+      "append": "Chanzo: Wikisource (https://wikisource.org/wiki/Swahili_Tales), kutoka kitabu cha Edward Steere «Swahili Tales» (London, 1870). Kazi hii iko katika uwanja wa umma."
+    },
+    {
+      "id": "sw-sultani-majinuni",
+      "level": "C1",
+      "title": "Sultani Majinuni na hadithi nyingine",
+      "summary": "Three long Zanzibar tales of the 1860s in the manner of the Arabian Nights: the mad Sultan, Mohammadi the idle, and Hassibu Karim ad-Din and the Sultan of the snakes.",
+      "tags": [
+        "fairy tales",
+        "classic",
+        "adventure"
+      ],
+      "pages": [
+        "Swahili Tales/Sultani Majinuni",
+        "Swahili Tales/Hekaya ya Mohammadi Mtepetevu",
+        "Swahili Tales/Kisa cha Hassibu karim ad dini na Sultani wa nyoka"
+      ],
+      "author": "Edward Steere (mkusanyaji)",
+      "url": "https://wikisource.org/wiki/Swahili_Tales",
+      "license": "Public domain",
+      "source": "wikisource",
+      "site": "wikisource.org",
+      "replace": [
+        [
+          "^([^\\n]+)\\n\\n[^\\na-z]+\\.?\\n",
+          "\\1\\n"
+        ]
+      ],
+      "append": "Chanzo: Wikisource (https://wikisource.org/wiki/Swahili_Tales), kutoka kitabu cha Edward Steere «Swahili Tales» (London, 1870). Kazi hii iko katika uwanja wa umma."
+    },
+    {
+      "id": "sw-sultani-darai",
+      "level": "C1",
+      "title": "Sultani Darai",
+      "summary": "The longest of the Zanzibar folk tales collected in the 1860s: a poor man rescued by a clever gazelle who wins him a palace and a princess, and his ingratitude.",
+      "tags": [
+        "fairy tales",
+        "animals",
+        "classic"
+      ],
+      "pages": [
+        "Swahili Tales/Sultani Darai"
+      ],
+      "author": "Edward Steere (mkusanyaji)",
+      "url": "https://wikisource.org/wiki/Swahili_Tales",
+      "license": "Public domain",
+      "source": "wikisource",
+      "site": "wikisource.org",
+      "replace": [
+        [
+          "^([^\\n]+)\\n\\n[^\\na-z]+\\.?\\n",
+          "\\1\\n"
+        ]
+      ],
+      "append": "Chanzo: Wikisource (https://wikisource.org/wiki/Swahili_Tales), kutoka kitabu cha Edward Steere «Swahili Tales» (London, 1870). Kazi hii iko katika uwanja wa umma."
+    }
+  ]
+}

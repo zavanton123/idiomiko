@@ -502,6 +502,14 @@ object BookPacks {
             downloadSize = 836_984,
         ),
         BookPack(
+            id = "books-sw",
+            languageCode = "sw",
+            title = "Swahili",
+            summary = "Authentic Swahili from A1 to C1: African Storybook folk tales and children's stories, Wikipedia reads on East Africa, and the Zanzibar folk tales Edward Steere collected in the 1860s.",
+            url = "$BASE_URL/books-sw.sqlite.gzip",
+            downloadSize = 201_239,
+        ),
+        BookPack(
             id = "books-ta",
             languageCode = "ta",
             title = "Tamil",
