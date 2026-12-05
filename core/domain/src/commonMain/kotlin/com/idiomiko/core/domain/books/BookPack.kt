@@ -462,6 +462,14 @@ object BookPacks {
             downloadSize = 1_346_355,
         ),
         BookPack(
+            id = "books-ps",
+            languageCode = "ps",
+            title = "Pashto",
+            summary = "Authentic texts from A2 to C2: African children's stories in Pashto, Wikipedia reads on Afghan places, culture, nature and history, and the poetry of Rahman Baba and Khushal Khan Khattak.",
+            url = "$BASE_URL/books-ps.sqlite.gzip",
+            downloadSize = 96_835,
+        ),
+        BookPack(
             id = "books-pt",
             languageCode = "pt",
             title = "Portuguese",

@@ -1,0 +1,706 @@
+{
+  "language": "ps",
+  "books": [
+    {
+      "id": "ps-short-stories",
+      "level": "A2",
+      "title": "لنډې کیسې",
+      "author": "African Storybook",
+      "summary": "Fifteen short picture-book stories for children, from a hungry crocodile to a very tall man and a goat that never paid its taxi fare, translated from African Storybook.",
+      "url": "https://global-asp.github.io/storybooks-afghanistan/stories/ps/",
+      "license": "CC BY 3.0",
+      "tags": [
+        "children",
+        "short stories",
+        "animals"
+      ],
+      "source": "url",
+      "format": "text",
+      "text_urls": [
+        "https://raw.githubusercontent.com/global-asp/global-asp/master/ps/0008_%D8%AA%D9%87-%DA%85%D9%87-%DA%A9%D9%88%DB%90%D8%9F.md",
+        "https://raw.githubusercontent.com/global-asp/global-asp/master/ps/0302_%D8%A7%D9%88%D8%B1.md",
+        "https://raw.githubusercontent.com/global-asp/global-asp/master/ps/0156_%D9%88%DA%96%DB%90-%D8%AA%D9%85%D8%B3%D8%A7%D8%AD.md",
+        "https://raw.githubusercontent.com/global-asp/global-asp/master/ps/0087_%D8%B2%D9%85%D8%A7-%D9%84%D9%88%D8%B3%D8%AA%D9%84-%D8%AE%D9%88%DA%9A%DB%90%DA%96%D9%8A.md",
+        "https://raw.githubusercontent.com/global-asp/global-asp/master/ps/0327_%D8%AF-%DA%85%D8%A7%D8%B1%D9%88%DB%8C%D9%88-%D8%B4%D9%85%DB%90%D8%B1%D9%84.md",
+        "https://raw.githubusercontent.com/global-asp/global-asp/master/ps/0001_%DB%8C%D9%88%DA%89%DB%90%D8%B1-%D9%84%D9%88%DA%93-%D8%B3%DA%93%DB%8C.md",
+        "https://raw.githubusercontent.com/global-asp/global-asp/master/ps/0210_%D8%AA%DB%8C%D9%86%DA%AB%DB%8C-%D8%A7%D9%88-%D8%BA%D9%88%D8%A7%DA%AB%D8%A7%D9%86%DB%90.md",
+        "https://raw.githubusercontent.com/global-asp/global-asp/master/ps/0296_%D8%AF-%DA%A9%DB%90%D9%84%D9%88-%D9%BE%D9%84%D9%88%D8%B1%D9%88%D9%86%DA%A9%DB%8C-%D9%BC%D8%A7%D9%85.md",
+        "https://raw.githubusercontent.com/global-asp/global-asp/master/ps/0342_%D8%B3%D8%B2%D8%A7-%D9%88%D8%B1%DA%A9%D9%88%D9%84.md",
+        "https://raw.githubusercontent.com/global-asp/global-asp/master/ps/0095_%D8%B2%D9%85%D8%A7-%DA%9A%D9%87-%D9%86%D8%AC%D9%84%DB%8D-%D8%AF%D9%87.md",
+        "https://raw.githubusercontent.com/global-asp/global-asp/master/ps/0004_%D9%88%D8%B2%D9%87%D8%8C-%D8%B3%D9%BE%DB%8C-%D8%A7%D9%88-%D8%BA%D9%88%D8%A7.md",
+        "https://raw.githubusercontent.com/global-asp/global-asp/master/ps/0337_%D8%AF-%D9%85%D9%88%D9%85-%D9%85%D8%A7%D8%B4%D9%88%D9%85%D8%A7%D9%86.md",
+        "https://raw.githubusercontent.com/global-asp/global-asp/master/ps/0089_%D8%AE%D8%A7%D9%84%DB%8D-%D9%84%D9%87-%D8%A8%D9%88%D9%BC%D9%88-%D8%B3%D8%B1%D9%87-%D8%AE%D8%A8%D8%B1%DB%90-%DA%A9%D9%88%D9%8A.md",
+        "https://raw.githubusercontent.com/global-asp/global-asp/master/ps/0111_%D9%88%D9%84%DB%90-%D9%87%DB%90%D9%BE%D9%88-%DB%8C%D8%A7-%D8%B3%D9%85%D9%86%D8%AF%D8%B1%D9%8A-%D8%A7%D8%B3-%D9%88%DB%8C%DA%9A%D8%AA%D8%A7%D9%86-%D9%86%D9%87-%D9%84%D8%B1%D9%8A%D8%9F.md",
+        "https://raw.githubusercontent.com/global-asp/global-asp/master/ps/0027_%D9%BE%D8%B1%DB%90%DA%A9%DA%93%D9%87.md"
+      ],
+      "replace": [
+        [
+          "^# (.+)$",
+          "\\1"
+        ],
+        [
+          "^## \\* License: \\[CC-BY\\] \\* Text: (.*?) \\* Illustration: (.*?) \\* Translation: (.*?) \\* Language: ps$",
+          "(لیکنه: \\1؛ انځورونه: \\2؛ ژباړه: \\3. African Storybook، CC BY 3.0)"
+        ],
+        [
+          "^##\\s*",
+          ""
+        ]
+      ],
+      "append": "سرچینه: د افریقا د کیسو کتابونه (African Storybook) او Global Storybooks (https://global-asp.github.io/storybooks-afghanistan/)، د CC BY 3.0 جواز لاندې."
+    },
+    {
+      "id": "ps-hen-and-eagle",
+      "level": "A2",
+      "title": "چرګه او باز او نورې کیسې",
+      "author": "African Storybook",
+      "summary": "Nine longer African children's stories and folktales in Pashto: Anansi and wisdom, the hen and the eagle, a tiny seed and more.",
+      "url": "https://global-asp.github.io/storybooks-afghanistan/stories/ps/",
+      "license": "CC BY 3.0",
+      "tags": [
+        "children",
+        "short stories",
+        "fables"
+      ],
+      "source": "url",
+      "format": "text",
+      "text_urls": [
+        "https://raw.githubusercontent.com/global-asp/global-asp/master/ps/0141_%DA%86%D8%B1%DA%AB%D9%87-%D8%A7%D9%88-%D8%B2%D9%86%D8%B2%D9%87.md",
+        "https://raw.githubusercontent.com/global-asp/global-asp/master/ps/0006_%D8%A7%D9%86%D8%A7%D9%86%D8%B3%D9%8A-%D8%A7%D9%88-%D8%B9%D9%82%D9%84.md",
+        "https://raw.githubusercontent.com/global-asp/global-asp/master/ps/0158_%DA%86%D8%B1%DA%AB%D9%87-%D8%A7%D9%88-%D8%A8%D8%A7%D8%B2.md",
+        "https://raw.githubusercontent.com/global-asp/global-asp/master/ps/0066_%D9%86%D9%88%D8%B2%DB%8C%D8%A8%DB%90%D9%84%DB%90-%D8%A7%D9%88-%D8%AF%D8%B1%DB%90-%D9%88%DB%8C%DA%9A%D8%AA%D8%A7%D9%86.md",
+        "https://raw.githubusercontent.com/global-asp/global-asp/master/ps/0201_%D8%AF-%D8%AE%D8%B1%D9%87-%D8%A8%DA%86%DB%8C.md",
+        "https://raw.githubusercontent.com/global-asp/global-asp/master/ps/0110_%DB%8C%D9%88%D9%87-%DA%A9%D9%88%DA%86%D9%86%DB%8D-%D8%AF%D8%A7%D9%86%D9%87-%D8%AF-%D9%88%D9%86%DA%AB%D8%B1%D9%8A-%DA%A9%DB%8C%D8%B3%D9%87.md",
+        "https://raw.githubusercontent.com/global-asp/global-asp/master/ps/0324_%D9%87%D8%BA%D9%87-%D9%88%D8%B1%DA%81-%DA%86%DB%90-%D9%85%D8%A7-%D8%AF-%DA%9A%D8%A7%D8%B1-%D9%84%D9%BE%D8%A7%D8%B1%D9%87-%DA%A9%D9%88%D8%B1-%D9%BE%D8%B1%DB%90%DA%9A%D9%88%D8%AF.md",
+        "https://raw.githubusercontent.com/global-asp/global-asp/master/ps/0315_%D8%AF-%D8%B3%DA%A9%DB%8C%D9%85%D8%A7-%D8%B3%D9%86%D8%AF%D8%B1%D9%87.md",
+        "https://raw.githubusercontent.com/global-asp/global-asp/master/ps/0291_%D8%AF-%D9%88%D9%8F%D8%B3%D9%8A-%D8%AE%D9%88%D8%B1-%DA%85%D9%87-%D9%88%D9%88%DB%8C%D9%84%D8%9F.md"
+      ],
+      "replace": [
+        [
+          "^# (.+)$",
+          "\\1"
+        ],
+        [
+          "^## \\* License: \\[CC-BY\\] \\* Text: (.*?) \\* Illustration: (.*?) \\* Translation: (.*?) \\* Language: ps$",
+          "(لیکنه: \\1؛ انځورونه: \\2؛ ژباړه: \\3. African Storybook، CC BY 3.0)"
+        ],
+        [
+          "^##\\s*",
+          ""
+        ]
+      ],
+      "append": "سرچینه: د افریقا د کیسو کتابونه (African Storybook) او Global Storybooks (https://global-asp.github.io/storybooks-afghanistan/)، د CC BY 3.0 جواز لاندې."
+    },
+    {
+      "id": "ps-simbegwire",
+      "level": "B1",
+      "title": "سیمبېګوېره او نورې کیسې",
+      "author": "African Storybook",
+      "summary": "Five of African Storybook's longest stories in Pashto, among them Simbegwire, the honeyguide's revenge and the street boy Magozwe.",
+      "url": "https://global-asp.github.io/storybooks-afghanistan/stories/ps/",
+      "license": "CC BY 3.0",
+      "tags": [
+        "children",
+        "short stories",
+        "fairy tales"
+      ],
+      "source": "url",
+      "format": "text",
+      "text_urls": [
+        "https://raw.githubusercontent.com/global-asp/global-asp/master/ps/0294_%D8%AF-%D8%A7%D9%86%D8%A7-%DA%A9%DB%90%D9%84%DB%90.md",
+        "https://raw.githubusercontent.com/global-asp/global-asp/master/ps/0243_%D9%84%D9%87-%D8%A7%D9%86%D8%A7-%D8%B3%D8%B1%D9%87-%D9%BE%D9%87-%D8%B1%D8%AE%D8%B5%D8%AA%DB%8D-%DA%A9%DB%90.md",
+        "https://raw.githubusercontent.com/global-asp/global-asp/master/ps/0072_%D8%AF-%D8%B4%D8%A7%D8%AA%D9%88%D9%85%D9%88%D9%86%D8%AF%D9%88%D9%86%DA%A9%DB%90-%D9%85%D8%B1%D8%BA%DB%8D-%D8%BA%DA%86.md",
+        "https://raw.githubusercontent.com/global-asp/global-asp/master/ps/0262_%D9%85%D8%A7%DA%AB%D9%88%D8%B2%D9%88%DB%90.md",
+        "https://raw.githubusercontent.com/global-asp/global-asp/master/ps/0052_%D8%B3%DB%8C%D9%85%D8%A8%DB%90%DA%AB%D9%88%DB%90%D8%B1%D9%87.md"
+      ],
+      "replace": [
+        [
+          "^# (.+)$",
+          "\\1"
+        ],
+        [
+          "^## \\* License: \\[CC-BY\\] \\* Text: (.*?) \\* Illustration: (.*?) \\* Translation: (.*?) \\* Language: ps$",
+          "(لیکنه: \\1؛ انځورونه: \\2؛ ژباړه: \\3. African Storybook، CC BY 3.0)"
+        ],
+        [
+          "^##\\s*",
+          ""
+        ]
+      ],
+      "append": "سرچینه: د افریقا د کیسو کتابونه (African Storybook) او Global Storybooks (https://global-asp.github.io/storybooks-afghanistan/)، د CC BY 3.0 جواز لاندې."
+    },
+    {
+      "id": "ps-afghanistan-places",
+      "level": "B1",
+      "title": "د افغانستان او پښتونخوا ښارونه او سيمې",
+      "author": "ويکيپېډيا",
+      "summary": "Wikipedia introductions to Afghanistan and the Pashtun lands: Kabul, Kandahar, Herat, Mazar-i-Sharif, Jalalabad, Peshawar, Quetta and the Spin Ghar range.",
+      "url": "https://ps.wikipedia.org/wiki/افغانستان",
+      "license": "CC BY-SA 4.0",
+      "tags": [
+        "nonfiction",
+        "travel",
+        "culture"
+      ],
+      "source": "wikipedia",
+      "pages": [
+        "افغانستان",
+        "کابل",
+        "کندهار",
+        "هرات",
+        "مزار شريف",
+        "جلال اباد",
+        "ننګرهار ولايت",
+        "پکتيا ولايت",
+        "پېښور",
+        "کوېټه",
+        "سپين غر"
+      ],
+      "append": "سرچینه: ويکيپېډيا، آزاده پوهنغونډ (https://ps.wikipedia.org)، د CC BY-SA 4.0 جواز لاندې."
+    },
+    {
+      "id": "ps-culture",
+      "level": "B1",
+      "title": "پښتني دودونه او خواړه",
+      "author": "ويکيپېډيا",
+      "summary": "Wikipedia articles on Afghan and Pashtun culture: food, the attan dance, Pashtunwali, landay folk poems and music.",
+      "url": "https://ps.wikipedia.org/wiki/افغاني_پخلی",
+      "license": "CC BY-SA 4.0",
+      "tags": [
+        "nonfiction",
+        "culture"
+      ],
+      "source": "wikipedia",
+      "pages": [
+        "افغاني پخلی",
+        "پښتني خواړه",
+        "اتڼ",
+        "پښتونولي",
+        "لنډۍ",
+        "پښتو موسیقي"
+      ],
+      "full": true,
+      "append": "سرچینه: ويکيپېډيا، آزاده پوهنغونډ (https://ps.wikipedia.org)، د CC BY-SA 4.0 جواز لاندې.",
+      "drop": [
+        "^نور خواړه$[\\s\\S]*?(?=^پښتني خواړه$)",
+        "^د افغان پښتنو خواړه$[\\s\\S]*?(?=^اتڼ$)",
+        "^بهرنۍ تړنې$[\\s\\S]*?(?=^پښتونولي$)",
+        "^کينډۍ:.*$",
+        "^مسره$[\\s\\S]*?(?=^پښتو موسیقي$)",
+        "^کمپوزران او سندرغاړې$[\\s\\S]*"
+      ]
+    },
+    {
+      "id": "ps-nature",
+      "level": "B2",
+      "title": "د افغانستان طبيعت",
+      "author": "ويکيپېډيا",
+      "summary": "Wikipedia articles on Afghanistan's nature: the Kabul, Amu and Helmand rivers, the Khyber Pass, its wildlife, cedar forests and pomegranates.",
+      "url": "https://ps.wikipedia.org/wiki/کابل_سيند",
+      "license": "CC BY-SA 4.0",
+      "tags": [
+        "nonfiction",
+        "nature",
+        "animals"
+      ],
+      "source": "wikipedia",
+      "pages": [
+        "کابل سيند",
+        "د آمو سيند",
+        "هلمند سيند",
+        "خيبر دره",
+        "د افغانستان ژوي",
+        "د افغانستان په ختیځ کې د نښترو ځنګلونه",
+        "انار",
+        "د کندهار انار"
+      ],
+      "full": true,
+      "append": "سرچینه: ويکيپېډيا، آزاده پوهنغونډ (https://ps.wikipedia.org)، د CC BY-SA 4.0 جواز لاندې.",
+      "drop": [
+        "^تاریخ\\n+د سکندر اعظم اسیا ته لښکر کشي\\n+اصلي مقاله:.*\\n+",
+        "^اصلي مقاله:.*$",
+        "^=* ?(سرچينې|سرچینې|سرچینی|سرچینۍ|سر چينې|سرچينې|سرچينه|سرچینه) ?=*$",
+        "^د افغانستان حوزه$[\\s\\S]*?(?=^هلمند سيند$)",
+        "^د هغه تاریخ او صحي ګټي$[\\s\\S]*?(?=^د کندهار انار$)",
+        "^=+ ?داهم وگوری ?=+$",
+        "^هزارګنجی – چلټن ملي پارک$[\\s\\S]*?(?=^د نورستان ولایت ملي پارک)"
+      ]
+    },
+    {
+      "id": "ps-history",
+      "level": "B2",
+      "title": "د افغانستان تاريخ",
+      "author": "ويکيپېډيا",
+      "summary": "Wikipedia articles on Afghan and Pashtun history: the Durrani Empire, Timur Shah, Ayub Khan, the victor of Maiwand, and the reforming King Amanullah.",
+      "url": "https://ps.wikipedia.org/wiki/د_درانيانو_ټولواکمني",
+      "license": "CC BY-SA 4.0",
+      "tags": [
+        "nonfiction",
+        "history"
+      ],
+      "source": "wikipedia",
+      "pages": [
+        "د درانيانو ټولواکمني",
+        "تېمور شاه دراني",
+        "غازي محمد ايوب خان",
+        "امير امان الله خان"
+      ],
+      "full": true,
+      "append": "سرچینه: ويکيپېډيا، آزاده پوهنغونډ (https://ps.wikipedia.org)، د CC BY-SA 4.0 جواز لاندې.",
+      "drop": [
+        "^سر چينې$[\\s\\S]*?(?=^امير امان الله خان$)",
+        "^باندنۍ تړنې$[\\s\\S]*",
+        "^=* ?(سرچينې|سرچینې|سرچینی|سرچینۍ|سر چينې|سرچينې|سرچينه|سرچینه) ?=*$",
+        "^کينډۍ:.*$",
+        "^انځورتون$"
+      ]
+    },
+    {
+      "id": "ps-literature",
+      "level": "C1",
+      "title": "پښتو ادب او شاعران",
+      "author": "ويکيپېډيا",
+      "summary": "Wikipedia articles on Pashto literature: the poets Khushal Khan Khattak, Rahman Baba and Nazo Tokhi, the Sufi Pir Roshan and the love story of Adam Khan and Durkhanai.",
+      "url": "https://ps.wikipedia.org/wiki/خوشال_خان_خټک",
+      "license": "CC BY-SA 4.0",
+      "tags": [
+        "nonfiction",
+        "culture",
+        "history"
+      ],
+      "source": "wikipedia",
+      "pages": [
+        "خوشال خان خټک",
+        "رحمان بابا",
+        "نازو توخۍ",
+        "پير روښان",
+        "آدم خان يوسفزی"
+      ],
+      "full": true,
+      "append": "سرچینه: ويکيپېډيا، آزاده پوهنغونډ (https://ps.wikipedia.org)، د CC BY-SA 4.0 جواز لاندې.",
+      "parts": [
+        {
+          "title": "خوشال خان خټک",
+          "from": "^د پښتو ژبې ستر شاعر",
+          "to": "^د خوشال خان د پېژندلو په اړه سرچينې$"
+        },
+        {
+          "from": "^د خوشال خان نښيرونه$",
+          "to": "^د خوشال خان د نښيرونو بېلابېل اړخونه$"
+        },
+        {
+          "title": "رحمان بابا",
+          "from": "^رحمان بابا، چې اصلي نوم",
+          "to": "^سرچینې$"
+        },
+        {
+          "title": "نازو توخۍ",
+          "from": "^نازو انا د ملي مشر",
+          "to": "^سرچينې$"
+        },
+        {
+          "title": "پير روښان",
+          "from": "^شېخ سراج‌الدين بايزيد",
+          "to": "^مخينه$"
+        },
+        {
+          "from": "^بايزيد روښان لومړنی شخص",
+          "to": "^د پښتو رسم الخط$"
+        },
+        {
+          "title": "آدم خان او درخانۍ",
+          "from": "^ادم خان يوسفزی \\(",
+          "to": "^سرچينې$"
+        }
+      ],
+      "drop": [
+        "^یا :\\s*$",
+        "^دا رباعي یې داسې ده\\.$",
+        "^په يوه ناره کې آدم خان درخانۍ ته خپله مينه داسې څرگندوي:$",
+        "^[ \\t\\u00a0]+$",
+        "^اوس به د آدم خان د کيسې څو نارې.*$",
+        "^د پښتو ژبې يو شاعر مسعود چې دا کيسه.*$"
+      ],
+      "replace": [
+        [
+          " د هغه د زېږېدنې کال د هغه له دغه شعره ښه معلومېږي:$",
+          ""
+        ],
+        [
+          "، لکه چې وایې:$",
+          "."
+        ],
+        [
+          "، خو هغه وایې چې زه ښکار ډېر درس ته نه پریښووم:$",
+          "."
+        ],
+        [
+          " \\(په انگرېزي:Adam Khan Yousefzai\\)",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": "ps-rahman-baba",
+      "level": "C2",
+      "title": "د رحمان بابا غزلې",
+      "author": "رحمان بابا",
+      "summary": "Ghazals of Rahman Baba (1632-1706), the best-loved Sufi poet of Pashto, on love, the world and God.",
+      "url": "https://wikisource.org/wiki/Author%3A%D8%B1%D8%AD%D9%85%D8%A7%D9%86%20%D8%A8%D8%A7%D8%A8%D8%A7",
+      "license": "Public domain",
+      "tags": [
+        "poetry",
+        "classic"
+      ],
+      "source": "wikisource",
+      "site": "wikisource.org",
+      "pages": [
+        "قافلې د عشق",
+        "بادشاهي لري هر یو غلام دا ستا",
+        "ته شها یې شکر لب",
+        "ته چې ماته وايې چې په څه کوې ژړا",
+        "خراب زړه مې د دلبرو هوا يوړه",
+        "خوی که په دا شان وي دل ازار ستا",
+        "دا دنيا ده بې وفا",
+        "دا څه مخ دی منور",
+        "دل و دين مې په هغې ترک کړ فدا",
+        "دوباره دې راتله نشته په دنیا",
+        "زه د یار به درد او غم کې غرقاب خوښ یم",
+        "عالمان دي روښنائي ددې دنيا",
+        "له هغو سره به څه فکر د يار وي",
+        "نن نګار وماته راکړ دیارې خط",
+        "هوښیار مه ګڼه هوښیار د دې دنیا",
+        "هېڅ ثابته نه کړه چا د دې دنیا وفا",
+        "ورځ دى تيره په شومۍ کړه شپه له خوابه",
+        "په صدف کښ دخل",
+        "چي مـــــدام د بل و عيبو تـــــــه نــــــظر کړې",
+        "چې له تاسره په سر کاندي سودا",
+        "چې هر چا لیدلی نه وي، یار زما",
+        "ښه ده ښه ده دا دنيا",
+        "که دا ستا د خاطر مينه په اغيار وي",
+        "که صورت د محمد نه وی پيدا",
+        "که مې څوک په فقیرۍ شمیري فقیر یم",
+        "که نظر په ماتو ګوډو د روزګار کړې",
+        "ګوره هسې کردګار دى رب زما"
+      ],
+      "replace": [
+        [
+          "\\A([\\s\\S]*?)^(قافلې\\ د\\ عشق)$",
+          "\\1@@@\\2@@@"
+        ],
+        [
+          "\\A([\\s\\S]*?)^(بادشاهي\\ لري\\ هر\\ یو\\ غلام\\ دا\\ ستا)$",
+          "\\1@@\\2"
+        ],
+        [
+          "\\A([\\s\\S]*?)^(ته\\ شها\\ یې\\ شکر\\ لب)$",
+          "\\1@@\\2"
+        ],
+        [
+          "\\A([\\s\\S]*?)^(ته\\ چې\\ ماته\\ وايې\\ چې\\ په\\ څه\\ کوې\\ ژړا)$",
+          "\\1@@\\2"
+        ],
+        [
+          "\\A([\\s\\S]*?)^(خراب\\ زړه\\ مې\\ د\\ دلبرو\\ هوا\\ يوړه)$",
+          "\\1@@\\2"
+        ],
+        [
+          "\\A([\\s\\S]*?)^(خوی\\ که\\ په\\ دا\\ شان\\ وي\\ دل\\ ازار\\ ستا)$",
+          "\\1@@\\2"
+        ],
+        [
+          "\\A([\\s\\S]*?)^(دا\\ دنيا\\ ده\\ بې\\ وفا)$",
+          "\\1@@\\2"
+        ],
+        [
+          "\\A([\\s\\S]*?)^(دا\\ څه\\ مخ\\ دی\\ منور)$",
+          "\\1@@\\2"
+        ],
+        [
+          "\\A([\\s\\S]*?)^(دل\\ و\\ دين\\ مې\\ په\\ هغې\\ ترک\\ کړ\\ فدا)$",
+          "\\1@@\\2"
+        ],
+        [
+          "\\A([\\s\\S]*?)^(دوباره\\ دې\\ راتله\\ نشته\\ په\\ دنیا)$",
+          "\\1@@\\2"
+        ],
+        [
+          "\\A([\\s\\S]*?)^(زه\\ د\\ یار\\ به\\ درد\\ او\\ غم\\ کې\\ غرقاب\\ خوښ\\ یم)$",
+          "\\1@@\\2"
+        ],
+        [
+          "\\A([\\s\\S]*?)^(عالمان\\ دي\\ روښنائي\\ ددې\\ دنيا)$",
+          "\\1@@\\2"
+        ],
+        [
+          "\\A([\\s\\S]*?)^(له\\ هغو\\ سره\\ به\\ څه\\ فکر\\ د\\ يار\\ وي)$",
+          "\\1@@\\2"
+        ],
+        [
+          "\\A([\\s\\S]*?)^(نن\\ نګار\\ وماته\\ راکړ\\ دیارې\\ خط)$",
+          "\\1@@\\2"
+        ],
+        [
+          "\\A([\\s\\S]*?)^(هوښیار\\ مه\\ ګڼه\\ هوښیار\\ د\\ دې\\ دنیا)$",
+          "\\1@@\\2"
+        ],
+        [
+          "\\A([\\s\\S]*?)^(هېڅ\\ ثابته\\ نه\\ کړه\\ چا\\ د\\ دې\\ دنیا\\ وفا)$",
+          "\\1@@\\2"
+        ],
+        [
+          "\\A([\\s\\S]*?)^(ورځ\\ دى\\ تيره\\ په\\ شومۍ\\ کړه\\ شپه\\ له\\ خوابه)$",
+          "\\1@@\\2"
+        ],
+        [
+          "\\A([\\s\\S]*?)^(په\\ صدف\\ کښ\\ دخل)$",
+          "\\1@@@\\2@@@"
+        ],
+        [
+          "\\A([\\s\\S]*?)^(چي\\ مـــــدام\\ د\\ بل\\ و\\ عيبو\\ تـــــــه\\ نــــــظر\\ کړې)$",
+          "\\1@@@\\2@@@"
+        ],
+        [
+          "\\A([\\s\\S]*?)^(چې\\ له\\ تاسره\\ په\\ سر\\ کاندي\\ سودا)$",
+          "\\1@@\\2"
+        ],
+        [
+          "\\A([\\s\\S]*?)^(چې\\ هر\\ چا\\ لیدلی\\ نه\\ وي،\\ یار\\ زما)$",
+          "\\1@@\\2"
+        ],
+        [
+          "\\A([\\s\\S]*?)^(ښه\\ ده\\ ښه\\ ده\\ دا\\ دنيا)$",
+          "\\1@@\\2"
+        ],
+        [
+          "\\A([\\s\\S]*?)^(که\\ دا\\ ستا\\ د\\ خاطر\\ مينه\\ په\\ اغيار\\ وي)$",
+          "\\1@@\\2"
+        ],
+        [
+          "\\A([\\s\\S]*?)^(که\\ صورت\\ د\\ محمد\\ نه\\ وی\\ پيدا)$",
+          "\\1@@@\\2@@@"
+        ],
+        [
+          "\\A([\\s\\S]*?)^(که\\ مې\\ څوک\\ په\\ فقیرۍ\\ شمیري\\ فقیر\\ یم)$",
+          "\\1@@\\2"
+        ],
+        [
+          "\\A([\\s\\S]*?)^(که\\ نظر\\ په\\ ماتو\\ ګوډو\\ د\\ روزګار\\ کړې)$",
+          "\\1@@\\2"
+        ],
+        [
+          "\\A([\\s\\S]*?)^(ګوره\\ هسې\\ کردګار\\ دى\\ رب\\ زما)$",
+          "\\1@@@\\2@@@"
+        ],
+        [
+          "^(?!@@@)([^\\n]+)\\n\\n(?!@@)([^\\n]+)$",
+          "\\1\\n\\2"
+        ],
+        [
+          "^@@@(.*)@@@$",
+          "\\1"
+        ],
+        [
+          "^@@([^\\n]*)",
+          "\\1\\n\\n\\1"
+        ]
+      ]
+    },
+    {
+      "id": "ps-khushal-khan",
+      "level": "C2",
+      "title": "د خوشال خان خټک شعرونه",
+      "author": "خوشحال خان خټک",
+      "summary": "Poems of Khushal Khan Khattak (1613-1689), warrior chief and national poet of the Pashtuns, on honour, love, wisdom and fools.",
+      "url": "https://wikisource.org/wiki/Author%3A%D8%AE%D9%88%D8%B4%D8%AD%D8%A7%D9%84%20%D8%AE%D8%A7%D9%86%20%D8%AE%D9%BC%DA%A9",
+      "license": "Public domain",
+      "tags": [
+        "poetry",
+        "classic"
+      ],
+      "source": "wikisource",
+      "site": "wikisource.org",
+      "pages": [
+        "په پښتو شعر چې ما علم بلند کړ",
+        "اتفاق",
+        "احمقان",
+        "پښتنو زلميوبيا لاسونه سره کړل",
+        "پرورده که د مغولو په نمک یم",
+        "څو دملک وارث ونه وهي سرونه",
+        "مرد هغه چې همت ناک، برکت ناک",
+        "لکه غشي لره بويه تير انداز",
+        "یو بیان به درته وایم که یې اورې",
+        "بیا له کومه را پیدا شو دا بهار",
+        "څو په باغ کې لا يو ګل د نوبهار شته",
+        "د سبا باده ګذر په چمن بيا کړه",
+        "بيا رباب د مغني ښه سرايت کا",
+        "زه چې تل هومره ناسازې د عالم وړم",
+        "زه چې هسې په تعجيل او په شتاب ځم",
+        "زمانې له ښو یارانو نه مهجور کړم",
+        "حیران یم! نه پوهېږم چې زه څه یم؟ څه به شم؟",
+        "عارف سړی هغه دی، چې يې شناخت وشـــو د ځان",
+        "خپل عمل چې سړی سپک کا",
+        "يو د بل نه زده کوي د دنيا دودې",
+        "چې يي عمر د څارويو سره تېر وي",
+        "دریغه دریغه خپلې مورې",
+        "د بيلتون اشتياق",
+        "تلم پرخپله لاره راسره مله شوه نګارا",
+        "نیمه شپه مې په پالنګ راغله دلبره",
+        "ما خوب لیده په خدایږوچې زه ته سره پخلا یو",
+        "په سرو شونډو دې بازارد شكر مات کړ",
+        "عجب کار دی ستا د شونډو",
+        "زه خو شرابي یم، شیخه څه راسره جنګ کړې",
+        "زه مداح د هيچا نه يم بې د کښليو",
+        "زه هم چېرې فرزانه وم ، فرزانه يم لا تر اوسه",
+        "که زه نه وای عشق به تالره بلل څوک",
+        "پاک الله ته"
+      ],
+      "replace": [
+        [
+          "\\A([\\s\\S]*?)^(په\\ پښتو\\ شعر\\ چې\\ ما\\ علم\\ بلند\\ کړ)$",
+          "\\1@@\\2"
+        ],
+        [
+          "\\A([\\s\\S]*?)^(اتفاق)$",
+          "\\1@@@\\2@@@"
+        ],
+        [
+          "\\A([\\s\\S]*?)^(احمقان)$",
+          "\\1@@@\\2@@@"
+        ],
+        [
+          "\\A([\\s\\S]*?)^(پښتنو\\ زلميوبيا\\ لاسونه\\ سره\\ کړل)$",
+          "\\1@@\\2"
+        ],
+        [
+          "\\A([\\s\\S]*?)^(پرورده\\ که\\ د\\ مغولو\\ په\\ نمک\\ یم)$",
+          "\\1@@\\2"
+        ],
+        [
+          "\\A([\\s\\S]*?)^(څو\\ دملک\\ وارث\\ ونه\\ وهي\\ سرونه)$",
+          "\\1@@\\2"
+        ],
+        [
+          "\\A([\\s\\S]*?)^(مرد\\ هغه\\ چې\\ همت\\ ناک،\\ برکت\\ ناک)$",
+          "\\1@@\\2"
+        ],
+        [
+          "\\A([\\s\\S]*?)^(لکه\\ غشي\\ لره\\ بويه\\ تير\\ انداز)$",
+          "\\1@@\\2"
+        ],
+        [
+          "\\A([\\s\\S]*?)^(یو\\ بیان\\ به\\ درته\\ وایم\\ که\\ یې\\ اورې)$",
+          "\\1@@\\2"
+        ],
+        [
+          "\\A([\\s\\S]*?)^(بیا\\ له\\ کومه\\ را\\ پیدا\\ شو\\ دا\\ بهار)$",
+          "\\1@@\\2"
+        ],
+        [
+          "\\A([\\s\\S]*?)^(څو\\ په\\ باغ\\ کې\\ لا\\ يو\\ ګل\\ د\\ نوبهار\\ شته)$",
+          "\\1@@\\2"
+        ],
+        [
+          "\\A([\\s\\S]*?)^(د\\ سبا\\ باده\\ ګذر\\ په\\ چمن\\ بيا\\ کړه)$",
+          "\\1@@@\\2@@@"
+        ],
+        [
+          "\\A([\\s\\S]*?)^(بيا\\ رباب\\ د\\ مغني\\ ښه\\ سرايت\\ کا)$",
+          "\\1@@\\2"
+        ],
+        [
+          "\\A([\\s\\S]*?)^(زه\\ چې\\ تل\\ هومره\\ ناسازې\\ د\\ عالم\\ وړم)$",
+          "\\1@@\\2"
+        ],
+        [
+          "\\A([\\s\\S]*?)^(زه\\ چې\\ هسې\\ په\\ تعجيل\\ او\\ په\\ شتاب\\ ځم)$",
+          "\\1@@@\\2@@@"
+        ],
+        [
+          "\\A([\\s\\S]*?)^(زمانې\\ له\\ ښو\\ یارانو\\ نه\\ مهجور\\ کړم)$",
+          "\\1@@\\2"
+        ],
+        [
+          "\\A([\\s\\S]*?)^(حیران\\ یم!\\ نه\\ پوهېږم\\ چې\\ زه\\ څه\\ یم؟\\ څه\\ به\\ شم؟)$",
+          "\\1@@\\2"
+        ],
+        [
+          "\\A([\\s\\S]*?)^(عارف\\ سړی\\ هغه\\ دی،\\ چې\\ يې\\ شناخت\\ وشـــو\\ د\\ ځان)$",
+          "\\1@@\\2"
+        ],
+        [
+          "\\A([\\s\\S]*?)^(خپل\\ عمل\\ چې\\ سړی\\ سپک\\ کا)$",
+          "\\1@@\\2"
+        ],
+        [
+          "\\A([\\s\\S]*?)^(يو\\ د\\ بل\\ نه\\ زده\\ کوي\\ د\\ دنيا\\ دودې)$",
+          "\\1@@\\2"
+        ],
+        [
+          "\\A([\\s\\S]*?)^(چې\\ يي\\ عمر\\ د\\ څارويو\\ سره\\ تېر\\ وي)$",
+          "\\1@@\\2"
+        ],
+        [
+          "\\A([\\s\\S]*?)^(دریغه\\ دریغه\\ خپلې\\ مورې)$",
+          "\\1@@\\2"
+        ],
+        [
+          "\\A([\\s\\S]*?)^(د\\ بيلتون\\ اشتياق)$",
+          "\\1@@@\\2@@@"
+        ],
+        [
+          "\\A([\\s\\S]*?)^(تلم\\ پرخپله\\ لاره\\ راسره\\ مله\\ شوه\\ نګارا)$",
+          "\\1@@\\2"
+        ],
+        [
+          "\\A([\\s\\S]*?)^(نیمه\\ شپه\\ مې\\ په\\ پالنګ\\ راغله\\ دلبره)$",
+          "\\1@@\\2"
+        ],
+        [
+          "\\A([\\s\\S]*?)^(ما\\ خوب\\ لیده\\ په\\ خدایږوچې\\ زه\\ ته\\ سره\\ پخلا\\ یو)$",
+          "\\1@@\\2"
+        ],
+        [
+          "\\A([\\s\\S]*?)^(په\\ سرو\\ شونډو\\ دې\\ بازارد\\ شكر\\ مات\\ کړ)$",
+          "\\1@@\\2"
+        ],
+        [
+          "\\A([\\s\\S]*?)^(عجب\\ کار\\ دی\\ ستا\\ د\\ شونډو)$",
+          "\\1@@\\2"
+        ],
+        [
+          "\\A([\\s\\S]*?)^(زه\\ خو\\ شرابي\\ یم،\\ شیخه\\ څه\\ راسره\\ جنګ\\ کړې)$",
+          "\\1@@\\2"
+        ],
+        [
+          "\\A([\\s\\S]*?)^(زه\\ مداح\\ د\\ هيچا\\ نه\\ يم\\ بې\\ د\\ کښليو)$",
+          "\\1@@\\2"
+        ],
+        [
+          "\\A([\\s\\S]*?)^(زه\\ هم\\ چېرې\\ فرزانه\\ وم\\ ،\\ فرزانه\\ يم\\ لا\\ تر\\ اوسه)$",
+          "\\1@@\\2"
+        ],
+        [
+          "\\A([\\s\\S]*?)^(که\\ زه\\ نه\\ وای\\ عشق\\ به\\ تالره\\ بلل\\ څوک)$",
+          "\\1@@\\2"
+        ],
+        [
+          "\\A([\\s\\S]*?)^(پاک\\ الله\\ ته)$",
+          "\\1@@@\\2@@@"
+        ],
+        [
+          "^(?!@@@)([^\\n]+)\\n\\n(?!@@)([^\\n]+)$",
+          "\\1\\n\\2"
+        ],
+        [
+          "^@@@(.*)@@@$",
+          "\\1"
+        ],
+        [
+          "^@@([^\\n]*)",
+          "\\1\\n\\n\\1"
+        ]
+      ]
+    }
+  ]
+}
