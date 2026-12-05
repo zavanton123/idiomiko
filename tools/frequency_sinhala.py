@@ -938,6 +938,8 @@ def lexicon(dictionaries):
 
 # A spelling the pack lacks is the word of a pack word that is its case form when it is at least this common beside it.
 UNPACKED_SHARE = 0.4
+# (Or when it is at least this common beside it and, with its other forms, as common as it: ඇගයුම of ඇගයුමට.)
+FAMILY_LEAST_SHARE = 0.05
 
 
 def unpacked_bases(share, own, weak, made, names):
@@ -952,6 +954,18 @@ def unpacked_bases(share, own, weak, made, names):
                 and is_word(base) and letters(base) >= 3 and not {base, base[:-1], base[:-2]} & (NOT_WORDS | names)
                 and not base.endswith("නවා") and not (base.endswith("ය") and (made.get(base[:-1]) or base[:-1] in SINHALA_FORMS)))
 
+    keys = {spelling_key(w) for w in set(own) | weak}
+
+    def family(base, word):
+        """
+        [base]'s share with its other bare forms that no word makes (ඇගයුම with ඇගයුම් beside ඇගයුමට), when [base] is no
+        spelling of a word and no -ය or -ා on one (සැපතය of සැපත), and not too rare beside [word] to be more than a guess.
+        """
+        if (share[base] < FAMILY_LEAST_SHARE * share[word] or spelling_key(base) in keys
+                or base.endswith(("ය", "ා")) and {base[:-1], base[:-2]} & (set(own) | weak)):
+            return 0.0
+        return share[base] + sum(share.get(f, 0.0) for f in bare_forms(base) if f != word and f not in own and not made.get(f))
+
     out = {}
     for word in sorted(weak):
         if (word in own or made.get(word) or word in SINHALA_FORMS or word in FOLDS or word.endswith(VERBAL_NOUN_ENDINGS)
@@ -965,7 +979,7 @@ def unpacked_bases(share, own, weak, made, names):
             stem = word[:-cut]
             candidates |= {stem, stem + "ය", stem + "ව", stem + "ා", stem + "යා", stem + "වා"}
         for base in sorted(candidates, key=lambda b: (-share.get(b, 0.0), b)):
-            if (orphan(base) and share[base] >= UNPACKED_SHARE * value and word in bare_forms(base)
+            if (orphan(base) and (share[base] >= UNPACKED_SHARE * value or family(base, word) >= value) and word in bare_forms(base)
                     and not base.endswith("ේවා") and not (base.endswith("ක") and word == base + AL_LAKUNA)
                     and not (base.endswith(AL_LAKUNA) and word == base + "ට") and not (base.endswith("ා") and word.endswith("ලා"))):
                 out.setdefault(base, word)
