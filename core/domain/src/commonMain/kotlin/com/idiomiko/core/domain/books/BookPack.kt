@@ -350,6 +350,14 @@ object BookPacks {
             downloadSize = 1_003_576,
         ),
         BookPack(
+            id = "books-lo",
+            languageCode = "lo",
+            title = "Lao",
+            summary = "Lao Wikipedia reads from B1 to C1: food, festivals, animals, towns, Buddhism, the Lao language and the history of Laos, with folk tales and a full prose retelling of the Vessantara Jataka.",
+            url = "$BASE_URL/books-lo.sqlite.gzip",
+            downloadSize = 109_841,
+        ),
+        BookPack(
             id = "books-lt",
             languageCode = "lt",
             title = "Lithuanian",
