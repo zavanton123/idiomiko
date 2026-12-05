@@ -244,6 +244,10 @@ internal val deSettingsMore: Map<String, String> = mapOf(
     "Sentences and recordings: Tatoeba (CC BY 2.0 FR), the Leipzig Corpora Collection (CC BY 4.0), and Lingua Libre and Wiktionary on Wikimedia Commons." to "Sätze und Aufnahmen: Tatoeba (CC BY 2.0 FR), die Leipzig Corpora Collection (CC BY 4.0) sowie Lingua Libre und Wiktionary auf Wikimedia Commons.",
     "Word frequencies: wordfreq by Robyn Speer and FrequencyWords by Hermit Dave (CC BY-SA 4.0), and the Leipzig Corpora Collection." to "Worthäufigkeiten: wordfreq von Robyn Speer und FrequencyWords von Hermit Dave (CC BY-SA 4.0) sowie die Leipzig Corpora Collection.",
     "Code and tools: Yomitan, 10ten Japanese Reader and Zhongwen (GPL); Kuromoji, OpenCC, Apache PDFBox, PDFBox-Android, JavaCPP and Tesseract (Apache 2.0); Leptonica (BSD); MeCab's IPADIC." to "Code und Werkzeuge: Yomitan, 10ten Japanese Reader und Zhongwen (GPL); Kuromoji, OpenCC, Apache PDFBox, PDFBox-Android, JavaCPP und Tesseract (Apache 2.0); Leptonica (BSD); IPADIC von MeCab.",
+    "Photos in the courses: each is by its author, under the licence named with it, from Openverse and Wikimedia Commons." to "Fotos in den Kursen: jedes von seiner Urheberin oder seinem Urheber, unter der genannten Lizenz, von Openverse und Wikimedia Commons.",
+    "Hide the photos' credits" to "Bildnachweise der Fotos ausblenden",
+    "Show the photos' credits ({0})" to "Bildnachweise der Fotos anzeigen ({0})",
+    "{0} by {1}, {2}" to "{0} von {1}, {2}",
     // TextRecognitionCard.kt
     "Models for reading photos of pages, downloaded when a photo in their language was first imported." to "Modelle zum Lesen von Seitenfotos, heruntergeladen beim ersten Import eines Fotos in ihrer Sprache.",
     // LanguageSetupDialog.kt

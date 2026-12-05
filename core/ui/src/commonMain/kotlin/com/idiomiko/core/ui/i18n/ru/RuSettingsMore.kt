@@ -244,6 +244,10 @@ internal val ruSettingsMore: Map<String, String> = mapOf(
     "Sentences and recordings: Tatoeba (CC BY 2.0 FR), the Leipzig Corpora Collection (CC BY 4.0), and Lingua Libre and Wiktionary on Wikimedia Commons." to "Предложения и записи: Tatoeba (CC BY 2.0 FR), Leipzig Corpora Collection (CC BY 4.0), а также Lingua Libre и Викисловарь на Викискладе.",
     "Word frequencies: wordfreq by Robyn Speer and FrequencyWords by Hermit Dave (CC BY-SA 4.0), and the Leipzig Corpora Collection." to "Частотность слов: wordfreq Робин Спир и FrequencyWords Hermit Dave (CC BY-SA 4.0), а также Leipzig Corpora Collection.",
     "Code and tools: Yomitan, 10ten Japanese Reader and Zhongwen (GPL); Kuromoji, OpenCC, Apache PDFBox, PDFBox-Android, JavaCPP and Tesseract (Apache 2.0); Leptonica (BSD); MeCab's IPADIC." to "Код и инструменты: Yomitan, 10ten Japanese Reader и Zhongwen (GPL); Kuromoji, OpenCC, Apache PDFBox, PDFBox-Android, JavaCPP и Tesseract (Apache 2.0); Leptonica (BSD); IPADIC из MeCab.",
+    "Photos in the courses: each is by its author, under the licence named with it, from Openverse and Wikimedia Commons." to "Фотографии в курсах: у каждой указаны автор и лицензия; взяты из Openverse и Wikimedia Commons.",
+    "Hide the photos' credits" to "Скрыть авторов фотографий",
+    "Show the photos' credits ({0})" to "Показать авторов фотографий ({0})",
+    "{0} by {1}, {2}" to "{0}, автор: {1}, {2}",
     // TextRecognitionCard.kt
     "Models for reading photos of pages, downloaded when a photo in their language was first imported." to "Модели для распознавания фото страниц; загружаются, когда впервые импортируется фото на их языке.",
     // LanguageSetupDialog.kt

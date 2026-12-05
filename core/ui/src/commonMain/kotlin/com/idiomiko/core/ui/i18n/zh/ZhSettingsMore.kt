@@ -244,6 +244,10 @@ internal val zhSettingsMore: Map<String, String> = mapOf(
     "Sentences and recordings: Tatoeba (CC BY 2.0 FR), the Leipzig Corpora Collection (CC BY 4.0), and Lingua Libre and Wiktionary on Wikimedia Commons." to "例句和录音：Tatoeba（CC BY 2.0 FR）、莱比锡语料库（CC BY 4.0），以及维基共享资源上的 Lingua Libre 和维基词典。",
     "Word frequencies: wordfreq by Robyn Speer and FrequencyWords by Hermit Dave (CC BY-SA 4.0), and the Leipzig Corpora Collection." to "词频：Robyn Speer 的 wordfreq 和 Hermit Dave 的 FrequencyWords（CC BY-SA 4.0），以及莱比锡语料库。",
     "Code and tools: Yomitan, 10ten Japanese Reader and Zhongwen (GPL); Kuromoji, OpenCC, Apache PDFBox, PDFBox-Android, JavaCPP and Tesseract (Apache 2.0); Leptonica (BSD); MeCab's IPADIC." to "代码和工具：Yomitan、10ten Japanese Reader 和 Zhongwen（GPL）；Kuromoji、OpenCC、Apache PDFBox、PDFBox-Android、JavaCPP 和 Tesseract（Apache 2.0）；Leptonica（BSD）；MeCab 的 IPADIC。",
+    "Photos in the courses: each is by its author, under the licence named with it, from Openverse and Wikimedia Commons." to "课程中的照片：每张都由其作者拍摄，按所注明的许可使用，来自 Openverse 和 Wikimedia Commons。",
+    "Hide the photos' credits" to "隐藏照片署名",
+    "Show the photos' credits ({0})" to "显示照片署名（{0}）",
+    "{0} by {1}, {2}" to "{0}，作者 {1}，{2}",
     // TextRecognitionCard.kt
     "Models for reading photos of pages, downloaded when a photo in their language was first imported." to "用于识别书页照片的模型，在首次导入相应语言的照片时下载。",
     // LanguageSetupDialog.kt

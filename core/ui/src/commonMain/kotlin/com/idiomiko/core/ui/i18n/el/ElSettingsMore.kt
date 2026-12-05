@@ -244,6 +244,10 @@ internal val elSettingsMore: Map<String, String> = mapOf(
     "Sentences and recordings: Tatoeba (CC BY 2.0 FR), the Leipzig Corpora Collection (CC BY 4.0), and Lingua Libre and Wiktionary on Wikimedia Commons." to "Προτάσεις και ηχογραφήσεις: Tatoeba (CC BY 2.0 FR), Leipzig Corpora Collection (CC BY 4.0), καθώς και Lingua Libre και Βικιλεξικό στα Wikimedia Commons.",
     "Word frequencies: wordfreq by Robyn Speer and FrequencyWords by Hermit Dave (CC BY-SA 4.0), and the Leipzig Corpora Collection." to "Συχνότητες λέξεων: wordfreq της Robyn Speer και FrequencyWords του Hermit Dave (CC BY-SA 4.0), καθώς και η Leipzig Corpora Collection.",
     "Code and tools: Yomitan, 10ten Japanese Reader and Zhongwen (GPL); Kuromoji, OpenCC, Apache PDFBox, PDFBox-Android, JavaCPP and Tesseract (Apache 2.0); Leptonica (BSD); MeCab's IPADIC." to "Κώδικας και εργαλεία: Yomitan, 10ten Japanese Reader και Zhongwen (GPL)· Kuromoji, OpenCC, Apache PDFBox, PDFBox-Android, JavaCPP και Tesseract (Apache 2.0)· Leptonica (BSD)· IPADIC του MeCab.",
+    "Photos in the courses: each is by its author, under the licence named with it, from Openverse and Wikimedia Commons." to "Φωτογραφίες στα μαθήματα: η καθεμία είναι του δημιουργού της, με την άδεια που αναφέρεται, από το Openverse και το Wikimedia Commons.",
+    "Hide the photos' credits" to "Απόκρυψη των πιστώσεων των φωτογραφιών",
+    "Show the photos' credits ({0})" to "Εμφάνιση των πιστώσεων των φωτογραφιών ({0})",
+    "{0} by {1}, {2}" to "{0} από {1}, {2}",
     // TextRecognitionCard.kt
     "Models for reading photos of pages, downloaded when a photo in their language was first imported." to "Μοντέλα για την ανάγνωση φωτογραφιών σελίδων, που λήφθηκαν όταν εισήχθη για πρώτη φορά φωτογραφία στη γλώσσα τους.",
     // LanguageSetupDialog.kt

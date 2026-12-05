@@ -1,5 +1,16 @@
 package com.idiomiko.feature.settings
 
+import com.idiomiko.core.ui.components.LocalPictures
+import com.idiomiko.core.ui.components.LinkText
+import com.idiomiko.core.domain.courses.PictureCredit
+import androidx.compose.ui.platform.LocalUriHandler
+import androidx.compose.runtime.produceState
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.setValue
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.collectAsState
+import androidx.compose.foundation.clickable
 import com.idiomiko.core.ui.components.PageColumn
 import com.idiomiko.core.ui.components.ScrollColumn
 import com.idiomiko.core.ui.i18n.tr
@@ -37,6 +48,7 @@ fun AboutScreen(onNavigate: (Route) -> Unit, onBack: () -> Unit = { onNavigate(R
             Text(tr("Learn languages by reading. Import texts, select words to look them up and track what you know."), style = MaterialTheme.typography.bodyLarge)
             Text(tr("Credits"), style = MaterialTheme.typography.titleMedium)
             CREDITS.forEach { Text(tr(it), style = MaterialTheme.typography.bodySmall) }
+            PhotoCredits()
             Text(tr("Idiomiko is a trademark. The app's code is free software under the GNU GPL, which does not grant the use of the name or the logo."), Modifier.testTag("about-trademark"), style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
         }
         if (LocalWindowWidth.current.isCompact) {
@@ -48,6 +60,27 @@ fun AboutScreen(onNavigate: (Route) -> Unit, onBack: () -> Unit = { onNavigate(R
 }
 
 private val TEXT_WIDTH = 720.dp
+
+/** Who took the courses' photos on this device, and under which licences; each opens its source. */
+@Composable
+private fun PhotoCredits() {
+    val pictures = LocalPictures.current ?: return
+    val version by pictures.version.collectAsState()
+    val credits by produceState(emptyList<PictureCredit>(), version) { value = pictures.credits() }
+    if (credits.isEmpty()) return
+    var shown by remember { mutableStateOf(false) }
+    val uris = LocalUriHandler.current
+    Text(tr("Photos in the courses: each is by its author, under the licence named with it, from Openverse and Wikimedia Commons."), style = MaterialTheme.typography.bodySmall)
+    LinkText(if (shown) tr("Hide the photos' credits") else tr("Show the photos' credits ({0})", credits.size), { shown = !shown }, Modifier.testTag("photo-credits"))
+    if (shown) credits.forEach { credit ->
+        Text(
+            tr("{0} by {1}, {2}", credit.title, credit.author, credit.license),
+            Modifier.clickable { runCatching { uris.openUri(credit.sourceUrl) } },
+            style = MaterialTheme.typography.bodySmall,
+            color = MaterialTheme.colorScheme.onSurfaceVariant,
+        )
+    }
+}
 
 /** Where the app's dictionaries, sentences, lists and recordings come from, and under which licences. */
 private val CREDITS = listOf(
