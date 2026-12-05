@@ -326,6 +326,14 @@ object BookPacks {
             downloadSize = 931_692,
         ),
         BookPack(
+            id = "books-kk",
+            languageCode = "kk",
+            title = "Kazakh",
+            summary = "Kazakh classics from B1 to C1 – Altynsarin's stories for children, Baitursynuly's fables and Abai's poems – with Wikipedia reads on Kazakh customs, nature, cities, history and great figures.",
+            url = "$BASE_URL/books-kk.sqlite.gzip",
+            downloadSize = 278_032,
+        ),
+        BookPack(
             id = "books-km",
             languageCode = "km",
             title = "Khmer",
