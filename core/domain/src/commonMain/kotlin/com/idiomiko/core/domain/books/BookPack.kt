@@ -86,6 +86,14 @@ object BookPacks {
             downloadSize = 620_365,
         ),
         BookPack(
+            id = "books-bs",
+            languageCode = "bs",
+            title = "Bosnian",
+            summary = "Texts from B1 to C2: a children's guide to the Solar System, Wikipedia reads on Bosnia and Herzegovina, sevdalinke and folk ballads, the poems of Šantić and Ćatić, the stories of Ćorović and Kočić, and Osman-Aziz's Mostar novel Bez nade.",
+            url = "$BASE_URL/books-bs.sqlite.gzip",
+            downloadSize = 384_280,
+        ),
+        BookPack(
             id = "books-ca",
             languageCode = "ca",
             title = "Catalan",

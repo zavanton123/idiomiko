@@ -1,0 +1,531 @@
+{
+  "language": "bs",
+  "books": [
+    {
+      "id": "bs-suncev-sistem",
+      "level": "B1",
+      "title": "Sunčev sistem",
+      "author": "Wikiknjige",
+      "summary": "A children's guide to the Sun, the planets and their moons, from Mercury to Neptune, written for the Wikijunior series.",
+      "url": "https://bs.wikibooks.org/wiki/Wiki_junior_Sunčev_sistem",
+      "license": "CC BY-SA 4.0",
+      "tags": [
+        "children",
+        "science",
+        "nonfiction"
+      ],
+      "source": "wikibooks",
+      "pages": [
+        "Wiki junior Sunčev sistem/Sunčev sistem",
+        "Wiki junior Sunčev sistem/Sunce",
+        "Wiki junior Sunčev sistem/Merkur",
+        "Wiki junior Sunčev sistem/Venera",
+        "Wiki junior Sunčev sistem/Zemlja",
+        "Wiki junior Sunčev sistem/Mjesec",
+        "Wiki junior Sunčev sistem/Mars",
+        "Wiki junior Sunčev sistem/Mars/Fobos",
+        "Wiki junior Sunčev sistem/Asteroidni pojas",
+        "Wiki junior Sunčev sistem/Jupiter",
+        "Wiki junior Sunčev sistem/Saturn",
+        "Wiki junior Sunčev sistem/Uran",
+        "Wiki junior Sunčev sistem/Neptun"
+      ],
+      "drop": [
+        "^(Reference|Linkovi i reference|Linkovi)\n[\\s\\S]*?(?=^Sljedeći članak|\\Z)",
+        "^(Prethodni|Sljedeći) članak:[^\n]*\n?"
+      ],
+      "append": "Izvor: Wikiknjige, «Sunčev sistem» (https://bs.wikibooks.org/wiki/Wiki_junior_Sunčev_sistem), licenca CC BY-SA 4.0."
+    },
+    {
+      "id": "bs-bih-gradovi-priroda",
+      "level": "B1",
+      "title": "Bosna i Hercegovina: gradovi i priroda",
+      "author": "Wikipedia",
+      "summary": "Short encyclopedia reads on Bosnia and Herzegovina: its cities and old towns, rivers, lakes, mountains, national parks and native animals.",
+      "url": "https://bs.wikipedia.org/wiki/Bosna_i_Hercegovina",
+      "license": "CC BY-SA 4.0",
+      "tags": [
+        "nonfiction",
+        "travel",
+        "nature",
+        "culture"
+      ],
+      "source": "wikipedia",
+      "pages": [
+        "Bosna i Hercegovina",
+        "Sarajevo",
+        "Baščaršija",
+        "Mostar",
+        "Stari most",
+        "Banja Luka",
+        "Tuzla",
+        "Zenica",
+        "Bihać",
+        "Travnik",
+        "Jajce",
+        "Počitelj",
+        "Visoko",
+        "Doboj",
+        "Livno",
+        "Brčko",
+        "Lukomir",
+        "Neretva",
+        "Drina",
+        "Una",
+        "Vrbas",
+        "Sana",
+        "Bosna (rijeka)",
+        "Vrelo Bosne",
+        "Štrbački buk",
+        "Boračko jezero",
+        "Prokoško jezero",
+        "Hutovo blato",
+        "Nacionalni park Sutjeska",
+        "Perućica",
+        "Maglić",
+        "Nacionalni park Una",
+        "Jahorina",
+        "Bjelašnica",
+        "Bosanski brdski konj",
+        "Tornjak"
+      ],
+      "drop": [
+        "^Susjedna naselja:\n\n(?:[^\n]*\\(\\d,\\d km\\)\n)+",
+        "^Pored grada Doboja, u općini su 1991[^\n]*\n\n(?:[^\n]*stanovnika\\)\n)+",
+        " ?Prema popisu stanovništva iz 2026\\.[^\n]*"
+      ],
+      "replace": [
+        [
+          ", ćirilica Босна и Херцеговина",
+          ""
+        ],
+        [
+          "[​‌‎]",
+          ""
+        ]
+      ],
+      "append": "Izvor: Wikipedia, slobodna enciklopedija (https://bs.wikipedia.org/), uvodi navedenih članaka, licenca CC BY-SA 4.0."
+    },
+    {
+      "id": "bs-bih-historija-kultura",
+      "level": "B1",
+      "title": "Historija i kultura Bosne i Hercegovine",
+      "author": "Wikipedia",
+      "summary": "Short encyclopedia reads on Bosnian history, language, music, writers and food, from the medieval stećci and Ban Kulin to ćevapi and the Sarajevo Film Festival.",
+      "url": "https://bs.wikipedia.org/wiki/Historija_Bosne_i_Hercegovine",
+      "license": "CC BY-SA 4.0",
+      "tags": [
+        "nonfiction",
+        "history",
+        "culture"
+      ],
+      "source": "wikipedia",
+      "pages": [
+        "Stećak",
+        "Kulin ban",
+        "Povelja Kulina bana",
+        "Crkva bosanska",
+        "Bosansko Kraljevstvo",
+        "Tvrtko I, kralj Bosne",
+        "Bosanski pašaluk",
+        "Gazi Husrev-begova džamija",
+        "Mehmed-paša Sokolović",
+        "Most Mehmed-paše Sokolovića",
+        "Husein-kapetan Gradaščević",
+        "Sarajevski atentat",
+        "Zimske olimpijske igre 1984.",
+        "Vučko",
+        "Opsada Sarajeva",
+        "Tunel spasa",
+        "Bošnjaci",
+        "Bosanski jezik",
+        "Bosančica",
+        "Sevdalinka",
+        "Saz",
+        "Hasanaginica",
+        "Aleksa Šantić",
+        "Petar Kočić",
+        "Ivo Andrić",
+        "Meša Selimović",
+        "Mak Dizdar",
+        "Sarajevo Film Festival",
+        "Bosanska kuhinja",
+        "Ćevapi",
+        "Burek",
+        "Bosanski lonac",
+        "Begova čorba",
+        "Baklava",
+        "Tufahija",
+        "Bosanski ćilim"
+      ],
+      "replace": [
+        [
+          " \\(osmanlijski turski: [^;]*; ",
+          " ("
+        ],
+        [
+          "Saz +\\(perzijski: [^)]*\\) +",
+          "Saz "
+        ],
+        [
+          "Tufahija, \\(arapski: [^)]*\\)",
+          "Tufahija je"
+        ],
+        [
+          "[​‌‎]",
+          ""
+        ]
+      ],
+      "append": "Izvor: Wikipedia, slobodna enciklopedija (https://bs.wikipedia.org/), uvodi navedenih članaka, licenca CC BY-SA 4.0."
+    },
+    {
+      "id": "bs-corovic-pripovijetke",
+      "level": "B2",
+      "title": "Đul-begova Zejna i druge pripovijetke",
+      "author": "Svetozar Ćorović",
+      "summary": "Svetozar Ćorović's stories of Muslim Mostar around 1900: begs and hodžas, lovesick girls, neighbours gathered after iftar and old men left behind by Austrian rule.",
+      "url": "https://sr.wikisource.org/wiki/Аутор:Светозар_Ћоровић",
+      "license": "Public domain",
+      "tags": [
+        "short stories",
+        "classic"
+      ],
+      "source": "wikisource",
+      "site": "sr.wikisource.org",
+      "variant": "sr-el",
+      "pages": [
+        "Хоџа Салих",
+        "Сан Мехе Фењерџије",
+        "Осман-бегова шаргија",
+        "Ђул-бегова Зејна",
+        "Махмут-бег",
+        "Авдага",
+        "Иза ифтара",
+        "Иза хамама"
+      ],
+      "drop": [
+        "^1[89]\\d\\d\\.?\n\n(?=Izvori\n)",
+        "^Crtica je prvi put objavljena[^\n]*\n\n",
+        "^Događaje koje Mahmut-beg priča[^\n]*\n\n",
+        "^Izvori\n\nSvetozar Ćorović: [^\n]*\n?"
+      ],
+      "append": "Izvor: Wikizvornik (https://sr.wikisource.org/wiki/Аутор:Светозар_Ћоровић), latinicom. Djelo je u javnom vlasništvu."
+    },
+    {
+      "id": "bs-sevdalinke",
+      "level": "C1",
+      "title": "Sevdalinke i balade",
+      "author": "Narodna književnost",
+      "summary": "Traditional Bosnian love songs (sevdalinke) and folk ballads, with Hasanaginica, the death of the Morić brothers and the hero Đerzelez Alija.",
+      "url": "https://bs.wikisource.org/wiki/Kategorija:Sevdalinke",
+      "license": "Public domain",
+      "tags": [
+        "poetry",
+        "legends",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Ah meraka u večeri rane",
+        "Ah, moj Aljo",
+        "Ah, moj doro",
+        "Ašikovah tri godine dana",
+        "Ašikuje Adem-aga",
+        "Bajram ide, Bajramu se nadam",
+        "Banja Luko i ravnine tvoje",
+        "Bol boluje lijepa Fahira",
+        "Bosiok se s rosom zamjerio",
+        "Bosno moja, divna, mila",
+        "Bosno moja, sirotice kleta",
+        "Crven fesić, mamo",
+        "Djevojka je Suncu govorila",
+        "Djevojka je u šumi zaspala",
+        "Djevojka je zelen bor sadila",
+        "Djevojka sokolu zulum učinila",
+        "Došla voda od brijega do brijega",
+        "Draga dragom na ruci zaspala",
+        "Dunjaluče, golem ti si",
+        "Dva su cvijeta u bostanu rasla",
+        "Dvore gradi Komadina Mujo",
+        "Falila se Šarića kaduna",
+        "Gnijezdo vila ptica lastavica",
+        "Grana od bora pala kraj mora",
+        "Ibrahim se u mejhani hvali",
+        "Ikindija, sunce zalazaše",
+        "Ima l' jada k'o kad akšam pada",
+        "Ja zagrizoh šareniku jabuku",
+        "Jesam li ti dragi govorila",
+        "Jutros prođoh kroz čaršiju",
+        "Jutros rano podranila danica",
+        "Kad ja pođoh na Bembašu",
+        "Konj zelenko rosnu travu pase",
+        "Ljepši dragi nego li ga kažu",
+        "Majka Fatu kroz tri gore viče",
+        "Mislio sam, moja mila draga",
+        "Moj dilbere",
+        "Mujo kuje konja po mjesecu",
+        "Na Obhođi, prema Bakijama",
+        "Ne čudim se mraku ni oblaku",
+        "Opkladi se momče i djevojče",
+        "Podne uči u Mostaru gradu",
+        "Pokraj grada Sarajeva",
+        "Put putuje Latif-aga",
+        "Puče puška, puče druga, iz Carigrada",
+        "Razbolje se gondže Mehmede",
+        "Razbolje se lijepa Hajrija",
+        "Razbolje se sultan Sulejmane",
+        "Rumena mi ruža procvala",
+        "Sabah-zora, ezan uči",
+        "Sinoć beže iz planine dođe",
+        "Snijeg pade na behar na voće",
+        "Srdo moja, ne srdi se na me",
+        "Sunce sjaše, kiša rominjaše",
+        "Tamna noći, tamna ti si kleta",
+        "Trepetljika trepetala",
+        "U Trebinju gradu",
+        "Uzeh đugum i maštrafu",
+        "Vezak vezla Adem-kada",
+        "Vihor ružu niz polje tjeraše",
+        "Voljelo se dvoje mladih",
+        "Zaplakala stara majka Džafer-begova",
+        "Čaršijska",
+        "Čudila se, aman ja",
+        "Čudna jada od Mostara grada",
+        "Đugum kuje đugumdžija Mujo",
+        "Što sam mlada, da sam voda hladna",
+        "Što se ono Travnik zamaglio",
+        "Što se sjaji nasred Sarajeva",
+        "Hasanaginica",
+        "Smrt braće Morića",
+        "Đerzelez Alija"
+      ],
+      "drop": [
+        "^Izvor: Isaković[^\n]*\n?",
+        "^Verzija 1\n\n",
+        "^Verzija 2\n\n[\\s\\S]*?(?=^Podne uči u Mostaru gradu\n)"
+      ],
+      "replace": [
+        [
+          "&#039;",
+          "'"
+        ],
+        [
+          "^(Ah,\\ moj\\ Aljo|Ah,\\ moj\\ doro|Ašikovah\\ tri\\ godine\\ dana|Ašikuje\\ Adem\\-aga|Bajram\\ ide,\\ Bajramu\\ se\\ nadam|Banja\\ Luko\\ i\\ ravnine\\ tvoje|Bosiok\\ se\\ s\\ rosom\\ zamjerio|Bosno\\ moja,\\ divna,\\ mila|Bosno\\ moja,\\ sirotice\\ kleta|Crven\\ fesić,\\ mamo|Djevojka\\ je\\ Suncu\\ govorila|Djevojka\\ je\\ u\\ šumi\\ zaspala|Djevojka\\ je\\ zelen\\ bor\\ sadila|Djevojka\\ sokolu\\ zulum\\ učinila|Došla\\ voda\\ od\\ brijega\\ do\\ brijega|Draga\\ dragom\\ na\\ ruci\\ zaspala|Dunjaluče,\\ golem\\ ti\\ si|Dva\\ su\\ cvijeta\\ u\\ bostanu\\ rasla|Dvore\\ gradi\\ Komadina\\ Mujo|Grana\\ od\\ bora\\ pala\\ kraj\\ mora|Ibrahim\\ se\\ u\\ mejhani\\ hvali|Ikindija,\\ sunce\\ zalazaše|Ima\\ l'\\ jada\\ k'o\\ kad\\ akšam\\ pada|Ja\\ zagrizoh\\ šareniku\\ jabuku|Jutros\\ prođoh\\ kroz\\ čaršiju|Kad\\ ja\\ pođoh\\ na\\ Bembašu|Konj\\ zelenko\\ rosnu\\ travu\\ pase|Ljepši\\ dragi\\ nego\\ li\\ ga\\ kažu|Majka\\ Fatu\\ kroz\\ tri\\ gore\\ viče|Mislio\\ sam,\\ moja\\ mila\\ draga|Moj\\ dilbere|Mujo\\ kuje\\ konja\\ po\\ mjesecu|Na\\ Obhođi,\\ prema\\ Bakijama|Ne\\ čudim\\ se\\ mraku\\ ni\\ oblaku|Opkladi\\ se\\ momče\\ i\\ djevojče|Podne\\ uči\\ u\\ Mostaru\\ gradu|Pokraj\\ grada\\ Sarajeva|Puče\\ puška,\\ puče\\ druga,\\ iz\\ Carigrada|Rumena\\ mi\\ ruža\\ procvala|Sabah\\-zora,\\ ezan\\ uči|Sinoć\\ beže\\ iz\\ planine\\ dođe|Srdo\\ moja,\\ ne\\ srdi\\ se\\ na\\ me|Sunce\\ sjaše,\\ kiša\\ rominjaše|Tamna\\ noći,\\ tamna\\ ti\\ si\\ kleta|Trepetljika\\ trepetala|U\\ Trebinju\\ gradu|Uzeh\\ đugum\\ i\\ maštrafu|Vezak\\ vezla\\ Adem\\-kada|Vihor\\ ružu\\ niz\\ polje\\ tjeraše|Zaplakala\\ stara\\ majka\\ Džafer\\-begova|Čaršijska|Čudila\\ se,\\ aman\\ ja|Čudna\\ jada\\ od\\ Mostara\\ grada|Đugum\\ kuje\\ đugumdžija\\ Mujo|Što\\ sam\\ mlada,\\ da\\ sam\\ voda\\ hladna|Što\\ se\\ ono\\ Travnik\\ zamaglio|Što\\ se\\ sjaji\\ nasred\\ Sarajeva|Hasanaginica|Smrt\\ braće\\ Morića|Đerzelez\\ Alija)$",
+          "§§\\1"
+        ],
+        [
+          "^(Ah\\ meraka\\ u\\ večeri\\ rane|Bol\\ boluje\\ lijepa\\ Fahira|Falila\\ se\\ Šarića\\ kaduna|Gnijezdo\\ vila\\ ptica\\ lastavica|Jesam\\ li\\ ti\\ dragi\\ govorila|Jutros\\ rano\\ podranila\\ danica|Put\\ putuje\\ Latif\\-aga|Razbolje\\ se\\ gondže\\ Mehmede|Razbolje\\ se\\ lijepa\\ Hajrija|Razbolje\\ se\\ sultan\\ Sulejmane|Snijeg\\ pade\\ na\\ behar\\ na\\ voće|Voljelo\\ se\\ dvoje\\ mladih)$",
+          "§§\\1\n\\1"
+        ],
+        [
+          "^([IVX]+)$",
+          "§§\\1"
+        ],
+        [
+          "\n\n+",
+          "\n"
+        ],
+        [
+          "^§§([^\n]*)\n",
+          "\n\n\\1\n\n"
+        ]
+      ],
+      "append": "Izvor: Wikizvor (https://bs.wikisource.org/wiki/Kategorija:Sevdalinke). Djelo je u javnom vlasništvu."
+    },
+    {
+      "id": "bs-kocic-pripovijetke",
+      "level": "C1",
+      "title": "Jazavac pred sudom i pripovijetke",
+      "author": "Petar Kočić",
+      "summary": "Petar Kočić's peasants of the Bosnian Krajina: mountain stories, the tall tales of Simeun Đak, and the comic play in which David Štrbac takes a badger to court.",
+      "url": "https://sr.wikisource.org/wiki/Аутор:Петар_Кочић",
+      "license": "Public domain",
+      "tags": [
+        "short stories",
+        "humour",
+        "classic"
+      ],
+      "source": "wikisource",
+      "site": "sr.wikisource.org",
+      "variant": "sr-el",
+      "pages": [
+        "Јаблан",
+        "Мргуда",
+        "Кроз мећаву",
+        "Гроб Слатке Душе",
+        "Мрачајски прото",
+        "Код Марканова точка",
+        "Тајна невоља Смаје Субаше",
+        "Вуков гај",
+        "Зулум Симеуна Ђака",
+        "Мејдан Симеуна Ђака",
+        "Истинити зулум Симеуна Ђака",
+        "Јазавац пред судом"
+      ],
+      "drop": [
+        "^Napomena\n\nPoglavica Zemaljske[^\n]*\n\n",
+        "^Napomen[ae]\n\n(Ov[ua] [^\n]*\n\n)?",
+        "^Izvori?\n\nPetar Kočić: SABRANA[^\n]*\n?",
+        "^Reference\n\nPetar Kočić: Jazavac pred sudom\n?",
+        "^Petar Kočić\n\n"
+      ],
+      "replace": [
+        [
+          "^(Vukov gaj)\n\n\\1\n",
+          "\\1\n"
+        ],
+        [
+          "^- - - - - - - - - - - - -$",
+          "* * *"
+        ],
+        [
+          "‌",
+          ""
+        ]
+      ],
+      "append": "Izvor: Wikizvornik (https://sr.wikisource.org/wiki/Аутор:Петар_Кочић), latinicom. Djelo je u javnom vlasništvu."
+    },
+    {
+      "id": "bs-pjesme-santic-catic",
+      "level": "C1",
+      "title": "Emina i druge pjesme",
+      "author": "Aleksa Šantić, Musa Ćazim Ćatić",
+      "summary": "Poems of Mostar and Bosnia by Aleksa Šantić and Musa Ćazim Ćatić, with a few by Safvet-beg Bašagić and Umihana Čuvidina.",
+      "url": "https://bs.wikisource.org/wiki/Kategorija:Poezija",
+      "license": "Public domain",
+      "tags": [
+        "poetry",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Emina (Šantić)",
+        "Ostajte ovdje...",
+        "Što te nema...",
+        "Pred kapidžikom",
+        "Lijepa je Hana",
+        "Behar",
+        "Gondže ružo, u zelenom sadu",
+        "Hasan-agin sevdah",
+        "Ej konjicu...",
+        "Bosna žubori",
+        "Kraj Neretve",
+        "Herceg Bosni",
+        "Ramazanska večer",
+        "Kurban-Bajramski kandilj",
+        "Ja sam vjerni rob ljepote",
+        "Ja nijesam sanjar...",
+        "Pjesnik (Ćatić)",
+        "Težaku (Ćatić)",
+        "Ja imam dilber-dragu",
+        "Da sam onaj tihi lahor",
+        "U sevdahu",
+        "Prvi cjelov",
+        "Sjećaš li se kad si lani",
+        "Vjerov'o sam",
+        "Tvoje oči",
+        "Ti više n'jesi moja",
+        "Uvehli cvijetak",
+        "Zambak",
+        "Gle, snijeg pada",
+        "Zimska slika",
+        "Oj šumice mila",
+        "Nostalgija (Ćatić)",
+        "Notturno (Ćatić)",
+        "Ljubavi (Ćatić)",
+        "Tri gazela (Ćatić)",
+        "Tri gazela (Ćatić)/I",
+        "Tri gazela (Ćatić)/II",
+        "Tri gazela (Ćatić)/III",
+        "Proljetni soneti (Ćatić)",
+        "Proljetni soneti (Ćatić)/I",
+        "Proljetni soneti (Ćatić)/II",
+        "Proljetni soneti (Ćatić)/III",
+        "Proljetni soneti (Ćatić)/IV",
+        "Proljetni soneti (Ćatić)/V",
+        "Proljetni soneti (Ćatić)/VI",
+        "Proljetni soneti (Ćatić)/VII",
+        "Jesenski plač",
+        "Jesenski plač/I",
+        "Jesenski plač/II",
+        "Pošljednja želja Zmajeva",
+        "Sjaj, mjeseče",
+        "Evo ovu rumen-ružu",
+        "Sarajlije iđu na vojsku protiv Srbije"
+      ],
+      "drop": [
+        "^Izvor\n\n[^\n]*\n",
+        "^<poem>\n",
+        "^I\n\n(?:[IVX]+\n\n)+(?=I\n\n)"
+      ],
+      "replace": [
+        [
+          "&#039;",
+          "'"
+        ],
+        [
+          "^(Emina\\ \\(Šantić\\)|Ostajte\\ ovdje\\.\\.\\.|Što\\ te\\ nema\\.\\.\\.|Pred\\ kapidžikom|Lijepa\\ je\\ Hana|Behar|Gondže\\ ružo,\\ u\\ zelenom\\ sadu|Hasan\\-agin\\ sevdah|Ej\\ konjicu\\.\\.\\.|Bosna\\ žubori|Kraj\\ Neretve|Herceg\\ Bosni|Ramazanska\\ večer|Kurban\\-Bajramski\\ kandilj|Ja\\ sam\\ vjerni\\ rob\\ ljepote|Ja\\ nijesam\\ sanjar\\.\\.\\.|Pjesnik\\ \\(Ćatić\\)|Težaku\\ \\(Ćatić\\)|Ja\\ imam\\ dilber\\-dragu|Da\\ sam\\ onaj\\ tihi\\ lahor|U\\ sevdahu|Prvi\\ cjelov|Vjerov'o\\ sam|Tvoje\\ oči|Ti\\ više\\ n'jesi\\ moja|Uvehli\\ cvijetak|Zambak|Gle,\\ snijeg\\ pada|Zimska\\ slika|Oj\\ šumice\\ mila|Nostalgija\\ \\(Ćatić\\)|Notturno\\ \\(Ćatić\\)|Ljubavi\\ \\(Ćatić\\)|Tri\\ gazela\\ \\(Ćatić\\)|Proljetni\\ soneti\\ \\(Ćatić\\)|Jesenski\\ plač|Pošljednja\\ želja\\ Zmajeva|Sjaj,\\ mjeseče|Evo\\ ovu\\ rumen\\-ružu|Sarajlije\\ iđu\\ na\\ vojsku\\ protiv\\ Srbije)$",
+          "§§\\1"
+        ],
+        [
+          "^(Sjećaš\\ li\\ se\\ kad\\ si\\ lani)$",
+          "§§\\1\n\\1"
+        ],
+        [
+          "^([IVX]+)$",
+          "§§\\1"
+        ],
+        [
+          "\n\n+",
+          "\n"
+        ],
+        [
+          "^§§([^\n]*)\n",
+          "\n\n\\1\n\n"
+        ],
+        [
+          " \\((Šantić|Ćatić)\\)$",
+          ""
+        ]
+      ],
+      "append": "Izvor: Wikizvor (https://bs.wikisource.org/wiki/Kategorija:Poezija). Djelo je u javnom vlasništvu."
+    },
+    {
+      "id": "bs-bez-nade",
+      "level": "C2",
+      "title": "Bez nade",
+      "author": "Osman-Aziz",
+      "summary": "Mostar in the first years of Austrian rule, where old Alaga's family falls apart around him until his widowed daughter Đulsa is left alone and without hope.",
+      "url": "https://bs.wikisource.org/wiki/Bez_nade",
+      "license": "Public domain",
+      "tags": [
+        "novel",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Bez nade/I",
+        "Bez nade/II",
+        "Bez nade/III",
+        "Bez nade/IV",
+        "Bez nade/V",
+        "Bez nade/VI",
+        "Bez nade/VII",
+        "Bez nade/VIII",
+        "Bez nade/IX",
+        "Bez nade/X",
+        "Bez nade/XI",
+        "Bez nade/XII",
+        "Bez nade/XIII",
+        "Bez nade/XIV",
+        "Bez nade/XV",
+        "Bez nade/XVI",
+        "Bez nade/XVII"
+      ],
+      "drop": [
+        "^Rječnik$\n*"
+      ],
+      "append": "Izvor: Wikizvor (https://bs.wikisource.org/wiki/Bez_nade). Djelo je u javnom vlasništvu."
+    }
+  ]
+}
