@@ -518,6 +518,14 @@ object BookPacks {
             downloadSize = 985_749,
         ),
         BookPack(
+            id = "books-so",
+            languageCode = "so",
+            title = "Somali",
+            summary = "Somali from A1 to B2: African children's stories and folk tales, and Wikipedia reads on Somalia's cities, food, poets, history and culture.",
+            url = "$BASE_URL/books-so.sqlite.gzip",
+            downloadSize = 49_453,
+        ),
+        BookPack(
             id = "books-sq",
             languageCode = "sq",
             title = "Albanian",

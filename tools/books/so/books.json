@@ -1,0 +1,752 @@
+{
+  "language": "so",
+  "books": [
+    {
+      "id": "so-sheekooyin-gaagaaban",
+      "level": "A1",
+      "title": "Sheekooyin gaagaaban",
+      "author": "African Storybook",
+      "summary": "Seventeen very short picture-book stories from the African Storybook: reading alone, fire, water, a kind teacher, hide-and-seek, a very tall man, counting animals at the waterhole and the frog and the snake.",
+      "url": "https://www.africanstorybook.org/",
+      "license": "CC BY 4.0",
+      "tags": [
+        "children",
+        "story"
+      ],
+      "source": "url",
+      "format": "html",
+      "text_urls": [
+        "https://www.africanstorybook.org/newviewer/index.php?id=52405&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=52384&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=52373&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=51178&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=51080&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=52406&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=52310&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=52114&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=52448&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=52447&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=52387&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=52481&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=52092&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=49035&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=52117&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=52376&bt=2",
+        "https://www.africanstorybook.org/newviewer/index.php?id=51807&bt=3"
+      ],
+      "drop": [
+        "^\\d{1,2}\\n",
+        "^\\.\\.\\n"
+      ],
+      "replace": [
+        [
+          "â€¦",
+          "…"
+        ],
+        [
+          "Ã©",
+          "é"
+        ],
+        [
+          "Ã¨",
+          "è"
+        ],
+        [
+          "Ã²",
+          "ò"
+        ],
+        [
+          "áº¸",
+          "Ẹ"
+        ],
+        [
+          "áº¹",
+          "ẹ"
+        ],
+        [
+          "â€œ",
+          "“"
+        ],
+        [
+          "â€",
+          "”"
+        ],
+        [
+          "â€™",
+          "’"
+        ],
+        [
+          "â€˜",
+          "‘"
+        ],
+        [
+          "â€“",
+          "–"
+        ],
+        [
+          "â€”",
+          "—"
+        ],
+        [
+          "uÄŸur danbeyntii",
+          "ugu danbeyntii"
+        ],
+        [
+          "Â",
+          ""
+        ],
+        [
+          "Document\\n\\nPlease view the book\\nin landscape mode\\.\\n\\n([^\\n]+)\\n\\n(?:[^\\n]+\\n\\n){0,4}?Somali\\n\\n",
+          "\\1\\n\\n"
+        ],
+        [
+          "You are free to download[^\\n]*\\n\\n[^\\n]*\\n\\nAuthor - ",
+          "(African Storybook, CC BY 4.0: "
+        ],
+        [
+          "^Illustration - *\\n",
+          ""
+        ],
+        [
+          "\\nTranslation - ([^\\n]*)",
+          ", tarjumaad: \\1"
+        ],
+        [
+          "\\nAdaptation - ([^\\n]*)",
+          ", wax ka beddel: \\1"
+        ],
+        [
+          "\\nIllustration - ([^\\n]*)",
+          "; sawirro: \\1"
+        ],
+        [
+          "\\nLanguage - [^\\n]*\\nLevel - [^\\n]*\\n\\n©[^\\n]*\\nCreative Commons: Attribution 4\\.0\\nSource [^\\n]*\\nOriginal source[^\\n]*",
+          ")"
+        ],
+        [
+          "Waayitaanka Hooyaday/ Dhimashada/Geerida Hooy",
+          "Waayitaanka Hooyaday"
+        ],
+        [
+          " / canbuurkeedu",
+          ""
+        ],
+        [
+          " / caruusadayda",
+          ""
+        ],
+        [
+          "(Waxaan bartaa sida loo qoro warqadaha\\.)\\n+\\1",
+          "\\1"
+        ],
+        [
+          "; sawirro: , ",
+          "; sawirro: "
+        ],
+        [
+          "Whakhti",
+          "Wakhti"
+        ],
+        [
+          "sac a wood badan",
+          "sac awood badan"
+        ],
+        [
+          "[ \\t]+\\n",
+          "\\n"
+        ],
+        [
+          "  +",
+          " "
+        ]
+      ],
+      "append": "Isha: African Storybook (https://www.africanstorybook.org), ruqsadda CC BY 4.0."
+    },
+    {
+      "id": "so-sheekooyinka-carruurta",
+      "level": "A2",
+      "title": "Sheekooyinka carruurta",
+      "author": "African Storybook",
+      "summary": "Eighteen short African children's stories from the African Storybook: the donkey and the ox, how a nose got bent in a market brawl, a man and a lion, a bus to the city, a kidnapping foiled and the little animal who outwits Elephant and Gorilla to become queen.",
+      "url": "https://www.africanstorybook.org/",
+      "license": "CC BY 4.0",
+      "tags": [
+        "children",
+        "fables",
+        "animals"
+      ],
+      "source": "url",
+      "format": "html",
+      "text_urls": [
+        "https://www.africanstorybook.org/newviewer/index.php?id=52499&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=52478&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=52370&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=52161&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=52495&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=52487&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=52320&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=52470&bt=2",
+        "https://www.africanstorybook.org/newviewer/index.php?id=52386&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=52482&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=52497&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=52479&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=52187&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=52857&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=52369&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=52395&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=52428&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=52377&bt=3"
+      ],
+      "drop": [
+        "^\\d{1,2}\\n",
+        "^\\.\\.\\n"
+      ],
+      "replace": [
+        [
+          "â€¦",
+          "…"
+        ],
+        [
+          "Ã©",
+          "é"
+        ],
+        [
+          "Ã¨",
+          "è"
+        ],
+        [
+          "Ã²",
+          "ò"
+        ],
+        [
+          "áº¸",
+          "Ẹ"
+        ],
+        [
+          "áº¹",
+          "ẹ"
+        ],
+        [
+          "â€œ",
+          "“"
+        ],
+        [
+          "â€",
+          "”"
+        ],
+        [
+          "â€™",
+          "’"
+        ],
+        [
+          "â€˜",
+          "‘"
+        ],
+        [
+          "â€“",
+          "–"
+        ],
+        [
+          "â€”",
+          "—"
+        ],
+        [
+          "uÄŸur danbeyntii",
+          "ugu danbeyntii"
+        ],
+        [
+          "Â",
+          ""
+        ],
+        [
+          "Document\\n\\nPlease view the book\\nin landscape mode\\.\\n\\n([^\\n]+)\\n\\n(?:[^\\n]+\\n\\n){0,4}?Somali\\n\\n",
+          "\\1\\n\\n"
+        ],
+        [
+          "You are free to download[^\\n]*\\n\\n[^\\n]*\\n\\nAuthor - ",
+          "(African Storybook, CC BY 4.0: "
+        ],
+        [
+          "^Illustration - *\\n",
+          ""
+        ],
+        [
+          "\\nTranslation - ([^\\n]*)",
+          ", tarjumaad: \\1"
+        ],
+        [
+          "\\nAdaptation - ([^\\n]*)",
+          ", wax ka beddel: \\1"
+        ],
+        [
+          "\\nIllustration - ([^\\n]*)",
+          "; sawirro: \\1"
+        ],
+        [
+          "\\nLanguage - [^\\n]*\\nLevel - [^\\n]*\\n\\n©[^\\n]*\\nCreative Commons: Attribution 4\\.0\\nSource [^\\n]*\\nOriginal source[^\\n]*",
+          ")"
+        ],
+        [
+          "Waayitaanka Hooyaday/ Dhimashada/Geerida Hooy",
+          "Waayitaanka Hooyaday"
+        ],
+        [
+          " / canbuurkeedu",
+          ""
+        ],
+        [
+          " / caruusadayda",
+          ""
+        ],
+        [
+          "(Waxaan bartaa sida loo qoro warqadaha\\.)\\n+\\1",
+          "\\1"
+        ],
+        [
+          "; sawirro: , ",
+          "; sawirro: "
+        ],
+        [
+          "Whakhti",
+          "Wakhti"
+        ],
+        [
+          "sac a wood badan",
+          "sac awood badan"
+        ],
+        [
+          "[ \\t]+\\n",
+          "\\n"
+        ],
+        [
+          "  +",
+          " "
+        ]
+      ],
+      "append": "Isha: African Storybook (https://www.africanstorybook.org), ruqsadda CC BY 4.0."
+    },
+    {
+      "id": "so-sheekooyin-dhaadheer",
+      "level": "B1",
+      "title": "Sheekooyin dhaadheer",
+      "author": "African Storybook",
+      "summary": "Thirteen longer African stories from the African Storybook: the short man who saved his village, a lost child at the market, the dishonest meerkat, a first bus trip, a village visit, and Hare, Elephant and the pumpkin.",
+      "url": "https://www.africanstorybook.org/",
+      "license": "CC BY 4.0",
+      "tags": [
+        "children",
+        "fables",
+        "story"
+      ],
+      "source": "url",
+      "format": "html",
+      "text_urls": [
+        "https://www.africanstorybook.org/newviewer/index.php?id=52486&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=52485&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=52011&bt=2",
+        "https://www.africanstorybook.org/newviewer/index.php?id=52219&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=52484&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=52321&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=52451&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=52480&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=52459&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=52153&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=51993&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=52222&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=52444&bt=3"
+      ],
+      "drop": [
+        "^\\d{1,2}\\n",
+        "^\\.\\.\\n"
+      ],
+      "replace": [
+        [
+          "â€¦",
+          "…"
+        ],
+        [
+          "Ã©",
+          "é"
+        ],
+        [
+          "Ã¨",
+          "è"
+        ],
+        [
+          "Ã²",
+          "ò"
+        ],
+        [
+          "áº¸",
+          "Ẹ"
+        ],
+        [
+          "áº¹",
+          "ẹ"
+        ],
+        [
+          "â€œ",
+          "“"
+        ],
+        [
+          "â€",
+          "”"
+        ],
+        [
+          "â€™",
+          "’"
+        ],
+        [
+          "â€˜",
+          "‘"
+        ],
+        [
+          "â€“",
+          "–"
+        ],
+        [
+          "â€”",
+          "—"
+        ],
+        [
+          "uÄŸur danbeyntii",
+          "ugu danbeyntii"
+        ],
+        [
+          "Â",
+          ""
+        ],
+        [
+          "Document\\n\\nPlease view the book\\nin landscape mode\\.\\n\\n([^\\n]+)\\n\\n(?:[^\\n]+\\n\\n){0,4}?Somali\\n\\n",
+          "\\1\\n\\n"
+        ],
+        [
+          "You are free to download[^\\n]*\\n\\n[^\\n]*\\n\\nAuthor - ",
+          "(African Storybook, CC BY 4.0: "
+        ],
+        [
+          "^Illustration - *\\n",
+          ""
+        ],
+        [
+          "\\nTranslation - ([^\\n]*)",
+          ", tarjumaad: \\1"
+        ],
+        [
+          "\\nAdaptation - ([^\\n]*)",
+          ", wax ka beddel: \\1"
+        ],
+        [
+          "\\nIllustration - ([^\\n]*)",
+          "; sawirro: \\1"
+        ],
+        [
+          "\\nLanguage - [^\\n]*\\nLevel - [^\\n]*\\n\\n©[^\\n]*\\nCreative Commons: Attribution 4\\.0\\nSource [^\\n]*\\nOriginal source[^\\n]*",
+          ")"
+        ],
+        [
+          "Waayitaanka Hooyaday/ Dhimashada/Geerida Hooy",
+          "Waayitaanka Hooyaday"
+        ],
+        [
+          " / canbuurkeedu",
+          ""
+        ],
+        [
+          " / caruusadayda",
+          ""
+        ],
+        [
+          "(Waxaan bartaa sida loo qoro warqadaha\\.)\\n+\\1",
+          "\\1"
+        ],
+        [
+          "; sawirro: , ",
+          "; sawirro: "
+        ],
+        [
+          "Whakhti",
+          "Wakhti"
+        ],
+        [
+          "sac a wood badan",
+          "sac awood badan"
+        ],
+        [
+          "[ \\t]+\\n",
+          "\\n"
+        ],
+        [
+          "  +",
+          " "
+        ]
+      ],
+      "append": "Isha: African Storybook (https://www.africanstorybook.org), ruqsadda CC BY 4.0."
+    },
+    {
+      "id": "so-soomaaliya-maqaallo",
+      "level": "B1",
+      "title": "Soomaaliya: magaalooyin, dhaqan iyo dabeecad",
+      "author": "Wikipedia",
+      "summary": "Twenty-nine encyclopedia introductions from the Somali Wikipedia on the Horn of Africa: its rivers and cities, the Somali language and flag, canjeero and xalwo, camels and lions, and the poets Raage Ugaas, Ismaaciil Mire and Hadraawi and the singer Magool.",
+      "url": "https://so.wikipedia.org/",
+      "license": "CC BY-SA 4.0",
+      "tags": [
+        "culture",
+        "travel",
+        "nature",
+        "history"
+      ],
+      "source": "wikipedia",
+      "pages": [
+        "Geeska Afrika (goob)",
+        "Wabiga Jubba",
+        "Wabiga Shabeelle",
+        "Muqdisho",
+        "Hargeysa",
+        "Kismaayo",
+        "Berbera",
+        "Boosaaso",
+        "Boorama",
+        "Garoowe",
+        "Baydhabo",
+        "Gaalkacyo",
+        "Beledweyne",
+        "Laas Geel",
+        "Af Soomaali",
+        "Calanka ciraad",
+        "Maanso",
+        "Canjeero",
+        "Malawax",
+        "Xalwo",
+        "Ramadaan",
+        "Geel",
+        "Libaax",
+        "Shabeel",
+        "Maroodi",
+        "Raage Ugaas",
+        "Ismaaciil Mire",
+        "Maxamed Warsame",
+        "Xaliima Magool"
+      ],
+      "drop": [
+        "^(?:Kani waa maqaal ku saabsan|Boga \"|Sharaxaad badan iyo faahfaahin|Sidoo kale fiiri)[^\\n]*\\n",
+        "^ *(?:Learn Courage From Creation|PROOT : - D|Father of somali poetry[^\\n]*|Islām—The Way to God[^\\n]*)\\n?",
+        "^Beledweyne waxaa dega beelaha[^\\n]*\\n?"
+      ],
+      "replace": [
+        [
+          "\\s*\\((?:[^()\\n]|\\([^()\\n]*\\))*?(?:Af Carabi|Carabi:|Af Ingiriis|Ingiriisi:|Soomaali:|Af-Laatiin)(?:[^()\\n]|\\([^()\\n]*\\))*\\)",
+          ""
+        ],
+        [
+          "\\s*\\(\\d[\\d–.,]* °F\\)",
+          ""
+        ],
+        [
+          "\\s*\\([^()\\n]*\\b(?:ft|in|mi|sq mi|mayls)\\)",
+          ""
+        ],
+        [
+          "\\s*\\( *[\\u0600-\\u06ff ]+\\)",
+          ""
+        ],
+        [
+          "\\[xigasho u-baahan\\]",
+          ""
+        ],
+        [
+          "[ \\t]+\\n",
+          "\\n"
+        ],
+        [
+          "[ \\t]+([,.;:])",
+          "\\1"
+        ],
+        [
+          "  +",
+          " "
+        ],
+        [
+          "^Geeska Afrika \\(goob\\)$",
+          "Geeska Afrika"
+        ],
+        [
+          "Ramadaan \\(Af Carabi: رمضان\\); dhawaaq: ; sidoo kale loogu dhawaaqo: Ramazan, Ramzan, Ramadhan, ama Ramathan\\)",
+          "Ramadaan"
+        ],
+        [
+          "Geela\": ",
+          "Geela "
+        ],
+        [
+          "waa waa qaalin, dhawqaa stay ku kala duwan yihiin",
+          "waa qaalin"
+        ],
+        [
+          "\\*Panthera\\*",
+          "Panthera"
+        ],
+        [
+          " oo uu maamuli jiray 5 Talyaanigu 190kii",
+          ""
+        ],
+        [
+          "iuo aad",
+          "iyo aad"
+        ],
+        [
+          "^Jubba River waa",
+          "Wabiga Jubba waa"
+        ],
+        [
+          "^Hargeisa waa",
+          "Hargeysa waa"
+        ],
+        [
+          "^Kismayo waa",
+          "Kismaayo waa"
+        ],
+        [
+          "^Bosaso,",
+          "Boosaaso,"
+        ],
+        [
+          "^Calanka ciraad$",
+          "Calanka Soomaaliya"
+        ],
+        [
+          "^Maxamed Warsame$",
+          "Hadraawi"
+        ],
+        [
+          "taariikhda\\.waxa",
+          "taariikhda. Waxa"
+        ]
+      ],
+      "append": "Isha: Wikipedia-da Af-Soomaaliga (https://so.wikipedia.org/), hordhacyada maqaallada kor ku xusan, ruqsadda CC BY-SA 4.0."
+    },
+    {
+      "id": "so-taariikhda-soomaaliya",
+      "level": "B2",
+      "title": "Taariikhda Soomaaliya",
+      "author": "Wikipedia",
+      "summary": "The history of Somalia from the Somali Wikipedia's article on the country: the origin of the name, Laas Geel and the ancient Land of Punt, the Islamic sultanates, the colonial era, independence in 1960 and the years since.",
+      "url": "https://so.wikipedia.org/wiki/Soomaaliya",
+      "license": "CC BY-SA 4.0",
+      "tags": [
+        "history",
+        "nonfiction"
+      ],
+      "source": "wikipedia",
+      "full": true,
+      "pages": [
+        "Soomaaliya"
+      ],
+      "to": "^Juqraafiga$",
+      "replace": [
+        [
+          "\\s*\\((?:[^()\\n]|\\([^()\\n]*\\))*?(?:Af Carabi|Carabi:|Af Ingiriis|Ingiriisi:|Soomaali:|Af-Laatiin)(?:[^()\\n]|\\([^()\\n]*\\))*\\)",
+          ""
+        ],
+        [
+          "\\s*\\(\\d[\\d–.,]* °F\\)",
+          ""
+        ],
+        [
+          "\\s*\\([^()\\n]*\\b(?:ft|in|mi|sq mi|mayls)\\)",
+          ""
+        ],
+        [
+          "\\s*\\( *[\\u0600-\\u06ff ]+\\)",
+          ""
+        ],
+        [
+          "\\[xigasho u-baahan\\]",
+          ""
+        ],
+        [
+          "[ \\t]+\\n",
+          "\\n"
+        ],
+        [
+          "[ \\t]+([,.;:])",
+          "\\1"
+        ],
+        [
+          "  +",
+          " "
+        ]
+      ],
+      "append": "Isha: Wikipedia, maqaalka «Soomaaliya» (https://so.wikipedia.org/wiki/Soomaaliya), ruqsadda CC BY-SA 4.0."
+    },
+    {
+      "id": "so-dhulka-dhaqanka",
+      "level": "B2",
+      "title": "Dhulka iyo dhaqanka Soomaaliya",
+      "author": "Wikipedia",
+      "summary": "Somalia's land and culture from the Somali Wikipedia's article on the country: its coast, mountains, climate and wildlife, its languages, and its architecture, poetry, music, food and sport.",
+      "url": "https://so.wikipedia.org/wiki/Soomaaliya",
+      "license": "CC BY-SA 4.0",
+      "tags": [
+        "culture",
+        "nature",
+        "nonfiction"
+      ],
+      "source": "wikipedia",
+      "full": true,
+      "pages": [
+        "Soomaaliya"
+      ],
+      "parts": [
+        {
+          "from": "^Juqraafiga$",
+          "to": "^Dowladda iyo siyaasadda$"
+        },
+        {
+          "from": "^Luqadaha$",
+          "to": "^Caafimaadka iyo waxbarashada$"
+        },
+        {
+          "from": "^Dhaqanka$",
+          "to": "^Sidoo kale eeg$"
+        }
+      ],
+      "replace": [
+        [
+          "\\s*\\((?:[^()\\n]|\\([^()\\n]*\\))*?(?:Af Carabi|Carabi:|Af Ingiriis|Ingiriisi:|Soomaali:|Af-Laatiin)(?:[^()\\n]|\\([^()\\n]*\\))*\\)",
+          ""
+        ],
+        [
+          "\\s*\\(\\d[\\d–.,]* °F\\)",
+          ""
+        ],
+        [
+          "\\s*\\([^()\\n]*\\b(?:ft|in|mi|sq mi|mayls)\\)",
+          ""
+        ],
+        [
+          "\\s*\\( *[\\u0600-\\u06ff ]+\\)",
+          ""
+        ],
+        [
+          "\\[xigasho u-baahan\\]",
+          ""
+        ],
+        [
+          "[ \\t]+\\n",
+          "\\n"
+        ],
+        [
+          "[ \\t]+([,.;:])",
+          "\\1"
+        ],
+        [
+          "  +",
+          " "
+        ]
+      ],
+      "append": "Isha: Wikipedia, maqaalka «Soomaaliya» (https://so.wikipedia.org/wiki/Soomaaliya), ruqsadda CC BY-SA 4.0."
+    }
+  ]
+}
