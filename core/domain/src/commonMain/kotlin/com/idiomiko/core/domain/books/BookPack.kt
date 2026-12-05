@@ -254,6 +254,14 @@ object BookPacks {
             downloadSize = 1_880_609,
         ),
         BookPack(
+            id = "books-hy",
+            languageCode = "hy",
+            title = "Armenian",
+            summary = "Authentic texts from A2 to C2: Aghayan's children's stories and fairy tales, Tumanyan's tales, stories and ballads, Wikipedia reads on Armenia, and classic prose by Nar-Dos, Bakunts, Shirvanzade, Raffi and Charents.",
+            url = "$BASE_URL/books-hy.sqlite.gzip",
+            downloadSize = 737_443,
+        ),
+        BookPack(
             id = "books-is",
             languageCode = "is",
             title = "Icelandic",
