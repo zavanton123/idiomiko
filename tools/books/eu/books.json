@@ -1,0 +1,571 @@
+{
+  "language": "eu",
+  "books": [
+    {
+      "id": "eu-animaliak",
+      "level": "B1",
+      "title": "Animaliak",
+      "author": "Txikipedia",
+      "summary": "Short children's-encyclopedia portraits of animals, from wolves and cats to bees and octopuses.",
+      "url": "https://eu.wikipedia.org/wiki/Txikipedia:Azala",
+      "license": "CC BY-SA 4.0",
+      "tags": [
+        "animals",
+        "nature",
+        "children",
+        "nonfiction"
+      ],
+      "source": "wikipedia",
+      "full": true,
+      "pages": [
+        "Txikipedia:Otso",
+        "Txikipedia:Hartz",
+        "Txikipedia:Azeri",
+        "Txikipedia:Katu",
+        "Txikipedia:Txakur",
+        "Txikipedia:Zaldi",
+        "Txikipedia:Behi",
+        "Txikipedia:Ardi",
+        "Txikipedia:Ahuntz",
+        "Txikipedia:Txerri",
+        "Txikipedia:Oilo",
+        "Txikipedia:Untxi",
+        "Txikipedia:Sagu",
+        "Txikipedia:Elefante",
+        "Txikipedia:Lehoi",
+        "Txikipedia:Tigre",
+        "Txikipedia:Jirafa",
+        "Txikipedia:Zebra",
+        "Txikipedia:Hipopotamo",
+        "Txikipedia:Gorila",
+        "Txikipedia:Tximino",
+        "Txikipedia:Kanguru",
+        "Txikipedia:Koala",
+        "Txikipedia:Pinguino",
+        "Txikipedia:Hontz",
+        "Txikipedia:Arrano",
+        "Txikipedia:Zikoina",
+        "Txikipedia:Txantxangorri",
+        "Txikipedia:Enara",
+        "Txikipedia:Erle",
+        "Txikipedia:Inurri",
+        "Txikipedia:Tximeleta",
+        "Txikipedia:Armiarma",
+        "Txikipedia:Barraskilo",
+        "Txikipedia:Igel",
+        "Txikipedia:Suge",
+        "Txikipedia:Krokodilo",
+        "Txikipedia:Dortoka",
+        "Txikipedia:Marrazo",
+        "Txikipedia:Izurde",
+        "Txikipedia:Balea",
+        "Txikipedia:Olagarro"
+      ],
+      "append": "Iturria: Txikipedia, Wikipedia euskarazkoaren haurrentzako atala (https://eu.wikipedia.org/wiki/Txikipedia:Azala), aipatutako artikuluak, CC BY-SA 4.0 lizentzia.",
+      "drop": [
+        "^(?:\\(wir\\) )?Deutsch\\n",
+        "^=* ?(?:Erreferentziak?|Ikus,? gainera|Kanpo loturak|Kanpo estekak|Oharrak|Argazki galeria|Bibliografia|Izena (?:beste|hainbat) hizkuntzetan|Izena hainbat hizkuntzatan|Gehiago jakin nahi baduzue|Esteka interesgarriak|Irudiak|Gehiago jakiteko|GEHIAGO JAKIN NAHI BADUZU|Joaldunei buruz gehiago jakin nahi\\?|Euskal Dantza egutegia|Pilota txapelketa nagusiak|Irakurri nahi sorgin ipuin bat\\?)(?: ?=+)? *\\n[\\s\\S]*?(?=^Txikipedia:|\\Z)",
+        "^== ?[^=\\n]*? ?==\\n(?=\\s*(?:Txikipedia:|\\Z))",
+        "^https?://\\S+\\n",
+        " ?[\\U0001F300-\\U0001FAFF☀-➿]️?",
+        "^ *\\. *\\n",
+        "^ +\\n",
+        "^Sailkapena\\n\\n(?:\\w+: \\w+\\n+)+",
+        "^(?:Sailkapen taxonomikoa|Erleen desagerpena)\\n",
+        "^\\.\\.\\.\\n"
+      ],
+      "replace": [
+        [
+          "^Txikipedia:",
+          ""
+        ],
+        [
+          "^=+ ?(.*?) ?=+ *$",
+          "\\1"
+        ],
+        [
+          "[ \\t]+$",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": "eu-euskal-herria-txiki",
+      "level": "B1",
+      "title": "Euskal Herria",
+      "author": "Txikipedia",
+      "summary": "The Basque Country for young readers: its seven provinces, cities, mountains and rivers, and the Basque language.",
+      "url": "https://eu.wikipedia.org/wiki/Txikipedia:Euskal_Herria",
+      "license": "CC BY-SA 4.0",
+      "tags": [
+        "culture",
+        "travel",
+        "children",
+        "nonfiction"
+      ],
+      "source": "wikipedia",
+      "full": true,
+      "pages": [
+        "Txikipedia:Euskal Herria",
+        "Txikipedia:Araba",
+        "Txikipedia:Bizkaia",
+        "Txikipedia:Gipuzkoa",
+        "Txikipedia:Nafarroa Garaia",
+        "Txikipedia:Lapurdi",
+        "Txikipedia:Nafarroa Beherea",
+        "Txikipedia:Zuberoa",
+        "Txikipedia:Bilbo",
+        "Txikipedia:Donostia",
+        "Txikipedia:Gasteiz",
+        "Txikipedia:Iruñea",
+        "Txikipedia:Baiona",
+        "Txikipedia:Euskal Herriko mendiak",
+        "Txikipedia:Euskal Herriko ibaiak",
+        "Txikipedia:Euskal Herriko klima",
+        "Txikipedia:Urdaibai",
+        "Txikipedia:Errege Bardea",
+        "Txikipedia:Irati",
+        "Txikipedia:Bizkaia zubia",
+        "Txikipedia:Guggenheim Bilbao Museoa",
+        "Txikipedia:Gernikako Arbola",
+        "Txikipedia:Ikurrin",
+        "Txikipedia:Euskara",
+        "Txikipedia:Euskara batua",
+        "Txikipedia:Euskaltzaindia",
+        "Txikipedia:Juan Sebastian Elkano",
+        "Txikipedia:Euskal Herriko baleazaleak"
+      ],
+      "append": "Iturria: Txikipedia, Wikipedia euskarazkoaren haurrentzako atala (https://eu.wikipedia.org/wiki/Txikipedia:Azala), aipatutako artikuluak, CC BY-SA 4.0 lizentzia.",
+      "drop": [
+        "^(?:\\(wir\\) )?Deutsch\\n",
+        "^=* ?(?:Erreferentziak?|Ikus,? gainera|Kanpo loturak|Kanpo estekak|Oharrak|Argazki galeria|Bibliografia|Izena (?:beste|hainbat) hizkuntzetan|Izena hainbat hizkuntzatan|Gehiago jakin nahi baduzue|Esteka interesgarriak|Irudiak|Gehiago jakiteko|GEHIAGO JAKIN NAHI BADUZU|Joaldunei buruz gehiago jakin nahi\\?|Euskal Dantza egutegia|Pilota txapelketa nagusiak|Irakurri nahi sorgin ipuin bat\\?)(?: ?=+)? *\\n[\\s\\S]*?(?=^Txikipedia:|\\Z)",
+        "^== ?[^=\\n]*? ?==\\n(?=\\s*(?:Txikipedia:|\\Z))",
+        "^https?://\\S+\\n",
+        " ?[\\U0001F300-\\U0001FAFF☀-➿]️?",
+        "^ *\\. *\\n",
+        "^ +\\n",
+        "^Sailkapena\\n\\n(?:\\w+: \\w+\\n+)+",
+        "^(?:Sailkapen taxonomikoa|Erleen desagerpena)\\n",
+        "^\\.\\.\\.\\n",
+        "^Hitzak\\n\\nAbestiak zortzi zortziko[^\\n]*\\n(?:\\n*Zortziko honetako[^\\n]*\\n)?"
+      ],
+      "replace": [
+        [
+          "^Txikipedia:",
+          ""
+        ],
+        [
+          "^=+ ?(.*?) ?=+ *$",
+          "\\1"
+        ],
+        [
+          "[ \\t]+$",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": "eu-mitoak-ohiturak",
+      "level": "B1",
+      "title": "Euskal mitoak eta ohiturak",
+      "author": "Txikipedia",
+      "summary": "Basque myths and customs for young readers: Mari, Basajaun and Olentzero, carnivals, dances, music and rural sports.",
+      "url": "https://eu.wikipedia.org/wiki/Txikipedia:Euskal_Herriko_mitologia",
+      "license": "CC BY-SA 4.0",
+      "tags": [
+        "legends",
+        "culture",
+        "children",
+        "nonfiction"
+      ],
+      "source": "wikipedia",
+      "full": true,
+      "pages": [
+        "Txikipedia:Euskal Herriko mitologia",
+        "Txikipedia:Mari",
+        "Txikipedia:Sugaar",
+        "Txikipedia:Basajaun",
+        "Txikipedia:Tartalo",
+        "Txikipedia:Lamina",
+        "Txikipedia:Jentil",
+        "Txikipedia:Sorgin",
+        "Txikipedia:Zugarramurdi",
+        "Txikipedia:Olentzero",
+        "Txikipedia:Mari Domingi",
+        "Txikipedia:Euskal jaiak",
+        "Txikipedia:Inauteri",
+        "Txikipedia:Joaldun",
+        "Txikipedia:Zanpantzar",
+        "Txikipedia:Iruñeko Sanferminak",
+        "Txikipedia:Donostiako Aste Nagusia",
+        "Txikipedia:Euskal dantzak",
+        "Txikipedia:Aurresku",
+        "Txikipedia:Txalaparta",
+        "Txikipedia:Trikiti musika",
+        "Txikipedia:Euskal kantak",
+        "Txikipedia:Bertsolaritza",
+        "Txikipedia:Euskal pilota",
+        "Txikipedia:Herri kirol",
+        "Txikipedia:Traineru estropada",
+        "Txikipedia:Baserri",
+        "Txikipedia:Euskal pastela",
+        "Txikipedia:Lauburu"
+      ],
+      "append": "Iturria: Txikipedia, Wikipedia euskarazkoaren haurrentzako atala (https://eu.wikipedia.org/wiki/Txikipedia:Azala), aipatutako artikuluak, CC BY-SA 4.0 lizentzia.",
+      "drop": [
+        "^(?:\\(wir\\) )?Deutsch\\n",
+        "^=* ?(?:Erreferentziak?|Ikus,? gainera|Kanpo loturak|Kanpo estekak|Oharrak|Argazki galeria|Bibliografia|Izena (?:beste|hainbat) hizkuntzetan|Izena hainbat hizkuntzatan|Gehiago jakin nahi baduzue|Esteka interesgarriak|Irudiak|Gehiago jakiteko|GEHIAGO JAKIN NAHI BADUZU|Joaldunei buruz gehiago jakin nahi\\?|Euskal Dantza egutegia|Pilota txapelketa nagusiak|Irakurri nahi sorgin ipuin bat\\?)(?: ?=+)? *\\n[\\s\\S]*?(?=^Txikipedia:|\\Z)",
+        "^== ?[^=\\n]*? ?==\\n(?=\\s*(?:Txikipedia:|\\Z))",
+        "^https?://\\S+\\n",
+        " ?[\\U0001F300-\\U0001FAFF☀-➿]️?",
+        "^ *\\. *\\n",
+        "^ +\\n",
+        "^Sailkapena\\n\\n(?:\\w+: \\w+\\n+)+",
+        "^(?:Sailkapen taxonomikoa|Erleen desagerpena)\\n",
+        "^\\.\\.\\.\\n"
+      ],
+      "replace": [
+        [
+          "^Txikipedia:",
+          ""
+        ],
+        [
+          "^=+ ?(.*?) ?=+ *$",
+          "\\1"
+        ],
+        [
+          "[ \\t]+$",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": "eu-euskal-herria-artikuluak",
+      "level": "B1",
+      "title": "Euskal Herria artikuluetan",
+      "author": "Wikipedia",
+      "summary": "Wikipedia introductions to Basque culture, sport, food, cities and landscapes.",
+      "url": "https://eu.wikipedia.org/",
+      "license": "CC BY-SA 4.0",
+      "tags": [
+        "culture",
+        "travel",
+        "nonfiction"
+      ],
+      "source": "wikipedia",
+      "pages": [
+        "Euskal Herria",
+        "Euskara",
+        "Bertsolaritza",
+        "Pilota joko",
+        "Herri kirol",
+        "Aizkora proba",
+        "Harri-jasotze",
+        "Traineru estropada",
+        "Txalaparta",
+        "Txistu",
+        "Euskal dantzak",
+        "Ikurrin",
+        "Gernikako Arbola",
+        "Etxe",
+        "Iruñeko sanferminak",
+        "Donostiako Danborrada",
+        "Korrika",
+        "Euskal Herriko sukaldaritza",
+        "Pintxo",
+        "Txakolin",
+        "Sagardo",
+        "Idiazabal gazta",
+        "Marmitako",
+        "Bakailao pil-pilean",
+        "Sagardotegi",
+        "Bilbo",
+        "Donostia",
+        "Gasteiz",
+        "Iruñea",
+        "Baiona",
+        "Guggenheim Bilbao Museoa",
+        "Bizkaia zubia",
+        "Kontxa",
+        "Urdaibai",
+        "Gaztelugatxeko Doniene",
+        "Flysch",
+        "Gorbeia",
+        "Aralar",
+        "Anboto",
+        "Errege Bardea",
+        "Irati",
+        "Pirinioak"
+      ],
+      "append": "Iturria: Wikipedia, entziklopedia askea (https://eu.wikipedia.org/), aipatutako artikuluen sarrerak, CC BY-SA 4.0 lizentzia."
+    },
+    {
+      "id": "eu-ipui-onak",
+      "level": "B2",
+      "title": "Ipui onak",
+      "author": "Bizenta Mogel",
+      "summary": "The first Basque book by a woman (1804): Aesop's fables retold in Gipuzkoan Basque, each with its moral.",
+      "url": "https://eu.wikisource.org/wiki/Ipui_onac,_ceintzuetan_arquituco_dituzten_euscaldun_necazari_ta_gazte_guciac_eracaste_ederrac_beren_vicitza_zucentzeco",
+      "license": "Public domain",
+      "tags": [
+        "fables",
+        "classic",
+        "animals"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Ipui onac, ceintzuetan arquituco dituzten euscaldun necazari ta gazte guciac eracaste ederrac beren vicitza zucentzeco/Otsoa ta Bildotsa",
+        "Ipui onac, ceintzuetan arquituco dituzten euscaldun necazari ta gazte guciac eracaste ederrac beren vicitza zucentzeco/Zakurra ta Ardia",
+        "Ipui onac, ceintzuetan arquituco dituzten euscaldun necazari ta gazte guciac eracaste ederrac beren vicitza zucentzeco/Txakurra ta aragi zatia",
+        "Ipui onac, ceintzuetan arquituco dituzten euscaldun necazari ta gazte guciac eracaste ederrac beren vicitza zucentzeco/Leoia, Beia, Auntza ta Ardia",
+        "Ipui onac, ceintzuetan arquituco dituzten euscaldun necazari ta gazte guciac eracaste ederrac beren vicitza zucentzeco/Otsoa ta Kurulloa",
+        "Ipui onac, ceintzuetan arquituco dituzten euscaldun necazari ta gazte guciac eracaste ederrac beren vicitza zucentzeco/Gizona ta Sugea",
+        "Ipui onac, ceintzuetan arquituco dituzten euscaldun necazari ta gazte guciac eracaste ederrac beren vicitza zucentzeco/Etxeko, eta Kanpoko Saguak",
+        "Ipui onac, ceintzuetan arquituco dituzten euscaldun necazari ta gazte guciac eracaste ederrac beren vicitza zucentzeco/Arranoa ta Aizeria",
+        "Ipui onac, ceintzuetan arquituco dituzten euscaldun necazari ta gazte guciac eracaste ederrac beren vicitza zucentzeco/Belea ta Aizeria",
+        "Ipui onac, ceintzuetan arquituco dituzten euscaldun necazari ta gazte guciac eracaste ederrac beren vicitza zucentzeco/Leoia, Basaurdea, Zezena ta Astoa",
+        "Ipui onac, ceintzuetan arquituco dituzten euscaldun necazari ta gazte guciac eracaste ederrac beren vicitza zucentzeco/Astoa ta Txakurtxoa",
+        "Ipui onac, ceintzuetan arquituco dituzten euscaldun necazari ta gazte guciac eracaste ederrac beren vicitza zucentzeco/Leoia ta Sagua",
+        "Ipui onac, ceintzuetan arquituco dituzten euscaldun necazari ta gazte guciac eracaste ederrac beren vicitza zucentzeco/Ontza ta bere Ama",
+        "Ipui onac, ceintzuetan arquituco dituzten euscaldun necazari ta gazte guciac eracaste ederrac beren vicitza zucentzeco/Enadea ta beste Txoriak",
+        "Ipui onac, ceintzuetan arquituco dituzten euscaldun necazari ta gazte guciac eracaste ederrac beren vicitza zucentzeco/Lapurra ta Etxe-txakurra",
+        "Ipui onac, ceintzuetan arquituco dituzten euscaldun necazari ta gazte guciac eracaste ederrac beren vicitza zucentzeco/Eiza-txakurra ta bere Jabea",
+        "Ipui onac, ceintzuetan arquituco dituzten euscaldun necazari ta gazte guciac eracaste ederrac beren vicitza zucentzeco/Erbiak ta Igelak",
+        "Ipui onac, ceintzuetan arquituco dituzten euscaldun necazari ta gazte guciac eracaste ederrac beren vicitza zucentzeco/Otsoa ta Irudia",
+        "Ipui onac, ceintzuetan arquituco dituzten euscaldun necazari ta gazte guciac eracaste ederrac beren vicitza zucentzeco/Eulia eta Mandoa",
+        "Ipui onac, ceintzuetan arquituco dituzten euscaldun necazari ta gazte guciac eracaste ederrac beren vicitza zucentzeco/Eulia ta Txindurria",
+        "Ipui onac, ceintzuetan arquituco dituzten euscaldun necazari ta gazte guciac eracaste ederrac beren vicitza zucentzeco/Otsoa, Aizeria ta Tximua",
+        "Ipui onac, ceintzuetan arquituco dituzten euscaldun necazari ta gazte guciac eracaste ederrac beren vicitza zucentzeco/Gizona ta Ogi-gaztaia",
+        "Ipui onac, ceintzuetan arquituco dituzten euscaldun necazari ta gazte guciac eracaste ederrac beren vicitza zucentzeco/Igela eta Idia",
+        "Ipui onac, ceintzuetan arquituco dituzten euscaldun necazari ta gazte guciac eracaste ederrac beren vicitza zucentzeco/Leoia ta Arzaia",
+        "Ipui onac, ceintzuetan arquituco dituzten euscaldun necazari ta gazte guciac eracaste ederrac beren vicitza zucentzeco/Zaldia ta Leoia",
+        "Ipui onac, ceintzuetan arquituco dituzten euscaldun necazari ta gazte guciac eracaste ederrac beren vicitza zucentzeco/Zaldia ta Astoa",
+        "Ipui onac, ceintzuetan arquituco dituzten euscaldun necazari ta gazte guciac eracaste ederrac beren vicitza zucentzeco/Lurreko Abere ta Goietako Egaztiak",
+        "Ipui onac, ceintzuetan arquituco dituzten euscaldun necazari ta gazte guciac eracaste ederrac beren vicitza zucentzeco/Aizeria ta Otsoa",
+        "Ipui onac, ceintzuetan arquituco dituzten euscaldun necazari ta gazte guciac eracaste ederrac beren vicitza zucentzeco/Basauntza ta Eizaria",
+        "Ipui onac, ceintzuetan arquituco dituzten euscaldun necazari ta gazte guciac eracaste ederrac beren vicitza zucentzeco/Aizeria, Ollara ta Txakurrak",
+        "Ipui onac, ceintzuetan arquituco dituzten euscaldun necazari ta gazte guciac eracaste ederrac beren vicitza zucentzeco/Aita ta Seme gaiztoa",
+        "Ipui onac, ceintzuetan arquituco dituzten euscaldun necazari ta gazte guciac eracaste ederrac beren vicitza zucentzeco/Eskua, Oñak ta Sabela",
+        "Ipui onac, ceintzuetan arquituco dituzten euscaldun necazari ta gazte guciac eracaste ederrac beren vicitza zucentzeco/Gizona eta Astoa",
+        "Ipui onac, ceintzuetan arquituco dituzten euscaldun necazari ta gazte guciac eracaste ederrac beren vicitza zucentzeco/Aizeria ta Matsak",
+        "Ipui onac, ceintzuetan arquituco dituzten euscaldun necazari ta gazte guciac eracaste ederrac beren vicitza zucentzeco/Ogi-gaztaia ta Sagua",
+        "Ipui onac, ceintzuetan arquituco dituzten euscaldun necazari ta gazte guciac eracaste ederrac beren vicitza zucentzeco/Itzaia ta Otsoa",
+        "Ipui onac, ceintzuetan arquituco dituzten euscaldun necazari ta gazte guciac eracaste ederrac beren vicitza zucentzeco/Otsoa ta atxurlaria",
+        "Ipui onac, ceintzuetan arquituco dituzten euscaldun necazari ta gazte guciac eracaste ederrac beren vicitza zucentzeco/Aragi-epallea ta Aria",
+        "Ipui onac, ceintzuetan arquituco dituzten euscaldun necazari ta gazte guciac eracaste ederrac beren vicitza zucentzeco/Txori-artzallea ta Txoriak",
+        "Ipui onac, ceintzuetan arquituco dituzten euscaldun necazari ta gazte guciac eracaste ederrac beren vicitza zucentzeco/Gizon egia zalea, Gezurtia ta Tximoa",
+        "Ipui onac, ceintzuetan arquituco dituzten euscaldun necazari ta gazte guciac eracaste ederrac beren vicitza zucentzeco/Astoa ta Leoia",
+        "Ipui onac, ceintzuetan arquituco dituzten euscaldun necazari ta gazte guciac eracaste ederrac beren vicitza zucentzeco/Arranoa ta beste Egaztiak",
+        "Ipui onac, ceintzuetan arquituco dituzten euscaldun necazari ta gazte guciac eracaste ederrac beren vicitza zucentzeco/Leoia ta Aizeria",
+        "Ipui onac, ceintzuetan arquituco dituzten euscaldun necazari ta gazte guciac eracaste ederrac beren vicitza zucentzeco/Otso ta Asto gaixotua",
+        "Ipui onac, ceintzuetan arquituco dituzten euscaldun necazari ta gazte guciac eracaste ederrac beren vicitza zucentzeco/Txindurria ta Txirriskia",
+        "Ipui onac, ceintzuetan arquituco dituzten euscaldun necazari ta gazte guciac eracaste ederrac beren vicitza zucentzeco/Pagoa ta Kañaberea",
+        "Ipui onac, ceintzuetan arquituco dituzten euscaldun necazari ta gazte guciac eracaste ederrac beren vicitza zucentzeco/Mandakoa, Aizeria ta Otsoa",
+        "Ipui onac, ceintzuetan arquituco dituzten euscaldun necazari ta gazte guciac eracaste ederrac beren vicitza zucentzeco/Mika egarritua",
+        "Ipui onac, ceintzuetan arquituco dituzten euscaldun necazari ta gazte guciac eracaste ederrac beren vicitza zucentzeco/Nekazaria ta Idisko gaztea",
+        "Ipui onac, ceintzuetan arquituco dituzten euscaldun necazari ta gazte guciac eracaste ederrac beren vicitza zucentzeco/Piztia itxusi ta Gizon bideaztia"
+      ],
+      "append": "Iturria: Wikiteka (https://eu.wikisource.org/wiki/Ipui_onac,_ceintzuetan_arquituco_dituzten_euscaldun_necazari_ta_gazte_guciac_eracaste_ederrac_beren_vicitza_zucentzeco). Jabari publikoko lana."
+    },
+    {
+      "id": "eu-antzerki-laburrak",
+      "level": "C1",
+      "title": "Antzerki laburrak",
+      "author": "Toribio Altzaga, Pepe Artola, Alfonso Maria Zabala",
+      "summary": "Short comic plays and monologues from early twentieth-century San Sebastián, in lively spoken Gipuzkoan.",
+      "url": "https://eu.wikisource.org/wiki/Kategoria:Antzerkigintza",
+      "license": "Public domain",
+      "tags": [
+        "plays",
+        "humour",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Arpuxa kalian",
+        "Axentxi ta Kontxexi",
+        "Joxepa eta Bittori",
+        "Jauregi errotako astoa"
+      ],
+      "append": "Iturria: Wikiteka (https://eu.wikisource.org/). Jabari publikoko lanak.",
+      "unwrap": true,
+      "drop": [
+        "^Toribio Alzaga’k\\n\\nsortutako\\n\\nBakarrizketa\\n\\n1922\\n",
+        "^ASENCHI TA KONCHESI\\n\\nToribio Altzaga\\n\\n1914\\n\\nDonostia\\n\\nJ\\. Barojaren Semeen Moldiztegian\\n"
+      ],
+      "replace": [
+        [
+          " (AŠENCHI|KONCHEŠI)\\. ",
+          "\\n\\n\\1. "
+        ],
+        [
+          "^JOXEPA eta BITTORI$",
+          "Joxepa eta Bittori"
+        ],
+        [
+          "bizkarrean\\n\\neta akullu",
+          "bizkarrean eta akullu"
+        ],
+        [
+          "batean,\\n\\nnagiyak",
+          "batean, nagiyak"
+        ]
+      ]
+    },
+    {
+      "id": "eu-garoa",
+      "level": "C1",
+      "title": "Garoa",
+      "author": "Txomin Agirre",
+      "summary": "Agirre's 1912 novel of shepherd and farm life in the Gipuzkoan hills, a classic of Basque costumbrismo.",
+      "url": "https://eu.wikisource.org/wiki/Garoa",
+      "license": "Public domain",
+      "tags": [
+        "novel",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Garoa/Joanes artzaia",
+        "Garoa/Baserria",
+        "Garoa/Bakoitza bere aldetik",
+        "Garoa/Landare berriak",
+        "Garoa/Azoka ta dema",
+        "Garoa/Erri ta erbestean",
+        "Garoa/Loreak eta arantzak",
+        "Garoa/Gaztekeriak",
+        "Garoa/Itsaromendi",
+        "Garoa/Auleria",
+        "Garoa/Eguberri tsarrak",
+        "Garoa/Usteak eta mintzoak",
+        "Garoa/Pedro Migel Azkarraga",
+        "Garoa/Nai ta ezin",
+        "Garoa/Agerpenak",
+        "Garoa/Ijiji ¡aiene!",
+        "Garoa/Lasai ta larri",
+        "Garoa/Bere kabira",
+        "Garoa/Bi arpegiak",
+        "Garoa/Azkenengo albisteak"
+      ],
+      "append": "Iturria: Wikiteka (https://eu.wikisource.org/wiki/Garoa). Jabari publikoko lana.",
+      "to": "^Agirre-ren beste lan batzuk",
+      "drop": [
+        "^[IVXL]+\\.\\n\\n[^\\n]+\\n"
+      ]
+    },
+    {
+      "id": "eu-peru-abarka",
+      "level": "C2",
+      "title": "Peru Abarka",
+      "author": "Joan Antonio Mogel",
+      "summary": "The first Basque novel (written about 1802): witty dialogues in Biscayan between the wise farmer Peru and a town barber; the first five dialogues.",
+      "url": "https://eu.wikisource.org/wiki/Peru_Abarka",
+      "license": "Public domain",
+      "tags": [
+        "novel",
+        "classic",
+        "humour"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Peru Abarka/Diálogo Primero",
+        "Peru Abarka/Diálogo Segundo",
+        "Peru Abarka/Diálogo Tercero",
+        "Peru Abarka/Diálogo Cuarto",
+        "Peru Abarka/Diálogo Quinto"
+      ],
+      "append": "Iturria: Wikiteka (https://eu.wikisource.org/wiki/Peru_Abarka). Jabari publikoko lana.",
+      "drop": [
+        " ?\\(dice el Cirujano[^)]*\\)",
+        "^\\(Viene la moza[^)]*\\):?\\n",
+        " ?\\(Los escribe;[^)]*\\)",
+        " ?Repite el verso expuesto, y lo escribe el Maisu Juan y dice",
+        "^(?:Empieza á comer|Toma Maisu Juan la corteza|Salen de casa Maisu|Llegan al lugar|Se hace la bendicion|El tirador muestra|todos los instrumentos).*\\n",
+        "^\\(Pasan á la cocina;[^)]*\\)\\n",
+        "^\\(Prepara su menjunge[^)]*\\)\\n",
+        "^\\(Se acuestan\\.\\)\\n"
+      ],
+      "replace": [
+        [
+          "^DIÁLOGO PRIMERO\\n\\n.*\\n\\nSe dá principio.*\\n",
+          "I\n"
+        ],
+        [
+          "^DIÁLOGO SEGUNDO\\n\\n.*\\n\\nInterlocutores.*\\n",
+          "II\n"
+        ],
+        [
+          "^DIÁLOGO TERCERO\\n\\n.*\\n",
+          "III\n"
+        ],
+        [
+          "^DIÁLOGO CUARTO\\n\\n.*\\n",
+          "IV\n"
+        ],
+        [
+          "^DIÁLOGO QUINTO\\n\\n.*\\n",
+          "V\n"
+        ],
+        [
+          "^BASCO FRANCES y GUIPUZCOANO:",
+          "BASCO FRANCES ta GUIPUZCOANO:"
+        ]
+      ]
+    },
+    {
+      "id": "eu-gero",
+      "level": "C2",
+      "title": "Gero",
+      "author": "Pedro Axular",
+      "summary": "The opening chapters of Axular's Gero (1643), the masterpiece of classical Basque prose, against putting things off.",
+      "url": "https://eu.wikisource.org/wiki/Gero",
+      "license": "Public domain",
+      "tags": [
+        "nonfiction",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "Gero/Irakurtzailleari",
+        "Gero/Lehenbiziko Kapitulua",
+        "Gero/Bigarren Kapitulua",
+        "Gero/Hirugarren Kapitulua",
+        "Gero/Laugarren Kapitulua",
+        "Gero/Bosgarren Kapitulua"
+      ],
+      "append": "Iturria: Wikiteka (https://eu.wikisource.org/wiki/Gero). Jabari publikoko lana.",
+      "drop": [
+        "^IRACURTÇAILLEARI\\n",
+        "^GUERO\\n\\nHASTEN DA[^\\n]*\\n\\nNOLA BERTCEAC[^\\n]*\\n\\nLehenbicico Capitulua\\n",
+        "^CAP\\. [IVX]+\\n",
+        "^\\d+ (?=\\w)"
+      ],
+      "replace": [
+        [
+          "^Gun batez",
+          "Egun batez"
+        ],
+        [
+          "^ure Iaungoicoac",
+          "Gure Iaungoicoac"
+        ],
+        [
+          "^skritura Sainduak",
+          "Eskritura Sainduak"
+        ],
+        [
+          "^rraiten du Salomonek",
+          "Erraiten du Salomonek"
+        ],
+        [
+          "^adakigu, orain",
+          "Badakigu, orain"
+        ],
+        [
+          "Baiña nik diot ezen ez gero\\. Baiña nik diot ezen ez gero,",
+          "Baiña nik diot ezen ez gero,"
+        ]
+      ]
+    }
+  ]
+}

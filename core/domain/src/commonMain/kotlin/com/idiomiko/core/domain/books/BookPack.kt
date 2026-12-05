@@ -166,6 +166,14 @@ object BookPacks {
             downloadSize = 1_785_290,
         ),
         BookPack(
+            id = "books-eu",
+            languageCode = "eu",
+            title = "Basque",
+            summary = "Authentic texts from B1 to C2: children's-encyclopedia reads on animals and Basque culture, Wikipedia articles, Bizenta Mogel's fables, comic plays from Tolosa and Donostia, and the classics Garoa, Peru Abarka and Gero.",
+            url = "$BASE_URL/books-eu.sqlite.gzip",
+            downloadSize = 355_810,
+        ),
+        BookPack(
             id = "books-fi",
             languageCode = "fi",
             title = "Finnish",
