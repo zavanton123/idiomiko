@@ -230,6 +230,14 @@ object BookPacks {
             downloadSize = 297_588,
         ),
         BookPack(
+            id = "books-gu",
+            languageCode = "gu",
+            title = "Gujarati",
+            summary = "Authentic texts from B1 to C2: Meghani's folk tales, songs and Saurashtra legends, Gandhi's autobiography and stories, and the classic novels Karan Ghelo, Saraswatichandra and Bhadrambhadra.",
+            url = "$BASE_URL/books-gu.sqlite.gzip",
+            downloadSize = 1_986_459,
+        ),
+        BookPack(
             id = "books-he",
             languageCode = "he",
             title = "Hebrew",
