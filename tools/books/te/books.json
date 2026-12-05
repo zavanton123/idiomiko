@@ -1,0 +1,556 @@
+{
+  "language": "te",
+  "books": [
+    {
+      "id": "te-jabulu-chadive-gadida",
+      "level": "A2",
+      "title": "జాబులు చదివే గాడిద",
+      "author": "విఠపు బాలసుబ్రహ్మణ్యం",
+      "summary": "Ten very short stories and a rhyme for beginners, several about the trickster Ramalingadu outwitting his greedy neighbour.",
+      "url": "https://te.wikisource.org/wiki/జాబులు_చదివే_గాడిద",
+      "license": "CC BY-SA 4.0",
+      "tags": [
+        "children",
+        "short stories",
+        "humour"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "జాబులు చదివే గాడిద",
+        "గంగాళం చచ్చిపోయింది"
+      ],
+      "append": "మూలం: జన విజ్ఞాన వేదిక ప్రచురణ, తెలుగు వికీసోర్స్ (https://te.wikisource.org/), లైసెన్సు CC BY-SA 4.0.",
+      "drop": [
+        "^(ఏడు కధలు|ఆరు కధలు)\\n[\\s\\S]*?ఫోన్ ?: ?0877[^\\n]*\\n",
+        "^★[★ ]*$\\n?",
+        "^\\.$\\n?"
+      ],
+      "replace": [
+        [
+          "^([^\\n]+?)\\.?\\n\\s*\\n\\1\\.?$",
+          "\\1"
+        ]
+      ]
+    },
+    {
+      "id": "te-takkari-nakka",
+      "level": "B1",
+      "title": "టక్కరి నక్క",
+      "author": "విఠపు బాలసుబ్రహ్మణ్యం",
+      "summary": "Nine folk tales from India and the world: a runaway bean, a cunning fox, Tenali Ramalingadu's wit, a boy who kills seven at one blow, and how the horse lost its freedom.",
+      "url": "https://te.wikisource.org/wiki/మాట్లాడే_చేప",
+      "license": "CC BY-SA 4.0",
+      "tags": [
+        "fairy tales",
+        "short stories",
+        "humour"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "మాట్లాడే చేప",
+        "ఐసరబజ్జీ పుల్లయ్య"
+      ],
+      "append": "మూలం: జన విజ్ఞాన వేదిక ప్రచురణ, తెలుగు వికీసోర్స్ (https://te.wikisource.org/), లైసెన్సు CC BY-SA 4.0.",
+      "parts": [
+        {
+          "from": "^చిలిపి చిక్కుడుకాయ",
+          "to": "^మాట్లాడే చేప\\n"
+        },
+        {
+          "from": "^రైతు కొడుకులు",
+          "to": "^ఐసరబజ్జీ పుల్లయ్య\\n\\nపుట"
+        },
+        {
+          "from": "^దెబ్బకు ఏడు జీవులు"
+        }
+      ],
+      "drop": [
+        " ?పుట:[^\\n]*?\\.pdf/\\d+",
+        "^\\d{1,3}$\\n?"
+      ],
+      "replace": [
+        [
+          "(?<=\\S) ?(టక్కరి నక్క|కుక్కకాటుకు చెప్పు దెబ్బ|జిత్తులమారి నక్క|నాలుగో స్వర్గం|పాపం గుర్రం!)\\n\\n",
+          "\\n\\n\\1\\n\\n"
+        ],
+        [
+          "\\n(చిలిపి చిక్కుడుకాయ|దెబ్బకు ఏడు జీవులు)\\n\\n",
+          "\\n\\n\\1\\n\\n"
+        ],
+        [
+          "(?<=[^\\n])\\n(?=[^\\n])",
+          " "
+        ]
+      ]
+    },
+    {
+      "id": "te-manushullo-manikyalu",
+      "level": "B1",
+      "title": "మనుషుల్లో మాణిక్యాలు",
+      "author": "విఠపు బాలసుబ్రహ్మణ్యం",
+      "summary": "Simple life stories of Indian reformers and fighters: Veeresalingam, Durgabai Deshmukh, Chakali Ailamma, Komaram Bheem, Mother Teresa, Ambedkar and Lakshmi Sahgal.",
+      "url": "https://te.wikisource.org/wiki/మనుషుల్లో_మాణిక్యాలు",
+      "license": "CC BY-SA 4.0",
+      "tags": [
+        "nonfiction",
+        "history"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "మనుషుల్లో మాణిక్యాలు"
+      ],
+      "append": "మూలం: జన విజ్ఞాన వేదిక ప్రచురణ, తెలుగు వికీసోర్స్ (https://te.wikisource.org/), లైసెన్సు CC BY-SA 4.0.",
+      "from": "^వేగుచుక్క వీరేశలింగం",
+      "replace": [
+        [
+          "ఆకూ\\n\\nఅలుమూ",
+          "ఆకూ అలుమూ"
+        ],
+        [
+          "బడి\\n\\nపెట్టింది",
+          "బడి పెట్టింది"
+        ],
+        [
+          "(?<=[^\\n])\\n(?=[^\\n])",
+          " "
+        ]
+      ]
+    },
+    {
+      "id": "te-telugu-nela",
+      "level": "B1",
+      "title": "తెలుగు నేల",
+      "author": "వికీపీడియా",
+      "summary": "Short encyclopedia entries on the Telugu lands: their language and people, cities and rivers, festivals, food, arts and famous poets.",
+      "url": "https://te.wikipedia.org/",
+      "license": "CC BY-SA 4.0",
+      "tags": [
+        "culture",
+        "travel",
+        "history"
+      ],
+      "source": "wikipedia",
+      "pages": [
+        "తెలుగు",
+        "తెలుగు ప్రజలు",
+        "ఆంధ్రప్రదేశ్",
+        "తెలంగాణ",
+        "హైదరాబాదు",
+        "చార్మినార్",
+        "గోల్కొండ",
+        "విశాఖపట్నం",
+        "విజయవాడ",
+        "తిరుపతి",
+        "గోదావరి నది",
+        "కృష్ణా నది",
+        "పాపి కొండలు",
+        "సంక్రాంతి",
+        "ఉగాది",
+        "బతుకమ్మ",
+        "వరి",
+        "ఆవకాయ",
+        "బెల్లం",
+        "తోలుబొమ్మలాట",
+        "కబడ్డీ",
+        "నన్నయ్య",
+        "అన్నమయ్య",
+        "త్యాగరాజు",
+        "తెనాలి రామకృష్ణుడు",
+        "కందుకూరి వీరేశలింగం పంతులు",
+        "గురజాడ అప్పారావు"
+      ],
+      "append": "మూలం: వికీపీడియా, స్వేచ్ఛా విజ్ఞానసర్వస్వం (https://te.wikipedia.org/), పై వ్యాసాల పరిచయ భాగాలు, లైసెన్సు CC BY-SA 4.0.",
+      "drop": [
+        "^ఈ వ్యాసం [^\\n]*చూడండి\\.\\s*\\n",
+        "^ఆవకాయ కోసం కొట్టిన మామిడికాయల ముక్కలు\\.[^\\n]*\\n",
+        "^\\.$\\n?",
+        " ఈ రాష్ట్రం 12°[^.]*\\.",
+        " \\(\\d[\\d,.]* mi2?\\)",
+        "\\s*\\(ఆంగ్లం: [^)]*\\)",
+        " \\(Jaggery\\)",
+        "’’’",
+        "^రాష్ట్రీయ స్వయంసేవక్ సంఘ్[^\\n]*\\n"
+      ],
+      "replace": [
+        [
+          "(\\d) km2",
+          "\\1 చ.కి.మీ."
+        ],
+        [
+          "(\\d) km\\b",
+          "\\1 కి.మీ."
+        ],
+        [
+          "గురజాడ అప్పారావు 1862",
+          "గురజాడ అప్పారావు (1862"
+        ],
+        [
+          "[ \\t]{2,}",
+          " "
+        ],
+        [
+          " \\)",
+          ")"
+        ],
+        [
+          "^[ \\t]+",
+          ""
+        ],
+        [
+          "[ \\t]+$",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": "te-gurajada-kathalu",
+      "level": "B2",
+      "title": "గురజాడ కథానికలు",
+      "author": "గురజాడ అప్పారావు",
+      "summary": "Gurajada Apparao's short stories of 1910, the first modern Telugu stories: an errant husband taught a lesson, gods with borrowed names, and a friend's mysterious wife.",
+      "url": "https://te.wikisource.org/wiki/గురుజాడలు/కథానికలు",
+      "license": "Public domain",
+      "tags": [
+        "short stories",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "గురుజాడలు/కథానికలు"
+      ],
+      "parts": [
+        {
+          "from": "^దిద్దుబాటు",
+          "to": "^మతము : విమతము"
+        },
+        {
+          "from": "^మెటిల్‌డా"
+        }
+      ],
+      "drop": [
+        "^\\(ఆంధ్రభారతి[^\\n]*\\)$\\n?",
+        "[ \\t]*\\ufeff"
+      ],
+      "replace": [
+        [
+          "(అర్థం చెప్పడం ప్రారంభించారు\\.) \\.",
+          "\\1"
+        ],
+        [
+          "(మా మనస్సులు|కలక్టరు|అయ్యవార్లంగారు|దుకాణంలో రహస్య|కీర్తనలు)\\n\\n",
+          "\\1 "
+        ]
+      ]
+    },
+    {
+      "id": "te-patam-kathalu",
+      "level": "B2",
+      "title": "పటం కతలు",
+      "author": "మామిడి హరికృష్ణ, వి. ఉదయశంకర్ (సంపాదకులు)",
+      "summary": "All India Radio talks on the painted-scroll storytellers of Telangana: who they are, the myths they sing and how they travel from village to village.",
+      "url": "https://te.wikisource.org/wiki/పటం_కతలు",
+      "license": "CC BY-SA 4.0",
+      "tags": [
+        "culture",
+        "legends",
+        "nonfiction"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "పటం కతలు/అద్దపు పటం కత",
+        "పటం కతలు/కోయ పటం కత",
+        "పటం కతలు/కాకిపడిగెల పటం కత",
+        "పటం కతలు/కూనపులి పటం కత"
+      ],
+      "replace": [
+        [
+          "^([^\\n]+)\\n\\n\\d+\\. ?\\1 *$",
+          "\\1"
+        ],
+        [
+          "\\nపారాణిక గాథ\\n",
+          "\n\nపౌరాణిక గాథ\n"
+        ],
+        [
+          "(ఇలా|పట్టెడ,)\\n\\n(?=వ్యాపించి|డోలి)",
+          "\\1 "
+        ],
+        [
+          "(?<=[^\\n])\\n(?=[^\\n])",
+          " "
+        ]
+      ],
+      "append": "మూలం: పటం కతలు (భాషా సాంస్కృతిక శాఖ, తెలంగాణ, 2017), తెలుగు వికీసోర్స్ (https://te.wikisource.org/), లైసెన్సు CC BY-SA 4.0.",
+      "drop": [
+        "^2\\.ఎ అద్దపు పటం కత\\n",
+        "^కోయపటం కధ\\n",
+        "^7\\. కాకి పడిగెల పటం కత\\n"
+      ]
+    },
+    {
+      "id": "te-ebadi-vela-beramu",
+      "level": "C1",
+      "title": "ఏబది వేల బేరము",
+      "author": "కొమర్రాజు వేంకట లక్ష్మణరావు",
+      "summary": "A 1910 short story in which a jewel merchant of Madras, proud of fleecing zamindars, meets a zamindar who strikes a fifty-thousand-rupee bargain.",
+      "url": "https://te.wikisource.org/wiki/ఏబది_వేల_బేరము",
+      "license": "Public domain",
+      "tags": [
+        "story",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "ఏబది వేల బేరము"
+      ],
+      "drop": [
+        "^ఈ కథను కె\\.రామానుజరావు పేరుతో[^\\n]*\\n"
+      ]
+    },
+    {
+      "id": "te-kanyasulkam",
+      "level": "C1",
+      "title": "కన్యాశుల్కము",
+      "author": "గురజాడ అప్పారావు",
+      "summary": "Gurajada's great comic play of 1909 about bride-price: an old miser buys a child bride, a smooth-talking anglicised tutor schemes, and the courtesan Madhuravani outwits them all.",
+      "url": "https://te.wikisource.org/wiki/కన్యాశుల్కము",
+      "license": "Public domain",
+      "tags": [
+        "plays",
+        "humour",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "కన్యాశుల్కము/ప్రథమాంకము",
+        "కన్యాశుల్కము/ద్వితీయాంకము",
+        "కన్యాశుల్కము/తృతీయాంకము",
+        "కన్యాశుల్కము/చతుర్థాంకము",
+        "కన్యాశుల్కము/పంచమాంకము",
+        "కన్యాశుల్కము/షష్ఠాంకము",
+        "కన్యాశుల్కము/సప్తమాంకము"
+      ],
+      "drop": [
+        "^శ్రీ\\n\\nకన్యాశుల్కము\\n\\n[^\\n]*ాంకము\\.?\\n",
+        "^-+\\*-+\\s*$"
+      ],
+      "replace": [
+        [
+          "^(గిరీశ|వెంక):\\n\\n",
+          "\\1: "
+        ]
+      ]
+    },
+    {
+      "id": "te-ganapati",
+      "level": "C1",
+      "title": "గణపతి",
+      "author": "చిలకమర్తి లక్ష్మీనరసింహం",
+      "summary": "Chilakamarti's comic novel (1918-21) about Ganapati, a lazy, boastful rogue from the Godavari delta, and his equally disreputable ancestors.",
+      "url": "https://te.wikisource.org/wiki/గణపతి",
+      "license": "Public domain",
+      "tags": [
+        "novel",
+        "humour",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "గణపతి/మొదటి ప్రకరణము",
+        "గణపతి/రెండవ ప్రకరణము",
+        "గణపతి/మూడవ ప్రకరణము",
+        "గణపతి/నాలుగవ ప్రకరణము",
+        "గణపతి/ఐదవ ప్రకరణము",
+        "గణపతి/ఆఱవ ప్రకరణము",
+        "గణపతి/ఏడవ ప్రకరణము",
+        "గణపతి/ఎనిమిదవ ప్రకరణము",
+        "గణపతి/తొమ్మిదవ ప్రకరణము",
+        "గణపతి/పదియవ ప్రకరణము",
+        "గణపతి/పదునొకండవ ప్రకరణము",
+        "గణపతి/పన్నెండవ ప్రకరణము",
+        "గణపతి/పదమూడవ ప్రకరణము",
+        "గణపతి/పదునాల్గవ ప్రకరణము",
+        "గణపతి/పదిహేనవ ప్రకరణము",
+        "గణపతి/పదహారవ ప్రకరణము",
+        "గణపతి/పదిహేడవ ప్రకరణము",
+        "గణపతి/పదునెనిమిదవ ప్రకరణము",
+        "గణపతి/పందొమ్మిదవ ప్రకరణము",
+        "గణపతి/ఇరువదియవ ప్రకరణము"
+      ],
+      "drop": [
+        "^గణపతి\\s*\\n\\nమొదటి ప్రకరణము\\n",
+        "^గణపతి\\n\\n2 వ భాగము\\n\\nపన్నెండవ ప్రకరణము\\n"
+      ],
+      "replace": [
+        [
+          "బయలుదేరఁ\\n\\nపిల్లవాఁడు",
+          "బయలుదేరఁ పిల్లవాఁడు"
+        ],
+        [
+          "విభక్తకుటుంబ[ \\t\\ufeff]*\\n(?!\\n)[ \\t]*ములు",
+          "విభక్తకుటుంబములు"
+        ],
+        [
+          "చేయవలయు[ \\t\\ufeff]*\\n(?!\\n)[ \\t]*నని",
+          "చేయవలయునని"
+        ],
+        [
+          "తలంచు[ \\t\\ufeff]*\\n(?!\\n)[ \\t]*చున్నా",
+          "తలంచుచున్నా"
+        ],
+        [
+          "బాల[ \\t\\ufeff]*\\n(?!\\n)[ \\t]*కులకు",
+          "బాలకులకు"
+        ],
+        [
+          "([.!?”\"'’)])[ \\t\\ufeff]*\\n(?!\\n)",
+          "\\1\\n\\n"
+        ],
+        [
+          "(?<=[^\\n])[ \\t\\ufeff]*\\n(?=[^\\n])",
+          " "
+        ],
+        [
+          "\\ufeff",
+          ""
+        ],
+        [
+          "[ \\t]{2,}",
+          " "
+        ]
+      ]
+    },
+    {
+      "id": "te-rajasekhara-charitramu",
+      "level": "C2",
+      "title": "రాజశేఖర చరిత్రము",
+      "author": "కందుకూరి వీరేశలింగం",
+      "summary": "The first popular Telugu novel (1878): a generous, gullible landowner of the Godavari country is ruined by flatterers, astrologers and quacks, and his family scattered.",
+      "url": "https://te.wikisource.org/wiki/రాజశేఖర_చరిత్రము_(ఎమెస్కో)",
+      "license": "Public domain",
+      "tags": [
+        "novel",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "రాజశేఖర చరిత్రము (ఎమెస్కో)/మొదటి ప్రకరణము",
+        "రాజశేఖర చరిత్రము (ఎమెస్కో)/రెండవ ప్రకరణము",
+        "రాజశేఖర చరిత్రము (ఎమెస్కో)/మూడవ ప్రకరణము",
+        "రాజశేఖర చరిత్రము (ఎమెస్కో)/నాల్గవ ప్రకరణము",
+        "రాజశేఖర చరిత్రము (ఎమెస్కో)/అయిదవ ప్రకరణము",
+        "రాజశేఖర చరిత్రము (ఎమెస్కో)/ఆరవ ప్రకరణము",
+        "రాజశేఖర చరిత్రము (ఎమెస్కో)/ఏడవ ప్రకరణము",
+        "రాజశేఖర చరిత్రము (ఎమెస్కో)/ఎనిమిదవ ప్రకరణము",
+        "రాజశేఖర చరిత్రము (ఎమెస్కో)/తొమ్మిదవ ప్రకరణము",
+        "రాజశేఖర చరిత్రము (ఎమెస్కో)/పదవ ప్రకరణము",
+        "రాజశేఖర చరిత్రము (ఎమెస్కో)/పదునొకండవ ప్రకరణము",
+        "రాజశేఖర చరిత్రము (ఎమెస్కో)/పండ్రెండవ ప్రకరణము",
+        "రాజశేఖర చరిత్రము (ఎమెస్కో)/పదమూడవ ప్రకరణము",
+        "రాజశేఖర చరిత్రము (ఎమెస్కో)/పదునాల్గవ ప్రకరణము",
+        "రాజశేఖర చరిత్రము (ఎమెస్కో)/పదునేనవ ప్రకరణము"
+      ],
+      "drop": [
+        "^వివేక చంద్రిక\\n\\nఅను\\n\\nరాజశేఖర చరిత్రము\\n\\nవెుదటి ప్రకరణము\\n"
+      ],
+      "replace": [
+        [
+          "సోపానముల[ \\t\\ufeff]*\\n(?!\\n)[ \\t]*కిరుప్రక్కలను",
+          "సోపానములకిరుప్రక్కలను"
+        ],
+        [
+          "విజయాయు[ \\t\\ufeff]*\\n(?!\\n)[ \\t]*రారోగ్య",
+          "విజయాయురారోగ్య"
+        ],
+        [
+          "మనుష్యు[ \\t\\ufeff]*\\n(?!\\n)[ \\t]*లందఱును",
+          "మనుష్యులందఱును"
+        ],
+        [
+          "వదలఁగొట్టె[ \\t\\ufeff]*\\n(?!\\n)[ \\t]*దనని",
+          "వదలఁగొట్టెదనని"
+        ],
+        [
+          "పైత్యో[ \\t\\ufeff]*\\n(?!\\n)[ \\t]*ద్రేకము",
+          "పైత్యోద్రేకము"
+        ],
+        [
+          "విసన[ \\t\\ufeff]*\\n(?!\\n)[ \\t]*కఱ్ఱను",
+          "విసనకఱ్ఱను"
+        ],
+        [
+          "సమీ[ \\t\\ufeff]*\\n(?!\\n)[ \\t]*పించిరి",
+          "సమీపించిరి"
+        ],
+        [
+          "కా[ \\t\\ufeff]*\\n(?!\\n)[ \\t]*ళ్ళీడ్చుచు",
+          "కాళ్ళీడ్చుచు"
+        ],
+        [
+          "కూరు[ \\t\\ufeff]*\\n(?!\\n)[ \\t]*చుండును",
+          "కూరుచుండును"
+        ],
+        [
+          "పురా[ \\t\\ufeff]*\\n(?!\\n)[ \\t]*ణము",
+          "పురాణము"
+        ],
+        [
+          "స్తోత్రా[ \\t\\ufeff]*\\n(?!\\n)[ \\t]*ర్హుడు",
+          "స్తోత్రార్హుడు"
+        ],
+        [
+          "పోయి[ \\t\\ufeff]*\\n(?!\\n)[ \\t]*నది;",
+          "పోయినది;"
+        ],
+        [
+          "సన్యాసమిప్పించి[ \\t\\ufeff]*\\n(?!\\n)[ \\t]*నారు",
+          "సన్యాసమిప్పించినారు"
+        ],
+        [
+          "యాఱునెల[ \\t\\ufeff]*\\n(?!\\n)[ \\t]*లయినది",
+          "యాఱునెలలయినది"
+        ],
+        [
+          "రూపాయ[ \\t\\ufeff]*\\n(?!\\n)[ \\t]*లిచ్చిన",
+          "రూపాయలిచ్చిన"
+        ],
+        [
+          "కాశ్చ[ \\t\\ufeff]*\\n(?!\\n)[ \\t]*ర్యపడుచు",
+          "కాశ్చర్యపడుచు"
+        ],
+        [
+          "చేయు[ \\t\\ufeff]*\\n(?!\\n)[ \\t]*చుండుట",
+          "చేయుచుండుట"
+        ],
+        [
+          "ప్రొద్దెక్కు[ \\t\\ufeff]*\\n(?!\\n)[ \\t]*వఱకు",
+          "ప్రొద్దెక్కువఱకు"
+        ],
+        [
+          "([.!?”\"'’)])[ \\t\\ufeff]*\\n(?!\\n)",
+          "\\1\\n\\n"
+        ],
+        [
+          "(?<=[^\\n])[ \\t\\ufeff]*\\n(?=[^\\n])",
+          " "
+        ],
+        [
+          "\\ufeff",
+          ""
+        ],
+        [
+          "[ \\t]{2,}",
+          " "
+        ],
+        [
+          "([^\\n]{60,}[\\u0C00-\\u0C7F])\\n\\n(?=[\\u0C00-\\u0C7F])",
+          "\\1 "
+        ],
+        [
+          "_{2,}",
+          "—"
+        ]
+      ]
+    }
+  ]
+}

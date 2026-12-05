@@ -446,6 +446,14 @@ object BookPacks {
             downloadSize = 780_778,
         ),
         BookPack(
+            id = "books-te",
+            languageCode = "te",
+            title = "Telugu",
+            summary = "Authentic texts from A2 to C2: children's stories, Wikipedia reads and Telangana scroll-tale talks, and the classics of Gurajada Apparao, Chilakamarti and Kandukuri Veeresalingam.",
+            url = "$BASE_URL/books-te.sqlite.gzip",
+            downloadSize = 585_161,
+        ),
+        BookPack(
             id = "books-tl",
             languageCode = "tl",
             title = "Tagalog",
