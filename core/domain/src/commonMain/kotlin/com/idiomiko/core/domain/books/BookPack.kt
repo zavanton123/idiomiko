@@ -334,6 +334,14 @@ object BookPacks {
             downloadSize = 335_483,
         ),
         BookPack(
+            id = "books-uk",
+            languageCode = "uk",
+            title = "Ukrainian",
+            summary = "Authentic texts from A2 to C2: folk tales and fables, Wikipedia reads on Ukraine, and the stories, novellas and novels of Franko, Kotsiubynsky, Nechui-Levytskyi, Lesya Ukrainka and Stefanyk.",
+            url = "$BASE_URL/books-uk.sqlite.gzip",
+            downloadSize = 951_596,
+        ),
+        BookPack(
             id = "books-zh",
             languageCode = "zh",
             title = "Chinese",
