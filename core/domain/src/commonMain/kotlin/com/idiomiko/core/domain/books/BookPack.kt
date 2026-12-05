@@ -190,6 +190,14 @@ object BookPacks {
             downloadSize = 669_397,
         ),
         BookPack(
+            id = "books-gd",
+            languageCode = "gd",
+            title = "Scottish Gaelic",
+            summary = "Classic Gaelic prose from B1 to C2: Wikipedia reads on Scotland and its history, the stories and novels of John MacCormick including Dùn-Àluinn, the first Gaelic novel, Angus Robertson's An t-Ogha Mòr, and the poetry of Alasdair mac Mhaighstir Alasdair.",
+            url = "$BASE_URL/books-gd.sqlite.gzip",
+            downloadSize = 455_142,
+        ),
+        BookPack(
             id = "books-gl",
             languageCode = "gl",
             title = "Galician",

@@ -1,0 +1,4748 @@
+{
+  "language": "gd",
+  "books": [
+    {
+      "id": "gd-alba",
+      "level": "B1",
+      "title": "Alba",
+      "author": "Uicipeid",
+      "summary": "Gaelic Wikipedia articles on Scotland, the Gaelic language, Edinburgh, Glasgow, Skye, St Kilda, Loch Ness, Ben Nevis and whisky.",
+      "url": "https://gd.wikipedia.org/wiki/Alba",
+      "license": "CC BY-SA 4.0",
+      "tags": [
+        "nonfiction",
+        "culture",
+        "travel"
+      ],
+      "source": "wikipedia",
+      "full": true,
+      "pages": [
+        "Alba",
+        "Gàidhlig",
+        "Dùn Èideann",
+        "Glaschu",
+        "An t-Eilean Sgitheanach",
+        "Hiort",
+        "Loch Nis",
+        "Beinn Nibheis",
+        "Uisge-beatha"
+      ],
+      "drop": [
+        "^(?:Ceanglaichean a-mach|Ceanglaichean a-muigh|Ceanglaichean|== Iomraidhean ==|Iomraidhean|== Tùsan ==|Tùsan|Aistean co-cheangailte|Aistidhean co-cheangailte|Faic cuideachd|Nòtaichean|Dealbhan)$[\\s\\S]*?(?=^(?:Alba|Gàidhlig|Dùn\\ Èideann|Glaschu|An\\ t\\-Eilean\\ Sgitheanach|Hiort|Loch\\ Nis|Beinn\\ Nibheis|Uisge\\-beatha)\\n\\n[^\\n]{80,}|\\Z)",
+        "^Eadar-dhealachaidhean ri Gàidhlig na h-Éireann$[\\s\\S]*?(?=^Dùn Èideann\\n\\n)",
+        "^A' phrìomh aiste: [^\\n]*\\n",
+        "^Bailtean co-cheangailte$[\\s\\S]*?(?=^An t-Eilean Sgitheanach\\n\\n)"
+      ],
+      "append": "Tùs: Uicipeid, an leabhar mòr-eòlais saor (https://gd.wikipedia.org/), na h-aistean air an ainmeachadh, ceadachas CC BY-SA 4.0."
+    },
+    {
+      "id": "gd-eachdraidh",
+      "level": "B2",
+      "title": "Eachdraidh na h-Alba",
+      "author": "Uicipeid",
+      "summary": "Gaelic Wikipedia articles on the Kingdom of Scotland, William Wallace and Rob Roy MacGregor.",
+      "url": "https://gd.wikipedia.org/wiki/Rìoghachd_na_h-Alba",
+      "license": "CC BY-SA 4.0",
+      "tags": [
+        "nonfiction",
+        "history"
+      ],
+      "source": "wikipedia",
+      "full": true,
+      "pages": [
+        "Rìoghachd na h-Alba",
+        "Uilleam Uallas",
+        "Rob Ruadh MacGriogair"
+      ],
+      "drop": [
+        "^(?:Ceanglaichean a-mach|Ceanglaichean a-muigh|Ceanglaichean|== Iomraidhean ==|Iomraidhean|== Tùsan ==|Tùsan|Aistean co-cheangailte|Aistidhean co-cheangailte|Faic cuideachd|Nòtaichean|Dealbhan)$[\\s\\S]*?(?=^(?:Rìoghachd\\ na\\ h\\-Alba|Calum\\ Cille|Uilleam\\ Uallas|Rob\\ Ruadh\\ MacGriogair)\\n\\n[^\\n]{80,}|\\Z)",
+        "^A' phrìomh aiste: [^\\n]*\\n"
+      ],
+      "append": "Tùs: Uicipeid, an leabhar mòr-eòlais saor (https://gd.wikipedia.org/), na h-aistean air an ainmeachadh, ceadachas CC BY-SA 4.0."
+    },
+    {
+      "id": "gd-uirsgeulan",
+      "level": "B2",
+      "title": "Uirsgeulan Gàidhealach",
+      "author": "Caitrìona Whyte Grannd, Iain MacCormaig",
+      "summary": "Three prize-winning Mòd stories of Highland life and emigration, set in Mull, Appin and the New World.",
+      "url": "https://archive.org/details/uirsgeulangaidhe00macfuoft",
+      "license": "Public domain",
+      "tags": [
+        "short stories",
+        "classic"
+      ],
+      "source": "url",
+      "text_url": "https://archive.org/download/uirsgeulangaidhe00macfuoft/uirsgeulangaidhe00macfuoft_djvu.txt",
+      "from": "^CLACH\\s+NA\\s+LANAIN\\.",
+      "to": "^POSADH\\s+AN\\s+DEALAIN",
+      "drop": [
+        "^[^\\n]{0,6}\\d[^\\n]{0,6}\\n?$",
+        "^[^A-Za-zÀ-ÿ\\n]{1,8}\\n?$",
+        "^\\S{1,2}\\n?$",
+        "^(?=[^\\n]*\\d)[^a-zà-ÿ\\n]{4,70}\\n?$",
+        "^[O0o'\\\"^«»<>\\-–J.,:;T\\s]{1,20}\\n?$"
+      ],
+      "replace": [
+        [
+          "\\n{3,}",
+          "\n\n"
+        ],
+        [
+          "[ \\t]{2,}",
+          " "
+        ],
+        [
+          "À(?=[a-zà-ÿ])|(?<=[a-zà-ÿ])À",
+          "à"
+        ],
+        [
+          "(?<=[a-zà-ÿ])È|È(?=[a-zà-ÿ])",
+          "è"
+        ],
+        [
+          "(?<=[a-zà-ÿ])Ì|Ì(?=[a-zà-ÿ])",
+          "ì"
+        ],
+        [
+          "(?<=[a-zà-ÿ])Ò|Ò(?=[a-zà-ÿ])",
+          "ò"
+        ],
+        [
+          "(?<=[a-zà-ÿ])Ù|Ù(?=[a-zà-ÿ])",
+          "ù"
+        ],
+        [
+          "(?<=\\w)/['’]",
+          ",\""
+        ],
+        [
+          "(?<=[.!?,]) ?['’] ?['’](?=\\s|$)",
+          "\""
+        ],
+        [
+          "[•■©€«»§¬¦|_]",
+          ""
+        ],
+        [
+          "''",
+          "\""
+        ],
+        [
+          "(?<=\\s)(?:\\* ?\\*|' ?\\*|\\* ?')(?=\\s?\\S)",
+          "\""
+        ],
+        [
+          "^(?:\\* ?\\*|' ?\\*|\\* ?')(?=\\s?\\S)",
+          "\""
+        ],
+        [
+          "(?<=\\s)\\*(?=\\s)",
+          ""
+        ],
+        [
+          "(?<![\\w'’])f (?=[a-zàèìòùáéíóú])",
+          "f"
+        ],
+        [
+          "(?<=\\w)[*^!](?=\\w)",
+          "'"
+        ],
+        [
+          "(?<=\\w)[*^](?=[\\s,.;:?!])",
+          "'"
+        ],
+        [
+          "(?<=[\\s(])[*^](?=\\w)",
+          "'"
+        ],
+        [
+          "\\b([fF]) h(?=[aeiouàèìòùáéíóú])",
+          "\\1h"
+        ],
+        [
+          "(?<=[a-zàèìòùáéíóú])U(?=[a-zàèìòùáéíóú])",
+          "ll"
+        ],
+        [
+          "\\bl(?=[A-ZÀ-Þ]{2})",
+          "I"
+        ],
+        [
+          "\\blain\\b",
+          "Iain"
+        ],
+        [
+          "\\b([cC])6\\b",
+          "\\1ò"
+        ],
+        [
+          "(?<=[a-zà-ÿ])6(?=[a-zà-ÿ])",
+          "ò"
+        ],
+        [
+          " +([,.;:?!])",
+          "\\1"
+        ],
+        [
+          "^\\\" +",
+          "\""
+        ],
+        [
+          "(?<=\\s)\\\" +(?=\\w)",
+          "\""
+        ],
+        [
+          "(?<=[\\w.,;:?!—-]) +\\\"(?=\\s|$)",
+          "\""
+        ],
+        [
+          "-\\n\\n(?=[a-zà-ÿ])",
+          "- "
+        ],
+        [
+          "^([^\\n]{60,}?[a-zà-ÿ,;'’—-])\\n\\n(?=[a-zà-ÿ'’])",
+          "\\1 "
+        ],
+        [
+          "^([^\\n]{60,}?[a-zà-ÿ,;'’—-])\\n\\n(?=[a-zà-ÿ'’])",
+          "\\1 "
+        ],
+        [
+          "[ \\t]{2,}",
+          " "
+        ],
+        [
+          "(?<=[a-zà-ÿ]{2})([,;])(?=[a-zà-ÿ]{2})",
+          "\\1 "
+        ],
+        [
+          "Choille\\-\\ mhòir",
+          "Choille-mhòir"
+        ],
+        [
+          "Ghhnne\\-\\ garadh",
+          "Ghhnne-garadh"
+        ],
+        [
+          "Ghhnne\\-\\ garadh'",
+          "Ghhnne-garadh'"
+        ],
+        [
+          "air\\-\\ neo",
+          "air-neo"
+        ],
+        [
+          "bràthair\\-a\\-\\ màthar",
+          "bràthair-a-màthar"
+        ],
+        [
+          "bùird\\-\\ choise",
+          "bùird-choise"
+        ],
+        [
+          "chomh\\-chruinn\\-\\ eachadh",
+          "chomh-chruinn-eachadh"
+        ],
+        [
+          "cungaidh\\-\\ leighis",
+          "cungaidh-leighis"
+        ],
+        [
+          "leis\\-\\ san",
+          "leis-san"
+        ],
+        [
+          "luchd\\-\\ reubainn",
+          "luchd-reubainn"
+        ],
+        [
+          "luchd\\-\\ turuis",
+          "luchd-turuis"
+        ],
+        [
+          "measg\\-\\ san",
+          "measg-san"
+        ],
+        [
+          "mi\\-\\ fhortan",
+          "mi-fhortan"
+        ],
+        [
+          "shùil\\-\\ san",
+          "shùil-san"
+        ],
+        [
+          "àite\\-\\ mhòine",
+          "àite-mhòine"
+        ],
+        [
+          "\\b([hHtTnN])- (?=\\w)",
+          "\\1-"
+        ],
+        [
+          "(?<=[a-zà-ÿ])- (?=[a-zà-ÿ])",
+          ""
+        ],
+        [
+          "(?<![\\w'’])B'àiU(?![\\w'’])",
+          "B'àill"
+        ],
+        [
+          "(?<![\\w'’])Cha\\.idh(?![\\w'’])",
+          "Chaidh"
+        ],
+        [
+          "(?<![\\w'’])GheaU(?![\\w'’])",
+          "Gheall"
+        ],
+        [
+          "(?<![\\w'’])GiU\\-easbuig(?![\\w'’])",
+          "Gill-easbuig"
+        ],
+        [
+          "(?<![\\w'’])Hubhairt(?![\\w'’])",
+          "Liubhairt"
+        ],
+        [
+          "(?<![\\w'’])brathair(?![\\w'’])",
+          "bràthair"
+        ],
+        [
+          "(?<![\\w'’])brathair\\-athar(?![\\w'’])",
+          "bràthair-athar"
+        ],
+        [
+          "(?<![\\w'’])bràid(?![\\w'’])",
+          "sràid"
+        ],
+        [
+          "(?<![\\w'’])cHs(?![\\w'’])",
+          "clis"
+        ],
+        [
+          "(?<![\\w'’])capuU(?![\\w'’])",
+          "capull"
+        ],
+        [
+          "(?<![\\w'’])chohiinn(?![\\w'’])",
+          "choluinn"
+        ],
+        [
+          "(?<![\\w'’])dalach(?![\\w'’])",
+          "dàlach"
+        ],
+        [
+          "(?<![\\w'’])dhileas(?![\\w'’])",
+          "dhìleas"
+        ],
+        [
+          "(?<![\\w'’])dujbh(?![\\w'’])",
+          "duibh"
+        ],
+        [
+          "(?<![\\w'’])faradh(?![\\w'’])",
+          "fàradh"
+        ],
+        [
+          "(?<![\\w'’])fhasgadh(?![\\w'’])",
+          "fhàsgadh"
+        ],
+        [
+          "(?<![\\w'’])fhàgaii(?![\\w'’])",
+          "fhàgail"
+        ],
+        [
+          "(?<![\\w'’])fliaotainn(?![\\w'’])",
+          "fhaotainn"
+        ],
+        [
+          "(?<![\\w'’])fliraoch(?![\\w'’])",
+          "fhraoch"
+        ],
+        [
+          "(?<![\\w'’])fìr(?![\\w'’])",
+          "fir"
+        ],
+        [
+          "(?<![\\w'’])gii(?![\\w'’])",
+          "gu"
+        ],
+        [
+          "(?<![\\w'’])hiatha(?![\\w'’])",
+          "luatha"
+        ],
+        [
+          "(?<![\\w'’])iochdar(?![\\w'’])",
+          "ìochdar"
+        ],
+        [
+          "(?<![\\w'’])leigeii(?![\\w'’])",
+          "leigeil"
+        ],
+        [
+          "(?<![\\w'’])mathair(?![\\w'’])",
+          "màthair"
+        ],
+        [
+          "(?<![\\w'’])mhiU(?![\\w'’])",
+          "mhill"
+        ],
+        [
+          "(?<![\\w'’])olann(?![\\w'’])",
+          "clann"
+        ],
+        [
+          "(?<![\\w'’])shiagh(?![\\w'’])",
+          "sluagh"
+        ],
+        [
+          "(?<![\\w'’])soiHse(?![\\w'’])",
+          "soillse"
+        ],
+        [
+          "(?<![\\w'’])sroin(?![\\w'’])",
+          "sròin"
+        ],
+        [
+          "(?<![\\w'’])sìd(?![\\w'’])",
+          "sid"
+        ],
+        [
+          "(?<![\\w'’])thòìsich(?![\\w'’])",
+          "thòisich"
+        ],
+        [
+          "(?<![\\w'’])tiU(?![\\w'’])",
+          "till"
+        ],
+        [
+          "(?<![\\w'’])tjghe(?![\\w'’])",
+          "tighe"
+        ],
+        [
+          "(?<![\\w'’])uan(?![\\w'’])",
+          "nan"
+        ],
+        [
+          "(?<=[a-zà-ÿ,;'’—-])\\n\\n(?=[a-zà-ÿ])",
+          " "
+        ],
+        [
+          "\\bTilHdh\\b",
+          "Tillidh"
+        ],
+        [
+          "\\bthiU\\b",
+          "thill"
+        ],
+        [
+          "^:\\.;,\\.\\.\\n?",
+          ""
+        ],
+        [
+          "a Liubhairt",
+          "a liubhairt"
+        ],
+        [
+          "le sràid a bha",
+          "le bràid a bha"
+        ],
+        [
+          "Dh'fhoghainn clann",
+          "Dh'fhoghainn olann"
+        ],
+        [
+          "dhathadh an clann",
+          "dhathadh an olann"
+        ],
+        [
+          "fhàsgadh",
+          "fhasgadh"
+        ],
+        [
+          "(?<=[a-zà-ÿ])U(?![A-Za-zÀ-ÿ])",
+          "ll"
+        ],
+        [
+          "(?<=[a-zà-ÿ])H(?=[a-zà-ÿ])",
+          "li"
+        ]
+      ]
+    },
+    {
+      "id": "gd-seanchaidh-na-h-airigh",
+      "level": "B2",
+      "title": "Seanchaidh na h-Àirigh",
+      "author": "Iain MacCormaig",
+      "summary": "Four tales told at the shieling: pirates on the China coast, the crofters of Eilean Dideil, the secret of the Blue Castle and the drowning of the fishermen.",
+      "url": "https://archive.org/details/seanchaidhnahair00maccuoft",
+      "license": "Public domain",
+      "tags": [
+        "short stories",
+        "legends",
+        "classic"
+      ],
+      "source": "url",
+      "text_url": "https://archive.org/download/seanchaidhnahair00maccuoft/seanchaidhnahair00maccuoft_djvu.txt",
+      "from": "^Spuinneadairean +Shine$",
+      "to": "^Books +Published +and +Sold",
+      "drop": [
+        "^[^\\n]{0,6}\\d[^\\n]{0,6}\\n?$",
+        "^[^A-Za-zÀ-ÿ\\n]{1,8}\\n?$",
+        "^\\S{1,2}\\n?$",
+        "^(?=[^\\n]*\\d)[^a-zà-ÿ\\n]{4,70}\\n?$"
+      ],
+      "replace": [
+        [
+          "\\n{3,}",
+          "\n\n"
+        ],
+        [
+          "[ \\t]{2,}",
+          " "
+        ],
+        [
+          "À(?=[a-zà-ÿ])|(?<=[a-zà-ÿ])À",
+          "à"
+        ],
+        [
+          "(?<=[a-zà-ÿ])È|È(?=[a-zà-ÿ])",
+          "è"
+        ],
+        [
+          "(?<=[a-zà-ÿ])Ì|Ì(?=[a-zà-ÿ])",
+          "ì"
+        ],
+        [
+          "(?<=[a-zà-ÿ])Ò|Ò(?=[a-zà-ÿ])",
+          "ò"
+        ],
+        [
+          "(?<=[a-zà-ÿ])Ù|Ù(?=[a-zà-ÿ])",
+          "ù"
+        ],
+        [
+          "(?<=\\w)/['’]",
+          ",\""
+        ],
+        [
+          "(?<=[.!?,]) ?['’] ?['’](?=\\s|$)",
+          "\""
+        ],
+        [
+          "[•■©€«»§¬¦|_]",
+          ""
+        ],
+        [
+          "''",
+          "\""
+        ],
+        [
+          "(?<=\\s)(?:\\* ?\\*|' ?\\*|\\* ?')(?=\\s?\\S)",
+          "\""
+        ],
+        [
+          "^(?:\\* ?\\*|' ?\\*|\\* ?')(?=\\s?\\S)",
+          "\""
+        ],
+        [
+          "(?<=\\s)\\*(?=\\s)",
+          ""
+        ],
+        [
+          "(?<![\\w'’])f (?=[a-zàèìòùáéíóú])",
+          "f"
+        ],
+        [
+          "(?<=\\w)[*^!](?=\\w)",
+          "'"
+        ],
+        [
+          "(?<=\\w)[*^](?=[\\s,.;:?!])",
+          "'"
+        ],
+        [
+          "(?<=[\\s(])[*^](?=\\w)",
+          "'"
+        ],
+        [
+          "\\b([fF]) h(?=[aeiouàèìòùáéíóú])",
+          "\\1h"
+        ],
+        [
+          "(?<=[a-zàèìòùáéíóú])U(?=[a-zàèìòùáéíóú])",
+          "ll"
+        ],
+        [
+          "\\bl(?=[A-ZÀ-Þ]{2})",
+          "I"
+        ],
+        [
+          "\\blain\\b",
+          "Iain"
+        ],
+        [
+          "\\b([cC])6\\b",
+          "\\1ò"
+        ],
+        [
+          "(?<=[a-zà-ÿ])6(?=[a-zà-ÿ])",
+          "ò"
+        ],
+        [
+          " +([,.;:?!])",
+          "\\1"
+        ],
+        [
+          "^\\\" +",
+          "\""
+        ],
+        [
+          "(?<=\\s)\\\" +(?=\\w)",
+          "\""
+        ],
+        [
+          "(?<=[\\w.,;:?!—-]) +\\\"(?=\\s|$)",
+          "\""
+        ],
+        [
+          "-\\n\\n(?=[a-zà-ÿ])",
+          "- "
+        ],
+        [
+          "(?<=[a-zà-ÿ,;'’—-])\\n\\n(?=[a-zà-ÿ'’])",
+          " "
+        ],
+        [
+          "[ \\t]{2,}",
+          " "
+        ],
+        [
+          "Bhan\\-\\ spàinteach",
+          "Bhan-spàinteach"
+        ],
+        [
+          "Chlach\\-\\ aig",
+          "Chlach-aig"
+        ],
+        [
+          "Creig\\-\\ Ealasaid",
+          "Creig-Ealasaid"
+        ],
+        [
+          "cearb\\-\\ aiche",
+          "cearb-aiche"
+        ],
+        [
+          "crom\\-\\ cheannach",
+          "crom-cheannach"
+        ],
+        [
+          "dall\\-\\ uinneag",
+          "dall-uinneag"
+        ],
+        [
+          "fear\\-\\ siubhail",
+          "fear-siubhail"
+        ],
+        [
+          "luchd\\-\\ cèilidh",
+          "luchd-cèilidh"
+        ],
+        [
+          "mort\\-\\ airean",
+          "mort-airean"
+        ],
+        [
+          "nead\\-\\ achadh",
+          "nead-achadh"
+        ],
+        [
+          "\\b([hHtTnN])- (?=\\w)",
+          "\\1-"
+        ],
+        [
+          "(?<=[a-zà-ÿ])- (?=[a-zà-ÿ])",
+          ""
+        ],
+        [
+          "(?<![\\w'’])\\&n(?![\\w'’])",
+          "an"
+        ],
+        [
+          "(?<![\\w'’])0(?![\\w'’])",
+          "o"
+        ],
+        [
+          "(?<![\\w'’])6(?![\\w'’])",
+          "ò"
+        ],
+        [
+          "(?<![\\w'’])6g(?![\\w'’])",
+          "òg"
+        ],
+        [
+          "(?<![\\w'’])80(?![\\w'’])",
+          "so"
+        ],
+        [
+          "(?<![\\w'’])9(?![\\w'’])",
+          "g"
+        ],
+        [
+          "(?<![\\w'’])Bathadh(?![\\w'’])",
+          "Bàthadh"
+        ],
+        [
+          "(?<![\\w'’])Bgiathan(?![\\w'’])",
+          "Sgiathan"
+        ],
+        [
+          "(?<![\\w'’])Bgòd(?![\\w'’])",
+          "Sgòd"
+        ],
+        [
+          "(?<![\\w'’])Bhniomh(?![\\w'’])",
+          "Shniomh"
+        ],
+        [
+          "(?<![\\w'’])Blaodadh(?![\\w'’])",
+          "Slaodadh"
+        ],
+        [
+          "(?<![\\w'’])Bìon(?![\\w'’])",
+          "Sìon"
+        ],
+        [
+          "(?<![\\w'’])Bìos(?![\\w'’])",
+          "Sìos"
+        ],
+        [
+          "(?<![\\w'’])Co\\-dliiùbh(?![\\w'’])",
+          "Co-dhiùbh"
+        ],
+        [
+          "(?<![\\w'’])Dhìricli(?![\\w'’])",
+          "Dhìrich"
+        ],
+        [
+          "(?<![\\w'’])Diiic(?![\\w'’])",
+          "Diùc"
+        ],
+        [
+          "(?<![\\w'’])Ghair(?![\\w'’])",
+          "Ghàir"
+        ],
+        [
+          "(?<![\\w'’])H6(?![\\w'’])",
+          "HÒ"
+        ],
+        [
+          "(?<![\\w'’])Hiig(?![\\w'’])",
+          "Hug"
+        ],
+        [
+          "(?<![\\w'’])Miiideart(?![\\w'’])",
+          "Mùideart"
+        ],
+        [
+          "(?<![\\w'’])Se\\&ll(?![\\w'’])",
+          "Seall"
+        ],
+        [
+          "(?<![\\w'’])Spuinneadairean(?![\\w'’])",
+          "Spùinneadairean"
+        ],
+        [
+          "(?<![\\w'’])\\\\n(?![\\w'’])",
+          "n"
+        ],
+        [
+          "(?<![\\w'’])aehadh(?![\\w'’])",
+          "achadh"
+        ],
+        [
+          "(?<![\\w'’])aguB(?![\\w'’])",
+          "agus"
+        ],
+        [
+          "(?<![\\w'’])aii(?![\\w'’])",
+          "an"
+        ],
+        [
+          "(?<![\\w'’])annB(?![\\w'’])",
+          "anns"
+        ],
+        [
+          "(?<![\\w'’])aoiblieil(?![\\w'’])",
+          "aoibheil"
+        ],
+        [
+          "(?<![\\w'’])atli(?![\\w'’])",
+          "ath"
+        ],
+        [
+          "(?<![\\w'’])bhiiird(?![\\w'’])",
+          "bhùird"
+        ],
+        [
+          "(?<![\\w'’])bhord(?![\\w'’])",
+          "bhòrd"
+        ],
+        [
+          "(?<![\\w'’])bhìiird(?![\\w'’])",
+          "bhùird"
+        ],
+        [
+          "(?<![\\w'’])bord(?![\\w'’])",
+          "bòrd"
+        ],
+        [
+          "(?<![\\w'’])ceitEir(?![\\w'’])",
+          "cèitein"
+        ],
+        [
+          "(?<![\\w'’])cha,'n(?![\\w'’])",
+          "cha'n"
+        ],
+        [
+          "(?<![\\w'’])charaich(?![\\w'’])",
+          "chàraich"
+        ],
+        [
+          "(?<![\\w'’])chiiis(?![\\w'’])",
+          "chùis"
+        ],
+        [
+          "(?<![\\w'’])chiilaibh(?![\\w'’])",
+          "chùlaibh"
+        ],
+        [
+          "(?<![\\w'’])chiiìin(?![\\w'’])",
+          "chiùin"
+        ],
+        [
+          "(?<![\\w'’])chithinn(?![\\w'’])",
+          "chìthinn"
+        ],
+        [
+          "(?<![\\w'’])chiìis(?![\\w'’])",
+          "chùis"
+        ],
+        [
+          "(?<![\\w'’])chulaibh(?![\\w'’])",
+          "chùlaibh"
+        ],
+        [
+          "(?<![\\w'’])chìil(?![\\w'’])",
+          "chùl"
+        ],
+        [
+          "(?<![\\w'’])chììlaibh(?![\\w'’])",
+          "chùlaibh"
+        ],
+        [
+          "(?<![\\w'’])ciiala(?![\\w'’])",
+          "cuala"
+        ],
+        [
+          "(?<![\\w'’])ciìl(?![\\w'’])",
+          "cùl"
+        ],
+        [
+          "(?<![\\w'’])cliuir(?![\\w'’])",
+          "chuir"
+        ],
+        [
+          "(?<![\\w'’])co\\-dhiiibh(?![\\w'’])",
+          "co-dhiùbh"
+        ],
+        [
+          "(?<![\\w'’])co\\-dhiiìbh(?![\\w'’])",
+          "co-dhiùbh"
+        ],
+        [
+          "(?<![\\w'’])co\\-dhiìibh(?![\\w'’])",
+          "co-dhiùbh"
+        ],
+        [
+          "(?<![\\w'’])coigricli(?![\\w'’])",
+          "coigrich"
+        ],
+        [
+          "(?<![\\w'’])criiidhean(?![\\w'’])",
+          "cruidhean"
+        ],
+        [
+          "(?<![\\w'’])cìibair(?![\\w'’])",
+          "cùbair"
+        ],
+        [
+          "(?<![\\w'’])cìiil(?![\\w'’])",
+          "cùil"
+        ],
+        [
+          "(?<![\\w'’])cìil(?![\\w'’])",
+          "cùl"
+        ],
+        [
+          "(?<![\\w'’])cììbair(?![\\w'’])",
+          "cùbair"
+        ],
+        [
+          "(?<![\\w'’])dha<;haidh(?![\\w'’])",
+          "dhachaidh"
+        ],
+        [
+          "(?<![\\w'’])dheanajnh(?![\\w'’])",
+          "dheanamh"
+        ],
+        [
+          "(?<![\\w'’])diiil(?![\\w'’])",
+          "dùil"
+        ],
+        [
+          "(?<![\\w'’])diithaich(?![\\w'’])",
+          "dùthaich"
+        ],
+        [
+          "(?<![\\w'’])diìil(?![\\w'’])",
+          "dùil"
+        ],
+        [
+          "(?<![\\w'’])diìrachd(?![\\w'’])",
+          "dùrachd"
+        ],
+        [
+          "(?<![\\w'’])diìthcha(?![\\w'’])",
+          "dùthcha"
+        ],
+        [
+          "(?<![\\w'’])dliiithe(?![\\w'’])",
+          "dlùithe"
+        ],
+        [
+          "(?<![\\w'’])dliith(?![\\w'’])",
+          "dhith"
+        ],
+        [
+          "(?<![\\w'’])dlià(?![\\w'’])",
+          "dhà"
+        ],
+        [
+          "(?<![\\w'’])dliìth(?![\\w'’])",
+          "dlùth"
+        ],
+        [
+          "(?<![\\w'’])dlìiithe(?![\\w'’])",
+          "dlùithe"
+        ],
+        [
+          "(?<![\\w'’])dniim(?![\\w'’])",
+          "druim"
+        ],
+        [
+          "(?<![\\w'’])domli(?![\\w'’])",
+          "domh"
+        ],
+        [
+          "(?<![\\w'’])dèidli(?![\\w'’])",
+          "dèidh"
+        ],
+        [
+          "(?<![\\w'’])eheart(?![\\w'’])",
+          "cheart"
+        ],
+        [
+          "(?<![\\w'’])ehridhe(?![\\w'’])",
+          "chridhe"
+        ],
+        [
+          "(?<![\\w'’])einn(?![\\w'’])",
+          "cinn"
+        ],
+        [
+          "(?<![\\w'’])euireadh(?![\\w'’])",
+          "cuireadh"
+        ],
+        [
+          "(?<![\\w'’])f\\&c(?![\\w'’])",
+          "fac"
+        ],
+        [
+          "(?<![\\w'’])fhosgladli(?![\\w'’])",
+          "fhosgladh"
+        ],
+        [
+          "(?<![\\w'’])ficliead(?![\\w'’])",
+          "fichead"
+        ],
+        [
+          "(?<![\\w'’])gaeh(?![\\w'’])",
+          "gach"
+        ],
+        [
+          "(?<![\\w'’])geig(?![\\w'’])",
+          "gèig"
+        ],
+        [
+          "(?<![\\w'’])ghiiìlan(?![\\w'’])",
+          "ghiùlan"
+        ],
+        [
+          "(?<![\\w'’])ghliìinean(?![\\w'’])",
+          "ghlùinean"
+        ],
+        [
+          "(?<![\\w'’])ghlìiinean(?![\\w'’])",
+          "ghlùinean"
+        ],
+        [
+          "(?<![\\w'’])gniiis(?![\\w'’])",
+          "gnùis"
+        ],
+        [
+          "(?<![\\w'’])h\\-iarmailt(?![\\w'’])",
+          "h-ìarmailt"
+        ],
+        [
+          "(?<![\\w'’])iiil(?![\\w'’])",
+          "uil"
+        ],
+        [
+          "(?<![\\w'’])iiine(?![\\w'’])",
+          "ùine"
+        ],
+        [
+          "(?<![\\w'’])iiir(?![\\w'’])",
+          "ùir"
+        ],
+        [
+          "(?<![\\w'’])iìrlair(?![\\w'’])",
+          "ùrlair"
+        ],
+        [
+          "(?<![\\w'’])leìB(?![\\w'’])",
+          "leìs"
+        ],
+        [
+          "(?<![\\w'’])luban(?![\\w'’])",
+          "lùban"
+        ],
+        [
+          "(?<![\\w'’])làmhau(?![\\w'’])",
+          "làmhan"
+        ],
+        [
+          "(?<![\\w'’])lìiban(?![\\w'’])",
+          "lùban"
+        ],
+        [
+          "(?<![\\w'’])lììib(?![\\w'’])",
+          "lùib"
+        ],
+        [
+          "(?<![\\w'’])m\\.ath(?![\\w'’])",
+          "math"
+        ],
+        [
+          "(?<![\\w'’])miìgach(?![\\w'’])",
+          "mùgach"
+        ],
+        [
+          "(?<![\\w'’])nii(?![\\w'’])",
+          "mi"
+        ],
+        [
+          "(?<![\\w'’])niise(?![\\w'’])",
+          "mise"
+        ],
+        [
+          "(?<![\\w'’])oead(?![\\w'’])",
+          "cead"
+        ],
+        [
+          "(?<![\\w'’])oeann(?![\\w'’])",
+          "ceann"
+        ],
+        [
+          "(?<![\\w'’])oeudan(?![\\w'’])",
+          "ceudan"
+        ],
+        [
+          "(?<![\\w'’])oeudna(?![\\w'’])",
+          "ceudna"
+        ],
+        [
+          "(?<![\\w'’])oeum(?![\\w'’])",
+          "ceum"
+        ],
+        [
+          "(?<![\\w'’])ooibhneil(?![\\w'’])",
+          "coibhneil"
+        ],
+        [
+          "(?<![\\w'’])ooirce(?![\\w'’])",
+          "coirce"
+        ],
+        [
+          "(?<![\\w'’])ooltach(?![\\w'’])",
+          "coltach"
+        ],
+        [
+          "(?<![\\w'’])riiin(?![\\w'’])",
+          "rùin"
+        ],
+        [
+          "(?<![\\w'’])riiisgte(?![\\w'’])",
+          "rùisgte"
+        ],
+        [
+          "(?<![\\w'’])riìrach(?![\\w'’])",
+          "rùrach"
+        ],
+        [
+          "(?<![\\w'’])rìiisgte(?![\\w'’])",
+          "rùisgte"
+        ],
+        [
+          "(?<![\\w'’])rìomhaeh(?![\\w'’])",
+          "rìomhach"
+        ],
+        [
+          "(?<![\\w'’])saoii(?![\\w'’])",
+          "saoil"
+        ],
+        [
+          "(?<![\\w'’])sgrìidadh(?![\\w'’])",
+          "sgrùdadh"
+        ],
+        [
+          "(?<![\\w'’])shiiilean(?![\\w'’])",
+          "shùilean"
+        ],
+        [
+          "(?<![\\w'’])shiìil(?![\\w'’])",
+          "shùil"
+        ],
+        [
+          "(?<![\\w'’])shiìilean(?![\\w'’])",
+          "shùilean"
+        ],
+        [
+          "(?<![\\w'’])siiil(?![\\w'’])",
+          "sùil"
+        ],
+        [
+          "(?<![\\w'’])siiilean(?![\\w'’])",
+          "sùilean"
+        ],
+        [
+          "(?<![\\w'’])siiìlean(?![\\w'’])",
+          "sùilean"
+        ],
+        [
+          "(?<![\\w'’])sinu(?![\\w'’])",
+          "sinn"
+        ],
+        [
+          "(?<![\\w'’])siìghmhor(?![\\w'’])",
+          "sùghmhor"
+        ],
+        [
+          "(?<![\\w'’])siìiil(?![\\w'’])",
+          "siùil"
+        ],
+        [
+          "(?<![\\w'’])siìil(?![\\w'’])",
+          "sùil"
+        ],
+        [
+          "(?<![\\w'’])siìilean(?![\\w'’])",
+          "sùilean"
+        ],
+        [
+          "(?<![\\w'’])siìla(?![\\w'’])",
+          "sùla"
+        ],
+        [
+          "(?<![\\w'’])smìiid(?![\\w'’])",
+          "smùid"
+        ],
+        [
+          "(?<![\\w'’])spiiinneadairean(?![\\w'’])",
+          "spùinneadairean"
+        ],
+        [
+          "(?<![\\w'’])stiil(?![\\w'’])",
+          "still"
+        ],
+        [
+          "(?<![\\w'’])stiiìradh(?![\\w'’])",
+          "stiùradh"
+        ],
+        [
+          "(?<![\\w'’])stiìiir(?![\\w'’])",
+          "stiùir"
+        ],
+        [
+          "(?<![\\w'’])suiindach(?![\\w'’])",
+          "sunndach"
+        ],
+        [
+          "(?<![\\w'’])sìiil(?![\\w'’])",
+          "sùil"
+        ],
+        [
+          "(?<![\\w'’])sìila(?![\\w'’])",
+          "sùla"
+        ],
+        [
+          "(?<![\\w'’])sììil(?![\\w'’])",
+          "sùil"
+        ],
+        [
+          "(?<![\\w'’])sììilean(?![\\w'’])",
+          "sùilean"
+        ],
+        [
+          "(?<![\\w'’])t\\-sabaid(?![\\w'’])",
+          "t-sàbaid"
+        ],
+        [
+          "(?<![\\w'’])tii(?![\\w'’])",
+          "tu"
+        ],
+        [
+          "(?<![\\w'’])tiir(?![\\w'’])",
+          "tur"
+        ],
+        [
+          "(?<![\\w'’])tuiU(?![\\w'’])",
+          "tuill"
+        ],
+        [
+          "(?<![\\w'’])àiU(?![\\w'’])",
+          "àill"
+        ],
+        [
+          "(?<![\\w'’])ìiine(?![\\w'’])",
+          "ùine"
+        ],
+        [
+          "(?<![\\w'’])ìirlar(?![\\w'’])",
+          "ùrlar"
+        ],
+        [
+          "(?<![\\w'’])ìnnleaciid(?![\\w'’])",
+          "ìnnleachd"
+        ],
+        [
+          "dhiubb? 60,",
+          "dhiubh so,"
+        ],
+        [
+          " e£ich",
+          ""
+        ],
+        [
+          "h-6r",
+          "h-òr"
+        ],
+        [
+          "\\bH[ÒO6]!",
+          "Hò!"
+        ],
+        [
+          "cheanndiithcha",
+          "cheann-dùthcha"
+        ],
+        [
+          "smiiiradh",
+          "smùradh"
+        ],
+        [
+          "furm-smiiìraidh",
+          "furm-smùraidh"
+        ],
+        [
+          "cha>ol",
+          "chaol"
+        ],
+        [
+          "thajTuing",
+          "tharruing"
+        ],
+        [
+          "liibainn",
+          "lùbainn"
+        ],
+        [
+          "chuidea\\S{1,3}hd",
+          "chuideachd"
+        ],
+        [
+          "morta,irean",
+          "mortairean"
+        ],
+        [
+          "chuir&adli",
+          "chuireadh"
+        ],
+        [
+          "sp[xi]iinntich",
+          "spùinntich"
+        ],
+        [
+          "fhsuDdadli",
+          "fhaodadh"
+        ],
+        [
+          "chuDiiaic",
+          "chunnaic"
+        ],
+        [
+          "h-aoi&e",
+          "h-aoise"
+        ],
+        [
+          "siirdagan",
+          "sùrdagan"
+        ],
+        [
+          "thiiirling",
+          "thuirling"
+        ],
+        [
+          "sgiiìrs",
+          "sgiùrs"
+        ],
+        [
+          "\\bau\\b",
+          "an"
+        ],
+        [
+          "\\bstill\\b",
+          "sùil"
+        ],
+        [
+          "^Spùinneadairean Shine$",
+          "Spùinneadairean Shìne"
+        ],
+        [
+          "^Bàthadh nan lasgaìrean$",
+          "Bàthadh nan Iasgairean"
+        ],
+        [
+          "^Eilean Dideìi$",
+          "Eilean Dideil"
+        ]
+      ]
+    },
+    {
+      "id": "gd-seanchaidh-na-traghad",
+      "level": "B2",
+      "title": "Seanchaidh na Tràghad",
+      "author": "Iain MacCormaig",
+      "summary": "Four stories from a Highland glen: memories of the old township, the days of the small whisky stills and the smugglers, and the shaggy lad of the great glen.",
+      "url": "https://archive.org/details/seanchaidhnatrag00macc",
+      "license": "Public domain",
+      "tags": [
+        "short stories",
+        "humour",
+        "classic"
+      ],
+      "source": "url",
+      "text_url": "https://archive.org/download/seanchaidhnatrag00macc/seanchaidhnatrag00macc_djvu.txt",
+      "from": "^Sean\\s+Chuimhneachan\\s+a\\S+\\s+a'\\s*Cho\\S+\\s+Ghlas\\s*$",
+      "to": "^<2:\\^",
+      "drop": [
+        "^[^\\n]{0,6}\\d[^\\n]{0,6}\\n?$",
+        "^[^A-Za-zÀ-ÿ\\n]{1,8}\\n?$",
+        "^\\S{1,2}\\n?$",
+        "^(?=[^\\n]*\\d)[^a-zà-ÿ\\n]{4,70}\\n?$"
+      ],
+      "replace": [
+        [
+          "\\n{3,}",
+          "\n\n"
+        ],
+        [
+          "[ \\t]{2,}",
+          " "
+        ],
+        [
+          "À(?=[a-zà-ÿ])|(?<=[a-zà-ÿ])À",
+          "à"
+        ],
+        [
+          "(?<=[a-zà-ÿ])È|È(?=[a-zà-ÿ])",
+          "è"
+        ],
+        [
+          "(?<=[a-zà-ÿ])Ì|Ì(?=[a-zà-ÿ])",
+          "ì"
+        ],
+        [
+          "(?<=[a-zà-ÿ])Ò|Ò(?=[a-zà-ÿ])",
+          "ò"
+        ],
+        [
+          "(?<=[a-zà-ÿ])Ù|Ù(?=[a-zà-ÿ])",
+          "ù"
+        ],
+        [
+          "(?<=\\w)/['’]",
+          ",\""
+        ],
+        [
+          "(?<=[.!?,]) ?['’] ?['’](?=\\s|$)",
+          "\""
+        ],
+        [
+          "[•■©€«»§¬¦|_]",
+          ""
+        ],
+        [
+          "''",
+          "\""
+        ],
+        [
+          "(?<=\\s)(?:\\* ?\\*|' ?\\*|\\* ?')(?=\\s?\\S)",
+          "\""
+        ],
+        [
+          "^(?:\\* ?\\*|' ?\\*|\\* ?')(?=\\s?\\S)",
+          "\""
+        ],
+        [
+          "(?<=\\s)\\*(?=\\s)",
+          ""
+        ],
+        [
+          "(?<![\\w'’])f (?=[a-zàèìòùáéíóú])",
+          "f"
+        ],
+        [
+          "(?<=\\w)[*^!](?=\\w)",
+          "'"
+        ],
+        [
+          "(?<=\\w)[*^](?=[\\s,.;:?!])",
+          "'"
+        ],
+        [
+          "(?<=[\\s(])[*^](?=\\w)",
+          "'"
+        ],
+        [
+          "\\b([fF]) h(?=[aeiouàèìòùáéíóú])",
+          "\\1h"
+        ],
+        [
+          "(?<=[a-zàèìòùáéíóú])U(?=[a-zàèìòùáéíóú])",
+          "ll"
+        ],
+        [
+          "\\bl(?=[A-ZÀ-Þ]{2})",
+          "I"
+        ],
+        [
+          "\\blain\\b",
+          "Iain"
+        ],
+        [
+          "\\b([cC])6\\b",
+          "\\1ò"
+        ],
+        [
+          "(?<=[a-zà-ÿ])6(?=[a-zà-ÿ])",
+          "ò"
+        ],
+        [
+          " +([,.;:?!])",
+          "\\1"
+        ],
+        [
+          "^\\\" +",
+          "\""
+        ],
+        [
+          "(?<=\\s)\\\" +(?=\\w)",
+          "\""
+        ],
+        [
+          "(?<=[\\w.,;:?!—-]) +\\\"(?=\\s|$)",
+          "\""
+        ],
+        [
+          "-\\n\\n(?=[a-zà-ÿ])",
+          "- "
+        ],
+        [
+          "^([^\\n]{60,}?[a-zà-ÿ,;'’—-])\\n\\n(?=[a-zà-ÿ'’])",
+          "\\1 "
+        ],
+        [
+          "^([^\\n]{60,}?[a-zà-ÿ,;'’—-])\\n\\n(?=[a-zà-ÿ'’])",
+          "\\1 "
+        ],
+        [
+          "[ \\t]{2,}",
+          " "
+        ],
+        [
+          "(?<=[a-zà-ÿ]{2})([,;])(?=[a-zà-ÿ]{2})",
+          "\\1 "
+        ],
+        [
+          "Ghlinn\\-\\ Mhòir",
+          "Ghlinn-Mhòir"
+        ],
+        [
+          "Lon\\-\\ dubh",
+          "Lon-dubh"
+        ],
+        [
+          "Port\\-\\ TJisgein",
+          "Port-TJisgein"
+        ],
+        [
+          "an\\-\\ iochdmhor",
+          "an-iochdmhor"
+        ],
+        [
+          "ann\\-\\ aibh",
+          "ann-aibh"
+        ],
+        [
+          "ban\\-\\ nàmhaid",
+          "ban-nàmhaid"
+        ],
+        [
+          "bhana\\-\\ charaid",
+          "bhana-charaid"
+        ],
+        [
+          "bhiodh\\-\\ maidne",
+          "bhiodh-maidne"
+        ],
+        [
+          "car\\-mu\\-\\ thom",
+          "car-mu-thom"
+        ],
+        [
+          "char\\-\\ aich",
+          "char-aich"
+        ],
+        [
+          "chrùb\\-\\ aich",
+          "chrùb-aich"
+        ],
+        [
+          "chur\\-\\ chuige",
+          "chur-chuige"
+        ],
+        [
+          "co\\-\\ dhiùbh",
+          "co-dhiùbh"
+        ],
+        [
+          "coma\\-co\\-\\ dhiùbh",
+          "coma-co-dhiùbh"
+        ],
+        [
+          "falach\\-\\ fead",
+          "falach-fead"
+        ],
+        [
+          "h\\-acfhuinn\\-\\ eachadh",
+          "h-acfhuinn-eachadh"
+        ],
+        [
+          "h\\-ùr\\-\\ bhrodadh",
+          "h-ùr-bhrodadh"
+        ],
+        [
+          "lath\\-\\ eiginn",
+          "lath-eiginn"
+        ],
+        [
+          "luchd\\-\\ faire",
+          "luchd-faire"
+        ],
+        [
+          "luchd\\-\\ riaghlaidh",
+          "luchd-riaghlaidh"
+        ],
+        [
+          "neo\\-\\ ar\\-thaing",
+          "neo-ar-thaing"
+        ],
+        [
+          "neo\\-\\ eisimeileach",
+          "neo-eisimeileach"
+        ],
+        [
+          "sealg\\-\\ airean",
+          "sealg-airean"
+        ],
+        [
+          "shàr\\-\\ rannsachadh",
+          "shàr-rannsachadh"
+        ],
+        [
+          "sugh\\-an\\-\\ eòrna",
+          "sugh-an-eòrna"
+        ],
+        [
+          "theann\\-\\ achadh",
+          "theann-achadh"
+        ],
+        [
+          "\\b([hHtTnN])- (?=\\w)",
+          "\\1-"
+        ],
+        [
+          "(?<=[a-zà-ÿ])- (?=[a-zà-ÿ])",
+          ""
+        ],
+        [
+          "(?<![\\w'’])\\&r(?![\\w'’])",
+          "ar"
+        ],
+        [
+          "(?<![\\w'’])0(?![\\w'’])",
+          "o"
+        ],
+        [
+          "(?<![\\w'’])80(?![\\w'’])",
+          "so"
+        ],
+        [
+          "(?<![\\w'’])8hil(?![\\w'’])",
+          "shil"
+        ],
+        [
+          "(?<![\\w'’])9iu(?![\\w'’])",
+          "gin"
+        ],
+        [
+          "(?<![\\w'’])Bba(?![\\w'’])",
+          "Bha"
+        ],
+        [
+          "(?<![\\w'’])Bbreatuinn(?![\\w'’])",
+          "Bhreatuinn"
+        ],
+        [
+          "(?<![\\w'’])Beasamh(?![\\w'’])",
+          "Seasamh"
+        ],
+        [
+          "(?<![\\w'’])Bhcinn(?![\\w'’])",
+          "Bheinn"
+        ],
+        [
+          "(?<![\\w'’])Ca\\.lum(?![\\w'’])",
+          "Calum"
+        ],
+        [
+          "(?<![\\w'’])Cba(?![\\w'’])",
+          "Cha"
+        ],
+        [
+          "(?<![\\w'’])Cbaidb(?![\\w'’])",
+          "Chaidh"
+        ],
+        [
+          "(?<![\\w'’])Cbaidh(?![\\w'’])",
+          "Chaidh"
+        ],
+        [
+          "(?<![\\w'’])Cbuain(?![\\w'’])",
+          "Chuain"
+        ],
+        [
+          "(?<![\\w'’])Cbunnacas(?![\\w'’])",
+          "Chunnacas"
+        ],
+        [
+          "(?<![\\w'’])Choìre(?![\\w'’])",
+          "Choire"
+        ],
+        [
+          "(?<![\\w'’])Ciia(?![\\w'’])",
+          "Clia"
+        ],
+        [
+          "(?<![\\w'’])Co\\-dhiiibh(?![\\w'’])",
+          "Co-dhiùbh"
+        ],
+        [
+          "(?<![\\w'’])Euaidh(?![\\w'’])",
+          "Ruaidh"
+        ],
+        [
+          "(?<![\\w'’])Gbaidbeal(?![\\w'’])",
+          "Ghaidheal"
+        ],
+        [
+          "(?<![\\w'’])Gbille(?![\\w'’])",
+          "Ghille"
+        ],
+        [
+          "(?<![\\w'’])Ghaidhealtaclid(?![\\w'’])",
+          "Ghaidhealtachd"
+        ],
+        [
+          "(?<![\\w'’])Ghair(?![\\w'’])",
+          "Ghàir"
+        ],
+        [
+          "(?<![\\w'’])Ghlìiin(?![\\w'’])",
+          "Ghlùin"
+        ],
+        [
+          "(?<![\\w'’])Gibcach(?![\\w'’])",
+          "Gibeach"
+        ],
+        [
+          "(?<![\\w'’])Gibe\\&ch(?![\\w'’])",
+          "Gibeach"
+        ],
+        [
+          "(?<![\\w'’])Gibeacb(?![\\w'’])",
+          "Gibeach"
+        ],
+        [
+          "(?<![\\w'’])Gibeacli(?![\\w'’])",
+          "Gibeach"
+        ],
+        [
+          "(?<![\\w'’])H6(?![\\w'’])",
+          "HÒ"
+        ],
+        [
+          "(?<![\\w'’])Kuadh(?![\\w'’])",
+          "Ruadh"
+        ],
+        [
+          "(?<![\\w'’])Macli(?![\\w'’])",
+          "Mach"
+        ],
+        [
+          "(?<![\\w'’])Nocbd(?![\\w'’])",
+          "Nochd"
+        ],
+        [
+          "(?<![\\w'’])Rudba(?![\\w'’])",
+          "Rudha"
+        ],
+        [
+          "(?<![\\w'’])Sbeas(?![\\w'’])",
+          "Sheas"
+        ],
+        [
+          "(?<![\\w'’])Tbionndaidh(?![\\w'’])",
+          "Thionndaidh"
+        ],
+        [
+          "(?<![\\w'’])Tbog(?![\\w'’])",
+          "Thog"
+        ],
+        [
+          "(?<![\\w'’])Tir\\-iodh(?![\\w'’])",
+          "Tìr-iodh"
+        ],
+        [
+          "(?<![\\w'’])a,n(?![\\w'’])",
+          "an"
+        ],
+        [
+          "(?<![\\w'’])a\\.gus(?![\\w'’])",
+          "agus"
+        ],
+        [
+          "(?<![\\w'’])acb(?![\\w'’])",
+          "ach"
+        ],
+        [
+          "(?<![\\w'’])agU3(?![\\w'’])",
+          "agus"
+        ],
+        [
+          "(?<![\\w'’])againu(?![\\w'’])",
+          "againn"
+        ],
+        [
+          "(?<![\\w'’])agiis(?![\\w'’])",
+          "agus"
+        ],
+        [
+          "(?<![\\w'’])aii(?![\\w'’])",
+          "an"
+        ],
+        [
+          "(?<![\\w'’])aithnc(?![\\w'’])",
+          "aithne"
+        ],
+        [
+          "(?<![\\w'’])anus(?![\\w'’])",
+          "anns"
+        ],
+        [
+          "(?<![\\w'’])aodaun(?![\\w'’])",
+          "aodann"
+        ],
+        [
+          "(?<![\\w'’])aou(?![\\w'’])",
+          "aon"
+        ],
+        [
+          "(?<![\\w'’])au(?![\\w'’])",
+          "an"
+        ],
+        [
+          "(?<![\\w'’])aun(?![\\w'’])",
+          "ann"
+        ],
+        [
+          "(?<![\\w'’])auns(?![\\w'’])",
+          "anns"
+        ],
+        [
+          "(?<![\\w'’])auu(?![\\w'’])",
+          "ann"
+        ],
+        [
+          "(?<![\\w'’])aìr(?![\\w'’])",
+          "air"
+        ],
+        [
+          "(?<![\\w'’])b\\-aon(?![\\w'’])",
+          "h-aon"
+        ],
+        [
+          "(?<![\\w'’])b\\-uile(?![\\w'’])",
+          "h-uile"
+        ],
+        [
+          "(?<![\\w'’])bb(?![\\w'’])",
+          "bh"
+        ],
+        [
+          "(?<![\\w'’])bba(?![\\w'’])",
+          "bha"
+        ],
+        [
+          "(?<![\\w'’])bbaile(?![\\w'’])",
+          "bhaile"
+        ],
+        [
+          "(?<![\\w'’])bbeireadb(?![\\w'’])",
+          "bheireadh"
+        ],
+        [
+          "(?<![\\w'’])bbi(?![\\w'’])",
+          "bhi"
+        ],
+        [
+          "(?<![\\w'’])bbris(?![\\w'’])",
+          "bhris"
+        ],
+        [
+          "(?<![\\w'’])bcul(?![\\w'’])",
+          "beul"
+        ],
+        [
+          "(?<![\\w'’])beiune(?![\\w'’])",
+          "beinne"
+        ],
+        [
+          "(?<![\\w'’])beoil(?![\\w'’])",
+          "beòil"
+        ],
+        [
+          "(?<![\\w'’])bhliadbna(?![\\w'’])",
+          "bhliadhna"
+        ],
+        [
+          "(?<![\\w'’])bhoidhich(?![\\w'’])",
+          "bhòidhich"
+        ],
+        [
+          "(?<![\\w'’])bhrìichd(?![\\w'’])",
+          "bhrùchd"
+        ],
+        [
+          "(?<![\\w'’])bii(?![\\w'’])",
+          "bu"
+        ],
+        [
+          "(?<![\\w'’])binueach(?![\\w'’])",
+          "binneach"
+        ],
+        [
+          "(?<![\\w'’])biodb(?![\\w'’])",
+          "biodh"
+        ],
+        [
+          "(?<![\\w'’])blian(?![\\w'’])",
+          "bhan"
+        ],
+        [
+          "(?<![\\w'’])bliean(?![\\w'’])",
+          "bhean"
+        ],
+        [
+          "(?<![\\w'’])bodacli(?![\\w'’])",
+          "bodach"
+        ],
+        [
+          "(?<![\\w'’])boiune(?![\\w'’])",
+          "boinne"
+        ],
+        [
+          "(?<![\\w'’])bàtaicbean(?![\\w'’])",
+          "bàtaichean"
+        ],
+        [
+          "(?<![\\w'’])caradh(?![\\w'’])",
+          "càradh"
+        ],
+        [
+          "(?<![\\w'’])cba(?![\\w'’])",
+          "cha"
+        ],
+        [
+          "(?<![\\w'’])cbladacb(?![\\w'’])",
+          "chladach"
+        ],
+        [
+          "(?<![\\w'’])cbuain(?![\\w'’])",
+          "chuain"
+        ],
+        [
+          "(?<![\\w'’])cbuan(?![\\w'’])",
+          "chuan"
+        ],
+        [
+          "(?<![\\w'’])cbuid(?![\\w'’])",
+          "chuid"
+        ],
+        [
+          "(?<![\\w'’])cbuir(?![\\w'’])",
+          "chuir"
+        ],
+        [
+          "(?<![\\w'’])cbunnaic(?![\\w'’])",
+          "chunnaic"
+        ],
+        [
+          "(?<![\\w'’])cbur(?![\\w'’])",
+          "chur"
+        ],
+        [
+          "(?<![\\w'’])cbùl(?![\\w'’])",
+          "chùl"
+        ],
+        [
+          "(?<![\\w'’])ceaiin(?![\\w'’])",
+          "ceann"
+        ],
+        [
+          "(?<![\\w'’])ceutacb(?![\\w'’])",
+          "ceutach"
+        ],
+        [
+          "(?<![\\w'’])chcile(?![\\w'’])",
+          "cheile"
+        ],
+        [
+          "(?<![\\w'’])chiiis(?![\\w'’])",
+          "chùis"
+        ],
+        [
+          "(?<![\\w'’])chionii(?![\\w'’])",
+          "chionn"
+        ],
+        [
+          "(?<![\\w'’])chiìis(?![\\w'’])",
+          "chùis"
+        ],
+        [
+          "(?<![\\w'’])choireigiun(?![\\w'’])",
+          "choireiginn"
+        ],
+        [
+          "(?<![\\w'’])chunuaic(?![\\w'’])",
+          "chunnaic"
+        ],
+        [
+          "(?<![\\w'’])chìil(?![\\w'’])",
+          "chùl"
+        ],
+        [
+          "(?<![\\w'’])chìiram(?![\\w'’])",
+          "chùram"
+        ],
+        [
+          "(?<![\\w'’])ciìiin(?![\\w'’])",
+          "ciùin"
+        ],
+        [
+          "(?<![\\w'’])cliatbaich(?![\\w'’])",
+          "cliathaich"
+        ],
+        [
+          "(?<![\\w'’])cluinueadh(?![\\w'’])",
+          "cluinneadh"
+        ],
+        [
+          "(?<![\\w'’])co\\-dhiiibh(?![\\w'’])",
+          "co-dhiùbh"
+        ],
+        [
+          "(?<![\\w'’])co\\-dhiiibh,(?![\\w'’])",
+          "co-dhiùbh"
+        ],
+        [
+          "(?<![\\w'’])co\\-dhiìibh(?![\\w'’])",
+          "co-dhiùbh"
+        ],
+        [
+          "(?<![\\w'’])cogadb(?![\\w'’])",
+          "cogadh"
+        ],
+        [
+          "(?<![\\w'’])coma/(?![\\w'’])",
+          "coma"
+        ],
+        [
+          "(?<![\\w'’])comhdach(?![\\w'’])",
+          "còmhdach"
+        ],
+        [
+          "(?<![\\w'’])craun(?![\\w'’])",
+          "crann"
+        ],
+        [
+          "(?<![\\w'’])cridbeacban(?![\\w'’])",
+          "cridheachan"
+        ],
+        [
+          "(?<![\\w'’])criìbach(?![\\w'’])",
+          "crùbach"
+        ],
+        [
+          "(?<![\\w'’])crìibach(?![\\w'’])",
+          "crùbach"
+        ],
+        [
+          "(?<![\\w'’])cèiU(?![\\w'’])",
+          "cèill"
+        ],
+        [
+          "(?<![\\w'’])cìiig(?![\\w'’])",
+          "cùig"
+        ],
+        [
+          "(?<![\\w'’])cìiil(?![\\w'’])",
+          "cùil"
+        ],
+        [
+          "(?<![\\w'’])cìiisean(?![\\w'’])",
+          "cùisean"
+        ],
+        [
+          "(?<![\\w'’])cìil(?![\\w'’])",
+          "cùil"
+        ],
+        [
+          "(?<![\\w'’])cìiram(?![\\w'’])",
+          "cùram"
+        ],
+        [
+          "(?<![\\w'’])còmhuuidh(?![\\w'’])",
+          "còmhnuidh"
+        ],
+        [
+          "(?<![\\w'’])còrdadb(?![\\w'’])",
+          "còrdadh"
+        ],
+        [
+          "(?<![\\w'’])db(?![\\w'’])",
+          "dh"
+        ],
+        [
+          "(?<![\\w'’])dba(?![\\w'’])",
+          "dha"
+        ],
+        [
+          "(?<![\\w'’])dbeagh(?![\\w'’])",
+          "dheagh"
+        ],
+        [
+          "(?<![\\w'’])dbreuchd(?![\\w'’])",
+          "dhreuchd"
+        ],
+        [
+          "(?<![\\w'’])dbèanamh(?![\\w'’])",
+          "dhèanamh"
+        ],
+        [
+          "(?<![\\w'’])dcanadh(?![\\w'’])",
+          "deanadh"
+        ],
+        [
+          "(?<![\\w'’])deacli(?![\\w'’])",
+          "deach"
+        ],
+        [
+          "(?<![\\w'’])dhiiirn(?![\\w'’])",
+          "dhùirn"
+        ],
+        [
+          "(?<![\\w'’])dhiiisgeadh(?![\\w'’])",
+          "dhùisgeadh"
+        ],
+        [
+          "(?<![\\w'’])dhiìibh(?![\\w'’])",
+          "dhiùbh"
+        ],
+        [
+          "(?<![\\w'’])dhiìthaich(?![\\w'’])",
+          "dhùthaich"
+        ],
+        [
+          "(?<![\\w'’])dhèauamh(?![\\w'’])",
+          "dhèanamh"
+        ],
+        [
+          "(?<![\\w'’])dhìiirn(?![\\w'’])",
+          "dhùirn"
+        ],
+        [
+          "(?<![\\w'’])dhìithaich(?![\\w'’])",
+          "dhùthaich"
+        ],
+        [
+          "(?<![\\w'’])diibhlan(?![\\w'’])",
+          "dùbhlan"
+        ],
+        [
+          "(?<![\\w'’])diiisgeadh(?![\\w'’])",
+          "dùisgeadh"
+        ],
+        [
+          "(?<![\\w'’])diithaich(?![\\w'’])",
+          "dùthaich"
+        ],
+        [
+          "(?<![\\w'’])diiìlt(?![\\w'’])",
+          "diùlt"
+        ],
+        [
+          "(?<![\\w'’])diìthaich(?![\\w'’])",
+          "dùthaich"
+        ],
+        [
+          "(?<![\\w'’])dlìiitbe(?![\\w'’])",
+          "dlùithe"
+        ],
+        [
+          "(?<![\\w'’])domhaiu(?![\\w'’])",
+          "domhain"
+        ],
+        [
+          "(?<![\\w'’])dorcba(?![\\w'’])",
+          "dorcha"
+        ],
+        [
+          "(?<![\\w'’])dèidb(?![\\w'’])",
+          "dèidh"
+        ],
+        [
+          "(?<![\\w'’])dìiil(?![\\w'’])",
+          "dùil"
+        ],
+        [
+          "(?<![\\w'’])dìirachd(?![\\w'’])",
+          "dùrachd"
+        ],
+        [
+          "(?<![\\w'’])dìithaich(?![\\w'’])",
+          "dùthaich"
+        ],
+        [
+          "(?<![\\w'’])dìithcha(?![\\w'’])",
+          "dùthcha"
+        ],
+        [
+          "(?<![\\w'’])eideadh(?![\\w'’])",
+          "èideadh"
+        ],
+        [
+          "(?<![\\w'’])falbb(?![\\w'’])",
+          "falbh"
+        ],
+        [
+          "(?<![\\w'’])faun(?![\\w'’])",
+          "fann"
+        ],
+        [
+          "(?<![\\w'’])fbuair(?![\\w'’])",
+          "fhuair"
+        ],
+        [
+          "(?<![\\w'’])fhcarr(?![\\w'’])",
+          "fhearr"
+        ],
+        [
+          "(?<![\\w'’])fheumadb(?![\\w'’])",
+          "fheumadh"
+        ],
+        [
+          "(?<![\\w'’])fhiauuis(?![\\w'’])",
+          "fhianuis"
+        ],
+        [
+          "(?<![\\w'’])fhìidar(?![\\w'’])",
+          "fhùdar"
+        ],
+        [
+          "(?<![\\w'’])fi'os\\?(?![\\w'’])",
+          "fios"
+        ],
+        [
+          "(?<![\\w'’])fiidar(?![\\w'’])",
+          "fùdar"
+        ],
+        [
+          "(?<![\\w'’])fliios(?![\\w'’])",
+          "fhios"
+        ],
+        [
+          "(?<![\\w'’])fodba(?![\\w'’])",
+          "fodha"
+        ],
+        [
+          "(?<![\\w'’])fìr(?![\\w'’])",
+          "fir"
+        ],
+        [
+          "(?<![\\w'’])gUD(?![\\w'’])",
+          "gun"
+        ],
+        [
+          "(?<![\\w'’])ga<;h(?![\\w'’])",
+          "gach"
+        ],
+        [
+          "(?<![\\w'’])ganu(?![\\w'’])",
+          "gann"
+        ],
+        [
+          "(?<![\\w'’])gbaotb(?![\\w'’])",
+          "ghaoth"
+        ],
+        [
+          "(?<![\\w'’])gbeur(?![\\w'’])",
+          "gheur"
+        ],
+        [
+          "(?<![\\w'’])gbil(?![\\w'’])",
+          "ghil"
+        ],
+        [
+          "(?<![\\w'’])gbillean(?![\\w'’])",
+          "ghillean"
+        ],
+        [
+          "(?<![\\w'’])gearradb(?![\\w'’])",
+          "gearradh"
+        ],
+        [
+          "(?<![\\w'’])gheamhraidli(?![\\w'’])",
+          "gheamhraidh"
+        ],
+        [
+          "(?<![\\w'’])gii(?![\\w'’])",
+          "gu"
+        ],
+        [
+          "(?<![\\w'’])glirian(?![\\w'’])",
+          "ghrian"
+        ],
+        [
+          "(?<![\\w'’])gniìise(?![\\w'’])",
+          "gnùise"
+        ],
+        [
+          "(?<![\\w'’])gnìiis(?![\\w'’])",
+          "gnùis"
+        ],
+        [
+          "(?<![\\w'’])gu'ii(?![\\w'’])",
+          "gu'n"
+        ],
+        [
+          "(?<![\\w'’])guu(?![\\w'’])",
+          "gun"
+        ],
+        [
+          "(?<![\\w'’])h\\-agbaidb(?![\\w'’])",
+          "h-aghaidh"
+        ],
+        [
+          "(?<![\\w'’])h\\-ordaig(?![\\w'’])",
+          "h-òrdaig"
+        ],
+        [
+          "(?<![\\w'’])iia(?![\\w'’])",
+          "na"
+        ],
+        [
+          "(?<![\\w'’])iibraid(?![\\w'’])",
+          "ùbraid"
+        ],
+        [
+          "(?<![\\w'’])iio(?![\\w'’])",
+          "no"
+        ],
+        [
+          "(?<![\\w'’])iochdrach(?![\\w'’])",
+          "ìochdrach"
+        ],
+        [
+          "(?<![\\w'’])iomadb(?![\\w'’])",
+          "iomadh"
+        ],
+        [
+          "(?<![\\w'’])la\\-arna\\-mhàireach(?![\\w'’])",
+          "là-arna-mhàireach"
+        ],
+        [
+          "(?<![\\w'’])larach(?![\\w'’])",
+          "làrach"
+        ],
+        [
+          "(?<![\\w'’])latba(?![\\w'’])",
+          "latha"
+        ],
+        [
+          "(?<![\\w'’])lcan(?![\\w'’])",
+          "lean"
+        ],
+        [
+          "(?<![\\w'’])lcigeil(?![\\w'’])",
+          "leigeil"
+        ],
+        [
+          "(?<![\\w'’])leagadb(?![\\w'’])",
+          "leagadh"
+        ],
+        [
+          "(?<![\\w'’])leigeadb(?![\\w'’])",
+          "leigeadh"
+        ],
+        [
+          "(?<![\\w'’])làracb(?![\\w'’])",
+          "làrach"
+        ],
+        [
+          "(?<![\\w'’])m\\.a(?![\\w'’])",
+          "ma"
+        ],
+        [
+          "(?<![\\w'’])m\\.ach(?![\\w'’])",
+          "mach"
+        ],
+        [
+          "(?<![\\w'’])m\\.i(?![\\w'’])",
+          "mi"
+        ],
+        [
+          "(?<![\\w'’])matli(?![\\w'’])",
+          "math"
+        ],
+        [
+          "(?<![\\w'’])mbionaid(?![\\w'’])",
+          "mhionaid"
+        ],
+        [
+          "(?<![\\w'’])mboladb(?![\\w'’])",
+          "mholadh"
+        ],
+        [
+          "(?<![\\w'’])mbuir(?![\\w'’])",
+          "mhuir"
+        ],
+        [
+          "(?<![\\w'’])mbòir(?![\\w'’])",
+          "mhòir"
+        ],
+        [
+          "(?<![\\w'’])mcanbh\\-chuileagan(?![\\w'’])",
+          "meanbh-chuileagan"
+        ],
+        [
+          "(?<![\\w'’])mheadhou(?![\\w'’])",
+          "mheadhon"
+        ],
+        [
+          "(?<![\\w'’])mhine(?![\\w'’])",
+          "mhìne"
+        ],
+        [
+          "(?<![\\w'’])mhoran(?![\\w'’])",
+          "mhòran"
+        ],
+        [
+          "(?<![\\w'’])mhuiu(?![\\w'’])",
+          "mhuin"
+        ],
+        [
+          "(?<![\\w'’])misneacb(?![\\w'’])",
+          "misneach"
+        ],
+        [
+          "(?<![\\w'’])mnatban(?![\\w'’])",
+          "mnathan"
+        ],
+        [
+          "(?<![\\w'’])moladb(?![\\w'’])",
+          "moladh"
+        ],
+        [
+          "(?<![\\w'’])mùgacb(?![\\w'’])",
+          "mùgach"
+        ],
+        [
+          "(?<![\\w'’])nacb(?![\\w'’])",
+          "nach"
+        ],
+        [
+          "(?<![\\w'’])nacli(?![\\w'’])",
+          "nach"
+        ],
+        [
+          "(?<![\\w'’])nau(?![\\w'’])",
+          "nan"
+        ],
+        [
+          "(?<![\\w'’])niig(?![\\w'’])",
+          "ruig"
+        ],
+        [
+          "(?<![\\w'’])ooirce(?![\\w'’])",
+          "coirce"
+        ],
+        [
+          "(?<![\\w'’])ooltas(?![\\w'’])",
+          "coltas"
+        ],
+        [
+          "(?<![\\w'’])rcbh(?![\\w'’])",
+          "robh"
+        ],
+        [
+          "(?<![\\w'’])ritbis(?![\\w'’])",
+          "rithis"
+        ],
+        [
+          "(?<![\\w'’])rìgb(?![\\w'’])",
+          "rìgh"
+        ],
+        [
+          "(?<![\\w'’])rìiin(?![\\w'’])",
+          "rùin"
+        ],
+        [
+          "(?<![\\w'’])rìinach(?![\\w'’])",
+          "rùnach"
+        ],
+        [
+          "(?<![\\w'’])rìisgadh(?![\\w'’])",
+          "rùsgadh"
+        ],
+        [
+          "(?<![\\w'’])sau(?![\\w'’])",
+          "san"
+        ],
+        [
+          "(?<![\\w'’])seasaiiih(?![\\w'’])",
+          "seasamh"
+        ],
+        [
+          "(?<![\\w'’])sgaitca/ch(?![\\w'’])",
+          "sgaiteach"
+        ],
+        [
+          "(?<![\\w'’])sgoltadb(?![\\w'’])",
+          "sgoltadh"
+        ],
+        [
+          "(?<![\\w'’])sheid(?![\\w'’])",
+          "shèid"
+        ],
+        [
+          "(?<![\\w'’])shiolaich(?![\\w'’])",
+          "shìolaich"
+        ],
+        [
+          "(?<![\\w'’])shunudach(?![\\w'’])",
+          "shunndach"
+        ],
+        [
+          "(?<![\\w'’])shìiil(?![\\w'’])",
+          "shùil"
+        ],
+        [
+          "(?<![\\w'’])shìil(?![\\w'’])",
+          "shùil"
+        ],
+        [
+          "(?<![\\w'’])sibli(?![\\w'’])",
+          "sibh"
+        ],
+        [
+          "(?<![\\w'’])siiil(?![\\w'’])",
+          "sùil"
+        ],
+        [
+          "(?<![\\w'’])siiin(?![\\w'’])",
+          "sinn"
+        ],
+        [
+          "(?<![\\w'’])siontan(?![\\w'’])",
+          "sìontan"
+        ],
+        [
+          "(?<![\\w'’])siubbal(?![\\w'’])",
+          "siubhal"
+        ],
+        [
+          "(?<![\\w'’])soitbeacb(?![\\w'’])",
+          "soitheach"
+        ],
+        [
+          "(?<![\\w'’])spìiinneadh(?![\\w'’])",
+          "spùinneadh"
+        ],
+        [
+          "(?<![\\w'’])steaeh(?![\\w'’])",
+          "steach"
+        ],
+        [
+          "(?<![\\w'’])stigb(?![\\w'’])",
+          "stigh"
+        ],
+        [
+          "(?<![\\w'’])suidbe(?![\\w'’])",
+          "suidhe"
+        ],
+        [
+          "(?<![\\w'’])sàbbailte(?![\\w'’])",
+          "sàbhailte"
+        ],
+        [
+          "(?<![\\w'’])sìd(?![\\w'’])",
+          "sid"
+        ],
+        [
+          "(?<![\\w'’])sìiilean(?![\\w'’])",
+          "sùilean"
+        ],
+        [
+          "(?<![\\w'’])sònruicbte(?![\\w'’])",
+          "sònruichte"
+        ],
+        [
+          "(?<![\\w'’])t\\-soitbicb(?![\\w'’])",
+          "t-soithich"
+        ],
+        [
+          "(?<![\\w'’])taitneaoh(?![\\w'’])",
+          "taitneach"
+        ],
+        [
+          "(?<![\\w'’])taobli(?![\\w'’])",
+          "taobh"
+        ],
+        [
+          "(?<![\\w'’])tb(?![\\w'’])",
+          "th"
+        ],
+        [
+          "(?<![\\w'’])tbog(?![\\w'’])",
+          "thog"
+        ],
+        [
+          "(?<![\\w'’])tbug(?![\\w'’])",
+          "thug"
+        ],
+        [
+          "(?<![\\w'’])teicheadb(?![\\w'’])",
+          "teicheadh"
+        ],
+        [
+          "(?<![\\w'’])tha<;hair(?![\\w'’])",
+          "thachair"
+        ],
+        [
+          "(?<![\\w'’])tigbinn(?![\\w'’])",
+          "tighinn"
+        ],
+        [
+          "(?<![\\w'’])tighinu,(?![\\w'’])",
+          "tighinn"
+        ],
+        [
+          "(?<![\\w'’])tlia(?![\\w'’])",
+          "tha"
+        ],
+        [
+          "(?<![\\w'’])tràtb(?![\\w'’])",
+          "tràth"
+        ],
+        [
+          "(?<![\\w'’])tòisea<;hadh(?![\\w'’])",
+          "tòiseachadh"
+        ],
+        [
+          "(?<![\\w'’])uach(?![\\w'’])",
+          "nach"
+        ],
+        [
+          "(?<![\\w'’])uaiue(?![\\w'’])",
+          "uaine"
+        ],
+        [
+          "(?<![\\w'’])uan(?![\\w'’])",
+          "nan"
+        ],
+        [
+          "(?<![\\w'’])uisgc(?![\\w'’])",
+          "uisge"
+        ],
+        [
+          "(?<![\\w'’])urrainu(?![\\w'’])",
+          "urrainn"
+        ],
+        [
+          "(?<![\\w'’])ìad(?![\\w'’])",
+          "iad"
+        ],
+        [
+          "(?<![\\w'’])ìiine(?![\\w'’])",
+          "ùine"
+        ],
+        [
+          "(?<![\\w'’])ìir(?![\\w'’])",
+          "ùr"
+        ],
+        [
+          "(?<![\\w'’])ìirlair(?![\\w'’])",
+          "ùrlair"
+        ],
+        [
+          "(?<![\\w'’])òrdugb(?![\\w'’])",
+          "òrdugh"
+        ],
+        [
+          "Gille Gibeach a' \\(jhliniie Mhoir",
+          "Gille Gibeach a' Ghlinne Mhòir"
+        ],
+        [
+          "NuAiR",
+          "Nuair"
+        ],
+        [
+          "\\blonbhar",
+          "Ionbhar"
+        ],
+        [
+          "\\baars\\b",
+          "ars"
+        ],
+        [
+          "'n\\.omas",
+          "'n comas"
+        ],
+        [
+          "(?<=[a-zà-ÿ])U(?![A-Za-zÀ-ÿ])",
+          "ll"
+        ],
+        [
+          "(?<=[a-zà-ÿ])H(?=[a-zà-ÿ])",
+          "li"
+        ]
+      ]
+    },
+    {
+      "id": "gd-coinneach-odhar",
+      "level": "B2",
+      "title": "Coinneach Odhar, am Fiosaiche",
+      "author": "D. B. Blair",
+      "summary": "The life, prophecies and cruel death of the Brahan Seer, as told by a Gaelic minister in Nova Scotia.",
+      "url": "https://www.gutenberg.org/ebooks/28995",
+      "license": "Public domain",
+      "tags": [
+        "legends",
+        "history",
+        "classic"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 28995,
+      "from": "^ROIMH-RADH$",
+      "to": "^\\(duilleag 27\\)",
+      "drop": [
+        "^\\[Ath-Sgrìobhadh[^\\]]*\\]\\n?",
+        "^\\{\\d+\\}\\n",
+        "\\{\\d+\\} ?",
+        "(?<=teaghlach\\.)\\*"
+      ],
+      "replace": [
+        [
+          " ------ ",
+          "\n\n"
+        ]
+      ]
+    },
+    {
+      "id": "gd-speis",
+      "level": "C1",
+      "title": "Gu'n d' thug i spèis do'n àrmunn",
+      "author": "Iain MacCormaig",
+      "summary": "A Mull love story told by an old man at a Christmas gathering: Iain goes off to war as a soldier and Màiri waits years for him to come home.",
+      "url": "https://archive.org/details/gundthugispisd00macc",
+      "license": "Public domain",
+      "tags": [
+        "novella",
+        "classic"
+      ],
+      "source": "url",
+      "text_url": "https://archive.org/download/gundthugispisd00macc/gundthugispisd00macc_djvu.txt",
+      "from": "^AN\\s+ROIMH-RÀDH\\.$",
+      "to": "^BOOKS\\s+PUBL",
+      "drop": [
+        "^[^\\n]{0,6}\\d[^\\n]{0,6}\\n?$",
+        "^[^A-Za-zÀ-ÿ\\n]{1,8}\\n?$",
+        "^\\S{1,2}\\n?$",
+        "^(?=[^\\n]*\\d)[^a-zà-ÿ\\n]{4,70}\\n?$",
+        "^\\S{0,4}\\s+\\S{2,8}\\s+\\S{1,3}\\s+thug\\s+i\\s+sp\\S+\\s+do\\s+\\S{1,3}\\s+\\S+\\.?\\n?$",
+        "^[^\\n]{3,40}\\.\\s+\\d{1,3}\\.?\\n?$",
+        "^\\d{1,3}\\s+G[^\\n]{0,30}sp\\S{2,4}\\s+do\\s[^\\n]{0,15}\\n?$"
+      ],
+      "replace": [
+        [
+          "\\n{3,}",
+          "\n\n"
+        ],
+        [
+          "[ \\t]{2,}",
+          " "
+        ],
+        [
+          "À(?=[a-zà-ÿ])|(?<=[a-zà-ÿ])À",
+          "à"
+        ],
+        [
+          "(?<=[a-zà-ÿ])È|È(?=[a-zà-ÿ])",
+          "è"
+        ],
+        [
+          "(?<=[a-zà-ÿ])Ì|Ì(?=[a-zà-ÿ])",
+          "ì"
+        ],
+        [
+          "(?<=[a-zà-ÿ])Ò|Ò(?=[a-zà-ÿ])",
+          "ò"
+        ],
+        [
+          "(?<=[a-zà-ÿ])Ù|Ù(?=[a-zà-ÿ])",
+          "ù"
+        ],
+        [
+          "(?<=\\w)/['’]",
+          ",\""
+        ],
+        [
+          "(?<=[.!?,]) ?['’] ?['’](?=\\s|$)",
+          "\""
+        ],
+        [
+          "[•■©€«»§¬¦|_]",
+          ""
+        ],
+        [
+          "''",
+          "\""
+        ],
+        [
+          "(?<=\\s)(?:\\* ?\\*|' ?\\*|\\* ?')(?=\\s?\\S)",
+          "\""
+        ],
+        [
+          "^(?:\\* ?\\*|' ?\\*|\\* ?')(?=\\s?\\S)",
+          "\""
+        ],
+        [
+          "(?<=\\s)\\*(?=\\s)",
+          ""
+        ],
+        [
+          "(?<![\\w'’])f (?=[a-zàèìòùáéíóú])",
+          "f"
+        ],
+        [
+          "(?<=\\w)[*^!](?=\\w)",
+          "'"
+        ],
+        [
+          "(?<=\\w)[*^](?=[\\s,.;:?!])",
+          "'"
+        ],
+        [
+          "(?<=[\\s(])[*^](?=\\w)",
+          "'"
+        ],
+        [
+          "\\b([fF]) h(?=[aeiouàèìòùáéíóú])",
+          "\\1h"
+        ],
+        [
+          "(?<=[a-zàèìòùáéíóú])U(?=[a-zàèìòùáéíóú])",
+          "ll"
+        ],
+        [
+          "\\bl(?=[A-ZÀ-Þ]{2})",
+          "I"
+        ],
+        [
+          "\\blain\\b",
+          "Iain"
+        ],
+        [
+          "\\b([cC])6\\b",
+          "\\1ò"
+        ],
+        [
+          "(?<=[a-zà-ÿ])6(?=[a-zà-ÿ])",
+          "ò"
+        ],
+        [
+          " +([,.;:?!])",
+          "\\1"
+        ],
+        [
+          "^\\\" +",
+          "\""
+        ],
+        [
+          "(?<=\\s)\\\" +(?=\\w)",
+          "\""
+        ],
+        [
+          "(?<=[\\w.,;:?!—-]) +\\\"(?=\\s|$)",
+          "\""
+        ],
+        [
+          "-\\n\\n(?=[a-zà-ÿ])",
+          "- "
+        ],
+        [
+          "^([^\\n]{60,}?[a-zà-ÿ,;'’—-])\\n\\n(?=[a-zà-ÿ'’])",
+          "\\1 "
+        ],
+        [
+          "^([^\\n]{60,}?[a-zà-ÿ,;'’—-])\\n\\n(?=[a-zà-ÿ'’])",
+          "\\1 "
+        ],
+        [
+          "[ \\t]{2,}",
+          " "
+        ],
+        [
+          "(?<=[a-zà-ÿ]{2})([,;])(?=[a-zà-ÿ]{2})",
+          "\\1 "
+        ],
+        [
+          "Bonnach\\-\\ Cahiinn",
+          "Bonnach-Cahiinn"
+        ],
+        [
+          "Bun\\-\\ easain",
+          "Bun-easain"
+        ],
+        [
+          "Caol\\-\\ Ithe",
+          "Caol-Ithe"
+        ],
+        [
+          "Chloinn\\-'ill\\-\\ eathain",
+          "Chloinn-'ill-eathain"
+        ],
+        [
+          "Eileig\\-na\\-\\ Lùraich",
+          "Eileig-na-Lùraich"
+        ],
+        [
+          "Port\\-\\ uisgein",
+          "Port-uisgein"
+        ],
+        [
+          "Saor\\-\\ pheighinn",
+          "Saor-pheighinn"
+        ],
+        [
+          "Sheòl\\-\\ adh",
+          "Sheòl-adh"
+        ],
+        [
+          "Thigh\\-a'\\-\\ chladaich",
+          "Thigh-a'-chladaich"
+        ],
+        [
+          "ball\\-\\ dubh",
+          "ball-dubh"
+        ],
+        [
+          "bean\\-an\\-\\ tighe",
+          "bean-an-tighe"
+        ],
+        [
+          "camp\\-\\ achadh",
+          "camp-achadh"
+        ],
+        [
+          "chama\\-lùb\\-\\ aich",
+          "chama-lùb-aich"
+        ],
+        [
+          "cheann\\-\\ armailt",
+          "cheann-armailt"
+        ],
+        [
+          "chlaidheamh\\-\\ nan",
+          "chlaidheamh-nan"
+        ],
+        [
+          "chomh\\-\\ dhùin",
+          "chomh-dhùin"
+        ],
+        [
+          "co\\-\\ dhiùbh",
+          "co-dhiùbh"
+        ],
+        [
+          "da\\-\\ rireadh",
+          "da-rireadh"
+        ],
+        [
+          "deal\\-\\ rach",
+          "deal-rach"
+        ],
+        [
+          "deas\\-\\ direach",
+          "deas-direach"
+        ],
+        [
+          "do\\-\\ fhaicinn",
+          "do-fhaicinn"
+        ],
+        [
+          "faire\\-\\ mhonaidh",
+          "faire-mhonaidh"
+        ],
+        [
+          "fhearas\\-\\ chuideachd",
+          "fhearas-chuideachd"
+        ],
+        [
+          "h\\-\\ aithne",
+          "h-aithne"
+        ],
+        [
+          "h\\-\\ aotrom",
+          "h-aotrom"
+        ],
+        [
+          "leth\\-\\ chois",
+          "leth-chois"
+        ],
+        [
+          "maighstir\\-\\ sgoil",
+          "maighstir-sgoil"
+        ],
+        [
+          "meanbh\\-\\ chuileig",
+          "meanbh-chuileig"
+        ],
+        [
+          "mhachair\\-\\ each",
+          "mhachair-each"
+        ],
+        [
+          "mhadaidh\\-\\ ruaidh",
+          "mhadaidh-ruaidh"
+        ],
+        [
+          "mhaighstir\\-\\ sgoil",
+          "mhaighstir-sgoil"
+        ],
+        [
+          "t\\-Siar\\-\\ aich",
+          "t-Siar-aich"
+        ],
+        [
+          "tigh\\-\\ cèilidh",
+          "tigh-cèilidh"
+        ],
+        [
+          "tighean\\-\\ sgoil",
+          "tighean-sgoil"
+        ],
+        [
+          "trid\\-shaoil\\-\\ seach",
+          "trid-shaoil-seach"
+        ],
+        [
+          "troimh\\-\\ chèile",
+          "troimh-chèile"
+        ],
+        [
+          "àbhaist\\-\\ each",
+          "àbhaist-each"
+        ],
+        [
+          "\\b([hHtTnN])- (?=\\w)",
+          "\\1-"
+        ],
+        [
+          "(?<=[a-zà-ÿ])- (?=[a-zà-ÿ])",
+          ""
+        ],
+        [
+          "(?<![\\w'’])0(?![\\w'’])",
+          "o"
+        ],
+        [
+          "(?<![\\w'’])1(?![\\w'’])",
+          "i"
+        ],
+        [
+          "(?<![\\w'’])3(?![\\w'’])",
+          "s"
+        ],
+        [
+          "(?<![\\w'’])8(?![\\w'’])",
+          "s"
+        ],
+        [
+          "(?<![\\w'’])A\\?i(?![\\w'’])",
+          "Ai"
+        ],
+        [
+          "(?<![\\w'’])Bhun\\-casain(?![\\w'’])",
+          "Bhun-easain"
+        ],
+        [
+          "(?<![\\w'’])Ccilidh(?![\\w'’])",
+          "Ceilidh"
+        ],
+        [
+          "(?<![\\w'’])Chahiinn(?![\\w'’])",
+          "Chaluinn"
+        ],
+        [
+          "(?<![\\w'’])Chaluiiin(?![\\w'’])",
+          "Chaluinn"
+        ],
+        [
+          "(?<![\\w'’])DhiighaiU(?![\\w'’])",
+          "Dhùghaiu"
+        ],
+        [
+          "(?<![\\w'’])Dhiighaill(?![\\w'’])",
+          "Dhùghaill"
+        ],
+        [
+          "(?<![\\w'’])Dhìighaill(?![\\w'’])",
+          "Dhùghaill"
+        ],
+        [
+          "(?<![\\w'’])Eiieag(?![\\w'’])",
+          "Eileag"
+        ],
+        [
+          "(?<![\\w'’])Eilcag(?![\\w'’])",
+          "Eileag"
+        ],
+        [
+          "(?<![\\w'’])Fraingc(?![\\w'’])",
+          "Frainge"
+        ],
+        [
+          "(?<![\\w'’])Galldaclid(?![\\w'’])",
+          "Galldachd"
+        ],
+        [
+          "(?<![\\w'’])Ilcach(?![\\w'’])",
+          "Ileach"
+        ],
+        [
+          "(?<![\\w'’])Kosaich(?![\\w'’])",
+          "Rosaich"
+        ],
+        [
+          "(?<![\\w'’])Màìri(?![\\w'’])",
+          "Màiri"
+        ],
+        [
+          "(?<![\\w'’])Scadh(?![\\w'’])",
+          "Seadh"
+        ],
+        [
+          "(?<![\\w'’])Sgithcanach(?![\\w'’])",
+          "Sgitheanach"
+        ],
+        [
+          "(?<![\\w'’])Siu(?![\\w'’])",
+          "Sin"
+        ],
+        [
+          "(?<![\\w'’])Taibhscar(?![\\w'’])",
+          "Taibhsear"
+        ],
+        [
+          "(?<![\\w'’])Thiig(?![\\w'’])",
+          "Thug"
+        ],
+        [
+          "(?<![\\w'’])Tuairisgcul(?![\\w'’])",
+          "Tuairisgeul"
+        ],
+        [
+          "(?<![\\w'’])Uisgcin(?![\\w'’])",
+          "Uisgein"
+        ],
+        [
+          "(?<![\\w'’])acli(?![\\w'’])",
+          "ach"
+        ],
+        [
+          "(?<![\\w'’])agiis(?![\\w'’])",
+          "agus"
+        ],
+        [
+          "(?<![\\w'’])agu3(?![\\w'’])",
+          "agus"
+        ],
+        [
+          "(?<![\\w'’])aighcarach(?![\\w'’])",
+          "aighearach"
+        ],
+        [
+          "(?<![\\w'’])aii(?![\\w'’])",
+          "an"
+        ],
+        [
+          "(?<![\\w'’])aniis(?![\\w'’])",
+          "anns"
+        ],
+        [
+          "(?<![\\w'’])bataichean(?![\\w'’])",
+          "bàtaichean"
+        ],
+        [
+          "(?<![\\w'’])bcachd(?![\\w'’])",
+          "beachd"
+        ],
+        [
+          "(?<![\\w'’])bcag(?![\\w'’])",
+          "beag"
+        ],
+        [
+          "(?<![\\w'’])bcanntan(?![\\w'’])",
+          "beanntan"
+        ],
+        [
+          "(?<![\\w'’])bcò(?![\\w'’])",
+          "beò"
+        ],
+        [
+          "(?<![\\w'’])bhcann(?![\\w'’])",
+          "bheann"
+        ],
+        [
+          "(?<![\\w'’])bhii(?![\\w'’])",
+          "shil"
+        ],
+        [
+          "(?<![\\w'’])bhradag(?![\\w'’])",
+          "shradag"
+        ],
+        [
+          "(?<![\\w'’])blieusach(?![\\w'’])",
+          "bheusach"
+        ],
+        [
+          "(?<![\\w'’])bùrd(?![\\w'’])",
+          "sùrd"
+        ],
+        [
+          "(?<![\\w'’])cadhon(?![\\w'’])",
+          "eadhon"
+        ],
+        [
+          "(?<![\\w'’])caradh(?![\\w'’])",
+          "càradh"
+        ],
+        [
+          "(?<![\\w'’])ccart(?![\\w'’])",
+          "ceart"
+        ],
+        [
+          "(?<![\\w'’])chcana(?![\\w'’])",
+          "cheana"
+        ],
+        [
+          "(?<![\\w'’])chcann(?![\\w'’])",
+          "cheann"
+        ],
+        [
+          "(?<![\\w'’])cheilc(?![\\w'’])",
+          "cheile"
+        ],
+        [
+          "(?<![\\w'’])chliìi(?![\\w'’])",
+          "chliù"
+        ],
+        [
+          "(?<![\\w'’])choiscachd(?![\\w'’])",
+          "choiseachd"
+        ],
+        [
+          "(?<![\\w'’])chrion(?![\\w'’])",
+          "chrìon"
+        ],
+        [
+          "(?<![\\w'’])chuidcachd(?![\\w'’])",
+          "chuideachd"
+        ],
+        [
+          "(?<![\\w'’])chìiis(?![\\w'’])",
+          "chùis"
+        ],
+        [
+          "(?<![\\w'’])ciiid(?![\\w'’])",
+          "cuid"
+        ],
+        [
+          "(?<![\\w'’])cil(?![\\w'’])",
+          "eil"
+        ],
+        [
+          "(?<![\\w'’])cilc(?![\\w'’])",
+          "eile"
+        ],
+        [
+          "(?<![\\w'’])ciobair(?![\\w'’])",
+          "cìobair"
+        ],
+        [
+          "(?<![\\w'’])ciìiin(?![\\w'’])",
+          "ciùin"
+        ],
+        [
+          "(?<![\\w'’])comhairlc(?![\\w'’])",
+          "comhairle"
+        ],
+        [
+          "(?<![\\w'’])cridhc(?![\\w'’])",
+          "cridhe"
+        ],
+        [
+          "(?<![\\w'’])cuidcachd(?![\\w'’])",
+          "cuideachd"
+        ],
+        [
+          "(?<![\\w'’])càirdcan(?![\\w'’])",
+          "càirdean"
+        ],
+        [
+          "(?<![\\w'’])cìiig(?![\\w'’])",
+          "cùig"
+        ],
+        [
+          "(?<![\\w'’])cìil(?![\\w'’])",
+          "cùil"
+        ],
+        [
+          "(?<![\\w'’])dcach(?![\\w'’])",
+          "deach"
+        ],
+        [
+          "(?<![\\w'’])dcth(?![\\w'’])",
+          "deth"
+        ],
+        [
+          "(?<![\\w'’])dhiibh(?![\\w'’])",
+          "dhuibh"
+        ],
+        [
+          "(?<![\\w'’])diiibh(?![\\w'’])",
+          "diubh"
+        ],
+        [
+          "(?<![\\w'’])diiibli(?![\\w'’])",
+          "diubh"
+        ],
+        [
+          "(?<![\\w'’])diithcha(?![\\w'’])",
+          "dùthcha"
+        ],
+        [
+          "(?<![\\w'’])diosganaich(?![\\w'’])",
+          "dìosganaich"
+        ],
+        [
+          "(?<![\\w'’])direadh(?![\\w'’])",
+          "dìreadh"
+        ],
+        [
+          "(?<![\\w'’])dlià(?![\\w'’])",
+          "dhà"
+        ],
+        [
+          "(?<![\\w'’])dìithcha(?![\\w'’])",
+          "dùthcha"
+        ],
+        [
+          "(?<![\\w'’])fasach(?![\\w'’])",
+          "fàsach"
+        ],
+        [
+          "(?<![\\w'’])fear;l(?![\\w'’])",
+          "feart"
+        ],
+        [
+          "(?<![\\w'’])fheiimadh(?![\\w'’])",
+          "fheumadh"
+        ],
+        [
+          "(?<![\\w'’])fhoghar/(?![\\w'’])",
+          "fhoghar"
+        ],
+        [
+          "(?<![\\w'’])fliear(?![\\w'’])",
+          "fhear"
+        ],
+        [
+          "(?<![\\w'’])fliigh(?![\\w'’])",
+          "thigh"
+        ],
+        [
+          "(?<![\\w'’])fìr(?![\\w'’])",
+          "fir"
+        ],
+        [
+          "(?<![\\w'’])gau(?![\\w'’])",
+          "gan"
+        ],
+        [
+          "(?<![\\w'’])gcall(?![\\w'’])",
+          "geall"
+        ],
+        [
+          "(?<![\\w'’])gcd(?![\\w'’])",
+          "ged"
+        ],
+        [
+          "(?<![\\w'’])gii(?![\\w'’])",
+          "gu"
+        ],
+        [
+          "(?<![\\w'’])glcann(?![\\w'’])",
+          "gleann"
+        ],
+        [
+          "(?<![\\w'’])gu8(?![\\w'’])",
+          "gus"
+        ],
+        [
+          "(?<![\\w'’])guii(?![\\w'’])",
+          "gun"
+        ],
+        [
+          "(?<![\\w'’])h\\-oidhchc(?![\\w'’])",
+          "h-oidhche"
+        ],
+        [
+          "(?<![\\w'’])hichd\\-eòlais(?![\\w'’])",
+          "luchd-eòlais"
+        ],
+        [
+          "(?<![\\w'’])ho\\-re(?![\\w'’])",
+          "ho-rè"
+        ],
+        [
+          "(?<![\\w'’])iigh(?![\\w'’])",
+          "ugh"
+        ],
+        [
+          "(?<![\\w'’])inntc(?![\\w'’])",
+          "innte"
+        ],
+        [
+          "(?<![\\w'’])ionudrainn(?![\\w'’])",
+          "ionndrainn"
+        ],
+        [
+          "(?<![\\w'’])lc(?![\\w'’])",
+          "le"
+        ],
+        [
+          "(?<![\\w'’])lcugh(?![\\w'’])",
+          "leugh"
+        ],
+        [
+          "(?<![\\w'’])mcasg(?![\\w'’])",
+          "measg"
+        ],
+        [
+          "(?<![\\w'’])mhiltean(?![\\w'’])",
+          "mhìltean"
+        ],
+        [
+          "(?<![\\w'’])mhine(?![\\w'’])",
+          "mhìne"
+        ],
+        [
+          "(?<![\\w'’])mii'n(?![\\w'’])",
+          "mu'n"
+        ],
+        [
+          "(?<![\\w'’])ncach(?![\\w'’])",
+          "neach"
+        ],
+        [
+          "(?<![\\w'’])nighcan(?![\\w'’])",
+          "nighean"
+        ],
+        [
+          "(?<![\\w'’])nuU(?![\\w'’])",
+          "null"
+        ],
+        [
+          "(?<![\\w'’])oidhchc(?![\\w'’])",
+          "oidhche"
+        ],
+        [
+          "(?<![\\w'’])saighcad(?![\\w'’])",
+          "saighead"
+        ],
+        [
+          "(?<![\\w'’])scachad(?![\\w'’])",
+          "seachad"
+        ],
+        [
+          "(?<![\\w'’])scòrsa(?![\\w'’])",
+          "seòrsa"
+        ],
+        [
+          "(?<![\\w'’])sgriob(?![\\w'’])",
+          "sgrìob"
+        ],
+        [
+          "(?<![\\w'’])shiaigh(?![\\w'’])",
+          "sluaigh"
+        ],
+        [
+          "(?<![\\w'’])shiolaich(?![\\w'’])",
+          "shìolaich"
+        ],
+        [
+          "(?<![\\w'’])siid(?![\\w'’])",
+          "sud"
+        ],
+        [
+          "(?<![\\w'’])sineadh(?![\\w'’])",
+          "sìneadh"
+        ],
+        [
+          "(?<![\\w'’])sliùil(?![\\w'’])",
+          "shùil"
+        ],
+        [
+          "(?<![\\w'’])spaidcil(?![\\w'’])",
+          "spaideil"
+        ],
+        [
+          "(?<![\\w'’])stìic(?![\\w'’])",
+          "stùc"
+        ],
+        [
+          "(?<![\\w'’])sìncadh(?![\\w'’])",
+          "sìneadh"
+        ],
+        [
+          "(?<![\\w'’])t\\-cach(?![\\w'’])",
+          "t-each"
+        ],
+        [
+          "(?<![\\w'’])taibhscarachd(?![\\w'’])",
+          "taibhsearachd"
+        ],
+        [
+          "(?<![\\w'’])thcireadh(?![\\w'’])",
+          "theireadh"
+        ],
+        [
+          "(?<![\\w'’])theircadh(?![\\w'’])",
+          "theireadh"
+        ],
+        [
+          "(?<![\\w'’])thigcadh(?![\\w'’])",
+          "thigeadh"
+        ],
+        [
+          "(?<![\\w'’])thiig(?![\\w'’])",
+          "thug"
+        ],
+        [
+          "(?<![\\w'’])thruaiU(?![\\w'’])",
+          "thruaill"
+        ],
+        [
+          "(?<![\\w'’])tiU(?![\\w'’])",
+          "till"
+        ],
+        [
+          "(?<![\\w'’])tliug(?![\\w'’])",
+          "thug"
+        ],
+        [
+          "(?<![\\w'’])toiliehte(?![\\w'’])",
+          "toilichte"
+        ],
+        [
+          "(?<![\\w'’])uilo(?![\\w'’])",
+          "uilc"
+        ],
+        [
+          "(?<![\\w'’])uìne(?![\\w'’])",
+          "uine"
+        ],
+        [
+          "(?<![\\w'’])àiU(?![\\w'’])",
+          "àill"
+        ],
+        [
+          "(?<![\\w'’])ìiirsgeul(?![\\w'’])",
+          "ùirsgeul"
+        ],
+        [
+          "(?<=[a-zà-ÿ,;'’—-])\\n\\n(?=[a-zà-ÿ])",
+          " "
+        ],
+        [
+          "^\\\"\\(tu'n d ' thug mi speis",
+          "\"Gu'n d' thug mi spèis"
+        ],
+        [
+          "h-àiiigh",
+          "h-àirigh"
+        ],
+        [
+          "\\bfhkg\\b",
+          "fhàg"
+        ],
+        [
+          "^IS blianach",
+          "Is bianach"
+        ],
+        [
+          "\\bbg\\b",
+          "òg"
+        ],
+        [
+          "\\bTain\\b",
+          "Iain"
+        ],
+        [
+          "\\bt-Tain\\b",
+          "t-Iain"
+        ],
+        [
+          "Eileag-na-Kiraich",
+          "Eileag-na-lùraich"
+        ],
+        [
+          "\\bAspuiU",
+          "Aspuill"
+        ],
+        [
+          "ChiU-fhinichein|CiU-fhinichein",
+          "Cill-fhinichein"
+        ],
+        [
+          "^EARA\\^'N II\\.",
+          "EARRANN II."
+        ],
+        [
+          "^EARRANN IIL$",
+          "EARRANN III."
+        ],
+        [
+          "^EARANN IV\\.",
+          "EARRANN IV."
+        ],
+        [
+          "sùrd Nollaige",
+          "bòrd Nollaige"
+        ],
+        [
+          "shradag phreasach",
+          "bhradag phreasach"
+        ],
+        [
+          "Dhùghaiu",
+          "Dhùghaill"
+        ],
+        [
+          "\\builc\\b",
+          "uile"
+        ],
+        [
+          "(?<=[a-zà-ÿ])U(?![A-Za-zÀ-ÿ])",
+          "ll"
+        ],
+        [
+          "(?<=[a-zà-ÿ])H(?=[a-zà-ÿ])",
+          "li"
+        ],
+        [
+          "^[^\\n]{3,45}[,.] ?\\d{1,3}\\.?\\n?$",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": "gd-seoras-ros",
+      "level": "C1",
+      "title": "Geàrr-sgeòil air Sir Seòras Uilleam Ros",
+      "author": "Alasdair Friseal",
+      "summary": "A short life of the Ontario premier George William Ross and of how the Gaels settled Upper Canada.",
+      "url": "https://www.gutenberg.org/ebooks/39849",
+      "license": "Public domain",
+      "tags": [
+        "nonfiction",
+        "history"
+      ],
+      "source": "gutenberg",
+      "gutenberg": 39849,
+      "from": "^FACAL TOISEACHAIDH$",
+      "to": "^Transcriber's Notes",
+      "drop": [
+        "\\[1\\]",
+        "^\\[Footnote 1:[^\\]]*\\]\\n?"
+      ]
+    },
+    {
+      "id": "gd-dun-aluinn",
+      "level": "C1",
+      "title": "Dùn-Àluinn, no an t-Oighre 'na Dhìobarach",
+      "author": "Iain MacCormaig",
+      "summary": "The first Gaelic novel: a young Highland heir, driven from his estate by his stepmother's scheming, wins it back in the end.",
+      "url": "https://archive.org/details/dnluinnnotoi00maccuoft",
+      "license": "Public domain",
+      "tags": [
+        "novel",
+        "classic"
+      ],
+      "source": "url",
+      "text_url": "https://archive.org/download/dnluinnnotoi00maccuoft/dnluinnnotoi00maccuoft_djvu.txt",
+      "from": "^CAIBIDEIL\\s+I\\.\\s*$",
+      "to": "^A'\\s+CHRÌOCH",
+      "drop": [
+        "^[^\\n]{0,6}\\d[^\\n]{0,6}\\n?$",
+        "^[^A-Za-zÀ-ÿ\\n]{1,8}\\n?$",
+        "^\\S{1,2}\\n?$",
+        "^(?![^\\n]*CAIBIDEIL)(?=[^\\n]*\\d)[^a-zà-ÿ\\n]{4,70}\\n?$",
+        "^\\S{0,4}\\s*DUN-?\\S?LUINN\\.?\\s*\\S{0,4}\\n?$",
+        "^[O0o'\\\"^«»<>\\-–J.,:;T\\s]{1,20}\\n?$"
+      ],
+      "replace": [
+        [
+          "lONNSUIDH",
+          "IONNSUIDH"
+        ],
+        [
+          "^[^a-zà-ÿ\\n]+?\\d{1,3}\\s+(CAIBIDEIL\\s+[IVXL]+\\.)$",
+          "\\1"
+        ],
+        [
+          "DIJN\\.$",
+          "DÙN."
+        ],
+        [
+          "^CAIB\\S*\\s+([IVXLl1]+)\\.?\\s+([^a-zà-ÿ\\n]{3,80})$",
+          "§Caibideil \\1\n\n§\\2"
+        ],
+        [
+          "^CAIB\\S*\\s+([IVXLl1]+)\\.?\\s*\\n\\n([^a-zà-ÿ\\n]{3,80})$",
+          "§Caibideil \\1\n\n§\\2"
+        ],
+        [
+          "^(?![§'\\\"‘“*])[^a-zà-ÿ\\n]{4,80}[.,]\\s+\\S{1,5}$",
+          ""
+        ],
+        [
+          "^(?![§'\\\"‘“*])[^a-zà-ÿ\\n]{2,90}$",
+          ""
+        ],
+        [
+          "§",
+          ""
+        ],
+        [
+          "\\n{3,}",
+          "\n\n"
+        ],
+        [
+          "[ \\t]{2,}",
+          " "
+        ],
+        [
+          "À(?=[a-zà-ÿ])|(?<=[a-zà-ÿ])À",
+          "à"
+        ],
+        [
+          "(?<=[a-zà-ÿ])È|È(?=[a-zà-ÿ])",
+          "è"
+        ],
+        [
+          "(?<=[a-zà-ÿ])Ì|Ì(?=[a-zà-ÿ])",
+          "ì"
+        ],
+        [
+          "(?<=[a-zà-ÿ])Ò|Ò(?=[a-zà-ÿ])",
+          "ò"
+        ],
+        [
+          "(?<=[a-zà-ÿ])Ù|Ù(?=[a-zà-ÿ])",
+          "ù"
+        ],
+        [
+          "(?<=\\w)/['’]",
+          ",\""
+        ],
+        [
+          "(?<=[.!?,]) ?['’] ?['’](?=\\s|$)",
+          "\""
+        ],
+        [
+          "[•■©€«»§¬¦|_]",
+          ""
+        ],
+        [
+          "''",
+          "\""
+        ],
+        [
+          "(?<=\\s)(?:\\* ?\\*|' ?\\*|\\* ?')(?=\\s?\\S)",
+          "\""
+        ],
+        [
+          "^(?:\\* ?\\*|' ?\\*|\\* ?')(?=\\s?\\S)",
+          "\""
+        ],
+        [
+          "(?<=\\s)\\*(?=\\s)",
+          ""
+        ],
+        [
+          "(?<![\\w'’])f (?=[a-zàèìòùáéíóú])",
+          "f"
+        ],
+        [
+          "(?<=\\w)[*^!](?=\\w)",
+          "'"
+        ],
+        [
+          "(?<=\\w)[*^](?=[\\s,.;:?!])",
+          "'"
+        ],
+        [
+          "(?<=[\\s(])[*^](?=\\w)",
+          "'"
+        ],
+        [
+          "\\b([fF]) h(?=[aeiouàèìòùáéíóú])",
+          "\\1h"
+        ],
+        [
+          "(?<=[a-zàèìòùáéíóú])U(?=[a-zàèìòùáéíóú])",
+          "ll"
+        ],
+        [
+          "\\bl(?=[A-ZÀ-Þ]{2})",
+          "I"
+        ],
+        [
+          "\\blain\\b",
+          "Iain"
+        ],
+        [
+          "\\b([cC])6\\b",
+          "\\1ò"
+        ],
+        [
+          "(?<=[a-zà-ÿ])6(?=[a-zà-ÿ])",
+          "ò"
+        ],
+        [
+          " +([,.;:?!])",
+          "\\1"
+        ],
+        [
+          "^\\\" +",
+          "\""
+        ],
+        [
+          "(?<=\\s)\\\" +(?=\\w)",
+          "\""
+        ],
+        [
+          "(?<=[\\w.,;:?!—-]) +\\\"(?=\\s|$)",
+          "\""
+        ],
+        [
+          "-\\n\\n(?=[a-zà-ÿ])",
+          "- "
+        ],
+        [
+          "^([^\\n]{60,}?[a-zà-ÿ,;'’—-])\\n\\n(?=[a-zà-ÿ'’])",
+          "\\1 "
+        ],
+        [
+          "^([^\\n]{60,}?[a-zà-ÿ,;'’—-])\\n\\n(?=[a-zà-ÿ'’])",
+          "\\1 "
+        ],
+        [
+          "[ \\t]{2,}",
+          " "
+        ],
+        [
+          "(?<=[a-zà-ÿ]{2})([,;])(?=[a-zà-ÿ]{2})",
+          "\\1 "
+        ],
+        [
+          "Ard\\-shean\\-\\ aidh",
+          "Ard-shean-aidh"
+        ],
+        [
+          "Ban\\-\\ fhrangaich",
+          "Ban-fhrangaich"
+        ],
+        [
+          "Bhan\\-\\ fhrangach",
+          "Bhan-fhrangach"
+        ],
+        [
+          "Bhan\\-\\ fhrangaich",
+          "Bhan-fhrangaich"
+        ],
+        [
+          "Bodach\\-\\ nan\\-duilleag",
+          "Bodach-nan-duilleag"
+        ],
+        [
+          "Bodach\\-nan\\-\\ duilleag",
+          "Bodach-nan-duilleag"
+        ],
+        [
+          "Cheasnaich\\-\\ eadh",
+          "Cheasnaich-eadh"
+        ],
+        [
+          "Chloinn\\-\\ Cholgain",
+          "Chloinn-Cholgain"
+        ],
+        [
+          "Dhùin\\-\\ àluinn",
+          "Dhùin-àluinn"
+        ],
+        [
+          "Dhùn\\-\\ àluinn",
+          "Dhùn-àluinn"
+        ],
+        [
+          "Dùn\\-\\ àluinn",
+          "Dùn-àluinn"
+        ],
+        [
+          "Ha\\-\\ hà",
+          "Ha-hà"
+        ],
+        [
+          "Ho\\-\\ ho\\-hò",
+          "Ho-ho-hò"
+        ],
+        [
+          "Mhic\\-\\ Iain\\-Bhig",
+          "Mhic-Iain-Bhig"
+        ],
+        [
+          "Ruadh\\-\\ phuirt",
+          "Ruadh-phuirt"
+        ],
+        [
+          "Theann\\-\\ aich",
+          "Theann-aich"
+        ],
+        [
+          "Tigh\\-\\ bhàn",
+          "Tigh-bhàn"
+        ],
+        [
+          "Tigh\\-\\ mòr",
+          "Tigh-mòr"
+        ],
+        [
+          "Uaimh\\-nam\\-\\ farrabhalach",
+          "Uaimh-nam-farrabhalach"
+        ],
+        [
+          "an\\-\\ iochdmhor",
+          "an-iochdmhor"
+        ],
+        [
+          "bana\\-\\ charaid",
+          "bana-charaid"
+        ],
+        [
+          "bana\\-\\ chompanach",
+          "bana-chompanach"
+        ],
+        [
+          "bana\\-\\ mhaighstir",
+          "bana-mhaighstir"
+        ],
+        [
+          "bean\\-\\ an\\-tighe",
+          "bean-an-tighe"
+        ],
+        [
+          "bhac\\-\\ bhalla",
+          "bhac-bhalla"
+        ],
+        [
+          "bhan\\-\\ cheannard",
+          "bhan-cheannard"
+        ],
+        [
+          "bhan\\-\\ chòcaire",
+          "bhan-chòcaire"
+        ],
+        [
+          "bheachd\\-\\ sa",
+          "bheachd-sa"
+        ],
+        [
+          "bhean\\-\\ uasal",
+          "bhean-uasal"
+        ],
+        [
+          "bhròn\\-\\ ach",
+          "bhròn-ach"
+        ],
+        [
+          "binnean\\-\\ ach",
+          "binnean-ach"
+        ],
+        [
+          "brat\\-\\ aichean",
+          "brat-aichean"
+        ],
+        [
+          "caoin\\-\\ shuarach",
+          "caoin-shuarach"
+        ],
+        [
+          "ceann\\-\\ laidir",
+          "ceann-laidir"
+        ],
+        [
+          "chlos\\-\\ ach",
+          "chlos-ach"
+        ],
+        [
+          "chomh\\-\\ chreutair",
+          "chomh-chreutair"
+        ],
+        [
+          "chraoibh\\-\\ ghinealaich",
+          "chraoibh-ghinealaich"
+        ],
+        [
+          "cinn\\-\\ fheadhna",
+          "cinn-fheadhna"
+        ],
+        [
+          "ciod\\-\\ e\\-mar",
+          "ciod-e-mar"
+        ],
+        [
+          "claidheamh\\-\\ nan",
+          "claidheamh-nan"
+        ],
+        [
+          "co\\-\\ sheirm",
+          "co-sheirm"
+        ],
+        [
+          "cùl\\-\\ ghairm",
+          "cùl-ghairm"
+        ],
+        [
+          "da\\-\\ rìreadh",
+          "da-rìreadh"
+        ],
+        [
+          "daingneach\\-\\ adh",
+          "daingneach-adh"
+        ],
+        [
+          "dha\\-\\ rìreadh",
+          "dha-rìreadh"
+        ],
+        [
+          "dhaoin\\-\\ uaisle",
+          "dhaoin-uaisle"
+        ],
+        [
+          "dhi\\-chuimhnich\\-\\ ear",
+          "dhi-chuimhnich-ear"
+        ],
+        [
+          "eadar\\-\\ dhealachadh",
+          "eadar-dhealachadh"
+        ],
+        [
+          "fear\\-\\ pòsda",
+          "fear-pòsda"
+        ],
+        [
+          "fearas\\-\\ chuideachd",
+          "fearas-chuideachd"
+        ],
+        [
+          "fhairt\\-\\ Hcheadh",
+          "fhairt-Hcheadh"
+        ],
+        [
+          "fheum\\-\\ naich",
+          "fheum-naich"
+        ],
+        [
+          "fiamh\\-\\ gàire",
+          "fiamh-gàire"
+        ],
+        [
+          "fuar\\-\\ bheann",
+          "fuar-bheann"
+        ],
+        [
+          "ghlas\\-\\ adh",
+          "ghlas-adh"
+        ],
+        [
+          "gnàth\\-\\ sheanchas",
+          "gnàth-sheanchas"
+        ],
+        [
+          "gobhlan\\-\\ gaoithe",
+          "gobhlan-gaoithe"
+        ],
+        [
+          "h\\-earb\\-\\ aibh",
+          "h-earb-aibh"
+        ],
+        [
+          "h\\-oilean\\-\\ aich",
+          "h-oilean-aich"
+        ],
+        [
+          "iarr\\-\\ teadh",
+          "iarr-teadh"
+        ],
+        [
+          "iochd\\-\\ mhor",
+          "iochd-mhor"
+        ],
+        [
+          "leabaidh\\-\\ bàis",
+          "leabaidh-bàis"
+        ],
+        [
+          "leth\\-\\ shìneadh",
+          "leth-shìneadh"
+        ],
+        [
+          "luchd\\-\\ breith",
+          "luchd-breith"
+        ],
+        [
+          "luchd\\-\\ rathaid",
+          "luchd-rathaid"
+        ],
+        [
+          "ma\\-\\ Leacain",
+          "ma-Leacain"
+        ],
+        [
+          "mac\\-\\ meanmna",
+          "mac-meanmna"
+        ],
+        [
+          "màl\\-\\ dubh",
+          "màl-dubh"
+        ],
+        [
+          "neo\\-ar\\-\\ thaing",
+          "neo-ar-thaing"
+        ],
+        [
+          "phoit\\-\\ dhubh",
+          "phoit-dhubh"
+        ],
+        [
+          "roghnaich\\-\\ eadh",
+          "roghnaich-eadh"
+        ],
+        [
+          "shearbh\\-\\ anta",
+          "shearbh-anta"
+        ],
+        [
+          "shuath\\-\\ adh",
+          "shuath-adh"
+        ],
+        [
+          "sluagh\\-\\ iùl",
+          "sluagh-iùl"
+        ],
+        [
+          "socrach\\-\\ adh",
+          "socrach-adh"
+        ],
+        [
+          "sàr\\-tharr\\-\\ uing",
+          "sàr-tharr-uing"
+        ],
+        [
+          "t\\-ìochd\\-\\ aran",
+          "t-ìochd-aran"
+        ],
+        [
+          "taobh\\-\\ cùil",
+          "taobh-cùil"
+        ],
+        [
+          "taobh\\-\\ neach",
+          "taobh-neach"
+        ],
+        [
+          "thoirt\\-\\ eadh",
+          "thoirt-eadh"
+        ],
+        [
+          "tigh\\-\\ sgrìobhaidh",
+          "tigh-sgrìobhaidh"
+        ],
+        [
+          "tigh\\-\\ òsda",
+          "tigh-òsda"
+        ],
+        [
+          "toil\\-\\ inntinn",
+          "toil-inntinn"
+        ],
+        [
+          "uisge\\-\\ bheatha",
+          "uisge-bheatha"
+        ],
+        [
+          "\\b([hHtTnN])- (?=\\w)",
+          "\\1-"
+        ],
+        [
+          "(?<=[a-zà-ÿ])- (?=[a-zà-ÿ])",
+          ""
+        ],
+        [
+          "(?<![\\w'’])0(?![\\w'’])",
+          "o"
+        ],
+        [
+          "(?<![\\w'’])3(?![\\w'’])",
+          "s"
+        ],
+        [
+          "(?<![\\w'’])8i(?![\\w'’])",
+          "si"
+        ],
+        [
+          "(?<![\\w'’])A\\.m(?![\\w'’])",
+          "Am"
+        ],
+        [
+          "(?<![\\w'’])BiiA(?![\\w'’])",
+          "Blia"
+        ],
+        [
+          "(?<![\\w'’])CTun(?![\\w'’])",
+          "Gun"
+        ],
+        [
+          "(?<![\\w'’])Catriona(?![\\w'’])",
+          "Catrìona"
+        ],
+        [
+          "(?<![\\w'’])Caìlean(?![\\w'’])",
+          "Cailean"
+        ],
+        [
+          "(?<![\\w'’])Chatriona(?![\\w'’])",
+          "Chatrìona"
+        ],
+        [
+          "(?<![\\w'’])Chaìdh(?![\\w'’])",
+          "Chaidh"
+        ],
+        [
+          "(?<![\\w'’])Chaìlein(?![\\w'’])",
+          "Chailein"
+        ],
+        [
+          "(?<![\\w'’])ChomhairHch(?![\\w'’])",
+          "Chomhairlich"
+        ],
+        [
+          "(?<![\\w'’])Chunnaìc(?![\\w'’])",
+          "Chunnaic"
+        ],
+        [
+          "(?<![\\w'’])Dòmhnnll(?![\\w'’])",
+          "Dòmhnull"
+        ],
+        [
+          "(?<![\\w'’])Dùn\\-àluìnn(?![\\w'’])",
+          "Dùn-àluinn"
+        ],
+        [
+          "(?<![\\w'’])GàidhHg(?![\\w'’])",
+          "Gàidhlig"
+        ],
+        [
+          "(?<![\\w'’])H6(?![\\w'’])",
+          "HÒ"
+        ],
+        [
+          "(?<![\\w'’])Hnn(?![\\w'’])",
+          "Linn"
+        ],
+        [
+          "(?<![\\w'’])Hnntean(?![\\w'’])",
+          "Linntean"
+        ],
+        [
+          "(?<![\\w'’])Ho\\-ho(?![\\w'’])",
+          "Ho-hò"
+        ],
+        [
+          "(?<![\\w'’])Hodairt(?![\\w'’])",
+          "Liodairt"
+        ],
+        [
+          "(?<![\\w'’])Minìstear(?![\\w'’])",
+          "Ministear"
+        ],
+        [
+          "(?<![\\w'’])Màirì(?![\\w'’])",
+          "Màiri"
+        ],
+        [
+          "(?<![\\w'’])Màìri(?![\\w'’])",
+          "Màiri"
+        ],
+        [
+          "(?<![\\w'’])Noehd(?![\\w'’])",
+          "Nochd"
+        ],
+        [
+          "(?<![\\w'’])Romanaich(?![\\w'’])",
+          "Ròmanaich"
+        ],
+        [
+          "(?<![\\w'’])Saoii(?![\\w'’])",
+          "Saoil"
+        ],
+        [
+          "(?<![\\w'’])Sgire(?![\\w'’])",
+          "Sgìre"
+        ],
+        [
+          "(?<![\\w'’])ThuQf(?![\\w'’])",
+          "Thug"
+        ],
+        [
+          "(?<![\\w'’])Thàinìg(?![\\w'’])",
+          "Thàinig"
+        ],
+        [
+          "(?<![\\w'’])Uonmhor(?![\\w'’])",
+          "Lionmhor"
+        ],
+        [
+          "(?<![\\w'’])Warnoek(?![\\w'’])",
+          "Warnock"
+        ],
+        [
+          "(?<![\\w'’])aìg(?![\\w'’])",
+          "aig"
+        ],
+        [
+          "(?<![\\w'’])aìr(?![\\w'’])",
+          "air"
+        ],
+        [
+          "(?<![\\w'’])beò\\-shlainte(?![\\w'’])",
+          "beò-shlàinte"
+        ],
+        [
+          "(?<![\\w'’])bhuaraich(?![\\w'’])",
+          "shuaraich"
+        ],
+        [
+          "(?<![\\w'’])bàirHnn(?![\\w'’])",
+          "bàirlinn"
+        ],
+        [
+          "(?<![\\w'’])bìodh(?![\\w'’])",
+          "biodh"
+        ],
+        [
+          "(?<![\\w'’])cHùiteach(?![\\w'’])",
+          "cliùiteach"
+        ],
+        [
+          "(?<![\\w'’])chailHch(?![\\w'’])",
+          "chaillich"
+        ],
+        [
+          "(?<![\\w'’])chaìdh(?![\\w'’])",
+          "chaidh"
+        ],
+        [
+          "(?<![\\w'’])chnaimh(?![\\w'’])",
+          "chnàimh"
+        ],
+        [
+          "(?<![\\w'’])chreutaìr(?![\\w'’])",
+          "chreutair"
+        ],
+        [
+          "(?<![\\w'’])chrog(?![\\w'’])",
+          "chròg"
+        ],
+        [
+          "(?<![\\w'’])chàìrdean(?![\\w'’])",
+          "chàirdean"
+        ],
+        [
+          "(?<![\\w'’])chèìle(?![\\w'’])",
+          "chèile"
+        ],
+        [
+          "(?<![\\w'’])chìil(?![\\w'’])",
+          "chùl"
+        ],
+        [
+          "(?<![\\w'’])cireadh(?![\\w'’])",
+          "eireadh"
+        ],
+        [
+          "(?<![\\w'’])cuag(?![\\w'’])",
+          "cnag"
+        ],
+        [
+          "(?<![\\w'’])cìibhraidh(?![\\w'’])",
+          "cùbhraidh"
+        ],
+        [
+          "(?<![\\w'’])cìiise(?![\\w'’])",
+          "cùise"
+        ],
+        [
+          "(?<![\\w'’])deanaibh(?![\\w'’])",
+          "dèanaibh"
+        ],
+        [
+          "(?<![\\w'’])dhilleachdan(?![\\w'’])",
+          "dhìlleachdan"
+        ],
+        [
+          "(?<![\\w'’])dhiteadh(?![\\w'’])",
+          "dhìteadh"
+        ],
+        [
+          "(?<![\\w'’])dicheall(?![\\w'’])",
+          "dìcheall"
+        ],
+        [
+          "(?<![\\w'’])dioladh(?![\\w'’])",
+          "dìoladh"
+        ],
+        [
+          "(?<![\\w'’])direadh(?![\\w'’])",
+          "dìreadh"
+        ],
+        [
+          "(?<![\\w'’])duìlleagan(?![\\w'’])",
+          "duilleagan"
+        ],
+        [
+          "(?<![\\w'’])duìne(?![\\w'’])",
+          "duine"
+        ],
+        [
+          "(?<![\\w'’])dìithcha(?![\\w'’])",
+          "dùthcha"
+        ],
+        [
+          "(?<![\\w'’])dòìgh(?![\\w'’])",
+          "dòigh"
+        ],
+        [
+          "(?<![\\w'’])eadal(?![\\w'’])",
+          "cadal"
+        ],
+        [
+          "(?<![\\w'’])ehamp(?![\\w'’])",
+          "champ"
+        ],
+        [
+          "(?<![\\w'’])fhasgadh(?![\\w'’])",
+          "fhàsgadh"
+        ],
+        [
+          "(?<![\\w'’])fhaìde(?![\\w'’])",
+          "fhaide"
+        ],
+        [
+          "(?<![\\w'’])fhuiHng(?![\\w'’])",
+          "fhuiling"
+        ],
+        [
+          "(?<![\\w'’])fèìn(?![\\w'’])",
+          "fèin"
+        ],
+        [
+          "(?<![\\w'’])fìamh(?![\\w'’])",
+          "fiamh"
+        ],
+        [
+          "(?<![\\w'’])fìr(?![\\w'’])",
+          "fir"
+        ],
+        [
+          "(?<![\\w'’])gHc(?![\\w'’])",
+          "glic"
+        ],
+        [
+          "(?<![\\w'’])gaoh(?![\\w'’])",
+          "gach"
+        ],
+        [
+          "(?<![\\w'’])h\\-oìdhche(?![\\w'’])",
+          "h-oidhche"
+        ],
+        [
+          "(?<![\\w'’])h\\-ìnntinn(?![\\w'’])",
+          "h-inntinn"
+        ],
+        [
+          "(?<![\\w'’])la\\-arna\\-mhàireach(?![\\w'’])",
+          "là-arna-mhàireach"
+        ],
+        [
+          "(?<![\\w'’])ladsan(?![\\w'’])",
+          "Iadsan"
+        ],
+        [
+          "(?<![\\w'’])lathadh(?![\\w'’])",
+          "Iathadh"
+        ],
+        [
+          "(?<![\\w'’])laìn(?![\\w'’])",
+          "lain"
+        ],
+        [
+          "(?<![\\w'’])llle(?![\\w'’])",
+          "Ille"
+        ],
+        [
+          "(?<![\\w'’])meadiion(?![\\w'’])",
+          "meadhon"
+        ],
+        [
+          "(?<![\\w'’])morail(?![\\w'’])",
+          "mòrail"
+        ],
+        [
+          "(?<![\\w'’])o'u(?![\\w'’])",
+          "o'n"
+        ],
+        [
+          "(?<![\\w'’])oeudna(?![\\w'’])",
+          "ceudna"
+        ],
+        [
+          "(?<![\\w'’])oidhcbe(?![\\w'’])",
+          "oidhche"
+        ],
+        [
+          "(?<![\\w'’])ou(?![\\w'’])",
+          "on"
+        ],
+        [
+          "(?<![\\w'’])oìrnn(?![\\w'’])",
+          "oirnn"
+        ],
+        [
+          "(?<![\\w'’])phaipeir(?![\\w'’])",
+          "phàipeir"
+        ],
+        [
+          "(?<![\\w'’])rìirach(?![\\w'’])",
+          "rùrach"
+        ],
+        [
+          "(?<![\\w'’])seid(?![\\w'’])",
+          "sèid"
+        ],
+        [
+          "(?<![\\w'’])shiu(?![\\w'’])",
+          "shin"
+        ],
+        [
+          "(?<![\\w'’])sion(?![\\w'’])",
+          "sìon"
+        ],
+        [
+          "(?<![\\w'’])staìd(?![\\w'’])",
+          "staid"
+        ],
+        [
+          "(?<![\\w'’])suìm(?![\\w'’])",
+          "suim"
+        ],
+        [
+          "(?<![\\w'’])sìbh(?![\\w'’])",
+          "sibh"
+        ],
+        [
+          "(?<![\\w'’])sìl(?![\\w'’])",
+          "sùl"
+        ],
+        [
+          "(?<![\\w'’])t\\-samhraìdh(?![\\w'’])",
+          "t-samhraidh"
+        ],
+        [
+          "(?<![\\w'’])t\\-saoghaìl(?![\\w'’])",
+          "t-saoghail"
+        ],
+        [
+          "(?<![\\w'’])t\\-snidhe(?![\\w'’])",
+          "t-suidhe"
+        ],
+        [
+          "(?<![\\w'’])tliionndaidh(?![\\w'’])",
+          "thionndaidh"
+        ],
+        [
+          "(?<![\\w'’])tràìllean(?![\\w'’])",
+          "tràillean"
+        ],
+        [
+          "(?<![\\w'’])tuìgidh(?![\\w'’])",
+          "tuigidh"
+        ],
+        [
+          "(?<![\\w'’])uan(?![\\w'’])",
+          "nan"
+        ],
+        [
+          "(?<![\\w'’])urchaìr(?![\\w'’])",
+          "urchair"
+        ],
+        [
+          "(?<![\\w'’])uìle(?![\\w'’])",
+          "uile"
+        ],
+        [
+          "(?<![\\w'’])èìrich(?![\\w'’])",
+          "èirich"
+        ],
+        [
+          "(?<![\\w'’])ìad(?![\\w'’])",
+          "iad"
+        ],
+        [
+          "(?<![\\w'’])ìs(?![\\w'’])",
+          "is"
+        ],
+        [
+          "(?<=[a-zà-ÿ,;'’—-])\\n\\n(?=[a-zà-ÿ])",
+          " "
+        ],
+        [
+          "\\bThuQf\\b",
+          "Thug"
+        ],
+        [
+          "'llle!",
+          "'ille!"
+        ],
+        [
+          "cnag 'na chois",
+          "cuag 'na chois"
+        ],
+        [
+          "fhàsgadh",
+          "fhasgadh"
+        ],
+        [
+          "(?<=[a-zà-ÿ])U(?![A-Za-zÀ-ÿ])",
+          "ll"
+        ],
+        [
+          "(?<=[a-zà-ÿ])H(?=[a-zà-ÿ])",
+          "li"
+        ],
+        [
+          "^([A-ZÀ-Þ'’ .,-]+\\.) \\d{1,3}$",
+          "\\1"
+        ],
+        [
+          "\\bNuAiR\\b",
+          "Nuair"
+        ],
+        [
+          "\\bAiG\\b",
+          "Aig"
+        ],
+        [
+          "\\bCiOD\\b",
+          "Ciod"
+        ],
+        [
+          "\\bAiR\\b",
+          "Air"
+        ],
+        [
+          "(?<![IVXLl1]\\n\\n)^(?![\\\"'‘“])(?=[^\\n]*[A-ZÀ-Þ]{4})(?:[^a-zà-ÿ\\n]|l){6,80}\\n\\n",
+          ""
+        ],
+        [
+          "^(Sin an suidheachadh 'san robh iad le chèile\\.) 4$",
+          "\\1"
+        ]
+      ]
+    },
+    {
+      "id": "gd-ogha-mor",
+      "level": "C1",
+      "title": "An t-Ogha Mòr",
+      "author": "Aonghas MacDhonnchaidh",
+      "summary": "A historical novel of Skye in the eighteenth century, written in rich literary Gaelic.",
+      "url": "https://wikisource.org/wiki/An_t-Ogha_Mor",
+      "license": "Public domain",
+      "tags": [
+        "novel",
+        "history",
+        "classic"
+      ],
+      "source": "wikisource",
+      "site": "wikisource.org",
+      "pages": [
+        "An t-Ogha Mor/1",
+        "An t-Ogha Mor/2",
+        "An t-Ogha Mor/3",
+        "An t-Ogha Mor/4",
+        "An t-Ogha Mor/5",
+        "An t-Ogha Mor/6",
+        "An t-Ogha Mor/7",
+        "An t-Ogha Mor/8",
+        "An t-Ogha Mor/9",
+        "An t-Ogha Mor/10",
+        "An t-Ogha Mor/11",
+        "An t-Ogha Mor/12",
+        "An t-Ogha Mor/13",
+        "An t-Ogha Mor/14",
+        "An t-Ogha Mor/15"
+      ],
+      "to": "^JOHN COSSAR",
+      "replace": [
+        [
+          "^(\\d{1,2})$",
+          "Caibideil \\1"
+        ],
+        [
+          "^Caibideil 1\\n\\nAN T-OGHA MOR$",
+          "AN T-OGHA MOR\n\nCaibideil 1"
+        ]
+      ]
+    },
+    {
+      "id": "gd-bardachd",
+      "level": "C2",
+      "title": "Bàrdachd Alasdair mhic Mhaighstir Alasdair",
+      "author": "Alasdair mac Mhaighstir Alasdair",
+      "summary": "Poems of the great 18th-century Gaelic poet, from the voyage of Clanranald's galley to songs of summer and of Prince Charles.",
+      "url": "https://wikisource.org/wiki/Author:Alasdair_mac_Mhaighstir_Alasdair",
+      "license": "Public domain",
+      "tags": [
+        "poetry",
+        "classic"
+      ],
+      "source": "wikisource",
+      "site": "wikisource.org",
+      "pages": [
+        "Birlinn Chlann Raghnaill",
+        "Allt an t-Siùcair",
+        "Òran an t-Samhraidh",
+        "Cuachag an Fhàsaich",
+        "Moladh an Ughdair do’n t-seann Chanain Ghaidhelach",
+        "Moladh air Piob-mhòr Mhic Cruimein",
+        "Imrich Alasdair à Eigneig",
+        "An Airce",
+        "Smeòrach Chlann Raghnaill",
+        "Òran don Prionnsa",
+        "Òran Eile don Prionnsa",
+        "O Hì Ri Ri, Tha e Tighinn",
+        "Mìle Marbhaisg air an t-Saoghail. Oran Araid.",
+        "Clò Mhic Ghille Mhicheil",
+        "Ailein, Ailein, 's Fhad' an Cadal"
+      ]
+    }
+  ]
+}
