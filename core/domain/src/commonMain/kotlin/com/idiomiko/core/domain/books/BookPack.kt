@@ -382,6 +382,14 @@ object BookPacks {
             downloadSize = 350_194,
         ),
         BookPack(
+            id = "books-mn",
+            languageCode = "mn",
+            title = "Mongolian",
+            summary = "Authentic texts from B1 to C1: Wikipedia reads on Mongolia's land, food, animals, Naadam, traditions, history and famous people.",
+            url = "$BASE_URL/books-mn.sqlite.gzip",
+            downloadSize = 147_634,
+        ),
+        BookPack(
             id = "books-mr",
             languageCode = "mr",
             title = "Marathi",
