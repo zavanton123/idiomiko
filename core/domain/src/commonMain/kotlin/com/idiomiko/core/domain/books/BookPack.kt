@@ -422,6 +422,14 @@ object BookPacks {
             downloadSize = 836_984,
         ),
         BookPack(
+            id = "books-ta",
+            languageCode = "ta",
+            title = "Tamil",
+            summary = "Authentic texts from B1 to C2: Aesop's fables and Wikipedia reads, then the stories, songs and novels of Subramania Bharathi, Vaduvur Duraisami Iyengar's mystery Menaka and the first Tamil novel, Prathapa Mudaliar Charithram.",
+            url = "$BASE_URL/books-ta.sqlite.gzip",
+            downloadSize = 780_778,
+        ),
+        BookPack(
             id = "books-tl",
             languageCode = "tl",
             title = "Tagalog",
