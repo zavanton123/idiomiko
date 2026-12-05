@@ -1,0 +1,1143 @@
+{
+  "language": "yo",
+  "books": [
+    {
+      "id": "yo-itan-kekere",
+      "level": "A1",
+      "title": "Ìtàn Kéékèèké",
+      "author": "African Storybook",
+      "summary": "Ten very short picture-book stories for first readers: a red ball kicked up to the moon, a child who loves to read, a very tall man, a runaway cat, counting animals at the waterhole, fire, counting cats, a hen and a millipede, a baby carried off by birds and a goat who would be king for ever.",
+      "url": "https://www.africanstorybook.org/",
+      "license": "CC BY 3.0",
+      "tags": [
+        "children",
+        "story",
+        "animals"
+      ],
+      "source": "url",
+      "format": "text",
+      "text_urls": [
+        "https://raw.githubusercontent.com/global-asp/asp-source/master/yo/0143_b%C3%B3%C3%B2l%C3%B9-mi-t%C3%AD-%C3%B3-p%C3%BApa.md",
+        "https://raw.githubusercontent.com/global-asp/asp-source/master/yo/0087_mo-f%E1%BA%B9%CC%81ra%CC%80n-ka%CC%80we%CC%81.md",
+        "https://raw.githubusercontent.com/global-asp/asp-source/master/yo/0001_okunrin-giga-pupo-kan.md",
+        "https://raw.githubusercontent.com/global-asp/asp-source/master/yo/0284_pada-wa-olongbo.md",
+        "https://raw.githubusercontent.com/global-asp/asp-source/master/yo/0327_k%C3%ADka-%C3%A0w%E1%BB%8Dn-%E1%BA%B9ranko.md",
+        "https://www.africanstorybook.org/newviewer/index.php?id=33196&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=33125&bt=3",
+        "https://raw.githubusercontent.com/global-asp/asp-source/master/yo/0141_ad%C3%ACy%E1%BA%B9-%C3%A0ti-%E1%BB%8D%CC%80%E1%BB%8D%CC%80k%C3%B9n.md",
+        "https://www.africanstorybook.org/newviewer/index.php?id=34378&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=34377&bt=3"
+      ],
+      "drop": [
+        "<!DOCTYPE[\\s\\S]*?<div class=\"flipbook\" id=\"flip\">",
+        "<img src=\"\\.\\./images/logowhite\\.png\"[\\s\\S]*?</html>",
+        "<div class=\"page\"><div class=\"cover-wrapper\"[\\s\\S]*?<div class=\"cover-title \">",
+        "</div><div class=\"cover-author\">[\\s\\S]*?(?=<div class=\"page\"><div class=\"page-wrapper\")",
+        "<div class=\"page-number\">\\d+</div>",
+        "<div class=\"backcover_disclaimer [\\s\\S]*?</div><div class=\"backcover_title \">[^<]*</div>",
+        "<(?:img|image)\\b[^>]*>"
+      ],
+      "replace": [
+        [
+          "<div class=\"bookcover_author\"><span class=\"backcover_bold\">Author - </span>\\s*",
+          "\n\n(African Storybook, CC BY 4.0. Òǹkọ̀wé: "
+        ],
+        [
+          "<br><span class=\"backcover_bold\">Translation - </span>\\s*",
+          "; olùtúmọ̀: "
+        ],
+        [
+          "<br><span class=\"backcover_bold\">Adaptation - </span>\\s*",
+          "; àtúnṣe: "
+        ],
+        [
+          "<br><span class=\"backcover_bold\">Illustration - </span>\\s*",
+          "; àwòrán: "
+        ],
+        [
+          "<br><span class=\"backcover_bold\">Language - </span>[^<]*<br><span class=\"backcover_bold\">Level - </span>[^<]*</div><div class=\"backcover_copyright\">[^<]*<br>Creative Commons: Attribution 4\\.0<br><span class=\"backcover_bold\">Source </span>[^<]*<br><span class=\"backcover_bold\">Original source </span>[^<]*</div>",
+          ")"
+        ],
+        [
+          "<p class=\"single-text \">",
+          "\n\n"
+        ],
+        [
+          "<br\\s*/?>",
+          "\n"
+        ],
+        [
+          "<[^>]+>",
+          "\n\n"
+        ],
+        [
+          "\\&aacute;",
+          "á"
+        ],
+        [
+          "\\&Igrave;",
+          "Ì"
+        ],
+        [
+          "\\&Atilde;",
+          "Ã"
+        ],
+        [
+          "\\&OElig;",
+          "Œ"
+        ],
+        [
+          "\\&iexcl;",
+          "¡"
+        ],
+        [
+          "\\&raquo;",
+          "»"
+        ],
+        [
+          "\\&copy;",
+          "©"
+        ],
+        [
+          "\\&\\#141;",
+          ""
+        ],
+        [
+          "\\&euro;",
+          "€"
+        ],
+        [
+          "\\&nbsp;",
+          " "
+        ],
+        [
+          "\\&sup3;",
+          "³"
+        ],
+        [
+          "\\&sup1;",
+          "¹"
+        ],
+        [
+          "\\&ordm;",
+          "º"
+        ],
+        [
+          "\\&sup2;",
+          "²"
+        ],
+        [
+          "\\&shy;",
+          "­"
+        ],
+        [
+          "\\&not;",
+          "¬"
+        ],
+        [
+          "\\&uml;",
+          "¨"
+        ],
+        [
+          "áº¹",
+          "ẹ"
+        ],
+        [
+          "á¹£",
+          "ṣ"
+        ],
+        [
+          "áº¸",
+          "Ẹ"
+        ],
+        [
+          "á»Œ",
+          "Ọ"
+        ],
+        [
+          "á»",
+          "ọ"
+        ],
+        [
+          "á¹¢",
+          "Ṣ"
+        ],
+        [
+          "Ã€",
+          "À"
+        ],
+        [
+          "Ã¡",
+          "á"
+        ],
+        [
+          "Ã¹",
+          "ù"
+        ],
+        [
+          "Ã³",
+          "ó"
+        ],
+        [
+          "ÃŒ",
+          "Ì"
+        ],
+        [
+          "Ã²",
+          "ò"
+        ],
+        [
+          "Ì€",
+          "̀"
+        ],
+        [
+          "Ãº",
+          "ú"
+        ],
+        [
+          "Ã¨",
+          "è"
+        ],
+        [
+          "Ã­",
+          "í"
+        ],
+        [
+          "Ã ",
+          "à"
+        ],
+        [
+          "Ì",
+          "́"
+        ],
+        [
+          "Ã¬",
+          "ì"
+        ],
+        [
+          "Ã©",
+          "é"
+        ],
+        [
+          "Ã“",
+          "Ó"
+        ],
+        [
+          "Å„",
+          "ń"
+        ],
+        [
+          "^# ",
+          ""
+        ],
+        [
+          "^##[ \\t]*",
+          ""
+        ],
+        [
+          "^\\* License: \\[CC-BY\\] \\* Text: (?=Cornelius Gulere|Ghanaian folktale|Judith Baker|Zanele Buthelezi, Thembani Dladla, Clare Verbeek \\* Illustration: Rob Owen|Nicola Rijsdijk \\* Illustration: Karen Lilje)",
+          "(African Storybook, CC BY 3.0. Òǹkọ̀wé: "
+        ],
+        [
+          "^\\* License: \\[CC-BY\\] \\* Text: ",
+          "(African Storybook, CC BY 4.0. Òǹkọ̀wé: "
+        ],
+        [
+          " \\* Translation: ",
+          "; olùtúmọ̀: "
+        ],
+        [
+          " \\* Adaptation: ",
+          "; àtúnṣe: "
+        ],
+        [
+          " \\* Illustration: ",
+          "; àwòrán: "
+        ],
+        [
+          " \\* Language: yo$",
+          ")"
+        ],
+        [
+          "[ \\t ]+",
+          " "
+        ],
+        [
+          "^ +| +$",
+          ""
+        ],
+        [
+          "\\n[ \\n]*\\n",
+          "\n\n"
+        ],
+        [
+          "(?<=[\\ẁ-ͯ][.!?])(?=[A-ZÀ-ÖØ-ÞẸỌṢ“])",
+          " "
+        ],
+        [
+          "^Iná \\(Ìwé tí ẹ lè fí awọ sí\\)$",
+          "Iná"
+        ],
+        [
+          "^ìkókó àti ẹyẹ Àkọ̀$",
+          "Ìkókó àti Ẹyẹ Àkọ̀"
+        ],
+        [
+          "gbà mi1”",
+          "gbà mi!”"
+        ],
+        [
+          "kò sí nílé\\. ọ̀pọ̀lọ́",
+          "kò sí nílé, ọ̀pọ̀lọ́"
+        ],
+        [
+          "^\"Ólógbò bèèrè pé \"Kí la máà ṣe\\? ?\"$",
+          "Ológbò bèèrè pé, \"Kí la máa ṣe?\""
+        ],
+        [
+          "púpọ́ sí àgbàlá ọba$",
+          "púpọ̀ sí àgbàlá ọba.\""
+        ],
+        [
+          "^àgùtàn ní",
+          "Àgùtàn ní"
+        ],
+        [
+          "([.!?]) \"",
+          "\\1\""
+        ]
+      ],
+      "append": "Orísun: African Storybook (https://www.africanstorybook.org) àti Global ASP (https://github.com/global-asp/asp-source), lábẹ́ ìwé-àṣẹ CC BY 3.0 àti CC BY 4.0 (ìwé-àṣẹ ìtàn kọ̀ọ̀kan wà lẹ́yìn rẹ̀)."
+    },
+    {
+      "id": "yo-alo-eranko",
+      "level": "A2",
+      "title": "Àlọ́ àti Ìtàn Ẹranko",
+      "author": "African Storybook",
+      "summary": "Eight African folk tales and fables: Anansi and Tortoise at dinner, how Elephant got his long trunk, how Tortoise got his crooked nose, the elephant and the chameleon, why no one buried Ajao the bat, the day the Sun went visiting, Tortoise and the gourd of wisdom, and proud Adùn, who runs off with a stranger who turns out to be only a head.",
+      "url": "https://www.africanstorybook.org/",
+      "license": "CC BY 3.0",
+      "tags": [
+        "children",
+        "fables",
+        "animals",
+        "fairy tales"
+      ],
+      "source": "url",
+      "format": "text",
+      "text_urls": [
+        "https://raw.githubusercontent.com/global-asp/asp-source/master/yo/0005_anansi-ati-ijapa.md",
+        "https://raw.githubusercontent.com/global-asp/asp-source/master/yo/0312_im%C3%BA-eerin.md",
+        "https://raw.githubusercontent.com/global-asp/asp-source/master/yo/0054_bi-imu-ijapa-se-ri-konbo.md",
+        "https://raw.githubusercontent.com/global-asp/asp-source/master/yo/0115_eerin-%C3%A0ti-%E1%BB%8D%CC%80g%C3%A0.md",
+        "https://raw.githubusercontent.com/global-asp/asp-source/master/yo/0178_%C3%ACd%C3%AD-t%C3%AD-w%E1%BB%8Dn-k%C3%B2-sin-ajao.md",
+        "https://raw.githubusercontent.com/global-asp/asp-source/master/yo/0216_%E1%BB%8Dj%E1%BB%8D%CC%81-t%C3%AD-%C3%B2%C3%B2r%C3%B9n-rin-%C3%ACrinaj%C3%B2.md",
+        "https://www.africanstorybook.org/newviewer/index.php?id=53845&bt=3",
+        "https://raw.githubusercontent.com/global-asp/asp-source/master/yo/0091_ad%C3%B9n-%E1%BB%8Dm%E1%BB%8D-ar%E1%BA%B9w%C3%A0-kan.md"
+      ],
+      "drop": [
+        "<!DOCTYPE[\\s\\S]*?<div class=\"flipbook\" id=\"flip\">",
+        "<img src=\"\\.\\./images/logowhite\\.png\"[\\s\\S]*?</html>",
+        "<div class=\"page\"><div class=\"cover-wrapper\"[\\s\\S]*?<div class=\"cover-title \">",
+        "</div><div class=\"cover-author\">[\\s\\S]*?(?=<div class=\"page\"><div class=\"page-wrapper\")",
+        "<div class=\"page-number\">\\d+</div>",
+        "<div class=\"backcover_disclaimer [\\s\\S]*?</div><div class=\"backcover_title \">[^<]*</div>",
+        "<(?:img|image)\\b[^>]*>"
+      ],
+      "replace": [
+        [
+          "<div class=\"bookcover_author\"><span class=\"backcover_bold\">Author - </span>\\s*",
+          "\n\n(African Storybook, CC BY 4.0. Òǹkọ̀wé: "
+        ],
+        [
+          "<br><span class=\"backcover_bold\">Translation - </span>\\s*",
+          "; olùtúmọ̀: "
+        ],
+        [
+          "<br><span class=\"backcover_bold\">Adaptation - </span>\\s*",
+          "; àtúnṣe: "
+        ],
+        [
+          "<br><span class=\"backcover_bold\">Illustration - </span>\\s*",
+          "; àwòrán: "
+        ],
+        [
+          "<br><span class=\"backcover_bold\">Language - </span>[^<]*<br><span class=\"backcover_bold\">Level - </span>[^<]*</div><div class=\"backcover_copyright\">[^<]*<br>Creative Commons: Attribution 4\\.0<br><span class=\"backcover_bold\">Source </span>[^<]*<br><span class=\"backcover_bold\">Original source </span>[^<]*</div>",
+          ")"
+        ],
+        [
+          "<p class=\"single-text \">",
+          "\n\n"
+        ],
+        [
+          "<br\\s*/?>",
+          "\n"
+        ],
+        [
+          "<[^>]+>",
+          "\n\n"
+        ],
+        [
+          "\\&oacute;",
+          "ó"
+        ],
+        [
+          "\\&iacute;",
+          "í"
+        ],
+        [
+          "\\&ograve;",
+          "ò"
+        ],
+        [
+          "\\&\\#7885;",
+          "ọ"
+        ],
+        [
+          "\\&\\#7884;",
+          "Ọ"
+        ],
+        [
+          "\\&\\#7864;",
+          "Ẹ"
+        ],
+        [
+          "\\&\\#769;",
+          "́"
+        ],
+        [
+          "^# ",
+          ""
+        ],
+        [
+          "^##[ \\t]*",
+          ""
+        ],
+        [
+          "^\\* License: \\[CC-BY\\] \\* Text: (?=Cornelius Gulere|Ghanaian folktale|Judith Baker|Zanele Buthelezi, Thembani Dladla, Clare Verbeek \\* Illustration: Rob Owen|Nicola Rijsdijk \\* Illustration: Karen Lilje)",
+          "(African Storybook, CC BY 3.0. Òǹkọ̀wé: "
+        ],
+        [
+          "^\\* License: \\[CC-BY\\] \\* Text: ",
+          "(African Storybook, CC BY 4.0. Òǹkọ̀wé: "
+        ],
+        [
+          " \\* Translation: ",
+          "; olùtúmọ̀: "
+        ],
+        [
+          " \\* Adaptation: ",
+          "; àtúnṣe: "
+        ],
+        [
+          " \\* Illustration: ",
+          "; àwòrán: "
+        ],
+        [
+          " \\* Language: yo$",
+          ")"
+        ],
+        [
+          "[ \\t ]+",
+          " "
+        ],
+        [
+          "^ +| +$",
+          ""
+        ],
+        [
+          "\\n[ \\n]*\\n",
+          "\n\n"
+        ],
+        [
+          "(?<=[\\ẁ-ͯ][.!?])(?=[A-ZÀ-ÖØ-ÞẸỌṢ“])",
+          " "
+        ],
+        [
+          "pé “ mo fẹ́ kí",
+          "pé, “Mo fẹ́ kí"
+        ],
+        [
+          "òfuurufú\\. ?‘Mo máa padà dé láìpẹ́, Òòrùn sọ",
+          "òfuurufú. “Mo máa padà dé láìpẹ́,” Òòrùn sọ"
+        ],
+        [
+          "“ báwo ni\\?”",
+          "“Báwo ni?”"
+        ],
+        [
+          "ìrù\\.\"Àwọn",
+          "ìrù.\" Àwọn"
+        ],
+        [
+          "^ìjàpá",
+          "Ìjàpá"
+        ],
+        [
+          "ní ohùn kan sọ fun pé\\.$",
+          "ni ohùn kan sọ fún un pé:"
+        ],
+        [
+          "Adùn fẹ́ sá lọ̀” Ìjàpá kígbe\\.”",
+          "Adùn fẹ́ sá lọ!” Ìjàpá kígbe."
+        ],
+        [
+          "“Ó ní “Níbo",
+          "Ó ní, “Níbo"
+        ],
+        [
+          "^Anasi ronú",
+          "Anansi ronú"
+        ],
+        [
+          "Lọ fọ ọwọ́ rẹ̀\\.\"Ọwọ́",
+          "Lọ fọ ọwọ́ rẹ̀.” Ọwọ́"
+        ],
+        [
+          "“ ṣe o lè",
+          "“Ṣé o lè"
+        ],
+        [
+          "“ súnmọ́",
+          "“Súnmọ́"
+        ],
+        [
+          "Lójijì !",
+          "Lójijì!"
+        ],
+        [
+          "Túrùkí\\.\"Kí lo dé tí ó ni ìhò tí ó ní orí ṣóńṣó\\?\"",
+          "Túrùkí, “Kí ló dé tí o ní ìhò tí ó ní orí ṣóńṣó?”"
+        ],
+        [
+          "ọrùn gígùn\\?\"",
+          "ọrùn gígùn?”"
+        ],
+        [
+          "àgùnfọn “Kí",
+          "àgùnfọn, “Kí"
+        ],
+        [
+          "”(?=Ọmọ Eerin)",
+          "” "
+        ],
+        [
+          "lóhùn,“",
+          "lóhùn, “"
+        ]
+      ],
+      "append": "Orísun: African Storybook (https://www.africanstorybook.org) àti Global ASP (https://github.com/global-asp/asp-source), lábẹ́ ìwé-àṣẹ CC BY 3.0 àti CC BY 4.0 (ìwé-àṣẹ ìtàn kọ̀ọ̀kan wà lẹ́yìn rẹ̀)."
+    },
+    {
+      "id": "yo-itan-omode",
+      "level": "B1",
+      "title": "Ìtàn fún Àwọn Ọmọdé",
+      "author": "African Storybook",
+      "summary": "Five longer children's stories: a boy who teaches his village the Yoruba alphabet, Àṣàkẹ́'s first day at school, a greedy new wife, Wangari Maathai and her trees, and a mother's tale of the magic rainbow river.",
+      "url": "https://www.africanstorybook.org/",
+      "license": "CC BY 4.0",
+      "tags": [
+        "children",
+        "story",
+        "short stories"
+      ],
+      "source": "url",
+      "format": "text",
+      "text_urls": [
+        "https://www.africanstorybook.org/newviewer/index.php?id=51013&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=24726&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=32971&bt=3",
+        "https://raw.githubusercontent.com/global-asp/asp-source/master/yo/0110_eso-kekere-kan-itan-ti-wangari-maathai.md",
+        "https://www.africanstorybook.org/newviewer/index.php?id=23626&bt=3"
+      ],
+      "drop": [
+        "<!DOCTYPE[\\s\\S]*?<div class=\"flipbook\" id=\"flip\">",
+        "<img src=\"\\.\\./images/logowhite\\.png\"[\\s\\S]*?</html>",
+        "<div class=\"page\"><div class=\"cover-wrapper\"[\\s\\S]*?<div class=\"cover-title \">",
+        "</div><div class=\"cover-author\">[\\s\\S]*?(?=<div class=\"page\"><div class=\"page-wrapper\")",
+        "<div class=\"page-number\">\\d+</div>",
+        "<div class=\"backcover_disclaimer [\\s\\S]*?</div><div class=\"backcover_title \">[^<]*</div>",
+        "<(?:img|image)\\b[^>]*>"
+      ],
+      "replace": [
+        [
+          "<div class=\"bookcover_author\"><span class=\"backcover_bold\">Author - </span>\\s*",
+          "\n\n(African Storybook, CC BY 4.0. Òǹkọ̀wé: "
+        ],
+        [
+          "<br><span class=\"backcover_bold\">Translation - </span>\\s*",
+          "; olùtúmọ̀: "
+        ],
+        [
+          "<br><span class=\"backcover_bold\">Adaptation - </span>\\s*",
+          "; àtúnṣe: "
+        ],
+        [
+          "<br><span class=\"backcover_bold\">Illustration - </span>\\s*",
+          "; àwòrán: "
+        ],
+        [
+          "<br><span class=\"backcover_bold\">Language - </span>[^<]*<br><span class=\"backcover_bold\">Level - </span>[^<]*</div><div class=\"backcover_copyright\">[^<]*<br>Creative Commons: Attribution 4\\.0<br><span class=\"backcover_bold\">Source </span>[^<]*<br><span class=\"backcover_bold\">Original source </span>[^<]*</div>",
+          ")"
+        ],
+        [
+          "<p class=\"single-text \">",
+          "\n\n"
+        ],
+        [
+          "<br\\s*/?>",
+          "\n"
+        ],
+        [
+          "<[^>]+>",
+          "\n\n"
+        ],
+        [
+          "\\&Igrave;",
+          "Ì"
+        ],
+        [
+          "\\&aacute;",
+          "á"
+        ],
+        [
+          "\\&Atilde;",
+          "Ã"
+        ],
+        [
+          "\\&OElig;",
+          "Œ"
+        ],
+        [
+          "\\&raquo;",
+          "»"
+        ],
+        [
+          "\\&pound;",
+          "£"
+        ],
+        [
+          "\\&rsquo;",
+          "’"
+        ],
+        [
+          "\\&iexcl;",
+          "¡"
+        ],
+        [
+          "\\&\\#141;",
+          ""
+        ],
+        [
+          "\\&sup3;",
+          "³"
+        ],
+        [
+          "\\&sup1;",
+          "¹"
+        ],
+        [
+          "\\&ordm;",
+          "º"
+        ],
+        [
+          "\\&sup2;",
+          "²"
+        ],
+        [
+          "\\&euro;",
+          "€"
+        ],
+        [
+          "\\&nbsp;",
+          " "
+        ],
+        [
+          "\\&\\#129;",
+          ""
+        ],
+        [
+          "\\&copy;",
+          "©"
+        ],
+        [
+          "\\&uml;",
+          "¨"
+        ],
+        [
+          "\\&shy;",
+          "­"
+        ],
+        [
+          "\\&not;",
+          "¬"
+        ],
+        [
+          "áº¹",
+          "ẹ"
+        ],
+        [
+          "â€¦",
+          "…"
+        ],
+        [
+          "áº¸",
+          "Ẹ"
+        ],
+        [
+          "á¹£",
+          "ṣ"
+        ],
+        [
+          "á»Œ",
+          "Ọ"
+        ],
+        [
+          "á»",
+          "ọ"
+        ],
+        [
+          "á¹¢",
+          "Ṣ"
+        ],
+        [
+          "Ã€",
+          "À"
+        ],
+        [
+          "Ã",
+          "Á"
+        ],
+        [
+          "Ã¡",
+          "á"
+        ],
+        [
+          "Ã¹",
+          "ù"
+        ],
+        [
+          "Ã³",
+          "ó"
+        ],
+        [
+          "Ã’",
+          "Ò"
+        ],
+        [
+          "ÃŒ",
+          "Ì"
+        ],
+        [
+          "Ã²",
+          "ò"
+        ],
+        [
+          "Ì€",
+          "̀"
+        ],
+        [
+          "Ç¹",
+          "ǹ"
+        ],
+        [
+          "Ãº",
+          "ú"
+        ],
+        [
+          "Ã­",
+          "í"
+        ],
+        [
+          "Ã ",
+          "à"
+        ],
+        [
+          "Ã¨",
+          "è"
+        ],
+        [
+          "Ì",
+          "́"
+        ],
+        [
+          "Ã",
+          "Í"
+        ],
+        [
+          "Ã¬",
+          "ì"
+        ],
+        [
+          "Ã©",
+          "é"
+        ],
+        [
+          "Ì£",
+          "̣"
+        ],
+        [
+          "Ã“",
+          "Ó"
+        ],
+        [
+          "Å„",
+          "ń"
+        ],
+        [
+          "^# ",
+          ""
+        ],
+        [
+          "^##[ \\t]*",
+          ""
+        ],
+        [
+          "^\\* License: \\[CC-BY\\] \\* Text: (?=Cornelius Gulere|Ghanaian folktale|Judith Baker|Zanele Buthelezi, Thembani Dladla, Clare Verbeek \\* Illustration: Rob Owen|Nicola Rijsdijk \\* Illustration: Karen Lilje)",
+          "(African Storybook, CC BY 3.0. Òǹkọ̀wé: "
+        ],
+        [
+          "^\\* License: \\[CC-BY\\] \\* Text: ",
+          "(African Storybook, CC BY 4.0. Òǹkọ̀wé: "
+        ],
+        [
+          " \\* Translation: ",
+          "; olùtúmọ̀: "
+        ],
+        [
+          " \\* Adaptation: ",
+          "; àtúnṣe: "
+        ],
+        [
+          " \\* Illustration: ",
+          "; àwòrán: "
+        ],
+        [
+          " \\* Language: yo$",
+          ")"
+        ],
+        [
+          "[ \\t ]+",
+          " "
+        ],
+        [
+          "^ +| +$",
+          ""
+        ],
+        [
+          "\\n[ \\n]*\\n",
+          "\n\n"
+        ],
+        [
+          "(?<=[\\ẁ-ͯ][.!?])(?=[A-ZÀ-ÖØ-ÞẸỌṢ“])",
+          " "
+        ],
+        [
+          "ọmọ tí ọ́ kọ́kọ́",
+          "ọmọ tí ó kọ́kọ́"
+        ],
+        [
+          "n'ílé ẹ̀kọ́,\\nÀsàkẹ́\\?",
+          "n'ílé ẹ̀kọ́, Àsàkẹ́?"
+        ],
+        [
+          "Ní ọjọ́ kan\\. Àbúrò",
+          "Ní ọjọ́ kan, àbúrò"
+        ],
+        [
+          "Kàtó\\.fura",
+          "Kàtó fura"
+        ],
+        [
+          "aya àti ajá rè$",
+          "aya àti ajá rẹ̀."
+        ],
+        [
+          "Ìtàn tí Wangari Maathai",
+          "Ìtàn ti Wangari Maathai"
+        ],
+        [
+          "ẹjọ̀wọ́̀ ẹ pa",
+          "ẹ jọ̀wọ́, ẹ pa"
+        ],
+        [
+          "ẹjọọ́̀ ìyá",
+          "ẹ jọ̀ọ́ ìyá"
+        ],
+        [
+          "Wàyí ò̀ ẹ̀yin",
+          "Wàyí o, ẹ̀yin"
+        ],
+        [
+          "Íyá",
+          "Ìyá"
+        ],
+        [
+          "Áisìkirimù",
+          "Aísìkirimù"
+        ]
+      ],
+      "append": "Orísun: African Storybook (https://www.africanstorybook.org) àti Global ASP (https://github.com/global-asp/asp-source), lábẹ́ ìwé-àṣẹ CC BY 4.0."
+    },
+    {
+      "id": "yo-asa-yoruba",
+      "level": "B1",
+      "title": "Àṣà àti Oúnjẹ Yorùbá",
+      "author": "Wikipedia",
+      "summary": "Short encyclopedia entries on the Yoruba people and their customs: names and proverbs, the ayò board game, drums and jùjú music, and dishes from àmàlà and mọ́ín-mọ́ín to ẹ̀fọ́ rírò.",
+      "url": "https://yo.wikipedia.org/wiki/Ìran_Yorùbá",
+      "license": "CC BY-SA 4.0",
+      "tags": [
+        "culture",
+        "nonfiction"
+      ],
+      "source": "wikipedia",
+      "pages": [
+        "Ìran Yorùbá",
+        "Ilẹ̀ Yorùbá",
+        "Orúkọ Yorùbá",
+        "Owe Yoruba",
+        "Ayò ọlọ́pọ́n",
+        "Ìlù",
+        "Orin Yoruba",
+        "Orin jùjú",
+        "Àmàlà",
+        "Moin moin",
+        "Ẹ̀kọ",
+        "Àsáró",
+        "Efo Riro",
+        "Ẹ̀fọ́",
+        "Búrẹ́dì Agege"
+      ],
+      "drop": [
+        "\\s*\\[\\d+\\]",
+        "^Àdàkọ:[^\\n]*\\n?",
+        " ?Tubaani \\(also spelled tubani\\) is a similar dish found in Northern Ghana\\.",
+        " ?Àyọkà yìí ń tọpinpin[^\\n]*",
+        " ?\\(d͡ʒùd͡ʒú\\)"
+      ],
+      "replace": [
+        [
+          "^Owe Yoruba$",
+          "Òwe Yorùbá"
+        ],
+        [
+          "^Orin Yoruba$",
+          "Orin Yorùbá"
+        ],
+        [
+          "^Moin moin$",
+          "Mọ́ín-mọ́ín"
+        ],
+        [
+          "^Efo Riro$",
+          "Ẹ̀fọ́ rírò"
+        ],
+        [
+          "142,114 km2 106,016 km2 inú rẹ̀",
+          "142,114 km², 106,016 km² inú rẹ̀"
+        ],
+        [
+          "[ \\t]+",
+          " "
+        ],
+        [
+          "^ +| +$",
+          ""
+        ],
+        [
+          " ([,.;:])",
+          "\\1"
+        ],
+        [
+          "(?<=[a-zà-ÿ\\u0300-\\u036f\\u1e00-\\u1eff][.!?])(?=[A-ZÀ-ÖØ-ÞẸỌṢ])",
+          " "
+        ],
+        [
+          "(?<!\\.)\\.\\.$",
+          "."
+        ]
+      ],
+      "append": "Orísun: Wikipedia, ìwé ìmọ̀ ọ̀fẹ́ (https://yo.wikipedia.org), ìbẹ̀rẹ̀ àwọn àyọkà tí a dárúkọ, lábẹ́ ìwé-àṣẹ CC BY-SA 4.0."
+    },
+    {
+      "id": "yo-ile-yoruba",
+      "level": "B2",
+      "title": "Ilẹ̀ Yorùbá: Ìtàn àti Èèyàn",
+      "author": "Wikipedia",
+      "summary": "Encyclopedia entries on Yoruba history and its people: Odùduwà and Ilé-Ifẹ̀, Queen Mọ́remí, the Ọ̀yọ́ empire and its Aláàfin, Ìbàdàn and Lagos, and lives of Fúnmiláyọ̀ Ransome-Kútì, Awólọ́wọ̀, Fẹlá, Ṣóyínká, Fágúnwà, Ògúndé and King Sunny Adé.",
+      "url": "https://yo.wikipedia.org/wiki/Odùduwà",
+      "license": "CC BY-SA 4.0",
+      "tags": [
+        "history",
+        "culture",
+        "nonfiction"
+      ],
+      "source": "wikipedia",
+      "pages": [
+        "Odùduwà",
+        "Ilé-Ifẹ̀",
+        "Mọ́remí Ájàṣoro",
+        "Ilú-ọba Ọ̀yọ́",
+        "Aláàfin Ìlú Ọ̀yọ́",
+        "Ìbàdàn",
+        "Èkó",
+        "Herbert Macaulay",
+        "Fúnmiláyọ̀ Ransome-Kútì",
+        "Ọbáfẹ́mi Awólọ́wọ̀",
+        "Fẹlá Kútì",
+        "Wọlé Ṣóyínká",
+        "D. O. Fagunwa",
+        "Hubert Ogunde",
+        "King Sunny Adé"
+      ],
+      "drop": [
+        "\\s*\\[\\d+\\]",
+        "^Àdàkọ:[^\\n]*\\n?",
+        "^Èkó wa ni ipoidojuko[^\\n]*\\n?",
+        "^A bí sí àwùjọ Anglican[\\s\\S]*?(?=\\n\\nD\\. O\\. Fagunwa\\n)"
+      ],
+      "replace": [
+        [
+          "\\[\\[Naijiria\\]",
+          "Nàìjíríà"
+        ],
+        [
+          "^Ilú-ọba Ọ̀yọ́$",
+          "Ilẹ̀ Ọba Ọ̀yọ́"
+        ],
+        [
+          "^Aláàfin Ìlú Ọ̀yọ́$",
+          "Aláàfin"
+        ],
+        [
+          "^D\\. O\\. Fagunwa$",
+          "D. O. Fágúnwà"
+        ],
+        [
+          "^Hubert Ogunde$",
+          "Hubert Ògúndé"
+        ],
+        [
+          "\\(tàbí Lagos[^)]*\\)",
+          "(Lagos ní èdè Gẹ̀ẹ́sì)"
+        ],
+        [
+          "[ \\t]+",
+          " "
+        ],
+        [
+          "^ +| +$",
+          ""
+        ],
+        [
+          " ([,.;:])",
+          "\\1"
+        ],
+        [
+          "(?<=[a-zà-ÿ\\u0300-\\u036f\\u1e00-\\u1eff][.!?])(?=[A-ZÀ-ÖØ-ÞẸỌṢ])",
+          " "
+        ],
+        [
+          "(?<!\\.)\\.\\.$",
+          "."
+        ]
+      ],
+      "append": "Orísun: Wikipedia, ìwé ìmọ̀ ọ̀fẹ́ (https://yo.wikipedia.org), ìbẹ̀rẹ̀ àwọn àyọkà tí a dárúkọ, lábẹ́ ìwé-àṣẹ CC BY-SA 4.0."
+    },
+    {
+      "id": "yo-orisa",
+      "level": "B2",
+      "title": "Ẹ̀sìn àti Òrìṣà Yorùbá",
+      "author": "Wikipedia",
+      "summary": "Encyclopedia entries on traditional Yoruba religion: Olódùmarè, Ifá and the babaláwo, Ọ̀rúnmìlà, Èṣù, Ṣàngó, Ọya, Yemọja and Ọbàtálá, the Gẹ̀lẹ̀dẹ́ and Agẹmọ festivals, and the sacred Ọ̀ṣun-Òṣogbo grove.",
+      "url": "https://yo.wikipedia.org/wiki/Esin_Yoruba",
+      "license": "CC BY-SA 4.0",
+      "tags": [
+        "culture",
+        "legends",
+        "nonfiction"
+      ],
+      "source": "wikipedia",
+      "pages": [
+        "Esin Yoruba",
+        "Olódùmarè",
+        "Ifá",
+        "Babaláwo",
+        "Ọ̀rúnmìlà",
+        "Èṣù",
+        "Ṣàngó",
+        "Ọya",
+        "Yemoja",
+        "Ọbàtálá",
+        "Gẹ̀lẹ̀dẹ́",
+        "Ọdún Agẹmọ",
+        "Osun-Osogbo",
+        "Odò Òṣun"
+      ],
+      "drop": [
+        "\\s*\\[\\d+\\]",
+        "^Àdàkọ:[^\\n]*\\n?",
+        " \\(Ìṣẹ̀ṣe ìʃɛ̀ʃē\\)",
+        " \\(Òrìṣà òɾìʃà\\)",
+        " \\(Ìṣẹ̀ṣe\\)",
+        "^Bí a bá tún gbó nígbà mìíràn tí àwọn àgbàlagbà[^\\n]*\\n?"
+      ],
+      "replace": [
+        [
+          "^Esin Yoruba$",
+          "Ẹ̀sìn Yorùbá"
+        ],
+        [
+          "^Yemoja$",
+          "Yemọja"
+        ],
+        [
+          "^Osun-Osogbo$",
+          "Ọ̀ṣun-Òṣogbo"
+        ],
+        [
+          "^Ọya tí a tún le pè ní Oia",
+          "Ọya (tí a tún le pè ní Oia"
+        ],
+        [
+          "ìyẹnOduduwa",
+          "ìyẹn Odùduwà"
+        ],
+        [
+          "^Olódùmarè Káàkìri",
+          "Káàkìri"
+        ],
+        [
+          "g\\u0323ẹ́gẹ́",
+          "gẹ́gẹ́"
+        ],
+        [
+          "^Obatala jẹ́",
+          "Ọbàtálá jẹ́"
+        ],
+        [
+          "[ \\t]+",
+          " "
+        ],
+        [
+          "^ +| +$",
+          ""
+        ],
+        [
+          " ([,.;:])",
+          "\\1"
+        ],
+        [
+          "(?<=[a-zà-ÿ\\u0300-\\u036f\\u1e00-\\u1eff][.!?])(?=[A-ZÀ-ÖØ-ÞẸỌṢ])",
+          " "
+        ],
+        [
+          "(?<!\\.)\\.\\.$",
+          "."
+        ]
+      ],
+      "append": "Orísun: Wikipedia, ìwé ìmọ̀ ọ̀fẹ́ (https://yo.wikipedia.org), ìbẹ̀rẹ̀ àwọn àyọkà tí a dárúkọ, lábẹ́ ìwé-àṣẹ CC BY-SA 4.0."
+    }
+  ]
+}

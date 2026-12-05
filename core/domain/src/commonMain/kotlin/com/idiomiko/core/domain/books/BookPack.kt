@@ -646,6 +646,14 @@ object BookPacks {
             downloadSize = 273_540,
         ),
         BookPack(
+            id = "books-yo",
+            languageCode = "yo",
+            title = "Yoruba",
+            summary = "Yoruba texts from A1 to B2: African Storybook picture books and folk tales, and Yoruba Wikipedia on the people's food, customs, history and òrìṣà.",
+            url = "$BASE_URL/books-yo.sqlite.gzip",
+            downloadSize = 30_377,
+        ),
+        BookPack(
             id = "books-zh",
             languageCode = "zh",
             title = "Chinese",
