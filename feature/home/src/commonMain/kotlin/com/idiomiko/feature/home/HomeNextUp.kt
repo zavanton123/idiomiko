@@ -130,8 +130,8 @@ internal fun NextUpCard(state: HomeUiState, actions: HomeActions, modifier: Modi
         ) {
             Box(Modifier.padding(horizontal = AppSpacing.xs)) { labelText() }
             Row(Modifier.padding(horizontal = AppSpacing.xs), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(AppSpacing.l)) {
-                val icon = @Composable { IconTile(view.icon, size = 52, tint = view.tint) }
-                if (lessonId != null) ItemPicture(lessonId, Modifier.size(52.dp), fallback = icon) else icon()
+                val icon = @Composable { IconTile(view.icon, size = PHONE_TILE, tint = view.tint) }
+                if (lessonId != null) ItemPicture(lessonId, Modifier.size(PHONE_TILE.dp), fallback = icon) else icon()
                 Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(AppSpacing.xxs)) {
                     Text(view.title, style = AppText.headline, maxLines = 2, overflow = TextOverflow.Ellipsis)
                     view.detail?.let { Text(it, style = MaterialTheme.typography.bodyLarge, color = colors.onSurfaceVariant, maxLines = 2, overflow = TextOverflow.Ellipsis) }
@@ -406,3 +406,6 @@ internal fun bookPercent(book: BookListItem): Int =
 private val ART_SIZE = 200.dp
 private val BUTTON_HEIGHT = 56.dp
 private val ROW_BAR_WIDTH = 160.dp
+
+/** The next item's icon or photo on a phone. */
+private const val PHONE_TILE = 52
