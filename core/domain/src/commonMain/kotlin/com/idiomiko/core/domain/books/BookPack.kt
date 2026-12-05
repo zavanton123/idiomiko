@@ -190,6 +190,14 @@ object BookPacks {
             downloadSize = 355_810,
         ),
         BookPack(
+            id = "books-fa",
+            languageCode = "fa",
+            title = "Persian",
+            summary = "Authentic texts from A2 to C2: children's books on dinosaurs, science and the ancient world, Wikipedia reads on Iran, Sadegh Hedayat's first stories, Sindbad from the Thousand and One Nights, Talibov's travel novel and Attar's lives of the saints.",
+            url = "$BASE_URL/books-fa.sqlite.gzip",
+            downloadSize = 232_107,
+        ),
+        BookPack(
             id = "books-fi",
             languageCode = "fi",
             title = "Finnish",
