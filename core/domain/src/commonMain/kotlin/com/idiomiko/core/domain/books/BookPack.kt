@@ -726,6 +726,14 @@ object BookPacks {
             downloadSize = 30_377,
         ),
         BookPack(
+            id = "books-yue",
+            languageCode = "yue",
+            title = "Cantonese",
+            summary = "Written Cantonese from B1 to C2: fairy tales, festivals and Hong Kong food from the Cantonese Wikipedia, Lingnan culture and Hong Kong history, and two classics, Shao Binru's 1870 tales 俗話傾談 and Zhao Ziyong's 1828 love songs 粵謳.",
+            url = "$BASE_URL/books-yue.sqlite.gzip",
+            downloadSize = 341_444,
+        ),
+        BookPack(
             id = "books-zh",
             languageCode = "zh",
             title = "Chinese",

@@ -1,0 +1,787 @@
+{
+  "language": "yue",
+  "books": [
+    {
+      "id": "yue-tung-waa",
+      "level": "B1",
+      "title": "童話故仔",
+      "author": "維基百科",
+      "summary": "Well-known fairy tales and fables retold in everyday Cantonese, from the three little pigs and Little Red Riding Hood to Cinderella and the Little Mermaid.",
+      "url": "https://zh-yue.wikipedia.org/",
+      "license": "CC BY-SA 4.0",
+      "tags": [
+        "fairy tales",
+        "fables",
+        "children"
+      ],
+      "source": "wikipedia",
+      "site": "zh-yue.wikipedia.org",
+      "full": true,
+      "pages": [
+        "三隻豬仔",
+        "龜兔賽跑",
+        "狼來了",
+        "小紅帽",
+        "糖果屋",
+        "醜小鴨",
+        "賣火柴嘅細路女",
+        "皇帝件新衫",
+        "灰姑娘",
+        "白雪公主",
+        "睡公主",
+        "青蛙王子",
+        "長髮姑娘",
+        "美女與野獸",
+        "人魚公主"
+      ],
+      "drop": [
+        "^(?:嗌法|個名|主角個名|原文詞彙)\\n[\\s\\S]*?(?=^(?:情節|劇情大綱|情節大要)$)",
+        "^呢個故仔响德文入面個名叫.*\\n",
+        "^(?:睇埋(?:der)?|註釋?|註|引咗|引述|引用|拎|外拎|連出去|連結|出面網頁|參考|參攷|攷|參考資料|參考文獻|參閱|圖庫|== ?[^=\\n]+ ?==|黑暗版本|文化影響|影響|主題|寓意|評論|改編|版本差異|版本|相關嘅文|類似故事|寫作批評|語文|醜小鴨英文版|歐詞|睇睇|起源)$[\\s\\S]*?(?=^(?:三隻豬仔|龜兔賽跑|狼來了|小紅帽|糖果屋|醜小鴨|賣火柴嘅細路女|皇帝件新衫|灰姑娘|白雪公主|睡公主|青蛙王子|長髮姑娘|美女與野獸|人魚公主)\\n\\n[^\\n]{25,}|\\Z)"
+      ],
+      "replace": [
+        [
+          "checkcek1",
+          "check"
+        ],
+        [
+          "showsou1",
+          "show"
+        ],
+        [
+          "fit1",
+          "fit"
+        ],
+        [
+          "tei1 si2",
+          "taste"
+        ],
+        [
+          "發出di3 di2聲",
+          "發出「di3 di2」聲"
+        ],
+        [
+          "（(?:粵拼|粵音|粵語|英文|英語|拉丁文|學名|葡文|葡萄牙文|參見英文|又寫|讀音)[：:][^（）\\n]*(?:（[^（）\\n]*）[^（）\\n]*)*）",
+          ""
+        ],
+        [
+          "\\((?:粵拼|英文|英語|學名)[：:][^()\\n]*\\)",
+          ""
+        ],
+        [
+          "[，、]英文：[^（）\\n]*(?=）)",
+          ""
+        ],
+        [
+          "，(?:粵拼|粵音|法文|丹麥文|英文|德文)：[^，。（）\\u4e00-\\u9fff]+(?=，)",
+          ""
+        ],
+        [
+          "[，、](?:德文|英文|法文)：[^，。（）\\u4e00-\\u9fff\\n]+(?=[－—])",
+          ""
+        ],
+        [
+          "（[^（）\\u4e00-\\u9fff\\n]*[A-Za-z][^（）\\u4e00-\\u9fff\\n]*）",
+          ""
+        ],
+        [
+          "(?<=[\\u4e00-\\u9fff\\U00020000-\\U0002ffff」])[a-z]+[1-6](?:\\*[1-6])?(?: [a-z]+[1-6](?:\\*[1-6])?)*",
+          ""
+        ],
+        [
+          "^=+ *([^=\\n]+?) *=+$",
+          "\\1"
+        ],
+        [
+          "(?<=[\\u4e00-\\u9fff]) +(?=[\\u4e00-\\u9fff，。！？、；：「」])|(?<=[，。！？、；：「」]) +(?=[\\u4e00-\\u9fff])",
+          ""
+        ]
+      ],
+      "append": "出處：粵文維基百科（https://zh-yue.wikipedia.org/）嘅條目，用 CC BY-SA 4.0 授權。"
+    },
+    {
+      "id": "yue-zit-jat",
+      "level": "B1",
+      "title": "節日同風俗",
+      "author": "維基百科",
+      "summary": "How Hong Kong and Guangdong keep their festivals, from Chinese New Year, lucky money and the Mid-Autumn Festival to dragon boats, the Cowherd and the Weaver Girl, and the Cheung Chau bun festival.",
+      "url": "https://zh-yue.wikipedia.org/",
+      "license": "CC BY-SA 4.0",
+      "tags": [
+        "culture",
+        "legends",
+        "nonfiction"
+      ],
+      "source": "wikipedia",
+      "site": "zh-yue.wikipedia.org",
+      "full": true,
+      "pages": [
+        "唐人新年",
+        "年獸",
+        "揮春",
+        "利是",
+        "團年飯",
+        "年宵",
+        "盆菜",
+        "中秋",
+        "嫦娥",
+        "端午節",
+        "七姐誕",
+        "牛郎織女",
+        "盂蘭節",
+        "重陽",
+        "冬至",
+        "長洲太平清醮",
+        "天后誕",
+        "打小人",
+        "舞獅",
+        "舞龍",
+        "土地公"
+      ],
+      "drop": [
+        "^俗\\n[\\s\\S]*?(?=^新年日子$)",
+        "^(?:睇埋(?:der)?|註釋?|註|引咗|引述|引用|拎|外拎|連出去|連結|出面網頁|參考|參攷|攷|參考資料|參考文獻|參閱|圖庫|== ?[^=\\n]+ ?==|影響|其他民族相似嘅習俗|同利是相關嘅犯罪|中秋詩詞|各地俗話|文藝|農曆新年|避年|天后廟)$[\\s\\S]*?(?=^(?:唐人新年|年獸|揮春|利是|團年飯|年宵|盆菜|中秋|嫦娥|端午節|七姐誕|牛郎織女|盂蘭節|重陽|冬至|長洲太平清醮|天后誕|打小人|舞獅|舞龍|土地公)\\n\\n[^\\n]{25,}|\\Z)"
+      ],
+      "replace": [
+        [
+          "checkcek1",
+          "check"
+        ],
+        [
+          "showsou1",
+          "show"
+        ],
+        [
+          "fit1",
+          "fit"
+        ],
+        [
+          "tei1 si2",
+          "taste"
+        ],
+        [
+          "發出di3 di2聲",
+          "發出「di3 di2」聲"
+        ],
+        [
+          "（(?:粵拼|粵音|粵語|英文|英語|拉丁文|學名|葡文|葡萄牙文|參見英文|又寫|讀音)[：:][^（）\\n]*(?:（[^（）\\n]*）[^（）\\n]*)*）",
+          ""
+        ],
+        [
+          "\\((?:粵拼|英文|英語|學名)[：:][^()\\n]*\\)",
+          ""
+        ],
+        [
+          "[，、]英文：[^（）\\n]*(?=）)",
+          ""
+        ],
+        [
+          "，(?:粵拼|粵音|法文|丹麥文|英文|德文)：[^，。（）\\u4e00-\\u9fff]+(?=，)",
+          ""
+        ],
+        [
+          "[，、](?:德文|英文|法文)：[^，。（）\\u4e00-\\u9fff\\n]+(?=[－—])",
+          ""
+        ],
+        [
+          "（[^（）\\u4e00-\\u9fff\\n]*[A-Za-z][^（）\\u4e00-\\u9fff\\n]*）",
+          ""
+        ],
+        [
+          "(?<=[\\u4e00-\\u9fff\\U00020000-\\U0002ffff」])[a-z]+[1-6](?:\\*[1-6])?(?: [a-z]+[1-6](?:\\*[1-6])?)*",
+          ""
+        ],
+        [
+          "^=+ *([^=\\n]+?) *=+$",
+          "\\1"
+        ],
+        [
+          "(?<=[\\u4e00-\\u9fff]) +(?=[\\u4e00-\\u9fff，。！？、；：「」])|(?<=[，。！？、；：「」]) +(?=[\\u4e00-\\u9fff])",
+          ""
+        ]
+      ],
+      "append": "出處：粵文維基百科（https://zh-yue.wikipedia.org/）嘅條目，用 CC BY-SA 4.0 授權。"
+    },
+    {
+      "id": "yue-jam-sik",
+      "level": "B1",
+      "title": "飲茶同港式美食",
+      "author": "維基百科",
+      "summary": "Yum cha, dim sum, the cha chaan teng and its milk tea, egg tarts, pineapple buns, street snacks, roast meats and herbal tea: the food of Hong Kong and Canton.",
+      "url": "https://zh-yue.wikipedia.org/",
+      "license": "CC BY-SA 4.0",
+      "tags": [
+        "culture",
+        "nonfiction"
+      ],
+      "source": "wikipedia",
+      "site": "zh-yue.wikipedia.org",
+      "full": true,
+      "pages": [
+        "飲茶",
+        "蝦餃",
+        "燒賣",
+        "叉燒包",
+        "腸粉",
+        "鳳爪",
+        "糯米雞",
+        "馬拉糕",
+        "茶餐廳",
+        "絲襪奶茶",
+        "鴛鴦",
+        "菠蘿包",
+        "菠蘿油",
+        "蛋撻",
+        "西多士",
+        "雞蛋仔",
+        "魚蛋",
+        "車仔麪",
+        "大牌檔",
+        "燒味",
+        "白切雞",
+        "雙皮奶",
+        "豆腐花",
+        "涼茶",
+        "龜苓膏",
+        "月餅"
+      ],
+      "drop": [
+        "^飲品\\n[\\s\\S]*?(?=^早餐、午餐、快餐、常餐、晚餐$)",
+        "^茶餐廳術語\\n[\\s\\S]*?(?=^茶餐廳同香港文化$)",
+        "^(?:睇埋(?:der)?|註釋?|註|引咗|引述|引用|拎|外拎|連出去|連結|出面網頁|參考|參攷|攷|參考資料|參考文獻|參閱|圖庫|== ?[^=\\n]+ ?==|衍生產品|出名茶餐廳|健康飲食|無聊嘢|相關節目|世界各地嘅魚蛋|香港連鎖式涼茶舖／品牌|銷售|一覽)$[\\s\\S]*?(?=^(?:飲茶|蝦餃|燒賣|叉燒包|腸粉|鳳爪|糯米雞|馬拉糕|茶餐廳|絲襪奶茶|鴛鴦|菠蘿包|菠蘿油|蛋撻|西多士|雞蛋仔|魚蛋|車仔麪|大牌檔|燒味|白切雞|雙皮奶|豆腐花|涼茶|龜苓膏|月餅)\\n\\n[^\\n]{25,}|\\Z)"
+      ],
+      "replace": [
+        [
+          "checkcek1",
+          "check"
+        ],
+        [
+          "showsou1",
+          "show"
+        ],
+        [
+          "fit1",
+          "fit"
+        ],
+        [
+          "tei1 si2",
+          "taste"
+        ],
+        [
+          "發出di3 di2聲",
+          "發出「di3 di2」聲"
+        ],
+        [
+          "（(?:粵拼|粵音|粵語|英文|英語|拉丁文|學名|葡文|葡萄牙文|參見英文|又寫|讀音)[：:][^（）\\n]*(?:（[^（）\\n]*）[^（）\\n]*)*）",
+          ""
+        ],
+        [
+          "\\((?:粵拼|英文|英語|學名)[：:][^()\\n]*\\)",
+          ""
+        ],
+        [
+          "[，、]英文：[^（）\\n]*(?=）)",
+          ""
+        ],
+        [
+          "，(?:粵拼|粵音|法文|丹麥文|英文|德文)：[^，。（）\\u4e00-\\u9fff]+(?=，)",
+          ""
+        ],
+        [
+          "[，、](?:德文|英文|法文)：[^，。（）\\u4e00-\\u9fff\\n]+(?=[－—])",
+          ""
+        ],
+        [
+          "（[^（）\\u4e00-\\u9fff\\n]*[A-Za-z][^（）\\u4e00-\\u9fff\\n]*）",
+          ""
+        ],
+        [
+          "(?<=[\\u4e00-\\u9fff\\U00020000-\\U0002ffff」])[a-z]+[1-6](?:\\*[1-6])?(?: [a-z]+[1-6](?:\\*[1-6])?)*",
+          ""
+        ],
+        [
+          "^=+ *([^=\\n]+?) *=+$",
+          "\\1"
+        ],
+        [
+          "(?<=[\\u4e00-\\u9fff]) +(?=[\\u4e00-\\u9fff，。！？、；：「」])|(?<=[，。！？、；：「」]) +(?=[\\u4e00-\\u9fff])",
+          ""
+        ]
+      ],
+      "append": "出處：粵文維基百科（https://zh-yue.wikipedia.org/）嘅條目，用 CC BY-SA 4.0 授權。"
+    },
+    {
+      "id": "yue-dung-mat",
+      "level": "B2",
+      "title": "貓、狗同其他動物",
+      "author": "維基百科",
+      "summary": "Encyclopedia articles on cats, dogs, tigers, lions, zebras, penguins and Hong Kong's Chinese white dolphin.",
+      "url": "https://zh-yue.wikipedia.org/",
+      "license": "CC BY-SA 4.0",
+      "tags": [
+        "animals",
+        "nature",
+        "nonfiction"
+      ],
+      "source": "wikipedia",
+      "site": "zh-yue.wikipedia.org",
+      "full": true,
+      "pages": [
+        "貓",
+        "狗",
+        "老虎",
+        "獅子",
+        "斑馬",
+        "企鵝",
+        "中華白海豚"
+      ],
+      "drop": [
+        "^嗌法\\n[\\s\\S]*?(?=^身體結構$)",
+        "^ ?Info：.*\\n",
+        "^分類\\n\\n企鵝目[\\s\\S]*?(?=^中華白海豚\\n)",
+        "^種嘅劃分\\n[\\s\\S]*?(?=^身體特徵$)",
+        "（domestic dog[^）]*）",
+        "^(?:睇埋(?:der)?|註釋?|註|引咗|引述|引用|拎|外拎|連出去|連結|出面網頁|參考|參攷|攷|參考資料|參考文獻|參閱|圖庫|== ?[^=\\n]+ ?==|狗形象嘅衍生作品|科技|亞種|相|常見嘅貓品種|廣州話詞彙)$[\\s\\S]*?(?=^(?:貓|狗|老虎|獅子|斑馬|企鵝|中華白海豚)\\n\\n[^\\n]{25,}|\\Z)"
+      ],
+      "replace": [
+        [
+          "checkcek1",
+          "check"
+        ],
+        [
+          "showsou1",
+          "show"
+        ],
+        [
+          "fit1",
+          "fit"
+        ],
+        [
+          "tei1 si2",
+          "taste"
+        ],
+        [
+          "發出di3 di2聲",
+          "發出「di3 di2」聲"
+        ],
+        [
+          "（(?:粵拼|粵音|粵語|英文|英語|拉丁文|學名|葡文|葡萄牙文|參見英文|又寫|讀音)[：:][^（）\\n]*(?:（[^（）\\n]*）[^（）\\n]*)*）",
+          ""
+        ],
+        [
+          "\\((?:粵拼|英文|英語|學名)[：:][^()\\n]*\\)",
+          ""
+        ],
+        [
+          "[，、]英文：[^（）\\n]*(?=）)",
+          ""
+        ],
+        [
+          "，(?:粵拼|粵音|法文|丹麥文|英文|德文)：[^，。（）\\u4e00-\\u9fff]+(?=，)",
+          ""
+        ],
+        [
+          "[，、](?:德文|英文|法文)：[^，。（）\\u4e00-\\u9fff\\n]+(?=[－—])",
+          ""
+        ],
+        [
+          "（[^（）\\u4e00-\\u9fff\\n]*[A-Za-z][^（）\\u4e00-\\u9fff\\n]*）",
+          ""
+        ],
+        [
+          "(?<=[\\u4e00-\\u9fff\\U00020000-\\U0002ffff」])[a-z]+[1-6](?:\\*[1-6])?(?: [a-z]+[1-6](?:\\*[1-6])?)*",
+          ""
+        ],
+        [
+          "^=+ *([^=\\n]+?) *=+$",
+          "\\1"
+        ],
+        [
+          "(?<=[\\u4e00-\\u9fff]) +(?=[\\u4e00-\\u9fff，。！？、；：「」])|(?<=[，。！？、；：「」]) +(?=[\\u4e00-\\u9fff])",
+          ""
+        ]
+      ],
+      "append": "出處：粵文維基百科（https://zh-yue.wikipedia.org/）嘅條目，用 CC BY-SA 4.0 授權。"
+    },
+    {
+      "id": "yue-hoeng-gong",
+      "level": "B2",
+      "title": "香港：地方同文化",
+      "author": "維基百科",
+      "summary": "Hong Kong's geography, Victoria Harbour, the Kowloon Walled City, the old Kai Tak airport, and the city's culture from cha chaan tengs to Cantopop and kung fu films.",
+      "url": "https://zh-yue.wikipedia.org/",
+      "license": "CC BY-SA 4.0",
+      "tags": [
+        "culture",
+        "travel",
+        "nonfiction"
+      ],
+      "source": "wikipedia",
+      "site": "zh-yue.wikipedia.org",
+      "full": true,
+      "pages": [
+        "香港地理",
+        "維多利亞港",
+        "九龍城寨",
+        "啟德機場",
+        "香港文化"
+      ],
+      "drop": [
+        "^統計資料\\n[\\s\\S]*?(?=^歷史$)",
+        "^\\S{1,6}道 [A-Z][^\\n]*\\n?",
+        "^(?:睇埋(?:der)?|註釋?|註|引咗|引述|引用|拎|外拎|連出去|連結|出面網頁|參考|參攷|攷|參考資料|參考文獻|參閱|圖庫|== ?[^=\\n]+ ?==|註釋同埋資料來源)$[\\s\\S]*?(?=^(?:香港地理|維多利亞港|九龍城寨|啟德機場|香港文化)\\n\\n[^\\n]{25,}|\\Z)"
+      ],
+      "replace": [
+        [
+          "checkcek1",
+          "check"
+        ],
+        [
+          "showsou1",
+          "show"
+        ],
+        [
+          "fit1",
+          "fit"
+        ],
+        [
+          "tei1 si2",
+          "taste"
+        ],
+        [
+          "發出di3 di2聲",
+          "發出「di3 di2」聲"
+        ],
+        [
+          "（(?:粵拼|粵音|粵語|英文|英語|拉丁文|學名|葡文|葡萄牙文|參見英文|又寫|讀音)[：:][^（）\\n]*(?:（[^（）\\n]*）[^（）\\n]*)*）",
+          ""
+        ],
+        [
+          "\\((?:粵拼|英文|英語|學名)[：:][^()\\n]*\\)",
+          ""
+        ],
+        [
+          "[，、]英文：[^（）\\n]*(?=）)",
+          ""
+        ],
+        [
+          "，(?:粵拼|粵音|法文|丹麥文|英文|德文)：[^，。（）\\u4e00-\\u9fff]+(?=，)",
+          ""
+        ],
+        [
+          "[，、](?:德文|英文|法文)：[^，。（）\\u4e00-\\u9fff\\n]+(?=[－—])",
+          ""
+        ],
+        [
+          "（[^（）\\u4e00-\\u9fff\\n]*[A-Za-z][^（）\\u4e00-\\u9fff\\n]*）",
+          ""
+        ],
+        [
+          "(?<=[\\u4e00-\\u9fff\\U00020000-\\U0002ffff」])[a-z]+[1-6](?:\\*[1-6])?(?: [a-z]+[1-6](?:\\*[1-6])?)*",
+          ""
+        ],
+        [
+          "^=+ *([^=\\n]+?) *=+$",
+          "\\1"
+        ],
+        [
+          "(?<=[\\u4e00-\\u9fff]) +(?=[\\u4e00-\\u9fff，。！？、；：「」])|(?<=[，。！？、；：「」]) +(?=[\\u4e00-\\u9fff])",
+          ""
+        ]
+      ],
+      "append": "出處：粵文維基百科（https://zh-yue.wikipedia.org/）嘅條目，用 CC BY-SA 4.0 授權。"
+    },
+    {
+      "id": "yue-ling-naam",
+      "level": "C1",
+      "title": "嶺南文化",
+      "author": "維基百科",
+      "summary": "The culture of the Lingnan region south of the Five Ridges: Cantonese language, architecture, art, crafts, music, opera, literature and food.",
+      "url": "https://zh-yue.wikipedia.org/",
+      "license": "CC BY-SA 4.0",
+      "tags": [
+        "culture",
+        "history",
+        "nonfiction"
+      ],
+      "source": "wikipedia",
+      "site": "zh-yue.wikipedia.org",
+      "full": true,
+      "pages": [
+        "嶺南文化",
+        "廣州話",
+        "南音",
+        "嶺南畫派",
+        "廣彩"
+      ],
+      "drop": [
+        "^[a-z0-9 ,.]+\\n",
+        "^聲韻調\\n[\\s\\S]*?(?=^詞彙$)",
+        "^嗌法\\n[\\s\\S]*?(?=^藝術特性$)",
+        "^(?:睇埋(?:der)?|註釋?|註|引咗|引述|引用|拎|外拎|連出去|連結|出面網頁|參考|參攷|攷|參考資料|參考文獻|參閱|圖庫|== ?[^=\\n]+ ?==|著名曲目|廣彩作品)$[\\s\\S]*?(?=^(?:嶺南文化|廣州話|南音|嶺南畫派|廣彩)\\n\\n[^\\n]{25,}|\\Z)"
+      ],
+      "replace": [
+        [
+          "checkcek1",
+          "check"
+        ],
+        [
+          "showsou1",
+          "show"
+        ],
+        [
+          "fit1",
+          "fit"
+        ],
+        [
+          "tei1 si2",
+          "taste"
+        ],
+        [
+          "發出di3 di2聲",
+          "發出「di3 di2」聲"
+        ],
+        [
+          "（(?:粵拼|粵音|粵語|英文|英語|拉丁文|學名|葡文|葡萄牙文|參見英文|又寫|讀音)[：:][^（）\\n]*(?:（[^（）\\n]*）[^（）\\n]*)*）",
+          ""
+        ],
+        [
+          "\\((?:粵拼|英文|英語|學名)[：:][^()\\n]*\\)",
+          ""
+        ],
+        [
+          "[，、]英文：[^（）\\n]*(?=）)",
+          ""
+        ],
+        [
+          "，(?:粵拼|粵音|法文|丹麥文|英文|德文)：[^，。（）\\u4e00-\\u9fff]+(?=，)",
+          ""
+        ],
+        [
+          "[，、](?:德文|英文|法文)：[^，。（）\\u4e00-\\u9fff\\n]+(?=[－—])",
+          ""
+        ],
+        [
+          "（[^（）\\u4e00-\\u9fff\\n]*[A-Za-z][^（）\\u4e00-\\u9fff\\n]*）",
+          ""
+        ],
+        [
+          "(?<=[\\u4e00-\\u9fff\\U00020000-\\U0002ffff」])[a-z]+[1-6](?:\\*[1-6])?(?: [a-z]+[1-6](?:\\*[1-6])?)*",
+          ""
+        ],
+        [
+          "^=+ *([^=\\n]+?) *=+$",
+          "\\1"
+        ],
+        [
+          "(?<=[\\u4e00-\\u9fff]) +(?=[\\u4e00-\\u9fff，。！？、；：「」])|(?<=[，。！？、；：「」]) +(?=[\\u4e00-\\u9fff])",
+          ""
+        ]
+      ],
+      "append": "出處：粵文維基百科（https://zh-yue.wikipedia.org/）嘅條目，用 CC BY-SA 4.0 授權。"
+    },
+    {
+      "id": "yue-hoeng-gong-si",
+      "level": "C1",
+      "title": "香港史",
+      "author": "維基百科",
+      "summary": "The history of Hong Kong from the Stone Age through the imperial dynasties to the colonial city.",
+      "url": "https://zh-yue.wikipedia.org/",
+      "license": "CC BY-SA 4.0",
+      "tags": [
+        "history",
+        "nonfiction"
+      ],
+      "source": "wikipedia",
+      "site": "zh-yue.wikipedia.org",
+      "full": true,
+      "pages": [
+        "香港史"
+      ],
+      "drop": [
+        "^(?:睇埋(?:der)?|註釋?|註|引咗|引述|引用|拎|外拎|連出去|連結|出面網頁|參考|參攷|攷|參考資料|參考文獻|參閱|圖庫|== ?[^=\\n]+ ?==)$[\\s\\S]*?(?=^(?:香港史)\\n\\n[^\\n]{25,}|\\Z)"
+      ],
+      "replace": [
+        [
+          "checkcek1",
+          "check"
+        ],
+        [
+          "showsou1",
+          "show"
+        ],
+        [
+          "fit1",
+          "fit"
+        ],
+        [
+          "tei1 si2",
+          "taste"
+        ],
+        [
+          "發出di3 di2聲",
+          "發出「di3 di2」聲"
+        ],
+        [
+          "（(?:粵拼|粵音|粵語|英文|英語|拉丁文|學名|葡文|葡萄牙文|參見英文|又寫|讀音)[：:][^（）\\n]*(?:（[^（）\\n]*）[^（）\\n]*)*）",
+          ""
+        ],
+        [
+          "\\((?:粵拼|英文|英語|學名)[：:][^()\\n]*\\)",
+          ""
+        ],
+        [
+          "[，、]英文：[^（）\\n]*(?=）)",
+          ""
+        ],
+        [
+          "，(?:粵拼|粵音|法文|丹麥文|英文|德文)：[^，。（）\\u4e00-\\u9fff]+(?=，)",
+          ""
+        ],
+        [
+          "[，、](?:德文|英文|法文)：[^，。（）\\u4e00-\\u9fff\\n]+(?=[－—])",
+          ""
+        ],
+        [
+          "（[^（）\\u4e00-\\u9fff\\n]*[A-Za-z][^（）\\u4e00-\\u9fff\\n]*）",
+          ""
+        ],
+        [
+          "(?<=[\\u4e00-\\u9fff\\U00020000-\\U0002ffff」])[a-z]+[1-6](?:\\*[1-6])?(?: [a-z]+[1-6](?:\\*[1-6])?)*",
+          ""
+        ],
+        [
+          "^=+ *([^=\\n]+?) *=+$",
+          "\\1"
+        ],
+        [
+          "(?<=[\\u4e00-\\u9fff]) +(?=[\\u4e00-\\u9fff，。！？、；：「」])|(?<=[，。！？、；：「」]) +(?=[\\u4e00-\\u9fff])",
+          ""
+        ]
+      ],
+      "append": "出處：粵文維基百科（https://zh-yue.wikipedia.org/）嘅條目，用 CC BY-SA 4.0 授權。"
+    },
+    {
+      "id": "yue-zuk-waa-1",
+      "level": "C2",
+      "title": "俗話傾談（卷一至卷三）",
+      "author": "邵彬儒",
+      "summary": "The first half of Shao Binru's 1870 collection of moral tales, one of the earliest books written in Cantonese: family quarrels, misers, gamblers and filial daughters-in-law, with lively Cantonese dialogue.",
+      "url": "https://zh.wikisource.org/wiki/俗話傾談",
+      "license": "Public domain",
+      "tags": [
+        "short stories",
+        "classic"
+      ],
+      "source": "wikisource",
+      "site": "zh.wikisource.org",
+      "pages": [
+        "俗話傾談/卷1",
+        "俗話傾談/卷2",
+        "俗話傾談/卷3"
+      ],
+      "drop": [
+        "^此清朝作品在全世界都属于公有领域.*\\n?",
+        "^Public domainPublic domainfalsefalse\\n?"
+      ],
+      "replace": [
+        [
+          "^卷1$",
+          "卷一"
+        ],
+        [
+          "^卷2$",
+          "卷二"
+        ],
+        [
+          "^卷3$",
+          "卷三"
+        ],
+        [
+          "^卷4$",
+          "卷四"
+        ],
+        [
+          "^卷5$",
+          "卷五"
+        ],
+        [
+          "^卷6$",
+          "卷六"
+        ]
+      ],
+      "append": "出處：維基文庫（https://zh.wikisource.org/wiki/俗話傾談），公有領域作品。"
+    },
+    {
+      "id": "yue-zuk-waa-2",
+      "level": "C2",
+      "title": "俗話傾談（卷四至卷六）",
+      "author": "邵彬儒",
+      "summary": "The second half of Shao Binru's 1870 Cantonese tales: ghosts in a melon shed, a spirit's journey through hell, a shrewish wife and a good scholar, told to teach right living.",
+      "url": "https://zh.wikisource.org/wiki/俗話傾談",
+      "license": "Public domain",
+      "tags": [
+        "short stories",
+        "classic"
+      ],
+      "source": "wikisource",
+      "site": "zh.wikisource.org",
+      "pages": [
+        "俗話傾談/卷4",
+        "俗話傾談/卷5",
+        "俗話傾談/卷6"
+      ],
+      "drop": [
+        "^此清朝作品在全世界都属于公有领域.*\\n?",
+        "^Public domainPublic domainfalsefalse\\n?"
+      ],
+      "replace": [
+        [
+          "^卷1$",
+          "卷一"
+        ],
+        [
+          "^卷2$",
+          "卷二"
+        ],
+        [
+          "^卷3$",
+          "卷三"
+        ],
+        [
+          "^卷4$",
+          "卷四"
+        ],
+        [
+          "^卷5$",
+          "卷五"
+        ],
+        [
+          "^卷6$",
+          "卷六"
+        ]
+      ],
+      "append": "出處：維基文庫（https://zh.wikisource.org/wiki/俗話傾談），公有領域作品。"
+    },
+    {
+      "id": "yue-jyut-au",
+      "level": "C2",
+      "title": "粵謳",
+      "author": "招子庸",
+      "summary": "Songs of love and parting from Zhao Ziyong's 1828 Cantonese Love-Songs, the classic of Cantonese folk poetry.",
+      "url": "https://zh.wikisource.org/wiki/粵謳",
+      "license": "Public domain",
+      "tags": [
+        "poetry",
+        "classic"
+      ],
+      "source": "wikisource",
+      "site": "zh.wikisource.org",
+      "pages": [
+        "粵謳"
+      ],
+      "to": "^累世$",
+      "append": "出處：維基文庫（https://zh.wikisource.org/wiki/粵謳），公有領域作品。"
+    }
+  ]
+}
