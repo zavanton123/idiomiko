@@ -1,0 +1,431 @@
+{
+  "language": "th",
+  "books": [
+    {
+      "id": "th-nithan-farang",
+      "level": "B1",
+      "title": "นิทานจากแดนไกล",
+      "author": "วิกิซอร์ซ (แปล)",
+      "summary": "Five classic European fairy tales in a Thai translation: the Frog Prince, Beauty and the Beast, Cinderella, Aladdin and Beatrix Potter's Mr. Jeremy Fisher.",
+      "url": "https://th.wikisource.org/wiki/วิกิซอร์ซ:งานแปล",
+      "license": "CC BY-SA 4.0",
+      "tags": [
+        "fairy tales",
+        "children",
+        "classic"
+      ],
+      "source": "wikisource",
+      "headings": false,
+      "pages": [
+        "งานแปล:เจ้าชายกบ",
+        "งานแปล:โฉมงามกับอสูร",
+        "งานแปล:ซินเดอเรลลา หรือรองเท้าแก้วใบน้อย",
+        "งานแปล:อะลาดินกับตะเกียงวิเศษ",
+        "งานแปล:เรื่องคุณเจเรมีนักตกปลา"
+      ],
+      "append": "ที่มา: งานแปลของวิกิซอร์ซ (https://th.wikisource.org) สัญญาอนุญาต CC BY-SA 4.0",
+      "drop": [
+        "^บรรณานุกรม\\n\\n[^\\n]*\\n\\n[\\s ]*งานนี้เป็นงานแปล[^\\n]*\\n?"
+      ],
+      "replace": [
+        [
+          "^ซินเดอเรลลา\\n\\nหรือ\\n\\nรองเท้าแก้วใบน้อย$",
+          "ซินเดอเรลลา หรือรองเท้าแก้วใบน้อย"
+        ],
+        [
+          "^อ ะ ล า ดิ น\\n\\nกั บ ต ะ เ กี ย ง วิ เ ศ ษ$",
+          "อะลาดินกับตะเกียงวิเศษ"
+        ],
+        [
+          "^เรื่องคุณ\\n\\nเจเรมีนักตกปลา\\n\\nโดย\\n\\n(?:.*\\n)*?บี\\. ลูกพี่ลูกน้อง$",
+          "เรื่องคุณเจเรมีนักตกปลา"
+        ],
+        [
+          "สิ่งของมากมี\\n\\nที่พวกตน",
+          "สิ่งของมากมีที่พวกตน"
+        ]
+      ]
+    },
+    {
+      "id": "th-ahan-lae-thetsakan",
+      "level": "B1",
+      "title": "อาหารและเทศกาลไทย",
+      "author": "วิกิพีเดีย",
+      "summary": "Short encyclopedia reads on Thai food, festivals, customs and games, from tom yum and mango sticky rice to Songkran, Loy Krathong and Muay Thai.",
+      "url": "https://th.wikipedia.org/wiki/อาหารไทย",
+      "license": "CC BY-SA 4.0",
+      "tags": [
+        "culture",
+        "nonfiction"
+      ],
+      "source": "wikipedia",
+      "pages": [
+        "อาหารไทย",
+        "ต้มยำ",
+        "ต้มข่าไก่",
+        "แกงเขียวหวาน",
+        "แกงมัสมั่น",
+        "ส้มตำ",
+        "ก๋วยเตี๋ยว",
+        "ข้าวผัด",
+        "ข้าวเหนียว",
+        "ข้าวเหนียวมะม่วง",
+        "ทุเรียน",
+        "มะม่วง",
+        "สงกรานต์ในประเทศไทย",
+        "วันลอยกระทง",
+        "เทศกาลกินเจ",
+        "ผีตาโขน",
+        "บุญบั้งไฟ",
+        "การไหว้",
+        "พิธีไหว้ครู",
+        "ศาลพระภูมิ",
+        "การนวดแผนไทย",
+        "มวยไทย",
+        "หมากรุกไทย",
+        "รถตุ๊ก ๆ"
+      ],
+      "append": "ที่มา: วิกิพีเดีย สารานุกรมเสรี (https://th.wikipedia.org) สัญญาอนุญาต CC BY-SA 4.0",
+      "drop": [
+        " ?\\((?!https?:)[^()\\n]*[A-Za-z㐀-鿿ऀ-ॿက-႟][^()\\n]*\\)"
+      ]
+    },
+    {
+      "id": "th-mueang-thai",
+      "level": "B2",
+      "title": "เมืองไทย",
+      "author": "วิกิพีเดีย",
+      "summary": "Encyclopedia reads on Thailand: its regions, cities and islands, rivers and parks, the old kingdoms and their kings, its language, script and animals.",
+      "url": "https://th.wikipedia.org/wiki/ประเทศไทย",
+      "license": "CC BY-SA 4.0",
+      "tags": [
+        "culture",
+        "history",
+        "nature",
+        "travel",
+        "nonfiction"
+      ],
+      "source": "wikipedia",
+      "pages": [
+        "ประเทศไทย",
+        "กรุงเทพมหานคร",
+        "วัดพระศรีรัตนศาสดาราม",
+        "วัดอรุณราชวรารามราชวรมหาวิหาร",
+        "วัดพระเชตุพนวิมลมังคลารามราชวรมหาวิหาร",
+        "แม่น้ำเจ้าพระยา",
+        "ตลาดน้ำดำเนินสะดวก",
+        "จังหวัดเชียงใหม่",
+        "ดอยอินทนนท์",
+        "อุทยานแห่งชาติเขาใหญ่",
+        "จังหวัดภูเก็ต",
+        "เกาะสมุย",
+        "ทะเลอันดามัน",
+        "อาณาจักรสุโขทัย",
+        "พ่อขุนรามคำแหงมหาราช",
+        "อาณาจักรอยุธยา",
+        "สมเด็จพระนเรศวรมหาราช",
+        "สมเด็จพระเจ้ากรุงธนบุรี",
+        "ภาษาไทย",
+        "อักษรไทย",
+        "ช้างเผือก",
+        "นกเงือก",
+        "วิเชียรมาศ"
+      ],
+      "append": "ที่มา: วิกิพีเดีย สารานุกรมเสรี (https://th.wikipedia.org) สัญญาอนุญาต CC BY-SA 4.0",
+      "drop": [
+        " ?\\((?!https?:)[^()\\n]*[A-Za-z㐀-鿿ऀ-ॿက-႟][^()\\n]*\\)"
+      ]
+    },
+    {
+      "id": "th-wannakhadi-thai",
+      "level": "B2",
+      "title": "วรรณคดีและศิลปะไทย",
+      "author": "วิกิพีเดีย",
+      "summary": "Encyclopedia reads on Thai literature and the performing arts: Sunthorn Phu and Phra Aphai Mani, Khun Chang Khun Phaen, the Ramakien, folk tales, khon, shadow puppets and Thai music.",
+      "url": "https://th.wikipedia.org/wiki/วรรณคดีไทย",
+      "license": "CC BY-SA 4.0",
+      "tags": [
+        "culture",
+        "legends",
+        "nonfiction"
+      ],
+      "source": "wikipedia",
+      "pages": [
+        "พระสุนทรโวหาร (ภู่)",
+        "พระอภัยมณี",
+        "ขุนช้างขุนแผน",
+        "รามเกียรติ์",
+        "อิเหนา",
+        "สามก๊ก",
+        "ราชาธิราช",
+        "สังข์ทอง",
+        "ศรีธนญชัย",
+        "ไชยเชษฐ์",
+        "ท้าวแสนปม",
+        "ผาแดงนางไอ่",
+        "ปลาบู่ทอง",
+        "พระมหาชนก",
+        "ข้างหลังภาพ",
+        "สี่แผ่นดิน",
+        "โขน",
+        "หนังตะลุง",
+        "ลิเก",
+        "ลำตัด",
+        "ดนตรีไทย",
+        "แคน",
+        "เพลงลูกทุ่ง"
+      ],
+      "append": "ที่มา: วิกิพีเดีย สารานุกรมเสรี (https://th.wikipedia.org) สัญญาอนุญาต CC BY-SA 4.0",
+      "drop": [
+        " ?\\((?!https?:)[^()\\n]*[A-Za-z㐀-鿿ऀ-ॿက-႟][^()\\n]*\\)"
+      ]
+    },
+    {
+      "id": "th-kaidan",
+      "level": "B2",
+      "title": "ไคดัง: เรื่องผีญี่ปุ่น",
+      "author": "ลัฟคาดิโอ เฮิร์น",
+      "summary": "Eight Japanese ghost stories from Lafcadio Hearn's Kwaidan in a Thai translation, among them the snow woman Yuki-Onna, the faceless Mujina and the mandarin ducks.",
+      "url": "https://th.wikisource.org/wiki/งานแปล:ไคดัง: เรื่องเล่าขานและการศึกษาเกี่ยวกับสิ่งประหลาด",
+      "license": "CC BY-SA 4.0",
+      "tags": [
+        "short stories",
+        "legends",
+        "classic"
+      ],
+      "source": "wikisource",
+      "headings": false,
+      "pages": [
+        "งานแปล:ไคดัง: เรื่องเล่าขานและการศึกษาเกี่ยวกับสิ่งประหลาด/บทที่ 2",
+        "งานแปล:ไคดัง: เรื่องเล่าขานและการศึกษาเกี่ยวกับสิ่งประหลาด/บทที่ 6",
+        "งานแปล:ไคดัง: เรื่องเล่าขานและการศึกษาเกี่ยวกับสิ่งประหลาด/บทที่ 8",
+        "งานแปล:ไคดัง: เรื่องเล่าขานและการศึกษาเกี่ยวกับสิ่งประหลาด/บทที่ 10",
+        "งานแปล:ไคดัง: เรื่องเล่าขานและการศึกษาเกี่ยวกับสิ่งประหลาด/บทที่ 11",
+        "งานแปล:ไคดัง: เรื่องเล่าขานและการศึกษาเกี่ยวกับสิ่งประหลาด/บทที่ 12",
+        "งานแปล:ไคดัง: เรื่องเล่าขานและการศึกษาเกี่ยวกับสิ่งประหลาด/บทที่ 13",
+        "งานแปล:ไคดัง: เรื่องเล่าขานและการศึกษาเกี่ยวกับสิ่งประหลาด/บทที่ 15"
+      ],
+      "append": "ที่มา: งานแปลของวิกิซอร์ซ (https://th.wikisource.org) สัญญาอนุญาต CC BY-SA 4.0",
+      "drop": [
+        "^✿+\\n"
+      ],
+      "replace": [
+        [
+          "^ว่าด้วย\\n\\nคันฉ่อง\\n\\nกับ\\n\\nระฆัง$",
+          "ว่าด้วยคันฉ่องกับระฆัง"
+        ],
+        [
+          "^ความลับ\\n\\nดับสูญ$",
+          "ความลับดับสูญ"
+        ],
+        [
+          "^เรื่อง\\n\\nอาโอ-\\n\\nยางิ$",
+          "เรื่องอาโอยางิ"
+        ],
+        [
+          "^ซากูระ\\n\\nวันที่\\n\\n16$",
+          "ซากูระวันที่ 16"
+        ]
+      ]
+    },
+    {
+      "id": "th-nithan-wetan",
+      "level": "C1",
+      "title": "นิทานเวตาล",
+      "author": "น.ม.ส. (กรมหมื่นพิทยาลงกรณ์)",
+      "summary": "King Vikramaditya carries a riddling corpse-spirit through the night, and the vetala tells him ten tales of love, magic and cunning; a 1918 Thai classic retold from the Sanskrit cycle.",
+      "url": "https://th.wikisource.org/wiki/นิทานเวตาล",
+      "license": "Public domain",
+      "tags": [
+        "fairy tales",
+        "legends",
+        "classic"
+      ],
+      "source": "wikisource",
+      "pages": [
+        "นิทานเวตาล/ต้นเรื่อง",
+        "นิทานเวตาล/เรื่องที่ 1",
+        "นิทานเวตาล เรื่องที่ ๒",
+        "นิทานเวตาล เรื่องที่ ๓",
+        "นิทานเวตาล เรื่องที่ ๔",
+        "นิทานเวตาล เรื่องที่ ๕",
+        "นิทานเวตาล เรื่องที่ ๖",
+        "นิทานเวตาล เรื่องที่ ๗",
+        "นิทานเวตาล/เรื่องที่ 8",
+        "นิทานเวตาล/เรื่องที่ 9",
+        "นิทานเวตาล/เรื่องที่ 10",
+        "นิทานเวตาล/ปลายเรื่อง"
+      ],
+      "replace": [
+        [
+          "\\Aต้นเรื่อง\\n\\nนิทานเวตาล\\n\\nต้นเรื่อง",
+          "ต้นเรื่อง"
+        ],
+        [
+          "^เรื่องที่ 1$",
+          "เรื่องที่ ๑"
+        ],
+        [
+          "^นิทานเวตาล เรื่องที่ (\\S+)$",
+          "เรื่องที่ \\1"
+        ],
+        [
+          "^เรื่องที่ \\d+\\n\\nนิทานเวตาลเรื่องที่ (\\S+)$",
+          "เรื่องที่ \\1"
+        ],
+        [
+          "^๏\\n\\n",
+          "๏ "
+        ],
+        [
+          "^ปลายเรื่อง\\n\\n[^\\n]+\\n\\n[^\\n]+\\n\\n(?=ปลายเรื่อง\\n)",
+          ""
+        ],
+        [
+          "^([^\\n]{40,})\\n\\n([^\\n]*\\n\\n)?(?=\\1)",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": "th-tamnan-mahori",
+      "level": "C1",
+      "title": "ตำนานเครื่องมโหรีปี่พาทย์",
+      "author": "สมเด็จฯ กรมพระยาดำรงราชานุภาพ",
+      "summary": "Prince Damrong's short history of Thai musical instruments and ensembles, from their Indian roots to the mahori, piphat and the khaen.",
+      "url": "https://th.wikisource.org/wiki/ตำนานเครื่องมโหรีปี่พาทย์",
+      "license": "Public domain",
+      "tags": [
+        "culture",
+        "history",
+        "nonfiction"
+      ],
+      "source": "wikisource",
+      "headings": false,
+      "pages": [
+        "ตำนานเครื่องมโหรีปี่พาทย์/เรื่อง"
+      ],
+      "from": "^ตำนานเครื่องมะโหรีปี่พาทย์\\n\\nต้นตำราเครื่องสังคีต\\n\\nเครื่องดีดสี"
+    },
+    {
+      "id": "th-ratchathut",
+      "level": "C1",
+      "title": "อธิบายเรื่องราชทูตไทยไปยุโรป",
+      "author": "สมเด็จฯ กรมพระยาดำรงราชานุภาพ",
+      "summary": "Prince Damrong tells the story of Siam's embassies to Europe, from King Narai's envoys at the court of Louis XIV to the mission to Queen Victoria in 1857.",
+      "url": "https://th.wikisource.org/wiki/อธิบายเรื่องราชทูตไทยไปยุโรป",
+      "license": "Public domain",
+      "tags": [
+        "history",
+        "travel",
+        "nonfiction"
+      ],
+      "source": "wikisource",
+      "headings": false,
+      "pages": [
+        "อธิบายเรื่องราชทูตไทยไปยุโรป"
+      ],
+      "to": "^เชิงอรรถ$"
+    },
+    {
+      "id": "th-tamnan-sam-kok",
+      "level": "C1",
+      "title": "ตำนานหนังสือสามก๊ก",
+      "author": "สมเด็จฯ กรมพระยาดำรงราชานุภาพ",
+      "summary": "Prince Damrong's 1928 history of the Romance of the Three Kingdoms and the other Chinese historical novels that were translated into Thai.",
+      "url": "https://th.wikisource.org/wiki/ตำนานหนังสือสามก๊ก",
+      "license": "Public domain",
+      "tags": [
+        "history",
+        "culture",
+        "nonfiction"
+      ],
+      "source": "wikisource",
+      "headings": false,
+      "pages": [
+        "ตำนานหนังสือสามก๊ก"
+      ],
+      "from": "^ตำนานหนังสือสามก๊ก\\n\\n๑ ว่าด้วยหนังสือสามก๊ก",
+      "to": "^๗ รูปภาพสามก๊ก$",
+      "replace": [
+        [
+          "^([๐-๙]+)(?=แปลเปน)",
+          "\\1 "
+        ]
+      ]
+    },
+    {
+      "id": "th-nirat-sunthon-phu",
+      "level": "C2",
+      "title": "นิราศสุนทรภู่",
+      "author": "สุนทรภู่",
+      "summary": "Two travel poems by Sunthorn Phu, Thailand's best-loved poet: the journey to Klaeng (1807) and the boat trip to the Golden Mount of Ayutthaya (1828).",
+      "url": "https://th.wikisource.org/wiki/นิราศภูเขาทอง",
+      "license": "Public domain",
+      "tags": [
+        "poetry",
+        "travel",
+        "classic"
+      ],
+      "source": "wikisource",
+      "tables": true,
+      "pages": [
+        "นิราศเมืองแกลง",
+        "นิราศภูเขาทอง"
+      ],
+      "replace": [
+        [
+          "^๏\\n\\n",
+          "๏ "
+        ]
+      ]
+    },
+    {
+      "id": "th-rachathirat",
+      "level": "C2",
+      "title": "ราชาธิราช",
+      "author": "เจ้าพระยาพระคลัง (หน) และคณะ",
+      "summary": "The opening of Rachathirat, the Mon royal chronicle translated into Thai in 1785: how a merchant's son became King Wareru of Martaban and how his heirs fought over the Mon throne.",
+      "url": "https://th.wikisource.org/wiki/ราชาธิราช",
+      "license": "Public domain",
+      "tags": [
+        "history",
+        "novel",
+        "classic"
+      ],
+      "source": "wikisource",
+      "headings": false,
+      "pages": [
+        "ราชาธิราช"
+      ],
+      "from": "^ราชาธิราช\\n\\nศุภมัศดุ",
+      "to": "^ศักราชได้ ๗๒๐ ปี"
+    },
+    {
+      "id": "th-sam-kok",
+      "level": "C2",
+      "title": "สามก๊ก",
+      "author": "เจ้าพระยาพระคลัง (หน) และคณะ",
+      "summary": "The first chapters of the classic Thai translation of the Romance of the Three Kingdoms (about 1802): the Yellow Turbans rise and Liu Bei, Guan Yu and Zhang Fei swear brotherhood.",
+      "url": "https://th.wikisource.org/wiki/สามก๊ก",
+      "license": "Public domain",
+      "tags": [
+        "novel",
+        "history",
+        "classic"
+      ],
+      "source": "wikisource",
+      "headings": false,
+      "pages": [
+        "สามก๊ก/เล่ม 1/ตอนที่ 1",
+        "สามก๊ก/ตอนที่ ๒",
+        "สามก๊ก/ตอนที่ ๓"
+      ],
+      "drop": [
+        "^สารบัญ\\n(ลง\\n)?\\n?",
+        "^หน้า [๐-๙–\\-]+\\n(ขึ้น|ลง)[^\\n]*\\n?",
+        "^เชิงอรรถ\\n?"
+      ]
+    }
+  ]
+}

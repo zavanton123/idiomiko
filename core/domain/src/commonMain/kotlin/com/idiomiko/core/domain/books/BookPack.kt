@@ -486,6 +486,14 @@ object BookPacks {
             downloadSize = 585_161,
         ),
         BookPack(
+            id = "books-th",
+            languageCode = "th",
+            title = "Thai",
+            summary = "Authentic Thai from B1 to C2: fairy tales and Japanese ghost stories in Thai, Wikipedia reads on Thai food, places and literature, N.M.S.'s Nithan Wetan, Prince Damrong's essays, Sunthorn Phu's travel poems, and the classics Rachathirat and Sam Kok.",
+            url = "$BASE_URL/books-th.sqlite.gzip",
+            downloadSize = 384_468,
+        ),
+        BookPack(
             id = "books-tl",
             languageCode = "tl",
             title = "Tagalog",
