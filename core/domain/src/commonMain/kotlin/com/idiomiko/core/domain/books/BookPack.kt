@@ -246,6 +246,14 @@ object BookPacks {
             downloadSize = 1_986_459,
         ),
         BookPack(
+            id = "books-ha",
+            languageCode = "ha",
+            title = "Hausa",
+            summary = "Children's stories and folk tales from Nigeria and Niger from A1 to B1, with Hausa Wikipedia reads on the history, customs and food of the Hausa lands.",
+            url = "$BASE_URL/books-ha.sqlite.gzip",
+            downloadSize = 52_082,
+        ),
+        BookPack(
             id = "books-he",
             languageCode = "he",
             title = "Hebrew",

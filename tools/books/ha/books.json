@@ -1,0 +1,2530 @@
+{
+  "language": "ha",
+  "books": [
+    {
+      "id": "ha-labarai-na-farko",
+      "level": "A1",
+      "title": "Labarai na farko",
+      "author": "African Storybook",
+      "summary": "Very short picture-book stories from the African Storybook: a girl who loves her teacher, farm animals, a very tall man, a cow called Pendo, the monkey and the crocodile, and monkeys in a drought.",
+      "url": "https://www.africanstorybook.org/",
+      "license": "CC BY 4.0",
+      "tags": [
+        "children",
+        "story",
+        "animals"
+      ],
+      "source": "url",
+      "format": "html",
+      "text_urls": [
+        "https://www.africanstorybook.org/newviewer/index.php?id=20510&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=20521&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=20866&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=20507&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=20865&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=20516&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=9970&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=20755&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=20518&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=20799&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=22818&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=47179&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=47137&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=47134&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=21362&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=20538&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=21366&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=40302&bt=3"
+      ],
+      "drop": [
+        "^\\d{1,2}\\n"
+      ],
+      "replace": [
+        [
+          "áº¸",
+          "Ẹ"
+        ],
+        [
+          "áº¹",
+          "ẹ"
+        ],
+        [
+          "â„¢",
+          "™"
+        ],
+        [
+          "â€",
+          "”"
+        ],
+        [
+          "â€¦",
+          "…"
+        ],
+        [
+          "â€œ",
+          "“"
+        ],
+        [
+          "â€“",
+          "–"
+        ],
+        [
+          "â€™",
+          "’"
+        ],
+        [
+          "Ã",
+          "Ý"
+        ],
+        [
+          "Ã‚",
+          "Â"
+        ],
+        [
+          "Ã†",
+          "Æ"
+        ],
+        [
+          "Æ",
+          "Ɓ"
+        ],
+        [
+          "Æ³",
+          "Ƴ"
+        ],
+        [
+          "Æ´",
+          "ƴ"
+        ],
+        [
+          "ÆŠ",
+          "Ɗ"
+        ],
+        [
+          "Æ˜",
+          "Ƙ"
+        ],
+        [
+          "Æ™",
+          "ƙ"
+        ],
+        [
+          "É—",
+          "ɗ"
+        ],
+        [
+          "É“",
+          "ɓ"
+        ],
+        [
+          "Ðš",
+          "К"
+        ],
+        [
+          "Document\\n\\nPlease view the book\\nin landscape mode\\.\\n\\n([^\\n]+)\\n\\n(?:[^\\n]+\\n\\n){0,4}?Hausa ?\\((?:Nigeria|Niger)\\)\\n\\n",
+          "\\1\\n\\n"
+        ],
+        [
+          "You are free to download[^\\n]*\\n\\n[^\\n]*\\n\\nAuthor - ",
+          "(African Storybook, CC BY 4.0: "
+        ],
+        [
+          "^Illustration - *\\n",
+          ""
+        ],
+        [
+          "\\nTranslation - ([^\\n]*)",
+          ", fassara: \\1"
+        ],
+        [
+          "\\nAdaptation - ([^\\n]*)",
+          ", daidaitawa: \\1"
+        ],
+        [
+          "\\nIllustration - ([^\\n]*)",
+          "; zane-zane: \\1"
+        ],
+        [
+          "\\nLanguage - [^\\n]*\\nLevel - [^\\n]*\\n\\n©[^\\n]*\\nCreative Commons: Attribution 4\\.0\\nSource [^\\n]*\\nOriginal source[^\\n]*",
+          ")"
+        ],
+        [
+          "Â",
+          ""
+        ],
+        [
+          "[ \\t]+\\n",
+          "\\n"
+        ],
+        [
+          "  +",
+          " "
+        ],
+        [
+          " +([.,!?])",
+          "\\1"
+        ],
+        [
+          "ƙwazo\\.Tana",
+          "ƙwazo. Tana"
+        ],
+        [
+          "qoqarin",
+          "ƙoƙarin"
+        ],
+        [
+          "Nakitto",
+          "Rabiya"
+        ],
+        [
+          "\\bgoyi\\b",
+          "koyi"
+        ],
+        [
+          "Кwan! Кwan!",
+          "Kwan! Kwan!"
+        ],
+        [
+          "ƴa (fara|bugu|faru|ce)\\b",
+          "ya \\1"
+        ],
+        [
+          "Mamaki ƴa kama",
+          "Mamaki ya kama"
+        ],
+        [
+          "kewaƴe",
+          "kewaye"
+        ],
+        [
+          "tambaƴa",
+          "tambaya"
+        ],
+        [
+          "lafiƴa",
+          "lafiya"
+        ],
+        [
+          "ƴanzu",
+          "yanzu"
+        ],
+        [
+          "'ƴar uwan ta",
+          "'yar uwarta"
+        ],
+        [
+          "Ýan uwanta",
+          "'Yan uwanta"
+        ],
+        [
+          "Ƙin faɗi kin ɓuge",
+          "Kin faɗi kin buge"
+        ],
+        [
+          "Wata rana, ba ta yi sa'a\\. Sai ta tafi garin kakarta, bisan hanya sai ta ɓace cikin duwatsu\\. Tsoro ya kama ta\\.\\n\\n",
+          ""
+        ],
+        [
+          "Sai s raba",
+          "Sai a raba"
+        ],
+        [
+          "halin amina na lura",
+          "halin Aminu na lura"
+        ],
+        [
+          "\\(NOVEL\\)",
+          "(Nobel)"
+        ],
+        [
+          "A qarshe",
+          "A ƙarshe"
+        ],
+        [
+          "Gwggonta",
+          "Gwaggonta"
+        ],
+        [
+          "'yar qaramar",
+          "'yar ƙaramar"
+        ],
+        [
+          "Gatanan, Gatananku\\.Wani",
+          "Gatanan, gatananku. Wani"
+        ],
+        [
+          "\\bwoni\\b",
+          "wani"
+        ],
+        [
+          "\\bsei\\b",
+          "sai"
+        ],
+        [
+          "hankslin ya tashi",
+          "hankalinta ya tashi"
+        ],
+        [
+          "amma day ta zo",
+          "amma da ta zo"
+        ],
+        [
+          "Ke ba ɗa ki iya",
+          "Ke ba za ki iya"
+        ],
+        [
+          "cewa ɗa ta iya",
+          "cewa za ta iya"
+        ],
+        [
+          "Ogre ya same ta",
+          "Maharbi ya same ta"
+        ],
+        [
+          "faƙar sunansa",
+          "faɗar sunansa"
+        ],
+        [
+          "ba za iya fada ba",
+          "ba za ta iya faɗa ba"
+        ],
+        [
+          "Na sha walaha",
+          "Na sha wahala"
+        ],
+        [
+          ",,",
+          ","
+        ],
+        [
+          "rowan sama",
+          "ruwan sama"
+        ],
+        [
+          "su kuma tava",
+          "su kuma taɓa"
+        ],
+        [
+          "qoqarin",
+          "ƙoƙarin"
+        ],
+        [
+          "tastuniya",
+          "tatsuniya"
+        ],
+        [
+          "Bakagizon",
+          "Bakangizon"
+        ],
+        [
+          "bai yi amfana",
+          "bai yi amfani"
+        ],
+        [
+          "sai yace\" shi ke nan",
+          "sai yace, \"Shi ke nan"
+        ],
+        [
+          "Sai ya ce,\" Bari",
+          "Sai ya ce, \"Bari"
+        ],
+        [
+          "anbaliyar",
+          "ambaliyar"
+        ],
+        [
+          "ba za ta iy cigaba",
+          "ba za ta iya cigaba"
+        ],
+        [
+          "(Yaran kitsen sai suka kama kuka, ganin ɗan'uwansu yana narkewa\\.)\\n+\\1",
+          "\\1"
+        ],
+        [
+          "^Fatuma ta yarda ta maida tsofuwar",
+          "Halima ta yarda ta maida tsofuwar"
+        ],
+        [
+          "Sai ta ba ma Fatuma wata sanda",
+          "Sai ta ba ma Halima wata sanda"
+        ],
+        [
+          "^Fatuma ta gode ma tsofuwar",
+          "Halima ta gode ma tsofuwar"
+        ],
+        [
+          "Ta zamanto it ace ma arzikin garin",
+          "Ta zamanto ita ce mai arzikin garin"
+        ],
+        [
+          "^LABARIN KURWA DA ZAKI$",
+          "Labarin Kurwa da Zaki"
+        ],
+        [
+          "zane-zane:, ",
+          "zane-zane: "
+        ],
+        [
+          "Loise W Wakahia, Ep13/01189/15",
+          "Loise W Wakahia"
+        ]
+      ],
+      "append": "Tushe: African Storybook (https://www.africanstorybook.org), lasisin CC BY 4.0."
+    },
+    {
+      "id": "ha-gajerun-labarai",
+      "level": "A2",
+      "title": "Gajerun labarai",
+      "author": "African Storybook",
+      "summary": "Short children's stories in simple sentences, from the African Storybook: the big blue bus, a blind girl who smells the flowers, a football game that costs the shopping money, a pesky mosquito and a race across Africa.",
+      "url": "https://www.africanstorybook.org/",
+      "license": "CC BY 4.0",
+      "tags": [
+        "children",
+        "story"
+      ],
+      "source": "url",
+      "format": "html",
+      "text_urls": [
+        "https://www.africanstorybook.org/newviewer/index.php?id=22053&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=20863&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=22862&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=21363&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=40300&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=20759&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=21359&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=47141&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=22508&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=22063&bt=3"
+      ],
+      "drop": [
+        "^\\d{1,2}\\n"
+      ],
+      "replace": [
+        [
+          "áº¸",
+          "Ẹ"
+        ],
+        [
+          "áº¹",
+          "ẹ"
+        ],
+        [
+          "â„¢",
+          "™"
+        ],
+        [
+          "â€",
+          "”"
+        ],
+        [
+          "â€¦",
+          "…"
+        ],
+        [
+          "â€œ",
+          "“"
+        ],
+        [
+          "â€“",
+          "–"
+        ],
+        [
+          "â€™",
+          "’"
+        ],
+        [
+          "Ã",
+          "Ý"
+        ],
+        [
+          "Ã‚",
+          "Â"
+        ],
+        [
+          "Ã†",
+          "Æ"
+        ],
+        [
+          "Æ",
+          "Ɓ"
+        ],
+        [
+          "Æ³",
+          "Ƴ"
+        ],
+        [
+          "Æ´",
+          "ƴ"
+        ],
+        [
+          "ÆŠ",
+          "Ɗ"
+        ],
+        [
+          "Æ˜",
+          "Ƙ"
+        ],
+        [
+          "Æ™",
+          "ƙ"
+        ],
+        [
+          "É—",
+          "ɗ"
+        ],
+        [
+          "É“",
+          "ɓ"
+        ],
+        [
+          "Ðš",
+          "К"
+        ],
+        [
+          "Document\\n\\nPlease view the book\\nin landscape mode\\.\\n\\n([^\\n]+)\\n\\n(?:[^\\n]+\\n\\n){0,4}?Hausa ?\\((?:Nigeria|Niger)\\)\\n\\n",
+          "\\1\\n\\n"
+        ],
+        [
+          "You are free to download[^\\n]*\\n\\n[^\\n]*\\n\\nAuthor - ",
+          "(African Storybook, CC BY 4.0: "
+        ],
+        [
+          "^Illustration - *\\n",
+          ""
+        ],
+        [
+          "\\nTranslation - ([^\\n]*)",
+          ", fassara: \\1"
+        ],
+        [
+          "\\nAdaptation - ([^\\n]*)",
+          ", daidaitawa: \\1"
+        ],
+        [
+          "\\nIllustration - ([^\\n]*)",
+          "; zane-zane: \\1"
+        ],
+        [
+          "\\nLanguage - [^\\n]*\\nLevel - [^\\n]*\\n\\n©[^\\n]*\\nCreative Commons: Attribution 4\\.0\\nSource [^\\n]*\\nOriginal source[^\\n]*",
+          ")"
+        ],
+        [
+          "Â",
+          ""
+        ],
+        [
+          "[ \\t]+\\n",
+          "\\n"
+        ],
+        [
+          "  +",
+          " "
+        ],
+        [
+          " +([.,!?])",
+          "\\1"
+        ],
+        [
+          "ƙwazo\\.Tana",
+          "ƙwazo. Tana"
+        ],
+        [
+          "qoqarin",
+          "ƙoƙarin"
+        ],
+        [
+          "Nakitto",
+          "Rabiya"
+        ],
+        [
+          "\\bgoyi\\b",
+          "koyi"
+        ],
+        [
+          "Кwan! Кwan!",
+          "Kwan! Kwan!"
+        ],
+        [
+          "ƴa (fara|bugu|faru|ce)\\b",
+          "ya \\1"
+        ],
+        [
+          "Mamaki ƴa kama",
+          "Mamaki ya kama"
+        ],
+        [
+          "kewaƴe",
+          "kewaye"
+        ],
+        [
+          "tambaƴa",
+          "tambaya"
+        ],
+        [
+          "lafiƴa",
+          "lafiya"
+        ],
+        [
+          "ƴanzu",
+          "yanzu"
+        ],
+        [
+          "'ƴar uwan ta",
+          "'yar uwarta"
+        ],
+        [
+          "Ýan uwanta",
+          "'Yan uwanta"
+        ],
+        [
+          "Ƙin faɗi kin ɓuge",
+          "Kin faɗi kin buge"
+        ],
+        [
+          "Wata rana, ba ta yi sa'a\\. Sai ta tafi garin kakarta, bisan hanya sai ta ɓace cikin duwatsu\\. Tsoro ya kama ta\\.\\n\\n",
+          ""
+        ],
+        [
+          "Sai s raba",
+          "Sai a raba"
+        ],
+        [
+          "halin amina na lura",
+          "halin Aminu na lura"
+        ],
+        [
+          "\\(NOVEL\\)",
+          "(Nobel)"
+        ],
+        [
+          "A qarshe",
+          "A ƙarshe"
+        ],
+        [
+          "Gwggonta",
+          "Gwaggonta"
+        ],
+        [
+          "'yar qaramar",
+          "'yar ƙaramar"
+        ],
+        [
+          "Gatanan, Gatananku\\.Wani",
+          "Gatanan, gatananku. Wani"
+        ],
+        [
+          "\\bwoni\\b",
+          "wani"
+        ],
+        [
+          "\\bsei\\b",
+          "sai"
+        ],
+        [
+          "hankslin ya tashi",
+          "hankalinta ya tashi"
+        ],
+        [
+          "amma day ta zo",
+          "amma da ta zo"
+        ],
+        [
+          "Ke ba ɗa ki iya",
+          "Ke ba za ki iya"
+        ],
+        [
+          "cewa ɗa ta iya",
+          "cewa za ta iya"
+        ],
+        [
+          "Ogre ya same ta",
+          "Maharbi ya same ta"
+        ],
+        [
+          "faƙar sunansa",
+          "faɗar sunansa"
+        ],
+        [
+          "ba za iya fada ba",
+          "ba za ta iya faɗa ba"
+        ],
+        [
+          "Na sha walaha",
+          "Na sha wahala"
+        ],
+        [
+          ",,",
+          ","
+        ],
+        [
+          "rowan sama",
+          "ruwan sama"
+        ],
+        [
+          "su kuma tava",
+          "su kuma taɓa"
+        ],
+        [
+          "qoqarin",
+          "ƙoƙarin"
+        ],
+        [
+          "tastuniya",
+          "tatsuniya"
+        ],
+        [
+          "Bakagizon",
+          "Bakangizon"
+        ],
+        [
+          "bai yi amfana",
+          "bai yi amfani"
+        ],
+        [
+          "sai yace\" shi ke nan",
+          "sai yace, \"Shi ke nan"
+        ],
+        [
+          "Sai ya ce,\" Bari",
+          "Sai ya ce, \"Bari"
+        ],
+        [
+          "anbaliyar",
+          "ambaliyar"
+        ],
+        [
+          "ba za ta iy cigaba",
+          "ba za ta iya cigaba"
+        ],
+        [
+          "(Yaran kitsen sai suka kama kuka, ganin ɗan'uwansu yana narkewa\\.)\\n+\\1",
+          "\\1"
+        ],
+        [
+          "^Fatuma ta yarda ta maida tsofuwar",
+          "Halima ta yarda ta maida tsofuwar"
+        ],
+        [
+          "Sai ta ba ma Fatuma wata sanda",
+          "Sai ta ba ma Halima wata sanda"
+        ],
+        [
+          "^Fatuma ta gode ma tsofuwar",
+          "Halima ta gode ma tsofuwar"
+        ],
+        [
+          "Ta zamanto it ace ma arzikin garin",
+          "Ta zamanto ita ce mai arzikin garin"
+        ],
+        [
+          "^LABARIN KURWA DA ZAKI$",
+          "Labarin Kurwa da Zaki"
+        ],
+        [
+          "zane-zane:, ",
+          "zane-zane: "
+        ],
+        [
+          "Loise W Wakahia, Ep13/01189/15",
+          "Loise W Wakahia"
+        ]
+      ],
+      "append": "Tushe: African Storybook (https://www.africanstorybook.org), lasisin CC BY 4.0."
+    },
+    {
+      "id": "ha-tatsuniyoyin-dabbobi",
+      "level": "A2",
+      "title": "Tatsuniyoyin dabbobi",
+      "author": "African Storybook",
+      "summary": "Short African animal fables from the African Storybook: lazy Anansi, how the animals got their legs, the leopard and the antelope, the crocodile still waiting for brains, the hare who sold a riverbank and the ant who saved a dove.",
+      "url": "https://www.africanstorybook.org/",
+      "license": "CC BY 4.0",
+      "tags": [
+        "children",
+        "fables",
+        "animals"
+      ],
+      "source": "url",
+      "format": "html",
+      "text_urls": [
+        "https://www.africanstorybook.org/newviewer/index.php?id=20520&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=21315&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=40356&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=22054&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=22072&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=40358&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=47142&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=21040&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=20581&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=11847&bt=3"
+      ],
+      "drop": [
+        "^\\d{1,2}\\n"
+      ],
+      "replace": [
+        [
+          "áº¸",
+          "Ẹ"
+        ],
+        [
+          "áº¹",
+          "ẹ"
+        ],
+        [
+          "â„¢",
+          "™"
+        ],
+        [
+          "â€",
+          "”"
+        ],
+        [
+          "â€¦",
+          "…"
+        ],
+        [
+          "â€œ",
+          "“"
+        ],
+        [
+          "â€“",
+          "–"
+        ],
+        [
+          "â€™",
+          "’"
+        ],
+        [
+          "Ã",
+          "Ý"
+        ],
+        [
+          "Ã‚",
+          "Â"
+        ],
+        [
+          "Ã†",
+          "Æ"
+        ],
+        [
+          "Æ",
+          "Ɓ"
+        ],
+        [
+          "Æ³",
+          "Ƴ"
+        ],
+        [
+          "Æ´",
+          "ƴ"
+        ],
+        [
+          "ÆŠ",
+          "Ɗ"
+        ],
+        [
+          "Æ˜",
+          "Ƙ"
+        ],
+        [
+          "Æ™",
+          "ƙ"
+        ],
+        [
+          "É—",
+          "ɗ"
+        ],
+        [
+          "É“",
+          "ɓ"
+        ],
+        [
+          "Ðš",
+          "К"
+        ],
+        [
+          "Document\\n\\nPlease view the book\\nin landscape mode\\.\\n\\n([^\\n]+)\\n\\n(?:[^\\n]+\\n\\n){0,4}?Hausa ?\\((?:Nigeria|Niger)\\)\\n\\n",
+          "\\1\\n\\n"
+        ],
+        [
+          "You are free to download[^\\n]*\\n\\n[^\\n]*\\n\\nAuthor - ",
+          "(African Storybook, CC BY 4.0: "
+        ],
+        [
+          "^Illustration - *\\n",
+          ""
+        ],
+        [
+          "\\nTranslation - ([^\\n]*)",
+          ", fassara: \\1"
+        ],
+        [
+          "\\nAdaptation - ([^\\n]*)",
+          ", daidaitawa: \\1"
+        ],
+        [
+          "\\nIllustration - ([^\\n]*)",
+          "; zane-zane: \\1"
+        ],
+        [
+          "\\nLanguage - [^\\n]*\\nLevel - [^\\n]*\\n\\n©[^\\n]*\\nCreative Commons: Attribution 4\\.0\\nSource [^\\n]*\\nOriginal source[^\\n]*",
+          ")"
+        ],
+        [
+          "Â",
+          ""
+        ],
+        [
+          "[ \\t]+\\n",
+          "\\n"
+        ],
+        [
+          "  +",
+          " "
+        ],
+        [
+          " +([.,!?])",
+          "\\1"
+        ],
+        [
+          "ƙwazo\\.Tana",
+          "ƙwazo. Tana"
+        ],
+        [
+          "qoqarin",
+          "ƙoƙarin"
+        ],
+        [
+          "Nakitto",
+          "Rabiya"
+        ],
+        [
+          "\\bgoyi\\b",
+          "koyi"
+        ],
+        [
+          "Кwan! Кwan!",
+          "Kwan! Kwan!"
+        ],
+        [
+          "ƴa (fara|bugu|faru|ce)\\b",
+          "ya \\1"
+        ],
+        [
+          "Mamaki ƴa kama",
+          "Mamaki ya kama"
+        ],
+        [
+          "kewaƴe",
+          "kewaye"
+        ],
+        [
+          "tambaƴa",
+          "tambaya"
+        ],
+        [
+          "lafiƴa",
+          "lafiya"
+        ],
+        [
+          "ƴanzu",
+          "yanzu"
+        ],
+        [
+          "'ƴar uwan ta",
+          "'yar uwarta"
+        ],
+        [
+          "Ýan uwanta",
+          "'Yan uwanta"
+        ],
+        [
+          "Ƙin faɗi kin ɓuge",
+          "Kin faɗi kin buge"
+        ],
+        [
+          "Wata rana, ba ta yi sa'a\\. Sai ta tafi garin kakarta, bisan hanya sai ta ɓace cikin duwatsu\\. Tsoro ya kama ta\\.\\n\\n",
+          ""
+        ],
+        [
+          "Sai s raba",
+          "Sai a raba"
+        ],
+        [
+          "halin amina na lura",
+          "halin Aminu na lura"
+        ],
+        [
+          "\\(NOVEL\\)",
+          "(Nobel)"
+        ],
+        [
+          "A qarshe",
+          "A ƙarshe"
+        ],
+        [
+          "Gwggonta",
+          "Gwaggonta"
+        ],
+        [
+          "'yar qaramar",
+          "'yar ƙaramar"
+        ],
+        [
+          "Gatanan, Gatananku\\.Wani",
+          "Gatanan, gatananku. Wani"
+        ],
+        [
+          "\\bwoni\\b",
+          "wani"
+        ],
+        [
+          "\\bsei\\b",
+          "sai"
+        ],
+        [
+          "hankslin ya tashi",
+          "hankalinta ya tashi"
+        ],
+        [
+          "amma day ta zo",
+          "amma da ta zo"
+        ],
+        [
+          "Ke ba ɗa ki iya",
+          "Ke ba za ki iya"
+        ],
+        [
+          "cewa ɗa ta iya",
+          "cewa za ta iya"
+        ],
+        [
+          "Ogre ya same ta",
+          "Maharbi ya same ta"
+        ],
+        [
+          "faƙar sunansa",
+          "faɗar sunansa"
+        ],
+        [
+          "ba za iya fada ba",
+          "ba za ta iya faɗa ba"
+        ],
+        [
+          "Na sha walaha",
+          "Na sha wahala"
+        ],
+        [
+          ",,",
+          ","
+        ],
+        [
+          "rowan sama",
+          "ruwan sama"
+        ],
+        [
+          "su kuma tava",
+          "su kuma taɓa"
+        ],
+        [
+          "qoqarin",
+          "ƙoƙarin"
+        ],
+        [
+          "tastuniya",
+          "tatsuniya"
+        ],
+        [
+          "Bakagizon",
+          "Bakangizon"
+        ],
+        [
+          "bai yi amfana",
+          "bai yi amfani"
+        ],
+        [
+          "sai yace\" shi ke nan",
+          "sai yace, \"Shi ke nan"
+        ],
+        [
+          "Sai ya ce,\" Bari",
+          "Sai ya ce, \"Bari"
+        ],
+        [
+          "anbaliyar",
+          "ambaliyar"
+        ],
+        [
+          "ba za ta iy cigaba",
+          "ba za ta iya cigaba"
+        ],
+        [
+          "(Yaran kitsen sai suka kama kuka, ganin ɗan'uwansu yana narkewa\\.)\\n+\\1",
+          "\\1"
+        ],
+        [
+          "^Fatuma ta yarda ta maida tsofuwar",
+          "Halima ta yarda ta maida tsofuwar"
+        ],
+        [
+          "Sai ta ba ma Fatuma wata sanda",
+          "Sai ta ba ma Halima wata sanda"
+        ],
+        [
+          "^Fatuma ta gode ma tsofuwar",
+          "Halima ta gode ma tsofuwar"
+        ],
+        [
+          "Ta zamanto it ace ma arzikin garin",
+          "Ta zamanto ita ce mai arzikin garin"
+        ],
+        [
+          "^LABARIN KURWA DA ZAKI$",
+          "Labarin Kurwa da Zaki"
+        ],
+        [
+          "zane-zane:, ",
+          "zane-zane: "
+        ],
+        [
+          "Loise W Wakahia, Ep13/01189/15",
+          "Loise W Wakahia"
+        ]
+      ],
+      "append": "Tushe: African Storybook (https://www.africanstorybook.org), lasisin CC BY 4.0."
+    },
+    {
+      "id": "ha-tatsuniyoyi",
+      "level": "A2",
+      "title": "Tatsuniyoyi da labarai",
+      "author": "African Storybook",
+      "summary": "African folk tales and children's stories a paragraph per page, from the African Storybook: how the elephant got its trunk, Kande and the hyena, the pot that died, Wangari Maathai and Bunu's tall tale.",
+      "url": "https://www.africanstorybook.org/",
+      "license": "CC BY 4.0",
+      "tags": [
+        "children",
+        "fables",
+        "story"
+      ],
+      "source": "url",
+      "format": "html",
+      "text_urls": [
+        "https://www.africanstorybook.org/newviewer/index.php?id=11845&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=40304&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=47132&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=47140&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=22074&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=22056&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=40359&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=22324&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=52476&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=11850&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=22189&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=22060&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=20859&bt=3"
+      ],
+      "drop": [
+        "^\\d{1,2}\\n"
+      ],
+      "replace": [
+        [
+          "áº¸",
+          "Ẹ"
+        ],
+        [
+          "áº¹",
+          "ẹ"
+        ],
+        [
+          "â„¢",
+          "™"
+        ],
+        [
+          "â€",
+          "”"
+        ],
+        [
+          "â€¦",
+          "…"
+        ],
+        [
+          "â€œ",
+          "“"
+        ],
+        [
+          "â€“",
+          "–"
+        ],
+        [
+          "â€™",
+          "’"
+        ],
+        [
+          "Ã",
+          "Ý"
+        ],
+        [
+          "Ã‚",
+          "Â"
+        ],
+        [
+          "Ã†",
+          "Æ"
+        ],
+        [
+          "Æ",
+          "Ɓ"
+        ],
+        [
+          "Æ³",
+          "Ƴ"
+        ],
+        [
+          "Æ´",
+          "ƴ"
+        ],
+        [
+          "ÆŠ",
+          "Ɗ"
+        ],
+        [
+          "Æ˜",
+          "Ƙ"
+        ],
+        [
+          "Æ™",
+          "ƙ"
+        ],
+        [
+          "É—",
+          "ɗ"
+        ],
+        [
+          "É“",
+          "ɓ"
+        ],
+        [
+          "Ðš",
+          "К"
+        ],
+        [
+          "Document\\n\\nPlease view the book\\nin landscape mode\\.\\n\\n([^\\n]+)\\n\\n(?:[^\\n]+\\n\\n){0,4}?Hausa ?\\((?:Nigeria|Niger)\\)\\n\\n",
+          "\\1\\n\\n"
+        ],
+        [
+          "You are free to download[^\\n]*\\n\\n[^\\n]*\\n\\nAuthor - ",
+          "(African Storybook, CC BY 4.0: "
+        ],
+        [
+          "^Illustration - *\\n",
+          ""
+        ],
+        [
+          "\\nTranslation - ([^\\n]*)",
+          ", fassara: \\1"
+        ],
+        [
+          "\\nAdaptation - ([^\\n]*)",
+          ", daidaitawa: \\1"
+        ],
+        [
+          "\\nIllustration - ([^\\n]*)",
+          "; zane-zane: \\1"
+        ],
+        [
+          "\\nLanguage - [^\\n]*\\nLevel - [^\\n]*\\n\\n©[^\\n]*\\nCreative Commons: Attribution 4\\.0\\nSource [^\\n]*\\nOriginal source[^\\n]*",
+          ")"
+        ],
+        [
+          "Â",
+          ""
+        ],
+        [
+          "[ \\t]+\\n",
+          "\\n"
+        ],
+        [
+          "  +",
+          " "
+        ],
+        [
+          " +([.,!?])",
+          "\\1"
+        ],
+        [
+          "ƙwazo\\.Tana",
+          "ƙwazo. Tana"
+        ],
+        [
+          "qoqarin",
+          "ƙoƙarin"
+        ],
+        [
+          "Nakitto",
+          "Rabiya"
+        ],
+        [
+          "\\bgoyi\\b",
+          "koyi"
+        ],
+        [
+          "Кwan! Кwan!",
+          "Kwan! Kwan!"
+        ],
+        [
+          "ƴa (fara|bugu|faru|ce)\\b",
+          "ya \\1"
+        ],
+        [
+          "Mamaki ƴa kama",
+          "Mamaki ya kama"
+        ],
+        [
+          "kewaƴe",
+          "kewaye"
+        ],
+        [
+          "tambaƴa",
+          "tambaya"
+        ],
+        [
+          "lafiƴa",
+          "lafiya"
+        ],
+        [
+          "ƴanzu",
+          "yanzu"
+        ],
+        [
+          "'ƴar uwan ta",
+          "'yar uwarta"
+        ],
+        [
+          "Ýan uwanta",
+          "'Yan uwanta"
+        ],
+        [
+          "Ƙin faɗi kin ɓuge",
+          "Kin faɗi kin buge"
+        ],
+        [
+          "Wata rana, ba ta yi sa'a\\. Sai ta tafi garin kakarta, bisan hanya sai ta ɓace cikin duwatsu\\. Tsoro ya kama ta\\.\\n\\n",
+          ""
+        ],
+        [
+          "Sai s raba",
+          "Sai a raba"
+        ],
+        [
+          "halin amina na lura",
+          "halin Aminu na lura"
+        ],
+        [
+          "\\(NOVEL\\)",
+          "(Nobel)"
+        ],
+        [
+          "A qarshe",
+          "A ƙarshe"
+        ],
+        [
+          "Gwggonta",
+          "Gwaggonta"
+        ],
+        [
+          "'yar qaramar",
+          "'yar ƙaramar"
+        ],
+        [
+          "Gatanan, Gatananku\\.Wani",
+          "Gatanan, gatananku. Wani"
+        ],
+        [
+          "\\bwoni\\b",
+          "wani"
+        ],
+        [
+          "\\bsei\\b",
+          "sai"
+        ],
+        [
+          "hankslin ya tashi",
+          "hankalinta ya tashi"
+        ],
+        [
+          "amma day ta zo",
+          "amma da ta zo"
+        ],
+        [
+          "Ke ba ɗa ki iya",
+          "Ke ba za ki iya"
+        ],
+        [
+          "cewa ɗa ta iya",
+          "cewa za ta iya"
+        ],
+        [
+          "Ogre ya same ta",
+          "Maharbi ya same ta"
+        ],
+        [
+          "faƙar sunansa",
+          "faɗar sunansa"
+        ],
+        [
+          "ba za iya fada ba",
+          "ba za ta iya faɗa ba"
+        ],
+        [
+          "Na sha walaha",
+          "Na sha wahala"
+        ],
+        [
+          ",,",
+          ","
+        ],
+        [
+          "rowan sama",
+          "ruwan sama"
+        ],
+        [
+          "su kuma tava",
+          "su kuma taɓa"
+        ],
+        [
+          "qoqarin",
+          "ƙoƙarin"
+        ],
+        [
+          "tastuniya",
+          "tatsuniya"
+        ],
+        [
+          "Bakagizon",
+          "Bakangizon"
+        ],
+        [
+          "bai yi amfana",
+          "bai yi amfani"
+        ],
+        [
+          "sai yace\" shi ke nan",
+          "sai yace, \"Shi ke nan"
+        ],
+        [
+          "Sai ya ce,\" Bari",
+          "Sai ya ce, \"Bari"
+        ],
+        [
+          "anbaliyar",
+          "ambaliyar"
+        ],
+        [
+          "ba za ta iy cigaba",
+          "ba za ta iya cigaba"
+        ],
+        [
+          "(Yaran kitsen sai suka kama kuka, ganin ɗan'uwansu yana narkewa\\.)\\n+\\1",
+          "\\1"
+        ],
+        [
+          "^Fatuma ta yarda ta maida tsofuwar",
+          "Halima ta yarda ta maida tsofuwar"
+        ],
+        [
+          "Sai ta ba ma Fatuma wata sanda",
+          "Sai ta ba ma Halima wata sanda"
+        ],
+        [
+          "^Fatuma ta gode ma tsofuwar",
+          "Halima ta gode ma tsofuwar"
+        ],
+        [
+          "Ta zamanto it ace ma arzikin garin",
+          "Ta zamanto ita ce mai arzikin garin"
+        ],
+        [
+          "^LABARIN KURWA DA ZAKI$",
+          "Labarin Kurwa da Zaki"
+        ],
+        [
+          "zane-zane:, ",
+          "zane-zane: "
+        ],
+        [
+          "Loise W Wakahia, Ep13/01189/15",
+          "Loise W Wakahia"
+        ]
+      ],
+      "append": "Tushe: African Storybook (https://www.africanstorybook.org), lasisin CC BY 4.0."
+    },
+    {
+      "id": "ha-labaran-nijar",
+      "level": "B1",
+      "title": "Labarai daga Nijar",
+      "author": "African Storybook",
+      "summary": "Longer stories told in the Hausa of Niger, from the African Storybook: Fati and the ogre, Hadiza among the hyenas, grandmother's bananas, a first day at the market and the girl who became rich.",
+      "url": "https://www.africanstorybook.org/",
+      "license": "CC BY 4.0",
+      "tags": [
+        "fairy tales",
+        "story",
+        "children"
+      ],
+      "source": "url",
+      "format": "html",
+      "text_urls": [
+        "https://www.africanstorybook.org/newviewer/index.php?id=11116&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=11119&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=11647&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=11849&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=11844&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=11838&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=11839&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=11864&bt=3"
+      ],
+      "drop": [
+        "^\\d{1,2}\\n"
+      ],
+      "replace": [
+        [
+          "áº¸",
+          "Ẹ"
+        ],
+        [
+          "áº¹",
+          "ẹ"
+        ],
+        [
+          "â„¢",
+          "™"
+        ],
+        [
+          "â€",
+          "”"
+        ],
+        [
+          "â€¦",
+          "…"
+        ],
+        [
+          "â€œ",
+          "“"
+        ],
+        [
+          "â€“",
+          "–"
+        ],
+        [
+          "â€™",
+          "’"
+        ],
+        [
+          "Ã",
+          "Ý"
+        ],
+        [
+          "Ã‚",
+          "Â"
+        ],
+        [
+          "Ã†",
+          "Æ"
+        ],
+        [
+          "Æ",
+          "Ɓ"
+        ],
+        [
+          "Æ³",
+          "Ƴ"
+        ],
+        [
+          "Æ´",
+          "ƴ"
+        ],
+        [
+          "ÆŠ",
+          "Ɗ"
+        ],
+        [
+          "Æ˜",
+          "Ƙ"
+        ],
+        [
+          "Æ™",
+          "ƙ"
+        ],
+        [
+          "É—",
+          "ɗ"
+        ],
+        [
+          "É“",
+          "ɓ"
+        ],
+        [
+          "Ðš",
+          "К"
+        ],
+        [
+          "Document\\n\\nPlease view the book\\nin landscape mode\\.\\n\\n([^\\n]+)\\n\\n(?:[^\\n]+\\n\\n){0,4}?Hausa ?\\((?:Nigeria|Niger)\\)\\n\\n",
+          "\\1\\n\\n"
+        ],
+        [
+          "You are free to download[^\\n]*\\n\\n[^\\n]*\\n\\nAuthor - ",
+          "(African Storybook, CC BY 4.0: "
+        ],
+        [
+          "^Illustration - *\\n",
+          ""
+        ],
+        [
+          "\\nTranslation - ([^\\n]*)",
+          ", fassara: \\1"
+        ],
+        [
+          "\\nAdaptation - ([^\\n]*)",
+          ", daidaitawa: \\1"
+        ],
+        [
+          "\\nIllustration - ([^\\n]*)",
+          "; zane-zane: \\1"
+        ],
+        [
+          "\\nLanguage - [^\\n]*\\nLevel - [^\\n]*\\n\\n©[^\\n]*\\nCreative Commons: Attribution 4\\.0\\nSource [^\\n]*\\nOriginal source[^\\n]*",
+          ")"
+        ],
+        [
+          "Â",
+          ""
+        ],
+        [
+          "[ \\t]+\\n",
+          "\\n"
+        ],
+        [
+          "  +",
+          " "
+        ],
+        [
+          " +([.,!?])",
+          "\\1"
+        ],
+        [
+          "ƙwazo\\.Tana",
+          "ƙwazo. Tana"
+        ],
+        [
+          "qoqarin",
+          "ƙoƙarin"
+        ],
+        [
+          "Nakitto",
+          "Rabiya"
+        ],
+        [
+          "\\bgoyi\\b",
+          "koyi"
+        ],
+        [
+          "Кwan! Кwan!",
+          "Kwan! Kwan!"
+        ],
+        [
+          "ƴa (fara|bugu|faru|ce)\\b",
+          "ya \\1"
+        ],
+        [
+          "Mamaki ƴa kama",
+          "Mamaki ya kama"
+        ],
+        [
+          "kewaƴe",
+          "kewaye"
+        ],
+        [
+          "tambaƴa",
+          "tambaya"
+        ],
+        [
+          "lafiƴa",
+          "lafiya"
+        ],
+        [
+          "ƴanzu",
+          "yanzu"
+        ],
+        [
+          "'ƴar uwan ta",
+          "'yar uwarta"
+        ],
+        [
+          "Ýan uwanta",
+          "'Yan uwanta"
+        ],
+        [
+          "Ƙin faɗi kin ɓuge",
+          "Kin faɗi kin buge"
+        ],
+        [
+          "Wata rana, ba ta yi sa'a\\. Sai ta tafi garin kakarta, bisan hanya sai ta ɓace cikin duwatsu\\. Tsoro ya kama ta\\.\\n\\n",
+          ""
+        ],
+        [
+          "Sai s raba",
+          "Sai a raba"
+        ],
+        [
+          "halin amina na lura",
+          "halin Aminu na lura"
+        ],
+        [
+          "\\(NOVEL\\)",
+          "(Nobel)"
+        ],
+        [
+          "A qarshe",
+          "A ƙarshe"
+        ],
+        [
+          "Gwggonta",
+          "Gwaggonta"
+        ],
+        [
+          "'yar qaramar",
+          "'yar ƙaramar"
+        ],
+        [
+          "Gatanan, Gatananku\\.Wani",
+          "Gatanan, gatananku. Wani"
+        ],
+        [
+          "\\bwoni\\b",
+          "wani"
+        ],
+        [
+          "\\bsei\\b",
+          "sai"
+        ],
+        [
+          "hankslin ya tashi",
+          "hankalinta ya tashi"
+        ],
+        [
+          "amma day ta zo",
+          "amma da ta zo"
+        ],
+        [
+          "Ke ba ɗa ki iya",
+          "Ke ba za ki iya"
+        ],
+        [
+          "cewa ɗa ta iya",
+          "cewa za ta iya"
+        ],
+        [
+          "Ogre ya same ta",
+          "Maharbi ya same ta"
+        ],
+        [
+          "faƙar sunansa",
+          "faɗar sunansa"
+        ],
+        [
+          "ba za iya fada ba",
+          "ba za ta iya faɗa ba"
+        ],
+        [
+          "Na sha walaha",
+          "Na sha wahala"
+        ],
+        [
+          ",,",
+          ","
+        ],
+        [
+          "rowan sama",
+          "ruwan sama"
+        ],
+        [
+          "su kuma tava",
+          "su kuma taɓa"
+        ],
+        [
+          "qoqarin",
+          "ƙoƙarin"
+        ],
+        [
+          "tastuniya",
+          "tatsuniya"
+        ],
+        [
+          "Bakagizon",
+          "Bakangizon"
+        ],
+        [
+          "bai yi amfana",
+          "bai yi amfani"
+        ],
+        [
+          "sai yace\" shi ke nan",
+          "sai yace, \"Shi ke nan"
+        ],
+        [
+          "Sai ya ce,\" Bari",
+          "Sai ya ce, \"Bari"
+        ],
+        [
+          "anbaliyar",
+          "ambaliyar"
+        ],
+        [
+          "ba za ta iy cigaba",
+          "ba za ta iya cigaba"
+        ],
+        [
+          "(Yaran kitsen sai suka kama kuka, ganin ɗan'uwansu yana narkewa\\.)\\n+\\1",
+          "\\1"
+        ],
+        [
+          "^Fatuma ta yarda ta maida tsofuwar",
+          "Halima ta yarda ta maida tsofuwar"
+        ],
+        [
+          "Sai ta ba ma Fatuma wata sanda",
+          "Sai ta ba ma Halima wata sanda"
+        ],
+        [
+          "^Fatuma ta gode ma tsofuwar",
+          "Halima ta gode ma tsofuwar"
+        ],
+        [
+          "Ta zamanto it ace ma arzikin garin",
+          "Ta zamanto ita ce mai arzikin garin"
+        ],
+        [
+          "^LABARIN KURWA DA ZAKI$",
+          "Labarin Kurwa da Zaki"
+        ],
+        [
+          "zane-zane:, ",
+          "zane-zane: "
+        ],
+        [
+          "Loise W Wakahia, Ep13/01189/15",
+          "Loise W Wakahia"
+        ]
+      ],
+      "append": "Tushe: African Storybook (https://www.africanstorybook.org), lasisin CC BY 4.0."
+    },
+    {
+      "id": "ha-labarai-masu-tsawo",
+      "level": "B1",
+      "title": "Labarai masu tsawo",
+      "author": "African Storybook",
+      "summary": "Longer African tales from the African Storybook: the egg that brought a bride, the river all the animals walked to, Abebe's English, the forest of snakes, the hyena who forgot the magic word and the rainbow river.",
+      "url": "https://www.africanstorybook.org/",
+      "license": "CC BY 4.0",
+      "tags": [
+        "fairy tales",
+        "fables",
+        "story"
+      ],
+      "source": "url",
+      "format": "html",
+      "text_urls": [
+        "https://www.africanstorybook.org/newviewer/index.php?id=21117&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=47138&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=47133&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=20852&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=47046&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=49704&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=20807&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=20758&bt=3",
+        "https://www.africanstorybook.org/newviewer/index.php?id=23618&bt=3"
+      ],
+      "drop": [
+        "^\\d{1,2}\\n"
+      ],
+      "replace": [
+        [
+          "áº¸",
+          "Ẹ"
+        ],
+        [
+          "áº¹",
+          "ẹ"
+        ],
+        [
+          "â„¢",
+          "™"
+        ],
+        [
+          "â€",
+          "”"
+        ],
+        [
+          "â€¦",
+          "…"
+        ],
+        [
+          "â€œ",
+          "“"
+        ],
+        [
+          "â€“",
+          "–"
+        ],
+        [
+          "â€™",
+          "’"
+        ],
+        [
+          "Ã",
+          "Ý"
+        ],
+        [
+          "Ã‚",
+          "Â"
+        ],
+        [
+          "Ã†",
+          "Æ"
+        ],
+        [
+          "Æ",
+          "Ɓ"
+        ],
+        [
+          "Æ³",
+          "Ƴ"
+        ],
+        [
+          "Æ´",
+          "ƴ"
+        ],
+        [
+          "ÆŠ",
+          "Ɗ"
+        ],
+        [
+          "Æ˜",
+          "Ƙ"
+        ],
+        [
+          "Æ™",
+          "ƙ"
+        ],
+        [
+          "É—",
+          "ɗ"
+        ],
+        [
+          "É“",
+          "ɓ"
+        ],
+        [
+          "Ðš",
+          "К"
+        ],
+        [
+          "Document\\n\\nPlease view the book\\nin landscape mode\\.\\n\\n([^\\n]+)\\n\\n(?:[^\\n]+\\n\\n){0,4}?Hausa ?\\((?:Nigeria|Niger)\\)\\n\\n",
+          "\\1\\n\\n"
+        ],
+        [
+          "You are free to download[^\\n]*\\n\\n[^\\n]*\\n\\nAuthor - ",
+          "(African Storybook, CC BY 4.0: "
+        ],
+        [
+          "^Illustration - *\\n",
+          ""
+        ],
+        [
+          "\\nTranslation - ([^\\n]*)",
+          ", fassara: \\1"
+        ],
+        [
+          "\\nAdaptation - ([^\\n]*)",
+          ", daidaitawa: \\1"
+        ],
+        [
+          "\\nIllustration - ([^\\n]*)",
+          "; zane-zane: \\1"
+        ],
+        [
+          "\\nLanguage - [^\\n]*\\nLevel - [^\\n]*\\n\\n©[^\\n]*\\nCreative Commons: Attribution 4\\.0\\nSource [^\\n]*\\nOriginal source[^\\n]*",
+          ")"
+        ],
+        [
+          "Â",
+          ""
+        ],
+        [
+          "[ \\t]+\\n",
+          "\\n"
+        ],
+        [
+          "  +",
+          " "
+        ],
+        [
+          " +([.,!?])",
+          "\\1"
+        ],
+        [
+          "ƙwazo\\.Tana",
+          "ƙwazo. Tana"
+        ],
+        [
+          "qoqarin",
+          "ƙoƙarin"
+        ],
+        [
+          "Nakitto",
+          "Rabiya"
+        ],
+        [
+          "\\bgoyi\\b",
+          "koyi"
+        ],
+        [
+          "Кwan! Кwan!",
+          "Kwan! Kwan!"
+        ],
+        [
+          "ƴa (fara|bugu|faru|ce)\\b",
+          "ya \\1"
+        ],
+        [
+          "Mamaki ƴa kama",
+          "Mamaki ya kama"
+        ],
+        [
+          "kewaƴe",
+          "kewaye"
+        ],
+        [
+          "tambaƴa",
+          "tambaya"
+        ],
+        [
+          "lafiƴa",
+          "lafiya"
+        ],
+        [
+          "ƴanzu",
+          "yanzu"
+        ],
+        [
+          "'ƴar uwan ta",
+          "'yar uwarta"
+        ],
+        [
+          "Ýan uwanta",
+          "'Yan uwanta"
+        ],
+        [
+          "Ƙin faɗi kin ɓuge",
+          "Kin faɗi kin buge"
+        ],
+        [
+          "Wata rana, ba ta yi sa'a\\. Sai ta tafi garin kakarta, bisan hanya sai ta ɓace cikin duwatsu\\. Tsoro ya kama ta\\.\\n\\n",
+          ""
+        ],
+        [
+          "Sai s raba",
+          "Sai a raba"
+        ],
+        [
+          "halin amina na lura",
+          "halin Aminu na lura"
+        ],
+        [
+          "\\(NOVEL\\)",
+          "(Nobel)"
+        ],
+        [
+          "A qarshe",
+          "A ƙarshe"
+        ],
+        [
+          "Gwggonta",
+          "Gwaggonta"
+        ],
+        [
+          "'yar qaramar",
+          "'yar ƙaramar"
+        ],
+        [
+          "Gatanan, Gatananku\\.Wani",
+          "Gatanan, gatananku. Wani"
+        ],
+        [
+          "\\bwoni\\b",
+          "wani"
+        ],
+        [
+          "\\bsei\\b",
+          "sai"
+        ],
+        [
+          "hankslin ya tashi",
+          "hankalinta ya tashi"
+        ],
+        [
+          "amma day ta zo",
+          "amma da ta zo"
+        ],
+        [
+          "Ke ba ɗa ki iya",
+          "Ke ba za ki iya"
+        ],
+        [
+          "cewa ɗa ta iya",
+          "cewa za ta iya"
+        ],
+        [
+          "Ogre ya same ta",
+          "Maharbi ya same ta"
+        ],
+        [
+          "faƙar sunansa",
+          "faɗar sunansa"
+        ],
+        [
+          "ba za iya fada ba",
+          "ba za ta iya faɗa ba"
+        ],
+        [
+          "Na sha walaha",
+          "Na sha wahala"
+        ],
+        [
+          ",,",
+          ","
+        ],
+        [
+          "rowan sama",
+          "ruwan sama"
+        ],
+        [
+          "su kuma tava",
+          "su kuma taɓa"
+        ],
+        [
+          "qoqarin",
+          "ƙoƙarin"
+        ],
+        [
+          "tastuniya",
+          "tatsuniya"
+        ],
+        [
+          "Bakagizon",
+          "Bakangizon"
+        ],
+        [
+          "bai yi amfana",
+          "bai yi amfani"
+        ],
+        [
+          "sai yace\" shi ke nan",
+          "sai yace, \"Shi ke nan"
+        ],
+        [
+          "Sai ya ce,\" Bari",
+          "Sai ya ce, \"Bari"
+        ],
+        [
+          "anbaliyar",
+          "ambaliyar"
+        ],
+        [
+          "ba za ta iy cigaba",
+          "ba za ta iya cigaba"
+        ],
+        [
+          "(Yaran kitsen sai suka kama kuka, ganin ɗan'uwansu yana narkewa\\.)\\n+\\1",
+          "\\1"
+        ],
+        [
+          "^Fatuma ta yarda ta maida tsofuwar",
+          "Halima ta yarda ta maida tsofuwar"
+        ],
+        [
+          "Sai ta ba ma Fatuma wata sanda",
+          "Sai ta ba ma Halima wata sanda"
+        ],
+        [
+          "^Fatuma ta gode ma tsofuwar",
+          "Halima ta gode ma tsofuwar"
+        ],
+        [
+          "Ta zamanto it ace ma arzikin garin",
+          "Ta zamanto ita ce mai arzikin garin"
+        ],
+        [
+          "^LABARIN KURWA DA ZAKI$",
+          "Labarin Kurwa da Zaki"
+        ],
+        [
+          "zane-zane:, ",
+          "zane-zane: "
+        ],
+        [
+          "Loise W Wakahia, Ep13/01189/15",
+          "Loise W Wakahia"
+        ]
+      ],
+      "append": "Tushe: African Storybook (https://www.africanstorybook.org), lasisin CC BY 4.0."
+    },
+    {
+      "id": "ha-tarihin-kasar-hausa",
+      "level": "B1",
+      "title": "Tarihin ƙasar Hausa",
+      "author": "Wikipedia",
+      "summary": "Encyclopedia introductions from the Hausa Wikipedia on the Hausa lands: the language and its Ajami script, Bayajidda and the snake of Daura, the seven Hausa states, Queen Amina, Kano and Zaria, Niger, and Hausa writers and leaders.",
+      "url": "https://ha.wikipedia.org/",
+      "license": "CC BY-SA 4.0",
+      "tags": [
+        "history",
+        "culture",
+        "legends"
+      ],
+      "source": "wikipedia",
+      "pages": [
+        "Harshen Hausa",
+        "Ajami",
+        "Bayajidda",
+        "Daurama",
+        "Kusugu",
+        "Hausa Bakwai",
+        "Gobir",
+        "Sarauniya Amina",
+        "Zariya",
+        "Kano (birni)",
+        "Dutsen Dala",
+        "Gidan Rumfa",
+        "Gidan Makama",
+        "Kasuwar Kurmi",
+        "Nana Asma'u",
+        "Nijar (ƙasa)",
+        "Tabkin Chadi",
+        "Abubakar Imam",
+        "Magana Jari Ce",
+        "Mamman Shata",
+        "Ahmadu Bello",
+        "Abubakar Tafawa Balewa"
+      ],
+      "replace": [
+        [
+          "^Nijar \\(ƙasa\\)$",
+          "Nijar"
+        ],
+        [
+          "^Kano \\(birni\\)$",
+          "Kano"
+        ],
+        [
+          "^Kusugu$",
+          "Rijiyar Kusugu"
+        ],
+        [
+          "yaďuwa",
+          "yaɗuwa"
+        ],
+        [
+          "Hausawa nada asali a Kasar Najeriya da kasar Habasha wato \\(nijer\\)",
+          "Hausawa nada asali a Kasar Najeriya da kasar Nijar"
+        ],
+        [
+          "Ajami \\(عجمى\\)",
+          "Ajami"
+        ],
+        [
+          "\\.an samu cigaba sosai a zamanin baya",
+          ". An samu cigaba sosai a zamanin baya."
+        ],
+        [
+          "\\nBibiyi tarihin zuwan Bayajidda[^\\n]*\\nGabatarwa\\.\\n[^\\n]*",
+          ""
+        ],
+        [
+          "Nijar\\(kasa\\)",
+          "Nijar"
+        ],
+        [
+          "^'Hausa Bakwai:",
+          "Hausa Bakwai:"
+        ],
+        [
+          "1\\. Daura 2\\. Kano 3\\. Katsina4\\. Zazzau \\(Zariya\\)5\\. Gobir6\\. Rano 7\\. Hadejia Biram\\(Garun Gabas\\)Akwai kuma waɗanda ake kira da Banza Bakwai\\.",
+          "Daura, Kano, Katsina, Zazzau (Zariya), Gobir, Rano da Biram (Haɗejiya, Garun Gabas). Akwai kuma waɗanda ake kira da Banza Bakwai."
+        ],
+        [
+          "Banza Bakwai daga baya",
+          "Banza Bakwai: daga baya"
+        ],
+        [
+          "Zamfara2\\. Kebbi 3\\. Yawuri \\(Yauri\\) 4\\. Gwari 5\\. Kororafa \\(Kwararrafa, Jukun\\)6\\. Nupe 7\\. Ilorin \\(Yoruba\\)",
+          "Zamfara, Kebbi, Yawuri (Yauri), Gwari, Kororafa (Kwararrafa, Jukun), Nupe da Ilorin (Yoruba)."
+        ],
+        [
+          "Yaren daya Sahara a duniya gaba daya\\. ",
+          ""
+        ],
+        [
+          "gine -ginen",
+          "gine-ginen"
+        ],
+        [
+          "kadada 33 \\(130,000 \\)",
+          "kadada 33"
+        ],
+        [
+          "kayan gargajiya\\.\\]\\] ",
+          "kayan gargajiya. "
+        ],
+        [
+          "\\[\\[Jerin sarakunan Kano\\|",
+          ""
+        ],
+        [
+          " \\(Nana Asmaʼu bint Shehu Usman dan Fodiyo , Larabci: [^)]*\\)",
+          ""
+        ],
+        [
+          "Alhaji Abubakar ImamAbubakar Imam +O\\.B\\.E",
+          "Alhaji Abubakar Imam O.B.E"
+        ],
+        [
+          "pronunciationⓘ MON ",
+          ""
+        ],
+        [
+          "Abubakar Imam shine marubucin",
+          "Abubakar Imam shi ne marubucin"
+        ],
+        [
+          "shi ne\\(Abu Yazid\\)",
+          "shi ne (Abu Yazid)"
+        ],
+        [
+          "\\(Demonym: Gobirawa\\)",
+          "(mutanenta: Gobirawa)"
+        ],
+        [
+          "^Nana Asma’u An haife ta",
+          "Nana Asma’u: an haife ta"
+        ],
+        [
+          "Hausawa\\.Magana Jari Ce\\.$",
+          "Hausawa."
+        ],
+        [
+          "trans-Sahara\\. na ɗaya",
+          "trans-Sahara. Kano na ɗaya"
+        ],
+        [
+          "wajan 22 million mutanan ƙasar Nijar musulmai ne *$",
+          "wajan miliyan 22 na mutanan ƙasar Nijar musulmai ne."
+        ],
+        [
+          "littafin litreure",
+          "littafin adabi"
+        ],
+        [
+          "Najeriya Najeriya",
+          "Najeriya"
+        ],
+        [
+          "([a-zɗƙɓ'’])\\.([A-ZƘƊƁ])",
+          "\\1. \\2"
+        ],
+        [
+          ",(?=[^\\s\\d])",
+          ", "
+        ],
+        [
+          "(?<!\\.)\\.\\.(?!\\.)",
+          "."
+        ],
+        [
+          " +\\.",
+          "."
+        ],
+        [
+          " +,",
+          ","
+        ],
+        [
+          "\\(\\s*\\)",
+          ""
+        ],
+        [
+          "  +",
+          " "
+        ],
+        [
+          "[ \\t]+\\n",
+          "\\n"
+        ]
+      ],
+      "append": "Tushe: Wikipedia, kundin sani na kyauta (https://ha.wikipedia.org/), gabatarwar maƙalun da aka ambata, lasisin CC BY-SA 4.0."
+    },
+    {
+      "id": "ha-aladun-hausawa",
+      "level": "B1",
+      "title": "Al'adun Hausawa",
+      "author": "Wikipedia",
+      "summary": "Encyclopedia introductions from the Hausa Wikipedia on Hausa customs and food: the Durbar festival, dambe boxing, praise-chants, folk tales and riddles, crafts and dress, tuwo, fura, suya, kilishi and kosai.",
+      "url": "https://ha.wikipedia.org/",
+      "license": "CC BY-SA 4.0",
+      "tags": [
+        "culture",
+        "nonfiction"
+      ],
+      "source": "wikipedia",
+      "pages": [
+        "Durbar",
+        "Hawan Daushe",
+        "Dambe",
+        "Kirari",
+        "Tatsuniya",
+        "Kacici-kacici",
+        "Gaisuwa",
+        "Kasuwa",
+        "Noma",
+        "Saƙa",
+        "Wanzanci",
+        "Babbar riga",
+        "Rawani",
+        "Lalle",
+        "Algaita",
+        "Tuwo",
+        "Tuwon shinkafa",
+        "Miyar kuka",
+        "Fura",
+        "Ƙuli-ƙuli",
+        "Kilishi",
+        "Suya",
+        "Ƙosai",
+        "Ɗanwake",
+        "Kuka"
+      ],
+      "replace": [
+        [
+          "\\nManazarta\\n[\\s\\S]*?Hawan Dorayi\\n?",
+          "\\n"
+        ],
+        [
+          " Kalmar Hausa \"daæmaænga\" ana kiran 'yan dambe\\.",
+          ""
+        ],
+        [
+          "^\\.(Sarki|Malamai|Tsofaffi)$",
+          ""
+        ],
+        [
+          "sannan a barbecue,",
+          "sannan a gasa shi,"
+        ],
+        [
+          "^ne na musamman\\.$",
+          ""
+        ],
+        [
+          "^[.,]+$",
+          ""
+        ],
+        [
+          "Ƙuli-ƙuli \\(Groundnut cake\\) ",
+          "Ƙuli-ƙuli: "
+        ],
+        [
+          "\\.kosai Yana",
+          ". Kosai yana"
+        ],
+        [
+          "\\n\\nMenene Noma\\?\\n\\nNoma yana da kuma ma'anoni da dama kasancewar irin a\\n",
+          "\\n"
+        ],
+        [
+          "noma tushen arziki\\.$",
+          "noma tushen arziki.\""
+        ],
+        [
+          "sune haka:\\n\\nkaho\\naski\\ncore belu-belu\\nkaciya KO shayi\\n\\nbada magani\\nbille/tsaga",
+          "sune haka: kaho, aski, core belu-belu, kaciya ko shayi, bada magani da bille ko tsaga."
+        ],
+        [
+          "^Rawani ?,Yana",
+          "Rawani yana"
+        ],
+        [
+          "idan kuma muka dawo bangaren *\\nMalunta misali",
+          "idan kuma muka dawo bangaren malunta, misali"
+        ],
+        [
+          "ya narake ya Gina jiki$",
+          "ya narke ya gina jiki."
+        ],
+        [
+          "gyadar Qamshi",
+          "gyadar ƙamshi"
+        ],
+        [
+          "raye -raye",
+          "raye-raye"
+        ],
+        [
+          "miqa gisuwa",
+          "miƙa gaisuwa"
+        ],
+        [
+          "^Kilishi naman kilishi",
+          "Kilishi: naman kilishi"
+        ],
+        [
+          "^Tuwon shinkafa tuwon shinkafa dai",
+          "Tuwon shinkafa dai"
+        ],
+        [
+          "([a-zɗƙɓ'’])\\.([A-ZƘƊƁ])",
+          "\\1. \\2"
+        ],
+        [
+          ",(?=[^\\s\\d])",
+          ", "
+        ],
+        [
+          "(?<!\\.)\\.\\.(?!\\.)",
+          "."
+        ],
+        [
+          " +\\.",
+          "."
+        ],
+        [
+          " +,",
+          ","
+        ],
+        [
+          "\\(\\s*\\)",
+          ""
+        ],
+        [
+          "  +",
+          " "
+        ],
+        [
+          "[ \\t]+\\n",
+          "\\n"
+        ]
+      ],
+      "append": "Tushe: Wikipedia, kundin sani na kyauta (https://ha.wikipedia.org/), gabatarwar maƙalun da aka ambata, lasisin CC BY-SA 4.0."
+    }
+  ]
+}
