@@ -6,6 +6,7 @@ with who made it and under which licence in tools/pictures/credits.tsv.
 
 Usage (needs Pillow; tools/pictures/README.md says how to set it up):
   fetch_pictures.py fetch --language pt      photos for the scenes the language's courses use, missing ones only
+                     [--scenes FILE]         only the scenes listed in FILE
   fetch_pictures.py sheet --language pt      contact sheets of the chosen photos, to look them over
                      [--scenes FILE]         only the scenes listed in FILE
   fetch_pictures.py candidates <scene>       a sheet of a scene's candidates, numbered
@@ -157,10 +158,10 @@ def use(scene, result, image):
     save_credits(rows)
 
 
-def fetch(language):
+def fetch(language, only=None):
     library = scenes()
     done = credits()
-    wanted = [s for s in used_scenes(language) if s not in done or not os.path.exists(os.path.join(PHOTOS, f"{s}.webp"))]
+    wanted = [s for s in used_scenes(language) if (only is None or s in only) and (s not in done or not os.path.exists(os.path.join(PHOTOS, f"{s}.webp")))]
     print(f"{len(wanted)} scenes to fetch")
     for n, scene in enumerate(wanted, 1):
         try:
@@ -227,7 +228,9 @@ def candidate_sheet(scene):
 def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = parser.add_subparsers(dest="command", required=True)
-    sub.add_parser("fetch").add_argument("--language", required=True)
+    get_photos = sub.add_parser("fetch")
+    get_photos.add_argument("--language", required=True)
+    get_photos.add_argument("--scenes", help="a file of scene ids, one a line, to fetch only those")
     looks = sub.add_parser("sheet")
     looks.add_argument("--language", required=True)
     looks.add_argument("--scenes", help="a file of scene ids, one a line, to show only those")
@@ -237,7 +240,7 @@ def main():
     pick.add_argument("index", type=int)
     args = parser.parse_args()
     if args.command == "fetch":
-        fetch(args.language)
+        fetch(args.language, set(open(args.scenes).read().split()) if args.scenes else None)
     elif args.command == "sheet":
         sheets(args.language, set(open(args.scenes).read().split()) if args.scenes else None)
     elif args.command == "candidates":
