@@ -1,5 +1,7 @@
 package com.idiomiko.core.ui.components
 
+import kotlinx.coroutines.withContext
+import kotlinx.coroutines.Dispatchers
 import androidx.compose.foundation.Image
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.collectAsState
@@ -24,7 +26,14 @@ fun rememberPicture(itemId: String): ImageBitmap? {
     val pictures = LocalPictures.current ?: return null
     val version by pictures.version.collectAsState()
     val picture by produceState(DecodedPictures.cached(itemId), itemId, version) {
-        value = pictures.picture(itemId)?.let { DecodedPictures.decode(itemId, it.scene, it.bytes) }
+        val found = pictures.picture(itemId)
+        value = when {
+            found == null -> null
+            else -> DecodedPictures.ofScene(itemId, found.scene)
+                // Decoded off the screen's thread, which a list of photos would otherwise hold up; the cache stays on it.
+                ?: withContext(Dispatchers.Default) { runCatching { found.bytes.decodeToImageBitmap() }.getOrNull() }
+                    ?.also { DecodedPictures.keep(itemId, found.scene, it) }
+        }
     }
     return picture
 }
@@ -38,7 +47,7 @@ fun ItemPicture(itemId: String, modifier: Modifier, shape: Shape = AppShapes.pan
 
 /**
  * Photos decoded once for each scene, as lessons share them, and the latest scene each id showed, so a
- * list scrolled back shows its pictures at once. Only the most recent are kept.
+ * list scrolled back shows its pictures at once. Only the most recent are kept. Used from the screen's thread only.
  */
 private object DecodedPictures {
     private const val KEPT = 96
@@ -47,12 +56,15 @@ private object DecodedPictures {
 
     fun cached(itemId: String): ImageBitmap? = sceneOf[itemId]?.let { byScene[it] }
 
-    fun decode(itemId: String, scene: String, bytes: ByteArray): ImageBitmap? {
+    /** The scene's photo if it is decoded already, marked as just used. */
+    fun ofScene(itemId: String, scene: String): ImageBitmap? {
         sceneOf[itemId] = scene
-        byScene.remove(scene)?.let { byScene[scene] = it; return it }
-        val bitmap = runCatching { bytes.decodeToImageBitmap() }.getOrNull() ?: return null
+        return byScene.remove(scene)?.also { byScene[scene] = it }
+    }
+
+    fun keep(itemId: String, scene: String, bitmap: ImageBitmap) {
+        sceneOf[itemId] = scene
         byScene[scene] = bitmap
         if (byScene.size > KEPT) byScene.remove(byScene.keys.first())
-        return bitmap
     }
 }

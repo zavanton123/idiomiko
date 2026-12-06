@@ -2,7 +2,7 @@ package com.idiomiko.core.data.coursepack
 
 import app.cash.sqldelight.async.coroutines.awaitAsList
 import co.touchlab.kermit.Logger
-import com.idiomiko.core.data.db.databaseDispatcher
+import kotlinx.coroutines.Dispatchers
 import com.idiomiko.core.domain.courses.CoursePack
 import com.idiomiko.core.domain.courses.PictureCredit
 import com.idiomiko.core.domain.courses.PictureSet
@@ -34,7 +34,8 @@ class PicturePackRepository(private val files: CoursePackFiles) : PictureStore {
 
     private fun PicturePack.asFile() = CoursePack(id, languageCode, title = id, summary = "", url = url, downloadSize = downloadSize)
 
-    private suspend fun <T> withPack(pack: PicturePack, block: suspend (CoursePackDatabase) -> T): T? = withContext(databaseDispatcher) {
+    // Its own file, read off the database's single thread, which the app's own queries would wait behind.
+    private suspend fun <T> withPack(pack: PicturePack, block: suspend (CoursePackDatabase) -> T): T? = withContext(Dispatchers.Default) {
         val driver = try {
             files.openDriver(pack.asFile())
         } catch (e: Exception) {
