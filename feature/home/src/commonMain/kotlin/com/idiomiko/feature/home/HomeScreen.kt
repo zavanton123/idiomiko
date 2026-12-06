@@ -51,7 +51,7 @@ fun HomeScreen(onNavigate: (Route) -> Unit, viewModel: HomeViewModel = koinViewM
             return@Scaffold
         }
         PageColumn(padding) {
-            HomeContent(state, HomeActions(onNavigate, onOpenLesson = viewModel::openLesson, onContinuePlaylist = viewModel::continuePlaylist, onSavedToday = viewModel::showSavedToday))
+            HomeContent(state, HomeActions(onNavigate, onOpenLesson = viewModel::openLesson, onContinuePlaylist = { viewModel.continuePlaylist(); onNavigate(Route.Player) }, onSavedToday = viewModel::showSavedToday))
         }
     }
     val savedToday by viewModel.savedToday.collectAsStateWithLifecycle()
@@ -60,7 +60,7 @@ fun HomeScreen(onNavigate: (Route) -> Unit, viewModel: HomeViewModel = koinViewM
     }
 }
 
-/** What the page's parts do: go somewhere, open a lesson, play the playlist on, list the words saved today. */
+/** What the page's parts do: go somewhere, open a lesson, play the playlist on in the player, list the words saved today. */
 internal class HomeActions(
     val onNavigate: (Route) -> Unit,
     val onOpenLesson: (CourseProgress, LessonProgress) -> Unit = { _, _ -> },
