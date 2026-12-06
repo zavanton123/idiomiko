@@ -11,13 +11,13 @@ class PictureServiceTest {
         val installed = mutableSetOf<String>()
         var downloads = 0
         var reads = 0
-        override suspend fun installedSize(pack: PicturePack): Long? = if (pack.id in installed) 1_000 else null
+        override suspend fun installedSize(pack: PicturePack): Long? = if (pack.fileId in installed) 1_000 else null
         override suspend fun install(pack: PicturePack, onProgress: (Float?) -> Unit) {
             downloads++
             if (failing) error("offline")
-            installed += pack.id
+            installed += pack.fileId
         }
-        override suspend fun remove(pack: PicturePack) { installed -= pack.id }
+        override suspend fun remove(pack: PicturePack) { installed -= pack.fileId }
         override suspend fun read(pack: PicturePack): PictureSet {
             reads++
             return PictureSet(mapOf("pt-mini-0100" to "home", "pt-mini-0100-01" to "home", "pt-mini-0100-02" to "cat"), mapOf("home" to byteArrayOf(1), "cat" to byteArrayOf(2)))
@@ -51,6 +51,15 @@ class PictureServiceTest {
     }
 
     @Test
+    fun aRebuiltPackReplacesTheEarlierOne() = runTest {
+        val store = FakeStore()
+        val pack = PicturePacks.forLanguage("pt")!!
+        store.installed += pack.earlier.map { it.fileId }
+        PictureService(store).ensureInstalled("pt")
+        assertEquals(setOf(pack.fileId), store.installed.toSet(), "the earlier versions are deleted once the new one is here")
+    }
+
+        @Test
     fun aFailedDownloadOnlyLeavesThePicturesOut() = runTest {
         val pictures = PictureService(FakeStore(failing = true))
         pictures.ensureInstalled("pt")

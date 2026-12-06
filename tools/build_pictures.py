@@ -7,11 +7,13 @@ the course packs. Each course and lesson id points at a scene (tools/pictures/<c
 each scene used has its photo (tools/pictures/photos, made by tools/fetch_pictures.py) and its
 credits (tools/pictures/credits.tsv). A scene without a photo leaves its courses and lessons out.
 
-Usage: python3 tools/build_pictures.py --language pt
+Usage: python3 tools/build_pictures.py --language pt --version 2
+
+A device keeps the pack it downloaded until the app names a newer version, so a rebuilt pack ships under
+a new version (pictures-pt-v2.sqlite.gzip) with that version set in PicturePacks.
 
 The pack has the course packs' format and is opened like one, so its layout must match
 core/data/src/commonMain/sqldelight-coursepack (PicturePack.sq) and FORMAT tools/build_courses.py's.
-Unlike courses, pictures are read from the pack each time, so a new pack replaces the old one.
 """
 import argparse
 import csv
@@ -49,6 +51,7 @@ def read_tsv(path):
 def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--language", required=True)
+    parser.add_argument("--version", type=int, default=1, help="the pack's version in PicturePacks; each rebuild shipped needs a new one")
     args = parser.parse_args()
     items = read_tsv(os.path.join(HERE, f"{args.language}-scenes.tsv"))
     credits = {row["scene"]: row for row in read_tsv(os.path.join(HERE, "credits.tsv"))}
@@ -57,7 +60,7 @@ def main():
     missing = sorted({row["scene_id"] for row in items} - present)
 
     os.makedirs(OUT, exist_ok=True)
-    out = os.path.join(OUT, f"pictures-{args.language}.sqlite")
+    out = os.path.join(OUT, f"pictures-{args.language}" + (f"-v{args.version}" if args.version > 1 else "") + ".sqlite")
     if os.path.exists(out):
         os.remove(out)
     db = sqlite3.connect(out)

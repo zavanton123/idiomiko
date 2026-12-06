@@ -66,7 +66,7 @@ class PicturePackTest {
 
         pictures.remove("pt")
         assertNull(pictures.picture("pt-mini-0100-01"))
-        assertTrue(directory.listFiles().orEmpty().none { it.name.startsWith("pictures-pt.sqlite") }, "the file is deleted")
+        assertTrue(directory.listFiles().orEmpty().none { it.name.startsWith("pictures-pt") }, "the file is deleted")
     }
 
     @Test

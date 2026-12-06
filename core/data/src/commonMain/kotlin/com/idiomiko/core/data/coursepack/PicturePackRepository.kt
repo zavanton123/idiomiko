@@ -32,7 +32,7 @@ class PicturePackRepository(private val files: CoursePackFiles) : PictureStore {
         db.picturePackQueries.selectPictureCredits().awaitAsList().map { PictureCredit(it.title, it.author, it.license, it.license_url, it.source_url) }
     }.orEmpty()
 
-    private fun PicturePack.asFile() = CoursePack(id, languageCode, title = id, summary = "", url = url, downloadSize = downloadSize)
+    private fun PicturePack.asFile() = CoursePack(fileId, languageCode, title = id, summary = "", url = url, downloadSize = downloadSize)
 
     // Its own file, read off the database's single thread, which the app's own queries would wait behind.
     private suspend fun <T> withPack(pack: PicturePack, block: suspend (CoursePackDatabase) -> T): T? = withContext(Dispatchers.Default) {

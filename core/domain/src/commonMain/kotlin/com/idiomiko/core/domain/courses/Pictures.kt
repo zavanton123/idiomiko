@@ -20,14 +20,22 @@ data class PicturePack(
     val languageCode: String,
     val url: String,
     val downloadSize: Long,
-)
+    /** Goes up when the pack is rebuilt, so devices with the earlier one download it again. */
+    val version: Int = 1,
+) {
+    /** The name it is kept under on the device; each version has its own. */
+    val fileId: String get() = if (version == 1) id else "$id-v$version"
+
+    /** The same pack's earlier versions, to delete once this one is here. */
+    val earlier: List<PicturePack> get() = (1 until version).map { copy(version = it) }
+}
 
 /** The picture packs the app knows how to download, one per language that has them. */
 object PicturePacks {
     private const val BASE_URL = "https://github.com/zavanton123/idiomiko/releases/download/courses-v1"
 
     val all: List<PicturePack> = listOf(
-        PicturePack("pictures-pt", "pt", "$BASE_URL/pictures-pt.sqlite.gzip", downloadSize = 7825162),
+        PicturePack("pictures-pt", "pt", "$BASE_URL/pictures-pt-v2.sqlite.gzip", downloadSize = 7893173, version = 2),
     )
 
     fun forLanguage(code: String): PicturePack? = all.firstOrNull { it.languageCode == code }
@@ -87,6 +95,7 @@ class PictureService(private val store: PictureStore) {
         try {
             if (store.installedSize(pack) != null) return
             store.install(pack) {}
+            pack.earlier.forEach { store.remove(it) }
             lock.withLock { sets.remove(pack.id) }
             _version.update { it + 1 }
         } catch (e: CancellationException) {
@@ -98,7 +107,7 @@ class PictureService(private val store: PictureStore) {
 
     suspend fun remove(languageCode: String) {
         val pack = PicturePacks.forLanguage(languageCode) ?: return
-        store.remove(pack)
+        (pack.earlier + pack).forEach { store.remove(it) }
         lock.withLock { sets.remove(pack.id) }
         _version.update { it + 1 }
     }
