@@ -1,8 +1,6 @@
 package com.idiomiko.feature.playlists
 
 import com.idiomiko.core.ui.components.rememberTextPicture
-import androidx.compose.foundation.layout.widthIn
-import androidx.compose.foundation.layout.aspectRatio
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.foundation.Image
 import androidx.compose.ui.input.pointer.pointerInput
@@ -203,20 +201,22 @@ private fun NowPlaying(state: PlayerUiState, viewModel: PlayerViewModel, onNavig
             AppIconButton(Icons.AutoMirrored.Filled.KeyboardArrowRight, contentDescription = tr("Next text"), onClick = player::next, enabled = p.hasNext, style = IconButtonStyle.Outlined, modifier = Modifier.testTag("next-text"))
             if (p.pageCount > 1) Text(tr("Page {0} of {1}", p.page, p.pageCount), Modifier.weight(1f), style = MaterialTheme.typography.bodyMedium, color = colors.onSurfaceVariant, textAlign = TextAlign.End)
         }
-        // The text's photo or cover over its title, where it has one.
-        item?.let { rememberTextPicture(it.bookId) }?.let { picture ->
-            Image(
-                picture,
-                contentDescription = null,
-                modifier = Modifier.widthIn(max = NOW_PLAYING_PICTURE).fillMaxWidth().aspectRatio(NOW_PLAYING_RATIO).clip(AppShapes.large),
-                contentScale = ContentScale.Crop,
-            )
-        }
-        Column(verticalArrangement = Arrangement.spacedBy(AppSpacing.xs)) {
-            Text(item?.title.orEmpty(), style = AppText.sectionTitle, maxLines = 2, overflow = TextOverflow.Ellipsis)
-            // The text being heard in the reader, at its page.
-            textRoute(state)?.let { route ->
-                LinkText(tr("Go to source"), onClick = { onNavigate(route) }, style = MaterialTheme.typography.bodyMedium, modifier = Modifier.testTag("go-to-source"))
+        // The text's photo or cover beside its title, small: the card's height is the sentence's and the controls'.
+        Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(AppSpacing.l)) {
+            item?.let { rememberTextPicture(it.bookId) }?.let { picture ->
+                Image(
+                    picture,
+                    contentDescription = null,
+                    modifier = Modifier.size(width = NOW_PLAYING_PICTURE_WIDTH, height = NOW_PLAYING_PICTURE_HEIGHT).clip(AppShapes.panel),
+                    contentScale = ContentScale.Crop,
+                )
+            }
+            Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(AppSpacing.xs)) {
+                Text(item?.title.orEmpty(), style = AppText.sectionTitle, maxLines = 2, overflow = TextOverflow.Ellipsis)
+                // The text being heard in the reader, at its page.
+                textRoute(state)?.let { route ->
+                    LinkText(tr("Go to source"), onClick = { onNavigate(route) }, style = MaterialTheme.typography.bodyMedium, modifier = Modifier.testTag("go-to-source"))
+                }
             }
         }
         val problem = p.problem
@@ -416,7 +416,7 @@ private val DONE_BUTTON = 340.dp
 private val NUMBER_WIDTH = 20.dp
 
 /** The photo of the text being heard, and of each text up next. */
-private val NOW_PLAYING_PICTURE = 480.dp
-private const val NOW_PLAYING_RATIO = 16f / 9f
+private val NOW_PLAYING_PICTURE_WIDTH = 96.dp
+private val NOW_PLAYING_PICTURE_HEIGHT = 64.dp
 private val QUEUE_PICTURE_WIDTH = 48.dp
 private val QUEUE_PICTURE_HEIGHT = 36.dp
