@@ -1,5 +1,7 @@
 package com.idiomiko.core.domain.books
 
+import kotlinx.coroutines.sync.withPermit
+import kotlinx.coroutines.sync.Semaphore
 import com.idiomiko.core.domain.courses.Picture
 import com.idiomiko.core.domain.courses.PictureService
 import kotlinx.coroutines.CancellationException
@@ -40,6 +42,30 @@ class BookCovers(
     // One download at a time: the libraries are free services, and a list shows many books at once.
     private val fetching = Mutex()
 
+    // A catalog's covers, only while the app runs: a shelf of books not added yet, a few at a time.
+    private val browsing = Semaphore(BROWSING_AT_ONCE)
+    private val seen = LinkedHashMap<String, ByteArray?>()
+    private val seenLock = Mutex()
+
+    /** The picture at a catalog's cover address [url], fetched once while the app runs; null where there is none. */
+    suspend fun imageAt(url: String): Picture? {
+        seenLock.withLock { if (url in seen) return seen[url]?.let { Picture(url, it) } }
+        val image = browsing.withPermit {
+            try {
+                downloader.image(url)
+            } catch (e: CancellationException) {
+                throw e
+            } catch (_: Exception) {
+                null
+            }
+        }
+        seenLock.withLock {
+            seen[url] = image
+            if (seen.size > BROWSING_KEPT) seen.remove(seen.keys.first())
+        }
+        return image?.let { Picture(url, it) }
+    }
+
     /** Notes the cover a catalog named for a book just added, to fetch when the book is first shown. */
     suspend fun remember(bookId: Long, imageUrl: String) = store.save(bookId, StoredCover(imageUrl, null, Instant.DISTANT_PAST))
 
@@ -75,6 +101,8 @@ class BookCovers(
 
     companion object {
         private val RETRY_AFTER = 7.days
+        private const val BROWSING_AT_ONCE = 4
+        private const val BROWSING_KEPT = 150
         private val PACK_PREFIXES = listOf("idiomiko-books://", "tayra-books://")
 
         /** The pack book a book was installed from, by its id in the pack ("pt-dom-casmurro"), or null for any other book. */

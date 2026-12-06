@@ -64,6 +64,23 @@ fun rememberBookCover(bookId: Long, sourceUri: String?): ImageBitmap? {
 
 private val NO_VERSION = MutableStateFlow(0)
 
+/** The cover at a catalog's address [url], for a book not in the library yet; null while there is none. */
+@Composable
+fun rememberCoverAt(url: String?): ImageBitmap? {
+    val covers = LocalBookCovers.current ?: return null
+    if (url == null) return null
+    val cover by produceState(DecodedPictures.cached(url), url) {
+        val found = covers.imageAt(url)
+        value = when {
+            found == null -> null
+            else -> DecodedPictures.ofScene(url, found.scene)
+                ?: withContext(Dispatchers.Default) { runCatching { found.bytes.decodeToImageBitmap() }.getOrNull() }
+                    ?.also { DecodedPictures.keep(url, found.scene, it) }
+        }
+    }
+    return cover
+}
+
 /** The photo of the course or lesson with [itemId], cut to fill [modifier]'s size, or [fallback] while it has none. */
 @Composable
 fun ItemPicture(itemId: String, modifier: Modifier, shape: Shape = AppShapes.panel, fallback: @Composable () -> Unit = {}) {

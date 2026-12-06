@@ -1,5 +1,7 @@
 package com.idiomiko.feature.books
 
+import com.idiomiko.core.ui.components.rememberCoverAt
+import com.idiomiko.core.ui.components.PictureCover
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -138,7 +140,8 @@ private fun FoundBookDialog(item: FoundBookItem, actions: FindBooksActions, onDi
         text = {
             Column(verticalArrangement = Arrangement.spacedBy(AppSpacing.m)) {
                 Row(horizontalArrangement = Arrangement.spacedBy(AppSpacing.l)) {
-                    BookCover(book.title, DIALOG_COVER, code = null)
+                    val cover = rememberCoverAt(book.coverUrl)
+                    if (cover != null) PictureCover(cover, DIALOG_COVER) else BookCover(book.title, DIALOG_COVER, code = null)
                     Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(AppSpacing.s)) {
                         val byline = listOfNotNull(book.authors.joinToString(", ").inLearnedScript().takeIf { it.isNotEmpty() }, book.level).joinToString(" · ")
                         if (byline.isNotEmpty()) Text(byline, style = AppText.emphasis)

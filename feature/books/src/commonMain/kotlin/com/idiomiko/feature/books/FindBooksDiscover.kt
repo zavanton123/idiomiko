@@ -1,5 +1,7 @@
 package com.idiomiko.feature.books
 
+import com.idiomiko.core.ui.components.rememberCoverAt
+import com.idiomiko.core.ui.components.PictureCover
 import androidx.compose.foundation.lazy.rememberLazyListState
 import com.idiomiko.core.ui.components.BottomScrollbarRoom
 import com.idiomiko.core.ui.components.BottomEdgeScrollbar
@@ -476,7 +478,8 @@ private fun CoverTile(item: FoundBookItem, width: Dp, meta: String, actions: Fin
     val book = item.book
     Column(Modifier.width(width).clip(AppShapes.compact).clickable { open(item) }.testTag("cover-${book.id}")) {
         Box {
-            BookCover(book.title, width, code = null, typeShare = SHELF_TYPE)
+            val cover = rememberCoverAt(book.coverUrl)
+            if (cover != null) PictureCover(cover, width) else BookCover(book.title, width, code = null, typeShare = SHELF_TYPE)
             KnownBadge(item, Modifier.align(Alignment.TopStart).padding(AppSpacing.m))
             AddBadge(item, actions, Modifier.align(Alignment.TopEnd).padding(AppSpacing.s))
         }
