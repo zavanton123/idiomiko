@@ -45,6 +45,7 @@ from frequency_hausa import AJAMI, hausa_clean  # noqa: E402
 import frequency_uzbek  # noqa: E402
 from frequency_yoruba import WORD_ONLY as YORUBA_WORD_RE, bare, dotless, toneless, yoruba_standard  # noqa: E402
 from frequency_burmese import my_normalise  # noqa: E402
+import frequency_levantine  # noqa: E402
 
 # Per source language: the English name, the stem of its Russian/German Wiktionary section files
 # (dictionaries/<stem>-to-russian.jsonl, dictionaries/<stem>-to-german.jsonl) and the English
@@ -109,6 +110,8 @@ SOURCES = {
     "uz": ("Uzbek", None, "dictionaries/kaikki.org-dictionary-Uzbek.jsonl.gz"),
     "yo": ("Yoruba", None, "dictionaries/kaikki.org-dictionary-Yoruba.jsonl.gz"),
     "my": ("Burmese", None, "dictionaries/kaikki.org-dictionary-Burmese.jsonl.gz"),
+    # The South and North Levantine dumps joined (frequency_levantine.join_dumps).
+    "apc": ("Levantine Arabic", None, "dictionaries/kaikki.org-dictionary-LevantineArabic.jsonl"),
 }
 # Gloss languages that come from their own Wiktionary: the dump file suffix and the pattern of
 # a sense that only says "variant of X".
@@ -591,7 +594,8 @@ BURMESE_WORD_RE = re.compile("^[\u1000-\u109f]+$")
 
 # How each source's spellings are normalised before matching, when it needs it at all.
 CLEANERS = {"mr": clean_marathi, "te": clean_telugu, "gu": clean_gujarati, "bn": clean_bengali, "ta": clean_tamil, "pa": clean_gurmukhi, "sr": clean_serbian_cyrillic, "uk": strip_pitch, "be": strip_pitch, "ru": strip_pitch, "bg": strip_pitch, "mk": strip_pitch, "hr": strip_pitch, "la": strip_length,
-            "ur": urdu_fold, "ne": clean_nepali, "ps": clean_pashto, "si": frequency_sinhala.clean, "ha": hausa_clean, "zu": strip_zulu_tones, "so": somali_plain, "uz": frequency_uzbek.normalise, "yo": yoruba_standard, "my": my_normalise}
+            "ur": urdu_fold, "ne": clean_nepali, "ps": clean_pashto, "si": frequency_sinhala.clean, "ha": hausa_clean, "zu": strip_zulu_tones, "so": somali_plain, "uz": frequency_uzbek.normalise, "yo": yoruba_standard, "my": my_normalise,
+            "apc": frequency_levantine.plain}
 
 
 def pashto_translation_entries(kept):
@@ -1415,6 +1419,21 @@ def build_english_target(source, en_path, out_path, report_every=200_000):
                 entry_count += 1
         flush()
         label += " and its English entries' translation tables"
+    if source == "apc":
+        kept = {w for (w,) in db.execute("SELECT word FROM entries")}
+        for word, by_pos in sorted(frequency_levantine.translation_entries(kept, SOURCES["en"][2], open_text).items()):
+            for pos, glosses in sorted(by_pos.items()):
+                senses = [{"glosses": [g]} for g in glosses]
+                entry_rows.append((next_id, word, lowercase(word, source), pos, None, json.dumps(senses, ensure_ascii=False, separators=(",", ":"))))
+                next_id += 1
+                entry_count += 1
+        flush()
+        words = {w for (w,) in db.execute("SELECT word FROM entries")}
+        taken = words | {f for (f,) in db.execute("SELECT DISTINCT form_lc FROM forms")}
+        before = db.total_changes
+        db.executemany("INSERT OR IGNORE INTO forms(form_lc, lemma, generated) VALUES (?, ?, 1)", frequency_levantine.pack_forms(words, taken))
+        form_count += db.total_changes - before
+        label = "English Wiktionary South and North Levantine Arabic entries via kaikki.org and its English entries' translation tables"
     if source == "uz":
         kept = {w for (w,) in db.execute("SELECT word FROM entries")}
         for word, by_pos in sorted(uzbek_translation_entries(kept).items()):
@@ -1527,6 +1546,8 @@ def main():
     args.out = args.out or f"dictionaries/{args.source}-{args.target}.sqlite.gzip"
 
     if args.target == "en":
+        if args.source == "apc" and args.en == en_default:
+            args.en = frequency_levantine.join_dumps()
         build_english_target(args.source, args.en, args.out)
         return
     wiktionary, suffix, variant_re = TARGETS[args.target]
