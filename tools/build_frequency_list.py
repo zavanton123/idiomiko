@@ -71,6 +71,7 @@ import frequency_yoruba  # noqa: E402
 import frequency_yiddish  # noqa: E402
 import frequency_latvian  # noqa: E402
 import frequency_belarusian  # noqa: E402
+import frequency_levantine  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DICTIONARIES = os.path.join(ROOT, "dictionaries")
@@ -89,6 +90,7 @@ LANGUAGES = [
     "zu",
     "so",
     "yo",
+    "apc",
 ]
 
 # wordfreq's code where it differs from the app's. wordfreq also answers for a language it lacks
@@ -5566,6 +5568,9 @@ def build(language, source, size):
         return frequency_somali.build(size, download)
     if language == "yo":
         return frequency_yoruba.build(size, download)
+    # Levantine Arabic is counted from colloquial sentences and posts, by the words of its pack (frequency_levantine).
+    if language == "apc":
+        return frequency_levantine.build(size, download)
     order = [source] if source else SOURCE_ORDER.get(language, ["wordfreq", "frequencywords", "leipzig", "wikipedia"])
     found = []
     for name in order:
