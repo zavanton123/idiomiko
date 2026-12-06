@@ -1,5 +1,7 @@
 package com.idiomiko.feature.playlists
 
+import com.idiomiko.core.ui.components.rememberTextPicture
+import com.idiomiko.core.ui.components.PictureCover
 import androidx.compose.foundation.interaction.MutableInteractionSource
 import androidx.compose.foundation.interaction.collectIsHoveredAsState
 import androidx.compose.foundation.LocalIndication
@@ -199,7 +201,7 @@ private fun PageTextRow(state: PlaylistDetailUiState, item: PlaylistItem, index:
         verticalAlignment = Alignment.CenterVertically,
         horizontalArrangement = Arrangement.spacedBy(AppSpacing.m),
     ) {
-        BookCover(item.title, PAGE_ROW_COVER, titled = false)
+        TextCover(item.bookId, item.title, PAGE_ROW_COVER)
         Column(Modifier.weight(1f)) {
             Text(item.title, style = AppText.labelStrong, maxLines = 2, overflow = TextOverflow.Ellipsis)
             val label = statusLabel(status)
@@ -438,7 +440,7 @@ private fun TextRow(
                 modifier = Modifier.size(AppSizes.icon),
             )
         }
-        BookCover(item.title, ROW_COVER, titled = false)
+        TextCover(item.bookId, item.title, ROW_COVER)
         Column(Modifier.weight(1f)) {
             Text(item.title, style = AppText.itemTitle, maxLines = 1, overflow = TextOverflow.Ellipsis)
             Text(
@@ -507,3 +509,10 @@ private val PAGE_ROW_COVER = 34.dp
 private val NUMBER = 28.dp
 private val META = 150.dp
 private val STATUS = 130.dp
+
+/** A text's picture, its lesson's photo or its book's cover, or else its drawn cover. */
+@Composable
+private fun TextCover(bookId: Long, title: String, width: Dp) {
+    val picture = rememberTextPicture(bookId)
+    if (picture != null) PictureCover(picture, width) else BookCover(title, width, titled = false)
+}

@@ -1,5 +1,8 @@
 package com.idiomiko.feature.playlists
 
+import com.idiomiko.core.ui.components.rememberTextPicture
+import androidx.compose.ui.layout.ContentScale
+import androidx.compose.foundation.Image
 import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
@@ -60,7 +63,7 @@ internal fun CoverTile(cover: Int, size: Dp, modifier: Modifier = Modifier, icon
 }
 
 /**
- * A playlist's cover: the drawn covers of its first four texts in a square of four, [size] across, with
+ * A playlist's cover: the photos or drawn covers of its first four texts in a square of four, [size] across, with
  * [titled] tiles naming their texts. A playlist of fewer texts fills the rest with shades of its own colour;
  * an empty one is its colour with a music icon.
  */
@@ -87,7 +90,11 @@ internal fun CoverMosaic(playlist: Playlist, size: Dp, shape: Shape, modifier: M
                     val index = row * 2 + column
                     val text = texts.getOrNull(index)
                     val tile = Modifier.weight(1f).fillMaxSize()
-                    if (text != null) {
+                    val picture = text?.let { rememberTextPicture(it.bookId) }
+                    if (text != null && picture != null) {
+                        // The text's photo; its title would only hide it.
+                        Image(picture, contentDescription = null, modifier = tile, contentScale = ContentScale.Crop)
+                    } else if (text != null) {
                         val (start, end) = coverGradient(text.title)
                         Box(tile.drawBehind { drawRect(Brush.linearGradient(listOf(start, end), start = Offset.Zero, end = Offset(this.size.width * TILE_LIGHT_X, this.size.height))) }, contentAlignment = Alignment.BottomStart) {
                             if (titled) {

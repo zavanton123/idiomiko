@@ -1,5 +1,7 @@
 package com.idiomiko.core.domain.books
 
+import kotlinx.coroutines.flow.first
+import com.idiomiko.core.domain.repository.BookRepository
 import kotlinx.coroutines.sync.withPermit
 import kotlinx.coroutines.sync.Semaphore
 import com.idiomiko.core.domain.courses.Picture
@@ -37,8 +39,19 @@ class BookCovers(
     private val store: BookCoverStore,
     private val downloader: CoverDownloader,
     private val pictures: PictureService? = null,
+    /** The library's texts, for the picture of a text known only by its id, as a playlist's are. */
+    private val books: BookRepository? = null,
     private val now: () -> Instant = { Clock.System.now() },
 ) {
+    /** The picture of the text with [bookId]: its lesson's photo for a lesson's text, else the book's cover. */
+    suspend fun ofText(bookId: Long): Picture? {
+        val library = books ?: return null
+        val lessonId = library.observeLessonBooks().first().values.firstOrNull { it.bookId == bookId }?.lessonId
+        if (lessonId != null) return pictures?.picture(lessonId)
+        val book = library.getBook(bookId) ?: return null
+        return cover(bookId, book.sourceUri)
+    }
+
     // One download at a time: the libraries are free services, and a list shows many books at once.
     private val fetching = Mutex()
 

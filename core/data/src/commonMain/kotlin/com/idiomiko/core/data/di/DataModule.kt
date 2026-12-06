@@ -351,7 +351,7 @@ val dataModule: Module = module {
     single { BookPackService(get(), get(), get(), get(), get()) }
     single { BookDiscoveryService(listOfNotNull(GutenbergCatalog(get()), WikisourceCatalog(get()), GdlCatalog(get()), StorybooksCatalog(get()), StoryWeaverCatalog(get()).takeIf { pdfSupported }, WolneLekturyCatalog(get()), AozoraCatalog(get()), LitteraturbankenCatalog(get()), BenYehudaCatalog(get()), AdlCatalog(get()), GanjoorCatalog(get()), AdamastorCatalog(get()), ElgCatalog(get()), TextGridCatalog(get()), LiberLiberCatalog(get()), ElejandriaCatalog(get())), get(), get(), get(), covers = get()) }
     single<BookCoverStore> { BookCoverRepository(get()) }
-    single { BookCovers(get(), WebCoverDownloader(get()), get()) }
+    single { BookCovers(get(), WebCoverDownloader(get()), get(), get()) }
     single<NewsFeedReader> { FeedNewsReader(get()) }
     // A browser may fetch only the sites that allow it, so there the book form offers no web pages.
     if (webPagesSupported) single<WebPageReader> { HttpWebPageReader(get()) }

@@ -64,6 +64,24 @@ fun rememberBookCover(bookId: Long, sourceUri: String?): ImageBitmap? {
 
 private val NO_VERSION = MutableStateFlow(0)
 
+/** The picture of the text with [bookId], as a playlist shows it: its lesson's photo or its book's cover; null while it has none. */
+@Composable
+fun rememberTextPicture(bookId: Long): ImageBitmap? {
+    val covers = LocalBookCovers.current ?: return null
+    val version by (LocalPictures.current?.version ?: NO_VERSION).collectAsState()
+    val itemId = "text-$bookId"
+    val picture by produceState(DecodedPictures.cached(itemId), bookId, version) {
+        val found = covers.ofText(bookId)
+        value = when {
+            found == null -> null
+            else -> DecodedPictures.ofScene(itemId, found.scene)
+                ?: withContext(Dispatchers.Default) { runCatching { found.bytes.decodeToImageBitmap() }.getOrNull() }
+                    ?.also { DecodedPictures.keep(itemId, found.scene, it) }
+        }
+    }
+    return picture
+}
+
 /** The cover at a catalog's address [url], for a book not in the library yet; null while there is none. */
 @Composable
 fun rememberCoverAt(url: String?): ImageBitmap? {
