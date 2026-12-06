@@ -18,10 +18,13 @@ import com.idiomiko.core.domain.service.SpeechEngine
 import com.idiomiko.core.domain.service.TranslationEngine
 import com.idiomiko.core.domain.settings.SettingsRepository
 import com.idiomiko.core.domain.settings.UserSettings
+import kotlinx.coroutines.CoroutineScope
+import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.flow.update
+import kotlinx.coroutines.launch
 import kotlin.time.Clock
 
 /**
@@ -35,6 +38,9 @@ class SettingsRepositoryImpl(
     private val clock: Clock = Clock.System,
 ) : SettingsRepository {
 
+    /** The API key as secure storage last held it, or null while it is still being read. */
+    private val storedKey = MutableStateFlow<String?>(null)
+
     private val state = MutableStateFlow(load())
 
     private val stamps = MutableStateFlow(0L)
@@ -47,6 +53,7 @@ class SettingsRepositoryImpl(
         for (field in SyncedSettings.fields) {
             if (!store.hasKey(SyncedSettings.stampKey(field.name)) && field.read(state.value) != field.read(UserSettings())) stamp(field.name)
         }
+        if (secure.mayAsk) CoroutineScope(Dispatchers.Default).launch { loadSecrets() }
     }
 
     override val settings: StateFlow<UserSettings> = state.asStateFlow()
@@ -105,8 +112,18 @@ class SettingsRepositoryImpl(
     }
 
     private fun load(): UserSettings {
+        if (secure.mayAsk) return read(store, googleTranslateApiKey = "")
         forgetRetiredSettings()
-        return read(store, googleTranslateApiKey = loadSecret(Keys.GOOGLE_TRANSLATE_API_KEY))
+        val key = loadSecret(Keys.GOOGLE_TRANSLATE_API_KEY)
+        storedKey.value = key
+        return read(store, googleTranslateApiKey = key)
+    }
+
+    /** The key arrives once it is read, unless one was entered meanwhile. */
+    private fun loadSecrets() {
+        forgetRetiredSettings()
+        val key = loadSecret(Keys.GOOGLE_TRANSLATE_API_KEY)
+        if (storedKey.compareAndSet(null, key)) state.update { it.copy(googleTranslateApiKey = key) }
     }
 
     private fun read(store: Settings, googleTranslateApiKey: String): UserSettings {
@@ -251,7 +268,13 @@ class SettingsRepositoryImpl(
 
     private fun persist(s: UserSettings) {
         store.inBatch { write(s, store) }
-        storeSecret(Keys.GOOGLE_TRANSLATE_API_KEY, s.googleTranslateApiKey)
+        // Written only when it changes: each write is a round trip to the Keychain, which may ask first.
+        val key = s.googleTranslateApiKey
+        val stored = storedKey.value
+        if (key != stored && (stored != null || key.isNotEmpty())) {
+            storeSecret(Keys.GOOGLE_TRANSLATE_API_KEY, key)
+            storedKey.value = key
+        }
     }
 
     private fun write(s: UserSettings, store: Settings) {

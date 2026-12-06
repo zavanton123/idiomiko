@@ -48,10 +48,14 @@ import io.ktor.http.ContentType
 import io.ktor.http.HttpMethod
 import io.ktor.http.contentType
 import io.ktor.http.isSuccess
+import co.touchlab.kermit.Logger
 import kotlinx.coroutines.CancellationException
+import kotlinx.coroutines.CoroutineScope
+import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
+import kotlinx.coroutines.launch
 import kotlinx.coroutines.sync.Mutex
 import kotlinx.coroutines.sync.withLock
 import kotlinx.serialization.KSerializer
@@ -78,11 +82,26 @@ class AccountClient(
     /** Whether the refresh token is a browser cookie the service's own pages share (the web app). */
     private val sharedSignIn: Boolean = false,
 ) : AccountRepository, SyncTransport {
-    private val _signedIn = MutableStateFlow(secure.get(key(EMAIL))?.takeIf { secure.get(key(REFRESH)) != null })
+    private val _signedIn = MutableStateFlow(if (secure.mayAsk) null else storedEmail())
     override val signedIn: StateFlow<String?> = _signedIn.asStateFlow()
 
-    private val _profile = MutableStateFlow(_signedIn.value?.let { AccountProfile(it, secure.get(key(NAME)), secure.get(key(PICTURE))) })
+    private val _profile = MutableStateFlow(_signedIn.value?.let(::storedProfile))
     override val profile: StateFlow<AccountProfile?> = _profile.asStateFlow()
+
+    init {
+        // A store that may ask the user is read in the background; a sign-in made meanwhile wins.
+        if (secure.mayAsk) CoroutineScope(Dispatchers.Default).launch {
+            runCatching {
+                val email = storedEmail() ?: return@runCatching
+                _profile.compareAndSet(null, storedProfile(email))
+                _signedIn.compareAndSet(null, email)
+            }.onFailure { Logger.w(it) { "Could not read the account from secure storage" } }
+        }
+    }
+
+    private fun storedEmail(): String? = secure.get(key(EMAIL))?.takeIf { secure.get(key(REFRESH)) != null }
+
+    private fun storedProfile(email: String) = AccountProfile(email, secure.get(key(NAME)), secure.get(key(PICTURE)))
 
     /** The picture last fetched, by which picture it is. */
     private var picture: Pair<String, ByteArray>? = null

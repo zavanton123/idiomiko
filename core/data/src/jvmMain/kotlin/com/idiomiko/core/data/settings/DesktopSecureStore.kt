@@ -29,6 +29,7 @@ fun desktopSecureStore(): SecureStore {
 /** Generic-password items in the login keychain, through the Security framework. */
 class MacKeychainStore(private val service: String = "com.idiomiko") : SecureStore {
     override val description: String = "kept in the macOS Keychain"
+    override val mayAsk: Boolean get() = true
 
     private interface Security : Library {
         fun SecKeychainAddGenericPassword(keychain: Pointer?, serviceLen: Int, service: ByteArray, accountLen: Int, account: ByteArray, passwordLen: Int, password: ByteArray, itemRef: PointerByReference?): Int
@@ -97,6 +98,7 @@ class LinuxSecretStore(
     private val hasSecretTool: Boolean by lazy { secretTool ?: runCatching { run(listOf("secret-tool", "--version"), null).first == 0 }.getOrDefault(false) }
 
     override val description: String get() = if (hasSecretTool) "kept in the desktop keyring" else "kept in a file only your user can read"
+    override val mayAsk: Boolean get() = hasSecretTool
 
     override fun get(key: String): String? {
         if (hasSecretTool) {

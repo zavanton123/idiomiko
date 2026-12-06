@@ -8,6 +8,12 @@ interface SecureStore {
     /** One line for Settings saying where the secret is kept on this platform. */
     val description: String
 
+    /**
+     * Whether reading may wait for the user, as the macOS Keychain does when it asks whether this app may use
+     * an item. Such a store is read in the background, so the app starts without waiting for the answer.
+     */
+    val mayAsk: Boolean get() = false
+
     fun get(key: String): String?
 
     fun put(key: String, value: String)
