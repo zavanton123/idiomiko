@@ -624,7 +624,7 @@ private fun LessonPicture(lessonId: String) {
     Image(
         picture,
         contentDescription = null,
-        modifier = Modifier.padding(top = AppSpacing.m, bottom = AppSpacing.l).widthIn(max = LESSON_PICTURE_WIDTH).fillMaxWidth()
+        modifier = Modifier.padding(bottom = AppSpacing.xl).widthIn(max = LESSON_PICTURE_WIDTH).fillMaxWidth()
             .aspectRatio(LESSON_PICTURE_RATIO).clip(AppShapes.large),
         contentScale = ContentScale.Crop,
     )
@@ -903,7 +903,6 @@ private fun ReadingBody(
                     style = AppText.screenTitle.copy(color = theme.readingText, textDirection = if (state.language?.rightToLeft == true) TextDirection.Rtl else TextDirection.Ltr),
                 )
             }
-            state.lesson?.let { LessonPicture(it.lesson.id) }
             val stats = remember(state.storyPage, state.page) { BookStatsCalculator.calculate(state.storyItems) }
             // The bar of unknown words shows only while some are left.
             val unknownLeft = stats.distinctUnknowns > 0
@@ -924,6 +923,8 @@ private fun ReadingBody(
                 )
             }
             state.flash?.let { Text(it, color = MaterialTheme.colorScheme.tertiary, style = MaterialTheme.typography.labelLarge) }
+            // Under the stage's note, so the page opens on what to do, then the picture of what the lesson is about.
+            state.lesson?.let { LessonPicture(it.lesson.id) }
             val chinese = state.language?.let { LanguageCodes.codeFor(it.name) } in setOf("zh", "yue")
             // Pinyin above the words is kept; zhuyin is written from it when chosen.
             val wantsZhuyin = state.settings.zhuyin && chinese
