@@ -1,5 +1,6 @@
 package com.idiomiko.core.domain.books.discover
 
+import com.idiomiko.core.domain.books.BookCovers
 import com.idiomiko.core.domain.language.LanguageCodes
 import com.idiomiko.core.domain.model.BookDraft
 import com.idiomiko.core.domain.model.Language
@@ -162,6 +163,8 @@ class BookDiscoveryService(
     private val readingService: ReadingService,
     private val bookService: BookService,
     private val books: BookRepository,
+    /** Keeps the cover the catalog names for a book added, to show it in the library. */
+    private val covers: BookCovers? = null,
 ) {
     private val lock = Mutex()
     private val pages = HashMap<PageKey, CatalogPage>()
@@ -228,7 +231,9 @@ class BookDiscoveryService(
         val (text, license) = catalog(book.source).licensedText(book)
         val tags = listOfNotNull(book.level, book.source.tag)
         val last = attribution(book.copy(license = license))
-        return bookService.create(BookDraft(languageId = language.id, title = book.title, text = "$text\n\n$last", sourceUri = book.pageUrl, tags = tags))
+        val id = bookService.create(BookDraft(languageId = language.id, title = book.title, text = "$text\n\n$last", sourceUri = book.pageUrl, tags = tags))
+        book.coverUrl?.let { covers?.remember(id, it) }
+        return id
     }
 
     /** The reader's books found in a library, by their page there. */

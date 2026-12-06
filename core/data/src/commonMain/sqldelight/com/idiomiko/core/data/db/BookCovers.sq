@@ -1,0 +1,14 @@
+-- The cover of a book from a library, kept on this device only, as it can be found again: its address
+-- and the picture, or, where none was found, when it was looked for.
+CREATE TABLE book_covers (
+    book_id INTEGER NOT NULL PRIMARY KEY REFERENCES books(id) ON DELETE CASCADE,
+    image_url TEXT,
+    image BLOB,
+    checked_at INTEGER NOT NULL
+);
+
+selectBookCover:
+SELECT image_url, image, checked_at FROM book_covers WHERE book_id = :bookId;
+
+saveBookCover:
+INSERT OR REPLACE INTO book_covers(book_id, image_url, image, checked_at) VALUES (?, ?, ?, ?);

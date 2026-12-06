@@ -1,0 +1,7 @@
+-- Books' covers from their libraries, kept on this device only.
+CREATE TABLE IF NOT EXISTS book_covers (
+    book_id INTEGER NOT NULL PRIMARY KEY REFERENCES books(id) ON DELETE CASCADE,
+    image_url TEXT,
+    image BLOB,
+    checked_at INTEGER NOT NULL
+);

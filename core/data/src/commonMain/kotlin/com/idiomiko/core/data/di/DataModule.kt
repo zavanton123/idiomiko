@@ -1,5 +1,9 @@
 package com.idiomiko.core.data.di
 
+import com.idiomiko.core.domain.books.BookCovers
+import com.idiomiko.core.domain.books.BookCoverStore
+import com.idiomiko.core.data.covers.WebCoverDownloader
+import com.idiomiko.core.data.covers.BookCoverRepository
 import com.idiomiko.core.domain.analytics.NoAnalytics
 import com.idiomiko.core.domain.analytics.AppBuild
 import com.idiomiko.core.domain.analytics.Analytics
@@ -345,7 +349,9 @@ val dataModule: Module = module {
     single { PlaylistService(get(), get(), get(), get()) }
     single<BookPackStore> { BookPackRepository(get()) }
     single { BookPackService(get(), get(), get(), get(), get()) }
-    single { BookDiscoveryService(listOfNotNull(GutenbergCatalog(get()), WikisourceCatalog(get()), GdlCatalog(get()), StorybooksCatalog(get()), StoryWeaverCatalog(get()).takeIf { pdfSupported }, WolneLekturyCatalog(get()), AozoraCatalog(get()), LitteraturbankenCatalog(get()), BenYehudaCatalog(get()), AdlCatalog(get()), GanjoorCatalog(get()), AdamastorCatalog(get()), ElgCatalog(get()), TextGridCatalog(get()), LiberLiberCatalog(get()), ElejandriaCatalog(get())), get(), get(), get()) }
+    single { BookDiscoveryService(listOfNotNull(GutenbergCatalog(get()), WikisourceCatalog(get()), GdlCatalog(get()), StorybooksCatalog(get()), StoryWeaverCatalog(get()).takeIf { pdfSupported }, WolneLekturyCatalog(get()), AozoraCatalog(get()), LitteraturbankenCatalog(get()), BenYehudaCatalog(get()), AdlCatalog(get()), GanjoorCatalog(get()), AdamastorCatalog(get()), ElgCatalog(get()), TextGridCatalog(get()), LiberLiberCatalog(get()), ElejandriaCatalog(get())), get(), get(), get(), covers = get()) }
+    single<BookCoverStore> { BookCoverRepository(get()) }
+    single { BookCovers(get(), WebCoverDownloader(get()), get()) }
     single<NewsFeedReader> { FeedNewsReader(get()) }
     // A browser may fetch only the sites that allow it, so there the book form offers no web pages.
     if (webPagesSupported) single<WebPageReader> { HttpWebPageReader(get()) }
