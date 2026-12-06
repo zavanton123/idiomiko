@@ -35,12 +35,14 @@ class BookPackService(
      * offered for removal rather than downloaded over its books.
      */
     suspend fun refresh() {
+        // The library is read once for all the packs: read for each of them, it held up the app's start for seconds.
+        var sources: List<String>? = null
         for (pack in BookPacks.all) {
             if (stateOf(pack) is PackState.Downloading) continue
             val size = store.installedSize(pack)
             val state = when {
                 size != null -> PackState.Installed(size)
-                installedBookIds(pack).isNotEmpty() -> PackState.Installed(0)
+                (sources ?: books.getBooks().mapNotNull { it.sourceUri }.also { sources = it }).any { it.startsWith(prefix(pack)) } -> PackState.Installed(0)
                 else -> PackState.NotInstalled
             }
             setState(pack, state)
@@ -90,7 +92,9 @@ class BookPackService(
 
     /** The library's books that came from [pack], whatever file brought them. */
     private suspend fun installedBookIds(pack: BookPack): List<Long> =
-        books.getBooks().filter { it.sourceUri?.startsWith("${BookPacks.SOURCE_PREFIX}${pack.id}/") == true }.map { it.id }
+        books.getBooks().filter { it.sourceUri?.startsWith(prefix(pack)) == true }.map { it.id }
+
+    private fun prefix(pack: BookPack) = "${BookPacks.SOURCE_PREFIX}${pack.id}/"
 
     private fun stateOf(pack: BookPack): PackState? = _packs.value.firstOrNull { it.pack.id == pack.id }?.state
 
