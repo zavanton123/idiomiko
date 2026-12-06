@@ -89,6 +89,9 @@ interface CourseRepository {
 
     /** The sample courses written for the language with [languageId] so far, so ones deleted since stay deleted. */
     suspend fun seededSamples(languageId: Long): Set<String>
+
+    /** The ids of the languages with sample courses, in one look at the database. */
+    suspend fun languagesWithSamples(): Set<Long>
     /** Writes [courses] with their lessons for the language as samples, and notes each one. */
     suspend fun seedSamples(languageId: Long, courses: List<Course>)
     /** Forgets that the samples with [courseIds] were written, so they are written again when their pack is. */

@@ -30,12 +30,14 @@ class CoursePackService(
      * offered for removal rather than downloaded over its courses.
      */
     suspend fun refresh() {
+        // The courses are read once for all the packs, not once for each.
+        var samples: Set<String>? = null
         for (pack in CoursePacks.all) {
             if (stateOf(pack) is PackState.Downloading) continue
             val size = store.installedSize(pack)
             val state = when {
                 size != null -> PackState.Installed(size)
-                courses.sampleCourseIds(pack.languageCode).isNotEmpty() -> PackState.Installed(0)
+                pack.languageCode in (samples ?: courses.languagesWithSamples().also { samples = it }) -> PackState.Installed(0)
                 else -> PackState.NotInstalled
             }
             setState(pack, state)

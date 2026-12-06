@@ -48,6 +48,12 @@ class CourseService(
     }
 
     /** The ids of the sample courses in the database for the language with [languageCode], whatever pack file brought them. */
+    /** The codes of the languages with sample courses in the database, read at once for every pack. */
+    suspend fun languagesWithSamples(): Set<String> {
+        val ids = repository.languagesWithSamples()
+        return languages.getAll().filter { it.id in ids }.mapNotNull { LanguageCodes.codeFor(it.name) }.toSet()
+    }
+
     suspend fun sampleCourseIds(languageCode: String): Set<String> =
         languages.getAll().filter { LanguageCodes.codeFor(it.name) == languageCode }
             .flatMap { language -> repository.observeCourses(language.id).first().filter { it.builtIn }.map { it.id } }

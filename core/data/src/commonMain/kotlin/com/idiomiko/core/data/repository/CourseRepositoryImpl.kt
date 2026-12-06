@@ -146,6 +146,10 @@ class CourseRepositoryImpl(
         Unit
     }
 
+    override suspend fun languagesWithSamples(): Set<Long> = withContext(databaseDispatcher) {
+        db().coursesQueries.languagesWithBuiltInCourses().awaitAsList().toSet()
+    }
+
     override suspend fun seededSamples(languageId: Long): Set<String> = withContext(databaseDispatcher) {
         db().coursesQueries.seededCourses(languageId).awaitAsList().toSet()
     }

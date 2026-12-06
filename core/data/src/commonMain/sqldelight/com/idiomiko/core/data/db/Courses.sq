@@ -125,6 +125,9 @@ DELETE FROM lessons WHERE id = :id;
 setPosition:
 UPDATE lessons SET position = :position WHERE id = :id;
 
+languagesWithBuiltInCourses:
+SELECT DISTINCT language_id FROM courses WHERE built_in = 1;
+
 seededCourses:
 SELECT course_id FROM seeded_courses WHERE language_id = :languageId;
 
