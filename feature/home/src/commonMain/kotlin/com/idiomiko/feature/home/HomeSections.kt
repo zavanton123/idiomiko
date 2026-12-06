@@ -1,5 +1,7 @@
 package com.idiomiko.feature.home
 
+import androidx.compose.foundation.layout.size
+import com.idiomiko.core.ui.components.ItemPicture
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
@@ -146,7 +148,7 @@ internal fun VocabularyRow(actions: HomeActions, modifier: Modifier = Modifier) 
 }
 
 /** What [RecommendedCard] offers: a title, what makes it fit and where it leads. */
-private class Recommendation(val title: String, val detail: String, val tag: String, val open: Route)
+private class Recommendation(val title: String, val detail: String, val tag: String, val open: Route, val pictureId: String? = null)
 
 /**
  * One thing that suits the reader's level: the course whose words go just past those known, or failing that a
@@ -161,7 +163,7 @@ private fun recommendation(state: HomeUiState): Recommendation? {
         return Recommendation(
             course.course.title.inLearnedScript(),
             listOfNotNull(course.course.level.code, rank?.let { tr("Words up to rank {0}", formatCount(it)) }).joinToString(" · "),
-            "suggested-course", Route.Course(course.course.id),
+            "suggested-course", Route.Course(course.course.id), pictureId = course.course.id,
         )
     }
     val book = state.suggestedBooks.firstOrNull() ?: return null
@@ -184,7 +186,9 @@ internal fun RecommendedCard(state: HomeUiState, actions: HomeActions, modifier:
             verticalAlignment = Alignment.CenterVertically,
             horizontalArrangement = Arrangement.spacedBy(AppSpacing.l),
         ) {
-            IconTile(AppIcons.RocketLaunchFilled, size = if (compact) 48 else 72, tint = AppAccents.purple)
+            val tile = if (compact) PICK_TILE_COMPACT else PICK_TILE
+            val icon = @Composable { IconTile(AppIcons.RocketLaunchFilled, size = tile, tint = AppAccents.purple) }
+            pick.pictureId?.let { ItemPicture(it, Modifier.size(tile.dp), fallback = icon) } ?: icon()
             Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(AppSpacing.xxs)) {
                 Text(tr("Recommended for you").uppercase(), style = AppText.overline, color = AppAccents.onWash(AppAccents.purple))
                 Text(pick.title, style = AppText.sectionTitle, maxLines = 1, overflow = TextOverflow.Ellipsis)
@@ -213,3 +217,7 @@ internal fun RecentActivityCard(state: HomeUiState, actions: HomeActions, modifi
 
 private const val RECENT_WEEKS = 16
 private val CHIP_MAX_WIDTH = 220.dp
+
+/** The recommendation's icon or photo, on a phone and wider. */
+private const val PICK_TILE_COMPACT = 48
+private const val PICK_TILE = 72

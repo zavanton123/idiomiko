@@ -57,6 +57,8 @@ data class HomeUiState(
     val flashcardsDue: Int = 0,
     /** The playlist being listened to: started, not heard to the end, the one played last; null when there is none. */
     val playlist: Playlist? = null,
+    /** The course lesson the playlist is at, when it is at one, for the lesson's photo. */
+    val playlistLessonId: String? = null,
     /** Why a lesson could not be opened, if it could not. */
     val error: String? = null,
     /** Minutes of study a day the reader aims for. */
@@ -136,8 +138,11 @@ class HomeViewModel(
             val vocabulary = frequency?.observeVocabulary(id)?.map<VocabularyProgress, VocabularyProgress?> { it } ?: flowOf(null)
             val goal = settings.settings.map { it.dailyGoalMinutes }.distinctUntilChanged()
             combine(base, playlists?.observePlaylists(id) ?: flowOf(emptyList()), vocabulary, goal) { loaded, list, words, minutes ->
+                val playlist = list.filter { it.position != null && !it.isComplete }.maxByOrNull { it.lastPlayedAt ?: Instant.DISTANT_PAST }
+                val heard = playlist?.currentItem?.bookId
                 loaded.state.copy(
-                    playlist = list.filter { it.position != null && !it.isComplete }.maxByOrNull { it.lastPlayedAt ?: Instant.DISTANT_PAST },
+                    playlist = playlist,
+                    playlistLessonId = heard?.let { bookId -> loaded.courses.flatMap { it.lessons }.firstOrNull { it.book?.bookId == bookId }?.lesson?.id },
                     vocabulary = words,
                     suggestedCourse = words?.let { LevelSuggestions.course(loaded.courses, it.known) },
                     dailyGoal = minutes,

@@ -286,7 +286,7 @@ internal fun ContinueCard(state: HomeUiState, actions: HomeActions, modifier: Mo
         val lesson = course?.nextLesson
         if (course != null && lesson != null && !(next is NextUp.Lesson && next.course.course.id == course.course.id)) add {
             ContinueRow(
-                tr("Continue course"), course.course.title.inLearnedScript(), AppIcons.School, AppAccents.blue, "course",
+                tr("Continue course"), course.course.title.inLearnedScript(), AppIcons.School, AppAccents.blue, "course", pictureId = course.course.id,
                 trailing = "${course.completed}/${course.lessons.size}",
                 progress = if (course.lessons.isEmpty()) null else course.completed.toFloat() / course.lessons.size,
             ) { actions.onOpenLesson(course, lesson) }
@@ -295,7 +295,7 @@ internal fun ContinueCard(state: HomeUiState, actions: HomeActions, modifier: Mo
             add {
                 ContinueRow(
                     tr("Course finished"), done.course.title.inLearnedScript(),
-                    Icons.Default.Check, AppAccents.green, "finished-course",
+                    Icons.Default.Check, AppAccents.green, "finished-course", pictureId = done.course.id,
                 ) { actions.onNavigate(Route.Courses) }
             }
         }
@@ -306,7 +306,7 @@ internal fun ContinueCard(state: HomeUiState, actions: HomeActions, modifier: Mo
                 trailing = "${bookPercent(book)}%", progress = bookPercent(book) / 100f,
             ) { actions.onNavigate(Route.Read(book.id)) }
         }
-        state.playlist?.let { playlist -> if (resumable(playlist)) add { PlaylistRow(playlist, actions.onContinuePlaylist) } }
+        state.playlist?.let { playlist -> if (resumable(playlist)) add { PlaylistRow(playlist, state.playlistLessonId, actions.onContinuePlaylist) } }
         if (next !is NextUp.Review) add {
             val due = state.flashcardsDue
             if (due > 0) {
@@ -346,7 +346,7 @@ internal fun ContinueCard(state: HomeUiState, actions: HomeActions, modifier: Mo
 internal fun resumable(playlist: Playlist): Boolean = playlist.currentItem != null || playlist.progress > 0f
 
 @Composable
-private fun PlaylistRow(playlist: Playlist, onContinue: () -> Unit) {
+private fun PlaylistRow(playlist: Playlist, lessonId: String?, onContinue: () -> Unit) {
     val item = playlist.currentItem
     val percent = (playlist.progress * 100).toInt()
     ContinueRow(
@@ -355,6 +355,7 @@ private fun PlaylistRow(playlist: Playlist, onContinue: () -> Unit) {
         icon = AppIcons.Headphones,
         tint = AppAccents.orange,
         tag = "playlist",
+        pictureId = lessonId,
         trailing = percent.takeIf { it > 0 }?.let { "$it%" },
         progress = playlist.progress.takeIf { percent > 0 },
         onClick = onContinue,
@@ -372,6 +373,8 @@ private fun ContinueRow(
     icon: ImageVector,
     tint: Color,
     tag: String,
+    /** The course or lesson whose photo stands in for the icon, where it has one. */
+    pictureId: String? = null,
     trailing: String? = null,
     progress: Float? = null,
     onClick: () -> Unit,
@@ -383,7 +386,9 @@ private fun ContinueRow(
         verticalAlignment = Alignment.CenterVertically,
         horizontalArrangement = Arrangement.spacedBy(if (compact) AppSpacing.m else AppSpacing.l),
     ) {
-        IconTile(icon, size = if (compact) 44 else 60, tint = tint)
+        val tile = if (compact) ROW_TILE_COMPACT else ROW_TILE
+        val iconTile = @Composable { IconTile(icon, size = tile, tint = tint) }
+        if (pictureId != null) ItemPicture(pictureId, Modifier.size(tile.dp), fallback = iconTile) else iconTile()
         Column(Modifier.weight(1f)) {
             val small = if (compact) MaterialTheme.typography.bodySmall else MaterialTheme.typography.bodyMedium
             Text(label, style = small, color = colors.onSurfaceVariant, maxLines = 1)
@@ -409,3 +414,7 @@ private val ROW_BAR_WIDTH = 160.dp
 
 /** The next item's icon or photo on a phone. */
 private const val PHONE_TILE = 52
+
+/** A Continue learning row's icon or photo, on a phone and wider. */
+private const val ROW_TILE_COMPACT = 44
+private const val ROW_TILE = 60
