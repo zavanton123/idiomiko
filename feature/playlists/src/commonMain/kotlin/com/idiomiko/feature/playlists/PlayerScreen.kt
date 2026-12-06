@@ -207,7 +207,8 @@ private fun NowPlaying(state: PlayerUiState, viewModel: PlayerViewModel, onNavig
                 Image(
                     picture,
                     contentDescription = null,
-                    modifier = Modifier.size(width = NOW_PLAYING_PICTURE_WIDTH, height = NOW_PLAYING_PICTURE_HEIGHT).clip(AppShapes.panel),
+                    modifier = (if (LocalWindowWidth.current.isCompact) Modifier.size(width = NOW_PLAYING_PICTURE_WIDTH_COMPACT, height = NOW_PLAYING_PICTURE_HEIGHT_COMPACT)
+                        else Modifier.size(width = NOW_PLAYING_PICTURE_WIDTH, height = NOW_PLAYING_PICTURE_HEIGHT)).clip(AppShapes.panel),
                     contentScale = ContentScale.Crop,
                 )
             }
@@ -416,7 +417,9 @@ private val DONE_BUTTON = 340.dp
 private val NUMBER_WIDTH = 20.dp
 
 /** The photo of the text being heard, and of each text up next. */
-private val NOW_PLAYING_PICTURE_WIDTH = 96.dp
-private val NOW_PLAYING_PICTURE_HEIGHT = 64.dp
+private val NOW_PLAYING_PICTURE_WIDTH = 192.dp
+private val NOW_PLAYING_PICTURE_HEIGHT = 128.dp
+private val NOW_PLAYING_PICTURE_WIDTH_COMPACT = 144.dp
+private val NOW_PLAYING_PICTURE_HEIGHT_COMPACT = 96.dp
 private val QUEUE_PICTURE_WIDTH = 48.dp
 private val QUEUE_PICTURE_HEIGHT = 36.dp
