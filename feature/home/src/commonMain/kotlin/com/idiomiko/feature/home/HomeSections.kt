@@ -188,7 +188,8 @@ internal fun RecommendedCard(state: HomeUiState, actions: HomeActions, modifier:
         ) {
             val tile = if (compact) PICK_TILE_COMPACT else PICK_TILE
             val icon = @Composable { IconTile(AppIcons.RocketLaunchFilled, size = tile, tint = AppAccents.purple) }
-            pick.pictureId?.let { ItemPicture(it, Modifier.size(tile.dp), fallback = icon) } ?: icon()
+            val photo = if (compact) Modifier.size(width = PICK_PHOTO_WIDTH_COMPACT, height = PICK_PHOTO_HEIGHT_COMPACT) else Modifier.size(width = PICK_PHOTO_WIDTH, height = PICK_PHOTO_HEIGHT)
+            pick.pictureId?.let { ItemPicture(it, photo, fallback = icon) } ?: icon()
             Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(AppSpacing.xxs)) {
                 Text(tr("Recommended for you").uppercase(), style = AppText.overline, color = AppAccents.onWash(AppAccents.purple))
                 Text(pick.title, style = AppText.sectionTitle, maxLines = 1, overflow = TextOverflow.Ellipsis)
@@ -221,3 +222,7 @@ private val CHIP_MAX_WIDTH = 220.dp
 /** The recommendation's icon or photo, on a phone and wider. */
 private const val PICK_TILE_COMPACT = 48
 private const val PICK_TILE = 72
+private val PICK_PHOTO_WIDTH_COMPACT = 96.dp
+private val PICK_PHOTO_HEIGHT_COMPACT = 64.dp
+private val PICK_PHOTO_WIDTH = 144.dp
+private val PICK_PHOTO_HEIGHT = 96.dp

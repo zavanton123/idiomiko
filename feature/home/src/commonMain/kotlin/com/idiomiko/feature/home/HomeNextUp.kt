@@ -394,10 +394,13 @@ private fun ContinueRow(
         horizontalArrangement = Arrangement.spacedBy(if (compact) AppSpacing.m else AppSpacing.l),
     ) {
         val tile = if (compact) ROW_TILE_COMPACT else ROW_TILE
-        val iconTile = @Composable { IconTile(icon, size = tile, tint = tint) }
+        // A photo is wider than the icon it stands in for, and larger, to be made out at a glance.
+        val photo = if (compact) Modifier.size(width = ROW_PHOTO_WIDTH_COMPACT, height = ROW_PHOTO_HEIGHT_COMPACT) else Modifier.size(width = ROW_PHOTO_WIDTH, height = ROW_PHOTO_HEIGHT)
+        // An icon takes a photo's width, so the rows' titles line up whichever they show.
+        val iconTile = @Composable { Box(Modifier.width(if (compact) ROW_PHOTO_WIDTH_COMPACT else ROW_PHOTO_WIDTH), contentAlignment = Alignment.Center) { IconTile(icon, size = tile, tint = tint) } }
         when {
-            cover != null -> Image(cover, contentDescription = null, modifier = Modifier.size(tile.dp).clip(AppShapes.panel), contentScale = ContentScale.Crop)
-            pictureId != null -> ItemPicture(pictureId, Modifier.size(tile.dp), fallback = iconTile)
+            cover != null -> Image(cover, contentDescription = null, modifier = photo.clip(AppShapes.panel), contentScale = ContentScale.Crop)
+            pictureId != null -> ItemPicture(pictureId, photo, fallback = iconTile)
             else -> iconTile()
         }
         Column(Modifier.weight(1f)) {
@@ -429,3 +432,7 @@ private const val PHONE_TILE = 52
 /** A Continue learning row's icon or photo, on a phone and wider. */
 private const val ROW_TILE_COMPACT = 44
 private const val ROW_TILE = 60
+private val ROW_PHOTO_WIDTH_COMPACT = 72.dp
+private val ROW_PHOTO_HEIGHT_COMPACT = 48.dp
+private val ROW_PHOTO_WIDTH = 120.dp
+private val ROW_PHOTO_HEIGHT = 80.dp
