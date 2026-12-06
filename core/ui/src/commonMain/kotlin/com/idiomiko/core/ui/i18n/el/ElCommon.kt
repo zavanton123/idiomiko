@@ -58,6 +58,7 @@ internal val elCommon: Map<String, String> = mapOf(
     "Lao" to "Λαοτινά",
     "Latin" to "Λατινικά",
     "Latvian" to "Λετονικά",
+    "Levantine Arabic" to "Αραβικά του Λεβάντε",
     "Lithuanian" to "Λιθουανικά",
     "Macedonian" to "Μακεδονικά",
     "Malay" to "Μαλαϊκά",

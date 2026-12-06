@@ -58,6 +58,7 @@ internal val deCommon: Map<String, String> = mapOf(
     "Lao" to "Laotisch",
     "Latin" to "Latein",
     "Latvian" to "Lettisch",
+    "Levantine Arabic" to "Levantinisches Arabisch",
     "Lithuanian" to "Litauisch",
     "Macedonian" to "Mazedonisch",
     "Malay" to "Malaiisch",

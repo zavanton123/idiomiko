@@ -58,6 +58,7 @@ internal val plCommon: Map<String, String> = mapOf(
     "Lao" to "Laotański",
     "Latin" to "Łaciński",
     "Latvian" to "Łotewski",
+    "Levantine Arabic" to "Arabski lewantyński",
     "Lithuanian" to "Litewski",
     "Macedonian" to "Macedoński",
     "Malay" to "Malajski",

@@ -34,7 +34,7 @@ object LanguageRegions {
         )
         put(
             LanguageRegion.MIDDLE_EAST,
-            "Arabic", "Armenian", "Assyrian", "Azerbaijani", "Egyptian Arabic", "Farsi", "Georgian", "Hebrew", "Pashto", "Turkish", "Yiddish",
+            "Arabic", "Armenian", "Assyrian", "Azerbaijani", "Egyptian Arabic", "Farsi", "Georgian", "Hebrew", "Levantine Arabic", "Pashto", "Turkish", "Yiddish",
         )
         put(LanguageRegion.AFRICA, "Afrikaans", "Amharic", "Arabic", "Egyptian Arabic", "Hausa", "Somali", "Swahili", "Yoruba", "Zulu")
         put(LanguageRegion.AMERICAS_PACIFIC, "English", "French", "Hawaiian", "Portuguese", "Spanish")

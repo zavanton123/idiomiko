@@ -58,6 +58,7 @@ internal val ruCommon: Map<String, String> = mapOf(
     "Lao" to "Лаосский",
     "Latin" to "Латинский",
     "Latvian" to "Латышский",
+    "Levantine Arabic" to "Левантийский арабский",
     "Lithuanian" to "Литовский",
     "Macedonian" to "Македонский",
     "Malay" to "Малайский",

@@ -65,6 +65,7 @@ import idiomiko.core.ui.generated.resources.flag_ke
 import idiomiko.core.ui.generated.resources.flag_kh
 import idiomiko.core.ui.generated.resources.flag_kr
 import idiomiko.core.ui.generated.resources.flag_kz
+import idiomiko.core.ui.generated.resources.flag_lb
 import idiomiko.core.ui.generated.resources.flag_la
 import idiomiko.core.ui.generated.resources.flag_lk
 import idiomiko.core.ui.generated.resources.flag_lt
@@ -93,6 +94,7 @@ import idiomiko.core.ui.generated.resources.flag_se
 import idiomiko.core.ui.generated.resources.flag_si
 import idiomiko.core.ui.generated.resources.flag_so
 import idiomiko.core.ui.generated.resources.flag_sk
+import idiomiko.core.ui.generated.resources.flag_sy
 import idiomiko.core.ui.generated.resources.flag_th
 import idiomiko.core.ui.generated.resources.flag_tr
 import idiomiko.core.ui.generated.resources.flag_tz
@@ -193,6 +195,7 @@ private val flags: Map<String, List<DrawableResource>> by lazy {
         "grc" to listOf(Res.drawable.flag_gr),
         "kw" to listOf(Res.drawable.flag_gb),
         "arz" to listOf(Res.drawable.flag_eg),
+        "apc" to listOf(Res.drawable.flag_sy, Res.drawable.flag_lb),
         "haw" to listOf(Res.drawable.flag_us),
         "ha" to listOf(Res.drawable.flag_ng, Res.drawable.flag_ne),
         "kn" to listOf(Res.drawable.flag_in),

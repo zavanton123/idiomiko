@@ -4,6 +4,7 @@ import kotlin.test.Test
 import kotlin.test.assertEquals
 import kotlin.test.assertNotNull
 import kotlin.test.assertNull
+import kotlin.test.assertTrue
 
 class LanguageCodesTest {
     @Test
@@ -144,6 +145,17 @@ class LanguageCodesTest {
         assertEquals("mya", LanguageCodes.tatoebaCode("my"))
         assertNotNull(Tutorials.forLanguage("Burmese"))
         assertEquals("burmese", LanguageDefinitions.all.first { it.name == "Burmese" }.language.parserType)
+    }
+
+    @Test
+    fun levantineArabicIsAnArabicScriptLanguageWithItsTutorial() {
+        assertEquals("apc", LanguageCodes.codeFor("Levantine Arabic"))
+        assertEquals("apc", LanguageCodes.tatoebaCode("apc"))
+        assertNotNull(Tutorials.forLanguage("Levantine Arabic"))
+        assertEquals(setOf(Script.ARABIC), Scripts.of("apc"))
+        val language = LanguageDefinitions.all.first { it.name == "Levantine Arabic" }.language
+        assertEquals("spacedel", language.parserType)
+        assertTrue(language.rightToLeft)
     }
 
     @Test

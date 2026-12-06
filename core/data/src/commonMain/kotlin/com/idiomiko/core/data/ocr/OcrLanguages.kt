@@ -49,7 +49,7 @@ internal object OcrLanguages {
      */
     private val BY_CODE: Map<String?, Pair<OcrScript, String>> = mapOf(
         "af" to (OcrScript.LATIN to "afr"), "ain" to (OcrScript.JAPANESE to "jpn"), "sq" to (OcrScript.LATIN to "sqi"),
-        "am" to (OcrScript.ETHIOPIC to "amh"), "ar" to (OcrScript.ARABIC to "ara"), "arz" to (OcrScript.ARABIC to "ara"),
+        "am" to (OcrScript.ETHIOPIC to "amh"), "ar" to (OcrScript.ARABIC to "ara"), "arz" to (OcrScript.ARABIC to "ara"), "apc" to (OcrScript.ARABIC to "ara"),
         "hy" to (OcrScript.ARMENIAN to "hye"), "az" to (OcrScript.LATIN to "aze"), "eu" to (OcrScript.LATIN to "eus"),
         "be" to (OcrScript.CYRILLIC to "bel"), "bn" to (OcrScript.BENGALI to "ben"), "bs" to (OcrScript.LATIN to "bos"),
         "br" to (OcrScript.LATIN to "bre"), "bg" to (OcrScript.CYRILLIC to "bul"), "ca" to (OcrScript.LATIN to "cat"),

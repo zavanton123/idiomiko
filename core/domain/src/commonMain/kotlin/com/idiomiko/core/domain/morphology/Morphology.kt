@@ -84,8 +84,8 @@ class LanguageMorphology internal constructor(
 
 /** The morphology of the languages Yomitan describes, by the app's language code. */
 object Morphology {
-    /** Yomitan's code for a language where the app files it under another. */
-    private val yomitanCodes = mapOf("sr" to "sh", "hr" to "sh", "bs" to "sh")
+    /** Yomitan's code for a language where the app files it under another; Yomitan has no Levantine Arabic, Egyptian's rules fit it. */
+    private val yomitanCodes = mapOf("sr" to "sh", "hr" to "sh", "bs" to "sh", "apc" to "arz")
 
     /** Built on first use, once per language: parsing a language's rules takes a moment. */
     private val languages: Map<String, Lazy<LanguageMorphology>> by lazy {

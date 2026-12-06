@@ -58,6 +58,7 @@ internal val frCommon: Map<String, String> = mapOf(
     "Lao" to "Lao",
     "Latin" to "Latin",
     "Latvian" to "Letton",
+    "Levantine Arabic" to "Arabe levantin",
     "Lithuanian" to "Lituanien",
     "Macedonian" to "Macédonien",
     "Malay" to "Malais",

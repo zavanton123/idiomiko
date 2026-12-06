@@ -58,6 +58,7 @@ internal val zhCommon: Map<String, String> = mapOf(
     "Lao" to "老挝语",
     "Latin" to "拉丁语",
     "Latvian" to "拉脱维亚语",
+    "Levantine Arabic" to "黎凡特阿拉伯语",
     "Lithuanian" to "立陶宛语",
     "Macedonian" to "马其顿语",
     "Malay" to "马来语",

@@ -82,6 +82,13 @@ class TextProcessorsTest {
     }
 
     @Test
+    fun levantineArabicUsesEgyptianRules() {
+        assertTrue("لغة" in spellings("apc", "لغه"))
+        assertTrue("بدي" in spellings("apc", "بدّي"))
+        assertTrue("أنا" in spellings("apc", "انا"))
+    }
+
+    @Test
     fun yiddish() {
         assertTrue(spellings("yi", "פֿאָתּ").single() == "פאת")
     }

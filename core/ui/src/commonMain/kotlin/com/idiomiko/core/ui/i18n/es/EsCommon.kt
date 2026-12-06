@@ -58,6 +58,7 @@ internal val esCommon: Map<String, String> = mapOf(
     "Lao" to "Lao",
     "Latin" to "Latín",
     "Latvian" to "Letón",
+    "Levantine Arabic" to "Árabe levantino",
     "Lithuanian" to "Lituano",
     "Macedonian" to "Macedonio",
     "Malay" to "Malayo",

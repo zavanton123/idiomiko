@@ -51,6 +51,7 @@ object LanguageCodes {
         "uzbek" to "uz",
         "yoruba" to "yo",
         "burmese" to "my",
+        "levantine arabic" to "apc",
     )
 
     /** ISO 639-3 codes as used by Tatoeba, keyed by the 639-1 codes above. */
@@ -95,6 +96,7 @@ object LanguageCodes {
         "uz" to "uzb",
         "yo" to "yor",
         "my" to "mya",
+        "apc" to "apc",
     )
 
     /** Every known language once, by its shortest name, sorted by name. */
