@@ -1,5 +1,6 @@
 package com.idiomiko.feature.courses
 
+import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.aspectRatio
 import com.idiomiko.core.ui.components.AppProgressBar
 import com.idiomiko.core.ui.components.CoursesLoadingIllustration
@@ -466,7 +467,10 @@ private fun LessonList(progress: CourseProgress, compact: Boolean, onOpenLesson:
     val colors = MaterialTheme.colorScheme
     val course = progress.course
     val next = progress.nextLesson?.takeIf { progress.status != LessonStatus.COMPLETED }
-    Column(modifier.cardSurface(AppShapes.large)) {
+    // A list too narrow for the photo and the counts beside the words lays its lessons out as a phone does.
+    BoxWithConstraints(modifier) {
+    val narrow = compact || maxWidth < LESSON_LIST_WIDE
+    Column(Modifier.cardSurface(AppShapes.large)) {
         Row(Modifier.padding(start = if (compact) AppSpacing.xl else AppSpacing.xxxl, end = AppSpacing.xl, top = AppSpacing.xxl, bottom = AppSpacing.xl), verticalAlignment = Alignment.CenterVertically) {
             // The summary beside the list gives the lessons' and words' counts.
             Text(tr("Lessons"), Modifier.weight(1f), style = AppText.headline)
@@ -491,7 +495,7 @@ private fun LessonList(progress: CourseProgress, compact: Boolean, onOpenLesson:
             LessonRow(
                 number = index + 1,
                 progress = lesson,
-                compact = compact,
+                compact = narrow,
                 first = index == 0,
                 last = index == progress.lessons.lastIndex,
                 hint = if (lesson === next) (if (progress.status == LessonStatus.NOT_STARTED) tr("Start here") else tr("Continue here")) else null,
@@ -503,12 +507,17 @@ private fun LessonList(progress: CourseProgress, compact: Boolean, onOpenLesson:
         }
         Spacer(Modifier.height(AppSpacing.s))
     }
+    }
 }
 
 private val LESSON_CIRCLE = 48.dp
-private val LESSON_PICTURE_WIDTH = 96.dp
-private val LESSON_PICTURE_HEIGHT = 72.dp
-private const val LESSON_PICTURE_RATIO_COMPACT = 2f
+private val LESSON_PICTURE_WIDTH = 192.dp
+private val LESSON_PICTURE_HEIGHT = 128.dp
+private const val LESSON_PICTURE_RATIO_OVER = 2f
+private val LESSON_PICTURE_OVER_MAX = 360.dp
+
+/** The narrowest lesson list with room for the photo, the word count and the status beside each lesson's words. */
+private val LESSON_LIST_WIDE = 860.dp
 private val LESSON_STATUS_WIDTH = 128.dp
 private val ROW_STATUS_WIDTH = 120.dp
 private val ILLUSTRATION_SIZE = 220.dp
@@ -572,10 +581,10 @@ private fun LessonRow(
             if (done) Icon(Icons.Default.Check, contentDescription = tr("Completed"), tint = AppAccents.onAccent, modifier = Modifier.size(AppSizes.iconLarge))
             else Text("$number", style = AppText.sectionTitle, color = colors.primary)
         }
-        // A phone has no room beside the words: there the photo goes over them.
+        // Where there is no room beside the words, the photo goes over them.
         if (!compact) ItemPicture(lesson.id, Modifier.size(width = LESSON_PICTURE_WIDTH, height = LESSON_PICTURE_HEIGHT))
         Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(AppSpacing.xs)) {
-            if (compact) ItemPicture(lesson.id, Modifier.padding(bottom = AppSpacing.xs).fillMaxWidth().aspectRatio(LESSON_PICTURE_RATIO_COMPACT))
+            if (compact) ItemPicture(lesson.id, Modifier.padding(bottom = AppSpacing.xs).widthIn(max = LESSON_PICTURE_OVER_MAX).fillMaxWidth().aspectRatio(LESSON_PICTURE_RATIO_OVER))
             // The title keeps its width; the tags follow it, or go under it when the line is full.
             FlowRow(itemVerticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(AppSpacing.m), verticalArrangement = Arrangement.spacedBy(AppSpacing.s)) {
                 Text(lesson.title.inLearnedScript(), Modifier.padding(end = AppSpacing.xs), style = AppText.itemTitle)
