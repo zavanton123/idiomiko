@@ -33,6 +33,9 @@ data class BookPageRow(
 data class BookPagesUiState(
     val loading: Boolean = true,
     val title: String = "",
+    /** The book's id and source, for its cover. */
+    val bookId: Long = 0,
+    val sourceUri: String? = null,
     val rightToLeft: Boolean = false,
     /** The page the book is open at, which Continue goes on with. */
     val currentPage: Int = 1,
@@ -73,7 +76,7 @@ class BookPagesViewModel(
                 )
             }
             val current = pages.indexOfFirst { it.id == book.currentPageId }.takeIf { it >= 0 }?.plus(1) ?: 1
-            _state.update { BookPagesUiState(loading = false, title = book.title, rightToLeft = language?.rightToLeft == true, currentPage = current, pages = rows) }
+            _state.update { BookPagesUiState(loading = false, title = book.title, bookId = book.id, sourceUri = book.sourceUri, rightToLeft = language?.rightToLeft == true, currentPage = current, pages = rows) }
             if (language == null || !language.isSupported) return@launch
             // Each page's words are counted in turn, the current page's first, and shown as they come.
             val index = reading.multiwordIndex(language)

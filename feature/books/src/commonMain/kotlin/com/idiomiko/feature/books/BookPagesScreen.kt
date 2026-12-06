@@ -1,5 +1,7 @@
 package com.idiomiko.feature.books
 
+import com.idiomiko.core.ui.components.rememberBookCover
+import com.idiomiko.core.ui.components.PictureCover
 import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.LocalIndication
 import androidx.compose.foundation.background
@@ -93,13 +95,20 @@ fun BookPagesScreen(
             ) {
                 item {
                     Column(Modifier.padding(bottom = AppSpacing.s), verticalArrangement = Arrangement.spacedBy(AppSpacing.m)) {
-                        if (!compact) ScreenTitle(state.title.inLearnedScript())
-                        Text(
-                            tr("{0} of {1} pages done", state.pagesDone, state.pages.size),
-                            style = MaterialTheme.typography.bodyLarge,
-                            color = MaterialTheme.colorScheme.onSurfaceVariant,
-                            modifier = Modifier.testTag("pages-done"),
-                        )
+                        val cover = rememberBookCover(state.bookId, state.sourceUri)
+                        // The book's cover beside its title, where it has one of its own.
+                        Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(AppSpacing.xl)) {
+                            if (cover != null) PictureCover(cover, if (compact) PAGES_COVER_COMPACT else PAGES_COVER)
+                            Column(verticalArrangement = Arrangement.spacedBy(AppSpacing.m)) {
+                                if (!compact) ScreenTitle(state.title.inLearnedScript())
+                                Text(
+                                    tr("{0} of {1} pages done", state.pagesDone, state.pages.size),
+                                    style = MaterialTheme.typography.bodyLarge,
+                                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                                    modifier = Modifier.testTag("pages-done"),
+                                )
+                            }
+                        }
                         PrimaryButton(
                             tr("Continue with page {0}", state.currentPage),
                             onClick = { onNavigate(Route.Read(bookId, state.currentPage)) },
@@ -213,3 +222,7 @@ private val PAGES_WIDTH = 900.dp
 private val NUMBER_TILE = 44.dp
 private val STAGE_RING = 44.dp
 private const val RING_STROKE = 0.1f
+
+/** The width of the book's cover over its pages, on a phone and wider. */
+private val PAGES_COVER_COMPACT = 72.dp
+private val PAGES_COVER = 112.dp
