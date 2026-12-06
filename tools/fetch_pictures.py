@@ -127,11 +127,20 @@ def commons_license(short):
     return None
 
 
+def commons_thumb(url, width=960):
+    """The file's thumbnail at a standard width, asked for only when it is downloaded: asking the search for
+    thumbnails makes Commons render one for every result, which soon gets requests refused (HTTP 429)."""
+    url = url.split("?", 1)[0]
+    head, sep, name = url.partition("/wikipedia/commons/")
+    if not sep or name.startswith("thumb/") or name.lower().endswith(".svg"):
+        return url
+    return f"{head}/wikipedia/commons/thumb/{name}/{width}px-{name.rsplit('/', 1)[-1]}"
+
+
 def commons_search(query):
     """Photos on Wikimedia Commons, in the same shape as Openverse's results."""
     params = {"action": "query", "format": "json", "generator": "search", "gsrnamespace": 6, "gsrlimit": 30,
-              "gsrsearch": f"{query} filetype:bitmap", "prop": "imageinfo", "iiprop": "url|size|mime|extmetadata",
-              "iiurlwidth": 960}
+              "gsrsearch": f"{query} filetype:bitmap", "prop": "imageinfo", "iiprop": "url|size|mime|extmetadata"}
     time.sleep(4 * PAUSE)
     pages = json.loads(get(COMMONS + "?" + urllib.parse.urlencode(params))).get("query", {}).get("pages", {})
     found = []
@@ -148,7 +157,7 @@ def commons_search(query):
             "id": "commons:" + page["title"], "title": strip(meta.get("ObjectName", "")) or page["title"][5:].rsplit(".", 1)[0],
             "creator": strip(meta.get("Artist", "")) or "Unknown", "license": licence[0], "license_version": licence[1],
             "license_url": meta.get("LicenseUrl", ""), "foreign_landing_url": info.get("descriptionurl", ""),
-            "url": info.get("thumburl") or info.get("url"), "thumbnail": info.get("thumburl"),
+            "url": commons_thumb(info.get("url", "")), "thumbnail": info.get("url"),
         })
     return found[:KEPT_CANDIDATES]
 
