@@ -5,7 +5,7 @@ Scenes are shared by every language, so the same photo serves the Portuguese and
 lesson about a bakery, and a language's pictures cost a few megabytes in all.
 
 - `scenes.tsv`: the scenes, with what their photo should show and the words it was searched with.
-- `<code>-scenes.tsv`: the scene of each of a language's courses and lessons, by id.
+- `tags/<code>-scenes.tsv`: the scene of each of a language's courses and lessons, by id.
 - `photos/<scene>.webp`: the photo, 480x320; `credits.tsv`: its title, author, licence and source.
 - `candidates/<scene>.json` (not kept in git): what Openverse found for the scene, to choose another photo from.
 

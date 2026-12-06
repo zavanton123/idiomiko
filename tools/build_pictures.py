@@ -3,7 +3,7 @@
 Bundles the photos of a language's courses into one picture pack, a SQLite file the app downloads
 with the language's course pack: course-packs/pictures-<code>.sqlite, and the same gzip-compressed
 as course-packs/pictures-<code>.sqlite.gzip, the file to upload to the courses-v1 release next to
-the course packs. Each course and lesson id points at a scene (tools/pictures/<code>-scenes.tsv);
+the course packs. Each course and lesson id points at a scene (tools/pictures/tags/<code>-scenes.tsv);
 each scene used has its photo (tools/pictures/photos, made by tools/fetch_pictures.py) and its
 credits (tools/pictures/credits.tsv). A scene without a photo leaves its courses and lessons out.
 
@@ -53,7 +53,7 @@ def main():
     parser.add_argument("--language", required=True)
     parser.add_argument("--version", type=int, default=1, help="the pack's version in PicturePacks; each rebuild shipped needs a new one")
     args = parser.parse_args()
-    items = read_tsv(os.path.join(HERE, f"{args.language}-scenes.tsv"))
+    items = read_tsv(os.path.join(HERE, "tags", f"{args.language}-scenes.tsv"))
     credits = {row["scene"]: row for row in read_tsv(os.path.join(HERE, "credits.tsv"))}
     photo = lambda scene: os.path.join(HERE, "photos", f"{scene}.webp")  # noqa: E731
     present = {row["scene_id"] for row in items if row["scene_id"] in credits and os.path.exists(photo(row["scene_id"]))}

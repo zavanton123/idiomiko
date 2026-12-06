@@ -54,7 +54,11 @@ def scenes():
 
 
 def used_scenes(language):
-    return sorted({row["scene_id"] for row in read_tsv(os.path.join(HERE, f"{language}-scenes.tsv"))})
+    """The scenes a language's courses use; language "all" gives every language's."""
+    tags = os.path.join(HERE, "tags")
+    files = sorted(f for f in os.listdir(tags) if f.endswith("-scenes.tsv") and not f.endswith("-new-scenes.tsv")) \
+        if language == "all" else [f"{language}-scenes.tsv"]
+    return sorted({row["scene_id"] for f in files for row in read_tsv(os.path.join(tags, f))})
 
 
 def credits():
