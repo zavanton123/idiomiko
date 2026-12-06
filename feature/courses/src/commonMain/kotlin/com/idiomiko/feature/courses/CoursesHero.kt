@@ -1,5 +1,6 @@
 package com.idiomiko.feature.courses
 
+import androidx.compose.foundation.layout.aspectRatio
 import com.idiomiko.core.ui.components.ItemPicture
 import androidx.compose.foundation.layout.Row
 import com.idiomiko.core.ui.components.ScrollRow
@@ -104,6 +105,9 @@ internal fun NextLessonHero(next: NextUp.Lesson, onStart: () -> Unit, onOpenLess
             verticalArrangement = Arrangement.spacedBy(AppSpacing.l),
         ) {
             text()
+            // The lesson's photo under its title, or the course's, where there is one: a phone leaves out only the drawing.
+            val photo = Modifier.fillMaxWidth().aspectRatio(PHONE_PICTURE_RATIO)
+            ItemPicture(next.lesson.lesson.id, photo, AppShapes.large) { ItemPicture(course.id, photo, AppShapes.large) }
             path()
             buttons()
         }
@@ -187,3 +191,5 @@ private const val CURRENT_SCALE = 1.22f
 
 /** On a phone the main button takes more of the row than All lessons, so its longer label stays on one line. */
 private val SCENE_WIDTH = 300.dp
+
+private const val PHONE_PICTURE_RATIO = 16f / 9f
