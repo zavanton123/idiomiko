@@ -739,6 +739,14 @@ object CoursePacks {
             url = "$BASE_URL/courses-si.sqlite.gzip",
             downloadSize = 1_369_809,
         ),
+        CoursePack(
+            id = "courses-apc",
+            languageCode = "apc",
+            title = "Levantine Arabic",
+            summary = "27 courses, 265 lessons: graded mini stories from A1 to B2, built on the 2,192 most common words.",
+            url = "$BASE_URL/courses-apc.sqlite.gzip",
+            downloadSize = 231_769,
+        ),
     )
 
     fun forLanguage(code: String): List<CoursePack> = all.filter { it.languageCode == code }
