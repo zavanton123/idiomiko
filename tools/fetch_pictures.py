@@ -11,6 +11,8 @@ Usage (needs Pillow; tools/pictures/README.md says how to set it up):
                      [--scenes FILE]         only the scenes listed in FILE
   fetch_pictures.py candidates <scene>       a sheet of a scene's candidates, numbered
   fetch_pictures.py choose <scene> <n>       use candidate n instead (0 is the first)
+  fetch_pictures.py commons <scene> [words]  replace a scene's candidates with Wikimedia Commons ones (its
+                                             query, or the words given), for scenes Openverse has nothing for
 
 Only licences that allow any use are searched: CC0, the public domain mark, CC BY and CC BY-SA; the
 credits name the author and licence of each, as they require. Openverse allows 1,000 searches a day
@@ -21,6 +23,7 @@ import csv
 import io
 import json
 import os
+import re
 import subprocess
 import sys
 import time
@@ -35,6 +38,7 @@ CANDIDATES = os.path.join(HERE, "candidates")
 SHEETS = os.path.join(HERE, "sheets")
 CREDITS = os.path.join(HERE, "credits.tsv")
 API = "https://api.openverse.org/v1/images/"
+COMMONS = "https://commons.wikimedia.org/w/api.php"
 AGENT = "IdiomikoPictures/1.0 (open-source language-learning app; github.com/zavanton123/idiomiko)"
 SIZE = (480, 320)
 QUALITY = 62
@@ -86,7 +90,7 @@ def get(url, accept="application/json"):
         if done.returncode == 0:
             return body
         # Openverse answers too many requests with 429, and now and then with 403 for a while.
-        if status in (b"403", b"429") and attempt < 3 and "api.openverse.org" in url:
+        if status in (b"403", b"429") and attempt < 3 and ("api.openverse.org" in url or "wikimedia.org" in url):
             time.sleep(30 * (attempt + 1))
             continue
         raise OSError(f"{url}: HTTP {status.decode() or '?'} {done.stderr.decode().strip()}")
@@ -105,6 +109,62 @@ def search(query):
         if usable:
             return usable[:KEPT_CANDIDATES]
     return []
+
+
+def commons_license(short):
+    """Commons' licence name as Openverse would give it, or None for one the app can't use (NC, ND, GFDL only)."""
+    s = short.strip().lower().replace("-", " ")
+    if s in ("cc0", "cc zero") or s.startswith("cc0"):
+        return "cc0", "1.0"
+    if s.startswith("public domain") or s == "pd":
+        return "pdm", ""
+    words = s.split()
+    if len(words) >= 2 and words[0] == "cc" and words[1] == "by":
+        rest = words[2:]
+        code = "by-sa" if rest[:1] == ["sa"] else "by" if not rest or rest[0][0].isdigit() else None
+        version = next((w for w in rest if w[0].isdigit()), "")
+        return (code, version) if code else None
+    return None
+
+
+def commons_search(query):
+    """Photos on Wikimedia Commons, in the same shape as Openverse's results."""
+    params = {"action": "query", "format": "json", "generator": "search", "gsrnamespace": 6, "gsrlimit": 30,
+              "gsrsearch": f"{query} filetype:bitmap", "prop": "imageinfo", "iiprop": "url|size|mime|extmetadata",
+              "iiurlwidth": 960}
+    time.sleep(4 * PAUSE)
+    pages = json.loads(get(COMMONS + "?" + urllib.parse.urlencode(params))).get("query", {}).get("pages", {})
+    found = []
+    for page in sorted(pages.values(), key=lambda p: p.get("index", 0)):
+        info = (page.get("imageinfo") or [{}])[0]
+        meta = {k: v.get("value", "") for k, v in (info.get("extmetadata") or {}).items()}
+        licence = commons_license(meta.get("LicenseShortName", ""))
+        if licence is None or info.get("mime") not in ("image/jpeg", "image/png", "image/webp"):
+            continue
+        if (info.get("width") or 0) < 480 or (info.get("height") or 0) < 320:
+            continue
+        strip = lambda html: " ".join(re.sub(r"<[^>]+>", " ", html).split())  # noqa: E731
+        found.append({
+            "id": "commons:" + page["title"], "title": strip(meta.get("ObjectName", "")) or page["title"][5:].rsplit(".", 1)[0],
+            "creator": strip(meta.get("Artist", "")) or "Unknown", "license": licence[0], "license_version": licence[1],
+            "license_url": meta.get("LicenseUrl", ""), "foreign_landing_url": info.get("descriptionurl", ""),
+            "url": info.get("thumburl") or info.get("url"), "thumbnail": info.get("thumburl"),
+        })
+    return found[:KEPT_CANDIDATES]
+
+
+def commons_candidates(scene, query):
+    """Commons matches every word, so a long query that finds nothing is tried again with fewer words."""
+    words = query.split()
+    for n in range(len(words), 0, -1):
+        found = commons_search(" ".join(words[:n]))
+        if found or n <= 2:
+            query = " ".join(words[:n])
+            break
+    os.makedirs(CANDIDATES, exist_ok=True)
+    with open(os.path.join(CANDIDATES, f"{scene}.json"), "w", encoding="utf-8") as f:
+        json.dump(found, f, ensure_ascii=False, indent=1)
+    print(f"{scene}: {len(found)} Commons candidates for '{query}'")
 
 
 def candidates_of(scene, query):
@@ -239,6 +299,9 @@ def main():
     looks.add_argument("--language", required=True)
     looks.add_argument("--scenes", help="a file of scene ids, one a line, to show only those")
     sub.add_parser("candidates").add_argument("scene")
+    commons = sub.add_parser("commons")
+    commons.add_argument("scene")
+    commons.add_argument("words", nargs="*")
     pick = sub.add_parser("choose")
     pick.add_argument("scene")
     pick.add_argument("index", type=int)
@@ -247,6 +310,8 @@ def main():
         fetch(args.language, set(open(args.scenes).read().split()) if args.scenes else None)
     elif args.command == "sheet":
         sheets(args.language, set(open(args.scenes).read().split()) if args.scenes else None)
+    elif args.command == "commons":
+        commons_candidates(args.scene, " ".join(args.words) or scenes()[args.scene]["query"])
     elif args.command == "candidates":
         candidate_sheet(args.scene)
     else:
