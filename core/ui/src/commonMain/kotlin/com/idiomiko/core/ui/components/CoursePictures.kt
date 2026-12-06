@@ -13,7 +13,9 @@ import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.ImageBitmap
 import androidx.compose.ui.graphics.Shape
 import androidx.compose.ui.layout.ContentScale
+import com.idiomiko.core.domain.books.BookCovers
 import com.idiomiko.core.domain.courses.PictureService
+import kotlinx.coroutines.flow.MutableStateFlow
 import com.idiomiko.core.ui.theme.AppShapes
 import org.jetbrains.compose.resources.decodeToImageBitmap
 
@@ -37,6 +39,30 @@ fun rememberPicture(itemId: String): ImageBitmap? {
     }
     return picture
 }
+
+/** Books' covers from their libraries; the app provides them, previews and tests go without. */
+val LocalBookCovers = staticCompositionLocalOf<BookCovers?> { null }
+
+/** The cover of the book with [bookId] and [sourceUri], or null while it has none on this device. */
+@Composable
+fun rememberBookCover(bookId: Long, sourceUri: String?): ImageBitmap? {
+    val covers = LocalBookCovers.current ?: return null
+    // A pack book's photo comes with its language's pictures, which may arrive after the book is shown.
+    val version by (LocalPictures.current?.version ?: NO_VERSION).collectAsState()
+    val itemId = "book-$bookId"
+    val cover by produceState(DecodedPictures.cached(itemId), bookId, sourceUri, version) {
+        val found = covers.cover(bookId, sourceUri)
+        value = when {
+            found == null -> null
+            else -> DecodedPictures.ofScene(itemId, found.scene)
+                ?: withContext(Dispatchers.Default) { runCatching { found.bytes.decodeToImageBitmap() }.getOrNull() }
+                    ?.also { DecodedPictures.keep(itemId, found.scene, it) }
+        }
+    }
+    return cover
+}
+
+private val NO_VERSION = MutableStateFlow(0)
 
 /** The photo of the course or lesson with [itemId], cut to fill [modifier]'s size, or [fallback] while it has none. */
 @Composable

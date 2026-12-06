@@ -1,5 +1,7 @@
 package com.idiomiko
 
+import com.idiomiko.core.domain.books.BookCovers
+import com.idiomiko.core.ui.components.LocalBookCovers
 import com.idiomiko.core.domain.courses.PictureService
 import com.idiomiko.core.ui.components.LocalPictures
 import com.idiomiko.core.ui.components.appVersion
@@ -190,6 +192,7 @@ fun App(titleBarInset: Dp = 0.dp) {
                     LocalThemePreview provides { previewThemeId = it },
                     LocalOwnFonts provides koinInject<OwnFontRepository>(),
                     LocalPictures provides koinInject<PictureService>(),
+                    LocalBookCovers provides koinInject<BookCovers>(),
                 ) {
                 Column {
                     if (titleBarInset > 0.dp) {

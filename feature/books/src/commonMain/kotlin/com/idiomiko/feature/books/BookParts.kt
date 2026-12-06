@@ -1,5 +1,7 @@
 package com.idiomiko.feature.books
 
+import com.idiomiko.core.ui.components.rememberBookCover
+import com.idiomiko.core.ui.components.PictureCover
 import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
@@ -49,12 +51,16 @@ import com.idiomiko.core.ui.theme.AppSpacing
 import com.idiomiko.core.ui.theme.AppText
 
 /**
- * A book's drawn cover: a gradient picked from its title, so a book keeps its look wherever it shows and
- * books side by side differ, with the title on it; a cover from [LARGE_BOOK_COVER] wide also names the language.
+ * A book's cover: its library's own where there is one, else a drawn one, a gradient picked from its title, so a book
+ * keeps its look wherever it shows and books side by side differ, with the title on it; a drawn cover from
+ * [LARGE_BOOK_COVER] wide also names the language.
  */
 @Composable
-internal fun BookCover(book: BookListItem, width: Dp) =
-    DrawnCover(book.title, width, LanguageCodes.codeFor(book.languageName)?.uppercase() ?: book.languageName.take(2).uppercase())
+internal fun BookCover(book: BookListItem, width: Dp) {
+    val picture = rememberBookCover(book.id, book.sourceUri)
+    if (picture != null) PictureCover(picture, width)
+    else DrawnCover(book.title, width, LanguageCodes.codeFor(book.languageName)?.uppercase() ?: book.languageName.take(2).uppercase())
+}
 
 /** How far through the book the reader is, as a ring with the share in it; a finished book is a green tick. */
 @Composable

@@ -1,5 +1,8 @@
 package com.idiomiko.core.ui.components
 
+import androidx.compose.ui.layout.ContentScale
+import androidx.compose.ui.graphics.ImageBitmap
+import androidx.compose.foundation.Image
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -49,7 +52,7 @@ fun coverGradient(title: String): Pair<Color, Color> {
 fun BookCover(title: String, width: Dp, code: String? = null, typeShare: Float? = null, titled: Boolean = true) {
     val (start, end) = coverGradient(title)
     val large = width >= LARGE_BOOK_COVER
-    val shape = RoundedCornerShape(topStart = width * 0.08f, bottomStart = width * 0.08f, topEnd = width * 0.16f, bottomEnd = width * 0.16f)
+    val shape = coverShape(width)
     // A picture: the title beside it is what is read out.
     Box(
         Modifier.size(width = width, height = width * BOOK_COVER_RATIO).clearAndSetSemantics {}.clip(shape).drawBehind {
@@ -82,6 +85,20 @@ fun BookCover(title: String, width: Dp, code: String? = null, typeShare: Float? 
         }
     }
 }
+
+/** A book's own cover from its library, in a drawn cover's place and shape. */
+@Composable
+fun PictureCover(picture: ImageBitmap, width: Dp) {
+    Image(
+        picture,
+        contentDescription = null,
+        modifier = Modifier.size(width = width, height = width * BOOK_COVER_RATIO).clearAndSetSemantics {}.clip(coverShape(width)),
+        contentScale = ContentScale.Crop,
+    )
+}
+
+/** A book's corners: slight at the spine, rounder at the edge the pages turn at. */
+private fun coverShape(width: Dp) = RoundedCornerShape(topStart = width * 0.08f, bottomStart = width * 0.08f, topEnd = width * 0.16f, bottomEnd = width * 0.16f)
 
 /** A string's hash computed the same way on every platform, so a cover looks the same everywhere. */
 private fun stableHash(text: String): Int = text.fold(0) { hash, c -> 31 * hash + c.code }

@@ -1,5 +1,10 @@
 package com.idiomiko.feature.home
 
+import com.idiomiko.core.ui.components.rememberBookCover
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.layout.ContentScale
+import androidx.compose.ui.graphics.ImageBitmap
+import androidx.compose.foundation.Image
 import com.idiomiko.core.ui.components.ItemPicture
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
@@ -302,7 +307,7 @@ internal fun ContinueCard(state: HomeUiState, actions: HomeActions, modifier: Mo
         val book = state.book?.takeIf { !it.isCompleted }
         if (book != null && !(next is NextUp.Book && next.book.id == book.id)) add {
             ContinueRow(
-                tr("Continue book"), book.title.inLearnedScript(), AppIcons.MenuBook, AppAccents.purple, "book",
+                tr("Continue book"), book.title.inLearnedScript(), AppIcons.MenuBook, AppAccents.purple, "book", cover = rememberBookCover(book.id, book.sourceUri),
                 trailing = "${bookPercent(book)}%", progress = bookPercent(book) / 100f,
             ) { actions.onNavigate(Route.Read(book.id)) }
         }
@@ -375,6 +380,8 @@ private fun ContinueRow(
     tag: String,
     /** The course or lesson whose photo stands in for the icon, where it has one. */
     pictureId: String? = null,
+    /** A book's own cover, in the icon's place. */
+    cover: ImageBitmap? = null,
     trailing: String? = null,
     progress: Float? = null,
     onClick: () -> Unit,
@@ -388,7 +395,11 @@ private fun ContinueRow(
     ) {
         val tile = if (compact) ROW_TILE_COMPACT else ROW_TILE
         val iconTile = @Composable { IconTile(icon, size = tile, tint = tint) }
-        if (pictureId != null) ItemPicture(pictureId, Modifier.size(tile.dp), fallback = iconTile) else iconTile()
+        when {
+            cover != null -> Image(cover, contentDescription = null, modifier = Modifier.size(tile.dp).clip(AppShapes.panel), contentScale = ContentScale.Crop)
+            pictureId != null -> ItemPicture(pictureId, Modifier.size(tile.dp), fallback = iconTile)
+            else -> iconTile()
+        }
         Column(Modifier.weight(1f)) {
             val small = if (compact) MaterialTheme.typography.bodySmall else MaterialTheme.typography.bodyMedium
             Text(label, style = small, color = colors.onSurfaceVariant, maxLines = 1)
