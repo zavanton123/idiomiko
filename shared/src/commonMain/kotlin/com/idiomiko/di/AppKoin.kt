@@ -1,5 +1,7 @@
 package com.idiomiko.di
 
+import co.touchlab.kermit.Logger
+import com.idiomiko.core.domain.service.StartupTimings
 import com.idiomiko.feature.courses.coursesModule
 import com.idiomiko.feature.frequency.frequencyModule
 import com.idiomiko.feature.home.homeModule
@@ -46,9 +48,12 @@ private val featureModules: List<Module> = listOf(booksModule, coursesModule, fr
  * Android application context.
  */
 fun initKoin(platformModules: List<Module> = emptyList()) {
+    StartupTimings.report = { Logger.i("Startup") { it } }
+    StartupTimings.mark("dependency setup starts")
     startKoin {
         modules(platformModules + dataModule + appModule + featureModules)
         // Koin on the web does not make the singles marked to be made at the start by itself.
         createEagerInstances()
     }
+    StartupTimings.mark("dependency setup done")
 }

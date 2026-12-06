@@ -1,5 +1,6 @@
 package com.idiomiko.core.data.db
 
+import com.idiomiko.core.domain.service.StartupTimings
 import app.cash.sqldelight.db.SqlDriver
 import kotlin.concurrent.Volatile
 import kotlinx.coroutines.sync.Mutex
@@ -23,7 +24,7 @@ class DatabaseProvider(private val driverFactory: DatabaseDriverFactory) {
     private suspend fun open(): Pair<SqlDriver, IdiomikoDatabase> {
         opened?.let { return it }
         return mutex.withLock {
-            opened ?: driverFactory.createDriver().let { it to IdiomikoDatabase(it) }.also { opened = it }
+            opened ?: StartupTimings.step("database opened") { driverFactory.createDriver() }.let { it to IdiomikoDatabase(it) }.also { opened = it }
         }
     }
 }

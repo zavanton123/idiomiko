@@ -14,6 +14,7 @@ dependencies {
     implementation(compose.desktop.currentOs)
     implementation(libs.kotlinx.coroutines.swing)
     implementation(libs.filekit.dialogs.compose)
+    implementation(libs.kermit)
 }
 
 // macOS installers need MAJOR.MINOR.PATCH with a major version of at least 1, so tags below

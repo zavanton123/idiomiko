@@ -1,5 +1,6 @@
 package com.idiomiko.bootstrap
 
+import com.idiomiko.core.domain.service.StartupTimings
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import co.touchlab.kermit.Logger
@@ -71,18 +72,20 @@ class AppBootstrapViewModel(
     init {
         viewModelScope.launch {
             try {
-                demoData.ensureLanguages()
-                courses.seedSamples()
-                courses.joinLessonPages()
-                courses.splitLessonQuestions()
-                coursePacks.refresh()
-                bookPacks.refresh()
+                StartupTimings.mark("bootstrap starts")
+                StartupTimings.step("languages") { demoData.ensureLanguages() }
+                StartupTimings.step("sample courses") { courses.seedSamples() }
+                StartupTimings.step("lesson pages joined") { courses.joinLessonPages() }
+                StartupTimings.step("lesson questions split") { courses.splitLessonQuestions() }
+                StartupTimings.step("course packs") { coursePacks.refresh() }
+                StartupTimings.step("book packs") { bookPacks.refresh() }
                 // The first language is the user's choice: the app asks for it.
-                learningLanguage.ensure(pickUnchosen = false)
-                chineseScripts?.prepareIfUsed()
-                cutWords?.migrate()
-                emptyExceptions?.migrate()
+                StartupTimings.step("learning language") { learningLanguage.ensure(pickUnchosen = false) }
+                StartupTimings.step("Chinese scripts") { chineseScripts?.prepareIfUsed() }
+                StartupTimings.step("cut words") { cutWords?.migrate() }
+                StartupTimings.step("empty exceptions") { emptyExceptions?.migrate() }
                 _state.value = BootstrapState.Ready
+                StartupTimings.mark("bootstrap done, pages may show")
                 commandLineSetup?.let { viewModelScope.launch { setUpCommandLine(it) } }
                 pictures?.let { viewModelScope.launch { fetchPictures(it) } }
                 bookStats.refreshAll()

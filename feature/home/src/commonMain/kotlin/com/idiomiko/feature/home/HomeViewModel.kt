@@ -1,5 +1,7 @@
 package com.idiomiko.feature.home
 
+import kotlinx.coroutines.flow.onEach
+import com.idiomiko.core.domain.service.StartupTimings
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import com.idiomiko.core.domain.courses.CourseProgress
@@ -155,6 +157,7 @@ class HomeViewModel(
                 )
             }
         }
+        .onEach { if (!it.loading) StartupTimings.ready("Home's data") }
         .stateIn(viewModelScope, SharingStarted.WhileSubscribed(5_000), HomeUiState())
 
     /** The page's state with every course, which the suggestion needs once the words known are counted. */

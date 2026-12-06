@@ -37,6 +37,7 @@ fun main() {
     AppInstanceLock.acquire()
     System.setProperty("apple.awt.application.name", "Idiomiko")
     FileKit.init(appId = "Idiomiko")
+    AppLogFile.start()
     initKoin()
     // Lets the Idiomiko browser extension look words up while the app is open.
     GlobalContext.get().get<DesktopBrowserBridge>().start()
