@@ -1,5 +1,8 @@
 package com.idiomiko.feature.playlists
 
+import com.idiomiko.core.ui.components.rememberTextPicture
+import androidx.compose.ui.layout.ContentScale
+import androidx.compose.foundation.Image
 import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
@@ -99,7 +102,9 @@ private fun NowPlayingTitleRow(state: PlayerUiState, modifier: Modifier, icon: I
         verticalAlignment = Alignment.CenterVertically,
         horizontalArrangement = Arrangement.spacedBy(AppSpacing.m),
     ) {
-        IconTile(icon, size = TILE)
+        val picture = p.item?.let { rememberTextPicture(it.bookId) }
+        if (picture != null) Image(picture, contentDescription = null, modifier = Modifier.size(TILE.dp).clip(AppShapes.panel), contentScale = ContentScale.Crop)
+        else IconTile(icon, size = TILE)
         Column(Modifier.weight(1f)) {
             Text(p.item?.title.orEmpty(), style = AppText.label, maxLines = 1, overflow = TextOverflow.Ellipsis)
             Text(p.playlist?.name.orEmpty(), style = MaterialTheme.typography.bodySmall, color = colors.onSurfaceVariant, maxLines = 1, overflow = TextOverflow.Ellipsis)
