@@ -1,0 +1,437 @@
+{
+  "language": "apc",
+  "books": [
+    {
+      "id": "apc-aalam",
+      "level": "B1",
+      "title": "بلاد العالم",
+      "author": "ويكيبيديا الشامي",
+      "summary": "Levantine Arabic encyclopedia articles on the Earth, Africa and a dozen countries from Egypt and Turkey to China, Brazil and Australia.",
+      "url": "https://incubator.wikimedia.org/wiki/Wp/apc/الصفحة_الرئيسية",
+      "license": "CC BY-SA 4.0",
+      "tags": [
+        "nonfiction",
+        "travel"
+      ],
+      "source": "wikipedia",
+      "site": "incubator.wikimedia.org",
+      "full": true,
+      "pages": [
+        "Wp/apc/الأرض",
+        "Wp/apc/افريقيا",
+        "Wp/apc/مصر",
+        "Wp/apc/الصين",
+        "Wp/apc/أستراليا",
+        "Wp/apc/الولايات المتحدة",
+        "Wp/apc/كندا",
+        "Wp/apc/البرازيل",
+        "Wp/apc/فرنسا",
+        "Wp/apc/روسيا",
+        "Wp/apc/المملكة المتحدة",
+        "Wp/apc/تركيا",
+        "Wp/apc/السعودية"
+      ],
+      "drop": [
+        "^(مصادر|مصدر|المصادر)\\s*$\\n?",
+        "^.*==.*==.*$\\n?"
+      ],
+      "replace": [
+        [
+          "^Wp/apc/",
+          ""
+        ]
+      ],
+      "append": "المصدر: ويكيبيديا الشامي، بحاضنة ويكيميديا (https://incubator.wikimedia.org/wiki/Wp/apc)، المقالات اللي بهالكتاب، بترخيص CC BY-SA 4.0."
+    },
+    {
+      "id": "apc-mutribin-lubnan",
+      "level": "B1",
+      "title": "فيروز و مطربين لبنان",
+      "author": "ويكيبيديا الشامي",
+      "summary": "Levantine Arabic encyclopedia lives of Fairuz, the Rahbani brothers and the great Lebanese singers Wadih El Safi, Sabah, Majida El Roumi, Melhem Barakat and Samira Tawfik.",
+      "url": "https://incubator.wikimedia.org/wiki/Wp/apc/الصفحة_الرئيسية",
+      "license": "CC BY-SA 4.0",
+      "tags": [
+        "nonfiction",
+        "culture"
+      ],
+      "source": "wikipedia",
+      "site": "incubator.wikimedia.org",
+      "full": true,
+      "pages": [
+        "Wp/apc/فيروز",
+        "Wp/apc/عاصي الرحباني",
+        "Wp/apc/منصور الرحباني",
+        "Wp/apc/وديع الصافي",
+        "Wp/apc/صباح",
+        "Wp/apc/ماجدة الرومي",
+        "Wp/apc/ملحم بركات",
+        "Wp/apc/سميرة توفيق"
+      ],
+      "drop": [
+        "^(مصادر|مصدر|المصادر)\\s*$\\n?",
+        "^.*==.*==.*$\\n?",
+        "^أعمالو\\n[\\s\\S]*?(?=^Wp/apc/وديع الصافي$)",
+        "^شارك وديع الصافي بالمهرجانات الغنائية:\\n[\\s\\S]*?(?=^التكريمات$)",
+        "^(موسم العز|دواليب الهوا|القلعة|الشلال|ست الكل|حلوة كتير|عصفور سطح|فينيقيا|شهر العسل|الأسطورة 1)[،.][^\\n]*\\n?",
+        "^جوايز\\n[\\s\\S]*?(?=^Wp/apc/ملحم بركات$)",
+        "^أعمالها\\n\\nأغاني\\n[\\s\\S]*\\Z",
+        "^المهرجانات الغنائية\\n\\n(?=التكريمات)"
+      ],
+      "replace": [
+        [
+          "^Wp/apc/",
+          ""
+        ],
+        [
+          "و من المسرحيات اللي قدمتها:\\n",
+          "و قدمت كتير مسرحيات.\n"
+        ]
+      ],
+      "append": "المصدر: ويكيبيديا الشامي، بحاضنة ويكيميديا (https://incubator.wikimedia.org/wiki/Wp/apc)، المقالات اللي بهالكتاب، بترخيص CC BY-SA 4.0."
+    },
+    {
+      "id": "apc-fananin-suriya",
+      "level": "B1",
+      "title": "فنانين سورية",
+      "author": "ويكيبيديا الشامي",
+      "summary": "Levantine Arabic encyclopedia lives of Syrian singers and actors: Sabah Fakhri, Farid al-Atrash, Asmahan, Fahd Ballan, George Wassouf, Mayada Bseliss, Lena Chamamyan and more.",
+      "url": "https://incubator.wikimedia.org/wiki/Wp/apc/الصفحة_الرئيسية",
+      "license": "CC BY-SA 4.0",
+      "tags": [
+        "nonfiction",
+        "culture"
+      ],
+      "source": "wikipedia",
+      "site": "incubator.wikimedia.org",
+      "full": true,
+      "pages": [
+        "Wp/apc/صباح فخري",
+        "Wp/apc/فريد الأطرش",
+        "Wp/apc/أسمهان",
+        "Wp/apc/فهد بلان",
+        "Wp/apc/جورج وسوف",
+        "Wp/apc/ميادة بسيليس",
+        "Wp/apc/لينا شاماميان",
+        "Wp/apc/ذياب مشهور",
+        "Wp/apc/فؤاد غازي",
+        "Wp/apc/سهيل عرفة",
+        "Wp/apc/أمل سكر",
+        "Wp/apc/ربى الجمال",
+        "Wp/apc/سلاف فواخرجي",
+        "Wp/apc/سليم كلاس",
+        "Wp/apc/محمد شيخو"
+      ],
+      "drop": [
+        "^(مصادر|مصدر|المصادر)\\s*$\\n?",
+        "^.*==.*==.*$\\n?",
+        "^و هون لائحة بأسماء معظم أغانيها:\\n?",
+        "^أعمالو الفنية\\n\\nألبومات\\n\\nإصدارات منفردة\\n\\nفيديو كليبات\\n?",
+        "^أعمال شاركت فيها\\n[\\s\\S]*?(?=^أعمالها$)",
+        "^أعمالها\\n\\nالألبومات\\n[\\s\\S]*?(?=^مرضها و وفاتها$)",
+        "^الألبومات\\n\\nصدر للفنانة[\\s\\S]*?(?=^Wp/apc/ذياب مشهور$)",
+        "^أعمالو الفنية\\n\\nسينما\\n[\\s\\S]*?(?=^حياتو الخاصة$)",
+        "حوار مع الموسيقي سهيل عرفة نسخة محفوظة[^\\n]*",
+        "أونلي ليبانون:[^\\n]*",
+        "^أعمالها\\n\\nأفلام\\n[\\s\\S]*?(?=^Wp/apc/ربى الجمال$)",
+        "^من المسلسلات\\n[\\s\\S]*?(?=^وفاتو$)"
+      ],
+      "replace": [
+        [
+          "^Wp/apc/",
+          ""
+        ]
+      ],
+      "append": "المصدر: ويكيبيديا الشامي، بحاضنة ويكيميديا (https://incubator.wikimedia.org/wiki/Wp/apc)، المقالات اللي بهالكتاب، بترخيص CC BY-SA 4.0."
+    },
+    {
+      "id": "apc-misc",
+      "level": "B1",
+      "title": "منوعات",
+      "author": "ويكيبيديا الشامي",
+      "summary": "Short Levantine Arabic encyclopedia pieces on television, Minecraft, technology, websites, Taylor Swift, Mark Zuckerberg, the calendar, years, months and leap years.",
+      "url": "https://incubator.wikimedia.org/wiki/Wp/apc/الصفحة_الرئيسية",
+      "license": "CC BY-SA 4.0",
+      "tags": [
+        "nonfiction",
+        "science"
+      ],
+      "source": "wikipedia",
+      "site": "incubator.wikimedia.org",
+      "full": true,
+      "pages": [
+        "Wp/apc/تلفزيون",
+        "Wp/apc/ماينكرافت",
+        "Wp/apc/تكنولوجيا",
+        "Wp/apc/ويب سيت",
+        "Wp/apc/تايلور سويفت",
+        "Wp/apc/مارك زوكربيرج",
+        "Wp/apc/تقويم ميلادي",
+        "Wp/apc/سنة كبيسة",
+        "Wp/apc/سنة",
+        "Wp/apc/شهر"
+      ],
+      "drop": [
+        "^(مصادر|مصدر|المصادر)\\s*$\\n?",
+        "^.*==.*==.*$\\n?",
+        "^صفحة \\\"[^\\n]*ويكيپيديا[^\\n]*\\n?",
+        "^أسماء الشهور بالعربية\\n[\\s\\S]*?(?=^Wp/apc/سنة كبيسة$)"
+      ],
+      "replace": [
+        [
+          "^Wp/apc/",
+          ""
+        ]
+      ],
+      "append": "المصدر: ويكيبيديا الشامي، بحاضنة ويكيميديا (https://incubator.wikimedia.org/wiki/Wp/apc)، المقالات اللي بهالكتاب، بترخيص CC BY-SA 4.0."
+    },
+    {
+      "id": "apc-lubnan",
+      "level": "B2",
+      "title": "لبنان",
+      "author": "ويكيبيديا الشامي",
+      "summary": "Levantine Arabic encyclopedia articles on Lebanon and its towns: Beirut, Byblos, Jounieh, Tripoli, Zahle and Zgharta, with their names, history and life today.",
+      "url": "https://incubator.wikimedia.org/wiki/Wp/apc/الصفحة_الرئيسية",
+      "license": "CC BY-SA 4.0",
+      "tags": [
+        "nonfiction",
+        "history",
+        "travel"
+      ],
+      "source": "wikipedia",
+      "site": "incubator.wikimedia.org",
+      "full": true,
+      "pages": [
+        "Wp/apc/لبنان",
+        "Wp/apc/بيروت",
+        "Wp/apc/محافظة بيروت",
+        "Wp/apc/جبيل (لبنان)",
+        "Wp/apc/جونية",
+        "Wp/apc/طرابلس (لبنان)",
+        "Wp/apc/زحلة",
+        "Wp/apc/زغرتا",
+        "Wp/apc/مستشفى العصفورية"
+      ],
+      "drop": [
+        "^(مصادر|مصدر|المصادر)\\s*$\\n?",
+        "^.*==.*==.*$\\n?",
+        "^الأحياء السكنية و القطاعات في بيروت\\n[\\s\\S]*?(?=^مخيمات)",
+        "^أسماء تانية لبيروت بالتاريخ\\n[\\s\\S]*?(?=^ألقاب بيروت)"
+      ],
+      "replace": [
+        [
+          "^Wp/apc/",
+          ""
+        ]
+      ],
+      "append": "المصدر: ويكيبيديا الشامي، بحاضنة ويكيميديا (https://incubator.wikimedia.org/wiki/Wp/apc)، المقالات اللي بهالكتاب، بترخيص CC BY-SA 4.0."
+    },
+    {
+      "id": "apc-suriya",
+      "level": "B2",
+      "title": "سورية",
+      "author": "ويكيبيديا الشامي",
+      "summary": "Levantine Arabic encyclopedia articles on Syria and its towns from Damascus, Homs and Palmyra to the coast, the mountains and the Hauran: their names, history and people.",
+      "url": "https://incubator.wikimedia.org/wiki/Wp/apc/الصفحة_الرئيسية",
+      "license": "CC BY-SA 4.0",
+      "tags": [
+        "nonfiction",
+        "history",
+        "travel"
+      ],
+      "source": "wikipedia",
+      "site": "incubator.wikimedia.org",
+      "full": true,
+      "pages": [
+        "Wp/apc/سورية",
+        "Wp/apc/دمشق",
+        "Wp/apc/حمص",
+        "Wp/apc/حماة",
+        "Wp/apc/اللاذقية",
+        "Wp/apc/طرطوس",
+        "Wp/apc/تدمر",
+        "Wp/apc/صافيتا",
+        "Wp/apc/السويداء",
+        "Wp/apc/يبرود",
+        "Wp/apc/الزبداني",
+        "Wp/apc/دوما (سوريا)",
+        "Wp/apc/جبلة (سوريا)",
+        "Wp/apc/بانياس",
+        "Wp/apc/مصياف",
+        "Wp/apc/القرداحة",
+        "Wp/apc/الشيخ بدر",
+        "Wp/apc/محردة",
+        "Wp/apc/سلمية (سوريا)",
+        "Wp/apc/التل (ريف دمشق)",
+        "Wp/apc/داريا",
+        "Wp/apc/شهبا",
+        "Wp/apc/صلخد",
+        "Wp/apc/القصير (سوريا)",
+        "Wp/apc/النبك",
+        "Wp/apc/قطنا (مدينة)",
+        "Wp/apc/الرستن",
+        "Wp/apc/تلكلخ",
+        "Wp/apc/الصنمين",
+        "Wp/apc/حسياء"
+      ],
+      "drop": [
+        "^(مصادر|مصدر|المصادر)\\s*$\\n?",
+        "^.*==.*==.*$\\n?",
+        "^بحيرة سد [^\\n]*\\n?",
+        "^مدينة (السويدا|صلخد|شهبا)\\n?",
+        "^(إنخل|قيطا|كفر شمس|كفر ناسج|غباغب|بصير بالشرق|خبب|القنية بالجنوب)[^\\n]*\\n?"
+      ],
+      "replace": [
+        [
+          "^Wp/apc/",
+          ""
+        ],
+        [
+          "و البحيرات، و من أهمها:",
+          "و البحيرات."
+        ],
+        [
+          "و المدن الرئيسية بالمحافظة هي:\\n\\n",
+          "و المدن الرئيسية بالمحافظة هي السويدا و صلخد و شهبا. "
+        ],
+        [
+          "بتتبع للمدينة كتير من المدن و البلدات، متل:",
+          "بتتبع للمدينة كتير من المدن و البلدات."
+        ]
+      ],
+      "append": "المصدر: ويكيبيديا الشامي، بحاضنة ويكيميديا (https://incubator.wikimedia.org/wiki/Wp/apc)، المقالات اللي بهالكتاب، بترخيص CC BY-SA 4.0."
+    },
+    {
+      "id": "apc-bilad-al-sham",
+      "level": "B2",
+      "title": "بلاد الشام",
+      "author": "ويكيبيديا الشامي",
+      "summary": "Levantine Arabic encyclopedia articles on the Levant itself: its lands, names and history, the Levantine dialect, Palestine, the Golan, Arabic, Syriac and Kurdish, and manakish.",
+      "url": "https://incubator.wikimedia.org/wiki/Wp/apc/الصفحة_الرئيسية",
+      "license": "CC BY-SA 4.0",
+      "tags": [
+        "nonfiction",
+        "history",
+        "culture"
+      ],
+      "source": "wikipedia",
+      "site": "incubator.wikimedia.org",
+      "full": true,
+      "pages": [
+        "Wp/apc/بلاد الشام",
+        "Wp/apc/شامي",
+        "Wp/apc/فلسطين",
+        "Wp/apc/هضبة الجولان",
+        "Wp/apc/مجدل شمس",
+        "Wp/apc/القنيطرة (سوريا)",
+        "Wp/apc/اللغة العربية",
+        "Wp/apc/اللغة السريانية",
+        "Wp/apc/اللغة الكردية",
+        "Wp/apc/غرب آسيا",
+        "Wp/apc/منقوشة",
+        "Wp/apc/يسوع"
+      ],
+      "drop": [
+        "^(مصادر|مصدر|المصادر)\\s*$\\n?",
+        "^.*==.*==.*$\\n?",
+        "^(فليفلة او فلفل حر|سبانح و سلق|الخ!)\\n?"
+      ],
+      "replace": [
+        [
+          "^Wp/apc/",
+          ""
+        ]
+      ],
+      "append": "المصدر: ويكيبيديا الشامي، بحاضنة ويكيميديا (https://incubator.wikimedia.org/wiki/Wp/apc)، المقالات اللي بهالكتاب، بترخيص CC BY-SA 4.0."
+    },
+    {
+      "id": "apc-suriya-shamal",
+      "level": "B2",
+      "title": "شمال سورية و شرقها",
+      "author": "ويكيبيديا الشامي",
+      "summary": "Levantine Arabic encyclopedia articles on the towns of northern and eastern Syria, from Afrin, Idlib and Maarat al-Numan to Manbij, Kobani, Qamishli and the Euphrates towns.",
+      "url": "https://incubator.wikimedia.org/wiki/Wp/apc/الصفحة_الرئيسية",
+      "license": "CC BY-SA 4.0",
+      "tags": [
+        "nonfiction",
+        "history"
+      ],
+      "source": "wikipedia",
+      "site": "incubator.wikimedia.org",
+      "full": true,
+      "pages": [
+        "Wp/apc/منبج",
+        "Wp/apc/عفرين",
+        "Wp/apc/القامشلي",
+        "Wp/apc/رأس العين (الحسكة)",
+        "Wp/apc/عين العرب",
+        "Wp/apc/أعزاز",
+        "Wp/apc/جرابلس",
+        "Wp/apc/الباب (حلب)",
+        "Wp/apc/تل أبيض",
+        "Wp/apc/الطبقة",
+        "Wp/apc/الرقة",
+        "Wp/apc/دير الزور",
+        "Wp/apc/البوكمال",
+        "Wp/apc/الميادين",
+        "Wp/apc/المالكية (الحسكة)",
+        "Wp/apc/حارم",
+        "Wp/apc/إدلب",
+        "Wp/apc/معرة النعمان",
+        "Wp/apc/جسر الشغور",
+        "Wp/apc/أريحا (إدلب)",
+        "Wp/apc/الحفة"
+      ],
+      "drop": [
+        "^(مصادر|مصدر|المصادر)\\s*$\\n?",
+        "^.*==.*==.*$\\n?"
+      ],
+      "replace": [
+        [
+          "^Wp/apc/",
+          ""
+        ]
+      ],
+      "append": "المصدر: ويكيبيديا الشامي، بحاضنة ويكيميديا (https://incubator.wikimedia.org/wiki/Wp/apc)، المقالات اللي بهالكتاب، بترخيص CC BY-SA 4.0."
+    },
+    {
+      "id": "apc-udaba",
+      "level": "C1",
+      "title": "أدبا و مفكرين",
+      "author": "ويكيبيديا الشامي",
+      "summary": "Levantine Arabic encyclopedia lives of the writers and thinkers Gibran Khalil Gibran, Elia Abu Madi, Muhammad al-Maghut, Abd al-Rahman al-Kawakibi, Edward Said and Adonis.",
+      "url": "https://incubator.wikimedia.org/wiki/Wp/apc/الصفحة_الرئيسية",
+      "license": "CC BY-SA 4.0",
+      "tags": [
+        "nonfiction",
+        "culture"
+      ],
+      "source": "wikipedia",
+      "site": "incubator.wikimedia.org",
+      "full": true,
+      "pages": [
+        "Wp/apc/جبران خليل جبران",
+        "Wp/apc/إيليا أبو ماضي",
+        "Wp/apc/محمد الماغوط",
+        "Wp/apc/عبد الرحمن الكواكبي",
+        "Wp/apc/إدوارد سعيد",
+        "Wp/apc/أدونيس"
+      ],
+      "drop": [
+        "^(مصادر|مصدر|المصادر)\\s*$\\n?",
+        "^.*==.*==.*$\\n?",
+        "^دواوين\\n\\nروايات\\n\\nمجموعات\\n\\n",
+        "^قصائد مشهورة\\n[\\s\\S]*?(?=^وفاتو$)",
+        "^الأعمال المسرحية\\n[\\s\\S]*?(?=^وفاتو$)",
+        "^الجوايز والتكريم\\n[\\s\\S]*\\Z"
+      ],
+      "replace": [
+        [
+          "^Wp/apc/",
+          ""
+        ]
+      ],
+      "append": "المصدر: ويكيبيديا الشامي، بحاضنة ويكيميديا (https://incubator.wikimedia.org/wiki/Wp/apc)، المقالات اللي بهالكتاب، بترخيص CC BY-SA 4.0."
+    }
+  ]
+}

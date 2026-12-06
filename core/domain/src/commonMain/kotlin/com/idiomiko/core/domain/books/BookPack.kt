@@ -62,6 +62,14 @@ object BookPacks {
             downloadSize = 156_234,
         ),
         BookPack(
+            id = "books-apc",
+            languageCode = "apc",
+            title = "Levantine Arabic",
+            summary = "Levantine Arabic encyclopedia reading from B1 to C1, from the colloquial Wikipedia: the singers of Lebanon and Syria, the towns of the Levant, its history and languages, and its great writers.",
+            url = "$BASE_URL/books-apc.sqlite.gzip",
+            downloadSize = 155_177,
+        ),
+        BookPack(
             id = "books-ar",
             languageCode = "ar",
             title = "Arabic",
