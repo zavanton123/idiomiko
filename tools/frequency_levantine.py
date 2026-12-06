@@ -119,20 +119,21 @@ HAND_FORMS = {
 }
 
 # Common words the pack's tables file under a rarer word, read by hand: علي "on me" (not the verb "raise"), نحن "we" (not
-# "we miss"), قلو and قلي "he told him, me" (قال with the dative, not "fry"), and words that are no words of the list: a
+# "we miss"), قلو and قلي "he told him, me" (قال with the dative, not "fry"), بدو "he wants" (not "Bedouins"), and words that are no words of the list: a
 # vulgar insult and the name of the stories' heroine (نورس).
-READ = {"علي": {"على"}, "نحن": {"نحنا"}, "قلو": {"قال"}, "قلي": {"قال"}, "قلها": {"قال"}, "قلهم": {"قال"}}
+READ = {"علي": {"على"}, "نحن": {"نحنا"}, "قلو": {"قال"}, "قلي": {"قال"}, "قلها": {"قال"}, "قلهم": {"قال"}, "بدو": {"بد"}}
 LEFT_OUT = {"منيك", "نورس"}
 
 # Parts of speech that are no words of a text.
 NOT_WORDS = {"name", "prefix", "suffix", "infix", "interfix", "circumfix", "affix", "symbol", "character", "phrase", "proverb",
              "prep_phrase", "root", "abbrev", "punct", "romanization"}
 
-# Letters written onto the front of a word, as headwords of the list: and, so; the article; with, in; to, for; like; on (ع of
-# على); this (ه of هاد, in هالبيت).
+# Letters written onto the front of a word, as headwords of the list: and, so; the article; with, in; to, for; like; and, only
+# before the article, on (ع of على: عالبيت) and this (ه of هاد: هالبيت), which before another word would read too many words
+# wrongly (عمره is عمر + ه, not ع + مره).
 CONJUNCTIONS = ("و", "ف")
 FRONTS = {"بال": ("ب", "ال"), "كال": ("ك", "ال"), "عال": ("ع", "ال"), "هال": ("ه", "ال"), "لل": ("ل", "ال"), "ال": ("ال",),
-          "ب": ("ب",), "ل": ("ل",), "ك": ("ك",), "ع": ("ع",)}
+          "ب": ("ب",), "ل": ("ل",), "ك": ("ك",)}
 # Pronouns after a word, the dative ones (قلّي, جبلو) first: me, you, him (ه or و), her, us, you (plural), them.
 SUFFIXES = ("ليها", "لهن", "لهم", "لكن", "لكم", "لكو", "لنا", "لها", "لي", "لك", "لو", "له",
             "هن", "هم", "ها", "كن", "كم", "كو", "نا", "ني", "كي", "ه", "و", "ك", "ي")
@@ -165,6 +166,16 @@ def pack_forms(words, taken):
         if bare != word and bare not in taken:
             rows.append((bare, word))
     return rows
+
+
+def present_stems(word):
+    """The presents a word with ب, م, ح or ه in front may be: the rest when it starts as a present does (بيروح: يروح; منحكي:
+    نحكي), and the first person's with its ا (بعرف: اعرف); never a word with the article (بالبيت is ب + البيت)."""
+    rest = word[1:]
+    out = [rest] if rest[:1] in "يتن" else []
+    if rest[:1] not in "اأإآ" and not rest.startswith("ل"):
+        out.append("ا" + rest)
+    return out
 
 
 class Lexicon:
@@ -255,9 +266,8 @@ class Lexicon:
         """Also a present with ب, م, ح or ه in front of a subjunctive the pack has (بنروح, منحكي, حيروح)."""
         out = self._bases(word)
         if word[:1] in "بمحه" and len(word) > 3:
-            for rest in (word[1:], "ا" + word[1:]):
-                if rest[:1] in "يتناأ":
-                    out += [(lemmas, n + 1) for lemmas, n in self._bases(rest) if rest not in self.words]
+            for rest in present_stems(word):
+                out += [(lemmas, n + 1) for lemmas, n in self._bases(rest) if rest not in self.words]
         return out
 
     def _stems(self, word):
