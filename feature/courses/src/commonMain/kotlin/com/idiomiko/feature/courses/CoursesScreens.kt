@@ -1,5 +1,8 @@
 package com.idiomiko.feature.courses
 
+import com.idiomiko.core.ui.components.rememberPicture
+import androidx.compose.ui.layout.ContentScale
+import androidx.compose.foundation.Image
 import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.aspectRatio
 import com.idiomiko.core.ui.components.AppProgressBar
@@ -372,6 +375,10 @@ private fun CourseSummary(progress: CourseProgress, onOpenLesson: (String) -> Un
     Column(modifier.cardSurface(AppShapes.large)) {
         // A stripe in the level's colour.
         Box(Modifier.fillMaxWidth().height(LEVEL_STRIPE).background(course.level.tint.copy(alpha = AppAlpha.half)))
+        // The course's photo across the card, under the stripe, where it has one.
+        rememberPicture(course.id)?.let { picture ->
+            Image(picture, contentDescription = null, modifier = Modifier.fillMaxWidth().aspectRatio(COURSE_PICTURE_RATIO), contentScale = ContentScale.Crop)
+        }
         Column(Modifier.padding(AppSpacing.xxl), verticalArrangement = Arrangement.spacedBy(AppSpacing.xl)) {
             Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(AppSpacing.xl)) {
                 LevelTile(course.level, 60)
@@ -511,6 +518,7 @@ private fun LessonList(progress: CourseProgress, compact: Boolean, onOpenLesson:
 }
 
 private val LESSON_CIRCLE = 48.dp
+private const val COURSE_PICTURE_RATIO = 16f / 9f
 private val LESSON_PICTURE_WIDTH = 192.dp
 private val LESSON_PICTURE_HEIGHT = 128.dp
 private const val LESSON_PICTURE_RATIO_OVER = 2f
