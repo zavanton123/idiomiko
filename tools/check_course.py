@@ -46,6 +46,7 @@ import frequency_gujarati  # noqa: E402
 import frequency_sinhala  # noqa: E402
 import frequency_uzbek  # noqa: E402
 import frequency_burmese  # noqa: E402
+import frequency_levantine  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 LISTS = os.path.join(ROOT, "feature", "frequency", "src", "commonMain", "composeResources", "files", "frequency")
@@ -2313,6 +2314,93 @@ def egyptian_forms(lowered, ranks, words, names):
                 words[key][2].append(word)
 
 
+# Levantine Arabic is read as Egyptian is (parserType "spacedel"): والبيت, بيروح, منحكي, مابعرفش are one word each. A word the
+# list lacks counts as a use of the list's words inside it, at the rank of its rarest piece, by the affixes the list was counted
+# with (frequency_levantine): the letters in front (و, ف, ب, ل, ك, ال; ع "on" and ه "this" before ال: عالبيت, هالبيت) at
+# their own ranks; the verb's ب, م, ح or ه in front (بنروح, منحكي, حيروح), the negation ما...ش and the pronouns after a word
+# (بيتو, عندها, قلّي) free.
+def levantine_bases(word, ranks):
+    """(form, pieces): the list's forms [word] is, whole or with a pronoun after it (بيتو of بيت, مدرستي of مدرسة, عليه of على)."""
+    out = [(word, 0)] if word in ranks else []
+    for suffix in frequency_levantine.SUFFIXES:
+        base = word[:-len(suffix)]
+        if not word.endswith(suffix) or len(base) < 2:
+            continue
+        for b in (base, base[:-1] + "ة" if base.endswith("ت") else None, base[:-1] + "ى" if base.endswith(("ي", "ا")) else None,
+                  base + "ا" if base.endswith("و") else None, base + "ى" if suffix.startswith("ي") else None):
+            if b and b in ranks:
+                out.append((b, 1))
+                break
+    return out
+
+
+def levantine_verb(word, ranks, words):
+    """Also a present with ب, م, ح or ه in front of a present the list has (بنروح, منحكي, حيروح), never of a headword."""
+    out = levantine_bases(word, ranks)
+    if word[:1] in "بمحه" and len(word) > 3:
+        for rest in frequency_levantine.present_stems(word):
+            if rest not in words:
+                out += [(b, n + 1) for b, n in levantine_bases(rest, ranks)]
+    return out
+
+
+def levantine_stems(word, ranks, words):
+    """Also inside the negation ما...ش or م...ش, ...ش after a ما written apart, or after a ما joined on (مابعرف)."""
+    out = levantine_verb(word, ranks, words)
+    if word.endswith("ش") and len(word) > 3:
+        for negation in ("ما", "م", ""):
+            inner = word[len(negation):-1]
+            if word.startswith(negation) and len(inner) >= (3 if not negation else 2):
+                for each in [inner] + ([inner[:-1] + "ه"] if inner.endswith("و") else []):
+                    out += [(b, n + 1) for b, n in levantine_verb(each, ranks, words)]
+    elif word.startswith("ما") and len(word) > 4:
+        out += [(b, n + 1) for b, n in levantine_verb(word[2:], ranks, words)]
+    return out
+
+
+def levantine_word(word, ranks, words, names, heads):
+    """(rank, headwords) of a word the list lacks, as egyptian_word reads an Egyptian one; None when no word of the list (or
+    name, with letters in front) is inside it."""
+    fronts = [((), word)] + [((c,), word[len(c):]) for c in frequency_levantine.CONJUNCTIONS if word.startswith(c)]
+    for clitics, rest in list(fronts):
+        fronts += [(clitics + pieces, rest[len(front):]) for front, pieces in frequency_levantine.FRONTS.items()
+                   if rest.startswith(front) and not (front == "ل" and rest.startswith("لل"))]
+    best = None
+    for clitics, rest in fronts:
+        if len(rest) < 2:
+            continue
+        if any(c not in ranks for c in clitics):
+            continue
+        front_rank = max((ranks[c] for c in clitics), default=0)
+        readings = [(None, 0)] if clitics and rest in names else levantine_stems(rest, ranks, words)
+        for stem, pieces in readings:
+            reading = (len(clitics) + pieces, max(front_rank, ranks[stem] if stem else 0), clitics, stem)
+            if best is None or reading[:2] < best[:2]:
+                best = reading
+    if best is None:
+        return None
+    _, rank, clitics, stem = best
+    return rank, list(dict.fromkeys([k for c in clitics for k in heads.get(c, [c])] + (heads.get(stem, []) if stem else [])))
+
+
+def levantine_forms(lowered, ranks, words, names):
+    """Files each word of [lowered] the list lacks under the words inside it, at the rank [levantine_word] gives it."""
+    heads = {}
+    for key, (_, _, forms) in words.items():
+        for form in [key] + forms:
+            heads.setdefault(form, []).append(key)
+    for word in sorted(set(lowered)):
+        if word in ranks or word in names:
+            continue
+        found = levantine_word(word, ranks, words, names, heads)
+        if found is None:
+            continue
+        ranks[word] = found[0]
+        for key in found[1]:
+            if key in words and word not in words[key][2]:
+                words[key][2].append(word)
+
+
 # Hebrew: words cut as the reader cuts them (HebrewParser, ported as build_frequency_list.hebrew_pieces) by the ranks
 # of the list the app ships, not the courses' pinned one, and the he-en pack's words: ובבית is ו + ב + בית.
 _hebrew = {}
@@ -3104,8 +3192,8 @@ def check(path, brief=False):
     # In Spanish a name of several words or joined by a hyphen (San José, al-Ándalus) counts as one known word wherever it
     # is written whole; the earlier languages count such names word by word, as they were written to.
     long_names = sorted((n for n in course.get("names", []) if " " in n or "-" in n or (code in ("it", "ca") and "'" in n)), key=len, reverse=True) if code in ("es", "it", "sr", "nl", "da", "no", "sv", "el", "ar", "he", "ca", "id", "hr", "bs", "bg", "ro", "mk", "fa", "yi", "ms") else []
-    # So is an Egyptian one (شرم الشيخ, بور سعيد).
-    if code == "arz":
+    # So is an Egyptian one (شرم الشيخ, بور سعيد), and a Levantine one (ساحة الشهدا).
+    if code in ("arz", "apc"):
         long_names = sorted((n for n in course.get("names", []) if " " in n or "-" in n), key=len, reverse=True)
     # So is a Galician one (A Coruña, Santiago de Compostela, O Porriño).
     if code == "gl":
@@ -3371,7 +3459,7 @@ def check(path, brief=False):
             text = re.sub(r"(?m)^Vprašanja:", "", text)
         if code == "ko":
             text = re.sub(r"(?m)^질문:", "", text)
-        if code in ("ar", "arz"):
+        if code in ("ar", "arz", "apc"):
             text = re.sub(r"(?m)^أسئلة:", "", text)
         if code == "he":
             text = re.sub(r"(?m)^שאלות:", "", text)
@@ -3560,6 +3648,8 @@ def check(path, brief=False):
             lowered = [w if w in ranks or w in names else frequency_persian.checker_word(w, ranks, dictionary) or w for w in lowered]
         if code == "arz":
             egyptian_forms(lowered, ranks, words, names)
+        if code == "apc":
+            levantine_forms(lowered, ranks, words, names)
         # Kannada joins its endings and clitics on (ಮಾಡುತ್ತೇನೆ, ಹುಡುಗನಿಗೆ, ಮನೆಗೂ, ರಾಮನಿಗೆ): a word the list lacks is read by the
         # rules the list was built with (frequency_kannada).
         if code == "kn":
@@ -3660,7 +3750,7 @@ def check(path, brief=False):
         if (qa_problem := questions_problem(lesson["text"])) is not None:
             problems.append(qa_problem)
         # The reader keeps the vowel signs and the tatweel in an Egyptian word: كتاب written with them is another word.
-        if code == "arz" and EGYPTIAN_MARKS.search(lesson["text"]):
+        if code in ("arz", "apc") and EGYPTIAN_MARKS.search(lesson["text"]):
             problems.append("vowel signs or tatweel in the text: write it unvowelled")
         if code == "grc":
             problems += greek_problems(lesson["text"])
