@@ -1,5 +1,6 @@
 package com.idiomiko.core.ui.media
 
+import com.idiomiko.core.ui.storeBuild
 import co.touchlab.kermit.Logger
 import kotlinx.coroutines.CompletableDeferred
 import kotlinx.coroutines.CoroutineScope
@@ -51,9 +52,13 @@ fun youTubeProblem(code: Int): VideoProblem = when (code) {
  * YouTube's own embedded player in a web view, driven through the page: it plays the video, says
  * where it is, and fetches the subtitles the way the player itself does, with the token its own
  * requests carry. Platforms give the web view ([evaluate] runs a script and hands back its value as
- * text) and pass every message the page posts to [onMessage].
+ * text) and pass every message the page posts to [onMessage]. [watchPageAllowed] is off in the store builds: a video
+ * whose owner refuses embedding is not played there through YouTube's own page, which the stores' rules on YouTube forbid.
  */
-abstract class WebYouTubeController(private val scope: CoroutineScope) : VideoController, YouTubeCaptions {
+abstract class WebYouTubeController(
+    private val scope: CoroutineScope,
+    private val watchPageAllowed: Boolean = !storeBuild,
+) : VideoController, YouTubeCaptions {
     override val position = MutableStateFlow(0L)
     override val playing = MutableStateFlow(false)
     override val durationMs = MutableStateFlow(0L)
@@ -100,7 +105,7 @@ abstract class WebYouTubeController(private val scope: CoroutineScope) : VideoCo
     private fun onRefused(code: Int) {
         // The refused page says so more than once, and may still answer after the player has left it.
         if (page > 0) return
-        if (openWatchPage()) {
+        if (watchPageAllowed && openWatchPage()) {
             startOver()
         } else {
             problem.value = youTubeProblem(code)

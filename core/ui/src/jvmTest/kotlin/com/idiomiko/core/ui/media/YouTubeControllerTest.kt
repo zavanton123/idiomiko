@@ -49,7 +49,7 @@ class YouTubeControllerTest {
     }
 
     /** A page that refuses to embed, on a platform with YouTube's own page to go to when [movesOn]. */
-    private inner class RefusingPage(private val movesOn: Boolean) : WebYouTubeController(scope) {
+    private inner class RefusingPage(private val movesOn: Boolean, watchPageAllowed: Boolean = true) : WebYouTubeController(scope, watchPageAllowed) {
         var moves = 0
 
         override fun openWatchPage(): Boolean {
@@ -76,6 +76,18 @@ class YouTubeControllerTest {
         val page = RefusingPage(movesOn = false)
         page.onMessage("""{"type":"ready"}""")
         assertEquals(null, page.details())
+        assertEquals(VideoProblem.Failed("The owner of this video doesn't let it play outside YouTube."), page.problem.value)
+        page.release()
+    }
+
+    /** The store builds never play a video through YouTube's own page; the refusal is the problem to show. */
+    @Test
+    fun aStoreBuildLeavesARefusedVideoAsAProblem() = runBlocking {
+        val page = RefusingPage(movesOn = true, watchPageAllowed = false)
+        page.onMessage("""{"type":"ready"}""")
+        assertEquals(null, page.details())
+        page.onMessage("""{"type":"error","code":150}""")
+        assertEquals(0, page.moves)
         assertEquals(VideoProblem.Failed("The owner of this video doesn't let it play outside YouTube."), page.problem.value)
         page.release()
     }
