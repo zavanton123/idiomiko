@@ -1,5 +1,6 @@
 package com.idiomiko.feature.settings
 
+import com.idiomiko.core.ui.LocalPlansOffered
 import com.idiomiko.core.ui.navigation.Route
 import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.ui.graphics.toAwtImage
@@ -178,6 +179,7 @@ class AccountScreenTest {
     private fun ComposeUiTest.show(
         accounts: FakeAccounts, sync: LibrarySync = FakeSync(), store: StorePurchases? = null, identity: IdentitySignIn? = null, knownWords: Int? = null,
         storeBuild: Boolean = false, requests: AccountRequests = AccountRequests(), overlay: InPlaceCheckout? = null, plans: Boolean = false,
+        plansOffered: Boolean = true,
     ): AccountViewModel {
         runner = SyncRunner(sync)
         val viewModel = AccountViewModel(
@@ -185,7 +187,7 @@ class AccountScreenTest {
             requests = requests, inPlaceCheckout = overlay,
         )
         setContent {
-            CompositionLocalProvider(LocalUriHandler provides object : UriHandler { override fun openUri(uri: String) { opened += uri } }) {
+            CompositionLocalProvider(LocalUriHandler provides object : UriHandler { override fun openUri(uri: String) { opened += uri } }, LocalPlansOffered provides plansOffered) {
                 IdiomikoTheme {
                     ProvideWindowWidth {
                         if (plans) PlansScreen(onNavigate = { navigated += it }, onBack = {}, viewModel = viewModel)
@@ -539,6 +541,34 @@ class AccountScreenTest {
         save("ACCOUNT_SCREENSHOT", "-plan-monthly")
         onNodeWithTag("account-plan-change").performClick()
         assertEquals(listOf("https://gumroad.com/subscriptions/s1/manage"), opened)
+    }
+
+    /** A store build that does not sell in its store says a running subscription, without a way to change it; without one, no plan at all. */
+    @Test
+    fun withoutPlansOfferedASubscriptionIsSaidWithoutAWayToChangeIt() = runDesktopComposeUiTest(width = 400, height = 1400) {
+        val monthly = FakeAccounts(manageUrl = "https://gumroad.com/subscriptions/s1/manage", checkoutUrl = "https://idiomiko.com/checkout?account=u1", period = PlanPeriod.MONTHLY)
+            .apply { signedIn.value = "reader@example.com"; confirmed = true }
+        show(monthly, storeBuild = true, plansOffered = false)
+        waitUntil(timeoutMillis = 5_000) { onAllNodesWithTag("account-plan").fetchSemanticsNodes().isNotEmpty() }
+        onNodeWithTag("account-plan-name").assertTextEquals("Idiomiko Sync, monthly")
+        onNodeWithText("Sync is active until 2027-01-31.").assertExists()
+        onNodeWithTag("account-plan-change").assertDoesNotExist()
+        onNodeWithTag("account-plan-subscribe").assertDoesNotExist()
+        save("ACCOUNT_SCREENSHOT", "-no-plans-monthly")
+    }
+
+    @Test
+    fun withoutPlansOfferedAnAccountWithoutSubscriptionShowsNoPlan() = runDesktopComposeUiTest(width = 400, height = 1400) {
+        val free = FakeAccounts(active = false, checkoutUrl = "https://idiomiko.com/checkout?account=u1").apply { signedIn.value = "reader@example.com"; confirmed = true }
+        val viewModel = show(free, storeBuild = true, plansOffered = false)
+        waitUntil(timeoutMillis = 5_000) { viewModel.state.value.account != null }
+        waitForIdle()
+        onNodeWithTag("account-card").assertExists()
+        onNodeWithTag("account-plan").assertDoesNotExist()
+        onNodeWithTag("account-plan-subscribe").assertDoesNotExist()
+        onNodeWithText("Free").assertDoesNotExist()
+        assertEquals(emptyList(), opened)
+        assertEquals(emptyList(), navigated)
     }
 
     @Test

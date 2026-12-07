@@ -44,6 +44,7 @@ import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import com.idiomiko.core.domain.account.AccountInfo
+import com.idiomiko.core.ui.LocalPlansOffered
 import com.idiomiko.core.ui.components.AppIcons
 import com.idiomiko.core.ui.components.AppSpinner
 import com.idiomiko.core.ui.components.ButtonTone
@@ -126,7 +127,9 @@ private fun ProfileCard(state: AccountUiState, actions: AccountViewModel?, onOpe
             StatusPill(tr("Signed in"), AppAccents.onWash(StatusTints.ok), Modifier.padding(top = AppSpacing.xs).testTag("account-signed-in"))
         }
         if (account != null && !account.emailVerified) ConfirmEmail(state, actions)
-        account?.plan?.let { CurrentPlan(state, it, actions, onOpenPlans) }
+        // Without plans to offer, only a running subscription is said, and nothing leads to buying or changing one.
+        val plansOffered = LocalPlansOffered.current
+        account?.plan?.takeIf { plansOffered || it.active }?.let { CurrentPlan(state, it, actions, onOpenPlans, plansOffered) }
         Spacer(Modifier.weight(1f))
         SecondaryButton(
             tr("Sign out"), onClick = { actions?.signOut() }, icon = Icons.AutoMirrored.Filled.ExitToApp, enabled = state.busy == null,
@@ -141,7 +144,7 @@ private fun ProfileCard(state: AccountUiState, actions: AccountViewModel?, onOpe
  * page; a subscription with nowhere to change it, and sync given at no cost, lead to the Plans page or nowhere.
  */
 @Composable
-private fun CurrentPlan(state: AccountUiState, plan: Plan, actions: AccountViewModel?, onOpenPlans: () -> Unit) {
+private fun CurrentPlan(state: AccountUiState, plan: Plan, actions: AccountViewModel?, onOpenPlans: () -> Unit, plansOffered: Boolean) {
     val uri = LocalUriHandler.current
     val given = plan.active && plan.source == FREE_SOURCE
     val name = when {
@@ -153,6 +156,7 @@ private fun CurrentPlan(state: AccountUiState, plan: Plan, actions: AccountViewM
     }
     val checkout = plan.checkoutUrl?.takeIf { !plan.active && !state.storeBuild }
     val button: (@Composable () -> Unit)? = when {
+        !plansOffered -> null
         !plan.active -> ({
             PrimaryButton(
                 tr("Subscribe"),
