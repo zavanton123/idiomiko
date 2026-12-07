@@ -1,0 +1,36 @@
+Idiomiko turns anything you want to read into a language lesson. Open a story, an article or a whole book, tap the words you don't know yet, and watch the highlights fade as those words become yours.
+
+EVERY WORD IS A BUTTON
+• Words you haven't met yet are highlighted. Tap one to see its meaning and set how well you know it.
+• Five learning levels plus "well known" and "ignored", so each page shows at a glance what's new.
+• Save phrases and expressions as a single term.
+• Show a sentence's translation below it, or side by side.
+• Listen to any sentence at the speed you choose.
+
+GRADED COURSES, FROM A1 TO C2
+Ready-made courses in 52 languages: short standalone stories built on the most common words, with up to 1,000 lessons per language. Each lesson is worked through in stages: read aloud, listen, answer questions, review the new words, quiz, flashcards, reverse translation and retelling.
+
+FLASHCARDS WITH SPACED REPETITION
+Cards are scheduled with FSRS, a modern memory model that learns from your answers. Every card keeps the sentence you met the word in. Import from Anki, or export to Anki and CSV.
+
+WORKS OFFLINE
+Download once, then learn anywhere: courses, dictionaries for 69 languages, neural voices and translation models all stay on your device and work with no connection.
+
+READ WHAT YOU LOVE
+• Free books from Project Gutenberg and Wikisource, plus graded readers, each marked easy, medium or hard by the words you know.
+• About 235 news feeds in 68 languages, including easy-language news, and Wikipedia's most-read articles.
+• Import EPUB, FB2, MOBI, AZW3, DOCX, PDF, web pages, subtitles, pasted text, or a photo of a printed page.
+
+LISTEN ON THE GO
+Put lessons and texts into playlists and listen on a walk, with your phone's media controls.
+
+TRACK YOUR PROGRESS
+Set a daily goal, keep a study streak, and see the words you've read and learned over time.
+
+YOUR DATA IS YOURS
+• No ads.
+• Your library stays on your device. Back it up to a single file and restore it on any device.
+• Sync between your devices is optional and needs an Idiomiko account.
+• Idiomiko is free, open-source software under the GNU GPL.
+
+74 languages to read in · 52 with ready-made courses · interface in 9 languages · also on macOS, Windows, Linux and the web.
