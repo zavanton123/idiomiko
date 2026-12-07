@@ -483,4 +483,5 @@ internal val deSettingsMore: Map<String, String> = mapOf(
     // Sync refused where the store builds offer no plans (SubscriptionNeeded.kt)
     "Sync is not available" to "Die Synchronisierung ist nicht verfügbar",
     "Sync is not included with this account." to "Die Synchronisierung ist bei diesem Konto nicht enthalten.",
+    "Sign in to use your Idiomiko account and sync between your devices." to "Melde dich an, um dein Idiomiko-Konto zu nutzen und zwischen deinen Geräten zu synchronisieren.",
 )

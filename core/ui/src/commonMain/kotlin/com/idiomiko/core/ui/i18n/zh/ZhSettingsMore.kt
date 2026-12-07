@@ -483,4 +483,5 @@ internal val zhSettingsMore: Map<String, String> = mapOf(
     // Sync refused where the store builds offer no plans (SubscriptionNeeded.kt)
     "Sync is not available" to "同步功能不可用",
     "Sync is not included with this account." to "此账户不包含同步功能。",
+    "Sign in to use your Idiomiko account and sync between your devices." to "登录以使用你的 Idiomiko 账户，并在你的设备之间同步。",
 )

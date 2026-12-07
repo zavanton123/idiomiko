@@ -483,4 +483,5 @@ internal val elSettingsMore: Map<String, String> = mapOf(
     // Sync refused where the store builds offer no plans (SubscriptionNeeded.kt)
     "Sync is not available" to "Ο συγχρονισμός δεν είναι διαθέσιμος",
     "Sync is not included with this account." to "Ο συγχρονισμός δεν περιλαμβάνεται σε αυτόν τον λογαριασμό.",
+    "Sign in to use your Idiomiko account and sync between your devices." to "Συνδεθείτε για να χρησιμοποιήσετε τον λογαριασμό σας στο Idiomiko και να συγχρονίζετε μεταξύ των συσκευών σας.",
 )

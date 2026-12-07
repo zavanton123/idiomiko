@@ -332,6 +332,16 @@ class AccountScreenTest {
         save("ACCOUNT_SCREENSHOT", "-signed-out-phone")
     }
 
+    /** Where the store builds offer no plans, signing in mentions no subscription, plan or price. */
+    @Test
+    fun signedOutWithoutPlansOfferedThePitchNamesNoSubscription() = runDesktopComposeUiTest(width = 400, height = 1100) {
+        show(FakeAccounts(), identity = FakeIdentity(), storeBuild = true, plansOffered = false)
+        waitUntil(timeoutMillis = 5_000) { onAllNodesWithTag("account-google").fetchSemanticsNodes().isNotEmpty() }
+        onNodeWithText("Sign in to use your Idiomiko account and sync between your devices.").assertExists()
+        for (word in listOf("subscri", "plan", "\$")) assertEquals(0, onAllNodesWithText(word, substring = true, ignoreCase = true).fetchSemanticsNodes().size, word)
+        save("ACCOUNT_SCREENSHOT", "-signed-out-no-plans")
+    }
+
     @Test
     fun creatingAnAccountSignsIn() = runDesktopComposeUiTest(width = 1400, height = 1100) {
         val accounts = FakeAccounts(active = false)

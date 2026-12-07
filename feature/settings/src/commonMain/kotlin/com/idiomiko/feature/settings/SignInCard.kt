@@ -54,6 +54,7 @@ import com.idiomiko.core.ui.components.LocalWindowWidth
 import com.idiomiko.core.ui.components.PrimaryButton
 import com.idiomiko.core.ui.components.SecondaryButton
 import com.idiomiko.core.ui.components.cardSurface
+import com.idiomiko.core.ui.LocalPlansOffered
 import com.idiomiko.core.ui.i18n.tr
 import com.idiomiko.core.ui.theme.AppAccents
 import com.idiomiko.core.ui.theme.AppAlpha
@@ -168,9 +169,14 @@ private fun PitchBanner(storeBuild: Boolean) {
     }
 }
 
-/** What signing in gives, sync being for subscribers; the phone apps name no way to buy it, as their stores require. */
+/**
+ * What signing in gives, sync being for subscribers; the phone apps name no way to buy it, as their stores require,
+ * and no subscription at all where they offer no plans.
+ */
+@Composable
 private fun pitchLine(storeBuild: Boolean): String =
-    if (storeBuild) tr("Sign in to use your Idiomiko account. Sync is available to Idiomiko Sync subscribers.")
+    if (!LocalPlansOffered.current) tr("Sign in to use your Idiomiko account and sync between your devices.")
+    else if (storeBuild) tr("Sign in to use your Idiomiko account. Sync is available to Idiomiko Sync subscribers.")
     else tr("Sign in, and subscribe to Idiomiko Sync to keep your books, vocabulary, progress and settings the same on all your devices.")
 
 /** One thing an account gives: its icon on a small white tile, and a line. */
