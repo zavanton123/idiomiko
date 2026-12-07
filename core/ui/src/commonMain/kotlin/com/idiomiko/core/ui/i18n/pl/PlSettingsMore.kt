@@ -481,7 +481,7 @@ internal val plSettingsMore: Map<String, String> = mapOf(
     "The checkout could not be opened; try again later." to "Nie udało się otworzyć płatności; spróbuj ponownie później.",
     "The checkout could not be opened here, so it opened in a new tab." to "Nie udało się otworzyć płatności tutaj, więc otwarto ją w nowej karcie.",
     // Sync refused where the store builds offer no plans (SubscriptionNeeded.kt)
-    "Sync is not available" to "Synchronizacja jest niedostępna",
-    "Sync is not included with this account." to "To konto nie obejmuje synchronizacji.",
+    "Sync isn't part of your account yet" to "Synchronizacja nie jest jeszcze częścią Twojego konta",
+    "We've sent the details to your email address." to "Wysłaliśmy szczegóły na Twój adres e-mail.",
     "Sign in to use your Idiomiko account and sync between your devices." to "Zaloguj się, aby korzystać z konta Idiomiko i synchronizować dane między urządzeniami.",
 )

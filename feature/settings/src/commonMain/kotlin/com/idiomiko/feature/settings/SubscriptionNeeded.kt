@@ -67,10 +67,13 @@ internal fun SubscriptionNeededDialog(storeBuild: Boolean, onSeePlans: () -> Uni
     )
 }
 
-/** What a store build without plans says of an account the service refuses sync: no plan, price or place to pay. */
-internal fun syncUnavailableTitle(): String = tr("Sync is not available")
+/**
+ * What a store build without plans says of an account the service refuses sync: no plan, price or place to pay.
+ * The service emails the account the details itself.
+ */
+internal fun syncUnavailableTitle(): String = tr("Sync isn't part of your account yet")
 
-internal fun syncUnavailableNote(): String = tr("Sync is not included with this account.")
+internal fun syncUnavailableNote(): String = tr("We've sent the details to your email address.")
 
 /**
  * What the rest of the app asks of the account and plans pages: to read the plan again every [checkPlanEvery]

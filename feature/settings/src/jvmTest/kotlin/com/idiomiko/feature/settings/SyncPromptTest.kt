@@ -288,9 +288,9 @@ class SyncPromptTest {
         assertTrue(opened.isEmpty())
     }
 
-    /** Where the store builds offer no plans, a refused sync says only that sync is not available: no plan, subscription or website. */
+    /** Where the store builds offer no plans, a refused sync says that sync is not part of the account yet and that the details went by email: no plan, subscription, website or link. */
     @Test
-    fun withoutPlansOfferedARefusedSyncSaysOnlyThatSyncIsNotAvailable() = runDesktopComposeUiTest(width = 1600, height = 900) {
+    fun withoutPlansOfferedARefusedSyncSaysSyncIsNotPartOfTheAccountYet() = runDesktopComposeUiTest(width = 1600, height = 900) {
         showBar(
             Accounts("reader@example.com", checkout = "https://idiomiko.com/checkout?account=u1"), Sync(refusal = AccountProblem.SUBSCRIPTION_REQUIRED),
             storeBuild = true, plansOffered = false,
@@ -298,14 +298,14 @@ class SyncPromptTest {
         onNodeWithTag("sync-button").performClick()
         onNodeWithTag("sync-confirm").performClick()
         waitUntil(timeoutMillis = 5_000) { onAllNodesWithTag("subscription-needed").fetchSemanticsNodes().isNotEmpty() }
-        onNodeWithText("Sync is not included with this account.").assertExists()
+        onNodeWithText("We've sent the details to your email address.").assertExists()
         for (word in listOf("subscri", "plan", "website", "\$")) assertEquals(0, onAllNodesWithText(word, substring = true, ignoreCase = true).fetchSemanticsNodes().size, word)
         onNodeWithTag("subscription-subscribe").assertDoesNotExist()
         onNodeWithTag("subscription-plans").assertDoesNotExist()
         System.getenv("SYNC_SCREENSHOT")?.let { waitForIdle(); ImageIO.write(onAllNodes(isRoot()).onLast().captureToImage().toAwtImage(), "png", File(it.replace(".png", "-unavailable.png"))) }
         onNodeWithText("OK").performClick()
         onNodeWithTag("subscription-needed").assertDoesNotExist()
-        onNodeWithContentDescription("Sync is not available").assertExists()
+        onNodeWithContentDescription("Sync isn't part of your account yet").assertExists()
         assertEquals(0, plansOpened)
         assertTrue(opened.isEmpty())
     }

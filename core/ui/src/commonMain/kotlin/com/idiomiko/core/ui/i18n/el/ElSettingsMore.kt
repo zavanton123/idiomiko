@@ -481,7 +481,7 @@ internal val elSettingsMore: Map<String, String> = mapOf(
     "The checkout could not be opened; try again later." to "Η πληρωμή δεν άνοιξε· δοκιμάστε ξανά αργότερα.",
     "The checkout could not be opened here, so it opened in a new tab." to "Η πληρωμή δεν άνοιξε εδώ, γι’ αυτό άνοιξε σε νέα καρτέλα.",
     // Sync refused where the store builds offer no plans (SubscriptionNeeded.kt)
-    "Sync is not available" to "Ο συγχρονισμός δεν είναι διαθέσιμος",
-    "Sync is not included with this account." to "Ο συγχρονισμός δεν περιλαμβάνεται σε αυτόν τον λογαριασμό.",
+    "Sync isn't part of your account yet" to "Ο συγχρονισμός δεν είναι ακόμη μέρος του λογαριασμού σας",
+    "We've sent the details to your email address." to "Σας στείλαμε τις λεπτομέρειες στη διεύθυνση email σας.",
     "Sign in to use your Idiomiko account and sync between your devices." to "Συνδεθείτε για να χρησιμοποιήσετε τον λογαριασμό σας στο Idiomiko και να συγχρονίζετε μεταξύ των συσκευών σας.",
 )

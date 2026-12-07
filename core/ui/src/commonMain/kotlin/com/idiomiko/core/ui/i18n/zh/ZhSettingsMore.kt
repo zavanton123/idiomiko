@@ -481,7 +481,7 @@ internal val zhSettingsMore: Map<String, String> = mapOf(
     "The checkout could not be opened; try again later." to "无法打开结账页面，请稍后重试。",
     "The checkout could not be opened here, so it opened in a new tab." to "无法在此处打开结账页面，已在新标签页中打开。",
     // Sync refused where the store builds offer no plans (SubscriptionNeeded.kt)
-    "Sync is not available" to "同步功能不可用",
-    "Sync is not included with this account." to "此账户不包含同步功能。",
+    "Sync isn't part of your account yet" to "你的账户尚未包含同步功能",
+    "We've sent the details to your email address." to "我们已将详细信息发送到你的电子邮箱。",
     "Sign in to use your Idiomiko account and sync between your devices." to "登录以使用你的 Idiomiko 账户，并在你的设备之间同步。",
 )
