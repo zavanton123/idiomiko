@@ -1,7 +1,7 @@
 [versions]
-bytedeco-javacpp = "1.5.11"
-bytedeco-leptonica = "1.85.0-1.5.11"
-bytedeco-tesseract = "5.5.0-1.5.11"
+bytedeco-javacpp = "1.5.14"
+bytedeco-leptonica = "1.87.0-1.5.14"
+bytedeco-tesseract = "5.5.3-1.5.14"
 agp = "9.4.1"
 android-compileSdk = "37"
 android-minSdk = "26"
