@@ -35,7 +35,7 @@ env:
 # and a data release hands the "latest" mark back to the newest app release, which the app's updates and the README link to.
 jobs:
   android:
-    name: Android APK
+    name: Android APK and App Bundle
     if: ${{ startsWith(github.event.release.tag_name || inputs.tag, 'v') }}
     runs-on: ubuntu-latest
     steps:
@@ -50,7 +50,8 @@ jobs:
       - uses: gradle/actions/setup-gradle@v4
       # Every release is signed with the same key, or installed apps could not update to it. The key and its
       # passwords are this step's alone, and the key file goes when the build is done.
-      - name: Build and sign the release APK
+      # The APK is for installing directly; Google Play takes only the App Bundle (.aab), signed with the same key.
+      - name: Build and sign the release APK and App Bundle
         env:
           ANDROID_KEYSTORE_BASE64: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
           ANDROID_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
@@ -62,13 +63,16 @@ jobs:
           trap 'rm -f "$ANDROID_KEYSTORE_FILE"' EXIT
           echo "$ANDROID_KEYSTORE_BASE64" | base64 --decode > "$ANDROID_KEYSTORE_FILE"
           VERSION="${RELEASE_TAG#v}"
-          ./gradlew --no-daemon :androidApp:assembleRelease \
+          ./gradlew --no-daemon :androidApp:assembleRelease :androidApp:bundleRelease \
             -PreleaseVersion="$VERSION" -PversionCode="$GITHUB_RUN_NUMBER"
           cp androidApp/build/outputs/apk/release/androidApp-release.apk "Idiomiko-$VERSION.apk"
+          cp androidApp/build/outputs/bundle/release/androidApp-release.aab "Idiomiko-$VERSION.aab"
       - uses: actions/upload-artifact@v4
         with:
           name: android
-          path: Idiomiko-*.apk
+          path: |
+            Idiomiko-*.apk
+            Idiomiko-*.aab
           if-no-files-found: error
           retention-days: 3
 
