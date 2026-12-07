@@ -248,6 +248,8 @@ internal val ruSettingsMore: Map<String, String> = mapOf(
     "Hide the photos' credits" to "Скрыть авторов фотографий",
     "Show the photos' credits ({0})" to "Показать авторов фотографий ({0})",
     "{0} by {1}, {2}" to "{0}, автор: {1}, {2}",
+    "Privacy policy" to "Политика конфиденциальности",
+    "Terms of service" to "Условия использования",
     // TextRecognitionCard.kt
     "Models for reading photos of pages, downloaded when a photo in their language was first imported." to "Модели для распознавания фото страниц; загружаются, когда впервые импортируется фото на их языке.",
     // LanguageSetupDialog.kt

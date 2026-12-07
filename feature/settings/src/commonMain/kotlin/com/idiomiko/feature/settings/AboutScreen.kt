@@ -17,6 +17,7 @@ import com.idiomiko.core.ui.i18n.tr
 import com.idiomiko.core.ui.components.ScreenTitle
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.widthIn
@@ -46,6 +47,7 @@ fun AboutScreen(onNavigate: (Route) -> Unit, onBack: () -> Unit = { onNavigate(R
             Text(BRAND_NAME, style = MaterialTheme.typography.headlineSmall)
             versionLabel()?.let { Text(it, modifier = Modifier.testTag("about-version"), style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant) }
             Text(tr("Learn languages by reading. Import texts, select words to look them up and track what you know."), style = MaterialTheme.typography.bodyLarge)
+            PolicyLinks()
             Text(tr("Credits"), style = MaterialTheme.typography.titleMedium)
             CREDITS.forEach { Text(tr(it), style = MaterialTheme.typography.bodySmall) }
             PhotoCredits()
@@ -60,6 +62,19 @@ fun AboutScreen(onNavigate: (Route) -> Unit, onBack: () -> Unit = { onNavigate(R
 }
 
 private val TEXT_WIDTH = 720.dp
+
+/** The privacy policy and the terms, on the website, which the stores ask to be reachable from the app. */
+@Composable
+private fun PolicyLinks() {
+    val uris = LocalUriHandler.current
+    Row(horizontalArrangement = Arrangement.spacedBy(AppSpacing.l)) {
+        LinkText(tr("Privacy policy"), { runCatching { uris.openUri(PRIVACY_URL) } }, Modifier.testTag("about-privacy"))
+        LinkText(tr("Terms of service"), { runCatching { uris.openUri(TERMS_URL) } }, Modifier.testTag("about-terms"))
+    }
+}
+
+private const val PRIVACY_URL = "https://idiomiko.com/privacy"
+private const val TERMS_URL = "https://idiomiko.com/terms"
 
 /** Who took the courses' photos on this device, and under which licences; each opens its source. */
 @Composable

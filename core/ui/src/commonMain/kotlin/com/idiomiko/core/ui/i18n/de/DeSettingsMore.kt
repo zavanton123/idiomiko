@@ -248,6 +248,8 @@ internal val deSettingsMore: Map<String, String> = mapOf(
     "Hide the photos' credits" to "Bildnachweise der Fotos ausblenden",
     "Show the photos' credits ({0})" to "Bildnachweise der Fotos anzeigen ({0})",
     "{0} by {1}, {2}" to "{0} von {1}, {2}",
+    "Privacy policy" to "Datenschutzerklärung",
+    "Terms of service" to "Nutzungsbedingungen",
     // TextRecognitionCard.kt
     "Models for reading photos of pages, downloaded when a photo in their language was first imported." to "Modelle zum Lesen von Seitenfotos, heruntergeladen beim ersten Import eines Fotos in ihrer Sprache.",
     // LanguageSetupDialog.kt

@@ -248,6 +248,8 @@ internal val zhSettingsMore: Map<String, String> = mapOf(
     "Hide the photos' credits" to "隐藏照片署名",
     "Show the photos' credits ({0})" to "显示照片署名（{0}）",
     "{0} by {1}, {2}" to "{0}，作者 {1}，{2}",
+    "Privacy policy" to "隐私政策",
+    "Terms of service" to "服务条款",
     // TextRecognitionCard.kt
     "Models for reading photos of pages, downloaded when a photo in their language was first imported." to "用于识别书页照片的模型，在首次导入相应语言的照片时下载。",
     // LanguageSetupDialog.kt

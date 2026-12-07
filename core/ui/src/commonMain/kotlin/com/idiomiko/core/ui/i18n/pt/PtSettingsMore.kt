@@ -248,6 +248,8 @@ internal val ptSettingsMore: Map<String, String> = mapOf(
     "Hide the photos' credits" to "Ocultar os créditos das fotos",
     "Show the photos' credits ({0})" to "Mostrar os créditos das fotos ({0})",
     "{0} by {1}, {2}" to "{0}, de {1}, {2}",
+    "Privacy policy" to "Política de privacidade",
+    "Terms of service" to "Termos de serviço",
     // TextRecognitionCard.kt
     "Models for reading photos of pages, downloaded when a photo in their language was first imported." to "Modelos para ler fotos de páginas, baixados quando uma foto no idioma deles foi importada pela primeira vez.",
     // LanguageSetupDialog.kt

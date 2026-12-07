@@ -1,6 +1,9 @@
 package com.idiomiko.feature.settings
 
+import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.ui.graphics.toAwtImage
+import androidx.compose.ui.platform.LocalUriHandler
+import androidx.compose.ui.platform.UriHandler
 import androidx.compose.ui.test.ExperimentalTestApi
 import androidx.compose.ui.test.assertIsSelected
 import androidx.compose.ui.test.assertTextEquals
@@ -8,6 +11,7 @@ import androidx.compose.ui.test.captureToImage
 import androidx.compose.ui.test.onNodeWithTag
 import androidx.compose.ui.test.onAllNodesWithText
 import androidx.compose.ui.test.onRoot
+import androidx.compose.ui.test.performClick
 import androidx.compose.ui.test.runDesktopComposeUiTest
 import com.idiomiko.core.ui.components.ProvideWindowWidth
 import com.idiomiko.core.ui.theme.IdiomikoTheme
@@ -16,7 +20,7 @@ import javax.imageio.ImageIO
 import kotlin.test.Test
 import kotlin.test.assertEquals
 
-/** About names the release the app was installed from. */
+/** About names the release the app was installed from and links the policies. */
 @OptIn(ExperimentalTestApi::class)
 class AboutScreenTest {
 
@@ -39,6 +43,17 @@ class AboutScreenTest {
         setContent { AboutScreen(onNavigate = {}) }
         assertEquals(1, onAllNodesWithText("Idiomiko™").fetchSemanticsNodes().size, "the heading, not the bar's wordmark")
         onNodeWithTag("about-trademark").assertExists()
+    }
+
+    /** The privacy policy and the terms open on the website, as the stores ask. */
+    @Test
+    fun aboutOpensThePrivacyPolicyAndTheTerms() = runDesktopComposeUiTest {
+        val opened = mutableListOf<String>()
+        val uris = object : UriHandler { override fun openUri(uri: String) { opened += uri } }
+        setContent { CompositionLocalProvider(LocalUriHandler provides uris) { AboutScreen(onNavigate = {}) } }
+        onNodeWithTag("about-privacy").performClick()
+        onNodeWithTag("about-terms").performClick()
+        assertEquals(listOf("https://idiomiko.com/privacy", "https://idiomiko.com/terms"), opened)
     }
 
     /** A wide window shows About on its own, without the settings sidebar. */

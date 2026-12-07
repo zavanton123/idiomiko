@@ -248,6 +248,8 @@ internal val elSettingsMore: Map<String, String> = mapOf(
     "Hide the photos' credits" to "Απόκρυψη των πιστώσεων των φωτογραφιών",
     "Show the photos' credits ({0})" to "Εμφάνιση των πιστώσεων των φωτογραφιών ({0})",
     "{0} by {1}, {2}" to "{0} από {1}, {2}",
+    "Privacy policy" to "Πολιτική απορρήτου",
+    "Terms of service" to "Όροι παροχής υπηρεσιών",
     // TextRecognitionCard.kt
     "Models for reading photos of pages, downloaded when a photo in their language was first imported." to "Μοντέλα για την ανάγνωση φωτογραφιών σελίδων, που λήφθηκαν όταν εισήχθη για πρώτη φορά φωτογραφία στη γλώσσα τους.",
     // LanguageSetupDialog.kt
