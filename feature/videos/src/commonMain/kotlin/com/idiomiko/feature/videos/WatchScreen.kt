@@ -98,6 +98,7 @@ import com.idiomiko.feature.terms.form.TermFormViewModel
 import com.idiomiko.core.ui.components.SecondaryButton
 import com.idiomiko.core.ui.components.cardSurface
 import com.idiomiko.core.ui.media.VideoProblem
+import com.idiomiko.core.domain.media.YouTubeIds
 import org.koin.compose.viewmodel.koinViewModel
 import org.koin.core.parameter.parametersOf
 import kotlin.random.Random
@@ -139,7 +140,7 @@ private fun WatchContent(state: WatchUiState, playback: CuePlayback?, viewModel:
     val player: @Composable (Modifier) -> Unit = { m ->
         Box(m.fillMaxWidth().aspectRatio(VIDEO_RATIO).clip(AppShapes.small)) {
             playerSlot(source, viewModel::attach, Modifier.fillMaxSize())
-            problem?.let { VideoProblemNotice(it, Modifier.align(Alignment.Center).padding(AppSpacing.l)) }
+            problem?.let { VideoProblemNotice(it, source, Modifier.align(Alignment.Center).padding(AppSpacing.l)) }
         }
     }
     Box(
@@ -174,7 +175,7 @@ private fun WatchContent(state: WatchUiState, playback: CuePlayback?, viewModel:
 }
 
 @Composable
-private fun VideoProblemNotice(problem: VideoProblem, modifier: Modifier) {
+internal fun VideoProblemNotice(problem: VideoProblem, source: VideoSource, modifier: Modifier) {
     val colors = MaterialTheme.colorScheme
     Column(modifier.cardSurface().padding(AppSpacing.l), horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(AppSpacing.s)) {
         Text(
@@ -192,6 +193,10 @@ private fun VideoProblemNotice(problem: VideoProblem, modifier: Modifier) {
             is VideoProblem.Elsewhere -> {
                 Text(tr("Its lines can still be read and looked up here."), style = MaterialTheme.typography.bodySmall, color = colors.onSurfaceVariant, textAlign = TextAlign.Center)
                 SecondaryButton(tr("Open in the browser"), onClick = { runCatching { links.openUri(problem.url) } }, icon = AppIcons.Link, modifier = Modifier.testTag("watch-elsewhere"))
+            }
+            // A YouTube video that won't play here, such as one whose owner refuses embedding, still plays on YouTube.
+            is VideoProblem.Failed -> if (source is VideoSource.YouTube) {
+                SecondaryButton(tr("Open in the browser"), onClick = { runCatching { links.openUri(YouTubeIds.watchUrl(source.id)) } }, icon = AppIcons.Link, modifier = Modifier.testTag("watch-open-youtube"))
             }
             else -> Unit
         }
