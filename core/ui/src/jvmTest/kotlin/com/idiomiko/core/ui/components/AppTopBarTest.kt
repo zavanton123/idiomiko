@@ -32,6 +32,7 @@ import androidx.compose.ui.test.performTextInput
 import androidx.compose.ui.test.onNodeWithContentDescription
 import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.performClick
+import com.idiomiko.core.ui.LocalPlansOffered
 import com.idiomiko.core.ui.navigation.Route
 import org.junit.Rule
 import org.junit.Test
@@ -183,6 +184,35 @@ class AppTopBarTest {
         assertEquals(tops.sorted(), tops, "Plans and Subscribe come just above About")
         onNodeWithTag("account-menu-plans").performClick()
         assertEquals(listOf<Route>(Route.Plans), visited)
+    }
+
+    /** A store build that does not sell in its store has no Plans, neither the wide bar's tab nor a phone's menu entry. */
+    @OptIn(ExperimentalTestApi::class)
+    @Test
+    fun withoutPlansOfferedNeitherBarLeadsToThem() = runDesktopComposeUiTest(width = 1600, height = 1000) {
+        var compact by mutableStateOf(false)
+        setContent {
+            MaterialTheme {
+                CompositionLocalProvider(
+                    LocalPlansOffered provides false,
+                    LocalAccountBadge provides AccountBadge("ana@example.com", null, picture = null) {},
+                    LocalWindowWidth provides if (compact) WindowWidth.COMPACT else WindowWidth.EXPANDED,
+                ) {
+                    if (compact) AccountMenuButton(LocalAccountBadge.current, onNavigate = {})
+                    else AppTopBar(title = "Home", onNavigate = {}, section = NavSection.HOME)
+                }
+            }
+        }
+        onNodeWithText("Vocabulary").assertExists()
+        onNodeWithText("Plans").assertDoesNotExist()
+        onNodeWithText("More").assertDoesNotExist()
+
+        compact = true
+        onNodeWithTag("account-avatar").performClick()
+        waitUntil(timeoutMillis = 5_000) { onAllNodesWithTag("account-menu").fetchSemanticsNodes().isNotEmpty() }
+        onNodeWithText("About").assertExists()
+        onNodeWithTag("account-menu-plans").assertDoesNotExist()
+        onNodeWithTag("account-menu-subscribe").assertDoesNotExist()
     }
 
     /** The bar with its open menu drawn over it, saved to the file the environment variable [env] names. */

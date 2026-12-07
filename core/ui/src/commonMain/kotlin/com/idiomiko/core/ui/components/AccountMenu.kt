@@ -30,6 +30,7 @@ import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
+import com.idiomiko.core.ui.LocalPlansOffered
 import com.idiomiko.core.ui.i18n.tr
 import com.idiomiko.core.ui.navigation.Route
 import com.idiomiko.core.ui.theme.AppShapes
@@ -39,8 +40,8 @@ import com.idiomiko.core.ui.theme.AppText
 
 /**
  * The end of the bars: the avatar when signed in, a person in a circle when not, opening the account menu
- * with the account, the settings, exporting the user's data, the plans on a phone, Subscribe while the account has
- * no subscription, and About, and signing out when signed in.
+ * with the account, the settings, exporting the user's data, the plans on a phone where the app offers them,
+ * Subscribe while the account has no subscription, and About, and signing out when signed in.
  */
 @Composable
 internal fun AccountMenuButton(badge: AccountBadge?, onNavigate: (Route) -> Unit) {
@@ -70,7 +71,7 @@ internal fun AccountMenuButton(badge: AccountBadge?, onNavigate: (Route) -> Unit
             AppMenuItem(text = { Text(tr("Settings")) }, onClick = { go(settings) })
             AppMenuItem(text = { Text(tr("Export my data")) }, onClick = { go(Route.ExportData) }, modifier = Modifier.testTag("account-menu-export"))
             // The wide bar has Plans among its tabs; a phone's are in this menu.
-            if (LocalWindowWidth.current.isCompact) AppMenuItem(text = { Text(tr("Plans")) }, onClick = { go(Route.Plans) }, modifier = Modifier.testTag("account-menu-plans"))
+            if (LocalWindowWidth.current.isCompact && LocalPlansOffered.current) AppMenuItem(text = { Text(tr("Plans")) }, onClick = { go(Route.Plans) }, modifier = Modifier.testTag("account-menu-plans"))
             badge?.subscribeUrl?.let { url ->
                 AppMenuItem(
                     text = { Text(tr("Subscribe"), color = MaterialTheme.colorScheme.primary) },

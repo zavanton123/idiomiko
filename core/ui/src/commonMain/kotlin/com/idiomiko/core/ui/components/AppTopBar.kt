@@ -47,6 +47,7 @@ import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.runtime.compositionLocalOf
 import androidx.compose.ui.semantics.Role
 import com.idiomiko.core.ui.i18n.tr
+import com.idiomiko.core.ui.LocalPlansOffered
 import com.idiomiko.core.ui.i18n.trPlural
 import com.idiomiko.core.ui.navigation.Route
 import com.idiomiko.core.ui.theme.AppShapes
@@ -78,7 +79,7 @@ private data class MenuGroup(
     val covers: Set<NavSection> = setOf(section),
 )
 
-private fun menuGroups(videos: Boolean) = listOfNotNull(
+private fun menuGroups(videos: Boolean, plans: Boolean) = listOfNotNull(
     MenuGroup(NavSection.HOME, listOf(MenuEntry("Home", Route.Home)), direct = true),
     // Everything to read in one menu: the courses, the books and the news.
     MenuGroup(NavSection.BOOKS, readPages.map { MenuEntry(it.label, it.route) }, label = "Read", covers = readSections),
@@ -87,7 +88,7 @@ private fun menuGroups(videos: Boolean) = listOfNotNull(
     // Their settings are with the others, beside the settings pages' sidebar.
     MenuGroup(NavSection.FLASHCARDS, flashcardPages.map { MenuEntry(it.label, it.route) }),
     MenuGroup(NavSection.TERMS, vocabularyPages.map { MenuEntry(it.label, it.route) }),
-    MenuGroup(NavSection.PLANS, listOf(MenuEntry("Plans", Route.Plans)), direct = true),
+    MenuGroup(NavSection.PLANS, listOf(MenuEntry("Plans", Route.Plans)), direct = true).takeIf { plans },
 )
 
 const val APP_NAME = "Idiomiko"
@@ -198,7 +199,7 @@ fun AppTopBar(
  */
 @Composable
 private fun WideMenu(section: NavSection?, onNavigate: (Route) -> Unit, end: @Composable () -> Unit) {
-    val groups = menuGroups(LocalVideosEnabled.current)
+    val groups = menuGroups(LocalVideosEnabled.current, LocalPlansOffered.current)
     SubcomposeLayout { constraints ->
         val free = Constraints()
         val last = subcompose(END) { Row(verticalAlignment = Alignment.CenterVertically) { end() } }.single().measure(free)

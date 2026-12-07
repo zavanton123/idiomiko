@@ -6,6 +6,7 @@ import androidx.navigation.NavGraphBuilder
 import androidx.navigation.compose.composable
 import com.idiomiko.core.ui.components.SettingsMenuScreen
 import com.idiomiko.core.ui.navigation.Route
+import com.idiomiko.core.ui.SELL_IN_STORES
 import com.idiomiko.core.ui.storeBuild
 import com.idiomiko.core.domain.account.IdentitySignIn
 import com.idiomiko.core.domain.account.InPlaceCheckout
@@ -42,13 +43,6 @@ val settingsModule = module {
     single { AccountRequests() }
     viewModel { AccountBadgeViewModel(get()) }
 }
-
-/**
- * Whether the phone apps sell Idiomiko Sync through Google Play and the App Store. Off: it is sold on the
- * website only, and the stores' products are not set up; the purchase code stays for when they are. Off, the
- * store is not even reached, as making Google Play's billing client is not free.
- */
-private const val SELL_IN_STORES = false
 
 fun NavGraphBuilder.settingsGraph(navController: NavController) {
     val navigate: (Route) -> Unit = { navController.navigate(it) }
