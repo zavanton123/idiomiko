@@ -23,6 +23,7 @@ import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
+import com.idiomiko.core.ui.LocalPlansOffered
 import com.idiomiko.core.ui.i18n.tr
 import com.idiomiko.core.ui.theme.AppAccents
 import com.idiomiko.core.ui.theme.AppShapes
@@ -47,8 +48,8 @@ val LocalSyncEntry = compositionLocalOf<SyncEntry?> { null }
  * The wide bar's sync status as a single cloud: green while this device has synced and has nothing left to
  * send; grey while it syncs, before its first sync, after one failed, and as soon as anything changed here is
  * not sent yet, and while the account refuses to sync without a subscription. What it means ("Synced 2 minutes
- * ago", "Changes not synced yet", "Syncing…", "Sync failed", "Sync paused: needs a subscription")
- * is its tooltip and its description; a click asks whether to sync now.
+ * ago", "Changes not synced yet", "Syncing…", "Sync failed", "Sync paused: needs a subscription", or "Sync is not
+ * available" where the app offers no plans) is its tooltip and its description; a click asks whether to sync now.
  */
 @Composable
 internal fun SyncStatusButton(entry: SyncEntry) {
@@ -63,7 +64,7 @@ internal fun SyncStatusButton(entry: SyncEntry) {
     val synced = entry.lastSynced
     val label = when {
         entry.running -> tr("Syncing…")
-        entry.paused -> tr("Sync paused: needs a subscription")
+        entry.paused -> if (LocalPlansOffered.current) tr("Sync paused: needs a subscription") else tr("Sync is not available")
         entry.failed -> tr("Sync failed")
         synced == null -> tr("Sync")
         entry.unsent -> tr("Changes not synced yet")

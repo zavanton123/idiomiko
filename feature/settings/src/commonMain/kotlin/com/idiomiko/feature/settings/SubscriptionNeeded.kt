@@ -6,6 +6,7 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.testTag
+import com.idiomiko.core.ui.LocalPlansOffered
 import com.idiomiko.core.ui.components.AppDialog
 import com.idiomiko.core.ui.components.QuietButton
 import com.idiomiko.core.ui.i18n.tr
@@ -22,10 +23,20 @@ import kotlin.time.Instant
 /**
  * Said once for each sync the reader asked for that the account refused for want of a subscription. The
  * desktop and web apps lead to the plans and to the checkout in the browser, when the account has one;
- * the phone apps only say that sync is for subscribers, as their stores require.
+ * the phone apps only say that sync is for subscribers, as their stores require, and nothing of plans
+ * where they offer none.
  */
 @Composable
 internal fun SubscriptionNeededDialog(storeBuild: Boolean, onSeePlans: () -> Unit, onSubscribe: (() -> Unit)?, onDismiss: () -> Unit) {
+    if (!LocalPlansOffered.current) {
+        return AppDialog(
+            onDismissRequest = onDismiss,
+            modifier = Modifier.testTag("subscription-needed"),
+            title = { Text(syncUnavailableTitle()) },
+            text = { Text(syncUnavailableNote()) },
+            confirmButton = { QuietButton(tr("OK"), onClick = onDismiss) },
+        )
+    }
     AppDialog(
         onDismissRequest = onDismiss,
         modifier = Modifier.testTag("subscription-needed"),
@@ -55,6 +66,11 @@ internal fun SubscriptionNeededDialog(storeBuild: Boolean, onSeePlans: () -> Uni
         },
     )
 }
+
+/** What a store build without plans says of an account the service refuses sync: no plan, price or place to pay. */
+internal fun syncUnavailableTitle(): String = tr("Sync is not available")
+
+internal fun syncUnavailableNote(): String = tr("Sync is not included with this account.")
 
 /**
  * What the rest of the app asks of the account and plans pages: to read the plan again every [checkPlanEvery]

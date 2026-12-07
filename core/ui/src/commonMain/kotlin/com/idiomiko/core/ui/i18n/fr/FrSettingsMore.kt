@@ -480,4 +480,7 @@ internal val frSettingsMore: Map<String, String> = mapOf(
     // Checkout over the web app (AccountScreen.kt)
     "The checkout could not be opened; try again later." to "Le paiement n’a pas pu s’ouvrir ; réessayez plus tard.",
     "The checkout could not be opened here, so it opened in a new tab." to "Le paiement n’a pas pu s’ouvrir ici ; il s’est ouvert dans un nouvel onglet.",
+    // Sync refused where the store builds offer no plans (SubscriptionNeeded.kt)
+    "Sync is not available" to "La synchronisation n’est pas disponible",
+    "Sync is not included with this account." to "La synchronisation n’est pas incluse avec ce compte.",
 )

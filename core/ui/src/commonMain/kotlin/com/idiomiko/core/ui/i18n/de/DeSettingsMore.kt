@@ -480,4 +480,7 @@ internal val deSettingsMore: Map<String, String> = mapOf(
     // Checkout over the web app (AccountScreen.kt)
     "The checkout could not be opened; try again later." to "Der Bezahlvorgang konnte nicht geöffnet werden; versuche es später erneut.",
     "The checkout could not be opened here, so it opened in a new tab." to "Der Bezahlvorgang ließ sich hier nicht öffnen und wurde deshalb in einem neuen Tab geöffnet.",
+    // Sync refused where the store builds offer no plans (SubscriptionNeeded.kt)
+    "Sync is not available" to "Die Synchronisierung ist nicht verfügbar",
+    "Sync is not included with this account." to "Die Synchronisierung ist bei diesem Konto nicht enthalten.",
 )

@@ -42,6 +42,7 @@ import com.idiomiko.core.domain.account.SyncPhase
 import com.idiomiko.core.domain.account.SyncProgress
 import com.idiomiko.core.domain.account.SyncRunner
 import com.idiomiko.core.domain.account.SyncSummary
+import com.idiomiko.core.ui.LocalPlansOffered
 import com.idiomiko.core.ui.components.AppTopBar
 import com.idiomiko.core.ui.components.LocalSyncEntry
 import com.idiomiko.core.ui.components.PullToSync
@@ -109,11 +110,13 @@ class SyncPromptTest {
     private val requests = AccountRequests()
 
     /** The wide bar over a page, with the dialog hosted as the app hosts it. */
-    private fun ComposeUiTest.showBar(accounts: AccountRepository, sync: LibrarySync, runner: SyncRunner = SyncRunner(sync), storeBuild: Boolean = false): SyncPromptViewModel {
+    private fun ComposeUiTest.showBar(
+        accounts: AccountRepository, sync: LibrarySync, runner: SyncRunner = SyncRunner(sync), storeBuild: Boolean = false, plansOffered: Boolean = true,
+    ): SyncPromptViewModel {
         val viewModel = SyncPromptViewModel(runner, accounts, storeBuild, requests)
         setContent {
             val state by viewModel.state.collectAsStateWithLifecycle()
-            CompositionLocalProvider(LocalUriHandler provides object : UriHandler { override fun openUri(uri: String) { opened += uri } }) { IdiomikoTheme {
+            CompositionLocalProvider(LocalUriHandler provides object : UriHandler { override fun openUri(uri: String) { opened += uri } }, LocalPlansOffered provides plansOffered) { IdiomikoTheme {
                 CompositionLocalProvider(LocalSyncEntry provides SyncEntry(state.running, state.lastSynced, state.lastFailed, state.unsent, state.paused, viewModel::open)) {
                     AppTopBar(title = "Home", onNavigate = {})
                 }
@@ -282,6 +285,28 @@ class SyncPromptTest {
         onNodeWithText("OK").performClick()
         onNodeWithTag("subscription-needed").assertDoesNotExist()
         assertEquals(0, accountOpened)
+        assertTrue(opened.isEmpty())
+    }
+
+    /** Where the store builds offer no plans, a refused sync says only that sync is not available: no plan, subscription or website. */
+    @Test
+    fun withoutPlansOfferedARefusedSyncSaysOnlyThatSyncIsNotAvailable() = runDesktopComposeUiTest(width = 1600, height = 900) {
+        showBar(
+            Accounts("reader@example.com", checkout = "https://idiomiko.com/checkout?account=u1"), Sync(refusal = AccountProblem.SUBSCRIPTION_REQUIRED),
+            storeBuild = true, plansOffered = false,
+        )
+        onNodeWithTag("sync-button").performClick()
+        onNodeWithTag("sync-confirm").performClick()
+        waitUntil(timeoutMillis = 5_000) { onAllNodesWithTag("subscription-needed").fetchSemanticsNodes().isNotEmpty() }
+        onNodeWithText("Sync is not included with this account.").assertExists()
+        for (word in listOf("subscri", "plan", "website", "\$")) assertEquals(0, onAllNodesWithText(word, substring = true, ignoreCase = true).fetchSemanticsNodes().size, word)
+        onNodeWithTag("subscription-subscribe").assertDoesNotExist()
+        onNodeWithTag("subscription-plans").assertDoesNotExist()
+        System.getenv("SYNC_SCREENSHOT")?.let { waitForIdle(); ImageIO.write(onAllNodes(isRoot()).onLast().captureToImage().toAwtImage(), "png", File(it.replace(".png", "-unavailable.png"))) }
+        onNodeWithText("OK").performClick()
+        onNodeWithTag("subscription-needed").assertDoesNotExist()
+        onNodeWithContentDescription("Sync is not available").assertExists()
+        assertEquals(0, plansOpened)
         assertTrue(opened.isEmpty())
     }
 

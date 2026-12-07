@@ -961,6 +961,42 @@ class AccountScreenTest {
         onNodeWithText("Sync paused: needs a subscription").assertExists()
     }
 
+    /** Where the store builds offer no plans, a refused sync says only that sync is not available for the account, and the sync card says the same. */
+    @Test
+    fun withoutPlansOfferedARefusedSyncSaysOnlyThatSyncIsNotAvailable() = runDesktopComposeUiTest(width = 400, height = 900) {
+        val accounts = FakeAccounts(active = false, checkoutUrl = "https://idiomiko.com/checkout?account=u1", manageUrl = "https://customer-portal.paddle.com/cpl_1")
+            .apply { signedIn.value = "reader@example.com"; confirmed = true }
+        show(accounts, sync = FakeSync(refusal = AccountProblem.SUBSCRIPTION_REQUIRED), storeBuild = true, plansOffered = false)
+        waitUntil(timeoutMillis = 5_000) { onAllNodesWithTag("account-sync-now").fetchSemanticsNodes().isNotEmpty() }
+        onNodeWithTag("account-sync-now").performScrollTo().performClick()
+        waitUntil(timeoutMillis = 5_000) { onAllNodesWithTag("subscription-needed").fetchSemanticsNodes().isNotEmpty() }
+        onNode(hasText("Sync is not available") and hasAnyAncestor(isDialog())).assertExists()
+        onNode(hasText("Sync is not included with this account.") and hasAnyAncestor(isDialog())).assertExists()
+        onNodeWithTag("subscription-subscribe").assertDoesNotExist()
+        onNodeWithTag("subscription-plans").assertDoesNotExist()
+        shot("ACCOUNT_SCREENSHOT", "-sync-unavailable-phone")
+        onNodeWithText("OK").performClick()
+        onNodeWithTag("subscription-needed").assertDoesNotExist()
+        onNode(hasText("Sync is not included with this account.") and hasAnyAncestor(hasTestTag("account-sync-status"))).assertExists()
+        for (word in listOf("subscri", "plan", "website", "\$", "Free")) assertEquals(0, onAllNodesWithText(word, substring = true, ignoreCase = true).fetchSemanticsNodes().size, word)
+        assertTrue(opened.isEmpty())
+        assertTrue(navigated.isEmpty())
+    }
+
+    @Test
+    fun withoutPlansOfferedSigningInWithoutASubscriptionSaysSyncIsNotAvailable() = runDesktopComposeUiTest(width = 400, height = 1150) {
+        show(FakeAccounts(active = false, checkoutUrl = "https://idiomiko.com/checkout?account=u1"), storeBuild = true, plansOffered = false)
+        onNodeWithTag("account-email").performTextInput("reader@example.com")
+        onNodeWithTag("account-password").performTextInput("correct horse")
+        onNodeWithTag("account-submit").performScrollTo().performClick()
+        waitUntil(timeoutMillis = 5_000) { onAllNodesWithTag("subscription-needed").fetchSemanticsNodes().isNotEmpty() }
+        onNode(hasText("Sync is not included with this account.") and hasAnyAncestor(isDialog())).assertExists()
+        onNodeWithText("Not now").assertDoesNotExist()
+        onNodeWithTag("subscription-plans").assertDoesNotExist()
+        onNodeWithText("OK").performClick()
+        onNodeWithTag("account-card").assertExists()
+    }
+
     /** Signing in is asking to sync: an account without a subscription is told so once. */
     @Test
     fun signingInWithoutASubscriptionSaysSyncIsForSubscribers() = runDesktopComposeUiTest(width = 1400, height = 1150) {

@@ -480,4 +480,7 @@ internal val ruSettingsMore: Map<String, String> = mapOf(
     // Checkout over the web app (AccountScreen.kt)
     "The checkout could not be opened; try again later." to "Не удалось открыть оплату; попробуйте позже.",
     "The checkout could not be opened here, so it opened in a new tab." to "Не удалось открыть оплату здесь, поэтому она открылась в новой вкладке.",
+    // Sync refused where the store builds offer no plans (SubscriptionNeeded.kt)
+    "Sync is not available" to "Синхронизация недоступна",
+    "Sync is not included with this account." to "Синхронизация не входит в этот аккаунт.",
 )

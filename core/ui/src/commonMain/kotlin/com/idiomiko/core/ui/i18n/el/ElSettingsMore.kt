@@ -480,4 +480,7 @@ internal val elSettingsMore: Map<String, String> = mapOf(
     // Checkout over the web app (AccountScreen.kt)
     "The checkout could not be opened; try again later." to "Η πληρωμή δεν άνοιξε· δοκιμάστε ξανά αργότερα.",
     "The checkout could not be opened here, so it opened in a new tab." to "Η πληρωμή δεν άνοιξε εδώ, γι’ αυτό άνοιξε σε νέα καρτέλα.",
+    // Sync refused where the store builds offer no plans (SubscriptionNeeded.kt)
+    "Sync is not available" to "Ο συγχρονισμός δεν είναι διαθέσιμος",
+    "Sync is not included with this account." to "Ο συγχρονισμός δεν περιλαμβάνεται σε αυτόν τον λογαριασμό.",
 )
