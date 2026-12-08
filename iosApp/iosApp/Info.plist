@@ -24,6 +24,8 @@
 	<string>Idiomiko listens to your answers when you practise speaking.</string>
 	<key>NSSpeechRecognitionUsageDescription</key>
 	<string>Idiomiko recognises what you say when you practise speaking, to check your answers.</string>
+	<key>ITSAppUsesNonExemptEncryption</key>
+	<false/>
 	<key>LSRequiresIPhoneOS</key>
 	<true/>
 	<key>CADisableMinimumFrameDurationOnPhone</key>
