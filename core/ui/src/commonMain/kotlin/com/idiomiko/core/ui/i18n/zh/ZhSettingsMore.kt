@@ -485,4 +485,5 @@ internal val zhSettingsMore: Map<String, String> = mapOf(
     "Sign in to use your Idiomiko account and sync between your devices." to "登录以使用你的 Idiomiko 账户，并在你的设备之间同步。",
     // The App Store's plans (AccountScreen.kt)
     "The plans can't be shown right now. Try again later." to "目前无法显示方案，请稍后重试。",
+    "Payment is charged to your Apple Account when you confirm the purchase. The subscription renews automatically for the same period and price unless you cancel it at least 24 hours before the current period ends. You can cancel it in your App Store account settings: in Settings, tap your name, then Subscriptions." to "确认购买时，将从你的 Apple 账户扣款。订阅会以相同的周期和价格自动续订，除非你在当前周期结束前至少 24 小时取消。你可以在 App Store 账户设置中取消：在“设置”中轻点你的姓名，然后轻点“订阅”。",
 )

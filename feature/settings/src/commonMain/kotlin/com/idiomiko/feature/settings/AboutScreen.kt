@@ -73,8 +73,8 @@ private fun PolicyLinks() {
     }
 }
 
-private const val PRIVACY_URL = "https://idiomiko.com/privacy"
-private const val TERMS_URL = "https://idiomiko.com/terms"
+internal const val PRIVACY_URL = "https://idiomiko.com/privacy"
+internal const val TERMS_URL = "https://idiomiko.com/terms"
 
 /** Who took the courses' photos on this device, and under which licences; each opens its source. */
 @Composable

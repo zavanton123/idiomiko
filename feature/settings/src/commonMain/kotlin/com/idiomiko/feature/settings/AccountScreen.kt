@@ -4,6 +4,7 @@ import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.text.KeyboardOptions
@@ -30,11 +31,15 @@ import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.compose.LifecycleEventEffect
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.idiomiko.core.domain.account.AccountProblem
+import com.idiomiko.core.domain.account.PlanPeriod
+import com.idiomiko.core.domain.account.StoreProduct
+import com.idiomiko.core.domain.account.StoreProducts
 import com.idiomiko.core.ui.components.APP_NAME
 import com.idiomiko.core.ui.components.AppTextField
 import com.idiomiko.core.ui.components.AppTopBar
 import com.idiomiko.core.ui.components.ConfirmDialog
 import com.idiomiko.core.ui.components.LocalWindowWidth
+import com.idiomiko.core.ui.components.LinkText
 import com.idiomiko.core.ui.components.NavSection
 import com.idiomiko.core.ui.components.Notice
 import com.idiomiko.core.ui.components.PageColumn
@@ -49,6 +54,7 @@ import com.idiomiko.core.ui.i18n.tr
 import com.idiomiko.core.ui.navigation.Route
 import com.idiomiko.core.ui.theme.AppSizes
 import com.idiomiko.core.ui.theme.AppSpacing
+import com.idiomiko.core.ui.theme.AppText
 import kotlin.time.Instant
 import kotlinx.datetime.TimeZone
 import kotlinx.datetime.toLocalDateTime
@@ -146,19 +152,22 @@ internal fun NotSetUpCard() {
     )
 }
 
-/** The store's plans, in the phone apps, for an account without a subscription; restoring is offered even without them. */
+/**
+ * The store's plans, in the App Store build, for an account without a subscription, as Apple asks: each with its
+ * name, length and price, the renewal terms, and the terms of service and privacy policy beside them. Restoring is
+ * offered even without plans.
+ */
 @Composable
 internal fun StorePlans(state: AccountUiState, actions: AccountViewModel?) {
     val products = state.products
-    Column(verticalArrangement = Arrangement.spacedBy(AppSpacing.s)) {
-        products?.forEach { product ->
-            PrimaryButton(
-                "${product.title} · ${product.price}", onClick = { actions?.subscribe(product.id) }, enabled = state.busy == null,
-                loading = state.busy == AccountTask.SUBSCRIBING, modifier = Modifier.testTag("account-buy-${product.id}"),
-            )
-        }
+    val uris = LocalUriHandler.current
+    Column(verticalArrangement = Arrangement.spacedBy(AppSpacing.m)) {
+        products?.forEach { product -> StoreProductOffer(product, state, actions) }
         if (products?.isNotEmpty() == true) {
-            Text(tr("Renews automatically until you cancel it in the store's subscriptions."), style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+            Text(
+                tr("Payment is charged to your Apple Account when you confirm the purchase. The subscription renews automatically for the same period and price unless you cancel it at least 24 hours before the current period ends. You can cancel it in your App Store account settings: in Settings, tap your name, then Subscriptions."),
+                style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant, modifier = Modifier.testTag("account-store-terms"),
+            )
         }
         // The store could not be reached or sells none of them here; no other way to pay may be named.
         if (products?.isEmpty() == true) {
@@ -167,8 +176,45 @@ internal fun StorePlans(state: AccountUiState, actions: AccountViewModel?) {
                 modifier = Modifier.testTag("account-plans-unavailable"),
             )
         }
+        Row(horizontalArrangement = Arrangement.spacedBy(AppSpacing.l)) {
+            LinkText(tr("Terms of service"), { runCatching { uris.openUri(TERMS_URL) } }, Modifier.testTag("account-terms"), style = MaterialTheme.typography.bodyMedium)
+            LinkText(tr("Privacy policy"), { runCatching { uris.openUri(PRIVACY_URL) } }, Modifier.testTag("account-privacy"), style = MaterialTheme.typography.bodyMedium)
+        }
         QuietButton(tr("Restore purchases"), onClick = { actions?.restorePurchases() }, enabled = state.busy == null, modifier = Modifier.testTag("account-restore-purchases"))
     }
+}
+
+/** One of the store's subscriptions: its name as the store gives it, its price for its length, and the button that buys it. */
+@Composable
+private fun StoreProductOffer(product: StoreProduct, state: AccountUiState, actions: AccountViewModel?) {
+    val period = storePeriod(product.id)
+    Column(Modifier.testTag("account-product-${product.id}"), verticalArrangement = Arrangement.spacedBy(AppSpacing.xs)) {
+        Text(product.title, style = AppText.labelStrong)
+        Text(
+            when (period) {
+                PlanPeriod.MONTHLY -> tr("{0} a month", product.price)
+                PlanPeriod.YEARLY -> tr("{0} a year", product.price)
+                null -> product.price
+            },
+            style = MaterialTheme.typography.bodyMedium,
+        )
+        PrimaryButton(
+            when (period) {
+                PlanPeriod.MONTHLY -> tr("Subscribe monthly")
+                PlanPeriod.YEARLY -> tr("Subscribe yearly")
+                null -> tr("Subscribe")
+            },
+            onClick = { actions?.subscribe(product.id) }, enabled = state.busy == null,
+            loading = state.busy == AccountTask.SUBSCRIBING, modifier = Modifier.fillMaxWidth().testTag("account-buy-${product.id}"),
+        )
+    }
+}
+
+/** How long a store subscription runs, by the id it is set up with. */
+private fun storePeriod(productId: String): PlanPeriod? = when (productId) {
+    StoreProducts.MONTHLY -> PlanPeriod.MONTHLY
+    StoreProducts.YEARLY -> PlanPeriod.YEARLY
+    else -> null
 }
 
 /**

@@ -485,4 +485,5 @@ internal val ptSettingsMore: Map<String, String> = mapOf(
     "Sign in to use your Idiomiko account and sync between your devices." to "Entre para usar sua conta Idiomiko e sincronizar entre seus dispositivos.",
     // The App Store's plans (AccountScreen.kt)
     "The plans can't be shown right now. Try again later." to "Não é possível mostrar os planos agora. Tente novamente mais tarde.",
+    "Payment is charged to your Apple Account when you confirm the purchase. The subscription renews automatically for the same period and price unless you cancel it at least 24 hours before the current period ends. You can cancel it in your App Store account settings: in Settings, tap your name, then Subscriptions." to "O pagamento é cobrado na sua Conta Apple quando você confirma a compra. A assinatura é renovada automaticamente pelo mesmo período e preço, a menos que seja cancelada pelo menos 24 horas antes do fim do período atual. Você pode cancelá-la nos ajustes da sua conta da App Store: em Ajustes, toque no seu nome e depois em Assinaturas.",
 )

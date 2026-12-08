@@ -311,7 +311,6 @@ internal val ptSettings: Map<String, String> = mapOf(
     "Applying…" to "Aplicando…",
     "Subscribe" to "Assinar",
     "Manage subscription" to "Gerir assinatura",
-    "Renews automatically until you cancel it in the store's subscriptions." to "Renova-se automaticamente até a cancelar nas assinaturas da loja.",
     "Restore purchases" to "Restaurar compras",
     "Thank you: sync is on" to "Obrigado: a sincronização está ativa",
     "Your purchases are restored" to "As suas compras foram restauradas",

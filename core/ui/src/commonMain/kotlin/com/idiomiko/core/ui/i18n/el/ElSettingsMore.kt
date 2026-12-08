@@ -485,4 +485,5 @@ internal val elSettingsMore: Map<String, String> = mapOf(
     "Sign in to use your Idiomiko account and sync between your devices." to "Συνδεθείτε για να χρησιμοποιήσετε τον λογαριασμό σας στο Idiomiko και να συγχρονίζετε μεταξύ των συσκευών σας.",
     // The App Store's plans (AccountScreen.kt)
     "The plans can't be shown right now. Try again later." to "Τα προγράμματα δεν μπορούν να εμφανιστούν αυτή τη στιγμή. Δοκιμάστε ξανά αργότερα.",
+    "Payment is charged to your Apple Account when you confirm the purchase. The subscription renews automatically for the same period and price unless you cancel it at least 24 hours before the current period ends. You can cancel it in your App Store account settings: in Settings, tap your name, then Subscriptions." to "Η πληρωμή χρεώνεται στον Apple Account σας όταν επιβεβαιώνετε την αγορά. Η συνδρομή ανανεώνεται αυτόματα για την ίδια περίοδο και στην ίδια τιμή, εκτός αν την ακυρώσετε τουλάχιστον 24 ώρες πριν από το τέλος της τρέχουσας περιόδου. Μπορείτε να την ακυρώσετε στις ρυθμίσεις του λογαριασμού σας στο App Store: στις Ρυθμίσεις, πατήστε το όνομά σας και μετά Συνδρομές.",
 )

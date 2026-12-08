@@ -485,4 +485,5 @@ internal val frSettingsMore: Map<String, String> = mapOf(
     "Sign in to use your Idiomiko account and sync between your devices." to "Connectez-vous pour utiliser votre compte Idiomiko et synchroniser vos appareils.",
     // The App Store's plans (AccountScreen.kt)
     "The plans can't be shown right now. Try again later." to "Les formules ne peuvent pas être affichées pour le moment. Réessayez plus tard.",
+    "Payment is charged to your Apple Account when you confirm the purchase. The subscription renews automatically for the same period and price unless you cancel it at least 24 hours before the current period ends. You can cancel it in your App Store account settings: in Settings, tap your name, then Subscriptions." to "Le paiement est débité de votre compte Apple à la confirmation de l’achat. L’abonnement se renouvelle automatiquement pour la même durée et au même prix, sauf si vous l’annulez au moins 24 heures avant la fin de la période en cours. Vous pouvez l’annuler dans les réglages de votre compte App Store : dans Réglages, touchez votre nom, puis Abonnements.",
 )

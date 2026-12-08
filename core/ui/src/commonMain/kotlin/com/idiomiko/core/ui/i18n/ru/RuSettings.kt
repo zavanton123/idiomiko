@@ -311,7 +311,6 @@ internal val ruSettings: Map<String, String> = mapOf(
     "Applying…" to "Применение…",
     "Subscribe" to "Оформить подписку",
     "Manage subscription" to "Управление подпиской",
-    "Renews automatically until you cancel it in the store's subscriptions." to "Продлевается автоматически, пока вы не отмените её в подписках магазина.",
     "Restore purchases" to "Восстановить покупки",
     "Thank you: sync is on" to "Спасибо: синхронизация включена",
     "Your purchases are restored" to "Ваши покупки восстановлены",

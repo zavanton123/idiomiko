@@ -664,14 +664,23 @@ class AccountScreenTest {
         save("ACCOUNT_SCREENSHOT", "-subscribe")
     }
 
+    /** Each of the store's plans with its name, length and price, the renewal terms, and the terms and privacy policy beside them. */
     @Test
     fun inThePhoneAppsTheStoresPlansAreBoughtThere() = runDesktopComposeUiTest(width = 400, height = 1600) {
         val accounts = FakeAccounts(active = false).apply { signedIn.value = "reader@example.com" }
         val store = FakeStore()
         show(accounts, store = store, storeBuild = true, plans = true)
         waitUntil(timeoutMillis = 5_000) { onAllNodesWithTag("account-buy-${StoreProducts.YEARLY}").fetchSemanticsNodes().isNotEmpty() }
-        onNodeWithText("Yearly · €29.99").assertExists()
-        onNodeWithText("Renews automatically until you cancel it in the store's subscriptions.").assertExists()
+        onNode(hasText("Yearly") and hasAnyAncestor(hasTestTag("account-product-${StoreProducts.YEARLY}"))).assertExists()
+        onNodeWithText("€29.99 a year").assertExists()
+        onNodeWithText("€3.99 a month").assertExists()
+        onNodeWithTag("account-buy-${StoreProducts.YEARLY}").assertTextEquals("Subscribe yearly")
+        onNodeWithTag("account-buy-${StoreProducts.MONTHLY}").assertTextEquals("Subscribe monthly")
+        onNodeWithTag("account-store-terms").assertTextContains("renews automatically", substring = true)
+        onNodeWithTag("account-store-terms").assertTextContains("at least 24 hours before the current period ends", substring = true)
+        onNodeWithTag("account-terms").performScrollTo().performClick()
+        onNodeWithTag("account-privacy").performScrollTo().performClick()
+        assertEquals(listOf("https://idiomiko.com/terms", "https://idiomiko.com/privacy"), opened)
         save("ACCOUNT_SCREENSHOT", "-store")
         onNodeWithTag("account-buy-${StoreProducts.YEARLY}").performScrollTo().performClick()
         waitUntil(timeoutMillis = 5_000) { onAllNodesWithText("Thank you: sync is on").fetchSemanticsNodes().isNotEmpty() }

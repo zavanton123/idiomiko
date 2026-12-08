@@ -311,7 +311,6 @@ internal val elSettings: Map<String, String> = mapOf(
     "Applying…" to "Εφαρμογή…",
     "Subscribe" to "Συνδρομή",
     "Manage subscription" to "Διαχείριση συνδρομής",
-    "Renews automatically until you cancel it in the store's subscriptions." to "Ανανεώνεται αυτόματα μέχρι να την ακυρώσετε στις συνδρομές του καταστήματος.",
     "Restore purchases" to "Επαναφορά αγορών",
     "Thank you: sync is on" to "Ευχαριστούμε: ο συγχρονισμός είναι ενεργός",
     "Your purchases are restored" to "Οι αγορές σας επανήλθαν",
