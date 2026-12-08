@@ -7,6 +7,7 @@ import com.idiomiko.core.domain.account.AccountException
 import com.idiomiko.core.domain.account.AccountProblem
 import com.idiomiko.core.domain.account.PlanPeriod
 import com.idiomiko.core.domain.account.SignInClients
+import com.idiomiko.core.domain.account.ProviderCredential
 import com.idiomiko.core.domain.account.SignInProvider
 import com.idiomiko.core.domain.account.StoreReceipt
 import com.idiomiko.core.domain.account.WebCheckoutSetup
@@ -209,6 +210,10 @@ class AccountClientTest {
                     assertEquals("""{"idToken":"id-token-1","device":{"id":"device-1","name":"Desk","platform":"desktop"}}""", String(request.body.toByteArray()))
                     json(tokens("access-1", "refresh-1"))
                 }
+                "/api/v1/auth/apple" -> {
+                    assertEquals("""{"idToken":"apple-token","device":{"id":"device-1","name":"Desk","platform":"desktop"},"authorizationCode":"apple-code"}""", String(request.body.toByteArray()))
+                    json(tokens("access-2", "refresh-2"))
+                }
                 "/api/v1/me" -> json(me)
                 else -> error(request.url.encodedPath)
             }
@@ -216,6 +221,9 @@ class AccountClientTest {
         assertEquals(SignInClients(googleDesktop = "desk", apple = true), client.signInClients())
         client.signInWith(SignInProvider.GOOGLE, "id-token-1")
         assertEquals("reader@example.com", client.signedIn.value)
+        // Apple's authorization code goes along, for the service to revoke the sign-in when the account is deleted.
+        client.signInWith(SignInProvider.APPLE, ProviderCredential("apple-token", "apple-code"))
+        assertEquals("refresh-2", secure.get("account.http://service.test.refresh_token"))
         assertEquals(SignInClients(), client(server = "http://down.test") { throw java.io.IOException("Connection refused") }.signInClients())
     }
 

@@ -9,6 +9,7 @@ import com.idiomiko.core.domain.account.AccountProblem
 import com.idiomiko.core.domain.account.AccountRepository
 import com.idiomiko.core.domain.account.Plan
 import com.idiomiko.core.domain.account.PlanPeriod
+import com.idiomiko.core.domain.account.ProviderCredential
 import com.idiomiko.core.domain.account.SignInClients
 import com.idiomiko.core.domain.account.SignInProvider
 import com.idiomiko.core.domain.account.SignedInDevice
@@ -133,9 +134,12 @@ class AccountClient(
         return account()
     }
 
-    override suspend fun signInWith(provider: SignInProvider, idToken: String): AccountInfo {
+    override suspend fun signInWith(provider: SignInProvider, idToken: String): AccountInfo = signInWith(provider, ProviderCredential(idToken))
+
+    override suspend fun signInWith(provider: SignInProvider, credential: ProviderCredential): AccountInfo {
         val path = if (provider == SignInProvider.GOOGLE) "/auth/google" else "/auth/apple"
-        keep(call(HttpMethod.Post, path, json(ProviderSignInRequest.serializer(), ProviderSignInRequest(idToken, device())), Tokens.serializer(), signedIn = false))
+        val request = ProviderSignInRequest(credential.idToken, device(), credential.authorizationCode)
+        keep(call(HttpMethod.Post, path, json(ProviderSignInRequest.serializer(), request), Tokens.serializer(), signedIn = false))
         return account()
     }
 

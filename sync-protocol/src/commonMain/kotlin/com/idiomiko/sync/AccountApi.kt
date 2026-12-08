@@ -47,7 +47,7 @@ data class LoginRequest(val email: String, val password: String, val device: Dev
 
 /** An ID token from Google or Apple, obtained by the app itself. */
 @Serializable
-data class ProviderSignInRequest(val idToken: String, val device: DeviceInfo)
+data class ProviderSignInRequest(val idToken: String, val device: DeviceInfo, val authorizationCode: String? = null)
 
 @Serializable
 data class RefreshRequest(val refreshToken: String)

@@ -139,6 +139,9 @@ interface AccountRepository {
 
     /** Signs in with an ID token [provider] gave this device; the account is made the first time. */
     suspend fun signInWith(provider: SignInProvider, idToken: String): AccountInfo
+
+    /** [signInWith] the [credential]'s ID token, handing the service its authorization code too where the provider gave one. */
+    suspend fun signInWith(provider: SignInProvider, credential: ProviderCredential): AccountInfo = signInWith(provider, credential.idToken)
 }
 
 /** What one sync did: the records sent, the records received, and how many of those changed this device. */
@@ -194,4 +197,13 @@ interface IdentitySignIn {
 
     /** An ID token from [provider] for the person at the device; null when they gave up. Throws [IdentityException]. */
     suspend fun idToken(provider: SignInProvider, clients: SignInClients): String?
+
+    /** [idToken], with the authorization code where the provider gives one. */
+    suspend fun credential(provider: SignInProvider, clients: SignInClients): ProviderCredential? = idToken(provider, clients)?.let { ProviderCredential(it) }
 }
+
+/**
+ * What a provider gave this device to sign in with. [authorizationCode]: Sign in with Apple's, which the service
+ * exchanges for a token that lets it revoke the sign-in when the account is deleted, as the App Store requires.
+ */
+data class ProviderCredential(val idToken: String, val authorizationCode: String? = null)

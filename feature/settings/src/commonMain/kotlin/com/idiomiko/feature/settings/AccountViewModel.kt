@@ -145,8 +145,8 @@ class AccountViewModel(
 
     /** Signs in with [provider]: the platform asks the person there, and the service checks the token it gives. */
     fun signInWith(provider: SignInProvider) = work(AccountTask.SIGNING_IN) {
-        val token = identity?.idToken(provider, clients) ?: return@work
-        accounts.signInWith(provider, token)
+        val credential = identity?.credential(provider, clients) ?: return@work
+        accounts.signInWith(provider, credential)
         analytics.event("signed_in", mapOf("with" to provider.name.lowercase()))
         loadSignedIn()
     }

@@ -8,7 +8,7 @@ final class AuthenticationServicesBridge: NSObject, IdentityBridge, ASWebAuthent
     ASAuthorizationControllerDelegate, ASAuthorizationControllerPresentationContextProviding {
     private var session: ASWebAuthenticationSession?
     private var controller: ASAuthorizationController?
-    private var appleCallback: ((String?, String?) -> Void)?
+    private var appleCallback: ((String?, String?, String?) -> Void)?
 
     func authenticate(url: String, callbackScheme: String, callback: @escaping (String?, String?) -> Void) {
         DispatchQueue.main.async {
@@ -25,7 +25,7 @@ final class AuthenticationServicesBridge: NSObject, IdentityBridge, ASWebAuthent
         }
     }
 
-    func appleIdToken(callback: @escaping (String?, String?) -> Void) {
+    func appleIdToken(callback: @escaping (String?, String?, String?) -> Void) {
         DispatchQueue.main.async {
             let request = ASAuthorizationAppleIDProvider().createRequest()
             request.requestedScopes = [.email]
@@ -39,20 +39,22 @@ final class AuthenticationServicesBridge: NSObject, IdentityBridge, ASWebAuthent
     }
 
     func authorizationController(controller: ASAuthorizationController, didCompleteWithAuthorization authorization: ASAuthorization) {
-        let token = (authorization.credential as? ASAuthorizationAppleIDCredential)?.identityToken.flatMap { String(data: $0, encoding: .utf8) }
-        finishApple(token, token == nil ? "Apple gave no identity token" : nil)
+        let credential = authorization.credential as? ASAuthorizationAppleIDCredential
+        let token = credential?.identityToken.flatMap { String(data: $0, encoding: .utf8) }
+        let code = credential?.authorizationCode.flatMap { String(data: $0, encoding: .utf8) }
+        finishApple(token, code, token == nil ? "Apple gave no identity token" : nil)
     }
 
     func authorizationController(controller: ASAuthorizationController, didCompleteWithError error: Error) {
-        if let error = error as? ASAuthorizationError, error.code == .canceled { return finishApple(nil, nil) }
-        finishApple(nil, error.localizedDescription)
+        if let error = error as? ASAuthorizationError, error.code == .canceled { return finishApple(nil, nil, nil) }
+        finishApple(nil, nil, error.localizedDescription)
     }
 
-    private func finishApple(_ token: String?, _ error: String?) {
+    private func finishApple(_ token: String?, _ code: String?, _ error: String?) {
         let callback = appleCallback
         appleCallback = nil
         controller = nil
-        callback?(token, error)
+        callback?(token, code, error)
     }
 
     func presentationAnchor(for session: ASWebAuthenticationSession) -> ASPresentationAnchor { window() }
