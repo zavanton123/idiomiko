@@ -46,8 +46,8 @@ data class AccountUiState(
     val account: AccountInfo? = null,
     /** The first sync would combine this device's library with the account's: the page asks first. */
     val confirmCombine: Boolean = false,
-    /** What the store sells here, while the account has no subscription; empty without a store. */
-    val products: List<StoreProduct> = emptyList(),
+    /** What the store sells here, while the account has no subscription; null until the store answered, empty when it could not. */
+    val products: List<StoreProduct>? = null,
     /** Whether the store can restore purchases here. */
     val storeAvailable: Boolean = false,
     /** The providers this app can sign in with, as the service takes them. */

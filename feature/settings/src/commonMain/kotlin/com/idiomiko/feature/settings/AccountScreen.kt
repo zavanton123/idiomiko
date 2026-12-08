@@ -149,15 +149,23 @@ internal fun NotSetUpCard() {
 /** The store's plans, in the phone apps, for an account without a subscription; restoring is offered even without them. */
 @Composable
 internal fun StorePlans(state: AccountUiState, actions: AccountViewModel?) {
+    val products = state.products
     Column(verticalArrangement = Arrangement.spacedBy(AppSpacing.s)) {
-        state.products.forEach { product ->
+        products?.forEach { product ->
             PrimaryButton(
                 "${product.title} · ${product.price}", onClick = { actions?.subscribe(product.id) }, enabled = state.busy == null,
                 loading = state.busy == AccountTask.SUBSCRIBING, modifier = Modifier.testTag("account-buy-${product.id}"),
             )
         }
-        if (state.products.isNotEmpty()) {
+        if (products?.isNotEmpty() == true) {
             Text(tr("Renews automatically until you cancel it in the store's subscriptions."), style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+        }
+        // The store could not be reached or sells none of them here; no other way to pay may be named.
+        if (products?.isEmpty() == true) {
+            Text(
+                tr("The plans can't be shown right now. Try again later."), style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant,
+                modifier = Modifier.testTag("account-plans-unavailable"),
+            )
         }
         QuietButton(tr("Restore purchases"), onClick = { actions?.restorePurchases() }, enabled = state.busy == null, modifier = Modifier.testTag("account-restore-purchases"))
     }

@@ -483,4 +483,6 @@ internal val plSettingsMore: Map<String, String> = mapOf(
     "Sync isn't part of your account yet" to "Synchronizacja nie jest jeszcze częścią Twojego konta",
     "We've sent the details to your email address." to "Wysłaliśmy szczegóły na Twój adres e-mail.",
     "Sign in to use your Idiomiko account and sync between your devices." to "Zaloguj się, aby korzystać z konta Idiomiko i synchronizować dane między urządzeniami.",
+    // The App Store's plans (AccountScreen.kt)
+    "The plans can't be shown right now. Try again later." to "Nie można teraz wyświetlić planów. Spróbuj ponownie później.",
 )

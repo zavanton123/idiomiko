@@ -483,4 +483,6 @@ internal val elSettingsMore: Map<String, String> = mapOf(
     "Sync isn't part of your account yet" to "Ο συγχρονισμός δεν είναι ακόμη μέρος του λογαριασμού σας",
     "We've sent the details to your email address." to "Σας στείλαμε τις λεπτομέρειες στη διεύθυνση email σας.",
     "Sign in to use your Idiomiko account and sync between your devices." to "Συνδεθείτε για να χρησιμοποιήσετε τον λογαριασμό σας στο Idiomiko και να συγχρονίζετε μεταξύ των συσκευών σας.",
+    // The App Store's plans (AccountScreen.kt)
+    "The plans can't be shown right now. Try again later." to "Τα προγράμματα δεν μπορούν να εμφανιστούν αυτή τη στιγμή. Δοκιμάστε ξανά αργότερα.",
 )

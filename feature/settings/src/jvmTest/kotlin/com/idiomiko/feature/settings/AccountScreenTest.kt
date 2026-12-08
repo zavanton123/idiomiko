@@ -44,6 +44,7 @@ import com.idiomiko.core.domain.account.WebCheckoutSetup
 import com.idiomiko.core.domain.account.SignInClients
 import com.idiomiko.core.domain.account.SignInProvider
 import com.idiomiko.core.domain.account.SignedInDevice
+import com.idiomiko.core.domain.account.StoreException
 import com.idiomiko.core.domain.account.StoreProduct
 import com.idiomiko.core.domain.account.StoreProducts
 import com.idiomiko.core.domain.account.StorePurchases
@@ -153,9 +154,13 @@ class AccountScreenTest {
         override fun lastSynced() = synced
     }
 
-    private class FakeStore : StorePurchases {
+    /** A store that sells both plans, or that cannot be reached while [offline]. */
+    private class FakeStore(val offline: Boolean = false) : StorePurchases {
         val bought = mutableListOf<Pair<String, String>>()
-        override suspend fun products(ids: List<String>) = listOf(StoreProduct(StoreProducts.MONTHLY, "Monthly", "€3.99"), StoreProduct(StoreProducts.YEARLY, "Yearly", "€29.99"))
+        override suspend fun products(ids: List<String>): List<StoreProduct> {
+            if (offline) throw StoreException("The App Store cannot be reached")
+            return listOf(StoreProduct(StoreProducts.MONTHLY, "Monthly", "€3.99"), StoreProduct(StoreProducts.YEARLY, "Yearly", "€29.99"))
+        }
         override suspend fun buy(productId: String, accountId: String): StoreReceipt { bought += productId to accountId; return StoreReceipt.GooglePlay(productId, "token-1") }
         override suspend fun owned() = listOf<StoreReceipt>(StoreReceipt.GooglePlay(StoreProducts.YEARLY, "token-0"))
     }
@@ -651,6 +656,20 @@ class AccountScreenTest {
         onNodeWithTag("account-restore-purchases").performScrollTo().performClick()
         waitUntil(timeoutMillis = 5_000) { onAllNodesWithText("Your purchases are restored").fetchSemanticsNodes().isNotEmpty() }
         assertEquals(2, accounts.reported.size)
+    }
+
+    /** Without the store's plans, the page says they can't be shown, names no other way to pay, and still restores purchases. */
+    @Test
+    fun whenTheStoresPlansCannotBeLoadedThePageSaysSoAndStillRestores() = runDesktopComposeUiTest(width = 400, height = 1600) {
+        val accounts = FakeAccounts(active = false, checkoutUrl = "https://idiomiko.com/checkout?account=u1").apply { signedIn.value = "reader@example.com" }
+        show(accounts, store = FakeStore(offline = true), storeBuild = true, plans = true)
+        waitUntil(timeoutMillis = 5_000) { onAllNodesWithTag("account-plans-unavailable").fetchSemanticsNodes().isNotEmpty() }
+        onNodeWithText("The plans can't be shown right now. Try again later.").assertExists()
+        onNodeWithTag("account-buy-${StoreProducts.YEARLY}").assertDoesNotExist()
+        for (word in listOf("website", "\$")) assertEquals(0, onAllNodesWithText(word, substring = true, ignoreCase = true).fetchSemanticsNodes().size, word)
+        onNodeWithTag("account-restore-purchases").performScrollTo().performClick()
+        waitUntil(timeoutMillis = 5_000) { onAllNodesWithText("Your purchases are restored").fetchSemanticsNodes().isNotEmpty() }
+        assertTrue(opened.isEmpty())
     }
 
     @Test

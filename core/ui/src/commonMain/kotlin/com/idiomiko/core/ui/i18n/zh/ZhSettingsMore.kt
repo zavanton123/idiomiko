@@ -483,4 +483,6 @@ internal val zhSettingsMore: Map<String, String> = mapOf(
     "Sync isn't part of your account yet" to "你的账户尚未包含同步功能",
     "We've sent the details to your email address." to "我们已将详细信息发送到你的电子邮箱。",
     "Sign in to use your Idiomiko account and sync between your devices." to "登录以使用你的 Idiomiko 账户，并在你的设备之间同步。",
+    // The App Store's plans (AccountScreen.kt)
+    "The plans can't be shown right now. Try again later." to "目前无法显示方案，请稍后重试。",
 )
