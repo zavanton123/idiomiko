@@ -455,7 +455,6 @@ internal val zhSettingsMore: Map<String, String> = mapOf(
     "Words, flashcards, progress, texts, playlists and settings the same on all your devices" to "单词、闪卡、进度、文本、播放列表和设置在你的所有设备上保持一致",
     "Cancel any time" to "可随时取消",
     "Current plan" to "当前方案",
-    "Sync is available to Idiomiko Sync subscribers. Your subscription is managed on the Idiomiko website." to "同步功能仅向 Idiomiko Sync 订阅用户开放。你的订阅在 Idiomiko 网站上管理。",
     // Sync paused for want of a subscription (SignedInCards.kt, SyncEntry.kt)
     "Sync paused: needs a subscription" to "同步已暂停：需要订阅",
     "Sync is for Idiomiko Sync subscribers. Choose a plan on the Plans page to sync again." to "同步仅限 Idiomiko Sync 订阅用户。请在“方案”页面选择方案后再同步。",

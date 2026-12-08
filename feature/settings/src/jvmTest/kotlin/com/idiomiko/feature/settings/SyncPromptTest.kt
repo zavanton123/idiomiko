@@ -270,20 +270,21 @@ class SyncPromptTest {
         onNodeWithTag("subscription-needed").assertDoesNotExist()
     }
 
-    /** The phone apps' question names no price, link or way to pay, and has no button but OK. */
+    /** The App Store build's question names no price, link or website: it leads to the store's plans only. */
     @Test
-    fun thePhoneAppsSayOnlyThatSyncIsForSubscribers() = runDesktopComposeUiTest(width = 400, height = 800) {
+    fun theAppStoreBuildLeadsOnlyToItsPlans() = runDesktopComposeUiTest(width = 400, height = 800) {
         val viewModel = showBar(Accounts("reader@example.com", checkout = "https://idiomiko.com/checkout?account=u1"), Sync(refusal = AccountProblem.SUBSCRIPTION_REQUIRED), storeBuild = true)
         viewModel.open()
         waitUntil(timeoutMillis = 5_000) { onAllNodesWithTag("sync-confirm").fetchSemanticsNodes().isNotEmpty() }
         onNodeWithTag("sync-confirm").performClick()
         waitUntil(timeoutMillis = 5_000) { onAllNodesWithTag("subscription-needed").fetchSemanticsNodes().isNotEmpty() }
-        onNodeWithText("Sync is available to Idiomiko Sync subscribers. Your subscription is managed on the Idiomiko website.").assertExists()
+        onNodeWithText("Sync is part of Idiomiko Sync", substring = true).assertExists()
+        for (word in listOf("website", "\$")) assertEquals(0, onAllNodesWithText(word, substring = true, ignoreCase = true).fetchSemanticsNodes().size, word)
         onNodeWithTag("subscription-subscribe").assertDoesNotExist()
-        onNodeWithTag("subscription-plans").assertDoesNotExist()
         System.getenv("SYNC_SCREENSHOT")?.let { waitForIdle(); ImageIO.write(onAllNodes(isRoot()).onLast().captureToImage().toAwtImage(), "png", File(it.replace(".png", "-subscription-phone.png"))) }
-        onNodeWithText("OK").performClick()
+        onNodeWithTag("subscription-plans").performClick()
         onNodeWithTag("subscription-needed").assertDoesNotExist()
+        assertEquals(1, plansOpened)
         assertEquals(0, accountOpened)
         assertTrue(opened.isEmpty())
     }

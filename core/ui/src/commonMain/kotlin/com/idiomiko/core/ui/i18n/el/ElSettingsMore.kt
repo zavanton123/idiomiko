@@ -455,7 +455,6 @@ internal val elSettingsMore: Map<String, String> = mapOf(
     "Words, flashcards, progress, texts, playlists and settings the same on all your devices" to "Λέξεις, κάρτες, πρόοδος, κείμενα, λίστες αναπαραγωγής και ρυθμίσεις ίδια σε όλες τις συσκευές σας",
     "Cancel any time" to "Ακύρωση οποιαδήποτε στιγμή",
     "Current plan" to "Τρέχον πρόγραμμα",
-    "Sync is available to Idiomiko Sync subscribers. Your subscription is managed on the Idiomiko website." to "Ο συγχρονισμός είναι διαθέσιμος για τους συνδρομητές του Idiomiko Sync. Τη συνδρομή σας τη διαχειρίζεστε στον ιστότοπο του Idiomiko.",
     // Sync paused for want of a subscription (SignedInCards.kt, SyncEntry.kt)
     "Sync paused: needs a subscription" to "Ο συγχρονισμός σε παύση: χρειάζεται συνδρομή",
     "Sync is for Idiomiko Sync subscribers. Choose a plan on the Plans page to sync again." to "Ο συγχρονισμός είναι για τους συνδρομητές του Idiomiko Sync. Επιλέξτε ένα πρόγραμμα στη σελίδα «Προγράμματα» για να συγχρονίσετε ξανά.",

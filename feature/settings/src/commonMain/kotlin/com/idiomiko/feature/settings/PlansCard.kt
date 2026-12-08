@@ -74,8 +74,8 @@ internal object SyncPrices {
 /**
  * Free beside Idiomiko Sync: what each plan gives, the account's own marked. The desktop and web apps show
  * Free, Monthly and Yearly with their prices, subscribing in the browser and managing a subscription bought
- * there; the phone apps, whose stores forbid pointing to another way to pay, show Free beside Idiomiko Sync
- * and only say that sync is for subscribers.
+ * there; the App Store build, whose store forbids pointing to another way to pay, shows Free beside Idiomiko
+ * Sync and the store's own plans, and nothing of the website.
  */
 @Composable
 internal fun PlansCard(state: AccountUiState, actions: AccountViewModel?) {
@@ -155,7 +155,7 @@ private fun WebPlanTiles(state: AccountUiState, actions: AccountViewModel?) {
     plan?.manageUrl?.let { url -> SecondaryButton(tr("Manage subscription"), onClick = { uri.openUri(url) }, modifier = Modifier.testTag("account-manage")) }
 }
 
-/** Free beside Idiomiko Sync without prices, and the phone apps' only word on buying; or the store's own plans, where the app sells them. */
+/** Free beside Idiomiko Sync without prices, and the store's own plans while the account has no subscription. */
 @Composable
 private fun StorePlanTiles(state: AccountUiState, actions: AccountViewModel?) {
     val plan = state.account?.plan
@@ -166,8 +166,7 @@ private fun StorePlanTiles(state: AccountUiState, actions: AccountViewModel?) {
             subtitle = tr("Monthly or yearly"), note = planText(state).takeIf { plan?.active == true },
         )
     }
-    if (state.storeAvailable && plan?.active == false) return StorePlans(state, actions)
-    Text(storeNote(), style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant, modifier = Modifier.testTag("account-plans-note"))
+    if (state.storeAvailable && plan?.active == false) StorePlans(state, actions)
 }
 
 private enum class PlanTileKind { FREE, MONTHLY, YEARLY }
@@ -245,9 +244,6 @@ private fun PlanTile(
         }
     }
 }
-
-/** What the phone apps say of buying Idiomiko Sync: no price, link or way to pay, as their stores require. */
-internal fun storeNote(): String = tr("Sync is available to Idiomiko Sync subscribers. Your subscription is managed on the Idiomiko website.")
 
 /** The product's name, the same in every language. */
 internal const val SYNC_PLAN = "Idiomiko Sync"

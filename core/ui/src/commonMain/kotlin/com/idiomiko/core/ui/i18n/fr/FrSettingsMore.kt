@@ -455,7 +455,6 @@ internal val frSettingsMore: Map<String, String> = mapOf(
     "Words, flashcards, progress, texts, playlists and settings the same on all your devices" to "Mots, cartes, progrès, textes, playlists et réglages identiques sur tous vos appareils",
     "Cancel any time" to "Résiliable à tout moment",
     "Current plan" to "Formule actuelle",
-    "Sync is available to Idiomiko Sync subscribers. Your subscription is managed on the Idiomiko website." to "La synchronisation est réservée aux abonnés d’Idiomiko Sync. Votre abonnement se gère sur le site web d’Idiomiko.",
     // Sync paused for want of a subscription (SignedInCards.kt, SyncEntry.kt)
     "Sync paused: needs a subscription" to "Synchronisation en pause : abonnement requis",
     "Sync is for Idiomiko Sync subscribers. Choose a plan on the Plans page to sync again." to "La synchronisation est réservée aux abonnés Idiomiko Sync. Choisissez une formule sur la page Formules pour synchroniser à nouveau.",

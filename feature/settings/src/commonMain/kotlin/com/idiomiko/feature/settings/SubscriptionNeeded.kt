@@ -22,9 +22,9 @@ import kotlin.time.Instant
 
 /**
  * Said once for each sync the reader asked for that the account refused for want of a subscription. The
- * desktop and web apps lead to the plans and to the checkout in the browser, when the account has one;
- * the phone apps only say that sync is for subscribers, as their stores require, and nothing of plans
- * where they offer none.
+ * desktop and web apps lead to the plans and to the checkout in the browser, when the account has one; the
+ * App Store build, which sells in its store, leads to its plans only, as its store forbids pointing to another
+ * way to pay; a store build that offers no plans says nothing of them.
  */
 @Composable
 internal fun SubscriptionNeededDialog(storeBuild: Boolean, onSeePlans: () -> Unit, onSubscribe: (() -> Unit)?, onDismiss: () -> Unit) {
@@ -37,33 +37,22 @@ internal fun SubscriptionNeededDialog(storeBuild: Boolean, onSeePlans: () -> Uni
             confirmButton = { QuietButton(tr("OK"), onClick = onDismiss) },
         )
     }
+    val subscribe = onSubscribe.takeIf { !storeBuild }
     AppDialog(
         onDismissRequest = onDismiss,
         modifier = Modifier.testTag("subscription-needed"),
         title = { Text(tr("Sync is for subscribers")) },
-        text = {
-            Text(
-                if (storeBuild) storeNote()
-                else tr("Sync is part of Idiomiko Sync: your words, flashcards, progress, texts, playlists and settings the same on all your devices. Everything else stays free on this device."),
-            )
-        },
+        text = { Text(tr("Sync is part of Idiomiko Sync: your words, flashcards, progress, texts, playlists and settings the same on all your devices. Everything else stays free on this device.")) },
         confirmButton = {
-            when {
-                storeBuild -> QuietButton(tr("OK"), onClick = onDismiss)
-                onSubscribe != null -> QuietButton(tr("Subscribe"), onClick = onSubscribe, modifier = Modifier.testTag("subscription-subscribe"))
-                else -> QuietButton(tr("See plans"), onClick = onSeePlans, modifier = Modifier.testTag("subscription-plans"))
+            if (subscribe != null) QuietButton(tr("Subscribe"), onClick = subscribe, modifier = Modifier.testTag("subscription-subscribe"))
+            else QuietButton(tr("See plans"), onClick = onSeePlans, modifier = Modifier.testTag("subscription-plans"))
+        },
+        dismissButton = if (subscribe != null) ({
+            Row(horizontalArrangement = Arrangement.spacedBy(AppSpacing.s)) {
+                QuietButton(tr("Not now"), onClick = onDismiss)
+                QuietButton(tr("See plans"), onClick = onSeePlans, modifier = Modifier.testTag("subscription-plans"))
             }
-        },
-        dismissButton = when {
-            storeBuild -> null
-            onSubscribe != null -> ({
-                Row(horizontalArrangement = Arrangement.spacedBy(AppSpacing.s)) {
-                    QuietButton(tr("Not now"), onClick = onDismiss)
-                    QuietButton(tr("See plans"), onClick = onSeePlans, modifier = Modifier.testTag("subscription-plans"))
-                }
-            })
-            else -> ({ QuietButton(tr("Not now"), onClick = onDismiss) })
-        },
+        }) else ({ QuietButton(tr("Not now"), onClick = onDismiss) }),
     )
 }
 

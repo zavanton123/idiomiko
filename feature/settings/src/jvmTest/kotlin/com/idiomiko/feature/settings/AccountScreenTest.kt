@@ -827,9 +827,9 @@ class AccountScreenTest {
         save("ACCOUNT_SCREENSHOT", "-plans-subscribed")
     }
 
-    /** The phone apps' stores allow no price, link or button to pay elsewhere: the plans are compared, and one line says where sync comes from. */
+    /** The App Store allows no price, link or button to pay elsewhere: the plans are compared, without the website's prices or its management. */
     @Test
-    fun thePhoneAppsComparePlansWithoutPricesOrWaysToPay() = runDesktopComposeUiTest(width = 400, height = 2200) {
+    fun theAppStoreBuildComparesPlansWithoutTheWebsitesPricesOrWaysToPay() = runDesktopComposeUiTest(width = 400, height = 2200) {
         val accounts = FakeAccounts(active = false, checkoutUrl = "https://idiomiko.com/checkout?account=u1", manageUrl = "https://customer-portal.paddle.com/cpl_1")
             .apply { signedIn.value = "reader@example.com"; confirmed = true }
         show(accounts, storeBuild = true, plans = true)
@@ -842,8 +842,7 @@ class AccountScreenTest {
         onNodeWithTag("account-subscribe-yearly").assertDoesNotExist()
         onNodeWithTag("account-manage").assertDoesNotExist()
         onNodeWithTag("account-buy-${StoreProducts.YEARLY}").assertDoesNotExist()
-        onNodeWithTag("account-plans-note").assertTextEquals("Sync is available to Idiomiko Sync subscribers. Your subscription is managed on the Idiomiko website.")
-        assertTrue(onNodeWithTag("account-plans-note").fetchSemanticsNode().config.contains(SemanticsActions.OnClick).not(), "the line is no link")
+        assertEquals(0, onAllNodesWithText("website", substring = true, ignoreCase = true).fetchSemanticsNodes().size, "nothing of the website")
         onNodeWithTag("account-plans").performScrollTo()
         save("ACCOUNT_SCREENSHOT", "-plans-phone")
     }
@@ -954,21 +953,24 @@ class AccountScreenTest {
         onNodeWithTag("subscription-needed").assertDoesNotExist()
     }
 
-    /** The phone apps say only that sync is for subscribers: no link, no button to subscribe. */
+    /** The App Store build leads to its own plans: no link to the website's checkout, nothing of the website. */
     @Test
-    fun thePhoneAppsSayOnlyThatSyncIsForSubscribers() = runDesktopComposeUiTest(width = 400, height = 900) {
-        val accounts = FakeAccounts(active = false).apply { signedIn.value = "reader@example.com"; confirmed = true }
+    fun theAppStoreBuildLeadsOnlyToItsPlans() = runDesktopComposeUiTest(width = 400, height = 900) {
+        val accounts = FakeAccounts(active = false, checkoutUrl = "https://idiomiko.com/checkout?account=u1").apply { signedIn.value = "reader@example.com"; confirmed = true }
         show(accounts, sync = FakeSync(refusal = AccountProblem.SUBSCRIPTION_REQUIRED), storeBuild = true)
         waitUntil(timeoutMillis = 5_000) { onAllNodesWithTag("account-sync-now").fetchSemanticsNodes().isNotEmpty() }
         onNodeWithTag("account-sync-now").performScrollTo().performClick()
         waitUntil(timeoutMillis = 5_000) { onAllNodesWithTag("subscription-needed").fetchSemanticsNodes().isNotEmpty() }
-        onNode(hasText("Sync is available to Idiomiko Sync subscribers. Your subscription is managed on the Idiomiko website.") and hasAnyAncestor(isDialog())).assertExists()
+        onNode(hasText("Sync is part of Idiomiko Sync", substring = true) and hasAnyAncestor(isDialog())).assertExists()
         onNodeWithTag("subscription-subscribe").assertDoesNotExist()
-        onNodeWithTag("subscription-plans").assertDoesNotExist()
+        onNodeWithTag("subscription-plans").assertExists()
         shot("ACCOUNT_SCREENSHOT", "-subscription-needed-phone")
-        onNodeWithText("OK").performClick()
+        onNodeWithText("Not now").performClick()
         onNodeWithTag("subscription-needed").assertDoesNotExist()
         onNodeWithText("Sync paused: needs a subscription").assertExists()
+        onNodeWithText("Sync is for Idiomiko Sync subscribers. Choose a plan on the Plans page to sync again.").assertExists()
+        assertEquals(0, onAllNodesWithText("website", substring = true, ignoreCase = true).fetchSemanticsNodes().size)
+        assertTrue(opened.isEmpty())
     }
 
     /** Where the store builds offer no plans, a refused sync says that sync is not part of the account yet and that the details went by email, and the sync card says the same. */

@@ -236,7 +236,6 @@ private fun SyncStatusPanel(state: AccountUiState, shown: SyncShown) {
         SyncShown.SYNCING -> tr("Syncing…") to (state.sync.progress?.let(::progressLine) ?: tr("Bringing your library up to date."))
         SyncShown.PAUSED -> when {
             !LocalPlansOffered.current -> syncUnavailableTitle() to syncUnavailableNote()
-            state.storeBuild -> tr("Sync paused: needs a subscription") to storeNote()
             else -> tr("Sync paused: needs a subscription") to tr("Sync is for Idiomiko Sync subscribers. Choose a plan on the Plans page to sync again.")
         }
         SyncShown.FAILED -> {
