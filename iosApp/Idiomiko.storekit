@@ -1,0 +1,85 @@
+{
+  "identifier" : "6E0C2F4A-8B1D-4C55-9A3E-2F7B1D9C4E10",
+  "nonRenewingSubscriptions" : [
+
+  ],
+  "products" : [
+
+  ],
+  "settings" : {
+    "_applicationInternalID" : "",
+    "_developerTeamID" : "",
+    "_failTransactionsEnabled" : false,
+    "_lastSynchronizedDate" : 0,
+    "_locale" : "en_US",
+    "_storefront" : "USA",
+    "_storeKitErrors" : [
+
+    ]
+  },
+  "subscriptionGroups" : [
+    {
+      "id" : "21500001",
+      "localizations" : [
+
+      ],
+      "name" : "Idiomiko Sync",
+      "subscriptions" : [
+        {
+          "adHocOffers" : [
+
+          ],
+          "codeOffers" : [
+
+          ],
+          "displayPrice" : "4.99",
+          "familyShareable" : false,
+          "groupNumber" : 1,
+          "internalID" : "6747000001",
+          "introductoryOffer" : null,
+          "localizations" : [
+            {
+              "description" : "Your library the same on all your devices, paid monthly",
+              "displayName" : "Idiomiko Sync Monthly",
+              "locale" : "en_US"
+            }
+          ],
+          "productID" : "idiomiko.sync.monthly",
+          "recurringSubscriptionPeriod" : "P1M",
+          "referenceName" : "Idiomiko Sync Monthly",
+          "subscriptionGroupID" : "21500001",
+          "type" : "RecurringSubscription"
+        },
+        {
+          "adHocOffers" : [
+
+          ],
+          "codeOffers" : [
+
+          ],
+          "displayPrice" : "39.99",
+          "familyShareable" : false,
+          "groupNumber" : 1,
+          "internalID" : "6747000002",
+          "introductoryOffer" : null,
+          "localizations" : [
+            {
+              "description" : "Your library the same on all your devices, paid yearly",
+              "displayName" : "Idiomiko Sync Yearly",
+              "locale" : "en_US"
+            }
+          ],
+          "productID" : "idiomiko.sync.yearly",
+          "recurringSubscriptionPeriod" : "P1Y",
+          "referenceName" : "Idiomiko Sync Yearly",
+          "subscriptionGroupID" : "21500001",
+          "type" : "RecurringSubscription"
+        }
+      ]
+    }
+  ],
+  "version" : {
+    "major" : 3,
+    "minor" : 0
+  }
+}
