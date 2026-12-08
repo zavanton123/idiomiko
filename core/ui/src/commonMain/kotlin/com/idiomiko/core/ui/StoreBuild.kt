@@ -20,3 +20,12 @@ val plansOffered: Boolean get() = !storeBuild || sellsInStore
 
 /** [plansOffered], for the screens to read and the tests to change. */
 val LocalPlansOffered = staticCompositionLocalOf { plansOffered }
+
+/**
+ * The plan source the account service gives a subscription bought in this build's store ("apple", "google"),
+ * which only that store can change or cancel; null outside the stores.
+ */
+expect val storePlanSource: String?
+
+/** [storePlanSource], for the screens to read and the tests to change. */
+val LocalStorePlanSource = staticCompositionLocalOf { storePlanSource }

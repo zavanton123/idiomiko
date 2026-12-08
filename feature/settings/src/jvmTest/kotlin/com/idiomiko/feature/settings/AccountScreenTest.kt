@@ -1,6 +1,7 @@
 package com.idiomiko.feature.settings
 
 import com.idiomiko.core.ui.LocalPlansOffered
+import com.idiomiko.core.ui.LocalStorePlanSource
 import com.idiomiko.core.ui.navigation.Route
 import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.ui.graphics.toAwtImage
@@ -184,7 +185,7 @@ class AccountScreenTest {
     private fun ComposeUiTest.show(
         accounts: FakeAccounts, sync: LibrarySync = FakeSync(), store: StorePurchases? = null, identity: IdentitySignIn? = null, knownWords: Int? = null,
         storeBuild: Boolean = false, requests: AccountRequests = AccountRequests(), overlay: InPlaceCheckout? = null, plans: Boolean = false,
-        plansOffered: Boolean = true,
+        plansOffered: Boolean = true, storeSource: String? = null,
     ): AccountViewModel {
         runner = SyncRunner(sync)
         val viewModel = AccountViewModel(
@@ -192,7 +193,7 @@ class AccountScreenTest {
             requests = requests, inPlaceCheckout = overlay,
         )
         setContent {
-            CompositionLocalProvider(LocalUriHandler provides object : UriHandler { override fun openUri(uri: String) { opened += uri } }, LocalPlansOffered provides plansOffered) {
+            CompositionLocalProvider(LocalUriHandler provides object : UriHandler { override fun openUri(uri: String) { opened += uri } }, LocalPlansOffered provides plansOffered, LocalStorePlanSource provides storeSource) {
                 IdiomikoTheme {
                     ProvideWindowWidth {
                         if (plans) PlansScreen(onNavigate = { navigated += it }, onBack = {}, viewModel = viewModel)
@@ -570,6 +571,30 @@ class AccountScreenTest {
         onNodeWithTag("account-plan-change").assertDoesNotExist()
         onNodeWithTag("account-plan-subscribe").assertDoesNotExist()
         save("ACCOUNT_SCREENSHOT", "-no-plans-monthly")
+    }
+
+    /** The App Store build changes only a subscription bought in the App Store: one bought on the website is said, without its page. */
+    @Test
+    fun theAppStoreBuildChangesOnlyItsOwnStoresSubscription() = runDesktopComposeUiTest(width = 400, height = 1400) {
+        val web = FakeAccounts(manageUrl = "https://gumroad.com/subscriptions/s1/manage", source = "gumroad", period = PlanPeriod.MONTHLY)
+            .apply { signedIn.value = "reader@example.com"; confirmed = true }
+        show(web, storeBuild = true, storeSource = "apple")
+        waitUntil(timeoutMillis = 5_000) { onAllNodesWithTag("account-plan").fetchSemanticsNodes().isNotEmpty() }
+        onNodeWithTag("account-plan-name").assertTextEquals("Idiomiko Sync, monthly")
+        onNodeWithText("Sync is active until 2027-01-31.").assertExists()
+        onNodeWithTag("account-plan-change").assertDoesNotExist()
+        onNodeWithTag("account-plan-subscribe").assertDoesNotExist()
+        assertTrue(opened.isEmpty())
+    }
+
+    @Test
+    fun theAppStoreBuildChangesASubscriptionBoughtThereInTheAppStore() = runDesktopComposeUiTest(width = 400, height = 1400) {
+        val apple = FakeAccounts(manageUrl = "https://apps.apple.com/account/subscriptions", source = "apple", period = PlanPeriod.YEARLY)
+            .apply { signedIn.value = "reader@example.com"; confirmed = true }
+        show(apple, storeBuild = true, storeSource = "apple")
+        waitUntil(timeoutMillis = 5_000) { onAllNodesWithTag("account-plan-change").fetchSemanticsNodes().isNotEmpty() }
+        onNodeWithTag("account-plan-change").performClick()
+        assertEquals(listOf("https://apps.apple.com/account/subscriptions"), opened)
     }
 
     @Test

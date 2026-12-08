@@ -45,6 +45,7 @@ import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import com.idiomiko.core.domain.account.AccountInfo
 import com.idiomiko.core.ui.LocalPlansOffered
+import com.idiomiko.core.ui.LocalStorePlanSource
 import com.idiomiko.core.ui.components.AppIcons
 import com.idiomiko.core.ui.components.AppSpinner
 import com.idiomiko.core.ui.components.ButtonTone
@@ -141,7 +142,9 @@ private fun ProfileCard(state: AccountUiState, actions: AccountViewModel?, onOpe
 /**
  * The account's plan under the profile: Free with the way to subscribe, or the subscription with the way to change it
  * where it was bought. Subscribing is the website's checkout, but in the store builds, whose stores sell on the Plans
- * page; a subscription with nowhere to change it, and sync given at no cost, lead to the Plans page or nowhere.
+ * page; a subscription with nowhere to change it, and sync given at no cost, lead to the Plans page or nowhere. A store
+ * build changes only a subscription bought in its own store: one bought elsewhere is said, with no way to the
+ * place that sold it.
  */
 @Composable
 private fun CurrentPlan(state: AccountUiState, plan: Plan, actions: AccountViewModel?, onOpenPlans: () -> Unit, plansOffered: Boolean) {
@@ -165,6 +168,7 @@ private fun CurrentPlan(state: AccountUiState, plan: Plan, actions: AccountViewM
             )
         })
         given -> null
+        state.storeBuild && plan.source != LocalStorePlanSource.current -> null
         else -> ({
             SecondaryButton(
                 tr("Change subscription"),
