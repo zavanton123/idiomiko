@@ -575,6 +575,15 @@ class FlashcardsScreenTest {
         assertEquals(2, again.state.value.counts.total)
     }
 
+    /** A lesson with no word being learned has no card to go over: it is done at once, and says so. */
+    @Test
+    fun aLessonWithoutWordsBeingLearnedIsDoneAtOnce() = runDesktopComposeUiTest(width = 1586, height = 1000) {
+        val viewModel = show(overLesson = true, waitForCard = false, lesson = { emptyList() })
+        waitUntil(timeoutMillis = 5_000) { viewModel.state.value.lessonDone }
+        assertEquals(null, viewModel.state.value.card)
+        onNodeWithText("No cards for this lesson's words").assertExists()
+    }
+
     private fun ComposeUiTest.answerShown(rating: String) {
         onNodeWithTag("flashcards-keys").performKeyInput { pressKey(Key.Spacebar) }
         waitUntil(timeoutMillis = 5_000) { onAllNodesWithTag("answer-$rating").fetchSemanticsNodes().isNotEmpty() }
