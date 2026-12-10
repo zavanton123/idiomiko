@@ -15,6 +15,10 @@ on:
       version:
         description: Version the build carries (for example 0.36.0); a tag's own version when left empty
         required: false
+      runner:
+        description: GitHub's Mac to build on, when macos-latest has no capacity (for example macos-15-intel)
+        required: false
+        default: macos-latest
 
 permissions:
   contents: read
@@ -27,7 +31,7 @@ jobs:
   testflight:
     name: iOS to TestFlight
     if: ${{ github.event_name == 'workflow_dispatch' || startsWith(github.event.release.tag_name, 'v') }}
-    runs-on: macos-latest
+    runs-on: ${{ inputs.runner || 'macos-latest' }}
     env:
       REF: ${{ github.event.release.tag_name || inputs.ref }}
       VERSION_INPUT: ${{ inputs.version }}
