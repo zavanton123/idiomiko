@@ -950,6 +950,10 @@ class ReadingHoverTest {
         rule.setContent { ReadingScreen(bookId = 1, initialPage = null, onNavigate = {}, onHome = {}, onCourse = {}, viewModel = vm) }
         rule.waitUntil(5_000) { rule.onAllNodesWithTag("stage-chain").fetchSemanticsNodes().isNotEmpty() }
 
+        // With every word known there is no quiz to take and no card to answer.
+        vm.selectStage(ReadingStage.QUIZ)
+        rule.waitUntil(5_000) { vm.state.value.stage == ReadingStage.QUIZ }
+        rule.waitUntil(5_000) { runCatching { rule.onNodeWithTag("check-stage").assertIsEnabled() }.isSuccess }
         vm.selectStage(ReadingStage.FLASHCARDS)
         rule.waitUntil(5_000) { vm.state.value.stage == ReadingStage.FLASHCARDS }
         rule.waitUntil(5_000) { runCatching { rule.onNodeWithTag("check-stage").assertIsEnabled() }.isSuccess }

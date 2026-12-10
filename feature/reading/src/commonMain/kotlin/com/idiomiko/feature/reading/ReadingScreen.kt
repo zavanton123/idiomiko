@@ -1237,14 +1237,16 @@ private fun stageCheck(state: ReadingUiState, stage: ReadingStage, onCheck: () -
 
 /**
  * Why [state]'s stage cannot be checked yet, or null when it can: the flashcards wait for every card
- * due to be answered, the quiz for the page's practice to reach its result. A stage checked already stays checkable.
+ * due to be answered, the quiz for the page's practice to reach its result. A page with no word being learned has
+ * neither a quiz nor cards, so nothing to wait for. A stage checked already stays checkable.
  */
 @Composable
 private fun stageWaitsFor(state: ReadingUiState): String? {
     if (state.stage in state.stages) return null
+    val learning = state.page.words.any { it.status.isLearning && it.termId != null }
     return when (state.stage) {
-        ReadingStage.FLASHCARDS -> tr("Answer all the flashcards first").takeIf { state.lessonCardsDonePage != state.pageNumber && state.page.words.any { it.status.isLearning && it.termId != null } }
-        ReadingStage.QUIZ -> tr("Finish the quiz first").takeIf { !state.quizFinished }
+        ReadingStage.FLASHCARDS -> tr("Answer all the flashcards first").takeIf { learning && state.lessonCardsDonePage != state.pageNumber }
+        ReadingStage.QUIZ -> tr("Finish the quiz first").takeIf { learning && !state.quizFinished }
         else -> null
     }
 }
