@@ -187,4 +187,22 @@ afterEvaluate {
             }
         }
     }
+    // Given a Developer ID (release builds on CI), the app is signed with it for Apple's notarization, inside out
+    // (macos/sign-app.sh); otherwise it keeps the ad-hoc seal above.
+    val macSignIdentity = providers.environmentVariable("IDIOMIKO_MAC_SIGN_IDENTITY").orNull
+    if (isMacHost && !macSignIdentity.isNullOrBlank()) {
+        val signScript = project.file("macos/sign-app.sh")
+        val keychain = providers.environmentVariable("IDIOMIKO_MAC_KEYCHAIN").orNull.orEmpty()
+        tasks.withType<AbstractJPackageTask>().matching { it.name.startsWith("create") && it.name.endsWith("Distributable") }.configureEach {
+            val images = destinationDir
+            // An image built unsigned (or by another identity) is not up to date for this one.
+            inputs.property("macSignIdentity", macSignIdentity)
+            inputs.file(signScript)
+            doLast {
+                val app = images.get().asFile.listFiles().orEmpty().single { it.name.endsWith(".app") }
+                val command = listOf("bash", signScript.absolutePath, app.absolutePath, macSignIdentity, keychain)
+                check(ProcessBuilder(command).inheritIO().start().waitFor() == 0) { "Signing ${app.name} failed" }
+            }
+        }
+    }
 }
