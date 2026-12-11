@@ -72,14 +72,28 @@ internal fun nonWordTokens(text: String, start: Int, end: Int, splitChars: Strin
 
 /**
  * Whether the character at [i] is one of [splitChars] that ends a sentence there: not one between two digits, as the
- * point of 38.000 or 2.5 is, nor the ¡ before a word, which opens in Spanish and closes after a word in Amharic.
+ * point of 38.000 or 2.5 is, nor the one of an ordinal, nor the ¡ before a word, which opens in Spanish and closes
+ * after a word in Amharic.
  */
 internal fun endsSentenceAt(text: String, i: Int, splitChars: String): Boolean {
     if (text[i] !in splitChars) return false
     val after = text.getOrNull(i + 1) ?: return true
     if (text[i] == '¡') return !after.isLetterOrDigit() && after !in "¿¡"
-    return !(after.isDigit() && text.getOrNull(i - 1)?.isDigit() == true)
+    if (text.getOrNull(i - 1)?.isDigit() != true) return true
+    return !after.isDigit() && !(text[i] == '.' && isOrdinalAt(text, i))
 }
+
+/**
+ * Whether the point at [i], after a number, writes it as an ordinal, as Latvian, Czech or German do (1940. gadā,
+ * vom 16. bis zum Ende): the word after it goes on in lowercase. Georgian has no capitals to begin a sentence with.
+ */
+private fun isOrdinalAt(text: String, i: Int): Boolean {
+    var next = i + 1
+    while (next < text.length && text[next].isWhitespace()) next++
+    return next > i + 1 && next < text.length && text[next].isLowerCase() && text[next] !in GEORGIAN
+}
+
+private val GEORGIAN = '\u10D0'..'\u10FF'
 
 /** Marks that only ever open: what they enclose comes after them. */
 private const val OPENING_MARKS = "¿¡„‚([{「『（［【〈《〔"
@@ -95,7 +109,8 @@ private const val AFTER_CLOSING = ",.;:!?)]}،؛、。"
 /**
  * Whether the mark at [i], after the end of a sentence, opens the next one. A quote that can do either opens when a
  * space parts it from the sentence before and none from what follows, the French « having one on both sides; Chinese,
- * written without spaces, opens with “ and closes with ”. A dash after a space begins what follows it.
+ * written without spaces, opens with “ and closes with ”. A dash after a space begins what follows it, and so does a
+ * number, its currency before it.
  */
 private fun opensSentenceAt(text: String, i: Int): Boolean {
     val mark = text[i]
@@ -109,6 +124,6 @@ private fun opensSentenceAt(text: String, i: Int): Boolean {
             before.isWhitespace() -> !after.isWhitespace() || mark in "«‹"
             else -> mark in "“‘" && before in "。！？：”’" && !after.isWhitespace()
         }
-        else -> false
+        else -> before.isWhitespace() && (mark.isDigit() || mark.category == CharCategory.CURRENCY_SYMBOL && after.isDigit())
     }
 }

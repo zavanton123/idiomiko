@@ -6,8 +6,8 @@ import com.idiomiko.core.domain.model.ZWS_STRING
 import kotlin.test.Test
 import kotlin.test.assertEquals
 
-/** What opens a sentence (« “ ¿ ( —) belongs to it, not to the sentence before. */
-class OpeningMarksTest {
+/** What opens a sentence (« “ ¿ ( — or a number) belongs to it, not to the sentence before. */
+class SentenceStartsTest {
 
     private fun assertSentences(language: String, vararg sentences: String, separator: String = " ") {
         val text = sentences.joinToString(separator)
@@ -58,6 +58,24 @@ class OpeningMarksTest {
     @Test
     fun aNumberAfterTheOpeningMarkStaysWithIt() {
         assertSentences("Spanish", "Pagó la cuenta.", "«3 euros», dijo.")
+    }
+
+    @Test
+    fun aNumberBeginsItsSentence() {
+        assertSentences("Basque", "Egun on, ni aktorea naiz.", "25 urte daramatzat lanean.")
+        assertSentences("Uzbek", "U javob topdi.", "1868-yilda u keldi.")
+        assertSentences("English", "It was cheap.", "£90 was the price.", "1,500 people came.", "Then they left.")
+        assertSentences("English", "He was born in 1975.", "50 years passed.")
+        assertSentences("Dutch", "Hij lachte altijd.”", "2 jaar lang werkte hij.")
+        assertSentences("Bengali", "সে এসেছিল।", "২০০৯ সালের আগে আমি এখানে ছিলাম।")
+    }
+
+    @Test
+    fun anOrdinalStaysInItsSentence() {
+        assertSentences("Latvian", "Viņš dzimis 1940. gadā Rīgā.", "1991. gadā viņš atgriezās.")
+        assertSentences("Czech", "Přišel 9. července.", "Bylo to na přelomu 18. a 19. století.")
+        assertSentences("German", "Das war vom 16. bis zum Ende des Monats.", "Es endete 1999.", "Dann kam er.")
+        assertSentences("Georgian", "ის დაიბადა 1968.", "შემდეგ წავიდა.")
     }
 
     @Test
