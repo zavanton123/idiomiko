@@ -125,10 +125,29 @@ target under Rosetta.
 
 ## Releases
 
-Publishing a GitHub release runs `.github/workflows/release.yml`, which builds a release APK
-on Linux and a macOS DMG on an Apple Silicon runner and attaches both to the release. The
-workflow can also be started by hand from the Actions tab for an existing tag.
+The tag of a published GitHub release says who gets it (`.github/scripts/release_kind.sh`):
 
+| | Beta, `v0.37.0-beta.1` | Release, `v0.37.0` | Data, `courses-v1` |
+|---|---|---|---|
+| Firebase App Distribution | yes | yes | |
+| TestFlight's public link | yes | yes | |
+| App Store, once approved | | yes | |
+| Desktop apps, web app, the website, desktop updates | | yes | |
+
+```bash
+gh release create v0.37.0-beta.1 --prerelease --notes "What to try"    # testers only
+gh release create v0.37.0 --notes-file notes.md                        # everyone
+```
+
+Number the betas up (`-beta.2`, …) and publish the release from the commit of the last good one. Do not turn a beta
+into a release by unticking its pre-release mark: that builds nothing. The stores take their "What's new" from the notes'
+`## What's new` section, leaving out the lines about other platforms; a beta's notes need no headings.
+
+`.github/workflows/release.yml` builds the apps and attaches them to the release;
+`.github/workflows/appstore.yml` does the iPhone app. Both can also be started by hand from the Actions tab.
+
+- On iOS every beta of 0.37.0 is version 0.37.0 with a higher build number, as Apple allows numbers only. Outside
+  testers get a build after Apple's beta review.
 - The tag gives the version: `v0.1.0` produces `Idiomiko-0.1.0.apk` with the workflow
   run number as the Android version code. macOS installers need a major version of at least
   1, so tags below `1.0.0` are packaged as `1.0.0` inside the DMG; the file name keeps the
@@ -137,10 +156,8 @@ workflow can also be started by hand from the Actions tab for an existing tag.
   (the keystore file encoded with `base64`), `ANDROID_KEYSTORE_PASSWORD`, `ANDROID_KEY_ALIAS`
   and `ANDROID_KEY_PASSWORD`. Without them the APK is signed with the debug key, which
   installs fine but cannot update an app signed with another key.
-- The DMG is neither signed nor notarized, so macOS asks for confirmation on first launch.
-- Only `vX.Y.Z` tags build the apps. Data releases (`courses-v1`, `freedict-v1`, …) carry data
-  files alone; publishing one runs a job that marks the newest app release as GitHub's latest
-  again, since the app's updates and the README's links read the app releases.
+- Data releases (`courses-v1`, `freedict-v1`, …) carry data files alone. Publishing one, or a beta, runs a job
+  that marks the newest app release as GitHub's latest again, since the website and the README's links read that.
 - The packaged desktop app gets the tag's version as `-Didiomiko.version`, which its updates compare.
 
 ### Desktop updates

@@ -31,12 +31,33 @@ env:
   JBR_JDK: 21.0.10
   JBR_BUILD: b1163.110
 
-# Data releases (courses-v1, freedict-v1, ...) only carry data files, so the apps are built for app tags (vX.Y.Z) alone,
-# and a data release hands the "latest" mark back to the newest app release, which the app's updates and the README link to.
+# What is published is told by the tag (release_kind.sh). A release (vX.Y.Z) is built for every platform.
+# A beta (vX.Y.Z-beta.1) is for testers: only the Android app is built, for Firebase App Distribution
+# (appstore.yml sends the iPhone app to TestFlight). Data releases (courses-v1, freedict-v1, ...) only carry data files.
+# The last two hand the "latest" mark back to the newest release, which the app's updates and the README link to.
 jobs:
+  kind:
+    name: Release, beta or data
+    runs-on: ubuntu-latest
+    outputs:
+      kind: ${{ steps.kind.outputs.kind }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - id: kind
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          prerelease=$(gh release view "$RELEASE_TAG" --repo "$GITHUB_REPOSITORY" --json isPrerelease -q .isPrerelease)
+          kind=$(bash .github/scripts/release_kind.sh "$RELEASE_TAG" "$prerelease")
+          echo "$RELEASE_TAG: $kind"
+          echo "kind=$kind" >> "$GITHUB_OUTPUT"
+
   android:
     name: Android APK and App Bundle
-    if: ${{ startsWith(github.event.release.tag_name || inputs.tag, 'v') }}
+    needs: kind
+    if: ${{ needs.kind.outputs.kind != 'data' }}
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -102,7 +123,8 @@ jobs:
   # runner, with their own JetBrains Runtime. They are separate jobs so neither waits for the other to be attached.
   macos:
     name: macOS DMG (Apple silicon)
-    if: ${{ startsWith(github.event.release.tag_name || inputs.tag, 'v') }}
+    needs: kind
+    if: ${{ needs.kind.outputs.kind == 'release' }}
     runs-on: macos-latest
     env:
       # The Developer ID that signs the app and DMG, and the App Store Connect key Apple's notarization takes.
@@ -160,7 +182,8 @@ jobs:
 
   macos-intel:
     name: macOS DMG (Intel)
-    if: ${{ startsWith(github.event.release.tag_name || inputs.tag, 'v') }}
+    needs: kind
+    if: ${{ needs.kind.outputs.kind == 'release' }}
     runs-on: macos-15-intel
     env:
       # The Developer ID that signs the app and DMG, and the App Store Connect key Apple's notarization takes.
@@ -219,7 +242,8 @@ jobs:
   # Unsigned, as the project has no Apple team: AltStore or Sideloadly sign it with the installer's own Apple ID.
   ios:
     name: iOS IPA (unsigned)
-    if: ${{ startsWith(github.event.release.tag_name || inputs.tag, 'v') }}
+    needs: kind
+    if: ${{ needs.kind.outputs.kind == 'release' }}
     runs-on: macos-latest
     steps:
       - uses: actions/checkout@v4
@@ -254,7 +278,8 @@ jobs:
 
   windows:
     name: Windows MSI
-    if: ${{ startsWith(github.event.release.tag_name || inputs.tag, 'v') }}
+    needs: kind
+    if: ${{ needs.kind.outputs.kind == 'release' }}
     runs-on: windows-latest
     defaults:
       run:
@@ -292,7 +317,8 @@ jobs:
 
   linux:
     name: Linux DEB, RPM and tarball
-    if: ${{ startsWith(github.event.release.tag_name || inputs.tag, 'v') }}
+    needs: kind
+    if: ${{ needs.kind.outputs.kind == 'release' }}
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -335,7 +361,8 @@ jobs:
 
   web:
     name: Web app
-    if: ${{ startsWith(github.event.release.tag_name || inputs.tag, 'v') }}
+    needs: kind
+    if: ${{ needs.kind.outputs.kind == 'release' }}
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -365,11 +392,18 @@ jobs:
 
   keep-app-latest:
     name: Keep the newest app release marked latest
-    if: ${{ !startsWith(github.event.release.tag_name || inputs.tag, 'v') }}
+    needs: kind
+    if: ${{ needs.kind.outputs.kind != 'release' && !inputs.dry_run }}
     runs-on: ubuntu-latest
     permissions:
       contents: write
     steps:
+      # A beta published without the mark would be offered to everyone as the latest release.
+      - name: Mark a beta as a pre-release
+        if: ${{ needs.kind.outputs.kind == 'beta' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release edit "$RELEASE_TAG" --repo "$GITHUB_REPOSITORY" --prerelease
       - name: Mark the newest vX.Y.Z release as latest
         env:
           GH_TOKEN: ${{ github.token }}

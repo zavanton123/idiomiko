@@ -1,9 +1,9 @@
 name: App Store
 
-# Signs the iOS app for the App Store and uploads it to App Store Connect, where it lands in TestFlight.
-# For every app release (vX.Y.Z) the build then goes to App Review as the next App Store version, with the
-# release notes as "What's New", and is released as soon as Apple approves it. By hand it builds any branch,
-# tag or commit for TestFlight, and submits it for review only when asked to.
+# Signs the iOS app for the App Store and uploads it to App Store Connect. Every app release's build goes to the
+# TestFlight testers who joined by the public link; a beta (vX.Y.Z-beta.1) goes no further. A release (vX.Y.Z) also
+# goes to App Review as the next App Store version, with the release notes as "What's New", and is released as soon
+# as Apple approves it. By hand it builds any branch, tag or commit, and does the rest only when asked to.
 on:
   release:
     types: [published]
@@ -16,6 +16,10 @@ on:
       version:
         description: Version the build carries (for example 0.36.0); a tag's own version when left empty
         required: false
+      testers:
+        description: Also give the build to the TestFlight testers who joined by the public link
+        type: boolean
+        default: false
       submit:
         description: Also submit the build for App Review as the next App Store version
         type: boolean
@@ -33,9 +37,29 @@ env:
   IDIOMIKO_ANALYTICS_SITE: ${{ vars.ANALYTICS_SITE }}
 
 jobs:
+  kind:
+    name: Release, beta or data
+    runs-on: ubuntu-latest
+    outputs:
+      kind: ${{ steps.kind.outputs.kind }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - id: kind
+        env:
+          EVENT: ${{ github.event_name }}
+          TAG: ${{ github.event.release.tag_name }}
+          PRERELEASE: ${{ github.event.release.prerelease }}
+        run: |
+          if [ "$EVENT" = release ]; then kind=$(bash .github/scripts/release_kind.sh "$TAG" "$PRERELEASE"); else kind=manual; fi
+          echo "$kind"
+          echo "kind=$kind" >> "$GITHUB_OUTPUT"
+
   testflight:
     name: iOS to TestFlight
-    if: ${{ github.event_name == 'workflow_dispatch' || startsWith(github.event.release.tag_name, 'v') }}
+    needs: kind
+    if: ${{ needs.kind.outputs.kind != 'data' }}
     runs-on: ${{ inputs.runner || 'macos-latest' }}
     outputs:
       version: ${{ steps.version.outputs.version }}
@@ -73,7 +97,9 @@ jobs:
       - name: Version
         id: version
         run: |
+          # App Store versions are numbers only: 0.37.0-beta.1 and -beta.2 are builds of 0.37.0.
           VERSION="${VERSION_INPUT:-${REF#v}}"
+          VERSION="${VERSION%%-*}"
           [[ "$VERSION" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]] || { echo "Not a version: $VERSION (give the version input)"; exit 1; }
           echo "VERSION=$VERSION" >> "$GITHUB_ENV"
           echo "version=$VERSION" >> "$GITHUB_OUTPUT"
@@ -159,10 +185,45 @@ jobs:
           security delete-keychain "$RUNNER_TEMP/signing.keychain-db" || true
           rm -f "$RUNNER_TEMP/AuthKey.p8" "$HOME/Library/MobileDevice/Provisioning Profiles/idiomiko-app-store.mobileprovision"
 
+  testers:
+    name: Give to the TestFlight testers
+    needs: [kind, testflight]
+    if: ${{ needs.kind.outputs.kind != 'manual' || inputs.testers }}
+    runs-on: ubuntu-latest
+    # App Store Connect usually processes a build in 5 to 30 minutes; the script gives up after 90.
+    timeout-minutes: 100
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Release notes
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RELEASE_BODY: ${{ github.event.release.body }}
+          TAG: ${{ github.event.release.tag_name || inputs.ref }}
+        run: |
+          if [ -n "$RELEASE_BODY" ]; then
+            printf '%s\n' "$RELEASE_BODY" > "$RUNNER_TEMP/notes.md"
+          else
+            gh release view "$TAG" --repo "$GITHUB_REPOSITORY" --json body -q .body > "$RUNNER_TEMP/notes.md" || : > "$RUNNER_TEMP/notes.md"
+          fi
+      - name: Add to the testers' group
+        env:
+          API_KEY_BASE64: ${{ secrets.APP_STORE_CONNECT_API_KEY_BASE64 }}
+          KEY_ID: ${{ secrets.APP_STORE_CONNECT_KEY_ID }}
+          ISSUER_ID: ${{ secrets.APP_STORE_CONNECT_ISSUER_ID }}
+          VERSION: ${{ needs.testflight.outputs.version }}
+          BUILD_NUMBER: ${{ github.run_number }}
+        run: |
+          KEY_PATH="$RUNNER_TEMP/AuthKey.p8"
+          trap 'rm -f "$KEY_PATH"' EXIT
+          echo "$API_KEY_BASE64" | base64 --decode > "$KEY_PATH"
+          KEY_PATH="$KEY_PATH" NOTES_FILE="$RUNNER_TEMP/notes.md" python3 .github/scripts/testflight_share.py
+
   submit:
     name: Submit to App Review
-    needs: testflight
-    if: ${{ github.event_name == 'release' || inputs.submit }}
+    needs: [kind, testflight]
+    if: ${{ needs.kind.outputs.kind == 'release' || inputs.submit }}
     runs-on: ubuntu-latest
     # App Store Connect usually processes a build in 5 to 30 minutes; the script gives up after 90.
     timeout-minutes: 100
