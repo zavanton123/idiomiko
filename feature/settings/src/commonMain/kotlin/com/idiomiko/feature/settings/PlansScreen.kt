@@ -78,7 +78,7 @@ private fun PlansContent(state: AccountUiState, actions: AccountViewModel, onNav
             PrimaryButton(tr("Sign in"), onClick = { onNavigate(Route.Account) })
         }
         // A subscription belongs to an account whose email is confirmed.
-        state.unconfirmed -> AccountPart(null, null, Modifier.testTag("plans-confirm-email")) { ConfirmEmail(state, actions) }
+        state.unconfirmed -> ConfirmEmailCard(state, actions)
         else -> PlansCard(state, actions)
     }
 }

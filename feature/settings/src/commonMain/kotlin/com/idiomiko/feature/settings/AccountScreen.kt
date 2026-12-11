@@ -29,9 +29,7 @@ import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.compose.LifecycleEventEffect
-import androidx.lifecycle.compose.LocalLifecycleOwner
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
-import androidx.lifecycle.repeatOnLifecycle
 import com.idiomiko.core.domain.account.AccountProblem
 import com.idiomiko.core.domain.account.PlanPeriod
 import com.idiomiko.core.domain.account.StoreProduct
@@ -119,8 +117,8 @@ internal fun AccountPageEffects(state: AccountUiState, viewModel: AccountViewMod
 @Composable
 internal fun AccountContent(state: AccountUiState, actions: AccountViewModel?, onBack: () -> Unit, onOpenPlans: () -> Unit = {}) {
     ScreenHeader(tr("Account"), null)
-    // Signed out, a problem is said in the form, beside the fields it is about.
-    if (!state.signedOut) state.problem?.let { ProblemNotice(it, state.problemText) }
+    // Signed out or confirming the email, a problem is said in the form, beside the fields it is about.
+    if (!state.signedOut && !state.unconfirmed) state.problem?.let { ProblemNotice(it, state.problemText) }
     when {
         !state.available -> NotSetUpCard()
         state.signedOut -> SignedOutCard(state, actions)
@@ -232,26 +230,6 @@ internal fun planText(state: AccountUiState): String? {
 /** The plan's source when the service lets the account sync without paying. */
 internal const val FREE_SOURCE = "free"
 
-/**
- * All an account can do until its email is confirmed: opening the link in the email, on any device, which is
- * noticed here while the page is looked at, or typing the email's code.
- */
-@Composable
-internal fun ConfirmEmail(state: AccountUiState, actions: AccountViewModel?) {
-    var code by rememberSaveable { mutableStateOf("") }
-    val lifecycle = LocalLifecycleOwner.current.lifecycle
-    LaunchedEffect(actions, lifecycle) { lifecycle.repeatOnLifecycle(Lifecycle.State.RESUMED) { actions?.awaitConfirmation() } }
-    val message = tr("Press the button in the email we sent to {0}, or enter its code here. Then you can sync. Accounts not confirmed within 7 days are deleted.", state.signedIn.orEmpty())
-    Notice(tr("Confirm your email"), message = message, icon = Icons.Default.Warning, tint = MaterialTheme.colorScheme.tertiary) {
-        // The code and its button on one line, asking again below: a phone has no room for all three.
-        Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(AppSpacing.m)) {
-            AppTextField(code, { code = it }, Modifier.widthIn(max = CODE_FIELD_WIDTH).testTag("confirm-code"), placeholder = { Text("123456") }, singleLine = true, keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Number))
-            PrimaryButton(tr("Confirm"), onClick = { actions?.confirm(code) }, enabled = code.isNotBlank() && state.busy == null, loading = state.busy == AccountTask.CONFIRMING)
-        }
-        QuietButton(tr("Send a new email"), onClick = { actions?.sendCode() }, enabled = state.busy == null)
-    }
-}
-
 /** Asked when a sync found another library in the account: only the reader can choose to combine them. */
 @Composable
 private fun CombineQuestion(state: AccountUiState, actions: AccountViewModel?) {
@@ -316,6 +294,3 @@ internal val PAGE_WIDTH = AppSizes.contentWidth
 
 /** The sign-in, the account card's place, shown while this device has an account service and is signed in to none. */
 internal val AccountUiState.signedOut: Boolean get() = available && signedIn == null
-
-/** Wide enough for a six-digit code. */
-private val CODE_FIELD_WIDTH = 160.dp

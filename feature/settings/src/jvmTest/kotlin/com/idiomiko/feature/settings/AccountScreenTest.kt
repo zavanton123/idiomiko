@@ -515,12 +515,13 @@ class AccountScreenTest {
         onNodeWithTag("account-password").performTextClearance()
         onNodeWithTag("account-password").performTextInput("correct horse")
         onNodeWithTag("account-submit").performClick()
-        waitUntil(timeoutMillis = 5_000) { onAllNodesWithTag("account-card").fetchSemanticsNodes().isNotEmpty() }
+        waitUntil(timeoutMillis = 5_000) { onAllNodesWithTag("confirm-email-card").fetchSemanticsNodes().isNotEmpty() }
         // The plans have a page of their own.
         onNodeWithTag("account-plans").assertDoesNotExist()
         onNodeWithText("Pixel 9").assertDoesNotExist()
 
         // The email is not confirmed yet, so the account offers nothing else: a wrong code says so, the right one confirms it.
+        onNodeWithTag("account-card").assertDoesNotExist()
         onNodeWithTag("account-sync-card").assertDoesNotExist()
         onNodeWithTag("account-plan").assertDoesNotExist()
         onNodeWithTag("account-change-photo").assertDoesNotExist()
@@ -545,7 +546,7 @@ class AccountScreenTest {
         val accounts = FakeAccounts().apply { confirmed = false; signedIn.value = "reader@example.com" }
         show(accounts)
         waitUntil(timeoutMillis = 5_000) { onAllNodesWithTag("confirm-code").fetchSemanticsNodes().isNotEmpty() }
-        onNodeWithText("reader@example.com, or enter its code here", substring = true).assertExists()
+        onNodeWithText("We sent an email to reader@example.com.", substring = true).assertExists()
         accounts.confirmed = true
         waitUntil(timeoutMillis = 15_000) { onAllNodesWithText("Your email is confirmed").fetchSemanticsNodes().isNotEmpty() }
         onNodeWithTag("confirm-code").assertDoesNotExist()
