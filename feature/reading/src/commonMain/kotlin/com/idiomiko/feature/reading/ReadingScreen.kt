@@ -314,7 +314,7 @@ fun ReadingScreen(
     val speaker = rememberSpeaker(koinInject(), koinInject(), koinInject<SentenceAudio>())
     // The sentence reading stopped on outlives leaving the screen (for the examples, say), so play goes on from it.
     var readingPlace by rememberSaveable { mutableStateOf(-1) }
-    val continuous = remember(speaker) { ContinuousReading(speaker, readingPlace.takeIf { it >= 0 }) }
+    val continuous = remember(speaker) { ContinuousReading(speaker, scope, readingPlace.takeIf { it >= 0 }) }
     LaunchedEffect(continuous) { snapshotFlow { continuous.currentIndex }.collect { readingPlace = it ?: -1 } }
 
     // Without the learning levels shown, level 1's key is Learning's, which keeps a word already being learned at its level.
@@ -739,6 +739,7 @@ private fun ReadingBody(
     LaunchedEffect(speaker, playlistPlayer) { speaker.playing.collect { if (it != null && playlistPlayer?.state?.value?.isPlaying == true) playlistPlayer.pause() } }
     SideEffect {
         continuous.autoPause = state.settings.autoPause
+        continuous.sentencePause = state.settings.sentencePauseMillis.toLong()
         // Reading aloud ends with the page, a lesson of its own.
         continuous.turnPage = { false }
     }

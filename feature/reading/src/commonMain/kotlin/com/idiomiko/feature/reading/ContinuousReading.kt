@@ -5,16 +5,20 @@ import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
 import com.idiomiko.core.ui.audio.Speaker
+import kotlinx.coroutines.CoroutineScope
+import kotlinx.coroutines.Job
+import kotlinx.coroutines.delay
+import kotlinx.coroutines.launch
 
 /**
- * Reads the page aloud sentence after sentence, turning to the next page at the end of one.
- * With [autoPause] it stops after each sentence and stays on it; the next [play] moves on to the
- * following one. [currentIndex] is the sentence being read, or the one it stopped on. Sentences
+ * Reads the page aloud sentence after sentence, with [sentencePause] of silence between them, turning
+ * to the next page at the end of one. With [autoPause] it stops after each sentence and stays on it;
+ * the next [play] moves on to the following one. [currentIndex] is the sentence being read, or the one it stopped on. Sentences
  * are known by their place on the page, since the same text can occur twice; the speaker, which
  * knows texts only, is given [current].
  */
 @Stable
-class ContinuousReading(private val speaker: Speaker, initialIndex: Int? = null) {
+class ContinuousReading(private val speaker: Speaker, private val scope: CoroutineScope, initialIndex: Int? = null) {
     var active: Boolean by mutableStateOf(false)
         private set
 
@@ -30,6 +34,9 @@ class ContinuousReading(private val speaker: Speaker, initialIndex: Int? = null)
     val current: String? get() = currentIndex?.let { sentences.getOrNull(it) }
 
     var autoPause: Boolean = false
+
+    /** The silence between one sentence and the next, in milliseconds. */
+    var sentencePause: Long = 0
 
     /** False without a voice for the language: a sentence said by none ends at once, so reading would run through the text. */
     var canSpeak: Boolean = true
@@ -54,6 +61,9 @@ class ContinuousReading(private val speaker: Speaker, initialIndex: Int? = null)
 
     /** Set while the current sentence is one played with its own button, which [play] resumes without reading on. */
     private var readingAlone = false
+
+    /** The silence after the current sentence, before the next one is read; reading counts as going on meanwhile. */
+    private var gap: Job? = null
 
     fun setPage(sentences: List<String>, languageCode: String?) {
         val changed = sentences != this.sentences
@@ -152,7 +162,8 @@ class ContinuousReading(private val speaker: Speaker, initialIndex: Int? = null)
     fun pause() {
         active = false
         readNewPage = false
-        if (!speaker.pause()) speaker.stop()
+        // In the silence between sentences the current one was heard to the end, so play goes on with the next.
+        if (endGap()) moveOnPlay = true else if (!speaker.pause()) speaker.stop()
     }
 
     /**
@@ -195,6 +206,7 @@ class ContinuousReading(private val speaker: Speaker, initialIndex: Int? = null)
         if (active && !readNewPage && playing != null && playing != current) {
             active = false
             readNewPage = false
+            if (endGap()) moveOnPlay = true
         }
     }
 
@@ -203,6 +215,7 @@ class ContinuousReading(private val speaker: Speaker, initialIndex: Int? = null)
             stopReading()
             return
         }
+        endGap()
         moveOnPlay = false
         readingAlone = false
         active = true
@@ -218,6 +231,11 @@ class ContinuousReading(private val speaker: Speaker, initialIndex: Int? = null)
             next in sentences.indices && autoPause -> {
                 active = false
                 moveOnPlay = true
+            }
+            next in sentences.indices && sentencePause > 0 -> gap = scope.launch {
+                delay(sentencePause)
+                gap = null
+                if (active && currentIndex == index) read(next)
             }
             next in sentences.indices -> read(next)
             autoPause -> {
@@ -241,5 +259,14 @@ class ContinuousReading(private val speaker: Speaker, initialIndex: Int? = null)
     private fun stopReading() {
         active = false
         readNewPage = false
+        endGap()
+    }
+
+    /** Ends the silence between sentences, if reading is in one; true when it was. */
+    private fun endGap(): Boolean {
+        val waiting = gap?.isActive == true
+        gap?.cancel()
+        gap = null
+        return waiting
     }
 }

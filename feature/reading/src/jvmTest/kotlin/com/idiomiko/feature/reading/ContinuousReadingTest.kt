@@ -81,7 +81,7 @@ class ContinuousReadingTest {
         rule.waitForIdle()
         val settings = SettingsRepositoryImpl(MapSettings())
         val speaker = Speaker(SpeechSynthesizer(), WavPlayer(), LocalSpeech(emptyList()), settings, scope)
-        val reading = ContinuousReading(speaker)
+        val reading = ContinuousReading(speaker, scope)
         var turned = 0
         reading.turnPage = { turned++; true }
         reading.canSpeak = false
@@ -286,6 +286,58 @@ class ContinuousReadingTest {
         rule.waitUntil(2_000) { reading() }
     }
 
+    /** The pause between sentences is silence with the sentence just heard still highlighted, and the next one follows it. */
+    @Test
+    fun aPauseSeparatesTheSentences() {
+        // The test's clock runs the pause's delay faster than real time once it is waited on, so its length is not measured here.
+        show(autoPause = false, pauseMillis = 3_000)
+        rule.onNodeWithContentDescription("Read the page").performClick()
+
+        rule.waitUntil(3_000) { sentenceBeingRead() == "O lobo dorme." }
+        rule.waitUntil(3_000) { sentenceBeingRead() == null }
+        Thread.sleep(1_000)
+        assertEquals(null, sentenceBeingRead(), "silence between the sentences")
+        assertTrue(highlighted("O lobo dorme."), "the sentence just heard stays highlighted in the pause")
+        assertTrue(rule.onAllNodesWithContentDescription("Pause reading").fetchSemanticsNodes().isNotEmpty(), "reading goes on through the pause")
+        rule.waitUntil(5_000) { sentenceBeingRead() == "A noite é fria." }
+    }
+
+    /** Pausing in the silence between sentences stops there; play goes on with the next sentence, not the one heard. */
+    @Test
+    fun pausingInThePauseGoesOnWithTheNextSentence() {
+        show(autoPause = false, pauseMillis = 2_000)
+        fun press(key: Key) = rule.onAllNodes(androidx.compose.ui.test.isRoot())[0].performKeyInput { pressKey(key) }
+
+        press(Key.Spacebar)
+        rule.waitUntil(3_000) { sentenceBeingRead() == "O lobo dorme." }
+        rule.waitUntil(3_000) { sentenceBeingRead() == null }
+        press(Key.Spacebar)
+        rule.waitUntil(2_000) { rule.onAllNodesWithContentDescription("Read the page").fetchSemanticsNodes().isNotEmpty() }
+        Thread.sleep(2_500)
+        assertEquals(null, sentenceBeingRead(), "nothing is read once paused")
+        assertTrue(highlighted("O lobo dorme."))
+
+        press(Key.Spacebar)
+        rule.waitUntil(2_000) { sentenceBeingRead() != null }
+        assertEquals("A noite é fria.", sentenceBeingRead())
+    }
+
+    /** Next in the silence between sentences reads the next one at once, without waiting out the pause. */
+    @Test
+    fun nextInThePauseReadsAtOnce() {
+        show(autoPause = false, pauseMillis = 3_000)
+        fun press(key: Key) = rule.onAllNodes(androidx.compose.ui.test.isRoot())[0].performKeyInput { pressKey(key) }
+
+        press(Key.Spacebar)
+        rule.waitUntil(3_000) { sentenceBeingRead() == "O lobo dorme." }
+        rule.waitUntil(3_000) { sentenceBeingRead() == null }
+        val pressed = System.currentTimeMillis()
+        press(Key.D)
+        rule.waitUntil(2_000) { sentenceBeingRead() == "A noite é fria." }
+        val waited = System.currentTimeMillis() - pressed
+        assertTrue(waited < 1_500, "the next sentence came $waited ms after Next; the pause is 3000")
+    }
+
     /** Next on the page's last sentence stays there: no page turn, and the place is kept. */
     @Test
     fun nextOnTheLastSentenceStaysThere() {
@@ -382,14 +434,15 @@ class ContinuousReadingTest {
     }
 
     /** [shown], when given, hides and shows the screen through a saveable state holder, as the navigation does with a back-stack entry. */
-    private fun show(autoPause: Boolean, text: String = "O lobo dorme. A noite é fria.\n---\nO dia chega.", sentenceMillis: Int = 400, shown: androidx.compose.runtime.MutableState<Boolean>? = null): ReadingViewModel {
+    private fun show(autoPause: Boolean, text: String = "O lobo dorme. A noite é fria.\n---\nO dia chega.", sentenceMillis: Int = 400, shown: androidx.compose.runtime.MutableState<Boolean>? = null, pauseMillis: Int = 0): ReadingViewModel {
         val vm = runBlocking {
             val provider = DatabaseProvider(DatabaseDriverFactory(File.createTempFile("idiomiko-continuous", ".db").also { it.delete() }))
             val languages = LanguageRepositoryImpl(provider)
             val books = BookRepositoryImpl(provider)
             val terms = TermRepositoryImpl(provider)
             settings = SettingsRepositoryImpl(MapSettings())
-            settings.update { it.copy(speechEngine = SpeechEngine.PIPER, splitSentences = true, autoPause = autoPause) }
+            // No silence between sentences unless asked: readUntilSilent takes a pause for the end of reading.
+            settings.update { it.copy(speechEngine = SpeechEngine.PIPER, splitSentences = true, autoPause = autoPause, sentencePauseMillis = pauseMillis) }
             val termService = TermService(terms, languages)
             val readingService = ReadingService(books, languages, terms, WordsReadRepositoryImpl(provider), termService)
             val bookService = BookService(books, languages)
