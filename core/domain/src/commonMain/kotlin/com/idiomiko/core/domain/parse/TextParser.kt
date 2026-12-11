@@ -56,10 +56,59 @@ internal fun normalizeRegexEscapes(pattern: String): String =
     }
 
 /**
- * Whether [text] from [start] until [end] ends a sentence: it holds one of [splitChars] that is not
- * between two digits, as the point of 38.000 or 2.5 is.
+ * The token or tokens of the stretch of [text] from [start] until [end], which holds no words. One that ends
+ * a sentence is cut before what opens the next: in `dijo. «¿Qué`, `. ` ends a sentence and `«¿` begins one.
  */
-internal fun endsSentence(text: String, start: Int, end: Int, splitChars: String): Boolean =
-    (start until end).any { i ->
-        text[i] in splitChars && !(text.getOrNull(i - 1)?.isDigit() == true && text.getOrNull(i + 1)?.isDigit() == true)
+internal fun nonWordTokens(text: String, start: Int, end: Int, splitChars: String): List<ParsedToken> {
+    val terminator = (start until end).lastOrNull { endsSentenceAt(text, it, splitChars) }
+        ?: return listOf(ParsedToken(text.substring(start, end), isWord = false))
+    // With no word after it, an opening mark has no sentence to begin.
+    val opening = if (end < text.length) (terminator + 1 until end).firstOrNull { opensSentenceAt(text, it) } else null
+    return listOfNotNull(
+        ParsedToken(text.substring(start, opening ?: end), isWord = false, isEndOfSentence = true),
+        opening?.let { ParsedToken(text.substring(it, end), isWord = false) },
+    )
+}
+
+/**
+ * Whether the character at [i] is one of [splitChars] that ends a sentence there: not one between two digits, as the
+ * point of 38.000 or 2.5 is, nor the ¡ before a word, which opens in Spanish and closes after a word in Amharic.
+ */
+internal fun endsSentenceAt(text: String, i: Int, splitChars: String): Boolean {
+    if (text[i] !in splitChars) return false
+    val after = text.getOrNull(i + 1) ?: return true
+    if (text[i] == '¡') return !after.isLetterOrDigit() && after !in "¿¡"
+    return !(after.isDigit() && text.getOrNull(i - 1)?.isDigit() == true)
+}
+
+/** Marks that only ever open: what they enclose comes after them. */
+private const val OPENING_MARKS = "¿¡„‚([{「『（［【〈《〔"
+
+/** Quotes that open in one language and close in another (« in Spanish and Danish), or do both in one ("). */
+private const val QUOTES = "\"'“”‘’«»‹›"
+
+private const val DASHES = "—–―-"
+
+/** Punctuation that follows a closing quote, never an opening one. */
+private const val AFTER_CLOSING = ",.;:!?)]}،؛、。"
+
+/**
+ * Whether the mark at [i], after the end of a sentence, opens the next one. A quote that can do either opens when a
+ * space parts it from the sentence before and none from what follows, the French « having one on both sides; Chinese,
+ * written without spaces, opens with “ and closes with ”. A dash after a space begins what follows it.
+ */
+private fun opensSentenceAt(text: String, i: Int): Boolean {
+    val mark = text[i]
+    val before = text[i - 1]
+    val after = text[i + 1]
+    return when (mark) {
+        in OPENING_MARKS -> true
+        in DASHES -> before.isWhitespace()
+        in QUOTES -> when {
+            after in AFTER_CLOSING -> false
+            before.isWhitespace() -> !after.isWhitespace() || mark in "«‹"
+            else -> mark in "“‘" && before in "。！？：”’" && !after.isWhitespace()
+        }
+        else -> false
     }
+}

@@ -22,7 +22,7 @@ class ClassicalChineseParser : TextParser {
 
         var offset = 0
         return codePoints(prepared).map { ch ->
-            val isEndOfSentence = ch == PARAGRAPH_MARK || (ch.length == 1 && endsSentence(prepared, offset, offset + 1, splitChars))
+            val isEndOfSentence = ch == PARAGRAPH_MARK || (ch.length == 1 && endsSentenceAt(prepared, offset, splitChars))
             offset += ch.length
             ParsedToken(ch, isWord = wordRegex.matches(ch), isEndOfSentence = isEndOfSentence)
         }

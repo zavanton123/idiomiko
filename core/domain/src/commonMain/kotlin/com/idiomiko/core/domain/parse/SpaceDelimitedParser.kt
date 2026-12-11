@@ -55,8 +55,7 @@ open class SpaceDelimitedParser : TextParser {
         val splitChars = language.regexpSplitSentences.trim().ifEmpty { DEFAULT_SPLIT_SENTENCES }
 
         fun addNonWords(start: Int, end: Int) {
-            if (start >= end) return
-            tokens.add(ParsedToken(text.substring(start, end), isWord = false, isEndOfSentence = endsSentence(text, start, end, splitChars)))
+            if (start < end) tokens.addAll(nonWordTokens(text, start, end, splitChars))
         }
 
         var position = 0
