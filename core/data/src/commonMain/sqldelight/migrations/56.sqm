@@ -1,0 +1,13 @@
+-- A text used to be cut into sentences after the marks that open the next one: "… una caja vieja. «". The sentences kept
+-- with words lose those marks, and with them their translation (terms_sentence_translation_stale), which is made again;
+-- the examples kept for practice go, to be looked up again. Both reach the other devices through sync. A book's
+-- sentences are made again as its pages open.
+UPDATE terms SET sentence = rtrim(rtrim(rtrim(sentence, ' ' || char(160)), '«“„‘‚"''¿¡([—–-'), ' ' || char(160))
+WHERE rtrim(rtrim(sentence, ' ' || char(160)), '«“„‘‚"''¿¡([—–-') <> rtrim(sentence, ' ' || char(160))
+    AND substr(rtrim(rtrim(sentence, ' ' || char(160)), '«“„‘‚"''¿¡([—–-'), -1) IN (' ', char(160))
+    AND rtrim(rtrim(rtrim(sentence, ' ' || char(160)), '«“„‘‚"''¿¡([—–-'), ' ' || char(160)) GLOB '*[.!?…։؟۔।»”“’"'')]';
+
+DELETE FROM practice_examples
+WHERE rtrim(rtrim(sentence, ' ' || char(160)), '«“„‘‚"''¿¡([—–-') <> rtrim(sentence, ' ' || char(160))
+    AND substr(rtrim(rtrim(sentence, ' ' || char(160)), '«“„‘‚"''¿¡([—–-'), -1) IN (' ', char(160))
+    AND rtrim(rtrim(rtrim(sentence, ' ' || char(160)), '«“„‘‚"''¿¡([—–-'), ' ' || char(160)) GLOB '*[.!?…։؟۔।»”“’"'')]';
