@@ -29,6 +29,7 @@ import kotlinx.coroutines.sync.Mutex
 import kotlinx.coroutines.sync.withLock
 import kotlin.random.Random
 import kotlin.time.Clock
+import kotlin.time.Duration.Companion.milliseconds
 import kotlin.time.Duration.Companion.seconds
 
 /**
@@ -144,7 +145,8 @@ data class PlayerState(
  * too. Only the language learned is spoken.
  *
  * With a local engine (Piper, Kokoro) the next sentences are synthesized while one plays, so they
- * follow without a gap; the system voice speaks directly. Where listening got to is kept with the
+ * follow without a gap of their own; the settings' pause between sentences is kept between them, and between
+ * the pages of a text. The system voice speaks directly. Where listening got to is kept with the
  * playlist; it never counts as reading, but its time counts toward the daily goal while the settings say so.
  * Choosing another language to learn stops it.
  */
@@ -181,6 +183,9 @@ class PlaylistPlayer(
 
     /** Set when the sound is held by the output, so play goes on from there instead of from the sentence's start. */
     private var heldInOutput = false
+
+    /** Set during the pause after a sentence heard to the end, before the next one is sounded. */
+    private var resting = false
 
     /** The lengths of the current text's pages, for the place within it and seeking. */
     private var pageLengths: List<Int> = emptyList()
@@ -246,7 +251,11 @@ class PlaylistPlayer(
     fun pause() = command {
         val s = _state.value
         if (!s.isPlaying) return@command
-        if (s.status == PlayerStatus.PLAYING && output.pause()) {
+        if (resting) {
+            // The sentence was heard to the end, so play goes on with the next one.
+            halt()
+            moveOn(s)
+        } else if (s.status == PlayerStatus.PLAYING && output.pause()) {
             heldInOutput = true
         } else {
             halt()
@@ -527,6 +536,8 @@ class PlaylistPlayer(
             speak(text)
             s.playlist?.languageId?.takeIf { settings.current.playlistCountsTowardGoal }?.let { listening.record(it, started, clock.now() - started) }
             val now = _state.value
+            // Another text has a rest of its own, between tracks.
+            if (now.sentence + 1 < now.sentences.size || now.page < now.pageCount) rest()
             if (now.sentence + 1 < now.sentences.size) {
                 _state.update { it.copy(sentence = it.sentence + 1, word = null) }
                 updateHeard()
@@ -534,6 +545,33 @@ class PlaylistPlayer(
                 return
             }
         }
+    }
+
+    /** The settings' pause between sentences; a command meanwhile stops it with the loop. */
+    private suspend fun rest() {
+        val millis = settings.current.sentencePauseMillis
+        if (millis <= 0) return
+        resting = true
+        try {
+            delay(millis.milliseconds)
+        } finally {
+            resting = false
+        }
+    }
+
+    /** Moves past the sentence heard, to the next one of the page or the next page's first, without playing it. */
+    private suspend fun moveOn(s: PlayerState) {
+        val bookId = s.item?.bookId
+        if (s.sentence + 1 < s.sentences.size) {
+            _state.update { it.copy(sentence = it.sentence + 1, word = null) }
+        } else if (bookId != null && s.page < s.pageCount) {
+            val sentences = sentencesOf(bookId, s.page + 1)
+            _state.update { it.copy(page = it.page + 1, sentences = sentences, sentence = 0, word = null) }
+        } else {
+            return
+        }
+        updateHeard()
+        savePosition()
     }
 
     /** Turns to the next page, or the next text; false when there is nothing more to play. */

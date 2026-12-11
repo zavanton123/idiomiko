@@ -176,7 +176,8 @@ class PlaylistPlayerTest {
     /** A playlist of a two-page text, "Um. Dois." then "Três.", and a one-page "Quatro. Cinco.". */
     private fun setUp(): Setup = runBlocking {
         val language = languages.save(Language(name = "Portuguese"))
-        settings.update { it.copy(currentLanguageId = language) }
+        // No pause between sentences unless a test asks for one, so the sentences follow as fast as they are heard.
+        settings.update { it.copy(currentLanguageId = language, sentencePauseMillis = 0) }
         val first = bookService.create(BookDraft(languageId = language, title = "Primeiro", text = "Um dois. Dois três.\n---\nTrês quatro."))
         val second = bookService.create(BookDraft(languageId = language, title = "Segundo", text = "Quatro cinco. Cinco seis."))
         val playlist = service.create(language, PlaylistDraft("Manhã"), listOf(PlaylistSource.Text(first), PlaylistSource.Text(second)))
@@ -278,6 +279,55 @@ class PlaylistPlayerTest {
         val turned = System.currentTimeMillis()
         hear("Quatro cinco.")
         assertTrue(System.currentTimeMillis() - turned >= 900, "a second's rest before the next track")
+    }
+
+    @Test
+    fun aPauseSeparatesTheSentencesAndPagesButNotTheTexts() {
+        val setup = setUp()
+        runBlocking { settings.update { it.copy(sentencePauseMillis = 800, playlistPauseBetweenTracks = false) } }
+        player.play(setup.playlist)
+        hear("Um dois.")
+        val sentence = System.currentTimeMillis()
+        Thread.sleep(200)
+        assertEquals(0, player.state.value.sentence, "the sentence just heard stays the current one in the pause")
+        assertEquals(PlayerStatus.PLAYING, player.state.value.status, "and the player goes on playing")
+        hear("Dois três.")
+        assertTrue(System.currentTimeMillis() - sentence >= 700, "a pause between the sentences")
+        val page = System.currentTimeMillis()
+        hear("Três quatro.")
+        assertTrue(System.currentTimeMillis() - page >= 700, "a pause between the pages of a text")
+        val text = System.currentTimeMillis()
+        hear("Quatro cinco.")
+        assertTrue(System.currentTimeMillis() - text < 600, "no pause between the texts when there is no rest between tracks")
+    }
+
+    @Test
+    fun pausingInThePauseGoesOnWithTheNextSentence() {
+        val setup = setUp()
+        runBlocking { settings.update { it.copy(sentencePauseMillis = 2_000) } }
+        player.play(setup.playlist)
+        hear("Um dois.")
+        Thread.sleep(100)
+        player.pause()
+        until("the pause") { player.state.value.status == PlayerStatus.PAUSED }
+        assertEquals(1, player.state.value.sentence, "the place moves on past the sentence heard")
+        Thread.sleep(2_500)
+        assertEquals("Um dois.", output.heard.last(), "nothing is sounded while paused")
+        player.resume()
+        hear("Dois três.")
+    }
+
+    @Test
+    fun theNextSentenceInThePauseIsPlayedAtOnce() {
+        val setup = setUp()
+        runBlocking { settings.update { it.copy(sentencePauseMillis = 3_000) } }
+        player.play(setup.playlist)
+        hear("Um dois.")
+        Thread.sleep(100)
+        val pressed = System.currentTimeMillis()
+        player.nextSentence()
+        hear("Dois três.")
+        assertTrue(System.currentTimeMillis() - pressed < 1_500, "the next sentence did not wait out the pause")
     }
 
     @Test
