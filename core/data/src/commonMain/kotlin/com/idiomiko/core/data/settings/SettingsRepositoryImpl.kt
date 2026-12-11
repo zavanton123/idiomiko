@@ -165,6 +165,7 @@ class SettingsRepositoryImpl(
             speechEngine = SpeechEngine.entries.firstOrNull { it.name == store.getString(Keys.SPEECH_ENGINE, "") } ?: defaults.speechEngine,
             speechVoices = store.getString(Keys.SPEECH_VOICES, "").split('\n').mapNotNull { line -> line.split('\t').takeIf { it.size == 2 }?.let { it[0] to it[1] } }.toMap(),
             speechSpeed = speechSpeed,
+            sentencePauseMillis = store.getInt(Keys.SENTENCE_PAUSE, defaults.sentencePauseMillis).coerceIn(0, UserSettings.MAX_SENTENCE_PAUSE),
             // Until it is first chosen, the playlist player plays at the reader's speed.
             playlistSpeed = store.getFloat(Keys.PLAYLIST_SPEED, speechSpeed),
             playlistPauseBetweenTracks = store.getBoolean(Keys.PLAYLIST_PAUSE, defaults.playlistPauseBetweenTracks),
@@ -313,6 +314,7 @@ class SettingsRepositoryImpl(
         store.putString(Keys.SPEECH_ENGINE, s.speechEngine.name)
         store.putString(Keys.SPEECH_VOICES, s.speechVoices.entries.joinToString("\n") { "${it.key}\t${it.value}" })
         store.putFloat(Keys.SPEECH_SPEED, s.speechSpeed)
+        store.putInt(Keys.SENTENCE_PAUSE, s.sentencePauseMillis)
         store.putFloat(Keys.PLAYLIST_SPEED, s.playlistSpeed)
         store.putBoolean(Keys.PLAYLIST_PAUSE, s.playlistPauseBetweenTracks)
         store.putInt(Keys.PLAYLIST_PAUSE_SECONDS, s.playlistPauseSeconds)
@@ -413,6 +415,7 @@ class SettingsRepositoryImpl(
         const val SPEECH_ENGINE = "speech_engine"
         const val SPEECH_VOICES = "speech_voices"
         const val SPEECH_SPEED = "speech_speed"
+        const val SENTENCE_PAUSE = "sentence_pause_millis"
         const val PLAYLIST_SPEED = "playlist_speed"
         const val PLAYLIST_PAUSE = "playlist_pause_between_tracks"
         const val PLAYLIST_PAUSE_SECONDS = "playlist_pause_seconds"

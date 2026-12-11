@@ -59,6 +59,7 @@ import com.idiomiko.core.ui.components.SecondaryButton
 import com.idiomiko.core.ui.components.SliderSetting
 import com.idiomiko.core.ui.components.StatusPill
 import com.idiomiko.core.ui.components.StatusTints
+import com.idiomiko.core.ui.i18n.formatSeconds
 import com.idiomiko.core.ui.i18n.tr
 import com.idiomiko.core.ui.i18n.trPlural
 import com.idiomiko.core.ui.navigation.Route
@@ -432,10 +433,30 @@ private fun VoiceCard(
                 step = 0.05f,
                 sliderModifier = Modifier.semantics { contentDescription = tr("speech speed") },
             )
-            AppDivider(Modifier.padding(vertical = AppSpacing.l))
         }
+        SentencePauseSetting(settings, viewModel, Modifier.padding(top = AppSpacing.s))
+        AppDivider(Modifier.padding(vertical = AppSpacing.l))
         VoiceList(settings, viewModel, engine, learning, voices)
     }
+}
+
+/** The silence after each sentence when a lesson or a playlist reads on, whichever voice reads. */
+@Composable
+internal fun SentencePauseSetting(settings: UserSettings, viewModel: SpeechViewModel, modifier: Modifier = Modifier) {
+    SliderSetting(
+        tr("Pause between sentences"),
+        formatSeconds(settings.sentencePauseMillis),
+        settings.sentencePauseMillis / 1000f,
+        0f..UserSettings.MAX_SENTENCE_PAUSE / 1000f,
+        onChange = { seconds ->
+            val millis = kotlin.math.round(seconds * 1000 / UserSettings.SENTENCE_PAUSE_STEP).toInt() * UserSettings.SENTENCE_PAUSE_STEP
+            viewModel.update { it.copy(sentencePauseMillis = millis) }
+        },
+        modifier = modifier,
+        step = UserSettings.SENTENCE_PAUSE_STEP / 1000f,
+        sliderModifier = Modifier.semantics { contentDescription = tr("pause between sentences") }.testTag("sentence-pause"),
+        description = tr("Silence after each sentence when a lesson or a playlist reads on."),
+    )
 }
 
 /** The package's title; the one-download models of Kokoro read "Kokoro model with 34 voices". */

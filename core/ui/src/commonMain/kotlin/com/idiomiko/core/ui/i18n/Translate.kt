@@ -183,3 +183,14 @@ fun formatPercent(tenths: Int): String {
     val tenth = tenths % 10
     return tr("{0}%", if (tenth == 0) whole else "$whole$point$tenth")
 }
+
+/** A length given in milliseconds as seconds, as the interface language writes them: "0.75 s" in English, "0,75 s" in German. */
+fun formatSeconds(millis: Int): String {
+    val point = when (UiLanguage.code) {
+        "en", "zh" -> "."
+        else -> ","
+    }
+    val fraction = (millis % 1000).toString().padStart(3, '0').trimEnd('0')
+    val seconds = formatCount(millis / 1000) + if (fraction.isEmpty()) "" else "$point$fraction"
+    return tr("{0} s", seconds)
+}

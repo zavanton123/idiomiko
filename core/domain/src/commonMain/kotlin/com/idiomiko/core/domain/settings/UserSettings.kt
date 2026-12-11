@@ -65,6 +65,8 @@ data class UserSettings(
     val speechVoices: Map<String, String> = emptyMap(),
     /** Playback speed for the local engines, 1 being normal. */
     val speechSpeed: Float = 1f,
+    /** The silence after each sentence when a lesson or a playlist reads on, in milliseconds. */
+    val sentencePauseMillis: Int = DEFAULT_SENTENCE_PAUSE,
     /** The playlist player's speed, 1 being normal; the reader keeps [speechSpeed]. */
     val playlistSpeed: Float = 1f,
     /** Whether the playlist player rests between one track and the next, for [playlistPauseSeconds]. */
@@ -176,6 +178,9 @@ data class UserSettings(
     fun hotkeyFor(action: HotkeyAction): Hotkey? = hotkeys[action]
 
     companion object {
+        const val DEFAULT_SENTENCE_PAUSE = 500
+        const val MAX_SENTENCE_PAUSE = 3000
+        const val SENTENCE_PAUSE_STEP = 250
         const val DEFAULT_PLAYLIST_PAUSE = 5
         const val MIN_PLAYLIST_PAUSE = 1
         const val MAX_PLAYLIST_PAUSE = 30

@@ -94,6 +94,7 @@ internal fun PhoneSpeechScreen(
                     // Said rather than left out, so a missing slider is not a mystery.
                     Text(tr("The system voices set their own speed; an offline engine lets you change it."), style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
                 }
+                SentencePauseSetting(settings, viewModel, Modifier.padding(top = AppSpacing.m))
                 AppDivider(Modifier.padding(vertical = AppSpacing.l))
                 VoiceList(settings, viewModel, engine, learning, voices)
             }

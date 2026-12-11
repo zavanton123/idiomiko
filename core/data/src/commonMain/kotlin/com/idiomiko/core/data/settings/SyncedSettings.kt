@@ -62,6 +62,7 @@ internal object SyncedSettings {
         flag("flashcardLeechSuspend", { it.flashcardLeechSuspend }) { s, v -> s.copy(flashcardLeechSuspend = v) },
         text("practiceSetupReading", { it.practiceSetupReading }) { s, v -> s.copy(practiceSetupReading = v) },
         text("practiceSetupVocabulary", { it.practiceSetupVocabulary }) { s, v -> s.copy(practiceSetupVocabulary = v) },
+        number("sentencePauseMillis", { it.sentencePauseMillis }) { s, v -> s.copy(sentencePauseMillis = v.coerceIn(0, UserSettings.MAX_SENTENCE_PAUSE)) },
         decimal("playlistSpeed", { it.playlistSpeed }) { s, v -> s.copy(playlistSpeed = v.coerceIn(MIN_PLAYLIST_SPEED, MAX_PLAYLIST_SPEED)) },
         flag("playlistPauseBetweenTracks", { it.playlistPauseBetweenTracks }) { s, v -> s.copy(playlistPauseBetweenTracks = v) },
         number("playlistPauseSeconds", { it.playlistPauseSeconds }) { s, v -> s.copy(playlistPauseSeconds = v.coerceIn(UserSettings.MIN_PLAYLIST_PAUSE, UserSettings.MAX_PLAYLIST_PAUSE)) },
