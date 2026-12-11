@@ -12,6 +12,10 @@ on:
         description: Build everything but attach nothing (to try a change to this workflow)
         type: boolean
         default: false
+      play:
+        description: Also publish the App Bundle on Google Play (publishing a release does it by itself)
+        type: boolean
+        default: false
 
 # Read-only: the build jobs run Gradle, npm and CocoaPods code from many hands, so they may not change the
 # repository or its releases. They upload what they built, and attach.yml, which runs no build code,
@@ -31,8 +35,8 @@ env:
   JBR_JDK: 21.0.10
   JBR_BUILD: b1163.110
 
-# What is published is told by the tag (release_kind.sh). A release (vX.Y.Z) is built for every platform.
-# A beta (vX.Y.Z-beta.1) is for testers: only the Android app is built, for Firebase App Distribution
+# What is published is told by the tag (release_kind.sh). A release (vX.Y.Z) is built for every platform and goes to
+# Google Play. A beta (vX.Y.Z-beta.1) is for testers: only the Android app is built, for Firebase App Distribution
 # (appstore.yml sends the iPhone app to TestFlight). Data releases (courses-v1, freedict-v1, ...) only carry data files.
 # The last two hand the "latest" mark back to the newest release, which the app's updates and the README link to.
 jobs:
@@ -118,6 +122,37 @@ jobs:
           GOOGLE_APPLICATION_CREDENTIALS="$RUNNER_TEMP/appdist.json" npx --yes firebase-tools@13.0.0 appdistribution:distribute \
             Idiomiko-*.apk --app "${{ vars.FIREBASE_ANDROID_APP_ID }}" --groups testers \
             --release-notes "Idiomiko ${RELEASE_TAG#v}"
+
+  # Every user gets the release at once, as soon as Google has reviewed it. A job of its own, so the Play key meets no
+  # build code. Until the PLAY_SERVICE_ACCOUNT secret is set it does nothing.
+  play:
+    name: Google Play
+    needs: [kind, android]
+    if: ${{ needs.kind.outputs.kind == 'release' && !inputs.dry_run && (github.event_name == 'release' || inputs.play) }}
+    runs-on: ubuntu-latest
+    env:
+      PLAY_SERVICE_ACCOUNT: ${{ secrets.PLAY_SERVICE_ACCOUNT }}
+    steps:
+      - uses: actions/checkout@v4
+        if: ${{ env.PLAY_SERVICE_ACCOUNT != '' }}
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@v4
+        if: ${{ env.PLAY_SERVICE_ACCOUNT != '' }}
+        with:
+          name: android
+          path: dist
+      - name: Publish the App Bundle
+        if: ${{ env.PLAY_SERVICE_ACCOUNT != '' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release view "$RELEASE_TAG" --repo "$GITHUB_REPOSITORY" --json body -q .body > "$RUNNER_TEMP/notes.md"
+          VERSION="${RELEASE_TAG#v}" NOTES_FILE="$RUNNER_TEMP/notes.md" \
+            python3 .github/scripts/play_upload.py "dist/Idiomiko-${RELEASE_TAG#v}.aab"
+      - name: Say that nothing was published
+        if: ${{ env.PLAY_SERVICE_ACCOUNT == '' }}
+        run: echo "::warning::The PLAY_SERVICE_ACCOUNT secret is not set, so this release is not on Google Play"
 
   # jpackage builds for the Mac it runs on, so Apple silicon and Intel Macs each get a DMG built on their own kind of
   # runner, with their own JetBrains Runtime. They are separate jobs so neither waits for the other to be attached.
