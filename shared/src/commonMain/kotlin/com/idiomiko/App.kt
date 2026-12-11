@@ -55,9 +55,7 @@ import androidx.compose.runtime.mutableIntStateOf
 import com.idiomiko.feature.settings.AppUpdateBanner
 import com.idiomiko.core.domain.service.LanguageAssets
 import androidx.compose.runtime.setValue
-import com.idiomiko.core.domain.frequency.VocabularyLevelService
 import com.idiomiko.core.domain.frequency.WordFrequencyService
-import com.idiomiko.feature.frequency.VocabularyLevelPrompt
 import com.idiomiko.feature.languages.FirstRunLanguagesDialog
 import kotlinx.coroutines.launch
 import com.idiomiko.core.ui.i18n.UiLanguage
@@ -83,14 +81,13 @@ import com.idiomiko.feature.home.StartupSkeleton
  * again whenever the chosen one is gone. While none is chosen (first start, a deleted language or
  * a reset database), the user has to choose one before going on. Choosing the first language, or
  * the native one, then asks for the languages meanings and the interface are shown in. Choosing another
- * language opens its courses ([onChosen]) and asks for its vocabulary level when it was never given
- * one; what the language needs is downloaded in the background meanwhile ([LanguageAssets]).
+ * language opens its courses ([onChosen]); what the language needs is downloaded in the background meanwhile
+ * ([LanguageAssets]). No one is asked for a vocabulary level: it starts at Starter and is set in Settings.
  */
 @Composable
 private fun ProvideLearningLanguage(currentId: Long, onChosen: () -> Unit, content: @Composable () -> Unit) {
     val languages by koinInject<LanguageRepository>().observeAll().collectAsStateWithLifecycle(emptyList())
     val learning = koinInject<LearningLanguageService>()
-    val levels = koinInject<VocabularyLevelService>()
     val settings = koinInject<SettingsRepository>()
     val native by remember(settings) { settings.settings.map { it.nativeLanguage }.distinctUntilChanged() }.collectAsStateWithLifecycle(null)
     val frequency = koinInject<WordFrequencyService>()
@@ -103,10 +100,8 @@ private fun ProvideLearningLanguage(currentId: Long, onChosen: () -> Unit, conte
     val wordCounts by remember(learning) { learning.observeKnownWordCounts() }.collectAsStateWithLifecycle(emptyMap())
     val scope = rememberCoroutineScope()
     val chineseScripts = koinInject<ChineseScriptService>()
-    // The language just chosen, asked for its vocabulary level first.
-    var askLevelFor by remember { mutableStateOf<Long?>(null) }
-    // The first language, or the native one, just chosen: the meanings and interface languages are asked for before its level.
-    var askLanguagesFor by remember { mutableStateOf<Long?>(null) }
+    // The first language, or the native one, just chosen: the meanings and interface languages are asked for.
+    var askingLanguages by remember { mutableStateOf(false) }
     // What the language being learned needs is fetched in the background, at start and whenever another is chosen.
     val assets = koinInject<LanguageAssets>()
     LaunchedEffect(assets, currentId) { assets.ensure(currentId) }
@@ -118,7 +113,7 @@ private fun ProvideLearningLanguage(currentId: Long, onChosen: () -> Unit, conte
     // meanings language is synced from the account, the language being learned is this device's own.
     LaunchedEffect(currentId, native, languages) {
         val learned = languages.firstOrNull { it.id == currentId } ?: return@LaunchedEffect
-        if (native != null && LanguageCodes.codeFor(learned.name) == native && askLanguagesFor == null) askLanguagesFor = currentId
+        if (native != null && LanguageCodes.codeFor(learned.name) == native) askingLanguages = true
     }
     val state = remember(languages, currentId, native, knownWords, mine, wordCounts) {
         suspend fun choose(id: Long) {
@@ -126,7 +121,7 @@ private fun ProvideLearningLanguage(currentId: Long, onChosen: () -> Unit, conte
             val askLanguages = currentId == 0L || languages.firstOrNull { it.id == id }?.let(learning::isNative) == true
             if (!learning.select(id) || id == currentId) return
             onChosen()
-            if (askLanguages) askLanguagesFor = id else if (levels.needsLevel(id)) askLevelFor = id
+            if (askLanguages) askingLanguages = true
         }
         LearningLanguageState(
             languages.sortedBy { it.name }.map { it.id to it.name }, currentId, knownWords = knownWords,
@@ -147,13 +142,7 @@ private fun ProvideLearningLanguage(currentId: Long, onChosen: () -> Unit, conte
     CompositionLocalProvider(LocalLearningLanguage provides state, LocalLearnedScript provides script, LocalPreparing provides preparing) {
         content()
         if (currentId == 0L && languages.isNotEmpty()) TargetLanguageDialog(state)
-        askLanguagesFor?.let { id ->
-            FirstRunLanguagesDialog(onDone = {
-                askLanguagesFor = null
-                scope.launch { if (levels.needsLevel(id)) askLevelFor = id }
-            })
-        }
-        VocabularyLevelPrompt(askLevelFor, onClosed = { askLevelFor = null })
+        if (askingLanguages) FirstRunLanguagesDialog(onDone = { askingLanguages = false })
     }
 }
 

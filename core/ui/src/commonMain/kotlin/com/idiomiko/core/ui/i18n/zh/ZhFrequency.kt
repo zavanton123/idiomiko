@@ -1,6 +1,6 @@
 package com.idiomiko.core.ui.i18n.zh
 
-/** The word frequency screen, the vocabulary level prompt and dialogs, and the vocabulary settings. */
+/** The word frequency screen, the vocabulary levels and dialogs, and the vocabulary settings. */
 internal val zhFrequency: Map<String, String> = mapOf(
     // Status names (TermStatus.label), shown through tr(label).
     "Unknown" to "生词",
@@ -15,7 +15,6 @@ internal val zhFrequency: Map<String, String> = mapOf(
     "Set vocabulary level" to "设置词汇量水平",
     "Set your vocabulary level to {0}?" to "将词汇量水平设为 {0}？",
     "Change vocabulary level from {0} to {1}?" to "将词汇量水平从 {0} 改为 {1}？",
-    "No words are marked as known; you can raise the level whenever you like." to "不会将任何单词标为已掌握；你随时可以提高水平。",
     "The words ranked {0}–{1}, and their forms, are saved as known. Words you have already saved keep their status." to "排名 {0}–{1} 的单词及其词形将保存为已掌握。已保存单词的状态保持不变。",
     "The words the level marked as known are taken off your vocabulary, unless you have changed them since." to "按水平标为已掌握的单词将从你的词汇中移除，之后你修改过的除外。",
     "The words ranked {0}–{1} that the level marked as known are taken off your vocabulary, unless you have changed them since." to "按水平标为已掌握的排名 {0}–{1} 的单词将从你的词汇中移除，之后你修改过的除外。",
@@ -26,16 +25,11 @@ internal val zhFrequency: Map<String, String> = mapOf(
     "{1} words marked as known" to "已将 {1} 个单词标为已掌握",
     "{1} taken off" to "已移除 {1} 个",
 
-    // VocabularyLevelPrompt.kt
-    "Choose your level" to "选择你的水平",
+    // LevelPicker.kt
     "Starter" to "起步",
     "I'm just beginning" to "我刚刚开始",
     "{0} level selected" to "已选择 {0}",
-    "We'll begin with the basics and mark no words as already known." to "我们将从基础开始，不会把任何单词标为已掌握。",
     "We'll mark the {1} most common words as known." to "我们会把最常用的 {1} 个单词标为已掌握。",
-    "Continue with {0}" to "以 {0} 继续",
-    "How much {0} do you know?" to "你的{0}水平如何？",
-    "Choose an estimate. Words below this level will start as known." to "选择一个估计值。低于此水平的单词将直接标为已掌握。",
     "Close" to "关闭",
     "Saving…" to "正在保存…",
     "Starting out" to "刚起步",
@@ -66,8 +60,6 @@ internal val zhFrequency: Map<String, String> = mapOf(
     "Set to {0}" to "设为 {0}",
     "Word frequency" to "词频",
     "Set an exact number of words" to "设置确切的单词数",
-    "No level set yet" to "尚未设置水平",
-    "Choose the level closest to yours." to "选择最接近你的水平。",
     "Your level: {0}" to "你的水平：{0}",
     "Your level: {1} words, beyond {2}" to "你的水平：{1} 个单词，超过 {2}",
     "Your level: {1} words, between {2} and {3}" to "你的水平：{1} 个单词，介于 {2} 和 {3} 之间",
@@ -89,14 +81,13 @@ internal val zhFrequency: Map<String, String> = mapOf(
     "The most common words of a language, from the most used down." to "一门语言中最常用的单词，按使用频率从高到低排列。",
     "Your vocabulary level: {0}" to "你的词汇量水平：{0}",
     "Change" to "更改",
-    "choose one" to "选择一个",
     "Saving the level…" to "正在保存水平…",
     "Ranks {0}–{1}" to "排名 {0}–{1}",
     "Jump to rank" to "跳到排名",
     "Your level" to "你的水平",
     "The {0} most common {1} words in bands of 100, A–Z within each band. Tap a word to save it or change its status." to "最常用的 {0} 个{1}单词，每 100 个一组，组内按字母排序。点按单词即可保存或更改其状态。",
     "The {0} most common {1} words in bands of 100, A–Z within each band. Click a word to save it or change its status." to "最常用的 {0} 个{1}单词，每 100 个一组，组内按字母排序。点击单词即可保存或更改其状态。",
-    "No vocabulary level yet. The one shown is estimated from your words; mark the band you know up to, or" to "尚未设定词汇量水平。显示的是根据你的单词估算的；请标出你已掌握到的那一组，或",
+    "The level shown is estimated from the words you know." to "显示的水平是根据你认识的单词估算的。",
     "Estimated level" to "估计水平",
     "Known up to here" to "掌握到这里",
     "Known up to rank {0}" to "已掌握至第 {0} 位",

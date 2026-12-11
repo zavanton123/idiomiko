@@ -342,12 +342,12 @@ private fun Header(state: WordFrequencyUiState, onToggle: (WordKnowledge) -> Uni
         // The link keeps its words together and goes under the sentence when the line is full.
         FlowRow(itemVerticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(AppSpacing.m)) {
             Text(
-                if (state.level > 0) tr("Your vocabulary level: {0}", formatCount(state.level)) else tr("No vocabulary level yet. The one shown is estimated from your words; mark the band you know up to, or"),
+                if (state.level > 0) tr("Your vocabulary level: {0}", formatCount(state.level)) else tr("The level shown is estimated from the words you know."),
                 style = MaterialTheme.typography.bodyMedium,
                 color = colors.onSurfaceVariant,
             )
             if (onSettings != null) {
-                LinkText(if (state.level > 0) tr("Change") else tr("choose one"), onSettings, style = MaterialTheme.typography.bodyMedium)
+                LinkText(if (state.level > 0) tr("Change") else tr("Set level"), onSettings, style = MaterialTheme.typography.bodyMedium)
             }
             if (state.savingLevel) {
                 AppSpinner(size = SpinnerSize.Small)

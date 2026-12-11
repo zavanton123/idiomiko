@@ -73,6 +73,6 @@ internal fun PhoneVocabularySettingsScreen(state: VocabularySettingsUiState, onP
     }
     val picked = state.picked
     if (confirming && picked != null) {
-        LevelConfirmDialog(from = state.level, to = picked, first = !state.chosen, onConfirm = { confirming = false; onSave() }, onDismiss = { confirming = false })
+        LevelConfirmDialog(from = state.level, to = picked, onConfirm = { confirming = false; onSave() }, onDismiss = { confirming = false })
     }
 }

@@ -1,6 +1,6 @@
 package com.idiomiko.core.ui.i18n.ru
 
-/** The word frequency screen, the vocabulary level prompt and dialogs, and the vocabulary settings. */
+/** The word frequency screen, the vocabulary levels and dialogs, and the vocabulary settings. */
 internal val ruFrequency: Map<String, String> = mapOf(
     // Status names (TermStatus.label), shown through tr(label).
     "Unknown" to "Незнакомое",
@@ -15,7 +15,6 @@ internal val ruFrequency: Map<String, String> = mapOf(
     "Set vocabulary level" to "Задать уровень словарного запаса",
     "Set your vocabulary level to {0}?" to "Задать уровень словарного запаса {0}?",
     "Change vocabulary level from {0} to {1}?" to "Изменить уровень словарного запаса с {0} на {1}?",
-    "No words are marked as known; you can raise the level whenever you like." to "Ни одно слово не будет отмечено как известное; уровень можно повысить в любой момент.",
     "The words ranked {0}–{1}, and their forms, are saved as known. Words you have already saved keep their status." to "Слова с рангами {0}–{1} и их формы будут сохранены со статусом «Знаю». Статус уже сохранённых слов не изменится.",
     "The words the level marked as known are taken off your vocabulary, unless you have changed them since." to "Слова, отмеченные как известные по уровню, будут убраны из ваших слов, если вы их с тех пор не меняли.",
     "The words ranked {0}–{1} that the level marked as known are taken off your vocabulary, unless you have changed them since." to "Слова с рангами {0}–{1}, отмеченные как известные по уровню, будут убраны из ваших слов, если вы их с тех пор не меняли.",
@@ -26,16 +25,11 @@ internal val ruFrequency: Map<String, String> = mapOf(
     "{1} words marked as known" to "известными отмечено {1} слово|известными отмечено {1} слова|известными отмечено {1} слов",
     "{1} taken off" to "убрано {1} слово|убрано {1} слова|убрано {1} слов",
 
-    // VocabularyLevelPrompt.kt
-    "Choose your level" to "Выберите свой уровень",
+    // LevelPicker.kt
     "Starter" to "Старт",
     "I'm just beginning" to "Я только начинаю",
     "{0} level selected" to "Выбран уровень {0}",
-    "We'll begin with the basics and mark no words as already known." to "Начнём с основ и не будем отмечать слова как уже известные.",
     "We'll mark the {1} most common words as known." to "Отметим {1} самое частое слово как известное.|Отметим {1} самых частых слова как известные.|Отметим {1} самых частых слов как известные.",
-    "Continue with {0}" to "Продолжить: {0}",
-    "How much {0} do you know?" to "Насколько хорошо вы знаете {0}?",
-    "Choose an estimate. Words below this level will start as known." to "Выберите примерную оценку. Слова до этого уровня сразу получат статус «Знаю».",
     "Close" to "Закрыть",
     "Saving…" to "Сохранение…",
     "Starting out" to "Только начинаю",
@@ -66,8 +60,6 @@ internal val ruFrequency: Map<String, String> = mapOf(
     "Set to {0}" to "Задать {0}",
     "Word frequency" to "Частотность слов",
     "Set an exact number of words" to "Указать точное число слов",
-    "No level set yet" to "Уровень ещё не задан",
-    "Choose the level closest to yours." to "Выберите уровень, ближайший к вашему.",
     "Your level: {0}" to "Ваш уровень: {0}",
     "Your level: {1} words, beyond {2}" to "Ваш уровень: {1} слово, выше {2}|Ваш уровень: {1} слова, выше {2}|Ваш уровень: {1} слов, выше {2}",
     "Your level: {1} words, between {2} and {3}" to "Ваш уровень: {1} слово, между {2} и {3}|Ваш уровень: {1} слова, между {2} и {3}|Ваш уровень: {1} слов, между {2} и {3}",
@@ -89,14 +81,13 @@ internal val ruFrequency: Map<String, String> = mapOf(
     "The most common words of a language, from the most used down." to "Самые частые слова языка, от самых употребительных к более редким.",
     "Your vocabulary level: {0}" to "Ваш словарный запас: {0}",
     "Change" to "Изменить",
-    "choose one" to "выберите его",
     "Saving the level…" to "Сохранение уровня…",
     "Ranks {0}–{1}" to "Ранги {0}–{1}",
     "Jump to rank" to "Перейти к рангу",
     "Your level" to "Ваш уровень",
     "The {0} most common {1} words in bands of 100, A–Z within each band. Tap a word to save it or change its status." to "{0} самых частых слов ({1}) группами по 100, внутри группы по алфавиту. Нажмите на слово, чтобы сохранить его или изменить статус.",
     "The {0} most common {1} words in bands of 100, A–Z within each band. Click a word to save it or change its status." to "{0} самых частых слов ({1}) группами по 100, внутри группы по алфавиту. Щёлкните по слову, чтобы сохранить его или изменить статус.",
-    "No vocabulary level yet. The one shown is estimated from your words; mark the band you know up to, or" to "Уровень словарного запаса ещё не задан. Показанный оценён по вашим словам; отметьте группу, до которой вы знаете слова, или",
+    "The level shown is estimated from the words you know." to "Показанный уровень оценён по словам, которые вы знаете.",
     "Estimated level" to "Оценка уровня",
     "Known up to here" to "Знаю до этого места",
     "Known up to rank {0}" to "Знаю до ранга {0}",

@@ -38,10 +38,8 @@ data class VocabularySettingsUiState(
     val languageName: String = "",
     /** Null when the app has no frequency list for the language. */
     val list: FrequencyList? = null,
-    /** The level set, 0 for none. */
+    /** The level set; 0, Starter, until one is. */
     val level: Int = 0,
-    /** Whether the reader has ever chosen a level for the language ("just starting out" counts). */
-    val chosen: Boolean = false,
     /** The level picked in the list, not set yet; null while it is the one set. */
     val picked: Int? = null,
     val saving: Boolean = false,
@@ -79,21 +77,18 @@ class VocabularySettingsViewModel(
             val edges = (courses?.observeCourses(loaded.id) ?: flowOf(emptyList()))
                 .map { LevelEdges.of(it, loaded.list?.words?.size ?: 0) }
                 .distinctUntilChanged()
-            combine(levels.observeChosenLevel(loaded.id), edges) { chosen, levelEdges -> Triple(loaded, chosen, levelEdges) }
+            combine(levels.observeLevel(loaded.id), edges) { level, levelEdges -> Triple(loaded, level, levelEdges) }
         }
     }
 
-    val state: StateFlow<VocabularySettingsUiState> = combine(language, picked, saving) { (loaded, chosen, edges), pick, busy ->
-        val level = chosen ?: 0
+    val state: StateFlow<VocabularySettingsUiState> = combine(language, picked, saving) { (loaded, level, edges), pick, busy ->
         VocabularySettingsUiState(
             loading = false,
             languageId = loaded.id,
             languageName = loaded.name,
             list = loaded.list,
             level = level,
-            chosen = chosen != null,
-            // A first choice may be the level already shown: "just starting out" is 0 too.
-            picked = pick?.takeIf { it != level || chosen == null },
+            picked = pick?.takeIf { it != level },
             saving = busy,
             example = loaded.example,
             edges = edges,

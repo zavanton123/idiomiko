@@ -8,7 +8,7 @@ words you save become flashcards.
 ## Getting started
 
 - [Install](install.md): every platform, or the app in your browser.
-- [First start](first-start.md): choose a language and your level.
+- [First start](first-start.md): choose a language, and your level if you know some of it.
 - [Home](home.md): today's goal, your streak and the next step.
 
 ## Read, watch and listen

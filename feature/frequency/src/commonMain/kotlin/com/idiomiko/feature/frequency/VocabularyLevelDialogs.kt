@@ -12,15 +12,14 @@ import com.idiomiko.core.ui.i18n.trPlural
 
 /** Asks before the level moves, saying what happens to the words between the two levels. */
 @Composable
-internal fun LevelConfirmDialog(from: Int, to: Int, onConfirm: () -> Unit, onDismiss: () -> Unit, first: Boolean = false) {
+internal fun LevelConfirmDialog(from: Int, to: Int, onConfirm: () -> Unit, onDismiss: () -> Unit) {
     AppDialog(
         fullScreenOnPhone = true,
         onDismissRequest = onDismiss,
         title = { Text(tr("Set vocabulary level")) },
         text = {
-            val question = if (first) tr("Set your vocabulary level to {0}?", formatCount(to)) else tr("Change vocabulary level from {0} to {1}?", formatCount(from), formatCount(to))
+            val question = if (from == 0) tr("Set your vocabulary level to {0}?", formatCount(to)) else tr("Change vocabulary level from {0} to {1}?", formatCount(from), formatCount(to))
             val outcome = when {
-                first && to == 0 -> tr("No words are marked as known; you can raise the level whenever you like.")
                 to > from -> tr("The words ranked {0}–{1}, and their forms, are saved as known. Words you have already saved keep their status.", formatCount(from + 1), formatCount(to))
                 to == 0 -> tr("The words the level marked as known are taken off your vocabulary, unless you have changed them since.")
                 else -> tr("The words ranked {0}–{1} that the level marked as known are taken off your vocabulary, unless you have changed them since.", formatCount(to + 1), formatCount(from))

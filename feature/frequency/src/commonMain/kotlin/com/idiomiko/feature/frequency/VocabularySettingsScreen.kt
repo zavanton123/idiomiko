@@ -137,7 +137,7 @@ internal fun VocabularySettingsContent(
     }
     val picked = state.picked
     if (confirming && picked != null) {
-        LevelConfirmDialog(from = state.level, to = picked, first = !state.chosen, onConfirm = { confirming = false; onSave() }, onDismiss = { confirming = false })
+        LevelConfirmDialog(from = state.level, to = picked, onConfirm = { confirming = false; onSave() }, onDismiss = { confirming = false })
     }
 }
 
@@ -180,11 +180,10 @@ internal fun ExactLevelSection(state: VocabularySettingsUiState, list: Frequency
 }
 
 /** The card shown chosen: the level picked, else the one set; none for a number of words between two levels. */
-internal fun VocabularySettingsUiState.selectedEdge(): LevelEdge? =
-    if (picked == null && !chosen) null else edges.firstOrNull { it.words == shownLevel }
+internal fun VocabularySettingsUiState.selectedEdge(): LevelEdge? = edges.firstOrNull { it.words == shownLevel }
 
-/** The card of the level set, when one was and it is one of the levels. */
-internal fun VocabularySettingsUiState.currentEdge(): LevelEdge? = if (chosen) edges.firstOrNull { it.words == level } else null
+/** The card of the level set, when it is one of the levels. */
+internal fun VocabularySettingsUiState.currentEdge(): LevelEdge? = edges.firstOrNull { it.words == level }
 
 /** Set level, or what it sets the level to once one is picked. */
 @Composable
@@ -200,10 +199,6 @@ internal fun setLevelLabel(state: VocabularySettingsUiState): String {
 @Composable
 internal fun SettingsLevelStrip(state: VocabularySettingsUiState) {
     val picked = state.picked
-    if (picked == null && !state.chosen) {
-        LevelStrip(tr("No level set yet"), tr("Choose the level closest to yours."), icon = Icons.Default.Info)
-        return
-    }
     val words = state.shownLevel
     val edge = state.edges.firstOrNull { it.words == words }
     val count = formatCount(words)
@@ -220,8 +215,7 @@ internal fun SettingsLevelStrip(state: VocabularySettingsUiState) {
     val what = when {
         picked == null && words == 0 -> tr("No words are marked as known.")
         picked == null -> trPlural(words, "The {1} most common word is marked as known.", "The {1} most common words are marked as known.", count)
-        !state.chosen && words == 0 -> tr("We'll begin with the basics and mark no words as already known.")
-        !state.chosen || picked > state.level -> trPlural(words, "We'll mark the {1} most common word as known.", "We'll mark the {1} most common words as known.", count)
+        picked > state.level -> trPlural(words, "We'll mark the {1} most common word as known.", "We'll mark the {1} most common words as known.", count)
         words == 0 -> tr("The words the level marked as known are taken off your vocabulary, unless you have changed them since.")
         else -> tr("The words past the {0} most common that the level marked as known are taken off your vocabulary, unless you have changed them since.", count)
     }

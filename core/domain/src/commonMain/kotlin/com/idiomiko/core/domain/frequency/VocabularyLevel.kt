@@ -14,7 +14,10 @@ data class LevelChange(val from: Int, val to: Int, val added: Int, val removed: 
 
 /** The vocabulary level of each language and the known terms it saved. */
 interface VocabularyLevelRepository {
-    /** Null while no level was ever chosen; 0 once the reader said they are just starting out. */
+    /**
+     * Null while no level was ever chosen, which counts as 0, Starter. It is not saved as such: sync would take
+     * it for a choice later than the level chosen on another device.
+     */
     fun observeLevel(languageId: Long): Flow<Int?>
     suspend fun level(languageId: Long): Int?
 
@@ -36,14 +39,8 @@ class VocabularyLevelService(
     private val levels: VocabularyLevelRepository,
     private val languages: LanguageRepository,
 ) {
-    /** 0 while no level is set. */
+    /** 0, Starter, while no level is set. */
     fun observeLevel(languageId: Long): Flow<Int> = levels.observeLevel(languageId).map { it ?: 0 }
-
-    /** Null while the reader has never chosen a level for the language. */
-    fun observeChosenLevel(languageId: Long): Flow<Int?> = levels.observeLevel(languageId)
-
-    /** Whether to ask the reader for their level: the language has a frequency list and no level was chosen yet. */
-    suspend fun needsLevel(languageId: Long): Boolean = levels.level(languageId) == null && list(languageId) != null
 
     /** The frequency list of the language with [languageId], or null when the app has none. */
     suspend fun list(languageId: Long): FrequencyList? =

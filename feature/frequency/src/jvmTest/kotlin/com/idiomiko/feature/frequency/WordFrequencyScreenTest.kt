@@ -167,7 +167,7 @@ class WordFrequencyScreenTest {
         onNodeWithText("Known up to rank 100").assertExists()
         assertTrue(onAllNodesWithTag("set-level-0").fetchSemanticsNodes().isEmpty(), "the first band's button would not change the level")
         onNodeWithTag("set-level-100").performClick()
-        onNodeWithText("Change vocabulary level from 0 to 100?", substring = true).assertExists()
+        onNodeWithText("Set your vocabulary level to 100?", substring = true).assertExists()
         System.getenv("FREQUENCY_LEVEL_DIALOG_SCREENSHOT")?.let { save(it) }
         onNodeWithText("Cancel").performClick()
         assertEquals(emptyList(), levelsSet)

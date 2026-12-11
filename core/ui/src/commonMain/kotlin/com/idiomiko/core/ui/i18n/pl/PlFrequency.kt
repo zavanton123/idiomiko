@@ -1,6 +1,6 @@
 package com.idiomiko.core.ui.i18n.pl
 
-/** The word frequency screen, the vocabulary level prompt and dialogs, and the vocabulary settings. */
+/** The word frequency screen, the vocabulary levels and dialogs, and the vocabulary settings. */
 internal val plFrequency: Map<String, String> = mapOf(
     // Status names (TermStatus.label), shown through tr(label).
     "Unknown" to "Nieznane",
@@ -15,7 +15,6 @@ internal val plFrequency: Map<String, String> = mapOf(
     "Set vocabulary level" to "Ustaw poziom słownictwa",
     "Set your vocabulary level to {0}?" to "Ustawić poziom słownictwa na {0}?",
     "Change vocabulary level from {0} to {1}?" to "Zmienić poziom słownictwa z {0} na {1}?",
-    "No words are marked as known; you can raise the level whenever you like." to "Żadne słowo nie zostanie oznaczone jako znane; poziom możesz podnieść w dowolnej chwili.",
     "The words ranked {0}–{1}, and their forms, are saved as known. Words you have already saved keep their status." to "Słowa z pozycji {0}–{1} i ich formy zostaną zapisane jako znane. Słowa, które już zapisałeś, zachowają swój status.",
     "The words the level marked as known are taken off your vocabulary, unless you have changed them since." to "Słowa oznaczone jako znane przez poziom zostaną usunięte ze słownictwa, chyba że od tego czasu je zmieniłeś.",
     "The words ranked {0}–{1} that the level marked as known are taken off your vocabulary, unless you have changed them since." to "Słowa z pozycji {0}–{1} oznaczone jako znane przez poziom zostaną usunięte ze słownictwa, chyba że od tego czasu je zmieniłeś.",
@@ -26,16 +25,11 @@ internal val plFrequency: Map<String, String> = mapOf(
     "{1} words marked as known" to "oznaczono jako znane {1} słowo|oznaczono jako znane {1} słowa|oznaczono jako znane {1} słów",
     "{1} taken off" to "usunięto {1} słowo|usunięto {1} słowa|usunięto {1} słów",
 
-    // VocabularyLevelPrompt.kt
-    "Choose your level" to "Wybierz swój poziom",
+    // LevelPicker.kt
     "Starter" to "Start",
     "I'm just beginning" to "Dopiero zaczynam",
     "{0} level selected" to "Wybrano poziom {0}",
-    "We'll begin with the basics and mark no words as already known." to "Zaczniemy od podstaw i nie oznaczymy żadnych słów jako już znanych.",
     "We'll mark the {1} most common words as known." to "Oznaczymy {1} najczęstsze słowo jako znane.|Oznaczymy {1} najczęstsze słowa jako znane.|Oznaczymy {1} najczęstszych słów jako znane.",
-    "Continue with {0}" to "Kontynuuj: {0}",
-    "How much {0} do you know?" to "Jak dobrze znasz {0}?",
-    "Choose an estimate. Words below this level will start as known." to "Wybierz przybliżoną ocenę. Słowa poniżej tego poziomu od razu dostaną status „Znane”.",
     "Close" to "Zamknij",
     "Saving…" to "Zapisywanie…",
     "Starting out" to "Dopiero zaczynam",
@@ -66,8 +60,6 @@ internal val plFrequency: Map<String, String> = mapOf(
     "Set to {0}" to "Ustaw na {0}",
     "Word frequency" to "Frekwencja słów",
     "Set an exact number of words" to "Ustaw dokładną liczbę słów",
-    "No level set yet" to "Nie ustawiono jeszcze poziomu",
-    "Choose the level closest to yours." to "Wybierz poziom najbliższy twojemu.",
     "Your level: {0}" to "Twój poziom: {0}",
     "Your level: {1} words, beyond {2}" to "Twój poziom: {1} słowo, powyżej {2}|Twój poziom: {1} słowa, powyżej {2}|Twój poziom: {1} słów, powyżej {2}",
     "Your level: {1} words, between {2} and {3}" to "Twój poziom: {1} słowo, między {2} a {3}|Twój poziom: {1} słowa, między {2} a {3}|Twój poziom: {1} słów, między {2} a {3}",
@@ -89,14 +81,13 @@ internal val plFrequency: Map<String, String> = mapOf(
     "The most common words of a language, from the most used down." to "Najczęstsze słowa języka, od najczęściej używanych.",
     "Your vocabulary level: {0}" to "Twój poziom słownictwa: {0}",
     "Change" to "Zmień",
-    "choose one" to "wybierz go",
     "Saving the level…" to "Zapisywanie poziomu…",
     "Ranks {0}–{1}" to "Pozycje {0}–{1}",
     "Jump to rank" to "Przejdź do rangi",
     "Your level" to "Twój poziom",
     "The {0} most common {1} words in bands of 100, A–Z within each band. Tap a word to save it or change its status." to "{0} najczęstszych słów ({1}) w grupach po 100, w grupie alfabetycznie. Dotknij słowa, aby je zapisać lub zmienić jego status.",
     "The {0} most common {1} words in bands of 100, A–Z within each band. Click a word to save it or change its status." to "{0} najczęstszych słów ({1}) w grupach po 100, w grupie alfabetycznie. Kliknij słowo, aby je zapisać lub zmienić jego status.",
-    "No vocabulary level yet. The one shown is estimated from your words; mark the band you know up to, or" to "Nie ustawiono jeszcze poziomu słownictwa. Pokazany jest szacowany na podstawie twoich słów; zaznacz grupę, do której znasz słowa, albo",
+    "The level shown is estimated from the words you know." to "Pokazany poziom jest szacowany na podstawie słów, które znasz.",
     "Estimated level" to "Szacowany poziom",
     "Known up to here" to "Znam do tego miejsca",
     "Known up to rank {0}" to "Znane do pozycji {0}",

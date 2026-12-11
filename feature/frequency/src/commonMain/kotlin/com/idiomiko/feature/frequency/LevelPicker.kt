@@ -168,14 +168,6 @@ private fun LevelBadge(edge: LevelEdge, size: Dp) {
     }
 }
 
-/** What choosing [edge] does: which of the most common words start as known. */
-@Composable
-internal fun ChosenLevelStrip(edge: LevelEdge) {
-    val what = if (edge.words == 0) tr("We'll begin with the basics and mark no words as already known.")
-    else trPlural(edge.words, "We'll mark the {1} most common word as known.", "We'll mark the {1} most common words as known.", formatCount(edge.words))
-    LevelStrip(tr("{0} level selected", edge.code()), what)
-}
-
 /** A line under the level cards: [title] in bold, then [text]. */
 @Composable
 internal fun LevelStrip(title: String, text: String, icon: ImageVector = Icons.Default.CheckCircle) {

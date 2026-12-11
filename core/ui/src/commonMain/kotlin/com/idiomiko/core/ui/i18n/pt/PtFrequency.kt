@@ -1,6 +1,6 @@
 package com.idiomiko.core.ui.i18n.pt
 
-/** The word frequency screen, the vocabulary level prompt and dialogs, and the vocabulary settings. */
+/** The word frequency screen, the vocabulary levels and dialogs, and the vocabulary settings. */
 internal val ptFrequency: Map<String, String> = mapOf(
     // Status names (TermStatus.label), shown through tr(label).
     "Unknown" to "Desconhecida",
@@ -15,7 +15,6 @@ internal val ptFrequency: Map<String, String> = mapOf(
     "Set vocabulary level" to "Definir nível de vocabulário",
     "Set your vocabulary level to {0}?" to "Definir seu nível de vocabulário como {0}?",
     "Change vocabulary level from {0} to {1}?" to "Mudar o nível de vocabulário de {0} para {1}?",
-    "No words are marked as known; you can raise the level whenever you like." to "Nenhuma palavra será marcada como conhecida; você pode aumentar o nível quando quiser.",
     "The words ranked {0}–{1}, and their forms, are saved as known. Words you have already saved keep their status." to "As palavras nas posições {0}–{1} e suas formas serão salvas como conhecidas. As palavras que você já salvou mantêm o status.",
     "The words the level marked as known are taken off your vocabulary, unless you have changed them since." to "As palavras que o nível marcou como conhecidas serão removidas do seu vocabulário, a menos que você as tenha alterado desde então.",
     "The words ranked {0}–{1} that the level marked as known are taken off your vocabulary, unless you have changed them since." to "As palavras nas posições {0}–{1} que o nível marcou como conhecidas serão removidas do seu vocabulário, a menos que você as tenha alterado desde então.",
@@ -26,16 +25,11 @@ internal val ptFrequency: Map<String, String> = mapOf(
     "{1} words marked as known" to "{1} palavra marcada como conhecida|{1} palavras marcadas como conhecidas",
     "{1} taken off" to "{1} removida|{1} removidas",
 
-    // VocabularyLevelPrompt.kt
-    "Choose your level" to "Escolha seu nível",
+    // LevelPicker.kt
     "Starter" to "Início",
     "I'm just beginning" to "Estou só começando",
     "{0} level selected" to "Nível {0} selecionado",
-    "We'll begin with the basics and mark no words as already known." to "Vamos começar pelo básico e não marcar nenhuma palavra como já conhecida.",
     "We'll mark the {1} most common words as known." to "Vamos marcar a {1} palavra mais comum como conhecida.|Vamos marcar as {1} palavras mais comuns como conhecidas.",
-    "Continue with {0}" to "Continuar com {0}",
-    "How much {0} do you know?" to "Quanto de {0} você sabe?",
-    "Choose an estimate. Words below this level will start as known." to "Escolha uma estimativa. As palavras abaixo deste nível começarão como conhecidas.",
     "Close" to "Fechar",
     "Saving…" to "Salvando…",
     "Starting out" to "Começando agora",
@@ -66,8 +60,6 @@ internal val ptFrequency: Map<String, String> = mapOf(
     "Set to {0}" to "Definir como {0}",
     "Word frequency" to "Frequência de palavras",
     "Set an exact number of words" to "Definir um número exato de palavras",
-    "No level set yet" to "Nenhum nível definido ainda",
-    "Choose the level closest to yours." to "Escolha o nível mais próximo do seu.",
     "Your level: {0}" to "Seu nível: {0}",
     "Your level: {1} words, beyond {2}" to "Seu nível: {1} palavra, além de {2}|Seu nível: {1} palavras, além de {2}",
     "Your level: {1} words, between {2} and {3}" to "Seu nível: {1} palavra, entre {2} e {3}|Seu nível: {1} palavras, entre {2} e {3}",
@@ -89,14 +81,13 @@ internal val ptFrequency: Map<String, String> = mapOf(
     "The most common words of a language, from the most used down." to "As palavras mais comuns de um idioma, da mais usada para a menos usada.",
     "Your vocabulary level: {0}" to "Seu nível de vocabulário: {0}",
     "Change" to "Alterar",
-    "choose one" to "escolha um",
     "Saving the level…" to "Salvando o nível…",
     "Ranks {0}–{1}" to "Posições {0}–{1}",
     "Jump to rank" to "Ir para a posição",
     "Your level" to "Seu nível",
     "The {0} most common {1} words in bands of 100, A–Z within each band. Tap a word to save it or change its status." to "As {0} palavras mais comuns ({1}) em blocos de 100, de A a Z dentro de cada bloco. Toque numa palavra para salvá-la ou mudar o status.",
     "The {0} most common {1} words in bands of 100, A–Z within each band. Click a word to save it or change its status." to "As {0} palavras mais comuns ({1}) em blocos de 100, de A a Z dentro de cada bloco. Clique numa palavra para salvá-la ou mudar o status.",
-    "No vocabulary level yet. The one shown is estimated from your words; mark the band you know up to, or" to "Ainda sem nível de vocabulário. O mostrado é estimado pelas suas palavras; marque o bloco até onde você sabe, ou",
+    "The level shown is estimated from the words you know." to "O nível mostrado é estimado pelas palavras que você conhece.",
     "Estimated level" to "Nível estimado",
     "Known up to here" to "Sei até aqui",
     "Known up to rank {0}" to "Conhecidas até a posição {0}",

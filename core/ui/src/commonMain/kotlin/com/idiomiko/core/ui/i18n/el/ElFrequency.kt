@@ -1,6 +1,6 @@
 package com.idiomiko.core.ui.i18n.el
 
-/** The word frequency screen, the vocabulary level prompt and dialogs, and the vocabulary settings. */
+/** The word frequency screen, the vocabulary levels and dialogs, and the vocabulary settings. */
 internal val elFrequency: Map<String, String> = mapOf(
     // Status names (TermStatus.label), shown through tr(label).
     "Unknown" to "Άγνωστη",
@@ -15,7 +15,6 @@ internal val elFrequency: Map<String, String> = mapOf(
     "Set vocabulary level" to "Ορισμός επιπέδου λεξιλογίου",
     "Set your vocabulary level to {0}?" to "Ορισμός του επιπέδου λεξιλογίου σας σε {0};",
     "Change vocabulary level from {0} to {1}?" to "Αλλαγή επιπέδου λεξιλογίου από {0} σε {1};",
-    "No words are marked as known; you can raise the level whenever you like." to "Καμία λέξη δεν σημειώνεται ως γνωστή· μπορείτε να ανεβάσετε το επίπεδο όποτε θέλετε.",
     "The words ranked {0}–{1}, and their forms, are saved as known. Words you have already saved keep their status." to "Οι λέξεις στις θέσεις {0}–{1} και οι τύποι τους αποθηκεύονται ως γνωστές. Οι λέξεις που έχετε ήδη αποθηκεύσει κρατούν την κατάστασή τους.",
     "The words the level marked as known are taken off your vocabulary, unless you have changed them since." to "Οι λέξεις που το επίπεδο σημείωσε ως γνωστές αφαιρούνται από το λεξιλόγιό σας, εκτός αν τις έχετε αλλάξει από τότε.",
     "The words ranked {0}–{1} that the level marked as known are taken off your vocabulary, unless you have changed them since." to "Οι λέξεις στις θέσεις {0}–{1} που το επίπεδο σημείωσε ως γνωστές αφαιρούνται από το λεξιλόγιό σας, εκτός αν τις έχετε αλλάξει από τότε.",
@@ -26,16 +25,11 @@ internal val elFrequency: Map<String, String> = mapOf(
     "{1} words marked as known" to "{1} λέξη σημειώθηκε ως γνωστή|{1} λέξεις σημειώθηκαν ως γνωστές",
     "{1} taken off" to "αφαιρέθηκε {1} λέξη|αφαιρέθηκαν {1} λέξεις",
 
-    // VocabularyLevelPrompt.kt
-    "Choose your level" to "Επιλέξτε το επίπεδό σας",
+    // LevelPicker.kt
     "Starter" to "Αρχή",
     "I'm just beginning" to "Μόλις ξεκινάω",
     "{0} level selected" to "Επιλέχθηκε το {0}",
-    "We'll begin with the basics and mark no words as already known." to "Θα ξεκινήσουμε από τα βασικά, χωρίς να σημειώσουμε καμία λέξη ως ήδη γνωστή.",
     "We'll mark the {1} most common words as known." to "Θα σημειώσουμε τη {1} πιο συχνή λέξη ως γνωστή.|Θα σημειώσουμε τις {1} πιο συχνές λέξεις ως γνωστές.",
-    "Continue with {0}" to "Συνέχεια με {0}",
-    "How much {0} do you know?" to "Πόσο καλά ξέρετε {0};",
-    "Choose an estimate. Words below this level will start as known." to "Επιλέξτε μια εκτίμηση. Οι λέξεις κάτω από αυτό το επίπεδο θα ξεκινούν ως γνωστές.",
     "Close" to "Κλείσιμο",
     "Saving…" to "Αποθήκευση…",
     "Starting out" to "Μόλις ξεκινώ",
@@ -66,8 +60,6 @@ internal val elFrequency: Map<String, String> = mapOf(
     "Set to {0}" to "Ορισμός σε {0}",
     "Word frequency" to "Συχνότητα λέξεων",
     "Set an exact number of words" to "Ορισμός ακριβούς αριθμού λέξεων",
-    "No level set yet" to "Δεν έχει οριστεί ακόμη επίπεδο",
-    "Choose the level closest to yours." to "Επιλέξτε το επίπεδο που πλησιάζει περισσότερο το δικό σας.",
     "Your level: {0}" to "Το επίπεδό σας: {0}",
     "Your level: {1} words, beyond {2}" to "Το επίπεδό σας: {1} λέξη, πέρα από το {2}|Το επίπεδό σας: {1} λέξεις, πέρα από το {2}",
     "Your level: {1} words, between {2} and {3}" to "Το επίπεδό σας: {1} λέξη, ανάμεσα σε {2} και {3}|Το επίπεδό σας: {1} λέξεις, ανάμεσα σε {2} και {3}",
@@ -89,14 +81,13 @@ internal val elFrequency: Map<String, String> = mapOf(
     "The most common words of a language, from the most used down." to "Οι πιο συχνές λέξεις μιας γλώσσας, από την πιο συχνή προς τις σπανιότερες.",
     "Your vocabulary level: {0}" to "Το επίπεδο λεξιλογίου σας: {0}",
     "Change" to "Αλλαγή",
-    "choose one" to "επιλέξτε ένα",
     "Saving the level…" to "Αποθήκευση του επιπέδου…",
     "Ranks {0}–{1}" to "Θέσεις {0}–{1}",
     "Jump to rank" to "Μετάβαση σε κατάταξη",
     "Your level" to "Το επίπεδό σας",
     "The {0} most common {1} words in bands of 100, A–Z within each band. Tap a word to save it or change its status." to "Οι {0} πιο συχνές λέξεις ({1}) σε ομάδες των 100, αλφαβητικά μέσα σε κάθε ομάδα. Πατήστε μια λέξη για να την αποθηκεύσετε ή να αλλάξετε την κατάστασή της.",
     "The {0} most common {1} words in bands of 100, A–Z within each band. Click a word to save it or change its status." to "Οι {0} πιο συχνές λέξεις ({1}) σε ομάδες των 100, αλφαβητικά μέσα σε κάθε ομάδα. Κάντε κλικ σε μια λέξη για να την αποθηκεύσετε ή να αλλάξετε την κατάστασή της.",
-    "No vocabulary level yet. The one shown is estimated from your words; mark the band you know up to, or" to "Δεν έχει οριστεί ακόμη επίπεδο λεξιλογίου. Αυτό που φαίνεται εκτιμάται από τις λέξεις σας· σημειώστε την ομάδα μέχρι την οποία ξέρετε, ή",
+    "The level shown is estimated from the words you know." to "Το επίπεδο που εμφανίζεται εκτιμάται από τις λέξεις που ξέρετε.",
     "Estimated level" to "Εκτιμώμενο επίπεδο",
     "Known up to here" to "Γνωστές ως εδώ",
     "Known up to rank {0}" to "Γνωστές έως τη θέση {0}",

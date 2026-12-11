@@ -110,8 +110,9 @@ class VocabularySettingsScreenTest {
     @Test
     fun pickingB1AndSettingItSavesItsWordsAsKnown() = runDesktopComposeUiTest(width = 1586, height = 1100) {
         show()
-        awaitText("No level set yet")
-        assertNoCardSelected()
+        awaitText("Your level: Starter")
+        onNodeWithTag("level-card-Starter").assertIsSelected()
+        onNodeWithText("No words are marked as known.", substring = true).assertExists()
         onNodeWithTag("set-vocabulary-level").assertIsNotEnabled()
         assertTrue(viewModel.state.value.example.count { it.isWord } > 50, "the example is a sample story")
         onNodeWithTag("level-card-B1").performClick()
