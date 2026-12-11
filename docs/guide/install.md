@@ -1,15 +1,13 @@
 # Install
 
-Downloads are on the [latest release](https://github.com/zavanton123/idiomiko/releases/latest).
-
-| Platform | File | Notes |
+| Platform | Where | Notes |
 | --- | --- | --- |
-| Browser | [app.idiomiko.com](https://app.idiomiko.com) | Nothing to install. The library lasts only for the browser session, so sign in to sync or make a backup before closing the tab. |
-| Windows | `…-windows-x64.msi` | Not signed: on "Windows protected your PC", choose **More info → Run anyway**. |
-| macOS (Apple silicon: M1 and newer) | `…-macos-arm64.dmg` | Drag Idiomiko to Applications. |
-| macOS (Intel) | `…-macos-x64.dmg` | Drag Idiomiko to Applications. To see which you have: Apple menu → About This Mac → Chip or Processor. |
-| Linux | `.deb`, `.rpm` or `.tar.gz` | `sudo apt install ./Idiomiko-….deb` or `sudo dnf install ./Idiomiko-….rpm`. |
+| Browser | [app.idiomiko.com](https://app.idiomiko.com) | Nothing to install. The library lasts only for the session: sync or make a backup before closing the tab. |
+| iPhone, iPad | [App Store](https://apps.apple.com/app/id6845604556) | |
 | Android | `….apk` | Allow installs from your browser or file manager when asked. |
-| iPhone, iPad | `…-ios-unsigned.ipa` | Install with [AltStore](https://altstore.io) or [Sideloadly](https://sideloadly.io). With a free Apple ID it needs refreshing every 7 days. |
+| macOS | `…-macos-arm64.dmg` for Apple silicon (M1 and newer), `…-macos-x64.dmg` for Intel | Drag Idiomiko to Applications. |
+| Windows | `…-windows-x64.msi` | On "Windows protected your PC", choose **More info → Run anyway**. |
+| Linux | `.deb`, `.rpm` or `.tar.gz` | `sudo apt install ./Idiomiko-….deb` or `sudo dnf install ./Idiomiko-….rpm`. |
 
-The desktop app tells you when a new version is out and installs it when you ask.
+The files are on the [latest release](https://github.com/zavanton123/idiomiko/releases/latest). The desktop app tells
+you when a new version is out and installs it when you ask.

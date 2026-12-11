@@ -1,29 +1,45 @@
-# Settings worth knowing
+# Settings
 
-Open them from the avatar menu (**Settings**) or, on a phone, from **More**.
+Open them from the avatar at the top right.
 
-- **Speech.** Pick the voice engine:
-  - **System voices**: the device's own voices.
-  - **Piper**: offline neural voices.
-  - **Kokoro**: a high-quality offline voice for a few languages.
+## General
 
-  Download a voice once, try it with the play button, and it works offline from then on.
+The theme (light, dark and over 30 colour schemes), the reading font, text size and line height. You can add a font of
+your own.
 
-  ![Speech settings](images/speech.png)
-- **Translation.** Choose where sentence translations come from:
-  - **MyMemory**: online and free.
-  - **Google Translate**: needs your own API key.
-  - **On this device**: works with no network after a one-time download.
+**Show learning levels** splits **Learning** into four levels and adds **Ignored**.
 
-  You can also import your own Yomitan, MDict or StarDict dictionaries here.
-- **Backups.** **Create backup** saves your languages, books, vocabulary, reading history and
-  settings to a file. **Choose file** restores one, on this device or another. Make one now and
-  then, and always before reinstalling.
+![General settings](images/settings.png)
 
-  ![Backups](images/backups.png)
-- **Account and sync.** Sign in from the avatar menu to keep your library the same on all your
-  devices. You don't need an account to use Idiomiko. You can manage it on the web at
-  [idiomiko.com/account](https://idiomiko.com/account).
-- **General.** Theme, reading font, text size and line height, with a live preview.
+## Speech
 
-  ![General settings](images/settings.png)
+| Engine | |
+| --- | --- |
+| System voices | Your device's own voices. |
+| Piper | Neural voices that work offline, for most languages. |
+| Kokoro | A higher-quality offline voice for a few languages. |
+
+Try a voice with its play button, and set the speed and the **pause between sentences**.
+
+<img src="images/phone-speech.png" alt="Speech settings on a phone" width="250">
+
+## Translation
+
+| Engine | |
+| --- | --- |
+| On this device | Free and offline after one download. |
+| MyMemory | Free and online, with a daily limit. |
+| Google Translate | Online, with your own API key. |
+
+Here you can also add dictionaries made for Yomitan, MDict or StarDict. Their entries show beside the built-in one.
+
+## The rest
+
+- **Languages**: what you learn, and the languages of the meanings and the app.
+- **Goals**: minutes a day.
+- **Flashcards**, **Playlists**, **Vocabulary**: see [Flashcards](flashcards.md), [Playlists](playlists.md) and
+  [First start](first-start.md).
+- **Hotkeys**: every [keyboard shortcut](shortcuts.md), to change as you like.
+- **Backups**, **Export my data**: see [Account and your data](account.md).
+- **Clear data**: removes your library and downloads from this device.
+- **Experiments**: features still being built, such as [videos](videos.md).

@@ -1,19 +1,25 @@
 # Flashcards
 
-**Flashcards › Review flashcards** (the badge shows how many are due) goes through your cards with
-spaced repetition. Each card shows the word in the sentence where you saved it, with the word
-blanked out.
+Each word you are learning gets a card, shown in the sentence where you met it. The badge on **Flashcards** says how many
+are waiting.
 
 ![A flashcard](images/flashcard-front.png)
 
-Try to recall the word, then press **Show answer** and grade yourself:
+Recall the word and press **Show answer**, then:
 
-- **Again**: you didn't know it. It comes back in a minute.
-- **Hard**, **Good** or **Easy**: you knew it. The better you knew it, the longer until you see it again.
-
-Switch **Show** to **Type** at the top right to type the answer instead.
+- **Again** if you didn't know it: it comes back soon.
+- **Good** if you did: the longer you remember it, the later it returns.
 
 ![The answer side](images/flashcard-back.png)
 
-Keep at least a few minutes of reviews a day: the badge on **Flashcards** tells you when cards are
-waiting.
+The switch at the top right changes how you answer: **show**, **type** the word or, where your device can hear you, **say**
+it.
+
+## More
+
+- **Browse flashcards**: search, sort, edit, suspend or reschedule cards.
+- **Flashcard statistics**: reviews, retention and what is coming up.
+- **Study more**: review ahead, or go over the cards you forgot.
+- **Settings › Flashcards**: cards a day, how well you want to remember (the schedule is FSRS, as in Anki), and all four
+  answers, with **Hard** and **Easy**.
+- **Export to Anki**: a deck with sound and your progress. On desktop, cards can go straight into a running Anki.
