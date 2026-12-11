@@ -163,7 +163,7 @@ class SyncRunnerTest {
     fun aSyncRefusedForWantOfASubscriptionResumesOnceTheAccountHasOne() = runTest {
         val sync = Sync()
         val runner = SyncRunner(sync, scope = backgroundScope)
-        runner.subscriptionActive()
+        runner.accountReady()
         runCurrent()
         assertEquals(0, sync.started, "nothing was refused")
 
@@ -171,11 +171,11 @@ class SyncRunnerTest {
         runCatching { runner.syncNow() }
         assertEquals(AccountProblem.SUBSCRIPTION_REQUIRED, runner.status.value.problem)
         sync.failWith = null
-        runner.subscriptionActive()
+        runner.accountReady()
         runCurrent()
         assertEquals(1, sync.syncs)
         assertNull(runner.status.value.problem)
-        runner.subscriptionActive()
+        runner.accountReady()
         runCurrent()
         assertEquals(2, sync.started, "once")
     }

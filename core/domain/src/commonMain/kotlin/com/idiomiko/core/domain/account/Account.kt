@@ -65,6 +65,8 @@ enum class AccountProblem {
     /** The device was signed out, here or from another device. */
     SIGNED_OUT,
     SUBSCRIPTION_REQUIRED,
+    /** The account's email address is not confirmed yet: it may not sync or subscribe until it is. */
+    EMAIL_UNCONFIRMED,
     /** Too many requests from this address for now: a minute later they are taken again. */
     BUSY,
     /** The address was sent as many codes as it may be for now: more go to it an hour later. */

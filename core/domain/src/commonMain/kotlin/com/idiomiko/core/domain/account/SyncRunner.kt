@@ -37,7 +37,7 @@ data class SyncStatus(
  * Runs the syncs the reader asks for (from the sync prompt, a phone page pulled down, or the account
  * page's question about combining two libraries) one at a time: asked while a sync is under way, it
  * waits for that one and gives its result. It never syncs on its own, but to finish a sync the account
- * refused for want of a subscription once it has one. It waits rather than combine two libraries, which
+ * refused for want of a subscription or a confirmed email once it has them. It waits rather than combine two libraries, which
  * only the reader can choose.
  */
 class SyncRunner(
@@ -77,11 +77,11 @@ class SyncRunner(
     }
 
     /**
-     * The account may sync, as after subscribing or renewing: a sync it refused for want of a subscription is
-     * run again in the background, so sync resumes without being asked twice and no refusal stays behind.
+     * The account may sync, as after subscribing, renewing or confirming its email: a sync it refused for want of
+     * that is run again in the background, so sync resumes without being asked twice and no refusal stays behind.
      */
-    fun subscriptionActive() {
-        if (_status.value.problem != AccountProblem.SUBSCRIPTION_REQUIRED || _status.value.running) return
+    fun accountReady() {
+        if (_status.value.problem !in REFUSALS || _status.value.running) return
         _status.update { it.copy(problem = null) }
         scope.launch {
             try {
@@ -149,6 +149,9 @@ class SyncRunner(
         }
     }
 }
+
+/** Why an account refuses to sync for now, though nothing went wrong. */
+private val REFUSALS = setOf(AccountProblem.SUBSCRIPTION_REQUIRED, AccountProblem.EMAIL_UNCONFIRMED)
 
 sealed interface SyncResult {
     data class Done(val summary: SyncSummary) : SyncResult

@@ -49,6 +49,7 @@ import com.idiomiko.core.ui.LocalStorePlanSource
 import com.idiomiko.core.ui.components.AppIcons
 import com.idiomiko.core.ui.components.AppSpinner
 import com.idiomiko.core.ui.components.ButtonTone
+import com.idiomiko.core.ui.components.AccountAvatar
 import com.idiomiko.core.ui.components.CardHeader
 import com.idiomiko.core.ui.components.CardHeaderSize
 import com.idiomiko.core.ui.components.ConfirmDialog
@@ -78,12 +79,14 @@ import kotlin.time.Duration.Companion.seconds
 
 /**
  * Signed in: the profile beside how syncing stands, of equal height, with the plans and deleting the
- * account below them. A phone, or a window too narrow for two cards, stacks them.
+ * account below them. A phone, or a window too narrow for two cards, stacks them. Until the account's email
+ * is confirmed, the profile asks for that alone.
  */
 @Composable
 internal fun SignedInCards(state: AccountUiState, actions: AccountViewModel?, onOpenPlans: () -> Unit = {}) {
     val compact = LocalWindowWidth.current.isCompact
-    BoxWithConstraints(Modifier.fillMaxWidth()) {
+    if (state.unconfirmed) ProfileCard(state, actions, onOpenPlans, Modifier)
+    else BoxWithConstraints(Modifier.fillMaxWidth()) {
         if (compact || maxWidth < SIDE_BY_SIDE_WIDTH) {
             Column(verticalArrangement = Arrangement.spacedBy(if (compact) AppSpacing.l else AppSpacing.xl)) {
                 ProfileCard(state, actions, onOpenPlans, Modifier)
@@ -119,18 +122,18 @@ private fun ProfileCard(state: AccountUiState, actions: AccountViewModel?, onOpe
     val name = account?.name ?: badge?.name
     AccountPart(null, null, modifier.testTag("account-card")) {
         Column(Modifier.fillMaxWidth(), horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(AppSpacing.s)) {
-            ProfilePicture(
-                state, actions, name, email, badge?.picture, if (compact) AVATAR_COMPACT else AVATAR,
-                letterStyle = if (compact) AppText.headline else AppText.screenTitle,
-            )
+            val size = if (compact) AVATAR_COMPACT else AVATAR
+            val letters = if (compact) AppText.headline else AppText.screenTitle
+            if (state.unconfirmed) AccountAvatar(name, email, badge?.picture, size, letterStyle = letters)
+            else ProfilePicture(state, actions, name, email, badge?.picture, size, letterStyle = letters)
             Text(name ?: email, style = AppText.headline, textAlign = TextAlign.Center)
             if (name != null) Text(email, style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant, textAlign = TextAlign.Center)
             StatusPill(tr("Signed in"), AppAccents.onWash(StatusTints.ok), Modifier.padding(top = AppSpacing.xs).testTag("account-signed-in"))
         }
-        if (account != null && !account.emailVerified) ConfirmEmail(state, actions)
+        if (state.unconfirmed) ConfirmEmail(state, actions)
         // Without plans to offer, only a running subscription is said, and nothing leads to buying or changing one.
         val plansOffered = LocalPlansOffered.current
-        account?.plan?.takeIf { plansOffered || it.active }?.let { CurrentPlan(state, it, actions, onOpenPlans, plansOffered) }
+        account?.plan?.takeIf { !state.unconfirmed && (plansOffered || it.active) }?.let { CurrentPlan(state, it, actions, onOpenPlans, plansOffered) }
         Spacer(Modifier.weight(1f))
         SecondaryButton(
             tr("Sign out"), onClick = { actions?.signOut() }, icon = Icons.AutoMirrored.Filled.ExitToApp, enabled = state.busy == null,

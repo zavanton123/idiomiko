@@ -93,7 +93,7 @@ class AccountScreenTest {
     ) : AccountRepository {
         override suspend fun webCheckout() = webCheckout
         override val signedIn = MutableStateFlow<String?>(null)
-        var confirmed = false
+        var confirmed = true
         val reported = mutableListOf<StoreReceipt>()
         var uploaded: ByteArray? = null
 
@@ -504,7 +504,7 @@ class AccountScreenTest {
 
     @Test
     fun signingInShowsTheAccount() = runDesktopComposeUiTest(width = 1400, height = 1600) {
-        val accounts = FakeAccounts()
+        val accounts = FakeAccounts().apply { confirmed = false }
         show(accounts)
         save("ACCOUNT_SCREENSHOT", "-signed-out")
         onNodeWithTag("account-email").performTextInput("reader@example.com")
@@ -520,7 +520,12 @@ class AccountScreenTest {
         onNodeWithTag("account-plans").assertDoesNotExist()
         onNodeWithText("Pixel 9").assertDoesNotExist()
 
-        // The email is not confirmed yet: a wrong code says so, the right one confirms it.
+        // The email is not confirmed yet, so the account offers nothing else: a wrong code says so, the right one confirms it.
+        onNodeWithTag("account-sync-card").assertDoesNotExist()
+        onNodeWithTag("account-plan").assertDoesNotExist()
+        onNodeWithTag("account-change-photo").assertDoesNotExist()
+        onNodeWithTag("account-sign-out").assertExists()
+        save("ACCOUNT_SCREENSHOT", "-unconfirmed")
         onNodeWithTag("confirm-code").performTextInput("000000")
         onNodeWithText("Confirm").performClick()
         waitUntil(timeoutMillis = 5_000) { onAllNodesWithText("That code is wrong or has expired").fetchSemanticsNodes().isNotEmpty() }
@@ -529,8 +534,22 @@ class AccountScreenTest {
         onNodeWithText("Confirm").performClick()
         waitUntil(timeoutMillis = 5_000) { onAllNodesWithText("Your email is confirmed").fetchSemanticsNodes().isNotEmpty() }
 
+        onNodeWithTag("account-sync-card").assertExists()
         assertEquals(0, onAllNodesWithText("Cloud backups").fetchSemanticsNodes().size, "the account keeps no backups")
         save("ACCOUNT_SCREENSHOT")
+    }
+
+    /** The email's link confirms the account on whatever device it is opened: the page notices by itself. */
+    @Test
+    fun confirmingWithTheEmailsLinkIsNoticed() = runDesktopComposeUiTest(width = 1400, height = 1600) {
+        val accounts = FakeAccounts().apply { confirmed = false; signedIn.value = "reader@example.com" }
+        show(accounts)
+        waitUntil(timeoutMillis = 5_000) { onAllNodesWithTag("confirm-code").fetchSemanticsNodes().isNotEmpty() }
+        onNodeWithText("reader@example.com, or enter its code here", substring = true).assertExists()
+        accounts.confirmed = true
+        waitUntil(timeoutMillis = 15_000) { onAllNodesWithText("Your email is confirmed").fetchSemanticsNodes().isNotEmpty() }
+        onNodeWithTag("confirm-code").assertDoesNotExist()
+        onNodeWithTag("account-sync-card").assertExists()
     }
 
     /** Without a subscription the profile says Free and leads to the checkout; with one, it names it and leads to where it is changed. */

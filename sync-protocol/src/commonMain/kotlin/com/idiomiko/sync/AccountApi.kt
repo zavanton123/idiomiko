@@ -134,6 +134,8 @@ object ApiErrors {
     const val BAD_ID_TOKEN = "bad_id_token"
     const val PROVIDER_NOT_SET_UP = "provider_not_set_up"
     const val SUBSCRIPTION_REQUIRED = "subscription_required"
+    /** The account's email address is not confirmed yet (403): until it is, the account holds nothing. */
+    const val EMAIL_UNCONFIRMED = "email_unconfirmed"
     const val NOT_FOUND = "not_found"
     const val RATE_LIMITED = "rate_limited"
     /** An email address was sent as many codes as it may be for now (429); an hour later it gets more. */

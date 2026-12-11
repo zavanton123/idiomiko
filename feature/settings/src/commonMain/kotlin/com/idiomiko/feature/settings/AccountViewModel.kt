@@ -36,6 +36,7 @@ import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.Job
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
+import kotlin.time.Duration.Companion.seconds
 
 /** What the account page shows. */
 data class AccountUiState(
@@ -76,9 +77,15 @@ data class AccountUiState(
     /** The checkout could not be opened over the page: the page says so and opens the browser's instead. */
     val checkoutFailed: Boolean = false,
 ) {
+    /** The account's email is still to be confirmed: until then the account can do nothing else. */
+    val unconfirmed: Boolean get() = account?.emailVerified == false
+
     /** Signed out again: what is about the account goes, what is about this device stays. */
     fun signedOut(): AccountUiState = AccountUiState(available = available, sync = sync, unsent = unsent, knownWords = knownWords, storeBuild = storeBuild)
 }
+
+/** How often the account is looked at while the email's link may be opened elsewhere. */
+private val CHECK_CONFIRMED_EVERY = 5.seconds
 
 enum class AccountTask { SIGNING_IN, LOADING, SENDING_CODE, CONFIRMING, SUBSCRIBING, SYNCING, DELETING, PICTURE }
 
@@ -178,7 +185,23 @@ class AccountViewModel(
     fun confirm(code: String) = work(AccountTask.CONFIRMING) {
         accounts.confirmEmail(code.trim())
         load()
-        _state.update { it.copy(done = AccountDone.EMAIL_CONFIRMED) }
+    }
+
+    /**
+     * Looks every few seconds whether the email was confirmed with the link in it, opened on whatever device,
+     * until it is. A look that fails is no problem to say: the next one tells.
+     */
+    suspend fun awaitConfirmation() {
+        while (_state.value.unconfirmed) {
+            delay(CHECK_CONFIRMED_EVERY)
+            // Something else under way reads the account itself.
+            if (_state.value.busy != null) continue
+            try {
+                if (accounts.account().emailVerified) load()
+            } catch (e: AccountException) {
+                if (e.problem == AccountProblem.SIGNED_OUT) return reload()
+            }
+        }
     }
 
     fun forgotPassword(email: String) = work(AccountTask.SENDING_CODE) {
@@ -280,7 +303,7 @@ class AccountViewModel(
     }
 
     private fun subscribed() {
-        sync.subscriptionActive()
+        sync.accountReady()
         requests.checkoutDone()
         _state.update { it.copy(done = AccountDone.SUBSCRIBED) }
     }
@@ -310,19 +333,26 @@ class AccountViewModel(
     /** Signing in is asking to sync: an account without a subscription is told at once that sync needs one. */
     private suspend fun loadSignedIn() {
         load()
-        if (_state.value.account?.plan?.active == false) _state.update { it.copy(subscriptionNeeded = true) }
+        val account = _state.value.account ?: return
+        if (account.emailVerified && !account.plan.active) _state.update { it.copy(subscriptionNeeded = true) }
     }
 
     private suspend fun load() {
         val account = accounts.account()
         _state.update {
-            it.copy(signedIn = accounts.signedIn.value, account = account, storeAvailable = subscriptions != null)
+            // Confirmed since the last look, by the code here or the email's link anywhere.
+            val confirmed = it.unconfirmed && account.emailVerified && it.account?.id == account.id
+            it.copy(
+                signedIn = accounts.signedIn.value, account = account, storeAvailable = subscriptions != null,
+                done = if (confirmed) AccountDone.EMAIL_CONFIRMED else it.done,
+            )
         }
+        if (!account.emailVerified) return
         if (inPlaceCheckout != null && !account.plan.active && _state.value.webCheckout == null) {
             viewModelScope.launch { accounts.webCheckout()?.let { setup -> _state.update { it.copy(webCheckout = setup) } } }
         }
         if (requests.awaitingCheckout) if (account.plan.active) subscribed() else watchCheckout()
-        else if (account.plan.active) sync.subscriptionActive()
+        else if (account.plan.active) sync.accountReady()
         // The store answers in its own time, and one that cannot be reached leaves the page without plans to buy.
         val store = subscriptions ?: return
         if (account.plan.active) return _state.update { it.copy(products = emptyList()) }

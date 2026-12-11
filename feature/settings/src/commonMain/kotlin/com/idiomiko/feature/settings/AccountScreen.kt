@@ -29,7 +29,9 @@ import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.compose.LifecycleEventEffect
+import androidx.lifecycle.compose.LocalLifecycleOwner
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import androidx.lifecycle.repeatOnLifecycle
 import com.idiomiko.core.domain.account.AccountProblem
 import com.idiomiko.core.domain.account.PlanPeriod
 import com.idiomiko.core.domain.account.StoreProduct
@@ -230,16 +232,23 @@ internal fun planText(state: AccountUiState): String? {
 /** The plan's source when the service lets the account sync without paying. */
 internal const val FREE_SOURCE = "free"
 
+/**
+ * All an account can do until its email is confirmed: opening the link in the email, on any device, which is
+ * noticed here while the page is looked at, or typing the email's code.
+ */
 @Composable
 internal fun ConfirmEmail(state: AccountUiState, actions: AccountViewModel?) {
     var code by rememberSaveable { mutableStateOf("") }
-    Notice(tr("Confirm your email"), message = tr("Enter the code we sent to your email."), icon = Icons.Default.Warning, tint = MaterialTheme.colorScheme.tertiary) {
+    val lifecycle = LocalLifecycleOwner.current.lifecycle
+    LaunchedEffect(actions, lifecycle) { lifecycle.repeatOnLifecycle(Lifecycle.State.RESUMED) { actions?.awaitConfirmation() } }
+    val message = tr("Press the button in the email we sent to {0}, or enter its code here. Then you can sync. Accounts not confirmed within 7 days are deleted.", state.signedIn.orEmpty())
+    Notice(tr("Confirm your email"), message = message, icon = Icons.Default.Warning, tint = MaterialTheme.colorScheme.tertiary) {
         // The code and its button on one line, asking again below: a phone has no room for all three.
         Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(AppSpacing.m)) {
             AppTextField(code, { code = it }, Modifier.widthIn(max = CODE_FIELD_WIDTH).testTag("confirm-code"), placeholder = { Text("123456") }, singleLine = true, keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Number))
             PrimaryButton(tr("Confirm"), onClick = { actions?.confirm(code) }, enabled = code.isNotBlank() && state.busy == null, loading = state.busy == AccountTask.CONFIRMING)
         }
-        QuietButton(tr("Send a new code"), onClick = { actions?.sendCode() }, enabled = state.busy == null)
+        QuietButton(tr("Send a new email"), onClick = { actions?.sendCode() }, enabled = state.busy == null)
     }
 }
 
@@ -276,6 +285,7 @@ internal fun problemTitle(problem: AccountProblem, text: String?): String = when
     AccountProblem.WRONG_CODE -> tr("That code is wrong or has expired")
     AccountProblem.SIGNED_OUT -> tr("This device was signed out")
     AccountProblem.SUBSCRIPTION_REQUIRED -> tr("This needs an active subscription")
+    AccountProblem.EMAIL_UNCONFIRMED -> tr("Confirm your email to sync")
     AccountProblem.BUSY -> tr("Too many tries for now; wait a minute and try again")
     AccountProblem.TOO_MANY_CODES -> tr("Several codes have gone to this address already; check the inbox and spam folder, or try again in an hour")
     AccountProblem.NOT_FOUND -> tr("That is no longer in your account")
@@ -289,7 +299,7 @@ internal fun problemMessage(problem: AccountProblem, text: String?): String? =
 /** What was just done, said in the snackbar. */
 internal fun doneMessage(done: AccountDone): String = when (done) {
     AccountDone.EMAIL_CONFIRMED -> tr("Your email is confirmed")
-    AccountDone.CODE_SENT -> tr("A new code is on its way")
+    AccountDone.CODE_SENT -> tr("A new email is on its way")
     AccountDone.PASSWORD_RESET -> tr("Your new password is set")
     AccountDone.SUBSCRIBED -> tr("Thank you: sync is on")
     AccountDone.PURCHASES_RESTORED -> tr("Your purchases are restored")

@@ -254,7 +254,7 @@ internal fun SyncDialog(state: SyncPromptState, actions: SyncPromptViewModel?, o
 internal val SyncStatus.paused: Boolean get() = problem == AccountProblem.SUBSCRIPTION_REQUIRED
 
 /** Problems the account page explains and solves, rather than trying again. */
-private val ACCOUNT_PROBLEMS = setOf(AccountProblem.SIGNED_OUT, AccountProblem.NOT_SET_UP)
+private val ACCOUNT_PROBLEMS = setOf(AccountProblem.SIGNED_OUT, AccountProblem.NOT_SET_UP, AccountProblem.EMAIL_UNCONFIRMED)
 
 /** What the sync under way is doing, in a line; null while it has nothing to send. */
 internal fun progressLine(progress: SyncProgress): String? = when (progress.phase) {

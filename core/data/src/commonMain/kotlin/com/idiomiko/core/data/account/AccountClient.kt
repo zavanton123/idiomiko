@@ -342,6 +342,7 @@ class AccountClient(
             ApiErrors.WRONG_CODE -> AccountProblem.WRONG_CODE
             ApiErrors.SIGNED_OUT -> AccountProblem.SIGNED_OUT
             ApiErrors.SUBSCRIPTION_REQUIRED -> AccountProblem.SUBSCRIPTION_REQUIRED
+            ApiErrors.EMAIL_UNCONFIRMED -> AccountProblem.EMAIL_UNCONFIRMED
             ApiErrors.RATE_LIMITED -> AccountProblem.BUSY
             ApiErrors.TOO_MANY_CODES -> AccountProblem.TOO_MANY_CODES
             ApiErrors.NOT_FOUND -> AccountProblem.NOT_FOUND
