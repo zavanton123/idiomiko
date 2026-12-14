@@ -566,7 +566,7 @@ class ReadingHoverTest {
 
     /**
      * On a page done before, checking a stage again from its dialog closes the dialog and goes on to the stage after it;
-     * the last stage, with none after it, stays.
+     * checking the last stage again ends the page again.
      */
     @Test
     fun checkingAStageAgainOnADonePageGoesOnToTheNext() {
@@ -592,15 +592,12 @@ class ReadingHoverTest {
         rule.waitForIdle()
         assertTrue(rule.onAllNodesWithTag("lesson-vocabulary-dialog").fetchSemanticsNodes().isEmpty(), "the words' dialog stays closed")
 
-        val last = vm.state.value.pageStages.last()
-        rule.runOnIdle { vm.selectStage(last) }
-        val stages = vm.state.value.stages
+        // The last stage checked again ends the page again, which stays until asked to go on.
+        rule.runOnIdle { vm.selectStage(vm.state.value.pageStages.last()) }
         rule.runOnIdle { vm.checkStage() }
-        Thread.sleep(500)
-        rule.waitForIdle()
-        assertEquals(last, vm.state.value.stage)
-        assertEquals(stages, vm.state.value.stages)
-        assertTrue(rule.onAllNodesWithTag("page-complete").fetchSemanticsNodes().isEmpty(), "a page done before is not done again")
+        rule.waitUntil(5_000) { rule.onAllNodesWithTag("page-complete").fetchSemanticsNodes().isNotEmpty() }
+        rule.onNodeWithTag("page-complete-title").assertTextEquals("Page 1 done")
+        assertEquals(1, vm.state.value.pageNumber)
     }
 
     /** The stage of checking the words opens the page's words, filters folded away, and a word in them opens in a dialog over the list. */

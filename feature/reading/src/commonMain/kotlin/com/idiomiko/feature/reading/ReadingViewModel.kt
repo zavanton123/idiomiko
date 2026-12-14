@@ -414,7 +414,7 @@ class ReadingViewModel(
      * Checks the stage being worked on and moves to the next one not checked. Checking the reading
      * marks the page read, its words left unmarked known. The check that completes the page goes on
      * to the next page, or at the text's end leaves it, as finishing it did before. On a page done before, checking
-     * goes on to the stage after the one checked.
+     * goes on to the stage after the one checked, and checking its last stage ends the page again.
      */
     fun checkStage() {
         viewModelScope.launch {
@@ -433,9 +433,12 @@ class ReadingViewModel(
                 else -> "book"
             }
             if (stage !in s.stages) analytics.event("stage_checked", mapOf("stage" to stage.name.lowercase(), "text" to kind))
-            // Only the check that completes the page moves on; checking a stage again on a finished page does not.
-            if (s.pageStages.all { it in stages } && !s.allStagesDone) {
-                if (s.lesson != null && s.isLastPage) analytics.event("course_lesson_done") else analytics.event("page_done", mapOf("text" to kind, "last" to s.isLastPage))
+            // The check that completes the page moves on, and so does checking its last stage again on a page done before;
+            // another stage checked again goes on to the stage after it.
+            if (s.pageStages.all { it in stages } && (!s.allStagesDone || stage == s.pageStages.last())) {
+                if (!s.allStagesDone) {
+                    if (s.lesson != null && s.isLastPage) analytics.event("course_lesson_done") else analytics.event("page_done", mapOf("text" to kind, "last" to s.isLastPage))
+                }
                 when {
                     // A book's page is a lesson of its own: its end shows over it, and the book goes on at the next page.
                     s.lesson == null && s.pageCount > 1 -> {
@@ -456,7 +459,7 @@ class ReadingViewModel(
                     }
                 }
             }
-            // On a page done before, a check goes on to the stage after it; the last one stays, its dialog not opened again.
+            // On a page done before, a check goes on to the stage after it.
             val next = if (s.allStagesDone) s.pageStages.getOrNull(s.pageStages.indexOf(stage) + 1) ?: stage else nextOpen(stage, stages, s.pageStages)
             showStage(next) { it.copy(stages = stages, stagesReached = if (next == stage) it.stagesReached else it.stagesReached + 1) }
             if (stage == ReadingStage.READ_ALOUD) load(s.pageNumber, trackOpen = false, keepMarked = true)
