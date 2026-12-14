@@ -88,9 +88,9 @@ class ClearDataScreenTest {
 
         onNodeWithTag("settings-section-CLEAR_DATA").assertIsSelected()
         onNodeWithTag("clear-scope").assertDoesNotExist()
+        assertEquals(2, onAllNodesWithText("Clear data").fetchSemanticsNodes().size, "the page's title beside the sidebar's")
         onNodeWithTag("settings-section-BACKUPS").assertIsNotSelected()
         for (text in listOf(
-            "Clear local data",
             "Will be removed", "Learning data", "Offline content", "Cached audio",
             "Will remain", "Backup files", "Installed engines",
             "Back up before clearing", "This action is permanent", "Cancel", "Clear all data",
@@ -159,7 +159,7 @@ class ClearDataScreenTest {
         var cleared = 0
         setContent { Hosted(device.settings) { ClearDataScreen(onNavigate = {}, onBack = {}, onCleared = { cleared++ }, viewModel = device.viewModel) } }
         onNodeWithTag("settings-sidebar").assertDoesNotExist()
-        for (text in listOf("Clear local data", "Will be removed", "Will remain", "Back up before clearing", "Clear all data")) onNodeWithText(text).assertExists()
+        for (text in listOf("Clear data", "Will be removed", "Will remain", "Back up before clearing", "Clear all data")) onNodeWithText(text).assertExists()
         save("CLEAR_SCREENSHOT", "-phone")
 
         onNodeWithTag("clear-all").performScrollTo().performClick()

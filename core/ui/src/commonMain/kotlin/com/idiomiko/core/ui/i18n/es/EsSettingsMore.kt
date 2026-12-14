@@ -254,7 +254,6 @@ internal val esSettingsMore: Map<String, String> = mapOf(
     // LanguageSetupDialog.kt
     // ClearDataScreen.kt
     "Clear data" to "Borrar datos",
-    "Clear local data" to "Borrar datos locales",
     "Will be removed" to "Se eliminará",
     "Learning data" to "Datos de aprendizaje",
     "Offline content" to "Contenido sin conexión",

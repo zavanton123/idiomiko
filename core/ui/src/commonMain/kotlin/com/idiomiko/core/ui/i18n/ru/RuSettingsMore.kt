@@ -254,7 +254,6 @@ internal val ruSettingsMore: Map<String, String> = mapOf(
     // LanguageSetupDialog.kt
     // ClearDataScreen.kt
     "Clear data" to "Очистить данные",
-    "Clear local data" to "Очистить данные на устройстве",
     "Will be removed" to "Будет удалено",
     "Learning data" to "Учебные данные",
     "Offline content" to "Офлайн-материалы",

@@ -191,7 +191,7 @@ class BackupScreenTest {
         // The page's title, apart from the settings sidebar's row of the same name.
         onNode(hasText("Backups") and !hasTestTag("settings-section-BACKUPS")).assertExists()
         onNodeWithText("Data").assertDoesNotExist()
-        for (gone in listOf("Clear local data", "Will be removed", "This action is permanent")) onNodeWithText(gone).assertDoesNotExist()
+        for (gone in listOf("Will be removed", "This action is permanent")) onNodeWithText(gone).assertDoesNotExist()
         onNodeWithTag("clear-all").assertDoesNotExist()
         System.getenv("BACKUP_SCREENSHOT")?.let { save(it.replace(".png", "$screenshot-page.png")) }
     }

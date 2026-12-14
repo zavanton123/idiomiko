@@ -208,7 +208,7 @@ internal fun ClearDataContent(
     val wide = LocalWindowWidth.current.isExpanded
     var confirming by remember { mutableStateOf(false) }
 
-    ScreenHeader(tr("Clear local data"), null, onBackToSettings = onBack)
+    ScreenHeader(tr("Clear data"), null, onBackToSettings = onBack)
     if (state.account != null) ClearScopeChoice(state, onEverywhere, Modifier.fillMaxWidth().cardSurface(AppShapes.large).padding(AppSpacing.xxl))
     Column(Modifier.fillMaxWidth().cardSurface(AppShapes.large).padding(AppSpacing.xxl)) {
         if (wide) {

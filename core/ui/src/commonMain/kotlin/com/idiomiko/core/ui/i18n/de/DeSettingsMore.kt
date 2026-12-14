@@ -254,7 +254,6 @@ internal val deSettingsMore: Map<String, String> = mapOf(
     // LanguageSetupDialog.kt
     // ClearDataScreen.kt
     "Clear data" to "Daten löschen",
-    "Clear local data" to "Lokale Daten löschen",
     "Will be removed" to "Wird entfernt",
     "Learning data" to "Lerndaten",
     "Offline content" to "Offline-Inhalte",

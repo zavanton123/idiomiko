@@ -254,7 +254,6 @@ internal val zhSettingsMore: Map<String, String> = mapOf(
     // LanguageSetupDialog.kt
     // ClearDataScreen.kt
     "Clear data" to "清除数据",
-    "Clear local data" to "清除本地数据",
     "Will be removed" to "将被删除",
     "Learning data" to "学习数据",
     "Offline content" to "离线内容",

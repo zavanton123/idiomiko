@@ -254,7 +254,6 @@ internal val ptSettingsMore: Map<String, String> = mapOf(
     // LanguageSetupDialog.kt
     // ClearDataScreen.kt
     "Clear data" to "Limpar dados",
-    "Clear local data" to "Limpar dados locais",
     "Will be removed" to "Será removido",
     "Learning data" to "Dados de estudo",
     "Offline content" to "Conteúdo offline",

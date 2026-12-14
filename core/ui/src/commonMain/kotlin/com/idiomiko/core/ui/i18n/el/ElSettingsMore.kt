@@ -254,7 +254,6 @@ internal val elSettingsMore: Map<String, String> = mapOf(
     // LanguageSetupDialog.kt
     // ClearDataScreen.kt
     "Clear data" to "Διαγραφή δεδομένων",
-    "Clear local data" to "Διαγραφή τοπικών δεδομένων",
     "Will be removed" to "Θα αφαιρεθούν",
     "Learning data" to "Δεδομένα μελέτης",
     "Offline content" to "Περιεχόμενο εκτός σύνδεσης",
