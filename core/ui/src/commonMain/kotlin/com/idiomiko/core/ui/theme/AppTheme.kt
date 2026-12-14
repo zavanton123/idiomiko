@@ -174,6 +174,8 @@ object AppThemes {
         ownStatuses: StatusColors? = null,
         /** The check button's green, when not the app's own. */
         check: Long? = null,
+        /** How far panels and borders stand off the page, for pages whose own colour hides them. */
+        layers: Float = 1f,
     ): AppTheme {
         val bg = Color(page)
         val fg = Color(text)
@@ -182,6 +184,7 @@ object AppThemes {
         val second = Color(secondary)
         val error = Color(red)
         fun mix(other: Color, amount: Float) = lerp(bg, other, amount)
+        fun layer(amount: Float) = mix(fg, amount * layers)
         // Text on the accent: whichever of the page and text colours stands out more.
         val onPrimary = listOf(bg, fg, Color.White, Color.Black).maxBy { contrast(it, primary) }
         val scheme = (if (dark) darkColorScheme() else lightColorScheme()).copy(
@@ -202,7 +205,7 @@ object AppThemes {
             onBackground = fg,
             surface = bg,
             onSurface = fg,
-            surfaceVariant = mix(fg, if (dark) 0.06f else 0.05f),
+            surfaceVariant = layer(if (dark) 0.06f else 0.05f),
             onSurfaceVariant = Color(muted),
             surfaceTint = primary,
             inverseSurface = fg,
@@ -212,15 +215,15 @@ object AppThemes {
             errorContainer = mix(error, 0.25f),
             onErrorContainer = fg,
             outline = mix(fg, 0.45f),
-            outlineVariant = mix(fg, if (dark) 0.16f else 0.12f),
+            outlineVariant = layer(if (dark) 0.16f else 0.12f),
             scrim = Color.Black,
-            surfaceBright = mix(fg, 0.12f),
+            surfaceBright = layer(0.12f),
             surfaceDim = lerp(bg, Color.Black, 0.1f),
             surfaceContainerLowest = if (dark) lerp(bg, Color.Black, 0.15f) else lerp(bg, Color.White, 0.6f),
-            surfaceContainerLow = mix(fg, 0.025f),
-            surfaceContainer = mix(fg, 0.045f),
-            surfaceContainerHigh = mix(fg, 0.07f),
-            surfaceContainerHighest = mix(fg, 0.095f),
+            surfaceContainerLow = layer(0.025f),
+            surfaceContainer = layer(0.045f),
+            surfaceContainerHigh = layer(0.07f),
+            surfaceContainerHighest = layer(0.095f),
         )
         val statuses = ownStatuses ?: if (dark) {
             StatusColors(
@@ -264,6 +267,21 @@ object AppThemes {
         return (light + 0.05f) / (dark + 0.05f)
     }
 
+    /**
+     * Solarized's own body text is dim on its teal page, so here the text is its light cream and
+     * hints take the body grey; panels stand further off the page, and links a lighter blue. Its
+     * yellow washed into teal turns olive, close to the known green, so learning words get a gold
+     * mixed on a neutral dark and fading toward a neutral grey.
+     */
+    private val solarizedDark = palette(
+        "solarized_dark", "Solarized Dark", 0xFF002B36, 0xFFEEE8D5, 0xFF93A1A1, 0xFF3A9AE0, 0xFF2AA198, 0xFF268BD2, 0xFFB58900, 0xFFDC322F, 0xFF859900, 0xFFCB4B16,
+        ownStatuses = StatusColors(
+            statuses(unknown = Color(0xFF0F5980), learning = Color(0xFF6B5523), page = Color(0xFF4A4A44), ignored = Color(0xFF56393A), wellKnown = Color(0xFF385838), fade = DARK_LEARNING_FADE),
+            onHighlight = Color(0xFFEEE8D5),
+        ),
+        layers = 1.6f,
+    )
+
     private val editorThemes = listOf(
         palette("ayu_dark", "Ayu Dark", 0xFF0D1017, 0xFFBFBDB6, 0xFF8A9199, 0xFFE6B450, 0xFFFF8F40, 0xFF59C2FF, 0xFFE6B450, 0xFFF07178, 0xFFAAD94C, 0xFFFF8F40),
         palette("ayu_mirage", "Ayu Mirage", 0xFF1F2430, 0xFFCCCAC2, 0xFF9A9FA8, 0xFFFFCC66, 0xFFFFA659, 0xFF73D0FF, 0xFFFFCC66, 0xFFF28779, 0xFFD5FF80, 0xFFFFA659),
@@ -292,7 +310,7 @@ object AppThemes {
         palette("oxocarbon", "Oxocarbon", 0xFF161616, 0xFFF2F4F8, 0xFFA2A9B0, 0xFF78A9FF, 0xFFBE95FF, 0xFF33B1FF, 0xFFF1C21B, 0xFFEE5396, 0xFF42BE65, 0xFFFF7EB6),
         palette("rose_pine", "Rosé Pine", 0xFF191724, 0xFFE0DEF4, 0xFF908CAA, 0xFFC4A7E7, 0xFFEBBCBA, 0xFF31748F, 0xFFF6C177, 0xFFEB6F92, 0xFF9CCFD8, 0xFFEBBCBA),
         palette("rose_pine_dawn", "Rosé Pine Dawn", 0xFFFAF4ED, 0xFF575279, 0xFF797593, 0xFF7A639A, 0xFFD7827E, 0xFF286983, 0xFFEA9D34, 0xFFB4637A, 0xFF56949F, 0xFFD7827E),
-        palette("solarized_dark", "Solarized Dark", 0xFF002B36, 0xFF93A1A1, 0xFF839496, 0xFF268BD2, 0xFF2AA198, 0xFF268BD2, 0xFFB58900, 0xFFDC322F, 0xFF859900, 0xFFCB4B16),
+        solarizedDark,
         palette("solarized_light", "Solarized Light", 0xFFFDF6E3, 0xFF586E75, 0xFF657B83, 0xFF268BD2, 0xFF2AA198, 0xFF268BD2, 0xFFB58900, 0xFFDC322F, 0xFF859900, 0xFFCB4B16),
         palette("tokyo_night", "Tokyo Night", 0xFF1A1B26, 0xFFC0CAF5, 0xFF9AA5CE, 0xFF7AA2F7, 0xFFBB9AF7, 0xFF7AA2F7, 0xFFE0AF68, 0xFFF7768E, 0xFF9ECE6A, 0xFFFF9E64),
         palette("tomorrow", "Tomorrow", 0xFFFFFFFF, 0xFF4D4D4C, 0xFF737573, 0xFF4271AE, 0xFF8959A8, 0xFF4271AE, 0xFFEAB700, 0xFFC82829, 0xFF718C00, 0xFFC8600F),
