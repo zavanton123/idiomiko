@@ -747,8 +747,8 @@ class SyncEngine(
     }
 
     private companion object {
-        /** The records a chunk applies, each chunk in a transaction of its own. */
-        const val CHUNK = 1_000
+        /** The records a chunk applies, each chunk in a transaction of its own: about 0.15 s on a laptop, longer on a phone. */
+        const val CHUNK = 500
         /** The most ids a query is given at once: older Android SQLite takes 999 arguments. */
         const val MAX_ARGUMENTS = 500
         /** The parents a word is to get, kept as a record of its own until every word is in. */
