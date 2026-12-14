@@ -7,7 +7,6 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.widthIn
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Scaffold
-import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.ui.Alignment
@@ -21,7 +20,6 @@ import com.idiomiko.core.ui.components.AppTopBar
 import com.idiomiko.core.ui.components.LocalWindowWidth
 import com.idiomiko.core.ui.components.NavSection
 import com.idiomiko.core.ui.components.PageColumn
-import com.idiomiko.core.ui.components.PrimaryButton
 import com.idiomiko.core.ui.components.ScreenHeader
 import com.idiomiko.core.ui.components.ScrollColumn
 import com.idiomiko.core.ui.components.ToastHost
@@ -34,7 +32,8 @@ import org.koin.compose.viewmodel.koinViewModel
 /**
  * The plans on a page of their own: Free and Idiomiko Sync, with the way to subscribe while the account has no
  * subscription. Reached from the wide bar's Plans tab, a phone's account menu and the "See plans" of the sync's
- * questions; signed out, it leads to signing in, as a plan is the account's.
+ * questions. Signed out it shows the plans too, none marked as the reader's, and subscribing leads to signing in,
+ * as a plan is the account's.
  */
 @Composable
 fun PlansScreen(onNavigate: (Route) -> Unit, onBack: () -> Unit, viewModel: AccountViewModel = koinViewModel()) {
@@ -69,14 +68,8 @@ private fun PlansContent(state: AccountUiState, actions: AccountViewModel, onNav
     ScreenHeader(tr("Plans"), null)
     when {
         !state.available -> NotSetUpCard()
-        state.signedOut -> AccountPart(tr("Sign in to choose a plan"), null, Modifier.testTag("plans-sign-in")) {
-            Text(
-                tr("A plan belongs to your Idiomiko account. Sign in, or create an account, to subscribe."),
-                style = MaterialTheme.typography.bodyMedium,
-                color = MaterialTheme.colorScheme.onSurfaceVariant,
-            )
-            PrimaryButton(tr("Sign in"), onClick = { onNavigate(Route.Account) })
-        }
+        // Signed out, the plans show all the same, none of them the reader's, and subscribing starts with signing in.
+        state.signedOut -> PlansCard(state, actions, onSignIn = { onNavigate(Route.Account) })
         // A subscription belongs to an account whose email is confirmed.
         state.unconfirmed -> ConfirmEmailCard(state, actions)
         else -> PlansCard(state, actions)

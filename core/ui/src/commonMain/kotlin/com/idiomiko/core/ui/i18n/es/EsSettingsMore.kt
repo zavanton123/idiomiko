@@ -63,7 +63,6 @@ internal val esSettingsMore: Map<String, String> = mapOf(
     "Pick up on any device where you left off" to "Sigue en cualquier dispositivo donde lo dejaste",
     "Your library comes back when you sign in on a new device" to "Tu biblioteca vuelve cuando inicias sesión en un dispositivo nuevo",
     "Supports the making of Idiomiko" to "Apoya la creación de Idiomiko",
-    "Sign in to choose a plan" to "Inicia sesión para elegir un plan",
     "A plan belongs to your Idiomiko account. Sign in, or create an account, to subscribe." to "Un plan pertenece a tu cuenta de Idiomiko. Inicia sesión o crea una cuenta para suscribirte.",
     "Export cancelled" to "Exportación cancelada",
     "Anki deck" to "Mazo de Anki",

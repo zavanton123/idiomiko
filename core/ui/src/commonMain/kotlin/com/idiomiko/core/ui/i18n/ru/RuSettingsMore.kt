@@ -63,7 +63,6 @@ internal val ruSettingsMore: Map<String, String> = mapOf(
     "Pick up on any device where you left off" to "Продолжайте на любом устройстве с того места, где остановились",
     "Your library comes back when you sign in on a new device" to "Ваша библиотека вернётся, когда вы войдёте на новом устройстве",
     "Supports the making of Idiomiko" to "Поддерживает развитие Idiomiko",
-    "Sign in to choose a plan" to "Войдите, чтобы выбрать тариф",
     "A plan belongs to your Idiomiko account. Sign in, or create an account, to subscribe." to "Тариф привязан к вашему аккаунту Idiomiko. Войдите или создайте аккаунт, чтобы оформить подписку.",
     "Export cancelled" to "Экспорт отменён",
     "Anki deck" to "Колода Anki",

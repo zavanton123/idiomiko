@@ -63,7 +63,6 @@ internal val ptSettingsMore: Map<String, String> = mapOf(
     "Pick up on any device where you left off" to "Continue em qualquer dispositivo de onde parou",
     "Your library comes back when you sign in on a new device" to "Sua biblioteca volta quando você entra em um dispositivo novo",
     "Supports the making of Idiomiko" to "Apoia a criação do Idiomiko",
-    "Sign in to choose a plan" to "Entre para escolher um plano",
     "A plan belongs to your Idiomiko account. Sign in, or create an account, to subscribe." to "Um plano pertence à sua conta do Idiomiko. Entre ou crie uma conta para assinar.",
     "Export cancelled" to "Exportação cancelada",
     "Anki deck" to "Baralho do Anki",

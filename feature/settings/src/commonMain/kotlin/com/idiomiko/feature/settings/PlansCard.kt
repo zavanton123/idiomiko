@@ -78,9 +78,17 @@ internal object SyncPrices {
  * Sync and the store's own plans, and nothing of the website.
  */
 @Composable
-internal fun PlansCard(state: AccountUiState, actions: AccountViewModel?) {
+internal fun PlansCard(state: AccountUiState, actions: AccountViewModel?, onSignIn: (() -> Unit)? = null) {
     AccountPart(null, null, Modifier.testTag("account-plans")) {
-        if (state.storeBuild) StorePlanTiles(state, actions) else WebPlanTiles(state, actions)
+        if (onSignIn != null) {
+            Text(
+                tr("A plan belongs to your Idiomiko account. Sign in, or create an account, to subscribe."),
+                style = MaterialTheme.typography.bodyMedium,
+                color = MaterialTheme.colorScheme.onSurfaceVariant,
+                modifier = Modifier.testTag("plans-sign-in"),
+            )
+        }
+        if (state.storeBuild) StorePlanTiles(state, actions, onSignIn) else WebPlanTiles(state, actions, onSignIn)
     }
 }
 
@@ -106,9 +114,12 @@ private val syncFeatures: List<String>
         tr("Cancel any time"),
     )
 
-/** Free, Monthly and Yearly with their prices, each paid plan with its way to the checkout while the account has none. */
+/**
+ * Free, Monthly and Yearly with their prices, each paid plan with its way to the checkout while the account has none;
+ * signed out, the way to subscribe signs in first.
+ */
 @Composable
-private fun WebPlanTiles(state: AccountUiState, actions: AccountViewModel?) {
+private fun WebPlanTiles(state: AccountUiState, actions: AccountViewModel?, onSignIn: (() -> Unit)?) {
     val plan = state.account?.plan
     val uri = LocalUriHandler.current
     val checkout = plan?.checkoutUrl?.takeIf { !plan.active }
@@ -125,6 +136,7 @@ private fun WebPlanTiles(state: AccountUiState, actions: AccountViewModel?) {
     // Over the page where the web app can, each period its own price; else the service's checkout page, which asks for the period.
     val subscribe: (PlanPeriod) -> (() -> Unit)? = { period ->
         when {
+            onSignIn != null -> onSignIn
             inPlace?.price(period) != null -> { { actions?.subscribeInPlace(period) } }
             checkout != null -> { { actions?.checkoutOpened(); uri.openUri(withCoupon(checkout, coupon)) } }
             else -> null
@@ -155,9 +167,9 @@ private fun WebPlanTiles(state: AccountUiState, actions: AccountViewModel?) {
     plan?.manageUrl?.let { url -> SecondaryButton(tr("Manage subscription"), onClick = { uri.openUri(url) }, modifier = Modifier.testTag("account-manage")) }
 }
 
-/** Free beside Idiomiko Sync without prices, and the store's own plans while the account has no subscription. */
+/** Free beside Idiomiko Sync without prices, and the store's own plans while the account has no subscription; signed out, the way to sign in. */
 @Composable
-private fun StorePlanTiles(state: AccountUiState, actions: AccountViewModel?) {
+private fun StorePlanTiles(state: AccountUiState, actions: AccountViewModel?, onSignIn: (() -> Unit)?) {
     val plan = state.account?.plan
     PlanTiles(TWO_TILES_SIDE_BY_SIDE) { modifier, alignHeads ->
         PlanTile(tr("Free"), plan?.active == false, modifier.testTag("plan-free"), alignHeads, price = null, features = freeFeatures)
@@ -166,7 +178,8 @@ private fun StorePlanTiles(state: AccountUiState, actions: AccountViewModel?) {
             subtitle = tr("Monthly or yearly"), note = planText(state).takeIf { plan?.active == true },
         )
     }
-    if (state.storeAvailable && plan?.active == false) StorePlans(state, actions)
+    if (onSignIn != null) PrimaryButton(tr("Sign in"), onClick = onSignIn, modifier = Modifier.testTag("plans-sign-in-button"))
+    else if (state.storeAvailable && plan?.active == false) StorePlans(state, actions)
 }
 
 private enum class PlanTileKind { FREE, MONTHLY, YEARLY }

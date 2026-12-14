@@ -63,7 +63,6 @@ internal val zhSettingsMore: Map<String, String> = mapOf(
     "Pick up on any device where you left off" to "在任何设备上从上次停下的地方继续",
     "Your library comes back when you sign in on a new device" to "在新设备上登录后，你的书库就会回来",
     "Supports the making of Idiomiko" to "支持 Idiomiko 的开发",
-    "Sign in to choose a plan" to "登录以选择方案",
     "A plan belongs to your Idiomiko account. Sign in, or create an account, to subscribe." to "方案属于你的 Idiomiko 账户。登录或创建账户即可订阅。",
     "Export cancelled" to "已取消导出",
     "Anki deck" to "Anki 牌组",

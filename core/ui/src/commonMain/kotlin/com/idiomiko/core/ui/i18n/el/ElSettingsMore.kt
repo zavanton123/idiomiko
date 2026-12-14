@@ -63,7 +63,6 @@ internal val elSettingsMore: Map<String, String> = mapOf(
     "Pick up on any device where you left off" to "Συνεχίστε σε οποιαδήποτε συσκευή από εκεί που σταματήσατε",
     "Your library comes back when you sign in on a new device" to "Η βιβλιοθήκη σας επιστρέφει όταν συνδέεστε σε νέα συσκευή",
     "Supports the making of Idiomiko" to "Στηρίζει τη δημιουργία του Idiomiko",
-    "Sign in to choose a plan" to "Συνδεθείτε για να επιλέξετε πρόγραμμα",
     "A plan belongs to your Idiomiko account. Sign in, or create an account, to subscribe." to "Ένα πρόγραμμα ανήκει στον λογαριασμό σας στο Idiomiko. Συνδεθείτε ή δημιουργήστε λογαριασμό για να εγγραφείτε.",
     "Export cancelled" to "Η εξαγωγή ακυρώθηκε",
     "Anki deck" to "Τράπουλα Anki",

@@ -650,11 +650,27 @@ class AccountScreenTest {
         save("ACCOUNT_SCREENSHOT", "-plans-page")
     }
 
+    /** Signed out, the plans show all the same, none of them marked as the reader's, and subscribing starts with signing in. */
     @Test
-    fun signedOutThePlansPageLeadsToSigningIn() = runDesktopComposeUiTest(width = 1400, height = 1000) {
+    fun signedOutThePlansPageShowsThePlansAndSubscribingSignsIn() = runDesktopComposeUiTest(width = 1400, height = 1600) {
         show(FakeAccounts(), plans = true)
-        waitUntil(timeoutMillis = 5_000) { onAllNodesWithTag("plans-sign-in").fetchSemanticsNodes().isNotEmpty() }
-        onNodeWithText("Sign in").performClick()
+        waitUntil(timeoutMillis = 5_000) { onAllNodesWithTag("plan-yearly").fetchSemanticsNodes().isNotEmpty() }
+        onNodeWithTag("plans-sign-in").assertExists()
+        for (tile in listOf("plan-free", "plan-monthly", "plan-yearly")) onNodeWithTag(tile).assertExists()
+        onNodeWithTag("plan-current").assertDoesNotExist()
+        save("PLANS_SIGNED_OUT_SCREENSHOT", "")
+        onNodeWithTag("account-subscribe-yearly").performClick()
+        onNodeWithTag("account-subscribe-monthly").performClick()
+        assertEquals(listOf<Route>(Route.Account, Route.Account), navigated)
+        assertEquals(emptyList(), opened, "no checkout opens before signing in")
+    }
+
+    @Test
+    fun signedOutTheStoreBuildsPlansPageLeadsToSigningIn() = runDesktopComposeUiTest(width = 1400, height = 1400) {
+        show(FakeAccounts(), plans = true, storeBuild = true)
+        waitUntil(timeoutMillis = 5_000) { onAllNodesWithTag("plan-sync").fetchSemanticsNodes().isNotEmpty() }
+        onNodeWithTag("plan-current").assertDoesNotExist()
+        onNodeWithTag("plans-sign-in-button").performClick()
         assertEquals(listOf<Route>(Route.Account), navigated)
     }
 

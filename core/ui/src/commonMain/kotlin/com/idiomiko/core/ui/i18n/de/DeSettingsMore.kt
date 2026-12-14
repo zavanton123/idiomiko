@@ -63,7 +63,6 @@ internal val deSettingsMore: Map<String, String> = mapOf(
     "Pick up on any device where you left off" to "Mach auf jedem Gerät dort weiter, wo du aufgehört hast",
     "Your library comes back when you sign in on a new device" to "Deine Bibliothek kommt zurück, wenn du dich auf einem neuen Gerät anmeldest",
     "Supports the making of Idiomiko" to "Unterstützt die Entwicklung von Idiomiko",
-    "Sign in to choose a plan" to "Melde dich an, um einen Tarif zu wählen",
     "A plan belongs to your Idiomiko account. Sign in, or create an account, to subscribe." to "Ein Tarif gehört zu deinem Idiomiko-Konto. Melde dich an oder erstelle ein Konto, um ein Abo abzuschließen.",
     "Export cancelled" to "Export abgebrochen",
     "Anki deck" to "Anki-Deck",
