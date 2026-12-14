@@ -63,7 +63,9 @@ class AppThemesTest {
                 "links".takeIf { contrast(scheme.primary, page) < Readability.LINK },
                 "borders".takeIf { contrast(scheme.outlineVariant, page) < border },
                 "learning looks known".takeIf { Readability.hueGap(theme.statusColors.background(TermStatus.NEW_1), known) < Readability.STATUS_HUE_GAP },
-            ) + theme.statusColors.backgrounds.filter { contrast(onHighlight, it.value) < Readability.HIGHLIGHT_TEXT }.map { "text on ${it.key}" }
+                "new looks known".takeIf { Readability.hueGap(theme.statusColors.background(TermStatus.UNKNOWN), known) < Readability.STATUS_HUE_GAP },
+                "new looks learning".takeIf { Readability.hueGap(theme.statusColors.background(TermStatus.UNKNOWN), theme.statusColors.background(TermStatus.NEW_1)) < Readability.STATUS_HUE_GAP },
+            ).plus(theme.statusColors.backgrounds.filter { contrast(onHighlight, it.value) < Readability.HIGHLIGHT_TEXT }.map { "text on ${it.key}" })
                 .map { "${theme.id}: $it" }
         }
         assertTrue(problems.isEmpty(), problems.joinToString("\n"))

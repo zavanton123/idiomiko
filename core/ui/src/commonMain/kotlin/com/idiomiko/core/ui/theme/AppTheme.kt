@@ -240,43 +240,75 @@ object AppThemes {
      * The status colours of a [palette] theme: its accents washed into the page. Where its learning
      * yellow comes out near its known green, as a yellow washed into a teal page turns olive, the
      * yellow is washed into a grey instead, then turned toward amber, and last the green toward the
-     * app's own. Each highlight is then shaded until the text reads on it.
+     * app's own; where its new blue comes out near either (Gruvbox's blue and Rosé Pine's green are
+     * teals), the blue turns toward the app's own. Each highlight is made [Readability.vivid], in its
+     * accent's own hue, before the hues are compared.
      */
     private fun paletteStatuses(bg: Color, fg: Color, dark: Boolean, blue: Color, yellow: Color, red: Color, green: Color): StatusColors {
         val fadeTo = if (dark) lerp(bg, DARK_FADE_GREY, DARK_FADE_LIFT) else bg
-        fun build(learningBase: Color, learningFade: Color, learning: Color, known: Color) =
+        val floors = if (dark) DARK_STATUS_CHROMA else LIGHT_STATUS_CHROMA
+        fun build(learningBase: Color, learningFade: Color, new: Color, learning: Color, known: Color) =
             if (dark) {
-                statuses(unknown = lerp(bg, blue, 0.5f), learning = lerp(learningBase, learning, 0.38f), page = learningFade, ignored = lerp(bg, red, 0.35f), wellKnown = lerp(bg, known, 0.42f), fade = DARK_LEARNING_FADE)
+                statuses(unknown = lerp(bg, new, 0.5f), learning = lerp(learningBase, learning, 0.38f), page = learningFade, ignored = lerp(bg, red, 0.35f), wellKnown = lerp(bg, known, 0.42f), fade = DARK_LEARNING_FADE)
             } else {
-                statuses(unknown = lerp(bg, blue, 0.22f), learning = lerp(learningBase, learning, 0.42f), page = learningFade, ignored = lerp(bg, red, 0.45f), wellKnown = lerp(bg, known, 0.45f))
+                statuses(unknown = lerp(bg, new, 0.22f), learning = lerp(learningBase, learning, 0.42f), page = learningFade, ignored = lerp(bg, red, 0.45f), wellKnown = lerp(bg, known, 0.45f))
+            }.mapValues { (status, washed) ->
+                // The hue is the accent's own: washed into a coloured page an accent drifts (a yellow into teal turns olive, a blue into cream mint).
+                val accent = when {
+                    status == TermStatus.UNKNOWN -> new
+                    status.isLearning -> learning
+                    status == TermStatus.WELL_KNOWN -> known
+                    else -> red
+                }
+                Readability.vivid(washed, bg, fg, dark, floors.getValue(status), hueOf = accent)
             }
-        fun apart(colors: Map<TermStatus, Color>): Boolean {
-            val known = colors.getValue(TermStatus.WELL_KNOWN)
-            return listOf(TermStatus.NEW_1, TermStatus.NEW_2).all { Readability.hueGap(colors.getValue(it), known) >= Readability.STATUS_HUE_GAP }
-        }
+        fun apart(colors: Map<TermStatus, Color>, status: TermStatus, from: List<TermStatus>) =
+            from.all { Readability.hueGap(colors.getValue(status), colors.getValue(it)) >= Readability.STATUS_HUE_GAP }
+        fun apart(colors: Map<TermStatus, Color>) = apart(colors, TermStatus.NEW_1, listOf(TermStatus.WELL_KNOWN)) && apart(colors, TermStatus.NEW_2, listOf(TermStatus.WELL_KNOWN))
         var base = bg
         var fade = fadeTo
+        var new = blue
         var learning = yellow
         var known = green
-        var colors = build(base, fade, learning, known)
+        var colors = build(base, fade, new, learning, known)
         if (!apart(colors) && dark) {
             base = Readability.neutral(bg)
             fade = Readability.neutral(fadeTo)
-            colors = build(base, fade, learning, known)
+            colors = build(base, fade, new, learning, known)
         }
         for (step in 1..10) {
             if (apart(colors)) break
             learning = lerp(yellow, LEARNING_AMBER, step / 10f)
-            colors = build(base, fade, learning, known)
+            colors = build(base, fade, new, learning, known)
         }
         val appGreen = if (dark) Color(0xFF3FB950) else Color(0xFF1A7F37)
-        for (step in 1..20) {
-            if (apart(colors)) break
-            known = lerp(green, appGreen, step / 20f)
-            colors = build(base, fade, learning, known)
+        val appBlue = if (dark) Color(0xFF58A6FF) else Color(0xFF0969DA)
+        var knownStep = 0
+        var newStep = 0
+        while (true) {
+            val moveKnown = knownStep < 20 && !(apart(colors) && apart(colors, TermStatus.UNKNOWN, listOf(TermStatus.WELL_KNOWN)))
+            val moveNew = newStep < 10 && !apart(colors, TermStatus.UNKNOWN, listOf(TermStatus.WELL_KNOWN, TermStatus.NEW_1))
+            if (!moveKnown && !moveNew) break
+            if (moveKnown) known = lerp(green, appGreen, ++knownStep / 20f)
+            if (moveNew) new = lerp(blue, appBlue, ++newStep / 10f)
+            colors = build(base, fade, new, learning, known)
         }
-        return StatusColors(colors.mapValues { Readability.under(fg, it.value, dark) }, onHighlight = if (dark) fg else Color.Unspecified)
+        return StatusColors(colors, onHighlight = if (dark) fg else Color.Unspecified)
     }
+
+    /**
+     * The least colour each status highlight keeps, in Oklab chroma: enough that new, learning and
+     * known words read as blue, yellow and green, not as greys. Learning levels step down, so the
+     * higher a level, the paler its yellow.
+     */
+    private val DARK_STATUS_CHROMA = mapOf(
+        TermStatus.UNKNOWN to 0.09f, TermStatus.NEW_1 to 0.085f, TermStatus.NEW_2 to 0.075f, TermStatus.LEARNING_3 to 0.065f,
+        TermStatus.LEARNING_4 to 0.055f, TermStatus.WELL_KNOWN to 0.08f, TermStatus.IGNORED to 0.075f,
+    )
+    private val LIGHT_STATUS_CHROMA = mapOf(
+        TermStatus.UNKNOWN to 0.075f, TermStatus.NEW_1 to 0.095f, TermStatus.NEW_2 to 0.085f, TermStatus.LEARNING_3 to 0.075f,
+        TermStatus.LEARNING_4 to 0.065f, TermStatus.WELL_KNOWN to 0.09f, TermStatus.IGNORED to 0.085f,
+    )
 
     /** The amber a learning yellow turns toward when it would pass for the known green. */
     private val LEARNING_AMBER = Color(0xFFE0A030)
