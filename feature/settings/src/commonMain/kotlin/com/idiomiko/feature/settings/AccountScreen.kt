@@ -269,6 +269,7 @@ internal fun problemTitle(problem: AccountProblem, text: String?): String = when
     AccountProblem.NOT_FOUND -> tr("That is no longer in your account")
     AccountProblem.INVALID -> text ?: tr("That was not accepted")
     AccountProblem.SERVER -> tr("Something went wrong on the account service; try again later")
+    AccountProblem.ACCOUNT_CLEARED -> tr("Your account's data was cleared on another device")
 }
 
 internal fun problemMessage(problem: AccountProblem, text: String?): String? =

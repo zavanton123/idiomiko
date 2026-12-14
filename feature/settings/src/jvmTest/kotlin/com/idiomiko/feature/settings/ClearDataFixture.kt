@@ -65,3 +65,44 @@ private object NoAudio : SpeechAudioCache {
     override suspend fun write(key: String, audio: ByteArray) {}
     override suspend fun clear() {}
 }
+
+/** An account to be signed in to, or not, for the pages that offer the account's data too. */
+internal class FixtureAccounts(email: String?) : com.idiomiko.core.domain.account.AccountRepository {
+    override val available = true
+    override val signedIn = kotlinx.coroutines.flow.MutableStateFlow(email)
+    override suspend fun register(email: String, password: String): com.idiomiko.core.domain.account.AccountInfo = error("not here")
+    override suspend fun signIn(email: String, password: String): com.idiomiko.core.domain.account.AccountInfo = error("not here")
+    override suspend fun signOut() { signedIn.value = null }
+    override suspend fun account(): com.idiomiko.core.domain.account.AccountInfo = error("not here")
+    override suspend fun sendConfirmationCode() {}
+    override suspend fun confirmEmail(code: String) {}
+    override suspend fun forgotPassword(email: String) {}
+    override suspend fun resetPassword(email: String, code: String, password: String) {}
+    override suspend fun devices() = emptyList<com.idiomiko.core.domain.account.SignedInDevice>()
+    override suspend fun signOutDevice(id: String) {}
+    override suspend fun deleteAccount() {}
+    override suspend fun reportPurchase(receipt: com.idiomiko.core.domain.account.StoreReceipt) {}
+    override suspend fun signInClients() = com.idiomiko.core.domain.account.SignInClients()
+    override suspend fun signInWith(provider: com.idiomiko.core.domain.account.SignInProvider, idToken: String): com.idiomiko.core.domain.account.AccountInfo = error("not here")
+}
+
+/** The account's side of clearing: counts the clearings and rejoinings; [refusal] fails the next ones and the syncs. */
+internal class FixtureSync(var refusal: com.idiomiko.core.domain.account.AccountProblem? = null) : com.idiomiko.core.domain.account.LibrarySync {
+    var clears = 0
+    var rejoins = 0
+    var syncs = 0
+    override suspend fun syncNow(progress: (com.idiomiko.core.domain.account.SyncProgress) -> Unit): com.idiomiko.core.domain.account.SyncSummary {
+        refusal?.let { throw com.idiomiko.core.domain.account.AccountException(it, "Refused") }
+        syncs++
+        return com.idiomiko.core.domain.account.SyncSummary(0, 0, 0)
+    }
+    override suspend fun needsCombining() = false
+    override suspend fun clearAccount() {
+        refusal?.let { throw com.idiomiko.core.domain.account.AccountException(it, "Refused") }
+        clears++
+    }
+    override suspend fun rejoinClearedAccount() {
+        rejoins++
+        refusal = null
+    }
+}

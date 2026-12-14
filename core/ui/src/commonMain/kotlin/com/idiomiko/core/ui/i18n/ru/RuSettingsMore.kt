@@ -485,4 +485,20 @@ internal val ruSettingsMore: Map<String, String> = mapOf(
     // The App Store's plans (AccountScreen.kt)
     "The plans can't be shown right now. Try again later." to "Сейчас не удаётся показать тарифы. Попробуйте позже.",
     "Payment is charged to your Apple Account when you confirm the purchase. The subscription renews automatically for the same period and price unless you cancel it at least 24 hours before the current period ends. You can cancel it in your App Store account settings: in Settings, tap your name, then Subscriptions." to "Оплата списывается с вашего Аккаунта Apple при подтверждении покупки. Подписка продлевается автоматически на тот же срок и по той же цене, если вы не отмените её не позднее чем за 24 часа до конца текущего периода. Отменить её можно в настройках учётной записи App Store: в Настройках нажмите на своё имя, затем «Подписки».",
+    // Clearing the account's synced data (ClearDataScreen.kt, AccountClearedDialog.kt)
+    "Your account's data was cleared on another device" to "Данные аккаунта были очищены на другом устройстве",
+    "Your account was cleared" to "Аккаунт очищен",
+    "Your account's synced data was cleared on another device. This device still has its library: clear it too and start over everywhere, or upload it to your account again?" to "Синхронизированные данные вашего аккаунта были очищены на другом устройстве. На этом устройстве библиотека осталась: очистить и её, чтобы начать заново везде, или снова загрузить её в аккаунт?",
+    "Clear this device" to "Очистить это устройство",
+    "Uploading…" to "Загрузка…",
+    "Upload this device's library" to "Загрузить библиотеку этого устройства",
+    "What to clear" to "Что очистить",
+    "This device only" to "Только это устройство",
+    "Your account keeps your data, and the next sync brings it back here." to "Аккаунт сохранит ваши данные, и следующая синхронизация вернёт их сюда.",
+    "This device and my account" to "Это устройство и мой аккаунт",
+    "Your synced data in {0} goes too. Your other devices ask what to do at their next sync." to "Синхронизированные данные в {0} тоже будут удалены. Другие устройства спросят, что делать, при следующей синхронизации.",
+    "This removes your books and texts, your courses and lessons with their progress, your words and flashcards, and the downloaded dictionaries, voices and translation models, here and in your account. Your other devices ask whether to clear theirs too. Settings and backups stay. This cannot be undone." to "Будут удалены ваши книги и тексты, курсы и уроки с прогрессом, слова и карточки, а также загруженные словари, голоса и модели перевода — здесь и в вашем аккаунте. Другие устройства спросят, очистить ли и их. Настройки и резервные копии останутся. Это нельзя отменить.",
+    "Synced account data" to "Синхронизированные данные аккаунта",
+    "Your account and subscription" to "Ваш аккаунт и подписка",
+    "Nothing was cleared: {0}" to "Ничего не очищено: {0}",
 )

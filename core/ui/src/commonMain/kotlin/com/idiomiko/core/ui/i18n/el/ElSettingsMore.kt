@@ -485,4 +485,20 @@ internal val elSettingsMore: Map<String, String> = mapOf(
     // The App Store's plans (AccountScreen.kt)
     "The plans can't be shown right now. Try again later." to "Τα προγράμματα δεν μπορούν να εμφανιστούν αυτή τη στιγμή. Δοκιμάστε ξανά αργότερα.",
     "Payment is charged to your Apple Account when you confirm the purchase. The subscription renews automatically for the same period and price unless you cancel it at least 24 hours before the current period ends. You can cancel it in your App Store account settings: in Settings, tap your name, then Subscriptions." to "Η πληρωμή χρεώνεται στον Apple Account σας όταν επιβεβαιώνετε την αγορά. Η συνδρομή ανανεώνεται αυτόματα για την ίδια περίοδο και στην ίδια τιμή, εκτός αν την ακυρώσετε τουλάχιστον 24 ώρες πριν από το τέλος της τρέχουσας περιόδου. Μπορείτε να την ακυρώσετε στις ρυθμίσεις του λογαριασμού σας στο App Store: στις Ρυθμίσεις, πατήστε το όνομά σας και μετά Συνδρομές.",
+    // Clearing the account's synced data (ClearDataScreen.kt, AccountClearedDialog.kt)
+    "Your account's data was cleared on another device" to "Τα δεδομένα του λογαριασμού σας διαγράφηκαν σε άλλη συσκευή",
+    "Your account was cleared" to "Ο λογαριασμός σας άδειασε",
+    "Your account's synced data was cleared on another device. This device still has its library: clear it too and start over everywhere, or upload it to your account again?" to "Τα συγχρονισμένα δεδομένα του λογαριασμού σας διαγράφηκαν σε άλλη συσκευή. Αυτή η συσκευή έχει ακόμη τη βιβλιοθήκη της: να διαγραφεί κι αυτή για νέο ξεκίνημα παντού ή να ανέβει ξανά στον λογαριασμό σας;",
+    "Clear this device" to "Διαγραφή αυτής της συσκευής",
+    "Uploading…" to "Μεταφόρτωση…",
+    "Upload this device's library" to "Μεταφόρτωση της βιβλιοθήκης αυτής της συσκευής",
+    "What to clear" to "Τι θα διαγραφεί",
+    "This device only" to "Μόνο αυτή η συσκευή",
+    "Your account keeps your data, and the next sync brings it back here." to "Ο λογαριασμός σας κρατά τα δεδομένα σας και ο επόμενος συγχρονισμός τα φέρνει ξανά εδώ.",
+    "This device and my account" to "Αυτή η συσκευή και ο λογαριασμός μου",
+    "Your synced data in {0} goes too. Your other devices ask what to do at their next sync." to "Τα συγχρονισμένα δεδομένα σας στο {0} διαγράφονται κι αυτά. Οι άλλες συσκευές σας θα ρωτήσουν τι να κάνουν στον επόμενο συγχρονισμό τους.",
+    "This removes your books and texts, your courses and lessons with their progress, your words and flashcards, and the downloaded dictionaries, voices and translation models, here and in your account. Your other devices ask whether to clear theirs too. Settings and backups stay. This cannot be undone." to "Αυτό αφαιρεί τα βιβλία και τα κείμενά σας, τα μαθήματα και τις ενότητες με την πρόοδό τους, τις λέξεις και τις κάρτες σας, καθώς και τα λεξικά, τις φωνές και τα μοντέλα μετάφρασης που κατεβάσατε, εδώ και στον λογαριασμό σας. Οι άλλες συσκευές σας θα ρωτήσουν αν θα διαγράψουν και τα δικά τους. Οι ρυθμίσεις και τα αντίγραφα ασφαλείας μένουν. Αυτό δεν αναιρείται.",
+    "Synced account data" to "Συγχρονισμένα δεδομένα λογαριασμού",
+    "Your account and subscription" to "Ο λογαριασμός και η συνδρομή σας",
+    "Nothing was cleared: {0}" to "Δεν διαγράφηκε τίποτα: {0}",
 )

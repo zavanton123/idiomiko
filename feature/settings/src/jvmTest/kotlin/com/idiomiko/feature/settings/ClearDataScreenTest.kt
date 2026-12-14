@@ -1,5 +1,9 @@
 package com.idiomiko.feature.settings
 
+import androidx.compose.ui.test.assertIsEnabled
+import com.idiomiko.core.domain.account.SyncRunner
+import com.idiomiko.core.domain.account.AccountProblem
+import com.idiomiko.core.domain.account.AccountClearing
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.padding
@@ -58,12 +62,13 @@ class ClearDataScreenTest {
     }
 
     /** A device with a book on it, and the page's view model, made once: clearing changes the settings, which recomposes the host. */
-    private class Device(name: String) {
+    private class Device(name: String, email: String? = null, val sync: FixtureSync = FixtureSync()) {
         val provider = DatabaseProvider(DatabaseDriverFactory(File.createTempFile(name, ".db").also { it.delete() }))
         val books = BookRepositoryImpl(provider)
         val settings = SettingsRepositoryImpl(MapSettings())
         val backups = BackupRepositoryImpl(provider, settings, BackupFiles(Files.createTempDirectory(name).toFile()), Fixed, timeZone = { TimeZone.UTC })
-        val viewModel = ClearDataViewModel(clearDataService(provider, settings), backups)
+        val service = clearDataService(provider, settings)
+        val viewModel = ClearDataViewModel(service, backups, AccountClearing(sync, SyncRunner(sync), service), FixtureAccounts(email))
 
         init {
             runBlocking {
@@ -82,6 +87,7 @@ class ClearDataScreenTest {
         setContent { Hosted(device.settings) { ClearDataScreen(onNavigate = {}, onBack = {}, onCleared = { cleared++ }, viewModel = device.viewModel) } }
 
         onNodeWithTag("settings-section-CLEAR_DATA").assertIsSelected()
+        onNodeWithTag("clear-scope").assertDoesNotExist()
         onNodeWithTag("settings-section-BACKUPS").assertIsNotSelected()
         for (text in listOf(
             "Clear local data",
@@ -172,5 +178,39 @@ class ClearDataScreenTest {
         val path = System.getenv(env) ?: return
         waitForIdle()
         ImageIO.write(onAllNodes(isRoot())[0].captureToImage().toAwtImage(), "png", File(path.replace(".png", "$suffix.png")))
+    }
+
+    /** Signed in, the account's synced data can go too: it is cleared first, and this device's library after it. */
+    @Test
+    fun signedInTheAccountsDataCanBeClearedToo() = runDesktopComposeUiTest(width = 1586, height = 1100) {
+        val device = Device("idiomiko-clear-account", email = "reader@example.com")
+        setContent { Hosted(device.settings) { ClearDataScreen(onNavigate = {}, onBack = {}, onCleared = {}, viewModel = device.viewModel) } }
+        onNodeWithTag("clear-scope").assertExists()
+        onNodeWithTag("clear-scope-device").assertIsSelected()
+        onNodeWithText("Synced account data").assertDoesNotExist()
+
+        onNodeWithTag("clear-scope-everywhere").performClick()
+        onNodeWithTag("clear-scope-everywhere").assertIsSelected()
+        for (text in listOf("Synced account data", "Your account and subscription")) onNodeWithText(text).assertExists()
+        save("CLEAR_SCREENSHOT", "-account")
+        onNodeWithTag("clear-all").performScrollTo().performClick()
+        onNodeWithText("Your other devices ask whether to clear theirs too", substring = true).assertExists()
+        onNodeWithText("Clear everything").performClick()
+        waitUntil(timeoutMillis = 10_000) { onAllNodes(hasText("Everything was cleared")).fetchSemanticsNodes().isNotEmpty() }
+        assertEquals(1, device.sync.clears)
+        assertEquals(emptyList(), runBlocking { device.books.getBooks() })
+    }
+
+    /** When the account cannot be cleared, nothing on this device is, and the page says why. */
+    @Test
+    fun nothingIsClearedWhenTheAccountCannotBe() = runDesktopComposeUiTest(width = 1586, height = 1100) {
+        val device = Device("idiomiko-clear-offline", email = "reader@example.com", sync = FixtureSync(refusal = AccountProblem.OFFLINE))
+        setContent { Hosted(device.settings) { ClearDataScreen(onNavigate = {}, onBack = {}, onCleared = {}, viewModel = device.viewModel) } }
+        onNodeWithTag("clear-scope-everywhere").performClick()
+        onNodeWithTag("clear-all").performScrollTo().performClick()
+        onNodeWithText("Clear everything").performClick()
+        waitUntil(timeoutMillis = 10_000) { onAllNodes(hasText("Nothing was cleared: The account service cannot be reached")).fetchSemanticsNodes().isNotEmpty() }
+        assertEquals(1, runBlocking { device.books.getBooks() }.size)
+        onNodeWithTag("clear-all").assertIsEnabled()
     }
 }

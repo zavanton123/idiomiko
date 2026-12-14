@@ -485,4 +485,20 @@ internal val plSettingsMore: Map<String, String> = mapOf(
     // The App Store's plans (AccountScreen.kt)
     "The plans can't be shown right now. Try again later." to "Nie można teraz wyświetlić planów. Spróbuj ponownie później.",
     "Payment is charged to your Apple Account when you confirm the purchase. The subscription renews automatically for the same period and price unless you cancel it at least 24 hours before the current period ends. You can cancel it in your App Store account settings: in Settings, tap your name, then Subscriptions." to "Płatność zostanie pobrana z Twojego konta Apple po potwierdzeniu zakupu. Subskrypcja odnawia się automatycznie na ten sam okres i w tej samej cenie, chyba że anulujesz ją co najmniej 24 godziny przed końcem bieżącego okresu. Możesz ją anulować w ustawieniach konta App Store: w Ustawieniach stuknij swoje imię i nazwisko, a potem Subskrypcje.",
+    // Clearing the account's synced data (ClearDataScreen.kt, AccountClearedDialog.kt)
+    "Your account's data was cleared on another device" to "Dane Twojego konta zostały wyczyszczone na innym urządzeniu",
+    "Your account was cleared" to "Twoje konto zostało wyczyszczone",
+    "Your account's synced data was cleared on another device. This device still has its library: clear it too and start over everywhere, or upload it to your account again?" to "Zsynchronizowane dane Twojego konta zostały wyczyszczone na innym urządzeniu. To urządzenie nadal ma swoją bibliotekę: wyczyścić ją też i zacząć wszędzie od nowa, czy przesłać ją ponownie na konto?",
+    "Clear this device" to "Wyczyść to urządzenie",
+    "Uploading…" to "Przesyłanie…",
+    "Upload this device's library" to "Prześlij bibliotekę tego urządzenia",
+    "What to clear" to "Co wyczyścić",
+    "This device only" to "Tylko to urządzenie",
+    "Your account keeps your data, and the next sync brings it back here." to "Twoje konto zachowa dane, a następna synchronizacja przywróci je tutaj.",
+    "This device and my account" to "To urządzenie i moje konto",
+    "Your synced data in {0} goes too. Your other devices ask what to do at their next sync." to "Twoje zsynchronizowane dane w {0} też zostaną usunięte. Pozostałe urządzenia zapytają, co zrobić, przy następnej synchronizacji.",
+    "This removes your books and texts, your courses and lessons with their progress, your words and flashcards, and the downloaded dictionaries, voices and translation models, here and in your account. Your other devices ask whether to clear theirs too. Settings and backups stay. This cannot be undone." to "Spowoduje to usunięcie Twoich książek i tekstów, kursów i lekcji wraz z postępami, słów i fiszek oraz pobranych słowników, głosów i modeli tłumaczenia — tutaj i na Twoim koncie. Pozostałe urządzenia zapytają, czy wyczyścić też swoje. Ustawienia i kopie zapasowe zostaną. Tej operacji nie można cofnąć.",
+    "Synced account data" to "Zsynchronizowane dane konta",
+    "Your account and subscription" to "Twoje konto i subskrypcja",
+    "Nothing was cleared: {0}" to "Nic nie zostało wyczyszczone: {0}",
 )

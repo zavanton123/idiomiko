@@ -28,7 +28,7 @@ val settingsModule = module {
     viewModel { SpeechViewModel(get(), get(), get(), getOrNull(), get(), get()) }
     viewModel { OfflineTranslationViewModel(get(), get(), get(), get()) }
     viewModel { BackupViewModel(get()) }
-    viewModel { ClearDataViewModel(get(), get()) }
+    viewModel { ClearDataViewModel(get(), get(), get(), get()) }
     viewModel {
         AccountViewModel(
             get(), get(), (if (sellsInStore) getOrNull<StorePurchases>() else null)?.let { Subscriptions(it, get()) }, getOrNull<IdentitySignIn>(),
@@ -40,6 +40,7 @@ val settingsModule = module {
         )
     }
     viewModel { SyncPromptViewModel(get(), get(), storeBuild, get()) }
+    viewModel { AccountClearedViewModel(get(), get()) }
     single { AccountRequests() }
     viewModel { AccountBadgeViewModel(get()) }
 }

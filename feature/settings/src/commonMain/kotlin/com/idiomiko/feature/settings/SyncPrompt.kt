@@ -123,6 +123,8 @@ class SyncPromptViewModel(
             } catch (e: CancellationException) {
                 throw e
             } catch (e: AccountException) {
+                // The app-wide question about the cleared account takes over from here.
+                if (e.problem == AccountProblem.ACCOUNT_CLEARED) return@launch _state.update { it.copy(step = SyncStep.ASK, open = false) }
                 val checkout = if (e.problem == AccountProblem.SUBSCRIPTION_REQUIRED) checkout() else null
                 _state.update { it.copy(step = SyncStep.FAILED, problem = e.problem, problemText = e.message, checkoutUrl = checkout) }
             } catch (e: Exception) {

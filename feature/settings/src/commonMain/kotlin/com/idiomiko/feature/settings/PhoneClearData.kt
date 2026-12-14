@@ -42,6 +42,7 @@ internal fun PhoneClearDataScreen(
     onDone: () -> Unit,
     onNavigate: (Route) -> Unit,
     onBack: () -> Unit,
+    onEverywhere: (Boolean) -> Unit = {},
 ) {
     val colors = MaterialTheme.colorScheme
     var confirming by remember { mutableStateOf(false) }
@@ -50,15 +51,16 @@ internal fun PhoneClearDataScreen(
         containerColor = colors.surfaceContainerLow,
     ) { padding ->
         ScrollColumn(Modifier.padding(padding).fillMaxWidth(), contentModifier = Modifier.padding(horizontal = AppSpacing.l, vertical = AppSpacing.m), verticalArrangement = Arrangement.spacedBy(AppSpacing.l)) {
+            if (state.account != null) AppCard { ClearScopeChoice(state, onEverywhere, Modifier.fillMaxWidth()) }
             AppCard {
                 CardHeader(tr("Will be removed"), icon = AppIcons.RemoveCircle, tint = colors.error, size = CardHeaderSize.Dense)
                 AppDivider(Modifier.padding(vertical = AppSpacing.l))
-                Column(verticalArrangement = Arrangement.spacedBy(AppSpacing.l)) { ClearGroup.entries.forEach { GroupRow(it, state) } }
+                Column(verticalArrangement = Arrangement.spacedBy(AppSpacing.l)) { clearedGroups(state).forEach { GroupRow(it, state) } }
             }
             AppCard {
                 CardHeader(tr("Will remain"), icon = AppIcons.VerifiedUser, size = CardHeaderSize.Dense)
                 AppDivider(Modifier.padding(vertical = AppSpacing.l))
-                Column(verticalArrangement = Arrangement.spacedBy(AppSpacing.l)) { RemainingItems() }
+                Column(verticalArrangement = Arrangement.spacedBy(AppSpacing.l)) { RemainingItems(state.everywhere) }
             }
             BackupNotice {
                 SecondaryButton(
@@ -88,5 +90,5 @@ internal fun PhoneClearDataScreen(
             }
         }
     }
-    if (confirming) ClearConfirmDialog(onConfirm = { confirming = false; onClear() }, onDismiss = { confirming = false })
+    if (confirming) ClearConfirmDialog(state.everywhere, onConfirm = { confirming = false; onClear() }, onDismiss = { confirming = false })
 }

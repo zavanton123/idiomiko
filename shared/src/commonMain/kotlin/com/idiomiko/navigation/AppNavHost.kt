@@ -68,6 +68,7 @@ import com.idiomiko.feature.playlists.PlayerBar
 import com.idiomiko.feature.playlists.playlistsGraph
 import com.idiomiko.core.domain.service.AppUpdateService
 import com.idiomiko.core.domain.service.LanguageAssets
+import com.idiomiko.feature.settings.AccountClearedPrompt
 import com.idiomiko.feature.settings.SyncPrompt
 import com.idiomiko.feature.settings.SyncPromptViewModel
 import com.idiomiko.feature.settings.AccountBadgeViewModel
@@ -230,6 +231,7 @@ fun AppNavHost(openHome: Int = 0) {
         onOpenAccount = { navController.navigate(Route.Account) { launchSingleTop = true } },
         onOpenPlans = { navController.navigate(Route.Plans) { launchSingleTop = true } },
     )
+    AccountClearedPrompt()
     TranslationBackupNotice(onBackups = { navController.navigate(Route.Backups) { launchSingleTop = true } })
     ExportDataNotice(onOpen = { navController.navigate(Route.ExportData) { launchSingleTop = true } })
     LanguageRemovedNotice()

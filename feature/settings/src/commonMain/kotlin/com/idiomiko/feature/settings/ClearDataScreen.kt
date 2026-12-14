@@ -1,5 +1,14 @@
 package com.idiomiko.feature.settings
 
+import com.idiomiko.core.domain.account.AccountRepository
+import com.idiomiko.core.domain.account.AccountException
+import com.idiomiko.core.domain.account.AccountClearing
+import androidx.compose.material.icons.filled.Person
+import androidx.compose.ui.semantics.Role
+import androidx.compose.ui.draw.clip
+import androidx.compose.material3.RadioButton
+import androidx.compose.foundation.selection.selectableGroup
+import androidx.compose.foundation.selection.selectable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -85,12 +94,28 @@ data class ClearDataUiState(
     val backingUp: Boolean = false,
     /** How that backup went, shown for a moment over the page. */
     val message: String? = null,
+    /** The account this device is signed in to, whose synced data may be cleared too; null when signed out. */
+    val account: String? = null,
+    /** Whether the account's synced data is cleared along with this device's. */
+    val everywhere: Boolean = false,
 )
 
-class ClearDataViewModel(private val service: ClearDataService, private val backups: BackupRepository) : ViewModel() {
+class ClearDataViewModel(
+    private val service: ClearDataService,
+    private val backups: BackupRepository,
+    private val clearing: AccountClearing,
+    accounts: AccountRepository,
+) : ViewModel() {
     private val _state = MutableStateFlow(ClearDataUiState())
-    val state: StateFlow<ClearDataUiState> = combine(_state, service.running) { s, running -> s.copy(running = running) }
-        .stateIn(viewModelScope, SharingStarted.WhileSubscribed(5_000), ClearDataUiState())
+    val state: StateFlow<ClearDataUiState> = combine(_state, service.running, accounts.signedIn) { s, running, account ->
+        val signedIn = account.takeIf { accounts.available }
+        s.copy(running = running, account = signedIn, everywhere = s.everywhere && signedIn != null)
+    }.stateIn(viewModelScope, SharingStarted.WhileSubscribed(5_000), ClearDataUiState())
+
+    /** Chooses whether the account's synced data goes too. */
+    fun clearEverywhere(everywhere: Boolean) {
+        if (!_state.value.started) _state.update { it.copy(everywhere = everywhere) }
+    }
 
     /** Makes a backup before clearing, as the reminder suggests. */
     fun backup() {
@@ -114,13 +139,23 @@ class ClearDataViewModel(private val service: ClearDataService, private val back
 
     fun messageSeen() = _state.update { it.copy(message = null) }
 
-    /** Removes everything the app keeps on the device except the settings and the backups; it runs once. */
+    /**
+     * Removes everything the app keeps on the device except the settings and the backups, and the account's synced
+     * data first when [ClearDataUiState.everywhere]; it runs once. When the account cannot be cleared, nothing is.
+     */
     fun clear() {
         if (_state.value.started || _state.value.backingUp) return
+        val everywhere = state.value.everywhere
         _state.update { it.copy(started = true, message = null) }
         viewModelScope.launch {
-            val problems = service.clearEverything()
-            _state.update { it.copy(done = true, problems = problems) }
+            try {
+                val problems = if (everywhere) clearing.clearEverywhere() else service.clearEverything()
+                _state.update { it.copy(done = true, problems = problems) }
+            } catch (e: CancellationException) {
+                throw e
+            } catch (e: AccountException) {
+                _state.update { it.copy(started = false, message = tr("Nothing was cleared: {0}", problemTitle(e.problem, e.message))) }
+            }
         }
     }
 }
@@ -134,14 +169,14 @@ fun ClearDataScreen(onNavigate: (Route) -> Unit, onBack: () -> Unit, onCleared: 
         state.message?.let { toast.show(it); viewModel.messageSeen() }
     }
     if (LocalWindowWidth.current.isCompact) {
-        PhoneClearDataScreen(state, onClear = viewModel::clear, onBackup = viewModel::backup, onDone = onCleared, onNavigate = onNavigate, onBack = onBack)
+        PhoneClearDataScreen(state, onClear = viewModel::clear, onBackup = viewModel::backup, onDone = onCleared, onNavigate = onNavigate, onBack = onBack, onEverywhere = viewModel::clearEverywhere)
     } else Scaffold(
         topBar = { AppTopBar(title = APP_NAME, onNavigate = onNavigate, section = NavSection.SETTINGS) },
         containerColor = MaterialTheme.colorScheme.surfaceContainerLow,
     ) { padding ->
         SettingsPane(SettingsSection.CLEAR_DATA, padding, onNavigate) { inner ->
             PageColumn(inner) {
-                ClearDataContent(state, onClear = viewModel::clear, onBackup = viewModel::backup, onDone = onCleared, onBack = onBack)
+                ClearDataContent(state, onClear = viewModel::clear, onBackup = viewModel::backup, onDone = onCleared, onBack = onBack, onEverywhere = viewModel::clearEverywhere)
             }
         }
     }
@@ -150,6 +185,8 @@ fun ClearDataScreen(onNavigate: (Route) -> Unit, onBack: () -> Unit, onCleared: 
 
 /** The three things the page talks about, each standing for the steps behind it. */
 internal enum class ClearGroup(val steps: List<ClearStep>) {
+    /** The account's synced data, cleared before anything here. */
+    ACCOUNT(emptyList()),
     LEARNING(listOf(ClearStep.LIBRARY)),
     OFFLINE(listOf(ClearStep.COURSE_PACKS, ClearStep.DICTIONARIES, ClearStep.VOICES, ClearStep.TRANSLATION_MODELS)),
     CACHE(listOf(ClearStep.CACHES)),
@@ -160,11 +197,19 @@ internal enum class ClearGroup(val steps: List<ClearStep>) {
  * permanent-action notice with Cancel, which goes back, and the one button that clears everything after a confirmation.
  */
 @Composable
-internal fun ClearDataContent(state: ClearDataUiState, onClear: () -> Unit, onBackup: () -> Unit, onDone: () -> Unit, onBack: () -> Unit) {
+internal fun ClearDataContent(
+    state: ClearDataUiState,
+    onClear: () -> Unit,
+    onBackup: () -> Unit,
+    onDone: () -> Unit,
+    onBack: () -> Unit,
+    onEverywhere: (Boolean) -> Unit = {},
+) {
     val wide = LocalWindowWidth.current.isExpanded
     var confirming by remember { mutableStateOf(false) }
 
     ScreenHeader(tr("Clear local data"), null, onBackToSettings = onBack)
+    if (state.account != null) ClearScopeChoice(state, onEverywhere, Modifier.fillMaxWidth().cardSurface(AppShapes.large).padding(AppSpacing.xxl))
     Column(Modifier.fillMaxWidth().cardSurface(AppShapes.large).padding(AppSpacing.xxl)) {
         if (wide) {
             Row(Modifier.height(IntrinsicSize.Min)) {
@@ -185,14 +230,55 @@ internal fun ClearDataContent(state: ClearDataUiState, onClear: () -> Unit, onBa
         Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(AppSpacing.m, Alignment.End)) { buttons() }
     }
 
-    if (confirming) ClearConfirmDialog(onConfirm = { confirming = false; onClear() }, onDismiss = { confirming = false })
+    if (confirming) ClearConfirmDialog(state.everywhere, onConfirm = { confirming = false; onClear() }, onDismiss = { confirming = false })
+}
+
+/** Signed in: whether this device alone is cleared, or the account's synced data too. */
+@Composable
+internal fun ClearScopeChoice(state: ClearDataUiState, onEverywhere: (Boolean) -> Unit, modifier: Modifier) {
+    Column(modifier.selectableGroup().testTag("clear-scope"), verticalArrangement = Arrangement.spacedBy(AppSpacing.l)) {
+        CardHeader(tr("What to clear"), icon = AppIcons.Cloud)
+        ScopeOption(
+            selected = !state.everywhere,
+            title = tr("This device only"),
+            text = tr("Your account keeps your data, and the next sync brings it back here."),
+            enabled = !state.started,
+            tag = "clear-scope-device",
+        ) { onEverywhere(false) }
+        ScopeOption(
+            selected = state.everywhere,
+            title = tr("This device and my account"),
+            text = tr("Your synced data in {0} goes too. Your other devices ask what to do at their next sync.", state.account.orEmpty()),
+            enabled = !state.started,
+            tag = "clear-scope-everywhere",
+        ) { onEverywhere(true) }
+    }
 }
 
 @Composable
-internal fun ClearConfirmDialog(onConfirm: () -> Unit, onDismiss: () -> Unit) {
+private fun ScopeOption(selected: Boolean, title: String, text: String, enabled: Boolean, tag: String, onSelect: () -> Unit) {
+    Row(
+        Modifier.fillMaxWidth().clip(AppShapes.control).selectable(selected, enabled = enabled, role = Role.RadioButton, onClick = onSelect).padding(AppSpacing.s).testTag(tag),
+        verticalAlignment = Alignment.CenterVertically,
+        horizontalArrangement = Arrangement.spacedBy(AppSpacing.l),
+    ) {
+        RadioButton(selected = selected, onClick = null, enabled = enabled)
+        Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(AppSpacing.xxs)) {
+            Text(title, style = AppText.itemTitle)
+            Text(text, style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
+        }
+    }
+}
+
+@Composable
+internal fun ClearConfirmDialog(everywhere: Boolean, onConfirm: () -> Unit, onDismiss: () -> Unit) {
     ConfirmDialog(
         title = tr("Clear all data?"),
-        text = tr("This removes your books and texts, your courses and lessons with their progress, your words and flashcards, and the downloaded dictionaries, voices and translation models. Settings and backups stay. This cannot be undone."),
+        text = if (everywhere) {
+            tr("This removes your books and texts, your courses and lessons with their progress, your words and flashcards, and the downloaded dictionaries, voices and translation models, here and in your account. Your other devices ask whether to clear theirs too. Settings and backups stay. This cannot be undone.")
+        } else {
+            tr("This removes your books and texts, your courses and lessons with their progress, your words and flashcards, and the downloaded dictionaries, voices and translation models. Settings and backups stay. This cannot be undone.")
+        },
         confirmLabel = tr("Clear everything"),
         destructive = true,
         onConfirm = onConfirm,
@@ -252,9 +338,12 @@ private fun RemovedColumn(state: ClearDataUiState, modifier: Modifier) {
     val colors = MaterialTheme.colorScheme
     Column(modifier, verticalArrangement = Arrangement.spacedBy(AppSpacing.xl)) {
         CardHeader(tr("Will be removed"), icon = AppIcons.RemoveCircle, tint = colors.error, size = CardHeaderSize.Large)
-        ClearGroup.entries.forEach { group -> GroupRow(group, state) }
+        clearedGroups(state).forEach { group -> GroupRow(group, state) }
     }
 }
+
+/** The groups this clearing removes: the account's data only when it goes too. */
+internal fun clearedGroups(state: ClearDataUiState): List<ClearGroup> = ClearGroup.entries.filter { it != ClearGroup.ACCOUNT || state.everywhere }
 
 @Composable
 internal fun GroupRow(group: ClearGroup, state: ClearDataUiState) {
@@ -264,6 +353,7 @@ internal fun GroupRow(group: ClearGroup, state: ClearDataUiState) {
     Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(AppSpacing.l), modifier = Modifier.testTag("clear-${group.name}")) {
         IconTile(
             when (group) {
+                ClearGroup.ACCOUNT -> AppIcons.Cloud
                 ClearGroup.LEARNING -> AppIcons.MenuBook
                 ClearGroup.OFFLINE -> AppIcons.Download
                 ClearGroup.CACHE -> AppIcons.VolumeUp
@@ -273,6 +363,7 @@ internal fun GroupRow(group: ClearGroup, state: ClearDataUiState) {
         Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(AppSpacing.xxs)) {
             Text(
                 when (group) {
+                    ClearGroup.ACCOUNT -> tr("Synced account data")
                     ClearGroup.LEARNING -> tr("Learning data")
                     ClearGroup.OFFLINE -> tr("Offline content")
                     ClearGroup.CACHE -> tr("Cached audio")
@@ -296,7 +387,7 @@ internal fun GroupRow(group: ClearGroup, state: ClearDataUiState) {
 private fun RemainsColumn(state: ClearDataUiState, onBackup: () -> Unit, modifier: Modifier) {
     Column(modifier, verticalArrangement = Arrangement.spacedBy(AppSpacing.xl)) {
         CardHeader(tr("Will remain"), icon = AppIcons.VerifiedUser, size = CardHeaderSize.Large)
-        RemainingItems()
+        RemainingItems(state.everywhere)
         Spacer(Modifier.weight(1f, fill = false))
         BackupNotice {
             SecondaryButton(tr("Create backup"), onClick = onBackup, modifier = Modifier.testTag("clear-backup"), enabled = !state.started, loading = state.backingUp)
@@ -306,11 +397,12 @@ private fun RemainsColumn(state: ClearDataUiState, onBackup: () -> Unit, modifie
 
 /** What clearing leaves alone, a row each. */
 @Composable
-internal fun RemainingItems() {
-    listOf(
+internal fun RemainingItems(everywhere: Boolean = false) {
+    listOfNotNull(
         Icons.Default.Settings to tr("Settings"),
         AppIcons.FileOutline to tr("Backup files"),
         AppIcons.Translate to tr("Installed engines"),
+        if (everywhere) Icons.Default.Person to tr("Your account and subscription") else null,
     ).forEach { (icon, title) ->
         Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(AppSpacing.l)) {
             IconTile(icon)

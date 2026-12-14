@@ -485,4 +485,20 @@ internal val zhSettingsMore: Map<String, String> = mapOf(
     // The App Store's plans (AccountScreen.kt)
     "The plans can't be shown right now. Try again later." to "目前无法显示方案，请稍后重试。",
     "Payment is charged to your Apple Account when you confirm the purchase. The subscription renews automatically for the same period and price unless you cancel it at least 24 hours before the current period ends. You can cancel it in your App Store account settings: in Settings, tap your name, then Subscriptions." to "确认购买时，将从你的 Apple 账户扣款。订阅会以相同的周期和价格自动续订，除非你在当前周期结束前至少 24 小时取消。你可以在 App Store 账户设置中取消：在“设置”中轻点你的姓名，然后轻点“订阅”。",
+    // Clearing the account's synced data (ClearDataScreen.kt, AccountClearedDialog.kt)
+    "Your account's data was cleared on another device" to "你的账户数据已在另一台设备上清除",
+    "Your account was cleared" to "你的账户已清空",
+    "Your account's synced data was cleared on another device. This device still has its library: clear it too and start over everywhere, or upload it to your account again?" to "你的账户中已同步的数据已在另一台设备上清除。此设备仍保留着它的资料库：也清除它，在所有设备上重新开始；还是把它重新上传到你的账户？",
+    "Clear this device" to "清除此设备",
+    "Uploading…" to "正在上传…",
+    "Upload this device's library" to "上传此设备的资料库",
+    "What to clear" to "要清除的内容",
+    "This device only" to "仅此设备",
+    "Your account keeps your data, and the next sync brings it back here." to "你的账户会保留数据，下次同步时会把它们带回这里。",
+    "This device and my account" to "此设备和我的账户",
+    "Your synced data in {0} goes too. Your other devices ask what to do at their next sync." to "你在 {0} 中已同步的数据也会被清除。你的其他设备会在下次同步时询问如何处理。",
+    "This removes your books and texts, your courses and lessons with their progress, your words and flashcards, and the downloaded dictionaries, voices and translation models, here and in your account. Your other devices ask whether to clear theirs too. Settings and backups stay. This cannot be undone." to "这将删除你的书籍和文本、课程和课时及其进度、单词和闪卡，以及已下载的词典、语音和翻译模型，包括此处和你的账户中的。你的其他设备会询问是否也清除它们的数据。设置和备份会保留。此操作无法撤销。",
+    "Synced account data" to "已同步的账户数据",
+    "Your account and subscription" to "你的账户和订阅",
+    "Nothing was cleared: {0}" to "未清除任何内容：{0}",
 )

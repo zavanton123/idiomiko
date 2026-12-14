@@ -485,4 +485,20 @@ internal val deSettingsMore: Map<String, String> = mapOf(
     // The App Store's plans (AccountScreen.kt)
     "The plans can't be shown right now. Try again later." to "Die Tarife können gerade nicht angezeigt werden. Versuche es später erneut.",
     "Payment is charged to your Apple Account when you confirm the purchase. The subscription renews automatically for the same period and price unless you cancel it at least 24 hours before the current period ends. You can cancel it in your App Store account settings: in Settings, tap your name, then Subscriptions." to "Die Zahlung wird bei Bestätigung des Kaufs über deinen Apple Account abgerechnet. Das Abo verlängert sich automatisch um denselben Zeitraum zum selben Preis, wenn du es nicht mindestens 24 Stunden vor Ende des laufenden Zeitraums kündigst. Kündigen kannst du es in den Einstellungen deines App Store-Kontos: Tippe in den Einstellungen auf deinen Namen und dann auf Abonnements.",
+    // Clearing the account's synced data (ClearDataScreen.kt, AccountClearedDialog.kt)
+    "Your account's data was cleared on another device" to "Die Daten deines Kontos wurden auf einem anderen Gerät gelöscht",
+    "Your account was cleared" to "Dein Konto wurde geleert",
+    "Your account's synced data was cleared on another device. This device still has its library: clear it too and start over everywhere, or upload it to your account again?" to "Die synchronisierten Daten deines Kontos wurden auf einem anderen Gerät gelöscht. Dieses Gerät hat seine Bibliothek noch: Auch sie löschen und überall neu beginnen, oder sie wieder in dein Konto hochladen?",
+    "Clear this device" to "Dieses Gerät leeren",
+    "Uploading…" to "Wird hochgeladen…",
+    "Upload this device's library" to "Bibliothek dieses Geräts hochladen",
+    "What to clear" to "Was gelöscht wird",
+    "This device only" to "Nur dieses Gerät",
+    "Your account keeps your data, and the next sync brings it back here." to "Dein Konto behält deine Daten, und die nächste Synchronisierung bringt sie hierher zurück.",
+    "This device and my account" to "Dieses Gerät und mein Konto",
+    "Your synced data in {0} goes too. Your other devices ask what to do at their next sync." to "Deine synchronisierten Daten in {0} werden ebenfalls gelöscht. Deine anderen Geräte fragen bei ihrer nächsten Synchronisierung, was zu tun ist.",
+    "This removes your books and texts, your courses and lessons with their progress, your words and flashcards, and the downloaded dictionaries, voices and translation models, here and in your account. Your other devices ask whether to clear theirs too. Settings and backups stay. This cannot be undone." to "Damit werden deine Bücher und Texte, deine Kurse und Lektionen mit ihrem Fortschritt, deine Wörter und Karteikarten sowie die heruntergeladenen Wörterbücher, Stimmen und Übersetzungsmodelle gelöscht, hier und in deinem Konto. Deine anderen Geräte fragen, ob sie ihre auch löschen sollen. Einstellungen und Sicherungen bleiben. Das kann nicht rückgängig gemacht werden.",
+    "Synced account data" to "Synchronisierte Kontodaten",
+    "Your account and subscription" to "Dein Konto und dein Abo",
+    "Nothing was cleared: {0}" to "Nichts wurde gelöscht: {0}",
 )
