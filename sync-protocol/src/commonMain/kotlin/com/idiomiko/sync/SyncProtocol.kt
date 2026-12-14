@@ -20,17 +20,31 @@ data class SyncRecord(
     val deviceId: String = "",
 )
 
-/** A device's changes since it last sent them. */
+/**
+ * A device's changes since it last sent them. [cleared] is how many times the account's data had been cleared
+ * when the device last synced with it, null from a device that has not synced with it yet: a device that missed
+ * a clearing is refused ([ApiErrors.ACCOUNT_CLEARED]) rather than fill the account again unasked.
+ */
 @Serializable
-data class PushRequest(val deviceId: String, val records: List<SyncRecord>)
+data class PushRequest(val deviceId: String, val records: List<SyncRecord>, val cleared: Int? = null)
 
-/** The account's change number after the push, and the server's clock, which the device compares its own with. */
+/** The account's change number after the push, the server's clock, which the device compares its own with, and the account's clearings. */
 @Serializable
-data class PushResponse(val seq: Long, val serverTime: Long)
+data class PushResponse(val seq: Long, val serverTime: Long, val cleared: Int = 0)
 
-/** The account's records changed after a device's last change number, oldest first; [more] when a further page follows. */
+/**
+ * The account's records changed after a device's last change number, oldest first; [more] when a further page follows.
+ * [cleared] is how many times the account's data has been cleared: a device that knew fewer missed a clearing.
+ */
 @Serializable
-data class PullResponse(val records: List<SyncRecord>, val seq: Long, val more: Boolean)
+data class PullResponse(val records: List<SyncRecord>, val seq: Long, val more: Boolean, val cleared: Int = 0)
+
+/**
+ * The account's data cleared (POST /api/v1/sync/clear): its records are gone, its change number [seq] goes on, and
+ * [cleared] counts the clearings so far, for the device that asked to sync on from.
+ */
+@Serializable
+data class ClearResponse(val seq: Long, val cleared: Int)
 
 /** The kinds of record, as they are named on the wire. */
 object SyncKinds {
