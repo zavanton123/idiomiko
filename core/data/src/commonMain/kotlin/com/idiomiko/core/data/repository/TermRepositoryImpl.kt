@@ -111,6 +111,7 @@ class TermRepositoryImpl(
             val previous = q.selectById(term.id).awaitAsOneOrNull()
             // Before the update, which would leave the status already equal to the new one.
             if (previous != null && previous.status != term.status.value.toLong()) {
+                q.formsFollow(status = term.status.value.toLong(), ids = listOf(term.id))
                 q.updateStatus(status = term.status.value.toLong(), changedAt = now, ids = listOf(term.id))
             }
             q.update(
@@ -205,6 +206,7 @@ class TermRepositoryImpl(
         val now = clock.now().toEpochMilliseconds()
         database.transaction {
             termIds.chunked(CHUNK).forEach { chunk ->
+                database.termsQueries.formsFollow(status = status.value.toLong(), ids = chunk)
                 database.termsQueries.updateStatus(status = status.value.toLong(), changedAt = now, ids = chunk)
             }
         }

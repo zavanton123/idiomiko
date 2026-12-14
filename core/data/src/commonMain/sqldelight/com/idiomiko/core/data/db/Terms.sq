@@ -83,6 +83,15 @@ UPDATE terms SET status = :status, status_changed_at = :changedAt,
     created_at = CASE WHEN status = 0 AND :status != 0 THEN :changedAt ELSE created_at END
 WHERE id IN :ids AND status != :status;
 
+-- The forms of the words :ids, about to take :status, that the vocabulary level saved and the reader never changed go with
+-- them; their own time of change stays theirs, so they go on following. A form the reader set keeps its own status.
+formsFollow:
+UPDATE terms SET status = :status
+WHERE status != :status AND status_changed_at = created_at AND id IN (SELECT term_id FROM level_terms) AND EXISTS (
+    SELECT 1 FROM term_parents tp INNER JOIN terms p ON p.id = tp.parent_id
+    WHERE tp.term_id = terms.id AND tp.parent_id IN :ids AND p.status != :status
+);
+
 markAnkiExported:
 UPDATE terms SET anki_exported_at = :at WHERE id IN :ids;
 

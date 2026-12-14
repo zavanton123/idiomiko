@@ -1,0 +1,9 @@
+-- A word's forms the vocabulary level saved as known stayed known when the reader changed the word's status, so a form
+-- of a word being learned showed as known in the text. Those the reader never changed take their word's status; their
+-- own time of change stays theirs. A form of words with different statuses is left alone.
+UPDATE terms SET status = (SELECT p.status FROM term_parents tp INNER JOIN terms p ON p.id = tp.parent_id WHERE tp.term_id = terms.id LIMIT 1)
+WHERE id IN (SELECT term_id FROM level_terms)
+    AND status_changed_at = created_at
+    AND (SELECT count(DISTINCT p.status) FROM term_parents tp INNER JOIN terms p ON p.id = tp.parent_id WHERE tp.term_id = terms.id) = 1
+    AND status != (SELECT p.status FROM term_parents tp INNER JOIN terms p ON p.id = tp.parent_id WHERE tp.term_id = terms.id LIMIT 1)
+    AND (SELECT p.status FROM term_parents tp INNER JOIN terms p ON p.id = tp.parent_id WHERE tp.term_id = terms.id LIMIT 1) IN (1, 2, 3, 4, 99);
