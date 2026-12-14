@@ -117,6 +117,12 @@ SELECT p.page_order, p.text, p.word_count, p.start_date, p.read_date, p.stages, 
 FROM pages p JOIN books b ON b.id = p.book_id JOIN languages l ON l.id = b.language_id LEFT JOIN course_lessons cl ON cl.book_id = b.id
 WHERE p.book_id = :bookId AND p.page_order = :pageOrder;
 
+-- A text's pages at once, for a sync that applies many of them.
+pagesOfBook:
+SELECT p.page_order, p.text, p.word_count, p.start_date, p.read_date, p.stages, p.updated_at, b.sync_id, b.source_uri, cl.lesson_id, b.title, l.name AS language
+FROM pages p JOIN books b ON b.id = p.book_id JOIN languages l ON l.id = b.language_id LEFT JOIN course_lessons cl ON cl.book_id = b.id
+WHERE p.book_id = :bookId;
+
 pageId:
 SELECT id FROM pages WHERE book_id = :bookId AND page_order = :pageOrder;
 

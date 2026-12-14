@@ -197,6 +197,11 @@ internal class BookReader(private val db: IdiomikoDatabase, private val device: 
 internal class BookWriter(private val db: IdiomikoDatabase, private val device: String, private val languageId: (String) -> Long?) {
     private val q = db.syncBooksQueries
 
+    // Read once for all the records of a sync, not once a record: a first sync brings thousands of pages.
+    private val books = mutableMapOf<String, BookRow?>()
+    private val pagesOf = mutableMapOf<Long, Map<Long, PageRow>>()
+    private var tombstones: Map<Triple<String, String, String>, Long>? = null
+
     class Result(val changed: Int, val deferred: List<SyncRecord>)
 
     suspend fun apply(records: List<SyncRecord>): Result {
@@ -209,10 +214,11 @@ internal class BookWriter(private val db: IdiomikoDatabase, private val device: 
 
         for (remote in records.filter { it.kind == SyncKinds.BOOK }) {
             var row = find(remote.key)
-            if (row == null && !remote.deleted && isWhole(remote.key)) row = adopt(remote, pages[remote.key].orEmpty())
+            if (row == null && !remote.deleted && isWhole(remote.key)) row = adopt(remote, pages[remote.key].orEmpty())?.also { changed(it.id); books[remote.key] = it }
             if (row == null) {
                 if (remote.deleted) continue
                 if (isWhole(remote.key) && create(remote, pages[remote.key].orEmpty())) {
+                    books.remove(remote.key)
                     row = find(remote.key)
                     changed++
                 } else {
@@ -229,11 +235,15 @@ internal class BookWriter(private val db: IdiomikoDatabase, private val device: 
             val merged = if (local == null) remote else SyncMerge.merge(local, remote)
             if (local != null && same(local, merged)) continue
             if (merged.deleted) {
-                if (isWhole(remote.key)) q.deleteBook(book.id)
+                if (isWhole(remote.key)) {
+                    q.deleteBook(book.id)
+                    changed(book.id)
+                }
                 changed++
                 continue
             }
             val d = merged.data ?: continue
+            changed(book.id)
             if (isWhole(remote.key)) {
                 q.updateBook(d.string("title") ?: book.title, d.string("source"), d.bool("archived") ?: false, merged.updatedAt, book.id)
                 q.clearBookTags(book.id)
@@ -257,7 +267,7 @@ internal class BookWriter(private val db: IdiomikoDatabase, private val device: 
                 if (!remote.deleted) deferred += remote
                 continue
             }
-            val row = q.pageOf(book.id, order, ::PageRow).awaitAsOneOrNull()
+            val row = pagesOf.getOrPut(book.id) { q.pagesOfBook(book.id, ::PageRow).awaitAsList().associateBy { it.order } }[order]
             val local = row?.record(device) ?: tombstoned(remote, "page", book.syncId.orEmpty(), order.toString())
             if (!write(local, remote) { m ->
                     val d = m.data
@@ -328,7 +338,14 @@ internal class BookWriter(private val db: IdiomikoDatabase, private val device: 
         return Result(changed, deferred)
     }
 
-    private suspend fun find(key: String): BookRow? = findBook(q, key, languageId)
+    /** The book [id] was written: what is known of it is read again, under whatever key it has now. */
+    private fun changed(id: Long) {
+        books.entries.removeAll { it.value?.id == id }
+        pagesOf.remove(id)
+    }
+
+    private suspend fun find(key: String): BookRow? =
+        if (key in books) books[key] else findBook(q, key, languageId).also { books[key] = it }
 
     /**
      * A text made here that is the one [remote] stands for, which takes its key: the same download,
@@ -360,8 +377,10 @@ internal class BookWriter(private val db: IdiomikoDatabase, private val device: 
         return true
     }
 
-    private suspend fun tombstoned(remote: SyncRecord, kind: String, scope: String, key: String): SyncRecord? =
-        db.syncRecordsQueries.tombstone(kind, scope, key).awaitAsOneOrNull()?.let { SyncRecord(remote.kind, remote.key, it, deleted = true, deviceId = device) }
+    private suspend fun tombstoned(remote: SyncRecord, kind: String, scope: String, key: String): SyncRecord? {
+        val all = tombstones ?: db.syncRecordsQueries.tombstonesSince(-1).awaitAsList().associate { Triple(it.kind, it.scope, it.key) to it.deleted_at }.also { tombstones = it }
+        return all[Triple(kind, scope, key)]?.let { SyncRecord(remote.kind, remote.key, it, deleted = true, deviceId = device) }
+    }
 
     private suspend fun write(local: SyncRecord?, remote: SyncRecord, put: suspend (SyncRecord) -> Unit): Boolean {
         val merged = if (local == null) remote else SyncMerge.merge(local, remote)
