@@ -413,7 +413,8 @@ class ReadingViewModel(
     /**
      * Checks the stage being worked on and moves to the next one not checked. Checking the reading
      * marks the page read, its words left unmarked known. The check that completes the page goes on
-     * to the next page, or at the text's end leaves it, as finishing it did before.
+     * to the next page, or at the text's end leaves it, as finishing it did before. On a page done before, checking
+     * goes on to the stage after the one checked.
      */
     fun checkStage() {
         viewModelScope.launch {
@@ -455,7 +456,9 @@ class ReadingViewModel(
                     }
                 }
             }
-            showStage(nextOpen(stage, stages, s.pageStages)) { it.copy(stages = stages, stagesReached = it.stagesReached + 1) }
+            // On a page done before, a check goes on to the stage after it; the last one stays, its dialog not opened again.
+            val next = if (s.allStagesDone) s.pageStages.getOrNull(s.pageStages.indexOf(stage) + 1) ?: stage else nextOpen(stage, stages, s.pageStages)
+            showStage(next) { it.copy(stages = stages, stagesReached = if (next == stage) it.stagesReached else it.stagesReached + 1) }
             if (stage == ReadingStage.READ_ALOUD) load(s.pageNumber, trackOpen = false, keepMarked = true)
             if (_state.value.stage.needsTranslation) translateSentences(enabled = true)
         }

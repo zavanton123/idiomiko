@@ -564,6 +564,45 @@ class ReadingHoverTest {
         rule.waitUntil(5_000) { rule.onAllNodesWithTag("page-complete").fetchSemanticsNodes().isEmpty() }
     }
 
+    /**
+     * On a page done before, checking a stage again from its dialog closes the dialog and goes on to the stage after it;
+     * the last stage, with none after it, stays.
+     */
+    @Test
+    fun checkingAStageAgainOnADonePageGoesOnToTheNext() {
+        val vm = runBlocking { reader(mainIsDefault = false, pages = 3) }
+        startKoin { modules(module { single { LocalSpeech(emptyList()) }; single<SettingsRepository> { settings }; single { sentenceAudio } }, vocabularyList, practicePane, termPane) }
+        // A page done before, opened again.
+        runBlocking {
+            withTimeout(5_000) { vm.state.first { it.pageStages.isNotEmpty() } }
+            repeat(vm.state.value.pageStages.size) {
+                val before = vm.state.value.stages.size
+                vm.checkStage()
+                withTimeout(5_000) { vm.state.first { it.stages.size > before } }
+            }
+            vm.pageDoneSeen()
+        }
+        rule.setContent { ReadingScreen(bookId = 1, initialPage = null, onNavigate = {}, onHome = {}, onPages = {}, viewModel = vm) }
+        rule.waitUntil(5_000) { rule.onAllNodesWithTag("stage-chain").fetchSemanticsNodes().isNotEmpty() }
+
+        rule.onNodeWithTag("stage-words").performClick()
+        rule.waitUntil(5_000) { rule.onAllNodesWithTag("lesson-vocabulary-dialog").fetchSemanticsNodes().isNotEmpty() }
+        rule.onNode(hasTestTag("check-stage") and hasAnyAncestor(hasTestTag("lesson-vocabulary-dialog"))).performClick()
+        rule.waitUntil(5_000) { vm.state.value.stage == ReadingStage.QUIZ }
+        rule.waitForIdle()
+        assertTrue(rule.onAllNodesWithTag("lesson-vocabulary-dialog").fetchSemanticsNodes().isEmpty(), "the words' dialog stays closed")
+
+        val last = vm.state.value.pageStages.last()
+        rule.runOnIdle { vm.selectStage(last) }
+        val stages = vm.state.value.stages
+        rule.runOnIdle { vm.checkStage() }
+        Thread.sleep(500)
+        rule.waitForIdle()
+        assertEquals(last, vm.state.value.stage)
+        assertEquals(stages, vm.state.value.stages)
+        assertTrue(rule.onAllNodesWithTag("page-complete").fetchSemanticsNodes().isEmpty(), "a page done before is not done again")
+    }
+
     /** The stage of checking the words opens the page's words, filters folded away, and a word in them opens in a dialog over the list. */
     @Test
     fun aWordInTheLessonsVocabularyOpensInADialog() {
