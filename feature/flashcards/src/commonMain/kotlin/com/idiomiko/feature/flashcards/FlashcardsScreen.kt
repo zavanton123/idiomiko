@@ -1,5 +1,15 @@
 package com.idiomiko.feature.flashcards
 
+import kotlin.random.Random
+import com.idiomiko.feature.terms.form.TermFormViewModel
+import com.idiomiko.feature.terms.form.TermFormPanel
+import com.idiomiko.feature.terms.form.TermFormEvent
+import com.idiomiko.core.ui.components.SidePanel
+import com.idiomiko.core.ui.components.AppBottomSheet
+import androidx.compose.ui.text.style.TextDecoration
+import androidx.compose.ui.text.withLink
+import androidx.compose.ui.text.TextLinkStyles
+import androidx.compose.ui.text.LinkAnnotation
 import androidx.compose.animation.animateContentSize
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
@@ -229,7 +239,10 @@ fun FlashcardsScreen(
     // The card's details open over the review, which shows the card as it is now once they close, its answer still showing if it was.
     var details by remember { mutableStateOf<Long?>(null) }
     var studyingMore by remember { mutableStateOf(false) }
-    val overlay = choosingExample != null || details != null || confirmDelete != null || studyingMore
+    // The word pane counts too: nothing moves on while a word of the card is looked up.
+    val overlay = choosingExample != null || details != null || confirmDelete != null || studyingMore || state.term != null
+    // A word of the card opens beside it where there is room, in a sheet on a phone or in a lesson's panel.
+    val paneBeside = !compact && !inline
     // Nothing moves on by itself while something is open over the card.
     LaunchedEffect(overlay) { viewModel.pauseAuto(overlay) }
     // Over a lesson, the lesson's stages are the way on once the cards are done.
@@ -259,6 +272,8 @@ fun FlashcardsScreen(
             LoadingIndicator(Modifier.padding(padding))
             return@Scaffold
         }
+        Row(Modifier.padding(padding).fillMaxSize()) {
+        CompositionLocalProvider(LocalCardWords provides CardWords(state.words, state.pickedWord, viewModel::pickWord)) {
         FlashcardsContent(
             state = state,
             speaker = speaker,
@@ -290,10 +305,21 @@ fun FlashcardsScreen(
                 onEndPass = viewModel::endPass,
                 onKeepGoing = viewModel::keepGoing,
             ),
-            modifier = Modifier.padding(padding),
+            modifier = Modifier.weight(1f),
             overlay = overlay,
         )
+        }
+        // Beside the card and its keys, not in them: what is typed in the pane answers no card.
+        if (paneBeside && state.term != null) {
+            SidePanel(CARD_TERM_PANE_WIDTH, Modifier.fillMaxHeight()) { CardTermPane(state, viewModel, onNavigate) }
+        }
+        }
     }
+    }
+    if (!paneBeside && state.term != null) {
+        AppBottomSheet(onDismissRequest = viewModel::closeTerm) {
+            Box(Modifier.fillMaxWidth().fillMaxHeight(CARD_TERM_SHEET_HEIGHT)) { CardTermPane(state, viewModel, onNavigate) }
+        }
     }
     if (studyingMore) StudyMoreDialog(viewModel, onAddNew = viewModel::addNewToday, onStart = viewModel::startPass, onDismiss = { studyingMore = false })
     details?.let { termId -> FlashcardDetails(termId, onNavigate, onClose = { details = null; viewModel.reloadCard() }) }
@@ -750,6 +776,40 @@ private fun Card(
     }
 }
 
+/** The words of the card's sentence, the one open in the word pane, and how a word is opened there. */
+internal class CardWords(val words: List<CardWord> = emptyList(), val picked: Int? = null, val onWord: (Int) -> Unit = {})
+
+internal val LocalCardWords = staticCompositionLocalOf { CardWords() }
+
+/** The word pane, as the reader and videos have it, for a word of the card's sentence. */
+@Composable
+private fun CardTermPane(state: FlashcardsUiState, viewModel: FlashcardsViewModel, onNavigate: (Route) -> Unit) {
+    val key = state.term ?: return
+    // Each opening gets a new form, since a form may have moved on to a looked-up word.
+    val opening = remember(state.termKey) { Random.nextLong() }
+    val form = koinViewModel<TermFormViewModel>(key = "card-term-${state.termKey}-$opening") { parametersOf(key) }
+    CollectEvents(form.events) { event ->
+        when (event) {
+            is TermFormEvent.Saved -> viewModel.onTermChanged(close = !event.keepOpen)
+            TermFormEvent.Deleted -> viewModel.onTermChanged(close = true)
+            is TermFormEvent.OpenParent -> viewModel.openTerm(event.languageId, event.text, key.sentence)
+            is TermFormEvent.OpenTerm -> viewModel.openTerm(event.languageId, event.text, event.sentence)
+        }
+    }
+    TermFormPanel(
+        viewModel = form,
+        modifier = Modifier.fillMaxSize().testTag("card-term-pane"),
+        embedded = true,
+        onClose = { form.flush(); viewModel.closeTerm() },
+        onDuplicateClick = { onNavigate(Route.EditTerm(it)) },
+        onOpenExamples = { languageId, text -> onNavigate(Route.Examples(languageId, text)) },
+        onManageDictionaries = { languageId -> onNavigate(Route.ManageDictionaries(languageId)) },
+    )
+}
+
+private val CARD_TERM_PANE_WIDTH = 420.dp
+private const val CARD_TERM_SHEET_HEIGHT = 0.7f
+
 /** The card's sentence with its word blanked out, or put back once answered, over the sentence's translation. */
 @Composable
 private fun CardText(card: CardContent, revealed: Boolean, compact: Boolean) {
@@ -764,18 +824,43 @@ private fun CardText(card: CardContent, revealed: Boolean, compact: Boolean) {
     }
     val sentence = card.sentence
     val range = card.wordRange
+    val words = LocalCardWords.current
+    val picked = SpanStyle(textDecoration = TextDecoration.Underline)
+    val links = TextLinkStyles(hoveredStyle = SpanStyle(textDecoration = TextDecoration.Underline))
+    // Each word of the sentence opens in the word pane: before the answer, not the card's own word, which would give it away.
+    fun clickable(word: CardWord): Boolean = revealed || word.termId != card.termId
+    fun AnnotatedString.Builder.linked(index: Int, text: String) {
+        withLink(LinkAnnotation.Clickable("word-$index", links) { words.onWord(index) }) {
+            if (index == words.picked) withStyle(picked) { append(text) } else append(text)
+        }
+    }
+    /** The sentence from [from] up to [to], its words clickable. */
+    fun AnnotatedString.Builder.sentencePart(from: Int, to: Int) {
+        var at = from
+        words.words.forEachIndexed { i, w ->
+            if (w.range.first < at || w.range.last >= to || !clickable(w)) return@forEachIndexed
+            append(sentence!!.substring(at, w.range.first))
+            linked(i, sentence.substring(w.range))
+            at = w.range.last + 1
+        }
+        append(sentence!!.substring(at, to))
+    }
     val front = when {
         sentence == null -> buildAnnotatedString { marked(card.word) }
         range == null -> buildAnnotatedString {
             // The word is not in the sentence as written: it leads, as on the exported card.
             marked(if (revealed) card.word else BLANK)
             append("\n")
-            append(sentence)
+            sentencePart(0, sentence.length)
         }
         else -> buildAnnotatedString {
-            append(sentence.substring(0, range.first))
-            marked(if (revealed) sentence.substring(range) else BLANK)
-            append(sentence.substring(range.last + 1))
+            sentencePart(0, range.first)
+            // The hidden word opens too once it is shown.
+            val own = words.words.indexOfFirst { it.range.first == range.first }.takeIf { revealed && it >= 0 }
+            if (own != null) {
+                withLink(LinkAnnotation.Clickable("word-$own", links) { words.onWord(own) }) { marked(sentence.substring(range)) }
+            } else marked(if (revealed) sentence.substring(range) else BLANK)
+            sentencePart(range.last + 1, sentence.length)
         }
     }
     MarkedText(

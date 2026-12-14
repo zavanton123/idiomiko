@@ -46,6 +46,8 @@ import kotlinx.coroutines.flow.map
 import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.isActive
 import kotlinx.coroutines.launch
+import com.idiomiko.feature.terms.form.TermFormKey
+import com.idiomiko.core.domain.service.ReadingService
 import kotlin.coroutines.cancellation.CancellationException
 import kotlin.time.Duration.Companion.seconds
 import kotlin.time.Duration
@@ -79,8 +81,19 @@ data class CardContent(
     val hidden: String? get() = sentence?.let { s -> wordRange?.let { s.substring(it) } ?: word }
 }
 
+/** A word of the card's sentence, where it stands there, and the word saved for it; null for one not saved. */
+data class CardWord(val range: IntRange, val text: String, val termId: Long?)
+
 data class FlashcardsUiState(
     val loading: Boolean = true,
+    /** The words of the card's sentence, each to be looked up in the word pane. */
+    val words: List<CardWord> = emptyList(),
+    /** The word open in the word pane; null while it is closed. */
+    val term: TermFormKey? = null,
+    /** Which opening of the pane [term] is, so a new word gets a form of its own. */
+    val termKey: String = "",
+    /** The word of [words] open in the pane, marked on the card. */
+    val pickedWord: Int? = null,
     /** Whether a card is read aloud when its answer is shown (the "Read aloud" setting). */
     val autoplay: Boolean = true,
     val languageName: String = "",
@@ -215,6 +228,8 @@ class FlashcardsViewModel(
     private val lesson: List<Long>? = null,
     /** Anonymous usage counts: each session done, how many cards it took and how they were answered. */
     private val analytics: Analytics = NoAnalytics,
+    /** Splits the card's sentence into its words, as the reader does; null leaves them unclickable. */
+    private val reading: ReadingService? = null,
 ) : ViewModel(), StudyMoreCounts {
     /** The session done was counted; a card coming up again starts another. */
     private var sessionCounted = false
@@ -226,6 +241,63 @@ class FlashcardsViewModel(
     private val _state = MutableStateFlow(FlashcardsUiState())
     val state: StateFlow<FlashcardsUiState> = _state.asStateFlow()
     val events = UiEvents<FlashcardsEvent>()
+
+    init {
+        // Each card's sentence is split into its words as it comes, and the word pane closes on another card.
+        viewModelScope.launch {
+            _state.map { it.card?.let { card -> Triple(card.termId, card.languageId, card.sentence) } }.distinctUntilChanged().collect { shown ->
+                _state.update { it.copy(words = emptyList(), term = null, pickedWord = null) }
+                if (shown != null) splitSentence()
+            }
+        }
+    }
+
+    /** Finds the words of the card's sentence and the word saved for each, as the reader would show them. */
+    private suspend fun splitSentence() {
+        val card = _state.value.card ?: return
+        val sentence = card.sentence ?: return
+        val service = reading ?: return
+        val language = languages.getById(card.languageId) ?: return
+        val words = try {
+            // Without saving the words a card shows, as opening a page would.
+            val items = service.renderItems(sentence, language)
+            var at = 0
+            items.filter { it.isWord }.mapNotNull { item ->
+                val text = item.renderText.takeIf { it.isNotBlank() } ?: return@mapNotNull null
+                val start = sentence.indexOf(text, at).takeIf { it >= 0 } ?: sentence.indexOf(text, at, ignoreCase = true).takeIf { it >= 0 } ?: return@mapNotNull null
+                at = start + text.length
+                CardWord(start until at, text, item.term?.id?.takeIf { it > 0 })
+            }
+        } catch (e: CancellationException) {
+            throw e
+        } catch (e: Exception) {
+            emptyList()
+        }
+        _state.update { if (it.card?.termId == card.termId && it.card.sentence == sentence) it.copy(words = words) else it }
+    }
+
+    /** Opens the card's word [index] in the word pane. */
+    fun pickWord(index: Int) {
+        val s = _state.value
+        val card = s.card ?: return
+        val word = s.words.getOrNull(index) ?: return
+        val key = word.termId?.let { TermFormKey.ById(it, card.sentence) } ?: TermFormKey.ByText(card.languageId, word.text, card.sentence)
+        _state.update { it.copy(term = key, termKey = "${card.termId}-$index-${word.text}", pickedWord = index) }
+    }
+
+    /** Opens another word in the pane, as its parent, or one looked up there. */
+    fun openTerm(languageId: Long, text: String, sentence: String?) {
+        _state.update { it.copy(term = TermFormKey.ByText(languageId, text, sentence), termKey = "text-$text", pickedWord = null) }
+    }
+
+    fun closeTerm() = _state.update { it.copy(term = null, pickedWord = null) }
+
+    /** A word was saved or deleted in the pane: the card shows its own word as it is now, and the words their saved ones. */
+    fun onTermChanged(close: Boolean) {
+        if (close) closeTerm()
+        reloadCard()
+        viewModelScope.launch { splitSentence() }
+    }
 
     private var current: Flashcard? = null
     /** When the card on show came up, to time the answer to it. */
