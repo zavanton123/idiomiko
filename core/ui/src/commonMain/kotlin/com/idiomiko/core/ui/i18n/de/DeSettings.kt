@@ -316,6 +316,7 @@ internal val deSettings: Map<String, String> = mapOf(
     "Several codes have gone to this address already; check the inbox and spam folder, or try again in an hour" to "An diese Adresse wurden bereits mehrere Codes gesendet; sieh im Posteingang und im Spam-Ordner nach oder versuche es in einer Stunde erneut",
     "Syncing…" to "Wird synchronisiert…",
     "Sending {0} of {1}" to "{0} von {1} werden gesendet",
+    "Applying {0} of {1}" to "{0} von {1} werden übernommen",
     "Taking changes from other devices: {0}" to "Änderungen von anderen Geräten werden übernommen: {0}",
     "Applying…" to "Wird übernommen…",
     "Subscribe" to "Abonnieren",

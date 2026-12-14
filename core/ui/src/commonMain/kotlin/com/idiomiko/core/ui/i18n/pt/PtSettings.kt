@@ -316,6 +316,7 @@ internal val ptSettings: Map<String, String> = mapOf(
     "Several codes have gone to this address already; check the inbox and spam folder, or try again in an hour" to "Já foram enviados vários códigos para este endereço; verifique a caixa de entrada e a pasta de spam, ou tente de novo daqui a uma hora",
     "Syncing…" to "Sincronizando…",
     "Sending {0} of {1}" to "Enviando {0} de {1}",
+    "Applying {0} of {1}" to "Aplicando {0} de {1}",
     "Taking changes from other devices: {0}" to "Recebendo alterações de outros dispositivos: {0}",
     "Applying…" to "Aplicando…",
     "Subscribe" to "Assinar",

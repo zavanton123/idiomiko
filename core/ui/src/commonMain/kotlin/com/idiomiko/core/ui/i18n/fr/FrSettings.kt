@@ -316,6 +316,7 @@ internal val frSettings: Map<String, String> = mapOf(
     "Several codes have gone to this address already; check the inbox and spam folder, or try again in an hour" to "Plusieurs codes ont déjà été envoyés à cette adresse ; vérifiez la boîte de réception et les spams, ou réessayez dans une heure",
     "Syncing…" to "Synchronisation…",
     "Sending {0} of {1}" to "Envoi : {0} sur {1}",
+    "Applying {0} of {1}" to "Application : {0} sur {1}",
     "Taking changes from other devices: {0}" to "Réception des modifications d’autres appareils : {0}",
     "Applying…" to "Application…",
     "Subscribe" to "S’abonner",

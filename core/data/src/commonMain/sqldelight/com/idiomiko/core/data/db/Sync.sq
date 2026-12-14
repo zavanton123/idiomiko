@@ -33,6 +33,27 @@ CREATE TABLE sync_pending (
     PRIMARY KEY (kind, key)
 );
 
+-- The records the sync under way took from the account, kept until they are applied, so a sync that stops goes on
+-- from them instead of taking everything again. [rank] is the order they are applied in: words before what belongs
+-- to them, then the texts; the rows a chunk applied go with it. [language] is the code of the language they belong to.
+CREATE TABLE sync_incoming (
+    id TEXT NOT NULL PRIMARY KEY,
+    kind TEXT NOT NULL,
+    rank INTEGER NOT NULL,
+    language TEXT,
+    record TEXT NOT NULL,
+    -- The order the records came in, which the texts are applied in.
+    arrived INTEGER NOT NULL
+);
+
+CREATE INDEX sync_incoming_rank ON sync_incoming(rank, id);
+
+-- The account's change number the records in sync_incoming reach; no row when none wait.
+CREATE TABLE sync_download (
+    id INTEGER PRIMARY KEY CHECK (id = 1),
+    seq INTEGER NOT NULL
+);
+
 CREATE INDEX terms_updated_at ON terms(updated_at);
 
 CREATE INDEX pages_updated_at ON pages(updated_at);
@@ -398,8 +419,11 @@ setApplying:
 UPDATE sync_state SET applying = ? WHERE id = 1;
 
 -- The library was replaced or emptied: the next sync sends every record and takes every record afresh.
-startOver:
-UPDATE sync_state SET last_seq = 0, last_push_at = NULL, full_push = 1 WHERE id = 1;
+startOver {
+    UPDATE sync_state SET last_seq = 0, last_push_at = NULL, full_push = 1 WHERE id = 1;
+    DELETE FROM sync_incoming;
+    DELETE FROM sync_download;
+}
 
 clearTombstones:
 DELETE FROM sync_tombstones;

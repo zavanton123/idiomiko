@@ -21,7 +21,7 @@ class DatabaseMaintenanceImpl(private val provider: DatabaseProvider) : Database
             database.maintenanceQueries.deleteAllCourseTags()
             database.maintenanceQueries.deleteAllSentenceTranslations()
             database.syncQueries.clearTombstones()
-            database.syncQueries.startOver()
+            database.syncQueries.startOver().await()
             database.syncQueries.setApplying(0)
         }
     }

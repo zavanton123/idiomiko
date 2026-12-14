@@ -262,5 +262,5 @@ private val ACCOUNT_PROBLEMS = setOf(AccountProblem.SIGNED_OUT, AccountProblem.N
 internal fun progressLine(progress: SyncProgress): String? = when (progress.phase) {
     SyncPhase.SENDING -> progress.total?.takeIf { it > 0 }?.let { tr("Sending {0} of {1}", formatCount(progress.done), formatCount(it)) }
     SyncPhase.RECEIVING -> tr("Taking changes from other devices: {0}", formatCount(progress.done))
-    SyncPhase.APPLYING -> tr("Applying…")
+    SyncPhase.APPLYING -> progress.total?.takeIf { it > 0 }?.let { tr("Applying {0} of {1}", formatCount(progress.done), formatCount(it)) } ?: tr("Applying…")
 }

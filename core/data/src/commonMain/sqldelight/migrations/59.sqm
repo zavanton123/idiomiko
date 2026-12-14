@@ -1,0 +1,18 @@
+-- Sync keeps the records it took from the account until they are applied, so a sync that stops goes on from them
+-- instead of taking everything again, and applies them a chunk at a time; see Sync.sq.
+CREATE TABLE sync_incoming (
+    id TEXT NOT NULL PRIMARY KEY,
+    kind TEXT NOT NULL,
+    rank INTEGER NOT NULL,
+    language TEXT,
+    record TEXT NOT NULL,
+    -- The order the records came in, which the texts are applied in.
+    arrived INTEGER NOT NULL
+);
+
+CREATE INDEX sync_incoming_rank ON sync_incoming(rank, id);
+
+CREATE TABLE sync_download (
+    id INTEGER PRIMARY KEY CHECK (id = 1),
+    seq INTEGER NOT NULL
+);

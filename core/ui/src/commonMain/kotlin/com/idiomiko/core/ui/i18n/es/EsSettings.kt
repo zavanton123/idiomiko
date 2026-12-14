@@ -316,6 +316,7 @@ internal val esSettings: Map<String, String> = mapOf(
     "Several codes have gone to this address already; check the inbox and spam folder, or try again in an hour" to "Ya se han enviado varios códigos a esta dirección; revisa la bandeja de entrada y la carpeta de spam, o vuelve a intentarlo en una hora",
     "Syncing…" to "Sincronizando…",
     "Sending {0} of {1}" to "Enviando {0} de {1}",
+    "Applying {0} of {1}" to "Aplicando {0} de {1}",
     "Taking changes from other devices: {0}" to "Recibiendo cambios de otros dispositivos: {0}",
     "Applying…" to "Aplicando…",
     "Subscribe" to "Suscribirse",

@@ -316,6 +316,7 @@ internal val ruSettings: Map<String, String> = mapOf(
     "Several codes have gone to this address already; check the inbox and spam folder, or try again in an hour" to "На этот адрес уже отправлено несколько кодов; проверьте входящие и папку «Спам» или попробуйте снова через час",
     "Syncing…" to "Синхронизация…",
     "Sending {0} of {1}" to "Отправка: {0} из {1}",
+    "Applying {0} of {1}" to "Применение: {0} из {1}",
     "Taking changes from other devices: {0}" to "Получение изменений с других устройств: {0}",
     "Applying…" to "Применение…",
     "Subscribe" to "Оформить подписку",

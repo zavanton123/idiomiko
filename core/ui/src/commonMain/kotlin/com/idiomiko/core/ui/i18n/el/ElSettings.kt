@@ -316,6 +316,7 @@ internal val elSettings: Map<String, String> = mapOf(
     "Several codes have gone to this address already; check the inbox and spam folder, or try again in an hour" to "Έχουν ήδη σταλεί αρκετοί κωδικοί σε αυτή τη διεύθυνση· ελέγξτε τα εισερχόμενα και τα ανεπιθύμητα ή δοκιμάστε ξανά σε μία ώρα",
     "Syncing…" to "Συγχρονισμός…",
     "Sending {0} of {1}" to "Αποστολή {0} από {1}",
+    "Applying {0} of {1}" to "Εφαρμογή {0} από {1}",
     "Taking changes from other devices: {0}" to "Λήψη αλλαγών από άλλες συσκευές: {0}",
     "Applying…" to "Εφαρμογή…",
     "Subscribe" to "Συνδρομή",

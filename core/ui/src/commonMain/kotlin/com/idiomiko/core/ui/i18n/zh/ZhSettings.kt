@@ -316,6 +316,7 @@ internal val zhSettings: Map<String, String> = mapOf(
     "Several codes have gone to this address already; check the inbox and spam folder, or try again in an hour" to "已向此地址发送了多个验证码；请查看收件箱和垃圾邮件文件夹，或一小时后再试",
     "Syncing…" to "正在同步…",
     "Sending {0} of {1}" to "正在发送：{0} / {1}",
+    "Applying {0} of {1}" to "正在应用：{0} / {1}",
     "Taking changes from other devices: {0}" to "正在获取其他设备的更改：{0}",
     "Applying…" to "正在应用…",
     "Subscribe" to "订阅",

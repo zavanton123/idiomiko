@@ -99,7 +99,7 @@ class BackupRepositoryImpl(
                 }
                 database.syncBooksQueries.movePackAddresses()
                 database.syncQueries.clearTombstones()
-                database.syncQueries.startOver()
+                database.syncQueries.startOver().await()
                 database.syncQueries.setApplying(0)
             }
             driver.notifyListeners(*tables.toTypedArray())

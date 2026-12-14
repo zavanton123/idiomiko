@@ -159,6 +159,54 @@ UPDATE sync_state SET last_push_at = :at, full_push = 0 WHERE id = 1;
 pulled:
 UPDATE sync_state SET last_seq = :seq WHERE id = 1;
 
+-- The records taken from the account and not applied yet (sync_incoming).
+downloadedTo:
+SELECT seq FROM sync_download WHERE id = 1;
+
+setDownloadedTo:
+INSERT OR REPLACE INTO sync_download(id, seq) VALUES (1, :seq);
+
+incomingOf:
+SELECT id, record FROM sync_incoming WHERE id IN :ids;
+
+putIncoming:
+INSERT OR REPLACE INTO sync_incoming(id, kind, rank, language, record, arrived) VALUES (:id, :kind, :rank, :language, :record, :arrived);
+
+lastArrived:
+SELECT coalesce(max(arrived), 0) FROM sync_incoming;
+
+incomingCount:
+SELECT count(*) FROM sync_incoming;
+
+incomingLanguages:
+SELECT DISTINCT language FROM sync_incoming WHERE language IS NOT NULL AND kind != 'language_removed';
+
+-- The next records to apply of those ranked below :below, in the order they are applied.
+incomingBelow:
+SELECT id, rank, record FROM sync_incoming WHERE rank < :below ORDER BY rank, id LIMIT :limit;
+
+-- The records ranked from :rank on, which are applied together at the end.
+incomingFrom:
+SELECT record FROM sync_incoming WHERE rank >= :rank ORDER BY arrived;
+
+-- The records ranked below :below up to and including (:rank, :id): a chunk applied.
+dropIncomingUpTo:
+DELETE FROM sync_incoming WHERE rank < :below AND (rank < :rank OR (rank = :rank AND id <= :id));
+
+clearIncoming {
+    DELETE FROM sync_incoming;
+    DELETE FROM sync_download;
+}
+
+-- Whether this device changed a word, card, review, practice or example, or deleted one, after :since.
+changedHereSince:
+SELECT EXISTS(SELECT 1 FROM terms WHERE updated_at > :since)
+    OR EXISTS(SELECT 1 FROM flashcards WHERE updated_at > :since)
+    OR EXISTS(SELECT 1 FROM flashcard_reviews WHERE updated_at > :since)
+    OR EXISTS(SELECT 1 FROM practice_progress WHERE updated_at > :since)
+    OR EXISTS(SELECT 1 FROM practice_examples WHERE updated_at > :since)
+    OR EXISTS(SELECT 1 FROM sync_tombstones WHERE deleted_at > :since);
+
 pendingRecords:
 SELECT record FROM sync_pending;
 

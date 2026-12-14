@@ -223,6 +223,42 @@ class SyncEngineTest {
         assertEquals(1, account.sentCounts.last(), "and then the count it took")
     }
 
+    /** A sync stopped while taking the account's records goes on from the pages it kept, not from the start. */
+    @Test
+    fun aStoppedSyncGoesOnFromWhatItTook() = runBlocking<Unit> {
+        val pt = phone.portuguese()
+        phone.terms.insertAll((1..2_500).map { Term(languageId = pt, text = "palavra$it", textLc = "palavra$it", status = TermStatus.NEW_1) })
+        phone.engine.syncNow()
+        val pages = (account.seq + 999) / 1_000
+
+        account.pulls = 0
+        account.failPullAfter = 2
+        assertFailsWith<AccountException> { desktop.engine.syncNow() }
+        assertEquals(0, desktop.long("SELECT count(*) FROM terms WHERE text_lc LIKE 'palavra%'"), "nothing is applied before everything is taken")
+        assertEquals(2_000, desktop.long("SELECT count(*) FROM sync_incoming"), "the two pages taken are kept")
+
+        account.pulls = 0
+        account.failPullAfter = Int.MAX_VALUE
+        desktop.engine.syncNow()
+        assertEquals(pages - 2, account.pulls.toLong(), "only the pages not taken yet")
+        assertEquals(2_500, desktop.long("SELECT count(*) FROM terms WHERE text_lc LIKE 'palavra%'"))
+        assertEquals(0, desktop.long("SELECT count(*) FROM sync_incoming"), "nothing is kept once it is applied")
+    }
+
+    /** A word applied in one chunk gets its parent applied in a later one. */
+    @Test
+    fun aWordGetsAParentAppliedInALaterChunk() = runBlocking<Unit> {
+        val pt = phone.portuguese()
+        phone.terms.insertAll((1..1_500).map { Term(languageId = pt, text = "m$it", textLc = "m$it", status = TermStatus.NEW_1) })
+        val child = phone.word("aaa")
+        val parent = phone.word("zzz")
+        phone.run("INSERT INTO term_parents(term_id, parent_id) VALUES ($child, $parent)")
+        phone.engine.syncNow()
+
+        desktop.engine.syncNow()
+        assertEquals(listOf("zzz"), desktop.rows("SELECT p.text_lc FROM term_parents tp JOIN terms p ON p.id = tp.parent_id WHERE tp.term_id = ${desktop.id("aaa")}"))
+    }
+
     @Test
     fun aSyncSaysHowFarItHasGot() = runBlocking<Unit> {
         repeat(3) { phone.word("palavra$it") }
@@ -230,11 +266,16 @@ class SyncEngineTest {
         val sent = phone.engine.syncNow { sending += it }
         assertEquals(SyncProgress(SyncPhase.SENDING, 0, sent.sent), sending.first())
         assertTrue(SyncProgress(SyncPhase.SENDING, sent.sent, sent.sent) in sending, "$sending")
-        assertEquals(SyncProgress(SyncPhase.APPLYING), sending.last())
+        assertEquals(SyncPhase.APPLYING, sending.last().phase)
 
         val taking = mutableListOf<SyncProgress>()
         val taken = desktop.engine.syncNow { taking += it }
-        assertEquals(listOf(SyncProgress(SyncPhase.RECEIVING), SyncProgress(SyncPhase.RECEIVING, taken.received), SyncProgress(SyncPhase.APPLYING)), taking.filter { it.phase != SyncPhase.SENDING })
+        val total = taking.last().total!!
+        assertEquals(
+            listOf(SyncProgress(SyncPhase.RECEIVING), SyncProgress(SyncPhase.RECEIVING, taken.received), SyncProgress(SyncPhase.APPLYING, 0, total)),
+            taking.filter { it.phase != SyncPhase.SENDING }.take(3),
+        )
+        assertEquals(SyncProgress(SyncPhase.APPLYING, total, total), taking.last(), "applying says how far it is, a chunk at a time")
         assertTrue(taken.received >= 3, "$taken")
     }
 

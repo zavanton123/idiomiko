@@ -48,6 +48,8 @@ import kotlinx.coroutines.sync.withLock
 import kotlinx.coroutines.withContext
 import kotlin.coroutines.cancellation.CancellationException
 import kotlinx.serialization.json.JsonObject
+import kotlinx.serialization.json.add
+import kotlinx.serialization.json.buildJsonArray
 import kotlinx.serialization.json.buildJsonObject
 import kotlinx.serialization.json.put
 import kotlin.time.Clock
@@ -132,7 +134,7 @@ class SyncEngine(
         if (settings.getStringOrNull(ACCOUNT) != account) {
             settings.remove(CLEARED)
             withContext(databaseDispatcher) {
-                db.syncQueries.startOver()
+                db.syncQueries.startOver().await()
                 db.syncRecordsQueries.clearPending()
             }
             settings.remove(LAST_SYNCED)
@@ -162,8 +164,15 @@ class SyncEngine(
             }
         }
 
-        val incoming = mutableListOf<SyncRecord>()
-        var seq = state.last_seq
+        // What the account holds after this device's change number is kept here page by page as it comes: a sync that
+        // stops on the way goes on from the last page kept, and applies what it kept, instead of taking it all again.
+        val q = db.syncRecordsQueries
+        var seq = withContext(databaseDispatcher) { q.downloadedTo().awaitAsOneOrNull() } ?: state.last_seq
+        // What waited for a text this device did not have goes again, before what the account has newer, as it came before it.
+        val waiting = withContext(databaseDispatcher) { q.pendingRecords().awaitAsList() }
+            .mapNotNull { runCatching { SyncJson.decodeFromString(SyncRecord.serializer(), it) }.getOrNull()?.let(::underCurrentAddress) }
+        keep(db, waiting, seq = null)
+        var received = 0
         progress(SyncProgress(SyncPhase.RECEIVING))
         var clearings = cleared ?: 0
         do {
@@ -171,37 +180,97 @@ class SyncEngine(
             // Cleared on another device since this one synced: what it holds is neither sent nor merged unasked.
             if (cleared != null && page.cleared != cleared) throw AccountException(AccountProblem.ACCOUNT_CLEARED, "The account's data was cleared on another device")
             clearings = page.cleared
-            incoming += page.records.map(::underCurrentAddress)
+            keep(db, page.records.map(::underCurrentAddress), page.seq)
+            received += page.records.size
             seq = page.seq
-            progress(SyncProgress(SyncPhase.RECEIVING, incoming.size))
+            progress(SyncProgress(SyncPhase.RECEIVING, received))
         } while (page.more)
-        progress(SyncProgress(SyncPhase.APPLYING))
-        // What waited for a text this device did not have goes again, with what the account has newer.
-        val waiting = withContext(databaseDispatcher) { db.syncRecordsQueries.pendingRecords().awaitAsList() }
-            .mapNotNull { runCatching { SyncJson.decodeFromString(SyncRecord.serializer(), it) }.getOrNull()?.let(::underCurrentAddress) }
-        val toApply = (waiting + incoming).groupBy { it.kind to it.key }.values.map { versions -> versions.reduce(SyncMerge::merge) }
-        val have = withContext(databaseDispatcher) { db.syncRecordsQueries.languageNames().awaitAsList().mapNotNull { LanguageCodes.codeFor(it.name) }.toSet() }
-        val wanted = toApply.filter { it.kind != LANGUAGE_REMOVED }.mapNotNull(::languageCodeOf) +
-            toApply.filter { it.kind == SyncKinds.SETTING && it.key == SyncedSettings.MY_LANGUAGES }.flatMap { codes(it.data?.string("value")) }
+
+        // The texts, packs, settings and removals of languages are few, and applied together at the end.
+        val last = withContext(databaseDispatcher) { q.incomingFrom(BOOK_RANK).awaitAsList() }.map(::decoded)
+        val total = withContext(databaseDispatcher) { q.incomingCount().awaitAsOne() }.toInt()
+        progress(SyncProgress(SyncPhase.APPLYING, 0, total))
+        val have = withContext(databaseDispatcher) { q.languageNames().awaitAsList().mapNotNull { LanguageCodes.codeFor(it.name) }.toSet() }
+        val wanted = withContext(databaseDispatcher) { q.incomingLanguages().awaitAsList().filterNotNull() } +
+            last.filter { it.kind == SyncKinds.SETTING && it.key == SyncedSettings.MY_LANGUAGES }.flatMap { codes(it.data?.string("value")) }
         for (code in wanted.toSet() - have) addLanguage(code)
-        val packsApplied = applyPacks(db, toApply, installed, device)
-        openLessons(db, toApply)
-        val changed = withContext(databaseDispatcher) {
-            db.transactionWithResult {
+        val packsApplied = applyPacks(db, last, installed, device)
+        openLessons(db, last)
+
+        // The vocabulary a chunk at a time, each in a transaction of its own, which the screens' reading waits for no
+        // longer than that: what a chunk applied leaves the kept records with it, so a sync stopped in between goes on.
+        val writer = Writer(db, device)
+        var changed = withContext(databaseDispatcher) {
+            db.transactionWithResult<Int> {
                 db.syncQueries.setApplying(1)
-                val applied = Writer(db, device).apply(toApply.filter { it.kind != SyncKinds.PACK })
-                db.syncQueries.setApplying(0)
-                db.syncRecordsQueries.pulled(seq)
-                db.syncRecordsQueries.clearPending()
-                for (r in applied.deferred + packsApplied.waiting) db.syncRecordsQueries.addPending(r.kind, r.key, SyncJson.encodeToString(SyncRecord.serializer(), r))
-                applied.changed + packsApplied.changed
+                writer.start(last.filter { it.kind == LANGUAGE_REMOVED }).also { db.syncQueries.setApplying(0) }
             }
         }
-        val settingsChanged = applySettings(db, toApply.filter { it.kind == SyncKinds.SETTING }, device)
+        var applied = 0
+        var checkedAt = clock.now().toEpochMilliseconds()
+        while (true) {
+            val chunk = withContext(databaseDispatcher) {
+                db.transactionWithResult<Pair<Int, Int>?> {
+                    val rows = q.incomingBelow(BOOK_RANK, CHUNK.toLong()).awaitAsList()
+                    if (rows.isEmpty()) null else {
+                        // Changed here between two chunks: what the writer read of this device's library is read again.
+                        if (q.changedHereSince(checkedAt - 1).awaitAsOne()) writer.reload()
+                        db.syncQueries.setApplying(1)
+                        val done = writer.applyChunk(rows.map { decoded(it.record) })
+                        db.syncQueries.setApplying(0)
+                        for (links in done.parents) {
+                            q.putIncoming(keptId(PARENTS, links.key), PARENTS, rankOf(PARENTS), null, SyncJson.encodeToString(SyncRecord.serializer(), links), 0)
+                        }
+                        val end = rows.last()
+                        q.dropIncomingUpTo(BOOK_RANK, end.rank, end.id)
+                        rows.size to done.changed
+                    }
+                }
+            } ?: break
+            checkedAt = clock.now().toEpochMilliseconds()
+            applied += chunk.first
+            changed += chunk.second
+            progress(SyncProgress(SyncPhase.APPLYING, applied, total))
+        }
+        changed += withContext(databaseDispatcher) {
+            db.transactionWithResult<Int> {
+                if (q.changedHereSince(checkedAt - 1).awaitAsOne()) writer.reload()
+                db.syncQueries.setApplying(1)
+                val books = writer.finish(last.filter { it.kind in BOOK_KINDS })
+                db.syncQueries.setApplying(0)
+                q.pulled(seq)
+                q.clearPending()
+                for (r in books.deferred + packsApplied.waiting) q.addPending(r.kind, r.key, SyncJson.encodeToString(SyncRecord.serializer(), r))
+                q.clearIncoming().await()
+                books.changed + packsApplied.changed
+            }
+        }
+        progress(SyncProgress(SyncPhase.APPLYING, total, total))
+        val settingsChanged = applySettings(db, last.filter { it.kind == SyncKinds.SETTING }, device)
         settings.putLong(LAST_SYNCED, clock.now().toEpochMilliseconds())
         settings.putInt(CLEARED, clearings)
-        SyncSummary(sent = outgoing.records.size, received = incoming.size, changed = changed + settingsChanged)
+        SyncSummary(sent = outgoing.records.size, received = received, changed = changed + settingsChanged)
     }
+
+    /**
+     * Keeps [records] taken from the account to be applied, each merged with the version kept already, and that the
+     * account's records up to [seq] are kept, when it is given.
+     */
+    private suspend fun keep(db: IdiomikoDatabase, records: List<SyncRecord>, seq: Long?) = withContext(databaseDispatcher) {
+        val q = db.syncRecordsQueries
+        db.transaction {
+            val versions = records.groupBy { keptId(it.kind, it.key) }
+            val kept = versions.keys.chunked(MAX_ARGUMENTS).flatMap { q.incomingOf(it).awaitAsList() }.associate { it.id to decoded(it.record) }
+            var arrived = q.lastArrived().awaitAsOne()
+            for ((id, mine) in versions) {
+                val merged = (mine + listOfNotNull(kept[id])).reduce(SyncMerge::merge)
+                q.putIncoming(id, merged.kind, rankOf(merged.kind), languageCodeOf(merged), SyncJson.encodeToString(SyncRecord.serializer(), merged), ++arrived)
+            }
+            if (seq != null) q.setDownloadedTo(seq)
+        }
+    }
+
+    private fun decoded(record: String): SyncRecord = SyncJson.decodeFromString(SyncRecord.serializer(), record)
 
     override suspend fun clearAccount() = withContext(Dispatchers.Default) { running.withLock {
         val account = transport.syncAccount() ?: throw AccountException(AccountProblem.SIGNED_OUT, "Not signed in")
@@ -224,7 +293,7 @@ class SyncEngine(
     private suspend fun startOver() {
         val db = provider.database()
         withContext(databaseDispatcher) {
-            db.syncQueries.startOver()
+            db.syncQueries.startOver().await()
             db.syncRecordsQueries.clearPending()
         }
     }
@@ -479,12 +548,16 @@ class SyncEngine(
             ).also { locals[languageId] = it }
         }
 
-        suspend fun apply(all: List<SyncRecord>): Applied {
-            langs = Languages(q.languageNames().awaitAsList().map { it.id to it.name })
-            tombstones = q.tombstonesSince(-1).awaitAsList().associate { Triple(it.kind, it.scope, it.key) to it.deleted_at }
-            val incoming = all.filter { it.kind !in BOOK_KINDS }
-            // The latest removal of each language: its records from before it are stale.
-            val removedAt = incoming.filter { it.kind == LANGUAGE_REMOVED && !it.deleted }.groupBy { it.key }.mapValues { (_, v) -> v.maxOf { it.updatedAt } }
+        /** What a chunk changed, and the parents its words are to get once every word is in. */
+        class Chunk(val changed: Int, val parents: List<SyncRecord>)
+
+        /** The latest removal of each language: its records from before it are stale. */
+        private var removedAt: Map<String, Long> = emptyMap()
+
+        /** Reads this device's languages and deletions, and carries out the account's removals of languages; how many. */
+        suspend fun start(removals: List<SyncRecord>): Int {
+            reload()
+            removedAt = removals.filter { it.kind == LANGUAGE_REMOVED && !it.deleted }.groupBy { it.key }.mapValues { (_, v) -> v.maxOf { it.updatedAt } }
             var changed = 0
             for ((code, at) in removedAt) {
                 val id = langs.idOf[code] ?: continue
@@ -493,23 +566,53 @@ class SyncEngine(
                 q.removeBooksBefore(id, at)
                 changed++
             }
-            val live = incoming.filter { record ->
-                val code = languageCodeOf(record) ?: return@filter false
-                val removal = removedAt[code]
-                removal == null || record.updatedAt >= removal
-            }
+            return changed
+        }
+
+        /** Reads again what this device holds, as after it changed its library between two chunks. */
+        suspend fun reload() {
+            langs = Languages(q.languageNames().awaitAsList().map { it.id to it.name })
+            tombstones = q.tombstonesSince(-1).awaitAsList().associate { Triple(it.kind, it.scope, it.key) to it.deleted_at }
+            locals.clear()
+        }
+
+        /** Applies [records], in the order they are kept in: languages, then words, then what belongs to words. */
+        suspend fun applyChunk(records: List<SyncRecord>): Chunk {
             val parents = mutableListOf<Parents>()
-            for (record in live.sortedBy { ORDER.indexOf(it.kind).let { i -> if (i < 0) ORDER.size else i } }) {
+            var changed = 0
+            for (record in records) {
+                if (record.kind == PARENTS) {
+                    link(record)
+                    continue
+                }
+                val code = languageCodeOf(record) ?: continue
+                val removal = removedAt[code]
+                if (removal != null && record.updatedAt < removal) continue
                 if (applyOne(record, parents)) changed++
             }
-            // A word's parents may come after it in the same pull.
-            for (p in parents) {
-                if (p.had) q.clearParents(p.termId)
-                val ids = local(p.languageId).ids
-                for (parent in p.texts) ids[parent]?.let { q.addParent(p.termId, it) }
-            }
-            val books = BookWriter(db, device) { langs.idOf[it] }.apply(all.filter { it.kind in BOOK_KINDS })
-            return Applied(changed + books.changed, books.deferred)
+            return Chunk(changed, parents.map { p ->
+                SyncRecord(PARENTS, p.termId.toString(), 0, data = buildJsonObject {
+                    put("language", p.languageId)
+                    put("had", p.had)
+                    put("texts", buildJsonArray { p.texts.forEach { add(it) } })
+                })
+            })
+        }
+
+        /** Gives a word the parents it came with, now that every word of the sync is in. */
+        private suspend fun link(record: SyncRecord) {
+            val d = record.data ?: return
+            val termId = record.key.toLongOrNull() ?: return
+            val languageId = d.long("language") ?: return
+            if (d.bool("had") == true) q.clearParents(termId)
+            val ids = local(languageId).ids
+            for (parent in d.strings("texts")) ids[parent]?.let { q.addParent(termId, it) }
+        }
+
+        /** Applies the texts and reading, after the vocabulary. */
+        suspend fun finish(books: List<SyncRecord>): Applied {
+            val written = BookWriter(db, device) { langs.idOf[it] }.apply(books)
+            return Applied(written.changed, written.deferred)
         }
 
         /** The parents to give a word once all words are in; [had] when it may have had some before. */
@@ -644,6 +747,27 @@ class SyncEngine(
     }
 
     private companion object {
+        /** The records a chunk applies, each chunk in a transaction of its own. */
+        const val CHUNK = 1_000
+        /** The most ids a query is given at once: older Android SQLite takes 999 arguments. */
+        const val MAX_ARGUMENTS = 500
+        /** The parents a word is to get, kept as a record of its own until every word is in. */
+        const val PARENTS = "sync_parents"
+        /** Ranks from here on, the texts', packs' and settings', are applied together at the end. */
+        const val BOOK_RANK = 100L
+        const val LAST_RANK = 200L
+
+        /** The order a kind's records are applied in; see sync_incoming. */
+        fun rankOf(kind: String): Long = when {
+            kind == PARENTS -> ORDER.size + 1L
+            kind in BOOK_KINDS -> BOOK_RANK
+            kind == SyncKinds.PACK || kind == SyncKinds.SETTING || kind == LANGUAGE_REMOVED -> LAST_RANK
+            else -> ORDER.indexOf(kind).let { if (it < 0) ORDER.size.toLong() else it.toLong() }
+        }
+
+        /** A kept record's id: its kind and its key. */
+        fun keptId(kind: String, key: String) = "$kind\n$key"
+
         const val ACCOUNT = "sync.account"
         /** When this device last finished a sync with that account, in epoch milliseconds. */
         const val LAST_SYNCED = "sync.last_synced"
@@ -665,6 +789,7 @@ private fun textKeyOf(record: SyncRecord): String? = when (record.kind) {
     SyncKinds.BOOKMARK -> pageParts(record.key.substringBefore('\n'))?.first
     else -> null
 }
+
 
 /** The code of the language a record belongs to. */
 private fun languageCodeOf(record: SyncRecord): String? = when (record.kind) {
