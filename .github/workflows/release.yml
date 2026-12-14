@@ -279,7 +279,8 @@ jobs:
     name: iOS IPA (unsigned)
     needs: kind
     if: ${{ needs.kind.outputs.kind == 'release' }}
-    runs-on: macos-latest
+    # The Intel Macs have 14 GB, twice the Apple silicon ones: linking the iOS framework needs more than 7.
+    runs-on: macos-15-intel
     steps:
       - uses: actions/checkout@v4
         with:
@@ -290,6 +291,14 @@ jobs:
           distribution: temurin
           java-version: 21
       - uses: gradle/actions/setup-gradle@v4
+      # Linking the release framework outgrew the project's 6 GB heap: Gradle gets the Mac's memory but 3 GB.
+      - name: Give Gradle most of the Mac's memory
+        run: |
+          total=$(( $(sysctl -n hw.memsize) / 1024 / 1024 / 1024 ))
+          heap=$(( total > 9 ? total - 3 : 6 ))
+          mkdir -p ~/.gradle
+          echo "org.gradle.jvmargs=-Xmx${heap}g -XX:+UseParallelGC -Dfile.encoding=UTF-8" >> ~/.gradle/gradle.properties
+          echo "Gradle heap ${heap} GB of ${total} GB"
       - name: Install pods
         run: |
           command -v pod >/dev/null || sudo gem install cocoapods
