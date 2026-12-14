@@ -27,7 +27,8 @@ sealed interface SentenceTranslation {
 /**
  * Serialises requests to the wrapped translator, spaces them out, and stores results keyed by
  * sentence and target language: in memory for the session and in [store] for a week. Failures
- * are remembered only briefly so a flaky connection gets another chance.
+ * are remembered only briefly so a flaky connection gets another chance. Requests to an [offline]
+ * translator are not spaced out, and what it made is kept as long as the store keeps it: it never changes.
  */
 class CachedSentenceTranslator(
     private val inner: SentenceTranslator,
@@ -37,6 +38,7 @@ class CachedSentenceTranslator(
     private val maxEntries: Int = 2_000,
     private val failureTtlMs: Long = 60_000,
     private val storeTtlMs: Long = TRANSLATION_TTL_MS,
+    private val offline: suspend (Language) -> Boolean = { false },
 ) : SentenceTranslator {
     private val memory = LinkedHashMap<String, Entry>()
     private val lock = Mutex()
@@ -48,6 +50,7 @@ class CachedSentenceTranslator(
     override suspend fun translate(text: String, language: Language): String? {
         val target = targetLanguage(language).trim().lowercase().ifEmpty { "en" }
         val key = "$target|$text"
+        val local = offline(language)
         lock.withLock {
             val now = now()
             memory[key]?.let { cached ->
@@ -61,12 +64,12 @@ class CachedSentenceTranslator(
                 lastPruneAt = now
             }
             // Ones with U+FFFD were mangled on the way from the offline translator on Windows; they are asked for again.
-            runCatching { store.get(text, target, now - storeTtlMs) }.getOrNull()?.takeUnless { '\uFFFD' in it }?.let { stored ->
+            runCatching { store.get(text, target, if (local) 0 else now - storeTtlMs) }.getOrNull()?.takeUnless { '\uFFFD' in it }?.let { stored ->
                 remember(key, Entry(stored, now))
                 return stored
             }
             val wait = minIntervalMs - (now - lastRequestAt)
-            if (wait > 0) delay(wait)
+            if (wait > 0 && !local) delay(wait)
             val result = inner.translate(text, language)
             lastRequestAt = now()
             remember(key, Entry(result, lastRequestAt))

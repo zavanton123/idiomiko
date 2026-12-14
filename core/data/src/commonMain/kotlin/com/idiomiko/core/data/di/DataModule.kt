@@ -289,7 +289,7 @@ val dataModule: Module = module {
                 TranslationEngine.GOOGLE -> "google:$native"
                 TranslationEngine.MYMEMORY -> native
             }
-        })
+        }, offline = { language -> engine(language) == TranslationEngine.ARGOS })
     }
     single<TermTranslationProvider> {
         TranslationSuggestionProvider(WiktionaryTranslationProvider(get()), get<MyMemoryTranslationProvider>(), get<GoogleTranslationProvider>(), get(), get())

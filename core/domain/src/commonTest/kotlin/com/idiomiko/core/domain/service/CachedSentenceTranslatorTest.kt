@@ -6,6 +6,7 @@ import kotlinx.coroutines.test.runTest
 import kotlin.test.Test
 import kotlin.time.Clock
 import kotlin.test.assertEquals
+import kotlin.test.assertTrue
 import kotlin.test.assertNull
 
 class CachedSentenceTranslatorTest {
@@ -88,6 +89,24 @@ class CachedSentenceTranslatorTest {
         assertEquals("fresh", translator.translate("Dizem", language), "an entry from long ago is ignored")
         assertEquals(1, inner.calls)
         assertNull(store.rows["Dizem" to "en"]?.takeIf { it.second == 0L }, "the stale row was replaced")
+    }
+
+    @Test
+    fun anOfflineTranslatorIsNotSpacedOutAndWhatItMadeIsKept() = runTest {
+        val store = FakeStore()
+        val inner = CountingTranslator("fresh")
+        val offline = CachedSentenceTranslator(inner, store, targetLanguage = { "argos:ru" }, minIntervalMs = 250, offline = { true })
+        offline.translate("Falam", language)
+        offline.translate("Comem", language)
+        // Kept by the store however old (SentenceTranslationCacheTest), it is still the translation.
+        store.put("Dizem", "argos:ru", "made long ago", createdAt = 0L)
+        assertEquals("made long ago", offline.translate("Dizem", language))
+        assertEquals(0L, testScheduler.currentTime, "no pause between requests")
+
+        val online = CachedSentenceTranslator(inner, store, targetLanguage = { "en" }, minIntervalMs = 250)
+        online.translate("Falam", language)
+        online.translate("Comem", language)
+        assertTrue(testScheduler.currentTime >= 250, "an online service is spaced out")
     }
 
     @Test

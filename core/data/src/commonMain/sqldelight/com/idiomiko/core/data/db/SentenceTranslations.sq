@@ -16,6 +16,7 @@ upsert:
 INSERT OR REPLACE INTO sentence_translations(sentence, target_language, translation, created_at)
 VALUES (:sentence, :targetLanguage, :translation, :createdAt);
 
+-- The offline translator's are kept ("argos:" targets, see DataModule): it would make them the same again.
 deleteOlderThan:
-DELETE FROM sentence_translations WHERE created_at < :cutoff;
+DELETE FROM sentence_translations WHERE created_at < :cutoff AND target_language NOT LIKE 'argos:%';
 
