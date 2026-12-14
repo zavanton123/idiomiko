@@ -31,6 +31,7 @@ import com.idiomiko.sync.SyncKinds
 import com.idiomiko.sync.SyncMerge
 import com.idiomiko.sync.SyncRecord
 import app.cash.sqldelight.coroutines.asFlow
+import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.FlowPreview
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.debounce
@@ -98,17 +99,21 @@ class SyncEngine(
 ) : LibrarySync {
     private val running = Mutex()
 
-    override suspend fun needsCombining(): Boolean = running.withLock {
+    override suspend fun needsCombining(): Boolean = withContext(Dispatchers.Default) { running.withLock {
         val account = transport.syncAccount() ?: throw AccountException(AccountProblem.SIGNED_OUT, "Not signed in")
         val db = provider.database()
         val synced = settings.getStringOrNull(ACCOUNT) == account && withContext(databaseDispatcher) { db.syncQueries.state().awaitAsOne() }.last_seq > 0
         if (synced) return@withLock false
         withContext(databaseDispatcher) { db.syncRecordsQueries.hasOwnLibrary().awaitAsOne() } && transport.pull(0, 1).records.isNotEmpty()
-    }
+    } }
 
-    /** A failure that is not the account's answer, such as a record this device cannot apply, goes to the log too: the app only says the sync failed. */
+    /**
+     * A failure that is not the account's answer, such as a record this device cannot apply, goes to the log too: the app
+     * only says the sync failed. The sync runs off the thread it is asked from, which is the UI's: reading the account's
+     * answers and merging what they hold takes seconds on a phone.
+     */
     override suspend fun syncNow(progress: (SyncProgress) -> Unit): SyncSummary = try {
-        syncOnce(progress)
+        withContext(Dispatchers.Default) { syncOnce(progress) }
     } catch (e: CancellationException) {
         throw e
     } catch (e: AccountException) {
@@ -198,22 +203,22 @@ class SyncEngine(
         SyncSummary(sent = outgoing.records.size, received = incoming.size, changed = changed + settingsChanged)
     }
 
-    override suspend fun clearAccount() = running.withLock {
+    override suspend fun clearAccount() = withContext(Dispatchers.Default) { running.withLock {
         val account = transport.syncAccount() ?: throw AccountException(AccountProblem.SIGNED_OUT, "Not signed in")
         val done = transport.clear()
         settings.putString(ACCOUNT, account)
         settings.putInt(CLEARED, done.cleared)
         startOver()
-    }
+    } }
 
-    override suspend fun rejoinClearedAccount() = running.withLock {
+    override suspend fun rejoinClearedAccount() = withContext(Dispatchers.Default) { running.withLock {
         val account = transport.syncAccount() ?: throw AccountException(AccountProblem.SIGNED_OUT, "Not signed in")
         // Only the count is wanted: nothing is past the last change number there can be.
         val clearings = transport.pull(Long.MAX_VALUE, 1).cleared
         settings.putString(ACCOUNT, account)
         settings.putInt(CLEARED, clearings)
         startOver()
-    }
+    } }
 
     /** The next sync sends all this device holds and takes all the account has. */
     private suspend fun startOver() {
