@@ -4,6 +4,8 @@ import com.idiomiko.core.domain.settings.UserSettings
 import kotlin.test.Test
 import kotlin.test.assertEquals
 import kotlin.test.assertTrue
+import androidx.compose.ui.graphics.isSpecified
+import com.idiomiko.core.domain.model.TermStatus
 import androidx.compose.ui.graphics.luminance
 
 /** GitHub Light is the theme the app starts in, first in the list; the old default stays as Classic. */
@@ -44,5 +46,26 @@ class AppThemesTest {
     private fun contrast(a: androidx.compose.ui.graphics.Color, b: androidx.compose.ui.graphics.Color): Float {
         val (light, dark) = listOf(a.luminance(), b.luminance()).sortedDescending()
         return (light + 0.05f) / (dark + 0.05f)
+    }
+
+    /** Every theme's text, hints, links, panel borders and highlighted words read, and learning words do not pass for known ones. */
+    @Test
+    fun everyThemeReads() {
+        val problems = AppThemes.all.flatMap { theme ->
+            val scheme = theme.colorScheme
+            val page = scheme.background
+            val border = if (theme.isDark) Readability.DARK_BORDER else Readability.LIGHT_BORDER
+            val onHighlight = theme.statusColors.onHighlight.takeIf { it.isSpecified } ?: theme.readingText
+            val known = theme.statusColors.background(TermStatus.WELL_KNOWN)
+            listOfNotNull(
+                "text".takeIf { contrast(scheme.onBackground, page) < Readability.TEXT },
+                "hints".takeIf { contrast(scheme.onSurfaceVariant, page) < Readability.HINT },
+                "links".takeIf { contrast(scheme.primary, page) < Readability.LINK },
+                "borders".takeIf { contrast(scheme.outlineVariant, page) < border },
+                "learning looks known".takeIf { Readability.hueGap(theme.statusColors.background(TermStatus.NEW_1), known) < Readability.STATUS_HUE_GAP },
+            ) + theme.statusColors.backgrounds.filter { contrast(onHighlight, it.value) < Readability.HIGHLIGHT_TEXT }.map { "text on ${it.key}" }
+                .map { "${theme.id}: $it" }
+        }
+        assertTrue(problems.isEmpty(), problems.joinToString("\n"))
     }
 }

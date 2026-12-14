@@ -70,9 +70,12 @@ object AppThemes {
      * grey a little lighter than it: each status a step duller, none of them lost.
      */
     private fun darkStatuses(unknown: Color, learning: Color, page: Color) = StatusColors(
-        statuses(unknown = unknown, learning = learning, page = lerp(page, DARK_FADE_GREY, DARK_FADE_LIFT), ignored = Color(0xFF7A4B4B), wellKnown = Color(0xFF419252), fade = DARK_LEARNING_FADE),
-        onHighlight = Color(0xFFEFF1F2),
+        statuses(unknown = unknown, learning = learning, page = lerp(page, DARK_FADE_GREY, DARK_FADE_LIFT), ignored = Color(0xFF7A4B4B), wellKnown = Color(0xFF419252), fade = DARK_LEARNING_FADE)
+            .mapValues { Readability.under(DARK_HIGHLIGHT_TEXT, it.value, dark = true) },
+        onHighlight = DARK_HIGHLIGHT_TEXT,
     )
+
+    private val DARK_HIGHLIGHT_TEXT = Color(0xFFEFF1F2)
 
     /** The app's first theme, a blue-grey one, kept under this name since GitHub Light became the default. */
     val classic = AppTheme(
@@ -178,13 +181,17 @@ object AppThemes {
         layers: Float = 1f,
     ): AppTheme {
         val bg = Color(page)
-        val fg = Color(text)
+        val fg = Readability.reach(Color(text), bg, Readability.TEXT)
+        val hint = Readability.reach(Color(muted), bg, Readability.HINT)
         val dark = bg.luminance() < 0.5f
-        val primary = Color(accent)
+        val primary = Readability.reach(Color(accent), bg, Readability.LINK)
         val second = Color(secondary)
         val error = Color(red)
         fun mix(other: Color, amount: Float) = lerp(bg, other, amount)
-        fun layer(amount: Float) = mix(fg, amount * layers)
+        val border = if (dark) 0.16f else 0.12f
+        val borderFloor = if (dark) Readability.DARK_BORDER else Readability.LIGHT_BORDER
+        val lift = generateSequence(layers) { it + 0.05f }.first { contrast(mix(fg, border * it), bg) >= borderFloor || it >= 3f }
+        fun layer(amount: Float) = mix(fg, amount * lift)
         // Text on the accent: whichever of the page and text colours stands out more.
         val onPrimary = listOf(bg, fg, Color.White, Color.Black).maxBy { contrast(it, primary) }
         val scheme = (if (dark) darkColorScheme() else lightColorScheme()).copy(
@@ -206,7 +213,7 @@ object AppThemes {
             surface = bg,
             onSurface = fg,
             surfaceVariant = layer(if (dark) 0.06f else 0.05f),
-            onSurfaceVariant = Color(muted),
+            onSurfaceVariant = hint,
             surfaceTint = primary,
             inverseSurface = fg,
             inverseOnSurface = bg,
@@ -215,7 +222,7 @@ object AppThemes {
             errorContainer = mix(error, 0.25f),
             onErrorContainer = fg,
             outline = mix(fg, 0.45f),
-            outlineVariant = layer(if (dark) 0.16f else 0.12f),
+            outlineVariant = layer(border),
             scrim = Color.Black,
             surfaceBright = layer(0.12f),
             surfaceDim = lerp(bg, Color.Black, 0.1f),
@@ -225,16 +232,54 @@ object AppThemes {
             surfaceContainerHigh = layer(0.07f),
             surfaceContainerHighest = layer(0.095f),
         )
-        val statuses = ownStatuses ?: if (dark) {
-            StatusColors(
-                statuses(unknown = mix(Color(blue), 0.5f), learning = mix(Color(yellow), 0.38f), page = lerp(bg, DARK_FADE_GREY, DARK_FADE_LIFT), ignored = mix(error, 0.35f), wellKnown = mix(Color(green), 0.42f), fade = DARK_LEARNING_FADE),
-                onHighlight = fg,
-            )
-        } else {
-            StatusColors(statuses(unknown = mix(Color(blue), 0.22f), learning = mix(Color(yellow), 0.42f), page = bg, ignored = mix(error, 0.45f), wellKnown = mix(Color(green), 0.45f)))
-        }
+        val statuses = ownStatuses ?: paletteStatuses(bg, fg, dark, Color(blue), Color(yellow), error, Color(green))
         return AppTheme(id, name, dark, scheme, statuses, readingBackground = bg, readingText = fg, selectedText = Color(selected), checkAccent = check?.let(::Color) ?: AppAccents.green)
     }
+
+    /**
+     * The status colours of a [palette] theme: its accents washed into the page. Where its learning
+     * yellow comes out near its known green, as a yellow washed into a teal page turns olive, the
+     * yellow is washed into a grey instead, then turned toward amber, and last the green toward the
+     * app's own. Each highlight is then shaded until the text reads on it.
+     */
+    private fun paletteStatuses(bg: Color, fg: Color, dark: Boolean, blue: Color, yellow: Color, red: Color, green: Color): StatusColors {
+        val fadeTo = if (dark) lerp(bg, DARK_FADE_GREY, DARK_FADE_LIFT) else bg
+        fun build(learningBase: Color, learningFade: Color, learning: Color, known: Color) =
+            if (dark) {
+                statuses(unknown = lerp(bg, blue, 0.5f), learning = lerp(learningBase, learning, 0.38f), page = learningFade, ignored = lerp(bg, red, 0.35f), wellKnown = lerp(bg, known, 0.42f), fade = DARK_LEARNING_FADE)
+            } else {
+                statuses(unknown = lerp(bg, blue, 0.22f), learning = lerp(learningBase, learning, 0.42f), page = learningFade, ignored = lerp(bg, red, 0.45f), wellKnown = lerp(bg, known, 0.45f))
+            }
+        fun apart(colors: Map<TermStatus, Color>): Boolean {
+            val known = colors.getValue(TermStatus.WELL_KNOWN)
+            return listOf(TermStatus.NEW_1, TermStatus.NEW_2).all { Readability.hueGap(colors.getValue(it), known) >= Readability.STATUS_HUE_GAP }
+        }
+        var base = bg
+        var fade = fadeTo
+        var learning = yellow
+        var known = green
+        var colors = build(base, fade, learning, known)
+        if (!apart(colors) && dark) {
+            base = Readability.neutral(bg)
+            fade = Readability.neutral(fadeTo)
+            colors = build(base, fade, learning, known)
+        }
+        for (step in 1..10) {
+            if (apart(colors)) break
+            learning = lerp(yellow, LEARNING_AMBER, step / 10f)
+            colors = build(base, fade, learning, known)
+        }
+        val appGreen = if (dark) Color(0xFF3FB950) else Color(0xFF1A7F37)
+        for (step in 1..20) {
+            if (apart(colors)) break
+            known = lerp(green, appGreen, step / 20f)
+            colors = build(base, fade, learning, known)
+        }
+        return StatusColors(colors.mapValues { Readability.under(fg, it.value, dark) }, onHighlight = if (dark) fg else Color.Unspecified)
+    }
+
+    /** The amber a learning yellow turns toward when it would pass for the known green. */
+    private val LEARNING_AMBER = Color(0xFFE0A030)
 
     /**
      * A hand-built scheme with the roles it leaves out filled in, as [palette] fills them: text on
@@ -262,10 +307,7 @@ object AppThemes {
         )
     }
 
-    private fun contrast(a: Color, b: Color): Float {
-        val (light, dark) = listOf(a.luminance(), b.luminance()).sortedDescending()
-        return (light + 0.05f) / (dark + 0.05f)
-    }
+    private fun contrast(a: Color, b: Color): Float = Readability.contrast(a, b)
 
     /**
      * Solarized's own body text is dim on its teal page, so here the text is its light cream and
