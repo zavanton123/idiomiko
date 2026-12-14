@@ -31,6 +31,11 @@ import com.idiomiko.sync.PushRequest
 import com.idiomiko.sync.PushResponse
 import com.idiomiko.sync.SyncMerge
 import com.idiomiko.sync.SyncRecord
+import kotlinx.serialization.json.put
+import kotlinx.serialization.json.buildJsonObject
+import kotlinx.serialization.json.buildJsonArray
+import kotlinx.serialization.json.add
+import com.idiomiko.sync.SyncKinds
 import kotlinx.coroutines.runBlocking
 import java.io.File
 import java.sql.DriverManager
@@ -250,6 +255,28 @@ class PackSyncTest {
         phone.engine.syncNow()
         assertEquals(PackState.NotInstalled, phone.courseState())
         assertEquals(listOf(COURSE_PACK), phone.courseStore.downloads)
+    }
+
+    /** A playlist's lesson brings its course pack and its text, so the playlist arrives with its track. */
+    @Test
+    fun aPlaylistsLessonBringsItsPack() = runBlocking<Unit> {
+        val playlist = SyncRecord(SyncKinds.PLAYLIST, "main:pt", 5_000, data = buildJsonObject {
+            put("language", "pt")
+            put("name", "Main")
+            put("description", "")
+            put("cover", 0)
+            put("createdAt", 1_000)
+            put("items", buildJsonArray { add(buildJsonObject { put("book", "lesson:pt-mini-0100-02"); put("position", 0) }) })
+        }, deviceId = "desktop")
+        account.push(PushRequest("desktop", listOf(playlist)))
+
+        val phone = Device(account)
+        phone.engine.syncNow()
+        assertEquals(listOf(COURSE_PACK), phone.courseStore.downloads, "the pack of the playlist's lesson")
+        assertEquals(listOf("Main|pt-mini-0100-02"), phone.rows(
+            "SELECT p.name, cl.lesson_id FROM playlists p JOIN playlist_items i ON i.playlist_id = p.id JOIN course_lessons cl ON cl.book_id = i.book_id",
+        ))
+        assertEquals(0, phone.pending())
     }
 
     private companion object {

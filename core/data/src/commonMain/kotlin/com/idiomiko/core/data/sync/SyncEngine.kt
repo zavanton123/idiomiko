@@ -436,7 +436,7 @@ class SyncEngine(
 
     /** The packs of the lessons and pack books [records] read that this device does not have. */
     private suspend fun textPacksMissing(db: IdiomikoDatabase, records: List<SyncRecord>): Set<String> = withContext(databaseDispatcher) {
-        val texts = records.filter { !it.deleted }.mapNotNull { r -> textKeyOf(r)?.let { it to r.data?.string("language").takeIf { r.kind == SyncKinds.BOOK } } }
+        val texts = records.filter { !it.deleted }.flatMap { r -> textKeysOf(r).map { it to textLanguageOf(r) } }
         texts.groupBy({ it.first }, { it.second }).mapNotNull { (key, languages) ->
             val missing = when {
                 key.startsWith("lesson:") -> db.coursesQueries.selectLesson(key.removePrefix("lesson:")).awaitAsOneOrNull() == null
@@ -449,7 +449,7 @@ class SyncEngine(
 
     /** Makes the texts of the lessons [records] read that this device has but never opened. */
     private suspend fun openLessons(db: IdiomikoDatabase, records: List<SyncRecord>) {
-        val lessons = records.filter { !it.deleted }.mapNotNull { textKeyOf(it)?.takeIf { k -> k.startsWith("lesson:") }?.removePrefix("lesson:") }.toSet()
+        val lessons = records.filter { !it.deleted }.flatMap(::textKeysOf).filter { it.startsWith("lesson:") }.map { it.removePrefix("lesson:") }.toSet()
         for (lessonId in lessons) {
             val course = withContext(databaseDispatcher) {
                 if (db.syncBooksQueries.bookOfLesson(lessonId, ::BookRow).awaitAsOneOrNull() != null) null
@@ -790,6 +790,13 @@ private fun textKeyOf(record: SyncRecord): String? = when (record.kind) {
     else -> null
 }
 
+/** The keys of the texts a record belongs to or holds: a playlist's are those of its tracks. */
+private fun textKeysOf(record: SyncRecord): List<String> =
+    if (record.kind == SyncKinds.PLAYLIST) record.data?.objects("items").orEmpty().mapNotNull { it.string("book") } else listOfNotNull(textKeyOf(record))
+
+/** The language a record's texts are in, where it says: a book's own, a playlist's. */
+private fun textLanguageOf(record: SyncRecord): String? =
+    if (record.kind == SyncKinds.BOOK || record.kind == SyncKinds.PLAYLIST) record.data?.string("language") else null
 
 /** The code of the language a record belongs to. */
 private fun languageCodeOf(record: SyncRecord): String? = when (record.kind) {
