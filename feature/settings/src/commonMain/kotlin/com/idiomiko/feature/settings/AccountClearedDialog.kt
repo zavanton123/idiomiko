@@ -27,6 +27,7 @@ import kotlinx.coroutines.flow.SharingStarted
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.combine
 import kotlinx.coroutines.flow.distinctUntilChanged
+import kotlinx.coroutines.flow.drop
 import kotlinx.coroutines.flow.map
 import kotlinx.coroutines.flow.stateIn
 import kotlinx.coroutines.flow.update
@@ -54,9 +55,9 @@ class AccountClearedViewModel(runner: SyncRunner, private val clearing: AccountC
     private val putOff = MutableStateFlow(false)
 
     init {
-        // Each sync that finds the account cleared asks again.
+        // Each sync begun after the question was put off asks it again, should it find the account cleared too.
         viewModelScope.launch {
-            runner.status.map { it.problem == AccountProblem.ACCOUNT_CLEARED }.distinctUntilChanged().collect { if (it) putOff.value = false }
+            runner.status.map { it.attempts }.distinctUntilChanged().drop(1).collect { putOff.value = false }
         }
     }
 

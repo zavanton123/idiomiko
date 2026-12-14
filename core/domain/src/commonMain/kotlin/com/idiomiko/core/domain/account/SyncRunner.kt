@@ -31,6 +31,8 @@ data class SyncStatus(
     val problem: AccountProblem? = null,
     /** The account holds another library: syncing waits for the reader to choose to combine them. */
     val waitingToCombine: Boolean = false,
+    /** How many syncs were begun since the app started, so a sync that fails as the one before did is still told apart. */
+    val attempts: Int = 0,
 )
 
 /**
@@ -132,10 +134,10 @@ class SyncRunner(
     }
 
     private suspend fun run(): SyncSummary {
-        _status.update { it.copy(running = true, progress = null, problem = null) }
+        _status.update { it.copy(running = true, progress = null, problem = null, attempts = it.attempts + 1) }
         try {
             val done = sync.syncNow { progress -> _status.update { it.copy(progress = progress) } }
-            _status.update { SyncStatus(lastSynced = clock.now()) }
+            _status.update { SyncStatus(lastSynced = clock.now(), attempts = it.attempts) }
             return done
         } catch (e: CancellationException) {
             _status.update { it.copy(running = false, progress = null) }
