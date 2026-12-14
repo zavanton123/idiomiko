@@ -933,18 +933,22 @@ class ReadingViewModel(
 
     /**
      * Fetches a translation for every sentence on the page, one request at a time, skipping
-     * sentences already translated. Restarted whenever the page or the setting changes.
+     * sentences already translated. Restarted whenever the page or the setting changes. Besides when
+     * they are shown, the translations are made ahead while the page's reverse translation or retelling
+     * is still to do, so the stage opens with them ready: always by the offline translator once it is
+     * set up, by an online one only for a course's lesson, which spends its day's quota.
      */
-    private fun translateSentences(enabled: Boolean = state.value.settings.showTranslations) {
+    private fun translateSentences(enabled: Boolean = state.value.settings.showTranslations || _state.value.stage.needsTranslation) {
         translationJob?.cancel()
         val s = _state.value
-        if (!enabled) return
+        val ahead = !enabled && s.pageStages.any { it.needsTranslation && it !in s.stages }
+        if (!enabled && !ahead) return
         val language = s.language ?: return
         val sentences = s.page.paragraphs.flatMap { it.sentences }.map { it.displayText }
             .filter { it.any { c -> c.isLetter() } }.distinct()
         val pending = sentences.filter { _state.value.translations[it] !is SentenceTranslation.Done }
         if (pending.isEmpty()) return
-        _state.update { it.copy(translations = it.translations + pending.associateWith { SentenceTranslation.Loading }) }
+        if (!ahead) _state.update { it.copy(translations = it.translations + pending.associateWith { SentenceTranslation.Loading }) }
         // _state carries default settings; the live ones come from the repository.
         val prefs = settingsRepository.current
         translationJob = viewModelScope.launch {
@@ -952,6 +956,8 @@ class ReadingViewModel(
             if (engine == TranslationEngine.ARGOS && local != null) {
                 val source = LanguageCodes.codeFor(language.name)
                 val target = LanguageCatalog.nativeOption(prefs.nativeLanguage)
+                // Ahead of time nothing is installed and no problem is shown: the stage itself asks for that.
+                if (ahead && (source == null || !local.canTranslate(source, target.code))) return@launch
                 val ready = source != null && try {
                     local.prepare(source, target.code, language.name, target.name); true
                 } catch (e: CancellationException) {
@@ -960,12 +966,16 @@ class ReadingViewModel(
                     false
                 }
                 if (!ready) {
-                    _state.update { it.copy(translations = it.translations + pending.associateWith { SentenceTranslation.Unavailable }) }
+                    if (!ahead) _state.update { it.copy(translations = it.translations + pending.associateWith { SentenceTranslation.Unavailable }) }
                     return@launch
                 }
+            } else if (ahead && s.lesson == null) {
+                return@launch
             }
             for (sentence in pending) {
                 val result = translator.translate(sentence, language)
+                // Made ahead, a sentence the translator had nothing for is asked again when shown.
+                if (ahead && result == null) continue
                 _state.update {
                     it.copy(translations = it.translations + (sentence to (result?.let { t -> SentenceTranslation.Done(t, engine) } ?: SentenceTranslation.Unavailable)))
                 }
@@ -1117,7 +1127,7 @@ class ReadingViewModel(
         viewModelScope.launch {
             settingsRepository.update { it.copy(showTranslations = enabling) }
             // The combined state may not carry the new value yet, so pass it along.
-            if (enabling) translateSentences(enabled = true) else translationJob?.cancel()
+            translateSentences(enabled = enabling || _state.value.stage.needsTranslation)
         }
     }
 

@@ -96,6 +96,7 @@ import com.idiomiko.core.domain.service.LocalTranslation
 import com.idiomiko.core.domain.service.MemorySpeechAudioCache
 import com.idiomiko.core.domain.service.ReadingService
 import com.idiomiko.core.domain.service.SentenceAudio
+import com.idiomiko.core.domain.service.SentenceTranslation
 import com.idiomiko.core.domain.service.SentenceTranslator
 import com.idiomiko.core.domain.service.SpeechEngine
 import com.idiomiko.core.domain.service.SpeechPackage
@@ -598,6 +599,23 @@ class ReadingHoverTest {
         rule.waitUntil(5_000) { rule.onAllNodesWithTag("page-complete").fetchSemanticsNodes().isNotEmpty() }
         rule.onNodeWithTag("page-complete-title").assertTextEquals("Page 1 done")
         assertEquals(1, vm.state.value.pageNumber)
+    }
+
+    /**
+     * A lesson's sentences are translated as it opens, with translations hidden, so its reverse translation finds them
+     * ready; a book's page, translated by an online service, waits for the stage.
+     */
+    @Test
+    fun aLessonIsTranslatedAheadForItsReverseTranslation() = runBlocking {
+        val course = Course("pt-mini-0100", "pt", "Em casa e com a família", "", CourseLevel.A1, "", listOf(Lesson("pt-mini-0100-01", "A casa nova", "", "O lobo dorme.")))
+        val lesson = reader(translation = "The wolf sleeps.", lesson = LessonReading(course, course.lessons[0]))
+        assertEquals(false, lesson.state.value.settings.showTranslations)
+        withTimeout(5_000) { lesson.state.first { s -> s.translations.values.any { it is SentenceTranslation.Done } } }
+        assertEquals(ReadingStage.READ_ALOUD, lesson.state.value.stage)
+
+        val book = reader(translation = "The wolf sleeps.")
+        delay(500)
+        assertTrue(book.state.value.translations.isEmpty(), "nothing is asked for ahead")
     }
 
     /** The stage of checking the words opens the page's words, filters folded away, and a word in them opens in a dialog over the list. */
