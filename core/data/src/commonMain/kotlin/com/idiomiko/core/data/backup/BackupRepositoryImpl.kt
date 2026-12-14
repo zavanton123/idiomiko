@@ -97,6 +97,7 @@ class BackupRepositoryImpl(
                         database.coursesQueries.linkTag(courseId, database.coursesQueries.tagId(tag).awaitAsOne())
                     }
                 }
+                database.syncBooksQueries.movePackAddresses()
                 database.syncQueries.clearTombstones()
                 database.syncQueries.startOver()
                 database.syncQueries.setApplying(0)

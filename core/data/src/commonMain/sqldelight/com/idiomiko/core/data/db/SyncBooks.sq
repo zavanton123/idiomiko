@@ -12,6 +12,10 @@ LEFT JOIN news_articles na ON na.book_id = b.id
 LEFT JOIN pages cp ON cp.id = b.current_page_id
 WHERE b.updated_at > :since;
 
+-- A restored backup from before version 54 brings pack books back under "tayra-books:"; they take the address packs have now.
+movePackAddresses:
+UPDATE books SET source_uri = 'idiomiko-books:' || substr(source_uri, 13) WHERE source_uri LIKE 'tayra-books:%';
+
 bookOfLesson:
 SELECT b.id, l.name AS language, b.sync_id, b.source_uri, b.title, b.archived, b.updated_at, cl.lesson_id, na.url AS news, cp.page_order AS current_page,
     coalesce((SELECT group_concat(t.text, char(31)) FROM book_tag_map m JOIN book_tags t ON t.id = m.tag_id WHERE m.book_id = b.id), '') AS tags,

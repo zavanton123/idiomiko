@@ -65,6 +65,13 @@ internal suspend fun findBook(q: SyncBooksQueries, key: String, languageId: (Str
 
 internal const val PACK_SOURCE = "idiomiko-books:"
 
+/** How the account still names a pack book's records sent before its address changed, which it keeps. */
+private const val FORMER_PACK_KEY = "uri:tayra-books:"
+
+/** [record] under its pack book's current address, when it was sent under the former one. */
+internal fun underCurrentAddress(record: SyncRecord): SyncRecord =
+    if (record.key.startsWith(FORMER_PACK_KEY)) record.copy(key = "uri:$PACK_SOURCE" + record.key.removePrefix(FORMER_PACK_KEY)) else record
+
 /** Texts larger than this stay on the device they were made on. */
 internal const val MAX_BOOK_TEXT = 2_000_000L
 
@@ -217,6 +224,8 @@ internal class BookWriter(private val db: IdiomikoDatabase, private val device: 
             val book = row ?: continue
             val code = remote.data?.string("language")
             val local = book.record(code ?: "", device)
+            // Found under an address it is no longer known by: the record is another text's, and must not stop the sync.
+            if (local != null && local.key != remote.key) continue
             val merged = if (local == null) remote else SyncMerge.merge(local, remote)
             if (local != null && same(local, merged)) continue
             if (merged.deleted) {

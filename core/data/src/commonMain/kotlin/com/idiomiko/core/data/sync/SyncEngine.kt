@@ -1,5 +1,6 @@
 package com.idiomiko.core.data.sync
 
+import co.touchlab.kermit.Logger
 import kotlinx.serialization.json.JsonNull
 import app.cash.sqldelight.async.coroutines.awaitAsList
 import app.cash.sqldelight.async.coroutines.awaitAsOne
@@ -101,7 +102,19 @@ class SyncEngine(
         withContext(databaseDispatcher) { db.syncRecordsQueries.hasOwnLibrary().awaitAsOne() } && transport.pull(0, 1).records.isNotEmpty()
     }
 
-    override suspend fun syncNow(progress: (SyncProgress) -> Unit): SyncSummary = running.withLock {
+    /** A failure that is not the account's answer, such as a record this device cannot apply, goes to the log too: the app only says the sync failed. */
+    override suspend fun syncNow(progress: (SyncProgress) -> Unit): SyncSummary = try {
+        syncOnce(progress)
+    } catch (e: CancellationException) {
+        throw e
+    } catch (e: AccountException) {
+        throw e
+    } catch (e: Exception) {
+        Logger.e(e) { "Sync failed" }
+        throw e
+    }
+
+    private suspend fun syncOnce(progress: (SyncProgress) -> Unit): SyncSummary = running.withLock {
         val account = transport.syncAccount() ?: throw AccountException(AccountProblem.SIGNED_OUT, "Not signed in")
         val db = provider.database()
         // What this device sent and took went to another account: the one now gets all of it.
@@ -142,14 +155,14 @@ class SyncEngine(
         progress(SyncProgress(SyncPhase.RECEIVING))
         do {
             val page = transport.pull(seq, BATCH)
-            incoming += page.records
+            incoming += page.records.map(::underCurrentAddress)
             seq = page.seq
             progress(SyncProgress(SyncPhase.RECEIVING, incoming.size))
         } while (page.more)
         progress(SyncProgress(SyncPhase.APPLYING))
         // What waited for a text this device did not have goes again, with what the account has newer.
         val waiting = withContext(databaseDispatcher) { db.syncRecordsQueries.pendingRecords().awaitAsList() }
-            .mapNotNull { runCatching { SyncJson.decodeFromString(SyncRecord.serializer(), it) }.getOrNull() }
+            .mapNotNull { runCatching { SyncJson.decodeFromString(SyncRecord.serializer(), it) }.getOrNull()?.let(::underCurrentAddress) }
         val toApply = (waiting + incoming).groupBy { it.kind to it.key }.values.map { versions -> versions.reduce(SyncMerge::merge) }
         val have = withContext(databaseDispatcher) { db.syncRecordsQueries.languageNames().awaitAsList().mapNotNull { LanguageCodes.codeFor(it.name) }.toSet() }
         val wanted = toApply.filter { it.kind != LANGUAGE_REMOVED }.mapNotNull(::languageCodeOf) +

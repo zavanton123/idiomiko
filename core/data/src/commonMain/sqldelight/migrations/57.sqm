@@ -1,0 +1,16 @@
+-- Version 54 moved pack books to "idiomiko-books:", but restoring a backup made before it brought "tayra-books:" back, and
+-- with it sync records waiting under that address which a sync could not apply. The move is made again, as 54 made it,
+-- and the next sync sends everything once more.
+UPDATE sync_state SET applying = 1 WHERE id = 1;
+
+UPDATE books SET source_uri = 'idiomiko-books:' || substr(source_uri, 13) WHERE source_uri LIKE 'tayra-books:%';
+
+UPDATE OR REPLACE sync_tombstones SET scope = 'uri:idiomiko-books:' || substr(scope, 17) WHERE scope LIKE 'uri:tayra-books:%';
+UPDATE OR REPLACE sync_tombstones SET key = 'uri:idiomiko-books:' || substr(key, 17) WHERE key LIKE 'uri:tayra-books:%';
+
+DELETE FROM sync_pending WHERE key LIKE 'uri:tayra-books:%'
+    AND EXISTS (SELECT 1 FROM sync_pending p WHERE p.kind = sync_pending.kind AND p.key = 'uri:idiomiko-books:' || substr(sync_pending.key, 17));
+UPDATE OR REPLACE sync_pending SET key = 'uri:idiomiko-books:' || substr(key, 17) WHERE key LIKE 'uri:tayra-books:%';
+UPDATE sync_pending SET record = replace(record, 'tayra-books:', 'idiomiko-books:') WHERE record LIKE '%tayra-books:%';
+
+UPDATE sync_state SET applying = 0, full_push = 1 WHERE id = 1;
