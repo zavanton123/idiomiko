@@ -224,10 +224,11 @@ internal fun StageNote(stage: ReadingStage, stages: List<ReadingStage>, onAction
             Text(stage.hint(), style = MaterialTheme.typography.bodyLarge, color = colors.onSurface)
             if (compact && action != null) {
                 Spacer(Modifier.height(AppSpacing.s))
-                SecondaryButton(action, onClick = onAction, modifier = Modifier.testTag("stage-action"))
+                SecondaryButton(action, onClick = onAction, modifier = Modifier.testTag("stage-action"), tint = accent)
             }
         }
-        if (!compact && action != null) SecondaryButton(action, onClick = onAction, modifier = Modifier.testTag("stage-action"))
+        // In the note's blue: the plain outline all but vanishes on its tinted ground.
+        if (!compact && action != null) SecondaryButton(action, onClick = onAction, modifier = Modifier.testTag("stage-action"), tint = accent)
         AppIconButton(Icons.Default.Close, tr("Close"), onClick = onClose, modifier = Modifier.align(Alignment.Top).testTag("stage-note-close"), size = IconButtonSize.Small, tint = colors.onSurfaceVariant)
     }
 }
