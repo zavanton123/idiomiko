@@ -20,6 +20,7 @@ import com.idiomiko.core.domain.ocr.TextRecognizer
 import com.idiomiko.core.domain.courses.LessonSummaries
 import org.koin.dsl.binds
 import com.idiomiko.core.domain.account.AccountRepository
+import com.idiomiko.core.domain.account.AccountClearing
 import com.idiomiko.core.domain.account.SyncRunner
 import com.idiomiko.core.domain.account.LibrarySync
 import com.idiomiko.core.domain.account.PackChoices
@@ -233,6 +234,7 @@ val dataModule: Module = module {
     single { SyncedPacks(get<Settings>()) }
     single<PackChoices> { get<SyncedPacks>() }
     single { SyncRunner(get()) }
+    single { AccountClearing(get(), get(), get()) }
     single<LanguageRepository> { LanguageRepositoryImpl(get()) }
     // Anonymous usage counts, where the build names a place for them (release builds); nothing otherwise.
     single { AppBuild() }

@@ -35,6 +35,8 @@ import com.idiomiko.core.domain.model.Language
 import com.idiomiko.core.domain.model.Term
 import com.idiomiko.core.domain.model.TermStatus
 import com.idiomiko.sync.PullResponse
+import com.idiomiko.sync.SyncKinds
+import com.idiomiko.sync.ClearResponse
 import com.idiomiko.sync.PushRequest
 import com.idiomiko.sync.PushResponse
 import com.idiomiko.sync.SyncMerge
@@ -67,26 +69,35 @@ class SyncEngineTest {
         var pushes = 0
         var failPush = false
         var pulls = 0
+        var cleared = 0
+        val sentCounts = mutableListOf<Int?>()
 
         override fun syncAccount(): String? = account
 
         override suspend fun push(request: PushRequest): PushResponse {
             pushes++
+            sentCounts += request.cleared
             if (failPush) throw AccountException(AccountProblem.OFFLINE, "Gone")
+            if (request.cleared != null && request.cleared != cleared) throw AccountException(AccountProblem.ACCOUNT_CLEARED, "Cleared")
             for (incoming in request.records) {
                 val id = incoming.kind to incoming.key
                 val stored = records[id]?.first
                 val merged = if (stored == null) incoming else SyncMerge.merge(stored, incoming)
                 if (merged != stored) records[id] = merged to ++seq
             }
-            return PushResponse(seq, System.currentTimeMillis())
+            return PushResponse(seq, System.currentTimeMillis(), cleared)
+        }
+
+        override suspend fun clear(): ClearResponse {
+            records.clear()
+            return ClearResponse(seq, ++cleared)
         }
 
         override suspend fun pull(since: Long, limit: Int): PullResponse {
             if (pulls++ >= failPullAfter) throw AccountException(AccountProblem.OFFLINE, "Gone")
             val after = records.values.filter { it.second > since }.sortedBy { it.second }
             val page = after.take(limit)
-            return PullResponse(page.map { it.first }, page.lastOrNull()?.second ?: since, more = after.size > limit)
+            return PullResponse(page.map { it.first }, page.lastOrNull()?.second ?: since, more = after.size > limit, cleared = cleared)
         }
 
         fun get(kind: String, key: String) = records[kind to key]?.first
@@ -165,6 +176,51 @@ class SyncEngineTest {
         val again = desktop.engine.syncNow()
         assertEquals(0, again.changed)
         assertEquals(seq, account.seq, "sending back what came from the account changes nothing there")
+    }
+
+    /**
+     * A device that synced before the account was cleared on another one neither sends nor takes anything until its
+     * reader chooses; keeping its library sends all of it to the emptied account.
+     */
+    @Test
+    fun aDeviceThatMissedAClearingWaitsForItsReader() = runBlocking<Unit> {
+        phone.word("casa")
+        phone.engine.syncNow()
+        desktop.engine.syncNow()
+        val tablet = Device(account)
+        tablet.engine.syncNow()
+
+        phone.engine.clearAccount()
+        assertEquals(emptyMap(), account.records)
+        desktop.word("lar")
+        assertEquals(AccountProblem.ACCOUNT_CLEARED, assertFailsWith<AccountException> { desktop.engine.syncNow() }.problem)
+        assertEquals(emptyMap(), account.records, "nothing of the desktop's was sent")
+        // With nothing to send, the change number says it.
+        assertEquals(AccountProblem.ACCOUNT_CLEARED, assertFailsWith<AccountException> { tablet.engine.syncNow() }.problem)
+
+        desktop.engine.rejoinClearedAccount()
+        desktop.engine.syncNow()
+        assertTrue(account.get(SyncKinds.TERM, "pt/casa") != null && account.get(SyncKinds.TERM, "pt/lar") != null, "the desktop's whole library is the account's again")
+        assertEquals(1, account.sentCounts.last())
+    }
+
+    /** The device that cleared the account syncs on with it, and a device new to the account joins it as it is. */
+    @Test
+    fun theClearingDeviceAndANewOneSyncOn() = runBlocking<Unit> {
+        phone.word("casa")
+        phone.engine.syncNow()
+        phone.engine.clearAccount()
+        phone.engine.syncNow()
+        assertEquals(1, account.sentCounts.last())
+        assertTrue(account.get(SyncKinds.TERM, "pt/casa") != null, "what the phone still holds is sent again")
+
+        val newcomer = Device(account)
+        newcomer.word("lar")
+        newcomer.engine.syncNow()
+        assertEquals(null, account.sentCounts.last(), "a device new to the account sends no count")
+        newcomer.word("rua")
+        newcomer.engine.syncNow()
+        assertEquals(1, account.sentCounts.last(), "and then the count it took")
     }
 
     @Test

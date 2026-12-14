@@ -21,6 +21,7 @@ import com.idiomiko.core.domain.account.SyncPhase
 import com.idiomiko.core.domain.account.SyncProgress
 import com.idiomiko.core.domain.account.SyncSummary
 import com.idiomiko.core.domain.language.LanguageCodes
+import com.idiomiko.sync.ClearResponse
 import com.idiomiko.sync.PullResponse
 import com.idiomiko.sync.PushRequest
 import com.idiomiko.sync.PushResponse
@@ -60,6 +61,9 @@ interface SyncTransport {
     suspend fun push(request: PushRequest): PushResponse
 
     suspend fun pull(since: Long, limit: Int): PullResponse
+
+    /** Empties the account's synced data. */
+    suspend fun clear(): ClearResponse = throw AccountException(AccountProblem.NOT_SET_UP, "Accounts are not available")
 }
 
 /**
@@ -117,8 +121,11 @@ class SyncEngine(
     private suspend fun syncOnce(progress: (SyncProgress) -> Unit): SyncSummary = running.withLock {
         val account = transport.syncAccount() ?: throw AccountException(AccountProblem.SIGNED_OUT, "Not signed in")
         val db = provider.database()
+        // The clearings of the account this device saw; none from a device new to the account, which may join it as it is.
+        val cleared = if (settings.getStringOrNull(ACCOUNT) == account) settings.getIntOrNull(CLEARED) ?: 0 else null
         // What this device sent and took went to another account: the one now gets all of it.
         if (settings.getStringOrNull(ACCOUNT) != account) {
+            settings.remove(CLEARED)
             withContext(databaseDispatcher) {
                 db.syncQueries.startOver()
                 db.syncRecordsQueries.clearPending()
@@ -138,7 +145,7 @@ class SyncEngine(
         var sent = 0
         progress(SyncProgress(SyncPhase.SENDING, sent, outgoing.records.size))
         for (batch in outgoing.records.chunked(BATCH)) {
-            transport.push(PushRequest(device, batch))
+            transport.push(PushRequest(device, batch, cleared))
             sent += batch.size
             progress(SyncProgress(SyncPhase.SENDING, sent, outgoing.records.size))
         }
@@ -153,8 +160,12 @@ class SyncEngine(
         val incoming = mutableListOf<SyncRecord>()
         var seq = state.last_seq
         progress(SyncProgress(SyncPhase.RECEIVING))
+        var clearings = cleared ?: 0
         do {
             val page = transport.pull(seq, BATCH)
+            // Cleared on another device since this one synced: what it holds is neither sent nor merged unasked.
+            if (cleared != null && page.cleared != cleared) throw AccountException(AccountProblem.ACCOUNT_CLEARED, "The account's data was cleared on another device")
+            clearings = page.cleared
             incoming += page.records.map(::underCurrentAddress)
             seq = page.seq
             progress(SyncProgress(SyncPhase.RECEIVING, incoming.size))
@@ -183,7 +194,34 @@ class SyncEngine(
         }
         val settingsChanged = applySettings(db, toApply.filter { it.kind == SyncKinds.SETTING }, device)
         settings.putLong(LAST_SYNCED, clock.now().toEpochMilliseconds())
+        settings.putInt(CLEARED, clearings)
         SyncSummary(sent = outgoing.records.size, received = incoming.size, changed = changed + settingsChanged)
+    }
+
+    override suspend fun clearAccount() = running.withLock {
+        val account = transport.syncAccount() ?: throw AccountException(AccountProblem.SIGNED_OUT, "Not signed in")
+        val done = transport.clear()
+        settings.putString(ACCOUNT, account)
+        settings.putInt(CLEARED, done.cleared)
+        startOver()
+    }
+
+    override suspend fun rejoinClearedAccount() = running.withLock {
+        val account = transport.syncAccount() ?: throw AccountException(AccountProblem.SIGNED_OUT, "Not signed in")
+        // Only the count is wanted: nothing is past the last change number there can be.
+        val clearings = transport.pull(Long.MAX_VALUE, 1).cleared
+        settings.putString(ACCOUNT, account)
+        settings.putInt(CLEARED, clearings)
+        startOver()
+    }
+
+    /** The next sync sends all this device holds and takes all the account has. */
+    private suspend fun startOver() {
+        val db = provider.database()
+        withContext(databaseDispatcher) {
+            db.syncQueries.startOver()
+            db.syncRecordsQueries.clearPending()
+        }
     }
 
     override fun lastSynced(): Instant? {
@@ -604,6 +642,8 @@ class SyncEngine(
         const val ACCOUNT = "sync.account"
         /** When this device last finished a sync with that account, in epoch milliseconds. */
         const val LAST_SYNCED = "sync.last_synced"
+        /** How many times that account's data had been cleared when this device last synced with it. */
+        const val CLEARED = "sync.cleared"
         /** How long the changes are let settle before what is unsent is read again. */
         val SETTLE = 300.milliseconds
         const val BATCH = 1_000

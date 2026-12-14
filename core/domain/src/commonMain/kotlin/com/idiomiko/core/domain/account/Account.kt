@@ -74,6 +74,8 @@ enum class AccountProblem {
     NOT_FOUND,
     INVALID,
     SERVER,
+    /** The account's data was cleared on another device since this one last synced: its reader chooses how to go on. */
+    ACCOUNT_CLEARED,
 }
 
 class AccountException(val problem: AccountProblem, message: String) : Exception(message)
@@ -176,6 +178,18 @@ interface LibrarySync {
 
     /** When this device last synced with the account signed in to, kept across restarts; null before its first sync. */
     fun lastSynced(): Instant? = null
+
+    /**
+     * Empties the account's synced data, for every device of it; this device's own library is left to the caller,
+     * and its next sync sends what it holds then. Throws [AccountException].
+     */
+    suspend fun clearAccount(): Unit = throw AccountException(AccountProblem.NOT_SET_UP, "Accounts are not available")
+
+    /**
+     * Takes up the account cleared on another device ([AccountProblem.ACCOUNT_CLEARED]): the next sync sends all
+     * this device holds then, as to a new account. Throws [AccountException].
+     */
+    suspend fun rejoinClearedAccount(): Unit = throw AccountException(AccountProblem.NOT_SET_UP, "Accounts are not available")
 }
 
 enum class SignInProvider { GOOGLE, APPLE }

@@ -27,6 +27,7 @@ import com.idiomiko.sync.Info
 import com.idiomiko.sync.LoginRequest
 import com.idiomiko.sync.Me
 import com.idiomiko.sync.ProviderSignInRequest
+import com.idiomiko.sync.ClearResponse
 import com.idiomiko.sync.PullResponse
 import com.idiomiko.sync.PushRequest
 import com.idiomiko.sync.PushResponse
@@ -258,6 +259,9 @@ class AccountClient(
             timeout { requestTimeoutMillis = SYNC_TIMEOUT_MS; socketTimeoutMillis = SYNC_SOCKET_TIMEOUT_MS }
         }.bodyAsText())
 
+    override suspend fun clear(): ClearResponse = SyncJson.decodeFromString(ClearResponse.serializer(),
+        exchange(HttpMethod.Post, "/sync/clear", signedIn = true) {}.bodyAsText())
+
     private fun keep(tokens: Tokens) {
         // Another account's name and picture are not this one's.
         if (secure.get(key(USER)) != tokens.user.id) {
@@ -347,6 +351,7 @@ class AccountClient(
             ApiErrors.TOO_MANY_CODES -> AccountProblem.TOO_MANY_CODES
             ApiErrors.NOT_FOUND -> AccountProblem.NOT_FOUND
             ApiErrors.INVALID_REQUEST -> AccountProblem.INVALID
+            ApiErrors.ACCOUNT_CLEARED -> AccountProblem.ACCOUNT_CLEARED
             else -> when (response.status.value) {
                 401 -> AccountProblem.SIGNED_OUT
                 402 -> AccountProblem.SUBSCRIPTION_REQUIRED
