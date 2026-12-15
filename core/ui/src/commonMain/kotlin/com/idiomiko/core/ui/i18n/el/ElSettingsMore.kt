@@ -463,6 +463,8 @@ internal val elSettingsMore: Map<String, String> = mapOf(
     "See plans" to "Δείτε τα προγράμματα",
     // Sync given without paying (AccountScreen.kt)
     "Sync is included with this account at no cost." to "Ο συγχρονισμός περιλαμβάνεται δωρεάν σε αυτόν τον λογαριασμό.",
+    "Free forever." to "Δωρεάν για πάντα.",
+    "Renews on {0}." to "Ανανεώνεται στις {0}.",
     // Plans with their prices (PlansCard.kt)
     "Monthly" to "Μηνιαίο",
     "Yearly" to "Ετήσιο",

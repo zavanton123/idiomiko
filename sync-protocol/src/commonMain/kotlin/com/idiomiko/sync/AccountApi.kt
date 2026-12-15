@@ -91,6 +91,10 @@ data class Subscription(
     val manageUrl: String? = null,
     /** "monthly" or "yearly" for a subscription bought with one of those prices; null when free, unknown or not subscribed. */
     val plan: String? = null,
+    /** When it renews by itself; null when it is to end, or the service cannot tell. [activeUntil] may be some days later, for a late payment. */
+    val renewsAt: Long? = null,
+    /** Whether every renewal is free too, so there is no date to tell. */
+    val freeForever: Boolean = false,
 )
 
 @Serializable

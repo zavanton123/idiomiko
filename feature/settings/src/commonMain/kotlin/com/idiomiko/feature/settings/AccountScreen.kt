@@ -223,12 +223,14 @@ private fun storePeriod(productId: String): PlanPeriod? = when (productId) {
 }
 
 /**
- * Until when the account's subscription runs, renewing or ending then, or that the service gives the account
- * sync without one; null without a subscription or for one with no end.
+ * When the account's subscription renews, or until when it runs, or that it costs nothing: for good, or because the
+ * service gives the account sync without one; null without a subscription or for one with no date.
  */
 internal fun planText(state: AccountUiState): String? {
     val plan = state.account?.plan?.takeIf { it.active } ?: return null
     if (plan.source == FREE_SOURCE) return tr("Sync is included with this account at no cost.")
+    if (plan.freeForever) return tr("Free forever.")
+    plan.renewsAt?.let { return tr("Renews on {0}.", day(it)) }
     return plan.activeUntil?.let { tr("Sync is active until {0}.", day(it)) }
 }
 

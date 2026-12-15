@@ -463,6 +463,8 @@ internal val plSettingsMore: Map<String, String> = mapOf(
     "See plans" to "Zobacz plany",
     // Sync given without paying (AccountScreen.kt)
     "Sync is included with this account at no cost." to "Synchronizacja jest bezpłatnie dostępna na tym koncie.",
+    "Free forever." to "Bezpłatnie na zawsze.",
+    "Renews on {0}." to "Odnawia się {0}.",
     // Plans with their prices (PlansCard.kt)
     "Monthly" to "Miesięczny",
     "Yearly" to "Roczny",

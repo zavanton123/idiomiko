@@ -46,6 +46,10 @@ data class Plan(
     val manageUrl: String? = null,
     /** How often the subscription is paid for; null when sync is free for the account, not known, or not subscribed to. */
     val period: PlanPeriod? = null,
+    /** When it renews by itself; null when it is to end then, or that is not known. */
+    val renewsAt: Instant? = null,
+    /** Whether every renewal is free too. */
+    val freeForever: Boolean = false,
 )
 
 enum class PlanPeriod { MONTHLY, YEARLY }

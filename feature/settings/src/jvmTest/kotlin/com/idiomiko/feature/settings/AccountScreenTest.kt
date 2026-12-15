@@ -90,6 +90,8 @@ class AccountScreenTest {
         val source: String = "paddle",
         var period: PlanPeriod? = null,
         val webCheckout: WebCheckoutSetup? = null,
+        val renewsAt: Instant? = null,
+        val freeForever: Boolean = false,
     ) : AccountRepository {
         override suspend fun webCheckout() = webCheckout
         override val signedIn = MutableStateFlow<String?>(null)
@@ -98,7 +100,7 @@ class AccountScreenTest {
         var uploaded: ByteArray? = null
 
         private fun info() = AccountInfo(
-            "reader@example.com", confirmed, true, emptyList(), Plan(active, activeUntil.takeIf { active }, source.takeIf { active }, checkoutUrl, manageUrl, period.takeIf { active }), id = "u1",
+            "reader@example.com", confirmed, true, emptyList(), Plan(active, activeUntil.takeIf { active }, source.takeIf { active }, checkoutUrl, manageUrl, period.takeIf { active }, renewsAt, freeForever), id = "u1",
             picture = uploaded?.let { "u1" }, ownPicture = uploaded != null,
         )
         override suspend fun uploadPicture(image: ByteArray) { uploaded = image }
@@ -577,6 +579,29 @@ class AccountScreenTest {
         save("ACCOUNT_SCREENSHOT", "-plan-monthly")
         onNodeWithTag("account-plan-change").performClick()
         assertEquals(listOf("https://gumroad.com/subscriptions/s1/manage"), opened)
+    }
+
+    /** A membership free for good has no date, though the service keeps one for it. */
+    @Test
+    fun aSubscriptionFreeForeverSaysSoInsteadOfADate() = runDesktopComposeUiTest(width = 1400, height = 1400) {
+        val free = FakeAccounts(source = "gumroad", period = PlanPeriod.YEARLY, renewsAt = Instant.parse("2027-01-28T12:00:00Z"), freeForever = true)
+            .apply { signedIn.value = "reader@example.com"; confirmed = true }
+        show(free)
+        waitUntil(timeoutMillis = 5_000) { onAllNodesWithTag("account-plan").fetchSemanticsNodes().isNotEmpty() }
+        onNodeWithText("Free forever.").assertExists()
+        onNodeWithText("2027", substring = true).assertDoesNotExist()
+        save("ACCOUNT_SCREENSHOT", "-plan-free-forever")
+    }
+
+    /** One that renews says when, without the days the service allows for a late payment. */
+    @Test
+    fun aSubscriptionThatRenewsSaysWhen() = runDesktopComposeUiTest(width = 1400, height = 1400) {
+        val yearly = FakeAccounts(source = "gumroad", period = PlanPeriod.YEARLY, renewsAt = Instant.parse("2027-01-28T12:00:00Z"))
+            .apply { signedIn.value = "reader@example.com"; confirmed = true }
+        show(yearly)
+        waitUntil(timeoutMillis = 5_000) { onAllNodesWithTag("account-plan").fetchSemanticsNodes().isNotEmpty() }
+        onNodeWithText("Renews on 2027-01-28.").assertExists()
+        onNodeWithText("Sync is active until", substring = true).assertDoesNotExist()
     }
 
     /** A store build that does not sell in its store says a running subscription, without a way to change it; without one, no plan at all. */

@@ -463,6 +463,8 @@ internal val deSettingsMore: Map<String, String> = mapOf(
     "See plans" to "Tarife ansehen",
     // Sync given without paying (AccountScreen.kt)
     "Sync is included with this account at no cost." to "Die Synchronisierung ist bei diesem Konto kostenlos enthalten.",
+    "Free forever." to "Für immer kostenlos.",
+    "Renews on {0}." to "Verlängert sich am {0}.",
     // Plans with their prices (PlansCard.kt)
     "Monthly" to "Monatlich",
     "Yearly" to "Jährlich",

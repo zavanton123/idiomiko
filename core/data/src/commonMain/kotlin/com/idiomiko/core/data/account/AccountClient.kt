@@ -174,7 +174,10 @@ class AccountClient(
         val checkout = sub.checkoutUrl.takeIf { device().platform !in STORE_PLATFORMS }
         AccountInfo(
             me.email, me.emailVerified, me.hasPassword, me.providers,
-            Plan(sub.active, sub.activeUntil?.let(Instant::fromEpochMilliseconds), sub.source, checkout, sub.manageUrl, period(sub.plan)),
+            Plan(
+                sub.active, sub.activeUntil?.let(Instant::fromEpochMilliseconds), sub.source, checkout, sub.manageUrl, period(sub.plan),
+                sub.renewsAt?.let(Instant::fromEpochMilliseconds), sub.freeForever,
+            ),
             me.id, me.name, me.picture, me.ownPicture,
         )
     }

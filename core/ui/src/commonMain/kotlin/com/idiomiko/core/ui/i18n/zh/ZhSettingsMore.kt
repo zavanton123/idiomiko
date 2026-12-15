@@ -463,6 +463,8 @@ internal val zhSettingsMore: Map<String, String> = mapOf(
     "See plans" to "查看方案",
     // Sync given without paying (AccountScreen.kt)
     "Sync is included with this account at no cost." to "此账户可免费使用同步功能。",
+    "Free forever." to "永久免费。",
+    "Renews on {0}." to "将于 {0} 续订。",
     // Plans with their prices (PlansCard.kt)
     "Monthly" to "按月",
     "Yearly" to "按年",

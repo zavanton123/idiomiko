@@ -463,6 +463,8 @@ internal val ruSettingsMore: Map<String, String> = mapOf(
     "See plans" to "Посмотреть тарифы",
     // Sync given without paying (AccountScreen.kt)
     "Sync is included with this account at no cost." to "Синхронизация входит в этот аккаунт бесплатно.",
+    "Free forever." to "Бесплатно навсегда.",
+    "Renews on {0}." to "Продлится {0}.",
     // Plans with their prices (PlansCard.kt)
     "Monthly" to "На месяц",
     "Yearly" to "На год",
