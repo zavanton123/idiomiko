@@ -99,4 +99,5 @@ internal val ptPlaylists: Map<String, String> = mapOf(
     "Now playing" to "Reproduzindo agora",
     "Open the queue" to "Abrir a fila",
     "{0} tracks" to "{0} faixa|{0} faixas",
+    "{0} tracks removed" to "{0} faixa removida|{0} faixas removidas",
 )

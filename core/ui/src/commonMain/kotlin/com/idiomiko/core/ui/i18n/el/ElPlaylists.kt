@@ -99,4 +99,5 @@ internal val elPlaylists: Map<String, String> = mapOf(
     "Now playing" to "Παίζει τώρα",
     "Open the queue" to "Άνοιγμα της ουράς",
     "{0} tracks" to "{0} κομμάτι|{0} κομμάτια",
+    "{0} tracks removed" to "Αφαιρέθηκε {0} κομμάτι|Αφαιρέθηκαν {0} κομμάτια",
 )

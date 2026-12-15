@@ -10,6 +10,9 @@ kotlin {
         }
     }
     sourceSets {
+        commonMain.dependencies {
+            implementation(libs.compose.ui.backhandler)
+        }
         androidMain.dependencies {
             implementation(libs.androidx.media3.session)
             implementation(libs.androidx.activity.compose)

@@ -1,13 +1,12 @@
 package com.idiomiko.feature.playlists
 
-import com.idiomiko.core.ui.components.rememberTextPicture
-import com.idiomiko.core.ui.components.PictureCover
-import androidx.compose.foundation.interaction.MutableInteractionSource
-import androidx.compose.foundation.interaction.collectIsHoveredAsState
 import androidx.compose.foundation.LocalIndication
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
+import androidx.compose.foundation.combinedClickable
+import androidx.compose.foundation.interaction.MutableInteractionSource
+import androidx.compose.foundation.interaction.collectIsHoveredAsState
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -25,6 +24,7 @@ import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.material.icons.automirrored.filled.ArrowForward
 import androidx.compose.material.icons.filled.Add
+import androidx.compose.material.icons.filled.Delete
 import androidx.compose.material.icons.filled.Edit
 import androidx.compose.material.icons.filled.Warning
 import androidx.compose.material3.Icon
@@ -38,7 +38,9 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberUpdatedState
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
+import androidx.compose.ui.ExperimentalComposeUiApi
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.backhandler.BackHandler
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.draw.shadow
 import androidx.compose.ui.graphics.Color
@@ -48,6 +50,7 @@ import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
+import androidx.compose.ui.state.ToggleableState
 import androidx.compose.ui.text.AnnotatedString
 import androidx.compose.ui.text.buildAnnotatedString
 import androidx.compose.ui.text.style.TextOverflow
@@ -58,12 +61,15 @@ import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.idiomiko.core.domain.playlists.PlayerStatus
 import com.idiomiko.core.domain.playlists.Playlist
 import com.idiomiko.core.domain.playlists.PlaylistItem
+import com.idiomiko.core.ui.components.AppCheckbox
 import com.idiomiko.core.ui.components.AppDivider
 import com.idiomiko.core.ui.components.AppIconButton
 import com.idiomiko.core.ui.components.AppIcons
 import com.idiomiko.core.ui.components.AppMenuItem
 import com.idiomiko.core.ui.components.AppTopBar
+import com.idiomiko.core.ui.components.AppTriStateCheckbox
 import com.idiomiko.core.ui.components.BookCover
+import com.idiomiko.core.ui.components.ButtonTone
 import com.idiomiko.core.ui.components.EmptyState
 import com.idiomiko.core.ui.components.IconButtonSize
 import com.idiomiko.core.ui.components.IconButtonStyle
@@ -73,11 +79,19 @@ import com.idiomiko.core.ui.components.LoadingIndicator
 import com.idiomiko.core.ui.components.LocalWindowWidth
 import com.idiomiko.core.ui.components.NavSection
 import com.idiomiko.core.ui.components.OverflowMenu
+import com.idiomiko.core.ui.components.PhoneSelectionBar
+import com.idiomiko.core.ui.components.PictureCover
 import com.idiomiko.core.ui.components.PrimaryButton
+import com.idiomiko.core.ui.components.QuietButton
 import com.idiomiko.core.ui.components.ReorderableColumn
 import com.idiomiko.core.ui.components.ScrollColumn
 import com.idiomiko.core.ui.components.SecondaryButton
+import com.idiomiko.core.ui.components.SelectionAction
+import com.idiomiko.core.ui.components.ToastHost
+import com.idiomiko.core.ui.components.ToastState
 import com.idiomiko.core.ui.components.cardSurface
+import com.idiomiko.core.ui.components.rememberTextPicture
+import com.idiomiko.core.ui.components.rememberToastState
 import com.idiomiko.core.ui.i18n.tr
 import com.idiomiko.core.ui.i18n.trPlural
 import com.idiomiko.core.ui.navigation.Route
@@ -98,6 +112,7 @@ import org.koin.core.parameter.parametersOf
  * A playlist on a page of its own, as a phone or a window too narrow for the Playlists sidebar shows it: its covers
  * and progress, the way to go on, what is playing, and its texts to play from, move or take out.
  */
+@OptIn(ExperimentalComposeUiApi::class)
 @Composable
 fun PlaylistDetailScreen(
     playlistId: Long,
@@ -106,17 +121,35 @@ fun PlaylistDetailScreen(
     viewModel: PlaylistDetailViewModel = koinViewModel(key = "playlist-$playlistId") { parametersOf(playlistId) },
 ) {
     val state by viewModel.state.collectAsStateWithLifecycle()
+    // On a phone the tick boxes come with ticking, and Back ends it; a wider page always shows them.
+    val ticking = state.selecting && LocalWindowWidth.current.isCompact
+    BackHandler(enabled = ticking) { viewModel.clearSelection() }
+    val toast = rememberToastState()
     Scaffold(
         topBar = { AppTopBar(title = tr("Playlists"), onNavigate = onNavigate, section = NavSection.PLAYLISTS, onBack = onBack) },
+        bottomBar = {
+            if (ticking) PhoneSelectionBar(
+                state.selected.size,
+                all = state.selected.size == state.playlist?.items?.size,
+                onAll = viewModel::toggleAll,
+                onClear = viewModel::clearSelection,
+            ) {
+                SelectionAction(
+                    Icons.Default.Delete, tr("Remove from playlist"), viewModel::removeSelected, "remove-selected",
+                    enabled = state.selected.isNotEmpty(), tint = MaterialTheme.colorScheme.error,
+                )
+            }
+        },
         containerColor = MaterialTheme.colorScheme.surfaceContainerLow,
     ) { padding ->
         val playlist = state.playlist
         when {
             state.loading -> LoadingIndicator(Modifier.padding(padding))
             playlist == null -> EmptyState(tr("This playlist no longer exists."), Modifier.padding(padding).padding(AppSpacing.xxl))
-            else -> PlaylistPage(state, playlist, viewModel, onNavigate, onBack, Modifier.padding(padding))
+            else -> PlaylistPage(state, playlist, viewModel, onNavigate, onBack, toast, Modifier.padding(padding))
         }
     }
+    ToastHost(toast)
 }
 
 /** A playlist's own page: the header, the buttons, what is playing and the texts as one card of rows. */
@@ -127,12 +160,13 @@ internal fun PlaylistPage(
     viewModel: PlaylistDetailViewModel,
     onNavigate: (Route) -> Unit,
     onBack: () -> Unit,
+    toast: ToastState,
     modifier: Modifier = Modifier,
 ) {
     val colors = MaterialTheme.colorScheme
     val compact = LocalWindowWidth.current.isCompact
     var deleting by remember { mutableStateOf(false) }
-    CollectEvents(viewModel.events) { if (it is PlaylistDetailEvent.Deleted) onBack() }
+    PlaylistEvents(viewModel, toast, onDeleted = onBack)
     ScrollColumn(
         modifier.fillMaxSize(),
         contentModifier = Modifier.padding(horizontal = if (compact) AppSpacing.l else AppSpacing.xxxl, vertical = if (compact) AppSpacing.s else AppSpacing.xxl),
@@ -166,15 +200,19 @@ internal fun PlaylistPage(
                     style = IconButtonStyle.Outlined,
                     modifier = Modifier.testTag("shuffle-play"),
                 )
-                PlaylistMenu(playlist, onNavigate, onDelete = { deleting = true }, withEdit = true, style = IconButtonStyle.Outlined)
+                PlaylistMenu(
+                    playlist, onNavigate, onDelete = { deleting = true }, withEdit = true, style = IconButtonStyle.Outlined,
+                    onSelect = if (compact && !empty) ({ viewModel.startSelecting() }) else null,
+                )
             }
             if (state.isLoaded) NowPlayingStrip(state, compact = true, onOpen = { onNavigate(Route.Player) })
             if (empty) {
                 EmptyPlaylist(onAdd = { onNavigate(Route.AddToPlaylist(playlist.id)) })
             } else {
                 Column(Modifier.fillMaxWidth().cardSurface(AppShapes.large)) {
+                    if (!compact) TextsHeader(state, playlist, viewModel, Modifier.padding(start = AppSpacing.l, end = AppSpacing.l, top = AppSpacing.xs, bottom = AppSpacing.xs))
                     playlist.items.forEachIndexed { index, item ->
-                        if (index > 0) AppDivider(color = colors.outlineVariant.copy(alpha = AppAlpha.half))
+                        if (index > 0 || !compact) AppDivider(color = colors.outlineVariant.copy(alpha = AppAlpha.half))
                         PageTextRow(state, item, index, playlist.items.size, viewModel, onNavigate)
                     }
                 }
@@ -184,23 +222,81 @@ internal fun PlaylistPage(
     if (deleting) DeletePlaylistDialog(playlist, state.duration, onConfirm = { deleting = false; viewModel.delete() }, onDismiss = { deleting = false })
 }
 
-/** A text as a row of a playlist's own page: a tap plays from it, or holds it while it is the one playing. */
+/** Says in [toast] what was taken out, with the way to put it back, and tells [onDeleted] once the playlist is gone. */
+@Composable
+private fun PlaylistEvents(viewModel: PlaylistDetailViewModel, toast: ToastState, onDeleted: () -> Unit = {}) {
+    CollectEvents(viewModel.events) { event ->
+        when (event) {
+            PlaylistDetailEvent.Deleted -> onDeleted()
+            is PlaylistDetailEvent.Removed ->
+                toast.show(trPlural(event.items.size, "{0} track removed", "{0} tracks removed"), tr("Undo")) { viewModel.restore(event.items) }
+        }
+    }
+}
+
+/** Over the texts: a tick for all of them, and once any is ticked, how many are and taking them out. */
+@Composable
+private fun TextsHeader(state: PlaylistDetailUiState, playlist: Playlist, viewModel: PlaylistDetailViewModel, modifier: Modifier = Modifier) {
+    val count = state.selected.size
+    val total = playlist.items.size
+    Row(modifier.fillMaxWidth().heightIn(min = HEADER_ROW), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(AppSpacing.m)) {
+        AppTriStateCheckbox(
+            when (count) { 0 -> ToggleableState.Off; total -> ToggleableState.On; else -> ToggleableState.Indeterminate },
+            onClick = viewModel::toggleAll,
+            modifier = Modifier.size(TICK_BOX).semantics { contentDescription = tr("Select all") }.testTag("select-all"),
+        )
+        Text(
+            if (count == 0) tr("Texts") else tr("{0} of {1} selected", count, total),
+            Modifier.weight(1f).testTag("texts-title"),
+            style = AppText.sectionTitle,
+            maxLines = 1,
+            overflow = TextOverflow.Ellipsis,
+        )
+        if (count > 0) {
+            QuietButton(tr("Clear selection"), onClick = viewModel::clearSelection, modifier = Modifier.testTag("clear-selection"))
+            QuietButton(tr("Remove from playlist"), onClick = viewModel::removeSelected, tone = ButtonTone.Danger, modifier = Modifier.testTag("remove-selected"))
+        }
+    }
+}
+
+/** An item's tick box. */
+@Composable
+private fun ItemTick(item: PlaylistItem, state: PlaylistDetailUiState, viewModel: PlaylistDetailViewModel) {
+    AppCheckbox(
+        checked = item.id in state.selected,
+        onCheckedChange = { viewModel.toggle(item.id) },
+        modifier = Modifier.size(TICK_BOX).semantics { contentDescription = item.title }.testTag("tick-${item.id}"),
+    )
+}
+
+/**
+ * A text as a row of a playlist's own page: a tap plays from it, or holds it while it is the one playing. On a phone
+ * a long press starts ticking, and a tap ticks meanwhile; a wider page has its tick boxes always.
+ */
 @Composable
 private fun PageTextRow(state: PlaylistDetailUiState, item: PlaylistItem, index: Int, count: Int, viewModel: PlaylistDetailViewModel, onNavigate: (Route) -> Unit) {
     val colors = MaterialTheme.colorScheme
     val current = item.id == state.currentId
     val status = state.statusOf(item)
+    val compact = LocalWindowWidth.current.isCompact
+    val ticking = compact && state.selecting
     val interaction = remember { MutableInteractionSource() }
     val hovered by interaction.collectIsHoveredAsState()
     Row(
         Modifier.fillMaxWidth()
-            .background(rowHighlight(current, hovered))
-            .clickable(interaction, LocalIndication.current, onClickLabel = tr("Play")) { openInPlayer(state, item, viewModel, onNavigate) }
+            .background(if (item.id in state.selected) colors.primary.copy(alpha = AppAlpha.tint) else rowHighlight(current, hovered))
+            .combinedClickable(
+                interaction, LocalIndication.current,
+                onClickLabel = if (ticking) tr("Select") else tr("Play"),
+                onLongClickLabel = if (compact && !ticking) tr("Select") else null,
+                onLongClick = if (compact && !ticking) ({ viewModel.startSelecting(item.id) }) else null,
+            ) { if (ticking) viewModel.toggle(item.id) else openInPlayer(state, item, viewModel, onNavigate) }
             .padding(start = AppSpacing.l, end = AppSpacing.xs, top = AppSpacing.s + AppSpacing.xxs, bottom = AppSpacing.s + AppSpacing.xxs)
             .testTag("item-${item.id}"),
         verticalAlignment = Alignment.CenterVertically,
         horizontalArrangement = Arrangement.spacedBy(AppSpacing.m),
     ) {
+        if (ticking || !compact) ItemTick(item, state, viewModel)
         TextCover(item.bookId, item.title, PAGE_ROW_COVER)
         Column(Modifier.weight(1f)) {
             Text(item.title, style = AppText.labelStrong, maxLines = 2, overflow = TextOverflow.Ellipsis)
@@ -217,7 +313,8 @@ private fun PageTextRow(state: PlaylistDetailUiState, item: PlaylistItem, index:
                 )
             }
         }
-        ItemMenu(item, index, count, viewModel)
+        // Its own actions wait while texts are ticked for one on them all.
+        if (!ticking) ItemMenu(item, index, count, viewModel)
     }
 }
 
@@ -227,8 +324,9 @@ private fun PageTextRow(state: PlaylistDetailUiState, item: PlaylistItem, index:
  * fill [height], the room the pane has.
  */
 @Composable
-internal fun PlaylistPane(viewModel: PlaylistDetailViewModel, onNavigate: (Route) -> Unit, height: Dp = 0.dp) {
+internal fun PlaylistPane(viewModel: PlaylistDetailViewModel, onNavigate: (Route) -> Unit, toast: ToastState, height: Dp = 0.dp) {
     val state by viewModel.state.collectAsStateWithLifecycle()
+    PlaylistEvents(viewModel, toast)
     val playlist = state.playlist ?: return
     var deleting by remember(playlist.id) { mutableStateOf(false) }
     val density = LocalDensity.current
@@ -322,11 +420,12 @@ private fun openInPlayer(state: PlaylistDetailUiState, item: PlaylistItem, viewM
 
 /** The playlist's own menu: adding texts and deleting it, and changing its details where no Edit button shows. */
 @Composable
-private fun PlaylistMenu(playlist: Playlist, onNavigate: (Route) -> Unit, onDelete: () -> Unit, withEdit: Boolean, style: IconButtonStyle) {
+private fun PlaylistMenu(playlist: Playlist, onNavigate: (Route) -> Unit, onDelete: () -> Unit, withEdit: Boolean, style: IconButtonStyle, onSelect: (() -> Unit)? = null) {
     val colors = MaterialTheme.colorScheme
     OverflowMenu(tr("More actions"), buttonModifier = Modifier.testTag("playlist-actions"), icon = AppIcons.MoreHoriz, tint = colors.onSurfaceVariant, style = style) { close ->
         if (withEdit) AppMenuItem(text = { Text(tr("Edit details")) }, onClick = { close(); onNavigate(Route.EditPlaylist(playlist.id)) })
         AppMenuItem(text = { Text(tr("Add texts")) }, onClick = { close(); onNavigate(Route.AddToPlaylist(playlist.id)) })
+        if (onSelect != null) AppMenuItem(text = { Text(tr("Select")) }, onClick = { close(); onSelect() }, modifier = Modifier.testTag("select-texts"))
         // The main playlist is always there: it cannot be deleted.
         if (!playlist.main) AppMenuItem(text = { Text(tr("Delete playlist"), color = colors.error) }, onClick = { close(); onDelete() }, modifier = Modifier.testTag("delete-playlist"))
     }
@@ -381,9 +480,7 @@ private fun TextsCard(state: PlaylistDetailUiState, playlist: Playlist, viewMode
     val colors = MaterialTheme.colorScheme
     val line = colors.outlineVariant.copy(alpha = AppAlpha.half)
     Column(Modifier.fillMaxWidth().cardSurface(AppShapes.large).padding(vertical = AppSpacing.s)) {
-        Row(Modifier.fillMaxWidth().padding(horizontal = AppSpacing.xxl, vertical = AppSpacing.m), verticalAlignment = Alignment.CenterVertically) {
-            Text(tr("Texts"), Modifier.weight(1f), style = AppText.sectionTitle)
-        }
+        TextsHeader(state, playlist, viewModel, Modifier.padding(horizontal = AppSpacing.l))
         ReorderableColumn(playlist.items, key = { it.id }, onMove = { from, to -> viewModel.move(playlist.items[from].id, to) }) { item, index, handle, dragging ->
             AppDivider(color = line)
             TextRow(state, item, index, playlist.items.size, handle, dragging, viewModel, onNavigate)
@@ -420,13 +517,14 @@ private fun TextRow(
     Row(
         Modifier.fillMaxWidth()
             .then(if (dragging) Modifier.cardSurface(AppShapes.control, colors.surface) else Modifier)
-            .background(rowHighlight(current, hovered))
+            .background(if (item.id in state.selected) colors.primary.copy(alpha = AppAlpha.tint) else rowHighlight(current, hovered))
             .clickable(interaction, LocalIndication.current, onClickLabel = tr("Play")) { open() }
             .padding(start = AppSpacing.l, end = AppSpacing.l, top = AppSpacing.s + AppSpacing.xxs, bottom = AppSpacing.s + AppSpacing.xxs)
             .testTag("item-${item.id}"),
         verticalAlignment = Alignment.CenterVertically,
         horizontalArrangement = Arrangement.spacedBy(AppSpacing.m),
     ) {
+        ItemTick(item, state, viewModel)
         Icon(AppIcons.DragIndicator, contentDescription = tr("Drag to reorder"), tint = colors.outline, modifier = handle.padding(AppSpacing.xxs).size(AppSizes.iconSmall).testTag("drag-${item.id}"))
         val label = if (holds) tr("Pause") else tr("Play")
         Box(
@@ -503,6 +601,10 @@ private fun EmptyPlaylist(onAdd: () -> Unit, modifier: Modifier = Modifier) {
 }
 
 private val HEADER_MOSAIC = 132.dp
+/** A tick box's own size, its padding left to the row, and the least height of the line over the texts, which its buttons need. */
+private val TICK_BOX = 24.dp
+private val HEADER_ROW = 48.dp
+
 private val PAGE_MOSAIC = 96.dp
 private val ROW_COVER = 40.dp
 private val PAGE_ROW_COVER = 34.dp

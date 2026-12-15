@@ -99,4 +99,5 @@ internal val dePlaylists: Map<String, String> = mapOf(
     "Now playing" to "Läuft gerade",
     "Open the queue" to "Warteschlange öffnen",
     "{0} tracks" to "{0} Titel|{0} Titel",
+    "{0} tracks removed" to "{0} Titel entfernt|{0} Titel entfernt",
 )

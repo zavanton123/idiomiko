@@ -99,4 +99,5 @@ internal val frPlaylists: Map<String, String> = mapOf(
     "Now playing" to "En cours de lecture",
     "Open the queue" to "Ouvrir la file d'attente",
     "{0} tracks" to "{0} piste|{0} pistes",
+    "{0} tracks removed" to "{0} piste retirée|{0} pistes retirées",
 )

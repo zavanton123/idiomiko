@@ -99,4 +99,5 @@ internal val zhPlaylists: Map<String, String> = mapOf(
     "Now playing" to "正在播放",
     "Open the queue" to "打开队列",
     "{0} tracks" to "{0} 个曲目",
+    "{0} tracks removed" to "已移除 {0} 个曲目",
 )

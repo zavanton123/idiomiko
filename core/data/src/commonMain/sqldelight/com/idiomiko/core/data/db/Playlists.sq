@@ -113,6 +113,22 @@ INSERT OR IGNORE INTO playlist_items(playlist_id, book_id, position) VALUES (:pl
 deleteItem:
 DELETE FROM playlist_items WHERE id = :id;
 
+itemsById:
+SELECT * FROM playlist_items WHERE id IN :ids;
+
+deleteItems:
+DELETE FROM playlist_items WHERE id IN :ids;
+
+-- An item taken out put back as it was; one whose text was added again meanwhile stays as it is now.
+restoreItem:
+INSERT OR IGNORE INTO playlist_items(id, playlist_id, book_id, position, finished_at) VALUES (:id, :playlistId, :bookId, :position, :finishedAt);
+
+booksThere:
+SELECT id FROM books WHERE id IN :ids;
+
+playlistsThere:
+SELECT id FROM playlists WHERE id IN :ids;
+
 deleteBookFromPlaylist:
 DELETE FROM playlist_items WHERE playlist_id = :playlistId AND book_id = :bookId;
 

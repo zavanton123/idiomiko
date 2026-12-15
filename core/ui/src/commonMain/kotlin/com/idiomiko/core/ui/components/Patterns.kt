@@ -180,7 +180,7 @@ fun PhoneSelectionBar(count: Int, all: Boolean, onAll: () -> Unit, onClear: () -
             AppDivider()
             Row(Modifier.fillMaxWidth().padding(horizontal = AppSpacing.s, vertical = AppSpacing.xxs), verticalAlignment = Alignment.CenterVertically) {
                 AppTriStateCheckbox(
-                    if (all) ToggleableState.On else ToggleableState.Indeterminate,
+                    when { all -> ToggleableState.On; count > 0 -> ToggleableState.Indeterminate; else -> ToggleableState.Off },
                     onClick = onAll,
                     modifier = Modifier.semantics { contentDescription = tr("Select all") }.testTag("selection-all"),
                 )

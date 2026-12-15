@@ -17,6 +17,7 @@ import com.idiomiko.core.domain.playlists.PlaylistItem
 import com.idiomiko.core.domain.playlists.PlaylistRepository
 import com.idiomiko.core.domain.playlists.PlaylistText
 import com.idiomiko.core.domain.playlists.PlaylistTextKind
+import com.idiomiko.core.domain.playlists.RemovedItem
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.combine
 import kotlinx.coroutines.flow.emitAll
@@ -136,6 +137,29 @@ class PlaylistRepositoryImpl(private val provider: DatabaseProvider) : PlaylistR
         withContext(databaseDispatcher) { db().playlistsQueries.deleteItem(itemId) }
     }
 
+    // In one transaction, so the player follows one change and goes on with a text that stays.
+    override suspend fun removeItems(itemIds: Collection<Long>): List<RemovedItem> = withContext(databaseDispatcher) {
+        val q = db().playlistsQueries
+        q.transactionWithResult {
+            itemIds.distinct().chunked(MAX_ARGUMENTS).flatMap { ids ->
+                q.itemsById(ids).awaitAsList().map { RemovedItem(it.id, it.playlist_id, it.book_id, it.position, it.finished_at) }.also { q.deleteItems(ids) }
+            }
+        }
+    }
+
+    override suspend fun restoreItems(items: List<RemovedItem>) {
+        withContext(databaseDispatcher) {
+            val q = db().playlistsQueries
+            q.transaction {
+                val playlists = q.playlistsThere(items.map { it.playlistId }.distinct()).awaitAsList().toSet()
+                for (some in items.filter { it.playlistId in playlists }.chunked(MAX_ARGUMENTS)) {
+                    val books = q.booksThere(some.map { it.bookId }).awaitAsList().toSet()
+                    for (item in some) if (item.bookId in books) q.restoreItem(item.id, item.playlistId, item.bookId, item.place, item.finishedAt)
+                }
+            }
+        }
+    }
+
     override suspend fun removeBook(playlistId: Long, bookId: Long) {
         withContext(databaseDispatcher) { db().playlistsQueries.deleteBookFromPlaylist(playlistId, bookId) }
     }
@@ -178,6 +202,9 @@ class PlaylistRepositoryImpl(private val provider: DatabaseProvider) : PlaylistR
         }
     }
 }
+
+/** The most ids a query is given at once: older Android SQLite takes 999 arguments. */
+private const val MAX_ARGUMENTS = 500
 
 /** The start of the key a language's main playlist is known by on every device. */
 const val MAIN_KEY_PREFIX = "main:"

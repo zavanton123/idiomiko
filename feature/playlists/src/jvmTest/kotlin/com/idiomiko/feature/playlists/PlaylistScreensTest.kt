@@ -14,6 +14,10 @@ import androidx.compose.ui.test.ExperimentalTestApi
 import androidx.compose.ui.test.assertIsDisplayed
 import androidx.compose.ui.test.assertIsNotEnabled
 import androidx.compose.ui.test.assertIsSelected
+import androidx.compose.ui.test.assertIsOff
+import androidx.compose.ui.test.assertIsOn
+import androidx.compose.ui.test.assertTextEquals
+import androidx.compose.ui.test.longClick
 import androidx.compose.ui.test.assertTextContains
 import androidx.compose.ui.test.hasTestTag
 import androidx.compose.ui.test.hasText
@@ -243,6 +247,85 @@ class PlaylistScreensTest {
         }
         waitUntil(timeoutMillis = 5_000) { order(morning).last() != items[4] }
         assertNotEquals(items[4], order(morning).last())
+    }
+
+    private fun items(playlist: Long) = runBlocking { data.service.playlist(playlist)!!.items }
+
+    /** On a wide page each text has a tick box; the ticked ones go together, and Undo puts them back where they were. */
+    @Test
+    fun severalTextsAreTakenOutTogetherAndPutBack() = runDesktopComposeUiTest(width = 1600, height = 1100) {
+        val (morning) = library()
+        val before = items(morning)
+        page(data.playlists())
+        waitUntil(timeoutMillis = 10_000) { shown("item-${before[0].id}") }
+        before.forEach { onNodeWithTag("tick-${it.id}").assertIsOff() }
+        onNodeWithTag("texts-title").assertTextEquals("Texts")
+        onNodeWithTag("remove-selected").assertDoesNotExist()
+
+        onNodeWithTag("tick-${before[1].id}").performClick()
+        onNodeWithTag("tick-${before[3].id}").performClick()
+        waitUntil(timeoutMillis = 5_000) { shown("remove-selected") }
+        onNodeWithTag("texts-title").assertTextEquals("2 of 5 selected")
+        screenshot("playlist-ticked")
+        val top = onNodeWithTag("playlist-header").getBoundsInRoot().top
+        onNodeWithTag("remove-selected").performClick()
+        waitUntil(timeoutMillis = 5_000) { items(morning).size == 3 }
+        assertEquals(listOf(before[0], before[2], before[4]), items(morning))
+        onNodeWithText("2 tracks removed").assertExists()
+        waitUntil(timeoutMillis = 5_000) { !shown("remove-selected") }
+        screenshot("playlist-removed")
+        assertEquals(top, onNodeWithTag("playlist-header").getBoundsInRoot().top, "the message moves nothing")
+
+        onNodeWithText("Undo").performClick()
+        waitUntil(timeoutMillis = 5_000) { items(morning).size == 5 }
+        assertEquals(before, items(morning), "in the same places, and heard as before")
+
+        // All of them at once, and none.
+        onNodeWithTag("select-all").performClick()
+        waitUntil(timeoutMillis = 5_000) { shown("remove-selected") }
+        onNodeWithTag("texts-title").assertTextEquals("5 of 5 selected")
+        onNodeWithTag("clear-selection").performClick()
+        waitUntil(timeoutMillis = 5_000) { !shown("remove-selected") }
+        before.forEach { onNodeWithTag("tick-${it.id}").assertIsOff() }
+    }
+
+    /** On a phone a long press starts ticking: taps tick then instead of playing, until Back, the cross, or taking them out. */
+    @Test
+    fun onAPhoneALongPressStartsTicking() = runDesktopComposeUiTest(width = 400, height = 1200) {
+        val (morning) = library()
+        val before = items(morning)
+        val visited = mutableListOf<Route>()
+        val viewModel = data.detail(morning)
+        page(data.playlists()) { PlaylistDetailScreen(morning, onNavigate = { visited += it }, onBack = {}, viewModel = viewModel) }
+        waitUntil(timeoutMillis = 10_000) { shown("item-${before[0].id}") }
+        onNodeWithTag("tick-${before[0].id}").assertDoesNotExist()
+
+        onNodeWithTag("item-${before[0].id}").performTouchInput { longClick() }
+        waitUntil(timeoutMillis = 5_000) { shown("phone-selection-bar") }
+        onNodeWithTag("tick-${before[0].id}").assertIsOn()
+        onNodeWithTag("item-menu-${before[0].id}").assertDoesNotExist()
+        onNodeWithTag("item-${before[2].id}").performClick()
+        waitUntil(timeoutMillis = 5_000) { viewModel.state.value.selected.size == 2 }
+        onNodeWithText("2 selected").assertExists()
+        assertEquals(emptyList(), visited, "a tap ticks and plays nothing")
+        screenshot("playlist-phone-ticked")
+        onNodeWithTag("remove-selected").performClick()
+        waitUntil(timeoutMillis = 5_000) { items(morning).size == 3 && !shown("phone-selection-bar") }
+        onNodeWithText("Undo").performClick()
+        waitUntil(timeoutMillis = 5_000) { items(morning) == before }
+
+        // From the playlist's menu too, with nothing ticked yet.
+        onNodeWithTag("playlist-actions").performClick()
+        onNodeWithTag("select-texts").performClick()
+        waitUntil(timeoutMillis = 5_000) { shown("phone-selection-bar") }
+        onNodeWithText("0 selected").assertExists()
+        onNodeWithTag("item-${before[1].id}").performClick()
+        waitUntil(timeoutMillis = 5_000) { viewModel.state.value.selected.size == 1 }
+        // The last one unticked, ticking is over and a tap plays again.
+        onNodeWithTag("item-${before[1].id}").performClick()
+        waitUntil(timeoutMillis = 5_000) { !shown("phone-selection-bar") }
+        onNodeWithTag("item-${before[1].id}").performClick()
+        waitUntil(timeoutMillis = 5_000) { visited == listOf<Route>(Route.Player) }
     }
 
     @Test

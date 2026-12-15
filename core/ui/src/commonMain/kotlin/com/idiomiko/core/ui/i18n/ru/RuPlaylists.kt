@@ -99,4 +99,5 @@ internal val ruPlaylists: Map<String, String> = mapOf(
     "Now playing" to "Сейчас звучит",
     "Open the queue" to "Открыть очередь",
     "{0} tracks" to "{0} трек|{0} трека|{0} треков",
+    "{0} tracks removed" to "Удалён {0} трек|Удалено {0} трека|Удалено {0} треков",
 )

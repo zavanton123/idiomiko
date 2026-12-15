@@ -100,6 +100,11 @@ class PlaylistService(
 
     suspend fun remove(itemId: Long) = repository.removeItem(itemId)
 
+    /** Takes several items out of their playlist at once, giving them to [restore]. */
+    suspend fun remove(itemIds: Collection<Long>): List<RemovedItem> = repository.removeItems(itemIds)
+
+    suspend fun restore(items: List<RemovedItem>) = repository.restoreItems(items)
+
     /** The text with [bookId] as something to add: its lesson when it was made from one, so it is offered with its course. */
     suspend fun sourceFor(bookId: Long): PlaylistSource =
         courses.lessonReading(bookId)?.let { PlaylistSource.Lesson(it.course.id, it.lesson.id) } ?: PlaylistSource.Text(bookId)

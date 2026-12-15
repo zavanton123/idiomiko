@@ -99,4 +99,5 @@ internal val esPlaylists: Map<String, String> = mapOf(
     "Now playing" to "Reproduciendo ahora",
     "Open the queue" to "Abrir la cola",
     "{0} tracks" to "{0} pista|{0} pistas",
+    "{0} tracks removed" to "{0} pista quitada|{0} pistas quitadas",
 )

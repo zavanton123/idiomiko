@@ -19,6 +19,9 @@ data class PlaylistItem(
     val finished: Boolean,
 )
 
+/** An item taken out of its playlist, with its place in it and when it was listened to the end, to put it back. */
+data class RemovedItem(val id: Long, val playlistId: Long, val bookId: Long, val place: Long, val finishedAt: Long?)
+
 /** Where listening got to in a playlist: the item, its page (from 1) and the spoken sentence on the page (from 0). */
 data class ListeningPosition(val itemId: Long, val page: Int, val sentence: Int)
 
@@ -76,6 +79,12 @@ interface PlaylistRepository {
     /** Adds the books after the playlist's last item, in order, leaving out those already in it. */
     suspend fun addBooks(playlistId: Long, bookIds: List<Long>)
     suspend fun removeItem(itemId: Long)
+
+    /** Takes the items out at once, and gives them as they were, for [restoreItems]. */
+    suspend fun removeItems(itemIds: Collection<Long>): List<RemovedItem>
+
+    /** Puts items taken out back where they were; one whose text or playlist is gone meanwhile stays out. */
+    suspend fun restoreItems(items: List<RemovedItem>)
     suspend fun removeBook(playlistId: Long, bookId: Long)
 
     /** Puts the playlist's items in the order of [itemIds]; items not named keep their places after them. */

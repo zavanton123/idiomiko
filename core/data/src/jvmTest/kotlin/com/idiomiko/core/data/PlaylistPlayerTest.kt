@@ -529,6 +529,27 @@ class PlaylistPlayerTest {
         until("the unload") { player.state.value.status == PlayerStatus.IDLE && player.state.value.playlist == null }
     }
 
+    /** Several taken out at once, the one being heard and the one after it among them: listening goes on with the first that stays. */
+    @Test
+    fun takingOutSeveralGoesOnWithTheNextThatStays() {
+        val setup = setUp()
+        val third = runBlocking {
+            val third = bookService.create(BookDraft(languageId = setup.language, title = "Terceiro", text = "Sete oito."))
+            service.add(setup.playlist, listOf(PlaylistSource.Text(third)))
+            third
+        }
+        player.play(setup.playlist)
+        hear("Um dois.")
+        val items = runBlocking { service.playlist(setup.playlist)!!.items }
+        val removed = runBlocking { service.remove(items.take(2).map { it.id }) }
+        until("the third text") { output.heard.lastOrNull() == "Sete oito." }
+        assertTrue(output.heard.none { it == "Quatro cinco." }, "the second, gone as well, is not started: ${output.heard}")
+
+        // Put back, they are where they were; one whose text was deleted meanwhile stays out.
+        runBlocking { bookService.delete(setup.books[1]); service.restore(removed) }
+        assertEquals(listOf(setup.books[0], third), runBlocking { service.playlist(setup.playlist)!!.items.map { it.bookId } })
+    }
+
     @Test
     fun aTextWithNothingToReadCanBeTakenOutOfThePlaylist() {
         val setup = setUp()

@@ -65,6 +65,9 @@ import com.idiomiko.core.ui.components.ScrollColumn
 import com.idiomiko.core.ui.components.SearchField
 import com.idiomiko.core.ui.components.SecondaryButton
 import com.idiomiko.core.ui.components.cardSurface
+import com.idiomiko.core.ui.components.ToastHost
+import com.idiomiko.core.ui.components.ToastState
+import com.idiomiko.core.ui.components.rememberToastState
 import com.idiomiko.core.ui.i18n.tr
 import com.idiomiko.core.ui.i18n.trPlural
 import com.idiomiko.core.ui.navigation.Route
@@ -115,6 +118,7 @@ fun PlaylistsScreen(
     val state by viewModel.state.collectAsStateWithLifecycle()
     val width = LocalWindowWidth.current
     var creating by remember { mutableStateOf(false) }
+    val toast = rememberToastState()
     LaunchedEffect(selectId) { selectId?.let(viewModel::select) }
     Scaffold(
         topBar = {
@@ -123,8 +127,9 @@ fun PlaylistsScreen(
         containerColor = MaterialTheme.colorScheme.surfaceContainerLow,
     ) { padding ->
         if (state.loading) LoadingIndicator(Modifier.padding(padding))
-        else PlaylistsContent(state, viewModel, onNavigate, onCreate = { creating = true }, detail, Modifier.padding(padding))
+        else PlaylistsContent(state, viewModel, onNavigate, onCreate = { creating = true }, detail, toast, Modifier.padding(padding))
     }
+    ToastHost(toast)
     // A new playlist opens to be filled: beside the list on a wide window, on its own page otherwise.
     if (creating) {
         NewPlaylistDialog(bookId = null, onCreated = { id, _ ->
@@ -142,6 +147,7 @@ internal fun PlaylistsContent(
     onNavigate: (Route) -> Unit,
     onCreate: () -> Unit,
     detail: @Composable (Long) -> PlaylistDetailViewModel,
+    toast: ToastState,
     modifier: Modifier = Modifier,
 ) {
     val width = LocalWindowWidth.current
@@ -158,7 +164,7 @@ internal fun PlaylistsContent(
                     contentModifier = Modifier.padding(start = AppSpacing.pane, end = AppSpacing.pane, top = AppSpacing.pane, bottom = AppSpacing.pane),
                     verticalArrangement = Arrangement.spacedBy(AppSpacing.pane),
                 ) {
-                    if (selected != null) PlaylistPane(detail(selected.playlist.id), onNavigate, room)
+                    if (selected != null) PlaylistPane(detail(selected.playlist.id), onNavigate, toast, room)
                 }
             }
         }

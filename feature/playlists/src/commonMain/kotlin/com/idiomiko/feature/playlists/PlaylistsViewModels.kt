@@ -13,6 +13,7 @@ import com.idiomiko.core.domain.playlists.PlaylistPlayer
 import com.idiomiko.core.domain.playlists.PlaylistService
 import com.idiomiko.core.domain.playlists.PlaylistSource
 import com.idiomiko.core.domain.playlists.PlaylistTextKind
+import com.idiomiko.core.domain.playlists.RemovedItem
 import com.idiomiko.core.domain.playlists.PlayerState
 import com.idiomiko.core.domain.playlists.ListeningTime
 import com.idiomiko.core.domain.service.BookStatsService
@@ -152,6 +153,10 @@ data class PlaylistDetailUiState(
     val courses: Map<Long, String> = emptyMap(),
     val player: PlayerState = PlayerState(),
     val error: String? = null,
+    /** The ticked items, to take out together; only those still in the playlist. */
+    val selected: Set<Long> = emptySet(),
+    /** Ticking is under way on a phone, which shows the tick boxes only then. */
+    val selecting: Boolean = false,
 ) {
     /** Whether the player has this playlist loaded. */
     val isLoaded: Boolean get() = player.isLoaded && player.playlist?.id == playlist?.id
@@ -192,6 +197,8 @@ sealed interface ItemStatus {
 
 sealed interface PlaylistDetailEvent {
     data object Deleted : PlaylistDetailEvent
+    /** [items] were taken out, which can be undone. */
+    data class Removed(val items: List<RemovedItem>) : PlaylistDetailEvent
 }
 
 /** One playlist with its texts, to play, reorder and change. */
@@ -205,6 +212,7 @@ class PlaylistDetailViewModel(
 ) : ViewModel() {
     val events = UiEvents<PlaylistDetailEvent>()
     private val error = MutableStateFlow<String?>(null)
+    private val selection = MutableStateFlow(Selection())
     private val playlist = service.observePlaylist(playlistId)
 
     /** The known share of each of the playlist's texts, counted once for each text it gets. */
@@ -222,8 +230,8 @@ class PlaylistDetailViewModel(
         player.state,
         combine(time.changes, settings.settings.map { it.playlistSpeed }.distinctUntilChanged()) { _, _ -> },
         combine(known, courses) { k, c -> k to c },
-        error,
-    ) { playlist, playing, _, (known, courses), error ->
+        combine(error, selection) { e, s -> e to s },
+    ) { playlist, playing, _, (known, courses), (error, selection) ->
         val code = playlist?.let { service.languageCode(it.languageId) }
         val items = playlist?.items.orEmpty()
         PlaylistDetailUiState(
@@ -236,6 +244,8 @@ class PlaylistDetailViewModel(
             courses = items.mapNotNull { item -> courses[item.bookId]?.let { item.id to it } }.toMap(),
             player = playing,
             error = error,
+            selected = items.map { it.id }.filter { it in selection.ids }.toSet(),
+            selecting = selection.on && items.isNotEmpty(),
         )
     }.stateIn(viewModelScope, SharingStarted.WhileSubscribed(5_000), PlaylistDetailUiState())
 
@@ -248,7 +258,38 @@ class PlaylistDetailViewModel(
 
     fun reorder(itemIds: List<Long>) = change { service.reorder(playlistId, itemIds) }
 
-    fun remove(itemId: Long) = change { service.remove(itemId) }
+    fun remove(itemId: Long) = remove(setOf(itemId))
+
+    fun removeSelected() = remove(state.value.selected)
+
+    private fun remove(itemIds: Set<Long>) = change {
+        val removed = service.remove(itemIds)
+        selection.update { if ((it.ids - itemIds).isEmpty()) Selection() else it.copy(ids = it.ids - itemIds) }
+        if (removed.isNotEmpty()) events.send(PlaylistDetailEvent.Removed(removed))
+    }
+
+    fun restore(items: List<RemovedItem>) = change { service.restore(items) }
+
+    /** Ticking starts, with [itemId] ticked when given. */
+    fun startSelecting(itemId: Long? = null) = selection.update { Selection(on = true, ids = it.ids + setOfNotNull(itemId)) }
+
+    /** Ticks or unticks the item; with the last one unticked, ticking is over. */
+    fun toggle(itemId: Long) = selection.update {
+        val ids = if (itemId in it.ids) it.ids - itemId else it.ids + itemId
+        if (ids.isEmpty()) Selection() else it.copy(ids = ids)
+    }
+
+    /** Ticks every item, or none when all are ticked already. */
+    fun toggleAll() {
+        val all = state.value.playlist?.items.orEmpty().map { it.id }.toSet()
+        selection.update { if (state.value.selected == all) it.copy(ids = emptySet()) else it.copy(ids = all) }
+    }
+
+    fun clearSelection() {
+        selection.value = Selection()
+    }
+
+    private data class Selection(val on: Boolean = false, val ids: Set<Long> = emptySet())
 
     fun delete() = change {
         service.delete(playlistId)
