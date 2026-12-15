@@ -132,6 +132,7 @@ The tag of a published GitHub release says who gets it (`.github/scripts/release
 | Firebase App Distribution | yes | yes | |
 | TestFlight's public link | yes | yes | |
 | App Store, once approved | | yes | |
+| Google Play's open testing | yes | | |
 | Google Play, to every user | | yes | |
 | Desktop apps, web app, the website, desktop updates | | yes | |
 
@@ -152,8 +153,11 @@ into a release by unticking its pre-release mark: that builds nothing. The store
   is older. When Apple announces a newer minimum (App Store Connect mails ITMS-90725), raise both lines there.
 - On iOS every beta of 0.37.0 is version 0.37.0 with a higher build number, as Apple allows numbers only. Outside
   testers get a build after Apple's beta review.
-- Google Play needs the `PLAY_SERVICE_ACCOUNT` secret: the JSON key of a Google Cloud service account invited to the
-  Play Console with the right to release to production. Without it the job only warns.
+- Google Play publishes with the `PLAY_SERVICE_ACCOUNT` secret: the JSON key of the service account `play-publisher`,
+  which the Play Console lets release this app and nothing else. Testers join by
+  <https://play.google.com/apps/testing/com.idiomiko>. Google reviews betas too.
+- To rehearse it, run the Release workflow by hand with an existing tag, **dry run** and **play** ticked: Google Play
+  checks the upload as it would a real one, and nothing is published.
 - The tag gives the version: `v0.1.0` produces `Idiomiko-0.1.0.apk` with the workflow
   run number as the Android version code. macOS installers need a major version of at least
   1, so tags below `1.0.0` are packaged as `1.0.0` inside the DMG; the file name keeps the

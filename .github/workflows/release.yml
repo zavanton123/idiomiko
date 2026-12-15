@@ -9,11 +9,11 @@ on:
         description: Release tag to build and attach artifacts to (for example v0.1.0)
         required: true
       dry_run:
-        description: Build everything but attach nothing (to try a change to this workflow)
+        description: Build everything but attach and publish nothing (to try a change to this workflow)
         type: boolean
         default: false
       play:
-        description: Also publish the App Bundle on Google Play (publishing a release does it by itself)
+        description: Also publish the App Bundle on Google Play (publishing a release does it by itself); in a dry run, only have Google check it
         type: boolean
         default: false
 
@@ -37,7 +37,7 @@ env:
 
 # What is published is told by the tag (release_kind.sh). A release (vX.Y.Z) is built for every platform and goes to
 # Google Play. A beta (vX.Y.Z-beta.1) is for testers: only the Android app is built, for Firebase App Distribution
-# (appstore.yml sends the iPhone app to TestFlight). Data releases (courses-v1, freedict-v1, ...) only carry data files.
+# and Google Play's open testing (appstore.yml sends the iPhone app to TestFlight). Data releases (courses-v1, freedict-v1, ...) only carry data files.
 # The last two hand the "latest" mark back to the newest release, which the app's updates and the README link to.
 jobs:
   kind:
@@ -127,12 +127,12 @@ jobs:
             Idiomiko-*.apk --app "${{ vars.FIREBASE_ANDROID_APP_ID }}" --groups testers \
             --release-notes "Idiomiko ${RELEASE_TAG#v}"
 
-  # Every user gets the release at once, as soon as Google has reviewed it. A job of its own, so the Play key meets no
-  # build code. Until the PLAY_SERVICE_ACCOUNT secret is set it does nothing.
+  # Every user gets a release at once, and the open testers a beta, as soon as Google has reviewed it. A job of its own,
+  # so the Play key meets no build code. Without the PLAY_SERVICE_ACCOUNT secret it does nothing.
   play:
     name: Google Play
     needs: [kind, android]
-    if: ${{ needs.kind.outputs.kind == 'release' && !inputs.dry_run && (github.event_name == 'release' || inputs.play) }}
+    if: ${{ needs.kind.outputs.kind != 'data' && (github.event_name == 'release' || inputs.play) }}
     runs-on: ubuntu-latest
     env:
       PLAY_SERVICE_ACCOUNT: ${{ secrets.PLAY_SERVICE_ACCOUNT }}
@@ -150,6 +150,8 @@ jobs:
         if: ${{ env.PLAY_SERVICE_ACCOUNT != '' }}
         env:
           GH_TOKEN: ${{ github.token }}
+          KIND: ${{ needs.kind.outputs.kind }}
+          DRY_RUN: ${{ inputs.dry_run && '1' || '' }}
         run: |
           gh release view "$RELEASE_TAG" --repo "$GITHUB_REPOSITORY" --json body -q .body > "$RUNNER_TEMP/notes.md"
           VERSION="${RELEASE_TAG#v}" NOTES_FILE="$RUNNER_TEMP/notes.md" \
