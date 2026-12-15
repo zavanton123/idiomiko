@@ -188,14 +188,12 @@ class SyncEngine(
 
         // The texts, packs, settings and removals of languages are few, and applied together at the end.
         val last = withContext(databaseDispatcher) { q.incomingFrom(BOOK_RANK).awaitAsList() }.map(::decoded)
-        val total = withContext(databaseDispatcher) { q.incomingCount().awaitAsOne() }.toInt()
+        val total = withContext(databaseDispatcher) { q.incomingCount(PARENTS).awaitAsOne() }.toInt()
         progress(SyncProgress(SyncPhase.APPLYING, 0, total))
         val have = withContext(databaseDispatcher) { q.languageNames().awaitAsList().mapNotNull { LanguageCodes.codeFor(it.name) }.toSet() }
         val wanted = withContext(databaseDispatcher) { q.incomingLanguages().awaitAsList().filterNotNull() } +
             last.filter { it.kind == SyncKinds.SETTING && it.key == SyncedSettings.MY_LANGUAGES }.flatMap { codes(it.data?.string("value")) }
         for (code in wanted.toSet() - have) addLanguage(code)
-        val packsApplied = applyPacks(db, last, installed, device)
-        openLessons(db, last)
 
         // The vocabulary a chunk at a time, each in a transaction of its own, which the screens' reading waits for no
         // longer than that: what a chunk applied leaves the kept records with it, so a sync stopped in between goes on.
@@ -223,7 +221,7 @@ class SyncEngine(
                         }
                         val end = rows.last()
                         q.dropIncomingUpTo(BOOK_RANK, end.rank, end.id)
-                        rows.size to done.changed
+                        rows.count { it.rank != rankOf(PARENTS) } to done.changed
                     }
                 }
             } ?: break
@@ -232,6 +230,11 @@ class SyncEngine(
             changed += chunk.second
             progress(SyncProgress(SyncPhase.APPLYING, applied, total))
         }
+
+        // After the words, which are many but soon in: packs are downloaded, and the lessons read elsewhere made from
+        // them, which takes minutes on a phone. Both come before the texts and reading, which need them.
+        val packsApplied = applyPacks(db, last, installed, device, progress)
+        openLessons(db, last, progress)
         changed += withContext(databaseDispatcher) {
             db.transactionWithResult<Int> {
                 if (q.changedHereSince(checkedAt - 1).awaitAsOne()) writer.reload()
@@ -386,7 +389,7 @@ class SyncEngine(
      * reading of their texts: the pack of a lesson or pack book read there and missing here is
      * installed too, unless it was removed on purpose. A pack that fails to download waits.
      */
-    private suspend fun applyPacks(db: IdiomikoDatabase, records: List<SyncRecord>, installed: Set<String>?, device: String): PacksApplied {
+    private suspend fun applyPacks(db: IdiomikoDatabase, records: List<SyncRecord>, installed: Set<String>?, device: String, progress: (SyncProgress) -> Unit): PacksApplied {
         val choices = packs
         val installer = installer
         // Without knowing what is here, nothing is downloaded over it: the records wait.
@@ -394,16 +397,24 @@ class SyncEngine(
         val mine = choices.choices().associateBy { it.pack }
         var changed = 0
         val waiting = mutableListOf<SyncRecord>()
-        val decided = mutableSetOf<String>()
-        for (remote in records.filter { it.kind == SyncKinds.PACK }) {
-            decided += remote.key
+        val asked = records.filter { it.kind == SyncKinds.PACK }.map { remote ->
             val local = mine[remote.key]?.record(device)
-            val merged = if (local == null) remote else SyncMerge.merge(local, remote)
+            Triple(remote, local, if (local == null) remote else SyncMerge.merge(local, remote))
+        }
+        val removed = mine.values.filter { !it.installed }.map { it.pack }.toSet()
+        val ofTexts = textPacksMissing(db, records) - installed - asked.map { it.first.key }.toSet() - removed
+        val downloads = asked.count { (remote, _, merged) -> !merged.deleted && remote.key !in installed } + ofTexts.size
+        var downloading = 0
+        suspend fun install(pack: String): Boolean {
+            progress(SyncProgress(SyncPhase.DOWNLOADING_PACKS, ++downloading, downloads))
+            return installer.install(pack)
+        }
+        for ((remote, local, merged) in asked) {
             val news = local == null || merged.updatedAt != local.updatedAt || merged.deleted != local.deleted
             val here = remote.key in installed
             val acted = if ((!merged.deleted && !here) || (merged.deleted && here && news)) {
                 val done = quietly {
-                    if (!merged.deleted) installer.install(remote.key) else {
+                    if (!merged.deleted) install(remote.key) else {
                         installer.remove(remote.key)
                         true
                     }
@@ -418,10 +429,7 @@ class SyncEngine(
             // Installing and removing note the choice as made now: it keeps the time it was made at.
             if (news || acted) choices.take(PackChoice(remote.key, !merged.deleted, merged.updatedAt))
         }
-        val removed = mine.values.filter { !it.installed }.map { it.pack }.toSet()
-        for (pack in textPacksMissing(db, records) - installed - decided - removed) {
-            if (quietly { installer.install(pack) } == true) changed++
-        }
+        for (pack in ofTexts) if (quietly { install(pack) } == true) changed++
         return PacksApplied(changed, waiting)
     }
 
@@ -448,13 +456,16 @@ class SyncEngine(
     }
 
     /** Makes the texts of the lessons [records] read that this device has but never opened. */
-    private suspend fun openLessons(db: IdiomikoDatabase, records: List<SyncRecord>) {
+    private suspend fun openLessons(db: IdiomikoDatabase, records: List<SyncRecord>, progress: (SyncProgress) -> Unit) {
         val lessons = records.filter { !it.deleted }.flatMap(::textKeysOf).filter { it.startsWith("lesson:") }.map { it.removePrefix("lesson:") }.toSet()
-        for (lessonId in lessons) {
-            val course = withContext(databaseDispatcher) {
+        val unopened = withContext(databaseDispatcher) {
+            lessons.mapNotNull { lessonId ->
                 if (db.syncBooksQueries.bookOfLesson(lessonId, ::BookRow).awaitAsOneOrNull() != null) null
-                else db.coursesQueries.selectLesson(lessonId).awaitAsOneOrNull()?.course_id
-            } ?: continue
+                else db.coursesQueries.selectLesson(lessonId).awaitAsOneOrNull()?.let { it.course_id to lessonId }
+            }
+        }
+        unopened.forEachIndexed { i, (course, lessonId) ->
+            progress(SyncProgress(SyncPhase.PREPARING_LESSONS, i + 1, unopened.size))
             openLesson(course, lessonId)
         }
     }

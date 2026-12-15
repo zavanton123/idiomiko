@@ -233,4 +233,6 @@ internal fun progressLine(progress: SyncProgress): String? = when (progress.phas
     SyncPhase.SENDING -> progress.total?.takeIf { it > 0 }?.let { tr("Sending {0} of {1}", formatCount(progress.done), formatCount(it)) }
     SyncPhase.RECEIVING -> tr("Taking changes from other devices: {0}", formatCount(progress.done))
     SyncPhase.APPLYING -> progress.total?.takeIf { it > 0 }?.let { tr("Applying {0} of {1}", formatCount(progress.done), formatCount(it)) } ?: tr("Applying…")
+    SyncPhase.DOWNLOADING_PACKS -> tr("Downloading courses and books: {0} of {1}", formatCount(progress.done), formatCount(progress.total ?: progress.done))
+    SyncPhase.PREPARING_LESSONS -> tr("Preparing lessons: {0} of {1}", formatCount(progress.done), formatCount(progress.total ?: progress.done))
 }

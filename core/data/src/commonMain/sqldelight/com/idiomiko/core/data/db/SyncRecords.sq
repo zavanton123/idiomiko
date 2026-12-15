@@ -175,8 +175,9 @@ INSERT OR REPLACE INTO sync_incoming(id, kind, rank, language, record, arrived) 
 lastArrived:
 SELECT coalesce(max(arrived), 0) FROM sync_incoming;
 
+-- Besides the parents to give words (:links), which a sync makes itself on the way.
 incomingCount:
-SELECT count(*) FROM sync_incoming;
+SELECT count(*) FROM sync_incoming WHERE kind <> :links;
 
 incomingLanguages:
 SELECT DISTINCT language FROM sync_incoming WHERE language IS NOT NULL AND kind != 'language_removed';

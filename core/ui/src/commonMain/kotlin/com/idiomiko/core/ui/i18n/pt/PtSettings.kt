@@ -317,6 +317,8 @@ internal val ptSettings: Map<String, String> = mapOf(
     "Applying {0} of {1}" to "Aplicando {0} de {1}",
     "Taking changes from other devices: {0}" to "Recebendo alterações de outros dispositivos: {0}",
     "Applying…" to "Aplicando…",
+    "Downloading courses and books: {0} of {1}" to "Baixando cursos e livros: {0} de {1}",
+    "Preparing lessons: {0} of {1}" to "Preparando lições: {0} de {1}",
     "Subscribe" to "Assinar",
     "Manage subscription" to "Gerir assinatura",
     "Restore purchases" to "Restaurar compras",

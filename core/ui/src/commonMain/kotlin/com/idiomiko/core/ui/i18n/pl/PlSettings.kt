@@ -317,6 +317,8 @@ internal val plSettings: Map<String, String> = mapOf(
     "Applying {0} of {1}" to "Zapisywanie: {0} z {1}",
     "Taking changes from other devices: {0}" to "Pobieranie zmian z innych urządzeń: {0}",
     "Applying…" to "Wprowadzanie zmian…",
+    "Downloading courses and books: {0} of {1}" to "Pobieranie kursów i książek: {0} z {1}",
+    "Preparing lessons: {0} of {1}" to "Przygotowywanie lekcji: {0} z {1}",
     "Subscribe" to "Subskrybuj",
     "Manage subscription" to "Zarządzaj subskrypcją",
     "Restore purchases" to "Przywróć zakupy",

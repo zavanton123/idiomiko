@@ -317,6 +317,8 @@ internal val ruSettings: Map<String, String> = mapOf(
     "Applying {0} of {1}" to "Применение: {0} из {1}",
     "Taking changes from other devices: {0}" to "Получение изменений с других устройств: {0}",
     "Applying…" to "Применение…",
+    "Downloading courses and books: {0} of {1}" to "Загрузка курсов и книг: {0} из {1}",
+    "Preparing lessons: {0} of {1}" to "Подготовка уроков: {0} из {1}",
     "Subscribe" to "Оформить подписку",
     "Manage subscription" to "Управление подпиской",
     "Restore purchases" to "Восстановить покупки",

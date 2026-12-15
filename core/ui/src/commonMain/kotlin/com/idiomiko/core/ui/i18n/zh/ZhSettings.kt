@@ -317,6 +317,8 @@ internal val zhSettings: Map<String, String> = mapOf(
     "Applying {0} of {1}" to "正在应用：{0} / {1}",
     "Taking changes from other devices: {0}" to "正在获取其他设备的更改：{0}",
     "Applying…" to "正在应用…",
+    "Downloading courses and books: {0} of {1}" to "正在下载课程和书籍：{0} / {1}",
+    "Preparing lessons: {0} of {1}" to "正在准备课文：{0} / {1}",
     "Subscribe" to "订阅",
     "Manage subscription" to "管理订阅",
     "Restore purchases" to "恢复购买",

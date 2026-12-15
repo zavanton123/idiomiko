@@ -320,4 +320,12 @@ class SyncPromptTest {
         assertTrue(onNodeWithTag("sync-dialog").fetchSemanticsNode().boundsInRoot.height < 600f, "the question is a dialog, not the whole screen")
         System.getenv("SYNC_PHONE_SCREENSHOT")?.let { waitForIdle(); ImageIO.write(onAllNodes(isRoot())[0].captureToImage().toAwtImage(), "png", File(it)) }
     }
+
+    /** What a sync is at is said in each of its steps, so none of them looks stuck. */
+    @Test
+    fun eachStepOfASyncSaysWhatItDoes() {
+        assertEquals("Applying 500 of 65,075", progressLine(SyncProgress(SyncPhase.APPLYING, 500, 65_075)))
+        assertEquals("Downloading courses and books: 3 of 8", progressLine(SyncProgress(SyncPhase.DOWNLOADING_PACKS, 3, 8)))
+        assertEquals("Preparing lessons: 40 of 149", progressLine(SyncProgress(SyncPhase.PREPARING_LESSONS, 40, 149)))
+    }
 }

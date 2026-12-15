@@ -10,6 +10,8 @@ import com.idiomiko.core.data.sync.ServicePacks
 import com.idiomiko.core.data.sync.SyncEngine
 import com.idiomiko.core.data.sync.SyncTransport
 import com.idiomiko.core.data.sync.SyncedPacks
+import com.idiomiko.core.domain.account.SyncPhase
+import com.idiomiko.core.domain.account.SyncProgress
 import com.idiomiko.core.domain.books.BookPack
 import com.idiomiko.core.domain.books.BookPackService
 import com.idiomiko.core.domain.books.BookPackStore
@@ -77,10 +79,13 @@ class PackSyncTest {
         var installed = false
         var offline = false
         val downloads = mutableListOf<String>()
+        /** Run as a download starts. */
+        var onInstall: suspend () -> Unit = {}
         override suspend fun installedSize(pack: CoursePack): Long? = if (installed && pack.id == COURSE_PACK) 1_024L else null
         override suspend fun install(pack: CoursePack, onProgress: (Float?) -> Unit) {
             if (offline) error("No connection")
             if (pack.id != COURSE_PACK) error("Not found")
+            onInstall()
             downloads += pack.id
             installed = true
         }
@@ -137,6 +142,8 @@ class PackSyncTest {
             c.createStatement().executeQuery(query).use { r -> buildList { while (r.next()) add((1..r.metaData.columnCount).joinToString("|") { r.getString(it) ?: "" }) } }
         }
 
+        fun run(statement: String) = DriverManager.getConnection("jdbc:sqlite:${file.absolutePath}").use { c -> c.createStatement().use { it.execute(statement) } }
+
         fun lessonReading() = rows(
             "SELECT cl.lesson_id, cp.page_order, p.read_date FROM course_lessons cl JOIN books b ON b.id = cl.book_id " +
                 "LEFT JOIN pages cp ON cp.id = b.current_page_id JOIN pages p ON p.book_id = b.id ORDER BY cl.lesson_id",
@@ -181,6 +188,37 @@ class PackSyncTest {
         assertEquals(0, phone.engine.syncNow().sent)
         assertEquals(0, phone.engine.syncNow().changed)
         assertEquals(listOf(COURSE_PACK), phone.courseStore.downloads)
+    }
+
+    /** The words are in before the first pack is asked for, as downloading takes minutes on a phone, and the sync says what it is at. */
+    @Test
+    fun theWordsComeBeforeThePacksWhichAreSaidOneByOne() = runBlocking<Unit> {
+        val desktop = Device(account)
+        val phone = Device(account)
+        val pt = desktop.portuguese()
+        desktop.run("INSERT INTO terms(language_id, text, text_lc, status, token_count, created_at, status_changed_at) VALUES ($pt, 'casa', 'casa', 1, 1, 1000, 1000)")
+        desktop.coursePacks.download(desktop.coursePacks.packs.value.single { it.pack.id == COURSE_PACK }.pack)
+        desktop.bookPacks.download(BookPacks.all.single { it.id == BOOK_PACK })
+        desktop.readLesson("pt-mini-0100-01", 1_000)
+        desktop.readLesson("pt-mini-0100-02", 2_000)
+        desktop.engine.syncNow()
+
+        var wordsThen: List<String>? = null
+        phone.courseStore.onInstall = { wordsThen = phone.rows("SELECT text_lc FROM terms WHERE status <> 0") }
+        val steps = mutableListOf<SyncProgress>()
+        phone.engine.syncNow { steps += it }
+        assertEquals(listOf("casa"), wordsThen)
+        assertEquals(
+            listOf(SyncProgress(SyncPhase.DOWNLOADING_PACKS, 1, 2), SyncProgress(SyncPhase.DOWNLOADING_PACKS, 2, 2),
+                SyncProgress(SyncPhase.PREPARING_LESSONS, 1, 2), SyncProgress(SyncPhase.PREPARING_LESSONS, 2, 2)),
+            steps.filter { it.phase == SyncPhase.DOWNLOADING_PACKS || it.phase == SyncPhase.PREPARING_LESSONS },
+        )
+        assertEquals(desktop.lessonReading(), phone.lessonReading())
+
+        // With nothing left to download or make, neither is said.
+        val again = mutableListOf<SyncProgress>()
+        phone.engine.syncNow { again += it }
+        assertTrue(again.none { it.phase == SyncPhase.DOWNLOADING_PACKS || it.phase == SyncPhase.PREPARING_LESSONS }, "$again")
     }
 
     @Test

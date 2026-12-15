@@ -255,7 +255,9 @@ class SyncEngineTest {
         phone.run("INSERT INTO term_parents(term_id, parent_id) VALUES ($child, $parent)")
         phone.engine.syncNow()
 
-        desktop.engine.syncNow()
+        val steps = mutableListOf<SyncProgress>()
+        desktop.engine.syncNow { steps += it }
+        assertTrue(steps.all { it.total == null || it.done <= it.total!! }, "the links between words, made on the way, are not counted: ${steps.filter { it.phase == SyncPhase.APPLYING }}")
         assertEquals(listOf("zzz"), desktop.rows("SELECT p.text_lc FROM term_parents tp JOIN terms p ON p.id = tp.parent_id WHERE tp.term_id = ${desktop.id("aaa")}"))
     }
 

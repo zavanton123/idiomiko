@@ -317,6 +317,8 @@ internal val esSettings: Map<String, String> = mapOf(
     "Applying {0} of {1}" to "Aplicando {0} de {1}",
     "Taking changes from other devices: {0}" to "Recibiendo cambios de otros dispositivos: {0}",
     "Applying…" to "Aplicando…",
+    "Downloading courses and books: {0} of {1}" to "Descargando cursos y libros: {0} de {1}",
+    "Preparing lessons: {0} of {1}" to "Preparando lecciones: {0} de {1}",
     "Subscribe" to "Suscribirse",
     "Manage subscription" to "Gestionar suscripción",
     "Restore purchases" to "Restaurar compras",

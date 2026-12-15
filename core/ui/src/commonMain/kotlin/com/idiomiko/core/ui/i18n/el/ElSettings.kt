@@ -317,6 +317,8 @@ internal val elSettings: Map<String, String> = mapOf(
     "Applying {0} of {1}" to "Εφαρμογή {0} από {1}",
     "Taking changes from other devices: {0}" to "Λήψη αλλαγών από άλλες συσκευές: {0}",
     "Applying…" to "Εφαρμογή…",
+    "Downloading courses and books: {0} of {1}" to "Λήψη μαθημάτων και βιβλίων: {0} από {1}",
+    "Preparing lessons: {0} of {1}" to "Προετοιμασία ενοτήτων: {0} από {1}",
     "Subscribe" to "Συνδρομή",
     "Manage subscription" to "Διαχείριση συνδρομής",
     "Restore purchases" to "Επαναφορά αγορών",

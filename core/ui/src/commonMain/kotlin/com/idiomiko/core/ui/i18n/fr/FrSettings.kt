@@ -317,6 +317,8 @@ internal val frSettings: Map<String, String> = mapOf(
     "Applying {0} of {1}" to "Application : {0} sur {1}",
     "Taking changes from other devices: {0}" to "Réception des modifications d’autres appareils : {0}",
     "Applying…" to "Application…",
+    "Downloading courses and books: {0} of {1}" to "Téléchargement des cours et des livres : {0} sur {1}",
+    "Preparing lessons: {0} of {1}" to "Préparation des leçons : {0} sur {1}",
     "Subscribe" to "S’abonner",
     "Manage subscription" to "Gérer l’abonnement",
     "Restore purchases" to "Restaurer les achats",

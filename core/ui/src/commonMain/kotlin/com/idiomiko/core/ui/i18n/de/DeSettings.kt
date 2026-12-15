@@ -317,6 +317,8 @@ internal val deSettings: Map<String, String> = mapOf(
     "Applying {0} of {1}" to "{0} von {1} werden übernommen",
     "Taking changes from other devices: {0}" to "Änderungen von anderen Geräten werden übernommen: {0}",
     "Applying…" to "Wird übernommen…",
+    "Downloading courses and books: {0} of {1}" to "Kurse und Bücher werden heruntergeladen: {0} von {1}",
+    "Preparing lessons: {0} of {1}" to "Lektionen werden vorbereitet: {0} von {1}",
     "Subscribe" to "Abonnieren",
     "Manage subscription" to "Abo verwalten",
     "Restore purchases" to "Käufe wiederherstellen",
