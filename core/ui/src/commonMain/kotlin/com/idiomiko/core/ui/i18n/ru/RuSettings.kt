@@ -309,8 +309,6 @@ internal val ruSettings: Map<String, String> = mapOf(
     "This device is in sync" to "Это устройство синхронизировано",
     "The libraries are combined" to "Библиотеки объединены",
     "The libraries could not be combined" to "Не удалось объединить библиотеки",
-    "Combine the libraries?" to "Объединить библиотеки?",
-    "Your account already holds a library from another device. The words, texts and progress of both are kept; where the same thing was changed on both, the later change stays." to "В вашем аккаунте уже есть библиотека с другого устройства. Слова, тексты и прогресс обеих сохранятся; если одно и то же изменили на обоих, останется более позднее изменение.",
     "Combine" to "Объединить",
     "Too many tries for now; wait a minute and try again" to "Слишком много попыток; подождите минуту и попробуйте снова",
     "Several codes have gone to this address already; check the inbox and spam folder, or try again in an hour" to "На этот адрес уже отправлено несколько кодов; проверьте входящие и папку «Спам» или попробуйте снова через час",

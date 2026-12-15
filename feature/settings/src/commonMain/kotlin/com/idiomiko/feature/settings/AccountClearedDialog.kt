@@ -34,8 +34,8 @@ import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
 import org.koin.compose.viewmodel.koinViewModel
 
-/** What this device chose to do with the account cleared on another one. */
-enum class ClearedAccountChoice { CLEAR_THIS_DEVICE, KEEP_THIS_DEVICE }
+/** What this device chose to do with the account cleared, or replaced, on another one. */
+enum class ClearedAccountChoice { USE_ACCOUNT_LIBRARY, ADD_DEVICE_LIBRARY }
 
 data class AccountClearedState(
     val visible: Boolean = false,
@@ -47,8 +47,8 @@ data class AccountClearedState(
 )
 
 /**
- * Asks, wherever a sync found the account cleared on another device, whether this device clears its library too
- * or fills the account again with it; put off, it is asked again at the next sync.
+ * Asks, wherever a sync found the account cleared or replaced on another device, whether this device takes the
+ * account's library in place of its own or adds its own to it; put off, it is asked again at the next sync.
  */
 class AccountClearedViewModel(runner: SyncRunner, private val clearing: AccountClearing) : ViewModel() {
     private val local = MutableStateFlow(AccountClearedState())
@@ -71,8 +71,8 @@ class AccountClearedViewModel(runner: SyncRunner, private val clearing: AccountC
         viewModelScope.launch {
             try {
                 when (choice) {
-                    ClearedAccountChoice.CLEAR_THIS_DEVICE -> clearing.clearThisDevice().forEach { (step, why) -> Logger.w { "Could not clear $step: $why" } }
-                    ClearedAccountChoice.KEEP_THIS_DEVICE -> clearing.keepThisDevice()
+                    ClearedAccountChoice.USE_ACCOUNT_LIBRARY -> clearing.useAccountLibrary()
+                    ClearedAccountChoice.ADD_DEVICE_LIBRARY -> clearing.addDeviceLibrary()
                 }
                 local.update { it.copy(working = null) }
             } catch (e: CancellationException) {
@@ -105,10 +105,10 @@ internal fun AccountClearedDialog(state: AccountClearedState, onChoose: (Cleared
     AppDialog(
         onDismissRequest = { if (!busy) onLater() },
         modifier = Modifier.testTag("account-cleared-dialog"),
-        title = { Text(tr("Your account was cleared")) },
+        title = { Text(tr("Your account's library changed")) },
         text = {
             Column(verticalArrangement = Arrangement.spacedBy(AppSpacing.s)) {
-                Text(tr("Your account's synced data was cleared on another device. This device still has its library: clear it too and start over everywhere, or upload it to your account again?"))
+                Text(tr("Another device cleared your account's library or replaced it with its own. This device still has its library: replace it with the account's (a backup of it is made first), or add it to the account?"))
                 state.problem?.let { problem ->
                     Text(problemTitle(problem, state.problemText), color = MaterialTheme.colorScheme.error, modifier = Modifier.testTag("account-cleared-problem"))
                 }
@@ -116,8 +116,8 @@ internal fun AccountClearedDialog(state: AccountClearedState, onChoose: (Cleared
         },
         confirmButton = {
             QuietButton(
-                if (state.working == ClearedAccountChoice.CLEAR_THIS_DEVICE) tr("Clearing…") else tr("Clear this device"),
-                onClick = { onChoose(ClearedAccountChoice.CLEAR_THIS_DEVICE) },
+                if (state.working == ClearedAccountChoice.USE_ACCOUNT_LIBRARY) tr("Replacing…") else tr("Use the account's library"),
+                onClick = { onChoose(ClearedAccountChoice.USE_ACCOUNT_LIBRARY) },
                 enabled = !busy,
                 modifier = Modifier.testTag("account-cleared-clear"),
             )
@@ -126,8 +126,8 @@ internal fun AccountClearedDialog(state: AccountClearedState, onChoose: (Cleared
             Row(horizontalArrangement = Arrangement.spacedBy(AppSpacing.s)) {
                 QuietButton(tr("Later"), onClick = onLater, enabled = !busy, modifier = Modifier.testTag("account-cleared-later"))
                 QuietButton(
-                    if (state.working == ClearedAccountChoice.KEEP_THIS_DEVICE) tr("Uploading…") else tr("Upload this device's library"),
-                    onClick = { onChoose(ClearedAccountChoice.KEEP_THIS_DEVICE) },
+                    if (state.working == ClearedAccountChoice.ADD_DEVICE_LIBRARY) tr("Uploading…") else tr("Add this device's library"),
+                    onClick = { onChoose(ClearedAccountChoice.ADD_DEVICE_LIBRARY) },
                     enabled = !busy,
                     modifier = Modifier.testTag("account-cleared-keep"),
                 )

@@ -255,8 +255,9 @@ internal fun ClearScopeChoice(state: ClearDataUiState, onEverywhere: (Boolean) -
     }
 }
 
+/** One choice of several, with what it does under it. */
 @Composable
-private fun ScopeOption(selected: Boolean, title: String, text: String, enabled: Boolean, tag: String, onSelect: () -> Unit) {
+internal fun ScopeOption(selected: Boolean, title: String, text: String, enabled: Boolean, tag: String, onSelect: () -> Unit) {
     Row(
         Modifier.fillMaxWidth().clip(AppShapes.control).selectable(selected, enabled = enabled, role = Role.RadioButton, onClick = onSelect).padding(AppSpacing.s).testTag(tag),
         verticalAlignment = Alignment.CenterVertically,

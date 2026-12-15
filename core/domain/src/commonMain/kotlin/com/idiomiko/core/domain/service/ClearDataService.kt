@@ -31,6 +31,9 @@ class ClearDataService(
     /** The step under way, null between clearings. */
     val running: StateFlow<ClearStep?> = _running.asStateFlow()
 
+    /** Removes the library alone: the words, texts and progress; the downloads, settings and backups stay. */
+    suspend fun clearLibrary() = demoData.wipeDatabase()
+
     /** Removes everything; returns the steps that failed, with why. */
     suspend fun clearEverything(): Map<ClearStep, String> {
         val problems = linkedMapOf<ClearStep, String>()

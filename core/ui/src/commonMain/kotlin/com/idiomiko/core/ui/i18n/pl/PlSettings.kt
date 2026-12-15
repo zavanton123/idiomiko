@@ -309,8 +309,6 @@ internal val plSettings: Map<String, String> = mapOf(
     "This device is in sync" to "To urządzenie jest zsynchronizowane",
     "The libraries are combined" to "Biblioteki zostały połączone",
     "The libraries could not be combined" to "Nie udało się połączyć bibliotek",
-    "Combine the libraries?" to "Połączyć biblioteki?",
-    "Your account already holds a library from another device. The words, texts and progress of both are kept; where the same thing was changed on both, the later change stays." to "Twoje konto zawiera już bibliotekę z innego urządzenia. Słowa, teksty i postępy z obu zostaną zachowane; jeśli to samo zmieniono na obu, zostaje późniejsza zmiana.",
     "Combine" to "Połącz",
     "Too many tries for now; wait a minute and try again" to "Zbyt wiele prób; odczekaj minutę i spróbuj ponownie",
     "Several codes have gone to this address already; check the inbox and spam folder, or try again in an hour" to "Na ten adres wysłano już kilka kodów; sprawdź skrzynkę odbiorczą i folder spamu albo spróbuj ponownie za godzinę",

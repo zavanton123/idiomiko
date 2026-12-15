@@ -1,5 +1,9 @@
 package com.idiomiko.feature.settings
 
+import com.idiomiko.core.ui.components.ButtonTone
+import androidx.compose.foundation.selection.selectableGroup
+import com.idiomiko.core.ui.components.AppDialog
+import androidx.compose.runtime.remember
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
@@ -125,6 +129,7 @@ internal fun AccountContent(state: AccountUiState, actions: AccountViewModel?, o
         else -> {
             SignedInCards(state, actions, onOpenPlans)
             CombineQuestion(state, actions)
+            ReplaceQuestion(state, actions)
             SubscriptionQuestion(state, actions, onOpenPlans)
         }
     }
@@ -230,16 +235,71 @@ internal fun planText(state: AccountUiState): String? {
 /** The plan's source when the service lets the account sync without paying. */
 internal const val FREE_SOURCE = "free"
 
-/** Asked when a sync found another library in the account: only the reader can choose to combine them. */
+/** Asked when a sync found another library in the account: only the reader chooses to combine them, or which one stays. */
 @Composable
 private fun CombineQuestion(state: AccountUiState, actions: AccountViewModel?) {
     if (!state.confirmCombine) return
-    ConfirmDialog(
-        title = tr("Combine the libraries?"),
-        text = tr("Your account already holds a library from another device. The words, texts and progress of both are kept; where the same thing was changed on both, the later change stays."),
-        confirmLabel = tr("Combine"),
-        onConfirm = { actions?.combine() },
+    LibraryChoiceDialog(
+        title = tr("Your account already has a library"),
+        text = tr("This device and your account each have their own words, texts and progress. Which should sync keep?"),
+        choices = LibraryChoice.entries,
+        onChoose = { actions?.chooseLibrary(it) },
         onDismiss = { actions?.cancelCombine() },
+    )
+}
+
+/** Replacing one library with the other, asked for from the sync card at any time. */
+@Composable
+private fun ReplaceQuestion(state: AccountUiState, actions: AccountViewModel?) {
+    if (!state.replacing) return
+    LibraryChoiceDialog(
+        title = tr("Replace a library?"),
+        text = tr("One library takes the other's place. This cannot be undone, but for the backup made of this device."),
+        choices = listOf(LibraryChoice.ACCOUNT, LibraryChoice.DEVICE),
+        onChoose = { actions?.chooseLibrary(it) },
+        onDismiss = { actions?.cancelReplace() },
+    )
+}
+
+/** The libraries' choices, the first chosen to begin with; replacing one is a danger, and says so. */
+@Composable
+internal fun LibraryChoiceDialog(title: String, text: String, choices: List<LibraryChoice>, onChoose: (LibraryChoice) -> Unit, onDismiss: () -> Unit) {
+    var choice by remember(choices) { mutableStateOf(choices.first()) }
+    AppDialog(
+        onDismissRequest = onDismiss,
+        modifier = Modifier.testTag("library-choice"),
+        title = { Text(title) },
+        text = {
+            Column(Modifier.selectableGroup(), verticalArrangement = Arrangement.spacedBy(AppSpacing.m)) {
+                Text(text)
+                for (option in choices) {
+                    ScopeOption(
+                        selected = choice == option,
+                        title = when (option) {
+                            LibraryChoice.COMBINE -> tr("Combine both")
+                            LibraryChoice.ACCOUNT -> tr("Use the account's library")
+                            LibraryChoice.DEVICE -> tr("Use this device's library")
+                        },
+                        text = when (option) {
+                            LibraryChoice.COMBINE -> tr("The words, texts and progress of both are kept; where the same thing was changed on both, the later change stays.")
+                            LibraryChoice.ACCOUNT -> tr("This device's words, texts and progress are replaced by the account's. A backup of this device is made first; its downloads and settings stay.")
+                            LibraryChoice.DEVICE -> tr("The account's library is replaced by this device's. Your other devices ask what to do at their next sync.")
+                        },
+                        enabled = true,
+                        tag = "library-${option.name.lowercase()}",
+                    ) { choice = option }
+                }
+            }
+        },
+        confirmButton = {
+            QuietButton(
+                if (choice == LibraryChoice.COMBINE) tr("Combine") else tr("Replace"),
+                onClick = { onChoose(choice) },
+                tone = if (choice == LibraryChoice.COMBINE) ButtonTone.Normal else ButtonTone.Danger,
+                modifier = Modifier.testTag("library-confirm"),
+            )
+        },
+        dismissButton = { QuietButton(tr("Cancel"), onClick = onDismiss) },
     )
 }
 

@@ -234,7 +234,7 @@ val dataModule: Module = module {
     single { SyncedPacks(get<Settings>()) }
     single<PackChoices> { get<SyncedPacks>() }
     single { SyncRunner(get()) }
-    single { AccountClearing(get(), get(), get()) }
+    single { AccountClearing(get(), get(), get(), get()) }
     single<LanguageRepository> { LanguageRepositoryImpl(get()) }
     // Anonymous usage counts, where the build names a place for them (release builds); nothing otherwise.
     single { AppBuild() }

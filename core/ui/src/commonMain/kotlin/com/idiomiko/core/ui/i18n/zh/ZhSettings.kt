@@ -309,8 +309,6 @@ internal val zhSettings: Map<String, String> = mapOf(
     "This device is in sync" to "此设备已同步",
     "The libraries are combined" to "资料库已合并",
     "The libraries could not be combined" to "无法合并资料库",
-    "Combine the libraries?" to "合并两个资料库？",
-    "Your account already holds a library from another device. The words, texts and progress of both are kept; where the same thing was changed on both, the later change stays." to "你的账户已有来自另一台设备的资料库。两边的单词、文本和进度都会保留；同一项在两边都改过时，保留较晚的修改。",
     "Combine" to "合并",
     "Too many tries for now; wait a minute and try again" to "尝试次数过多，请稍等一分钟再试",
     "Several codes have gone to this address already; check the inbox and spam folder, or try again in an hour" to "已向此地址发送了多个验证码；请查看收件箱和垃圾邮件文件夹，或一小时后再试",

@@ -6,6 +6,7 @@ kotlin {
     sourceSets {
         jvmTest.dependencies {
             implementation(projects.core.data)
+            implementation(projects.syncProtocol)
             implementation(libs.kotlinx.coroutines.test)
             implementation(libs.multiplatform.settings)
             implementation(libs.multiplatform.settings.test)

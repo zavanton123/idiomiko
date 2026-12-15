@@ -309,8 +309,6 @@ internal val deSettings: Map<String, String> = mapOf(
     "This device is in sync" to "Dieses Gerät ist synchronisiert",
     "The libraries are combined" to "Die Bibliotheken sind zusammengeführt",
     "The libraries could not be combined" to "Die Bibliotheken konnten nicht zusammengeführt werden",
-    "Combine the libraries?" to "Bibliotheken zusammenführen?",
-    "Your account already holds a library from another device. The words, texts and progress of both are kept; where the same thing was changed on both, the later change stays." to "Dein Konto enthält bereits eine Bibliothek von einem anderen Gerät. Wörter, Texte und Fortschritt beider bleiben erhalten; wurde dasselbe auf beiden geändert, bleibt die spätere Änderung.",
     "Combine" to "Zusammenführen",
     "Too many tries for now; wait a minute and try again" to "Zu viele Versuche; warte eine Minute und versuche es erneut",
     "Several codes have gone to this address already; check the inbox and spam folder, or try again in an hour" to "An diese Adresse wurden bereits mehrere Codes gesendet; sieh im Posteingang und im Spam-Ordner nach oder versuche es in einer Stunde erneut",

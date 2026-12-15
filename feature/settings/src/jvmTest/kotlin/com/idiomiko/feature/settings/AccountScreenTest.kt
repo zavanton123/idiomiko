@@ -759,10 +759,17 @@ class AccountScreenTest {
         show(accounts, sync = sync)
         waitUntil(timeoutMillis = 5_000) { onAllNodesWithTag("account-card").fetchSemanticsNodes().isNotEmpty() }
         runBlocking { runner.syncNow() }
-        waitUntil(timeoutMillis = 5_000) { onAllNodesWithText("Combine the libraries?").fetchSemanticsNodes().isNotEmpty() }
-        onNodeWithText("Combine").performClick()
+        waitUntil(timeoutMillis = 5_000) { onAllNodesWithText("Your account already has a library").fetchSemanticsNodes().isNotEmpty() }
+        // Three ways: both combined, the default, or either library in the other's place.
+        for (choice in listOf("combine", "account", "device")) onNodeWithTag("library-$choice").assertExists()
+        onNodeWithTag("library-combine").assertIsSelected()
+        onNodeWithTag("library-account").performClick()
+        onNodeWithTag("library-confirm").assertTextEquals("Replace")
+        save("ACCOUNT_SCREENSHOT", "-library-choice")
+        onNodeWithTag("library-combine").performClick()
+        onNodeWithTag("library-confirm").assertTextEquals("Combine").performClick()
         // The question goes at once; the combining goes on in the background, and the app's snackbar says when it is done.
-        onNodeWithText("Combine the libraries?").assertDoesNotExist()
+        onNodeWithText("Your account already has a library").assertDoesNotExist()
         onNodeWithTag("account-sign-out").assertIsEnabled()
         waitUntil(timeoutMillis = 5_000) { sync.syncs == 1 }
     }
@@ -992,6 +999,22 @@ class AccountScreenTest {
         waitUntil(timeoutMillis = 5_000) { onAllNodesWithText("Your photo is removed").fetchSemanticsNodes().isNotEmpty() }
         assertEquals(null, accounts.uploaded)
         onNodeWithTag("account-remove-photo").assertDoesNotExist()
+    }
+
+    /** Either library can take the other's place at any time, from the sync card. */
+    @Test
+    fun theSyncCardOffersToReplaceALibrary() = runDesktopComposeUiTest(width = 1586, height = 1150) {
+        val accounts = FakeAccounts().apply { signedIn.value = "reader@example.com"; confirmed = true }
+        show(accounts, sync = FakeSync())
+        waitUntil(timeoutMillis = 5_000) { onAllNodesWithTag("account-replace-library").fetchSemanticsNodes().isNotEmpty() }
+        onNodeWithTag("account-replace-library").performScrollTo().performClick()
+        onNodeWithText("Replace a library?").assertExists()
+        onNodeWithTag("library-combine").assertDoesNotExist()
+        onNodeWithTag("library-account").assertIsSelected()
+        onNodeWithTag("library-device").assertExists()
+        onNodeWithTag("library-confirm").assertTextEquals("Replace")
+        onNodeWithText("Cancel").performClick()
+        onNodeWithText("Replace a library?").assertDoesNotExist()
     }
 
     @Test

@@ -37,6 +37,7 @@ val settingsModule = module {
             storeBuild = storeBuild,
             requests = get(),
             inPlaceCheckout = getOrNull<InPlaceCheckout>(),
+            clearing = get(),
         )
     }
     viewModel { SyncPromptViewModel(get(), get(), storeBuild, get()) }

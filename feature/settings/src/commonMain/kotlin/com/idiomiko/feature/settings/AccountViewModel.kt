@@ -4,6 +4,7 @@ import com.idiomiko.core.domain.analytics.NoAnalytics
 import com.idiomiko.core.domain.analytics.Analytics
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
+import com.idiomiko.core.domain.account.AccountClearing
 import com.idiomiko.core.domain.account.AccountException
 import com.idiomiko.core.domain.account.AccountInfo
 import com.idiomiko.core.domain.account.AccountProblem
@@ -47,6 +48,8 @@ data class AccountUiState(
     val account: AccountInfo? = null,
     /** The first sync would combine this device's library with the account's: the page asks first. */
     val confirmCombine: Boolean = false,
+    /** The reader asked to replace one library with the other, and chooses which. */
+    val replacing: Boolean = false,
     /** What the store sells here, while the account has no subscription; null until the store answered, empty when it could not. */
     val products: List<StoreProduct>? = null,
     /** Whether the store can restore purchases here. */
@@ -87,6 +90,9 @@ data class AccountUiState(
 /** How often the account is looked at while the email's link may be opened elsewhere. */
 private val CHECK_CONFIRMED_EVERY = 5.seconds
 
+/** Which library sync keeps: both, the account's, or this device's. */
+enum class LibraryChoice { COMBINE, ACCOUNT, DEVICE }
+
 enum class AccountTask { SIGNING_IN, LOADING, SENDING_CODE, CONFIRMING, SUBSCRIBING, SYNCING, DELETING, PICTURE }
 
 enum class AccountDone { EMAIL_CONFIRMED, CODE_SENT, PASSWORD_RESET, SUBSCRIBED, PURCHASES_RESTORED, SYNCED, ACCOUNT_DELETED, PICTURE_SAVED, PICTURE_REMOVED }
@@ -109,6 +115,8 @@ class AccountViewModel(
     private val requests: AccountRequests = AccountRequests(),
     /** Opening the checkout over the page, in the web app; null elsewhere. */
     private val inPlaceCheckout: InPlaceCheckout? = null,
+    /** Replacing one library with the other; null where the page cannot. */
+    private val clearing: AccountClearing? = null,
 ) : ViewModel() {
     private var clients = SignInClients()
 
@@ -251,6 +259,28 @@ class AccountViewModel(
     }
 
     fun cancelCombine() = _state.update { it.copy(confirmCombine = false) }
+
+    /** Asks which library replaces the other, at any time. */
+    fun replaceLibrary() = _state.update { it.copy(replacing = true) }
+
+    fun cancelReplace() = _state.update { it.copy(replacing = false) }
+
+    /**
+     * The reader's choice of library, when this device's and the account's differ or at any time: both combined,
+     * the account's in place of this device's, or this device's in place of the account's.
+     */
+    fun chooseLibrary(choice: LibraryChoice) {
+        _state.update { it.copy(confirmCombine = false, replacing = false) }
+        val clearing = clearing
+        when {
+            choice == LibraryChoice.COMBINE -> sync.combine()
+            clearing == null -> Unit
+            else -> work(AccountTask.SYNCING) {
+                if (choice == LibraryChoice.ACCOUNT) clearing.useAccountLibrary() else clearing.useDeviceLibrary()
+                _state.update { it.copy(done = AccountDone.SYNCED) }
+            }
+        }
+    }
 
     fun subscriptionSeen() = _state.update { it.copy(subscriptionNeeded = false) }
 
