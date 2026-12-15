@@ -150,8 +150,8 @@ fun SyncPrompt(viewModel: SyncPromptViewModel, onOpenAccount: () -> Unit, onOpen
     // Wherever the reader went after asking: the account page's sync card says why when it failed.
     LaunchedEffect(state.combinedUnseen) {
         val done = state.combinedUnseen ?: return@LaunchedEffect
-        if (done) toast.show(tr("The libraries are combined"))
-        else toast.showProblem(tr("The libraries could not be combined"))
+        if (done) toast.show(tr("The data is combined"))
+        else toast.showProblem(tr("The data could not be combined"))
         viewModel.combinedSeen()
     }
     ToastHost(toast)
@@ -177,7 +177,7 @@ internal fun SyncDialog(state: SyncPromptState, actions: SyncPromptViewModel?, o
             Column(verticalArrangement = Arrangement.spacedBy(AppSpacing.s)) {
                 when {
                     !state.available -> Text(tr("This version of the app has no account service to sign in to."))
-                    !state.signedIn -> Text(tr("Sign in to your account to sync your library with your other devices."))
+                    !state.signedIn -> Text(tr("Sign in to your account to sync your data with your other devices."))
                     state.step == SyncStep.ASK -> Text(tr("Your words, texts, reading and learning setup are brought up to date with your account and your other devices."))
                     state.step == SyncStep.SYNCING -> {
                         Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(AppSpacing.m)) {

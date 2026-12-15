@@ -104,7 +104,7 @@ private val freeFeatures: List<String>
         tr("Every text read aloud"),
         tr("Words and sentences translated"),
         tr("On each of your devices"),
-        tr("Each device keeps its own library"),
+        tr("Each device keeps its own data"),
     )
 
 private val syncFeatures: List<String>
@@ -112,7 +112,7 @@ private val syncFeatures: List<String>
         tr("Everything in Free"),
         tr("Words, flashcards, progress, texts, playlists and settings the same on all your devices"),
         tr("Pick up on any device where you left off"),
-        tr("Your library comes back when you sign in on a new device"),
+        tr("Your data comes back when you sign in on a new device"),
         tr("Supports the making of Idiomiko"),
         tr("Cancel any time"),
     )

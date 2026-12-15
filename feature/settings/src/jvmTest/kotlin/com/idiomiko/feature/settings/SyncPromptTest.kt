@@ -184,7 +184,7 @@ class SyncPromptTest {
         val sync = Sync()
         showBar(Accounts(null), sync)
         onNodeWithTag("sync-button").performClick()
-        onNodeWithText("Sign in to your account to sync your library with your other devices.").assertExists()
+        onNodeWithText("Sign in to your account to sync your data with your other devices.").assertExists()
         onNodeWithTag("sync-confirm").assertDoesNotExist()
         onNodeWithText("Open Account").performClick()
         waitForIdle()
@@ -211,11 +211,11 @@ class SyncPromptTest {
         val runner = SyncRunner(sync)
         showBar(Accounts("reader@example.com"), sync, runner)
         runner.combine()
-        waitUntil(timeoutMillis = 5_000) { onAllNodesWithText("The libraries are combined").fetchSemanticsNodes().isNotEmpty() }
+        waitUntil(timeoutMillis = 5_000) { onAllNodesWithText("The data is combined").fetchSemanticsNodes().isNotEmpty() }
         assertEquals(1, sync.syncs)
         sync.failing = true
         runner.combine()
-        waitUntil(timeoutMillis = 5_000) { onAllNodesWithText("The libraries could not be combined").fetchSemanticsNodes().isNotEmpty() }
+        waitUntil(timeoutMillis = 5_000) { onAllNodesWithText("The data could not be combined").fetchSemanticsNodes().isNotEmpty() }
     }
 
     @Test

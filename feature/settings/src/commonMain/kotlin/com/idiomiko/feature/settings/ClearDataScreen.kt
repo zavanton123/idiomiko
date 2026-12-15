@@ -310,7 +310,7 @@ private fun clearStatusTitle(state: ClearDataUiState): String = when {
 
 @Composable
 private fun clearStatusText(state: ClearDataUiState): String? = when {
-    state.done && state.problems.isEmpty() -> tr("Your library is empty and the downloads are gone. Your preferences stay as they were.")
+    state.done && state.problems.isEmpty() -> tr("Your data and the downloads are gone. Your preferences stay as they were.")
     state.done -> tr("The rest is gone. You can try again later from here or from their Settings pages.")
     state.started -> tr("This takes a moment; the items above show how far it is.")
     else -> null

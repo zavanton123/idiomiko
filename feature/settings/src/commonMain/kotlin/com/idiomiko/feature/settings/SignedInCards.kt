@@ -219,7 +219,7 @@ private fun SyncCard(state: AccountUiState, actions: AccountViewModel?, modifier
             modifier = Modifier.fillMaxWidth().testTag("account-sync-now"),
         )
         SecondaryButton(
-            tr("Replace a library…"), onClick = { actions?.replaceLibrary() }, icon = AppIcons.SwapHoriz, enabled = state.busy == null,
+            tr("Choose which data to keep…"), onClick = { actions?.replaceLibrary() }, icon = AppIcons.SwapHoriz, enabled = state.busy == null,
             modifier = Modifier.fillMaxWidth().testTag("account-replace-library"),
         )
     }
@@ -241,7 +241,7 @@ private fun SyncStatusPanel(state: AccountUiState, shown: SyncShown) {
     val (title, message) = when (shown) {
         SyncShown.SYNCED -> tr("Everything is synced") to null
         SyncShown.UNSENT -> tr("Changes not sent yet") to tr("Sync to send what changed on this device.")
-        SyncShown.SYNCING -> tr("Syncing…") to (state.sync.progress?.let(::progressLine) ?: tr("Bringing your library up to date."))
+        SyncShown.SYNCING -> tr("Syncing…") to (state.sync.progress?.let(::progressLine) ?: tr("Bringing your data up to date."))
         SyncShown.PAUSED -> when {
             !LocalPlansOffered.current -> syncUnavailableTitle() to syncUnavailableNote()
             else -> tr("Sync paused: needs a subscription") to tr("Sync is for Idiomiko Sync subscribers. Choose a plan on the Plans page to sync again.")
@@ -339,7 +339,7 @@ private fun DeleteAccountCard(state: AccountUiState, actions: AccountViewModel?)
 internal fun DeleteAccountQuestion(actions: AccountViewModel?, onAnswered: () -> Unit) {
     ConfirmDialog(
         title = tr("Delete your account?"),
-        text = tr("Your account and everything kept with it are deleted for good. This device is signed out; its library stays."),
+        text = tr("Your account and everything kept with it are deleted for good. This device is signed out; its data stays."),
         confirmLabel = tr("Delete account"),
         destructive = true,
         onConfirm = { onAnswered(); actions?.deleteAccount() },

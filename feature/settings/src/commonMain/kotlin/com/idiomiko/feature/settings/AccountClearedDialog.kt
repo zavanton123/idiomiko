@@ -105,10 +105,10 @@ internal fun AccountClearedDialog(state: AccountClearedState, onChoose: (Cleared
     AppDialog(
         onDismissRequest = { if (!busy) onLater() },
         modifier = Modifier.testTag("account-cleared-dialog"),
-        title = { Text(tr("Your account's library changed")) },
+        title = { Text(tr("Your account's data changed")) },
         text = {
             Column(verticalArrangement = Arrangement.spacedBy(AppSpacing.s)) {
-                Text(tr("Another device cleared your account's library or replaced it with its own. This device still has its library: replace it with the account's (a backup of it is made first), or add it to the account?"))
+                Text(tr("Another device cleared your account's data or replaced it with its own. This device still has its own data. Keep the account's data here instead (this device is backed up first), or add this device's data to the account?"))
                 state.problem?.let { problem ->
                     Text(problemTitle(problem, state.problemText), color = MaterialTheme.colorScheme.error, modifier = Modifier.testTag("account-cleared-problem"))
                 }
@@ -116,7 +116,7 @@ internal fun AccountClearedDialog(state: AccountClearedState, onChoose: (Cleared
         },
         confirmButton = {
             QuietButton(
-                if (state.working == ClearedAccountChoice.USE_ACCOUNT_LIBRARY) tr("Replacing…") else tr("Use the account's library"),
+                if (state.working == ClearedAccountChoice.USE_ACCOUNT_LIBRARY) tr("Replacing…") else tr("Keep the account's data"),
                 onClick = { onChoose(ClearedAccountChoice.USE_ACCOUNT_LIBRARY) },
                 enabled = !busy,
                 modifier = Modifier.testTag("account-cleared-clear"),
@@ -126,7 +126,7 @@ internal fun AccountClearedDialog(state: AccountClearedState, onChoose: (Cleared
             Row(horizontalArrangement = Arrangement.spacedBy(AppSpacing.s)) {
                 QuietButton(tr("Later"), onClick = onLater, enabled = !busy, modifier = Modifier.testTag("account-cleared-later"))
                 QuietButton(
-                    if (state.working == ClearedAccountChoice.ADD_DEVICE_LIBRARY) tr("Uploading…") else tr("Add this device's library"),
+                    if (state.working == ClearedAccountChoice.ADD_DEVICE_LIBRARY) tr("Uploading…") else tr("Add this device's data"),
                     onClick = { onChoose(ClearedAccountChoice.ADD_DEVICE_LIBRARY) },
                     enabled = !busy,
                     modifier = Modifier.testTag("account-cleared-keep"),

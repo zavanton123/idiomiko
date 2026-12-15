@@ -840,7 +840,7 @@ class AccountScreenTest {
         show(accounts, sync = sync)
         waitUntil(timeoutMillis = 5_000) { onAllNodesWithTag("account-card").fetchSemanticsNodes().isNotEmpty() }
         runBlocking { runner.syncNow() }
-        waitUntil(timeoutMillis = 5_000) { onAllNodesWithText("Your account already has a library").fetchSemanticsNodes().isNotEmpty() }
+        waitUntil(timeoutMillis = 5_000) { onAllNodesWithText("Your account already has data").fetchSemanticsNodes().isNotEmpty() }
         // Three ways: both combined, the default, or either library in the other's place.
         for (choice in listOf("combine", "account", "device")) onNodeWithTag("library-$choice").assertExists()
         onNodeWithTag("library-combine").assertIsSelected()
@@ -850,7 +850,7 @@ class AccountScreenTest {
         onNodeWithTag("library-combine").performClick()
         onNodeWithTag("library-confirm").assertTextEquals("Combine").performClick()
         // The question goes at once; the combining goes on in the background, and the app's snackbar says when it is done.
-        onNodeWithText("Your account already has a library").assertDoesNotExist()
+        onNodeWithText("Your account already has data").assertDoesNotExist()
         onNodeWithTag("account-sign-out").assertIsEnabled()
         waitUntil(timeoutMillis = 5_000) { sync.syncs == 1 }
     }
@@ -1090,13 +1090,14 @@ class AccountScreenTest {
         waitUntil(timeoutMillis = 5_000) { onAllNodesWithTag("account-replace-library").fetchSemanticsNodes().isNotEmpty() }
         save("ACCOUNT_SCREENSHOT", "-replace-button")
         onNodeWithTag("account-replace-library").performScrollTo().performClick()
-        onNodeWithText("Replace a library?").assertExists()
+        onNodeWithText("Which data do you want to keep?").assertExists()
+        shot("ACCOUNT_SCREENSHOT", "-keep-data")
         onNodeWithTag("library-combine").assertDoesNotExist()
         onNodeWithTag("library-account").assertIsSelected()
         onNodeWithTag("library-device").assertExists()
         onNodeWithTag("library-confirm").assertTextEquals("Replace")
         onNodeWithText("Cancel").performClick()
-        onNodeWithText("Replace a library?").assertDoesNotExist()
+        onNodeWithText("Which data do you want to keep?").assertDoesNotExist()
     }
 
     @Test

@@ -238,8 +238,8 @@ internal const val FREE_SOURCE = "free"
 private fun CombineQuestion(state: AccountUiState, actions: AccountViewModel?) {
     if (!state.confirmCombine) return
     LibraryChoiceDialog(
-        title = tr("Your account already has a library"),
-        text = tr("This device and your account each have their own words, texts and progress. Which should sync keep?"),
+        title = tr("Your account already has data"),
+        text = tr("This device and your account each have their own books, words and progress. Which do you want to keep?"),
         choices = LibraryChoice.entries,
         onChoose = { actions?.chooseLibrary(it) },
         onDismiss = { actions?.cancelCombine() },
@@ -251,8 +251,8 @@ private fun CombineQuestion(state: AccountUiState, actions: AccountViewModel?) {
 private fun ReplaceQuestion(state: AccountUiState, actions: AccountViewModel?) {
     if (!state.replacing) return
     LibraryChoiceDialog(
-        title = tr("Replace a library?"),
-        text = tr("One library takes the other's place. This cannot be undone, but for the backup made of this device."),
+        title = tr("Which data do you want to keep?"),
+        text = tr("Your books, words, flashcards and progress. The copy you don't keep is replaced."),
         choices = listOf(LibraryChoice.ACCOUNT, LibraryChoice.DEVICE),
         onChoose = { actions?.chooseLibrary(it) },
         onDismiss = { actions?.cancelReplace() },
@@ -274,14 +274,14 @@ internal fun LibraryChoiceDialog(title: String, text: String, choices: List<Libr
                     ScopeOption(
                         selected = choice == option,
                         title = when (option) {
-                            LibraryChoice.COMBINE -> tr("Combine both")
-                            LibraryChoice.ACCOUNT -> tr("Use the account's library")
-                            LibraryChoice.DEVICE -> tr("Use this device's library")
+                            LibraryChoice.COMBINE -> tr("Keep both")
+                            LibraryChoice.ACCOUNT -> tr("Keep the account's data")
+                            LibraryChoice.DEVICE -> tr("Keep this device's data")
                         },
                         text = when (option) {
-                            LibraryChoice.COMBINE -> tr("The words, texts and progress of both are kept; where the same thing was changed on both, the later change stays.")
-                            LibraryChoice.ACCOUNT -> tr("This device's words, texts and progress are replaced by the account's. A backup of this device is made first; its downloads and settings stay.")
-                            LibraryChoice.DEVICE -> tr("The account's library is replaced by this device's. Your other devices ask what to do at their next sync.")
+                            LibraryChoice.COMBINE -> tr("Combines the two. If something changed in both, the later change stays.")
+                            LibraryChoice.ACCOUNT -> tr("What's on this device is replaced with what's in your account. This device is backed up first; its downloads and settings stay.")
+                            LibraryChoice.DEVICE -> tr("Everything in your account is replaced with what's on this device. This cannot be undone. Your other devices ask what to do at their next sync.")
                         },
                         enabled = true,
                         tag = "library-${option.name.lowercase()}",
