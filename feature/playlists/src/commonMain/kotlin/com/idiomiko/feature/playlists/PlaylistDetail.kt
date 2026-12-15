@@ -480,7 +480,8 @@ private fun TextsCard(state: PlaylistDetailUiState, playlist: Playlist, viewMode
     val colors = MaterialTheme.colorScheme
     val line = colors.outlineVariant.copy(alpha = AppAlpha.half)
     Column(Modifier.fillMaxWidth().cardSurface(AppShapes.large).padding(vertical = AppSpacing.s)) {
-        TextsHeader(state, playlist, viewModel, Modifier.padding(horizontal = AppSpacing.l))
+        // Its tick stands over the rows', which come after their drag handles.
+        TextsHeader(state, playlist, viewModel, Modifier.padding(start = AppSpacing.l + DRAG_HANDLE + AppSpacing.m, end = AppSpacing.l))
         ReorderableColumn(playlist.items, key = { it.id }, onMove = { from, to -> viewModel.move(playlist.items[from].id, to) }) { item, index, handle, dragging ->
             AppDivider(color = line)
             TextRow(state, item, index, playlist.items.size, handle, dragging, viewModel, onNavigate)
@@ -524,8 +525,8 @@ private fun TextRow(
         verticalAlignment = Alignment.CenterVertically,
         horizontalArrangement = Arrangement.spacedBy(AppSpacing.m),
     ) {
-        ItemTick(item, state, viewModel)
         Icon(AppIcons.DragIndicator, contentDescription = tr("Drag to reorder"), tint = colors.outline, modifier = handle.padding(AppSpacing.xxs).size(AppSizes.iconSmall).testTag("drag-${item.id}"))
+        ItemTick(item, state, viewModel)
         val label = if (holds) tr("Pause") else tr("Play")
         Box(
             Modifier.size(NUMBER).clip(AppShapes.small).clickable { if (holds) viewModel.pause() else play() }.semantics { contentDescription = label }.testTag("play-item-${item.id}"),
@@ -603,6 +604,8 @@ private fun EmptyPlaylist(onAdd: () -> Unit, modifier: Modifier = Modifier) {
 private val HEADER_MOSAIC = 132.dp
 /** A tick box's own size, its padding left to the row, and the least height of the line over the texts, which its buttons need. */
 private val TICK_BOX = 24.dp
+/** A row's drag handle with its padding. */
+private val DRAG_HANDLE = AppSizes.iconSmall + AppSpacing.xxs * 2
 private val HEADER_ROW = 48.dp
 
 private val PAGE_MOSAIC = 96.dp

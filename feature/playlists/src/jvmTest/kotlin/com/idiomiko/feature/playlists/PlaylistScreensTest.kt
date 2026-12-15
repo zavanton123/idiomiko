@@ -260,6 +260,9 @@ class PlaylistScreensTest {
         waitUntil(timeoutMillis = 10_000) { shown("item-${before[0].id}") }
         before.forEach { onNodeWithTag("tick-${it.id}").assertIsOff() }
         onNodeWithTag("texts-title").assertTextEquals("Texts")
+        val tick = onNodeWithTag("tick-${before[0].id}").getBoundsInRoot()
+        assertTrue(onNodeWithTag("drag-${before[0].id}", useUnmergedTree = true).getBoundsInRoot().right <= tick.left, "the drag handle comes first")
+        assertEquals(tick.left.value, onNodeWithTag("select-all").getBoundsInRoot().left.value, 0.5f, "the tick for all stands over the others")
         onNodeWithTag("remove-selected").assertDoesNotExist()
 
         onNodeWithTag("tick-${before[1].id}").performClick()
