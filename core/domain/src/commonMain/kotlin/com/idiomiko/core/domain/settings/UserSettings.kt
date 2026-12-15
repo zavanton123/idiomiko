@@ -59,8 +59,8 @@ data class UserSettings(
     val videoTranslations: Boolean = true,
     /** What of a video's lines stays hidden until it is revealed. */
     val videoBlur: VideoBlur = VideoBlur.OFF,
-    /** The engine that reads sentences and terms aloud. */
-    val speechEngine: SpeechEngine = SpeechEngine.SYSTEM,
+    /** The engine that reads sentences and terms aloud; where it is not offered or has no voice for the language, the system's voices do. */
+    val speechEngine: SpeechEngine = SpeechEngine.PIPER,
     /** The chosen voice per engine and language, keyed `ENGINE:code`. */
     val speechVoices: Map<String, String> = emptyMap(),
     /** Playback speed for the local engines, 1 being normal. */

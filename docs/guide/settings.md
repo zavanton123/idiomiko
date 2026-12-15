@@ -15,8 +15,8 @@ your own.
 
 | Engine | |
 | --- | --- |
-| System voices | Your device's own voices. |
-| Piper | Neural voices that work offline, for most languages. |
+| Piper | The default: neural voices that work offline, for most languages. |
+| System voices | Your device's own voices. They also read a language until its Piper voice is downloaded, and one Piper has none for. |
 | Kokoro | A higher-quality offline voice for a few languages. |
 
 Try a voice with its play button, and set the speed and the **pause between sentences**.

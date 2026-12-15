@@ -116,6 +116,7 @@ class PlaylistPlayerTest {
         override suspend fun removePackage(id: String) {}
         override suspend fun voices(languageCode: String) = if (installed && languageCode == "pt") listOf(SpeechVoice("pt", "Faber", "pt")) else emptyList()
         override suspend fun synthesize(text: String, languageCode: String, voiceId: String?, speed: Float): ByteArray? {
+            if (!installed) return null
             made += text
             this.speed = speed
             return "RIFF|$text".encodeToByteArray()
@@ -177,7 +178,8 @@ class PlaylistPlayerTest {
     private fun setUp(): Setup = runBlocking {
         val language = languages.save(Language(name = "Portuguese"))
         // No pause between sentences unless a test asks for one, so the sentences follow as fast as they are heard.
-        settings.update { it.copy(currentLanguageId = language, sentencePauseMillis = 0) }
+        // The system voice reads unless a test chooses Piper.
+        settings.update { it.copy(currentLanguageId = language, sentencePauseMillis = 0, speechEngine = SpeechEngine.SYSTEM) }
         val first = bookService.create(BookDraft(languageId = language, title = "Primeiro", text = "Um dois. Dois três.\n---\nTrês quatro."))
         val second = bookService.create(BookDraft(languageId = language, title = "Segundo", text = "Quatro cinco. Cinco seis."))
         val playlist = service.create(language, PlaylistDraft("Manhã"), listOf(PlaylistSource.Text(first), PlaylistSource.Text(second)))
@@ -453,11 +455,24 @@ class PlaylistPlayerTest {
         assertEquals(PlaybackProblem.NoVoice("Piper", setup.language, "Portuguese", systemVoice = false), player.state.value.problem)
     }
 
+    /** Piper is the engine from the start, before any voice of it is downloaded: the system voice reads until then. */
+    @Test
+    fun untilTheFirstVoiceIsDownloadedTheSystemVoiceReads() {
+        val setup = setUp()
+        piper.installed = false
+        runBlocking { settings.update { it.copy(speechEngine = SpeechEngine.PIPER) } }
+        player.play(setup.playlist)
+        until("the system voice") { output.heard.isNotEmpty() }
+        assertEquals(null, player.state.value.problem)
+        assertTrue(piper.made.isEmpty())
+        assertEquals(SpeechEngine.PIPER, settings.current.speechEngine, "Piper speaks once it has a voice")
+    }
+
     @Test
     fun withoutAVoiceThePlayerSaysWhyAndCanUseTheSystemVoiceOrSkip() {
         val setup = setUp()
         piper.installed = false
-        runBlocking { settings.update { it.copy(speechEngine = SpeechEngine.PIPER) } }
+        runBlocking { settings.update { it.copy(speechEngine = SpeechEngine.PIPER, speechVoices = mapOf("PIPER:pt" to "pt_PT")) } }
         player.play(setup.playlist)
         until("the problem") { player.state.value.status == PlayerStatus.BLOCKED }
         assertEquals(PlaybackProblem.NoVoice("Piper", setup.language, "Portuguese"), player.state.value.problem)

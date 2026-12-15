@@ -509,6 +509,8 @@ class PlaylistPlayer(
             false
         }
         if (speaks) return null
+        // A language whose first voice has not been downloaded yet is read by the system, as in the reader; only a voice it had is missed.
+        if (system && engine != null && "${engine.engine.name}:$code" !in settings.current.speechVoices) return null
         return PlaybackProblem.NoVoice(engine?.displayName.orEmpty(), languageId, languages.getById(languageId)?.name.orEmpty(), system)
     }
 

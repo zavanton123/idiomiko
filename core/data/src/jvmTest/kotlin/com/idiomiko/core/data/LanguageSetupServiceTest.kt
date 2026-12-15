@@ -182,6 +182,7 @@ class LanguageSetupServiceTest {
 
     @Test
     fun everythingMissingIsOfferedAndInstalledInOrder() = runBlocking {
+        settings.update { it.copy(speechEngine = SpeechEngine.SYSTEM) }
         val id = languages.save(Language(name = "Portuguese"))
         val all = setup.missing(id)
         assertEquals(listOf(SetupKind.COURSES, SetupKind.DICTIONARY, SetupKind.VOICE, SetupKind.VOICE, SetupKind.TRANSLATION), all.map { it.kind })
