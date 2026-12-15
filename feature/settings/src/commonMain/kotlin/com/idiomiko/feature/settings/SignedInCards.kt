@@ -1,6 +1,5 @@
 package com.idiomiko.feature.settings
 
-import com.idiomiko.core.ui.components.QuietButton
 import com.idiomiko.core.ui.components.PrimaryButton
 import com.idiomiko.core.ui.components.AppDivider
 import com.idiomiko.core.domain.account.PlanPeriod
@@ -219,8 +218,8 @@ private fun SyncCard(state: AccountUiState, actions: AccountViewModel?, modifier
             loading = shown == SyncShown.SYNCING, tint = MaterialTheme.colorScheme.primary,
             modifier = Modifier.fillMaxWidth().testTag("account-sync-now"),
         )
-        QuietButton(
-            tr("Replace a library…"), onClick = { actions?.replaceLibrary() }, enabled = state.busy == null,
+        SecondaryButton(
+            tr("Replace a library…"), onClick = { actions?.replaceLibrary() }, icon = AppIcons.SwapHoriz, enabled = state.busy == null,
             modifier = Modifier.fillMaxWidth().testTag("account-replace-library"),
         )
     }

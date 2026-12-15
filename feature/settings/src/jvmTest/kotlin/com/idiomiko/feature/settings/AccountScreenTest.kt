@@ -1088,6 +1088,7 @@ class AccountScreenTest {
         val accounts = FakeAccounts().apply { signedIn.value = "reader@example.com"; confirmed = true }
         show(accounts, sync = FakeSync())
         waitUntil(timeoutMillis = 5_000) { onAllNodesWithTag("account-replace-library").fetchSemanticsNodes().isNotEmpty() }
+        save("ACCOUNT_SCREENSHOT", "-replace-button")
         onNodeWithTag("account-replace-library").performScrollTo().performClick()
         onNodeWithText("Replace a library?").assertExists()
         onNodeWithTag("library-combine").assertDoesNotExist()
