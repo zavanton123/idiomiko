@@ -2,10 +2,14 @@ package com.idiomiko.core.domain.courses
 
 import com.idiomiko.core.domain.account.PackChoices
 import com.idiomiko.core.domain.dictionary.PackState
+import kotlinx.coroutines.CoroutineScope
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.SupervisorJob
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.flow.update
+import kotlinx.coroutines.launch
 
 /**
  * Installs and removes course packs. Installing writes the pack's courses into the database for
@@ -18,6 +22,7 @@ class CoursePackService(
     private val choices: PackChoices? = null,
     /** The courses' photos, which come and go with their pack. */
     private val pictures: PictureService? = null,
+    private val scope: CoroutineScope = CoroutineScope(SupervisorJob() + Dispatchers.Default),
 ) {
     private val _packs = MutableStateFlow(CoursePacks.all.map { CoursePackStatus(it, PackState.NotInstalled) })
 
@@ -58,7 +63,8 @@ class CoursePackService(
             courses.seedSamples()
             setState(pack, PackState.Installed(store.installedSize(pack) ?: 0))
             choices?.chose(PackChoices.coursePack(pack.id), installed = true)
-            pictures?.ensureInstalled(pack.languageCode)
+            // The photos are larger than the courses, which are ready without them.
+            if (pictures != null) scope.launch { if (stateOf(pack) is PackState.Installed) pictures.ensureInstalled(pack.languageCode) }
         } catch (e: Exception) {
             setState(pack, PackState.Failed(e.message ?: "Download failed"))
         }

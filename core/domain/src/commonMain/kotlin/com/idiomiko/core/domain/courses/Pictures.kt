@@ -163,6 +163,8 @@ class PictureService(private val store: PictureStore) {
     // A pack is a few megabytes, read once: opening it for each picture would cost more, the web app's most.
     private val sets = mutableMapOf<String, PictureSet>()
     private val lock = Mutex()
+    /** One download or removal at a time: the app's start and a course pack just installed may ask for the same pack. */
+    private val changing = Mutex()
     private val _version = MutableStateFlow(0)
 
     /** Goes up each time a pack is installed or removed, so pictures shown are looked up again. */
@@ -182,10 +184,12 @@ class PictureService(private val store: PictureStore) {
     suspend fun ensureInstalled(languageCode: String) {
         val pack = PicturePacks.forLanguage(languageCode) ?: return
         try {
-            if (store.installedSize(pack) != null) return
-            store.install(pack) {}
-            pack.earlier.forEach { store.remove(it) }
-            lock.withLock { sets.remove(pack.id) }
+            changing.withLock {
+                if (store.installedSize(pack) != null) return
+                store.install(pack) {}
+                pack.earlier.forEach { store.remove(it) }
+                lock.withLock { sets.remove(pack.id) }
+            }
             _version.update { it + 1 }
         } catch (e: CancellationException) {
             throw e
@@ -196,8 +200,10 @@ class PictureService(private val store: PictureStore) {
 
     suspend fun remove(languageCode: String) {
         val pack = PicturePacks.forLanguage(languageCode) ?: return
-        (pack.earlier + pack).forEach { store.remove(it) }
-        lock.withLock { sets.remove(pack.id) }
+        changing.withLock {
+            (pack.earlier + pack).forEach { store.remove(it) }
+            lock.withLock { sets.remove(pack.id) }
+        }
         _version.update { it + 1 }
     }
 
