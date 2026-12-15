@@ -147,6 +147,9 @@ into a release by unticking its pre-release mark: that builds nothing. The store
 `.github/workflows/release.yml` builds the apps and attaches them to the release, and publishes on Google Play;
 `.github/workflows/appstore.yml` does the iPhone app. Both can also be started by hand from the Actions tab.
 
+- The Mac the iPhone app is built on, and the oldest iOS SDK allowed, are in `.github/ios-build.env` for both
+  workflows. `.github/scripts/ios_mac.sh` picks the newest released Xcode on that Mac and stops the build when its SDK
+  is older. When Apple announces a newer minimum (App Store Connect mails ITMS-90725), raise both lines there.
 - On iOS every beta of 0.37.0 is version 0.37.0 with a higher build number, as Apple allows numbers only. Outside
   testers get a build after Apple's beta review.
 - Google Play needs the `PLAY_SERVICE_ACCOUNT` secret: the JSON key of a Google Cloud service account invited to the

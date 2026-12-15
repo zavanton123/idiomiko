@@ -45,6 +45,8 @@ jobs:
     runs-on: ubuntu-latest
     outputs:
       kind: ${{ steps.kind.outputs.kind }}
+      ios_mac: ${{ steps.ios.outputs.IOS_MAC }}
+      ios_sdk: ${{ steps.ios.outputs.IOS_SDK_MIN }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -57,6 +59,8 @@ jobs:
           kind=$(bash .github/scripts/release_kind.sh "$RELEASE_TAG" "$prerelease")
           echo "$RELEASE_TAG: $kind"
           echo "kind=$kind" >> "$GITHUB_OUTPUT"
+      - id: ios
+        run: grep -E '^IOS_[A-Z_]+=' .github/ios-build.env >> "$GITHUB_OUTPUT"
 
   android:
     name: Android APK and App Bundle
@@ -279,8 +283,7 @@ jobs:
     name: iOS IPA (unsigned)
     needs: kind
     if: ${{ needs.kind.outputs.kind == 'release' }}
-    # The Intel Macs have 14 GB, twice the Apple silicon ones: linking the iOS framework needs more than 7.
-    runs-on: macos-15-intel
+    runs-on: ${{ needs.kind.outputs.ios_mac }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -291,14 +294,14 @@ jobs:
           distribution: temurin
           java-version: 21
       - uses: gradle/actions/setup-gradle@v4
-      # Linking the release framework outgrew the project's 6 GB heap: Gradle gets the Mac's memory but 3 GB.
-      - name: Give Gradle most of the Mac's memory
-        run: |
-          total=$(( $(sysctl -n hw.memsize) / 1024 / 1024 / 1024 ))
-          heap=$(( total > 9 ? total - 3 : 6 ))
-          mkdir -p ~/.gradle
-          echo "org.gradle.jvmargs=-Xmx${heap}g -XX:+UseParallelGC -Dfile.encoding=UTF-8" >> ~/.gradle/gradle.properties
-          echo "Gradle heap ${heap} GB of ${total} GB"
+      # From the branch or tag the workflow runs on, as an older commit being built may not have it.
+      - uses: actions/checkout@v4
+        with:
+          path: .ci
+          sparse-checkout: .github
+          persist-credentials: false
+      - name: Ready the Mac, or stop if its Xcode is too old for the App Store
+        run: .ci/.github/scripts/ios_mac.sh "${{ needs.kind.outputs.ios_sdk }}"
       - name: Install pods
         run: |
           command -v pod >/dev/null || sudo gem install cocoapods
