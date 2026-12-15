@@ -463,6 +463,11 @@ internal val esSettingsMore: Map<String, String> = mapOf(
     "See plans" to "Ver planes",
     // Sync given without paying (AccountScreen.kt)
     "Sync is included with this account at no cost." to "La sincronización está incluida sin coste en esta cuenta.",
+    "Coupon applied: free forever." to "Cupón aplicado: gratis para siempre.",
+    "Coupon applied: {0}% off." to "Cupón aplicado: {0} % de descuento.",
+    "Coupon applied. The checkout shows the discount." to "Cupón aplicado. El descuento se ve al pagar.",
+    "This code is not valid. Correct it, or clear it to pay the full price." to "Este código no es válido. Corrígelo o bórralo para pagar el precio completo.",
+    "This code could not be checked now. If it is valid, the checkout applies it." to "Este código no se pudo comprobar ahora. Si es válido, se aplica al pagar.",
     "Free forever." to "Gratis para siempre.",
     "Renews on {0}." to "Se renueva el {0}.",
     // Plans with their prices (PlansCard.kt)

@@ -9,6 +9,7 @@ import com.idiomiko.core.domain.account.AccountException
 import com.idiomiko.core.domain.account.AccountInfo
 import com.idiomiko.core.domain.account.AccountProblem
 import com.idiomiko.core.domain.account.AccountRepository
+import com.idiomiko.core.domain.account.CouponInfo
 import com.idiomiko.core.domain.account.SyncRunner
 import com.idiomiko.core.domain.account.SyncResult
 import com.idiomiko.core.domain.account.CheckoutException
@@ -79,12 +80,19 @@ data class AccountUiState(
     val webCheckout: WebCheckoutSetup? = null,
     /** The checkout could not be opened over the page: the page says so and opens the browser's instead. */
     val checkoutFailed: Boolean = false,
+    /** What the coupon code last applied on the Plans page does; null while none is, or once it was changed. */
+    val coupon: CouponCheck? = null,
 ) {
     /** The account's email is still to be confirmed: until then the account can do nothing else. */
     val unconfirmed: Boolean get() = account?.emailVerified == false
 
     /** Signed out again: what is about the account goes, what is about this device stays. */
     fun signedOut(): AccountUiState = AccountUiState(available = available, sync = sync, unsent = unsent, knownWords = knownWords, storeBuild = storeBuild)
+}
+
+/** A coupon code being looked up, or what it does: [info] is null when the service could not tell, which leaves it to the checkout. */
+data class CouponCheck(val code: String, val checking: Boolean = false, val info: CouponInfo? = null) {
+    val refused: Boolean get() = info?.valid == false
 }
 
 /** How often the account is looked at while the email's link may be opened elsewhere. */
@@ -289,6 +297,41 @@ class AccountViewModel(
     fun checkoutOpened() {
         requests.checkoutOpened()
         watchCheckout()
+    }
+
+    private var couponCheck: Job? = null
+
+    /** The code in the field changed: what was said of the one before no longer holds. */
+    fun couponChanged() {
+        couponCheck?.cancel()
+        _state.update { it.copy(coupon = null) }
+    }
+
+    fun applyCoupon(code: String) {
+        if (code.isEmpty()) return
+        couponCheck?.cancel()
+        couponCheck = viewModelScope.launch { checkCoupon(code) }
+    }
+
+    private suspend fun checkCoupon(code: String): CouponCheck {
+        _state.update { it.copy(coupon = CouponCheck(code, checking = true)) }
+        val check = CouponCheck(code, info = accounts.coupon(code))
+        _state.update { it.copy(coupon = check) }
+        return check
+    }
+
+    /**
+     * Runs [open], which opens the browser's checkout, unless the coupon [code] is refused: the checkout would
+     * ask the full price without a word. A code not applied yet is looked up first.
+     */
+    fun subscribeInBrowser(code: String, open: () -> Unit) {
+        val go = { checkoutOpened(); open() }
+        val known = _state.value.coupon?.takeIf { it.code == code && !it.checking }
+        // At once where it can be, as a browser may block a tab opened some time after the press.
+        if (code.isEmpty() || known?.refused == false) return go()
+        if (known != null) return
+        couponCheck?.cancel()
+        couponCheck = viewModelScope.launch { if (!checkCoupon(code).refused) go() }
     }
 
     /** Opens the checkout of [period]'s price over the page; once paid, the plan is read again until the subscription arrives. */

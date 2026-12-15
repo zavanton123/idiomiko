@@ -19,6 +19,9 @@ import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.text.KeyboardActions
+import androidx.compose.foundation.text.KeyboardOptions
+import androidx.compose.ui.text.input.ImeAction
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Check
 import androidx.compose.material.icons.filled.Star
@@ -138,12 +141,14 @@ private fun WebPlanTiles(state: AccountUiState, actions: AccountViewModel?, onSi
         when {
             onSignIn != null -> onSignIn
             inPlace?.price(period) != null -> { { actions?.subscribeInPlace(period) } }
-            checkout != null -> { { actions?.checkoutOpened(); uri.openUri(checkoutLink(checkout, period, coupon)) } }
+            checkout != null -> { { actions?.subscribeInBrowser(coupon) { uri.openUri(checkoutLink(checkout, period, coupon)) } } }
             else -> null
         }
     }
-    // The website's checkout takes a coupon code on to Gumroad's.
-    if (checkout != null && inPlace == null) CouponField(coupon) { coupon = it }
+    // The service's checkout takes a coupon code on to Gumroad's, which says nothing of a wrong one: the page does.
+    if (checkout != null && inPlace == null) {
+        CouponField(coupon, state.coupon, onChange = { coupon = it; actions?.couponChanged() }, onApply = { actions?.applyCoupon(coupon) })
+    }
     PlanTiles(THREE_TILES_SIDE_BY_SIDE) { modifier, alignHeads ->
         PlanTile(
             tr("Free"), current == PlanTileKind.FREE, modifier.testTag("plan-free"), alignHeads,
@@ -265,19 +270,52 @@ internal const val SYNC_PLAN = "Idiomiko Sync"
 private val TWO_TILES_SIDE_BY_SIDE = 560.dp
 private val THREE_TILES_SIDE_BY_SIDE = 760.dp
 
-/** A coupon code as the checkout takes it: letters and digits, upper case. */
+/** A coupon code as the checkout takes it, letters and digits, upper case, and what it does once applied. */
 @Composable
-private fun CouponField(code: String, onChange: (String) -> Unit) {
+private fun CouponField(code: String, check: CouponCheck?, onChange: (String) -> Unit, onApply: () -> Unit) {
     Column(verticalArrangement = Arrangement.spacedBy(AppSpacing.s)) {
         Text(tr("Enter a discount coupon"), style = AppText.sectionTitle)
-        AppTextField(
-            value = code,
-            onValueChange = { typed -> onChange(couponCode(typed)) },
-            label = { Text(tr("Coupon code")) },
-            supportingText = { Text(tr("Applied at checkout, if you have one.")) },
-            singleLine = true,
-            modifier = Modifier.widthIn(max = COUPON_WIDTH).testTag("plans-coupon"),
+        Row(horizontalArrangement = Arrangement.spacedBy(AppSpacing.m), verticalAlignment = Alignment.CenterVertically) {
+            AppTextField(
+                value = code,
+                onValueChange = { typed -> onChange(couponCode(typed)) },
+                label = { Text(tr("Coupon code")) },
+                isError = check?.refused == true,
+                singleLine = true,
+                keyboardOptions = KeyboardOptions(imeAction = ImeAction.Done),
+                keyboardActions = KeyboardActions(onDone = { onApply() }),
+                modifier = Modifier.weight(1f, fill = false).widthIn(max = COUPON_WIDTH).testTag("plans-coupon"),
+            )
+            SecondaryButton(
+                tr("Apply"), onClick = onApply, enabled = code.isNotEmpty() && check?.checking != true, loading = check?.checking == true,
+                // Level with the field's outline, which starts under its label.
+                modifier = Modifier.padding(top = AppSpacing.s).testTag("plans-coupon-apply"),
+            )
+        }
+        val colors = MaterialTheme.colorScheme
+        Text(
+            couponNote(check),
+            style = MaterialTheme.typography.bodySmall,
+            color = when {
+                check?.refused == true -> colors.error
+                check?.info != null -> AppAccents.onWash(StatusTints.ok)
+                else -> colors.onSurfaceVariant
+            },
+            modifier = Modifier.testTag("plans-coupon-note"),
         )
+    }
+}
+
+/** What the field says under it: what the code does, or that it does nothing. */
+private fun couponNote(check: CouponCheck?): String {
+    if (check == null || check.checking) return tr("Applied at checkout, if you have one.")
+    val info = check.info ?: return tr("This code could not be checked now. If it is valid, the checkout applies it.")
+    val percent = info.percentOff
+    return when {
+        !info.valid -> tr("This code is not valid. Correct it, or clear it to pay the full price.")
+        info.freeForever -> tr("Coupon applied: free forever.")
+        percent != null -> tr("Coupon applied: {0}% off.", percent)
+        else -> tr("Coupon applied. The checkout shows the discount.")
     }
 }
 

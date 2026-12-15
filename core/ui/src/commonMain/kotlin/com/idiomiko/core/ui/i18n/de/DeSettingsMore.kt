@@ -463,6 +463,11 @@ internal val deSettingsMore: Map<String, String> = mapOf(
     "See plans" to "Tarife ansehen",
     // Sync given without paying (AccountScreen.kt)
     "Sync is included with this account at no cost." to "Die Synchronisierung ist bei diesem Konto kostenlos enthalten.",
+    "Coupon applied: free forever." to "Gutschein angewendet: für immer kostenlos.",
+    "Coupon applied: {0}% off." to "Gutschein angewendet: {0} % Rabatt.",
+    "Coupon applied. The checkout shows the discount." to "Gutschein angewendet. Den Rabatt zeigt die Kasse.",
+    "This code is not valid. Correct it, or clear it to pay the full price." to "Dieser Code ist ungültig. Korrigiere ihn oder lösche ihn, um den vollen Preis zu zahlen.",
+    "This code could not be checked now. If it is valid, the checkout applies it." to "Dieser Code konnte gerade nicht geprüft werden. Ist er gültig, wird er an der Kasse angewendet.",
     "Free forever." to "Für immer kostenlos.",
     "Renews on {0}." to "Verlängert sich am {0}.",
     // Plans with their prices (PlansCard.kt)

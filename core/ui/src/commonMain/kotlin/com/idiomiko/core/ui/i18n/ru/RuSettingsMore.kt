@@ -463,6 +463,11 @@ internal val ruSettingsMore: Map<String, String> = mapOf(
     "See plans" to "Посмотреть тарифы",
     // Sync given without paying (AccountScreen.kt)
     "Sync is included with this account at no cost." to "Синхронизация входит в этот аккаунт бесплатно.",
+    "Coupon applied: free forever." to "Промокод применён: бесплатно навсегда.",
+    "Coupon applied: {0}% off." to "Промокод применён: скидка {0} %.",
+    "Coupon applied. The checkout shows the discount." to "Промокод применён. Скидка видна при оплате.",
+    "This code is not valid. Correct it, or clear it to pay the full price." to "Этот промокод недействителен. Исправьте его или удалите, чтобы заплатить полную цену.",
+    "This code could not be checked now. If it is valid, the checkout applies it." to "Сейчас не удалось проверить промокод. Если он действителен, он применится при оплате.",
     "Free forever." to "Бесплатно навсегда.",
     "Renews on {0}." to "Продлится {0}.",
     // Plans with their prices (PlansCard.kt)

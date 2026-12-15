@@ -463,6 +463,11 @@ internal val elSettingsMore: Map<String, String> = mapOf(
     "See plans" to "Δείτε τα προγράμματα",
     // Sync given without paying (AccountScreen.kt)
     "Sync is included with this account at no cost." to "Ο συγχρονισμός περιλαμβάνεται δωρεάν σε αυτόν τον λογαριασμό.",
+    "Coupon applied: free forever." to "Το κουπόνι εφαρμόστηκε: δωρεάν για πάντα.",
+    "Coupon applied: {0}% off." to "Το κουπόνι εφαρμόστηκε: έκπτωση {0}%.",
+    "Coupon applied. The checkout shows the discount." to "Το κουπόνι εφαρμόστηκε. Η έκπτωση φαίνεται στην πληρωμή.",
+    "This code is not valid. Correct it, or clear it to pay the full price." to "Αυτός ο κωδικός δεν ισχύει. Διορθώστε τον ή σβήστε τον για να πληρώσετε την πλήρη τιμή.",
+    "This code could not be checked now. If it is valid, the checkout applies it." to "Ο κωδικός δεν μπόρεσε να ελεγχθεί τώρα. Αν ισχύει, εφαρμόζεται στην πληρωμή.",
     "Free forever." to "Δωρεάν για πάντα.",
     "Renews on {0}." to "Ανανεώνεται στις {0}.",
     // Plans with their prices (PlansCard.kt)

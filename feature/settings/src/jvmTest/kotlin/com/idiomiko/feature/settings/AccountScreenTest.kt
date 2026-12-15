@@ -68,6 +68,7 @@ import kotlin.test.Test
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.setValue
 import androidx.compose.runtime.mutableStateOf
+import com.idiomiko.core.domain.account.CouponInfo
 import androidx.compose.ui.test.assertTextContains
 import androidx.compose.ui.test.assertTextEquals
 import kotlin.test.assertEquals
@@ -92,7 +93,11 @@ class AccountScreenTest {
         val webCheckout: WebCheckoutSetup? = null,
         val renewsAt: Instant? = null,
         val freeForever: Boolean = false,
+        /** What each coupon code does; null for one the service cannot check. */
+        val coupons: Map<String, CouponInfo?> = emptyMap(),
     ) : AccountRepository {
+        val asked = mutableListOf<String>()
+        override suspend fun coupon(code: String): CouponInfo? { asked += code; return if (code in coupons) coupons[code] else CouponInfo(valid = false) }
         override suspend fun webCheckout() = webCheckout
         override val signedIn = MutableStateFlow<String?>(null)
         var confirmed = true
@@ -700,18 +705,68 @@ class AccountScreenTest {
         assertEquals(listOf<Route>(Route.Account), navigated)
     }
 
-    /** A coupon code typed on the Plans page goes to the website's checkout with the account, which takes it on to Gumroad. */
+    private val coupons = mapOf(
+        "RUSBRA100" to CouponInfo(valid = true, percentOff = 100, freeForever = true), "HALF" to CouponInfo(valid = true, percentOff = 50),
+        "TMNT100" to CouponInfo(valid = true), "LATER" to null,
+    )
+
+    /** Apply says what a code does, or that it does nothing, beside the field; one typed since says nothing yet. */
     @Test
-    fun aCouponCodeGoesToTheCheckout() = runDesktopComposeUiTest(width = 1400, height = 1600) {
-        val accounts = FakeAccounts(active = false, checkoutUrl = "https://idiomiko.com/checkout?account=u1").apply { signedIn.value = "reader@example.com" }
+    fun applyingACouponSaysWhatItDoes() = runDesktopComposeUiTest(width = 1400, height = 1600) {
+        val accounts = FakeAccounts(active = false, checkoutUrl = "https://idiomiko.com/checkout?account=u1", coupons = coupons).apply { signedIn.value = "reader@example.com" }
         show(accounts, plans = true)
         waitUntil(timeoutMillis = 5_000) { onAllNodesWithTag("plans-coupon").fetchSemanticsNodes().isNotEmpty() }
-        onNodeWithTag("plans-coupon").performTextInput("rus-bra 100")
-        onNodeWithTag("plans-coupon").assertTextContains("RUSBRA100")
         onNodeWithText("Enter a discount coupon").assertExists()
+        onNodeWithTag("plans-coupon-apply").assertIsNotEnabled()
+        fun apply(code: String, says: String) {
+            onNodeWithTag("plans-coupon").performTextClearance()
+            onNodeWithTag("plans-coupon").performTextInput(code)
+            onNodeWithTag("plans-coupon-note").assertTextEquals("Applied at checkout, if you have one.")
+            onNodeWithTag("plans-coupon-apply").performClick()
+            waitUntil(timeoutMillis = 5_000) { onAllNodesWithText(says).fetchSemanticsNodes().isNotEmpty() }
+        }
+        apply("rus-bra 100", "Coupon applied: free forever.")
+        onNodeWithTag("plans-coupon").assertTextContains("RUSBRA100")
         save("ACCOUNT_SCREENSHOT", "-coupon")
+        apply("half", "Coupon applied: 50% off.")
+        apply("tmnt100", "Coupon applied. The checkout shows the discount.")
+        apply("later", "This code could not be checked now. If it is valid, the checkout applies it.")
+        apply("nosuch", "This code is not valid. Correct it, or clear it to pay the full price.")
+        save("ACCOUNT_SCREENSHOT", "-coupon-refused")
+        assertEquals(emptyList(), opened)
+    }
+
+    /** The code goes on with the plan, applied or only typed; a wrong one holds the checkout back until it is corrected or cleared. */
+    @Test
+    fun aCouponGoesToTheCheckoutUnlessItIsWrong() = runDesktopComposeUiTest(width = 1400, height = 1600) {
+        val accounts = FakeAccounts(active = false, checkoutUrl = "https://idiomiko.com/checkout?account=u1", coupons = coupons).apply { signedIn.value = "reader@example.com" }
+        show(accounts, plans = true)
+        waitUntil(timeoutMillis = 5_000) { onAllNodesWithTag("plans-coupon").fetchSemanticsNodes().isNotEmpty() }
+        onNodeWithTag("plans-coupon").performTextInput("rusbra10")
         onNodeWithTag("account-subscribe-yearly").performScrollTo().performClick()
-        assertEquals(listOf("https://idiomiko.com/checkout?account=u1&plan=yearly&code=RUSBRA100"), opened)
+        waitUntil(timeoutMillis = 5_000) { onAllNodesWithText("This code is not valid. Correct it, or clear it to pay the full price.").fetchSemanticsNodes().isNotEmpty() }
+        onNodeWithTag("account-subscribe-yearly").performScrollTo().performClick()
+        waitForIdle()
+        assertEquals(emptyList(), opened, "the checkout would ask the full price without a word")
+
+        onNodeWithTag("plans-coupon").performTextInput("0")
+        onNodeWithTag("account-subscribe-yearly").performScrollTo().performClick()
+        waitUntil(timeoutMillis = 5_000) { opened.isNotEmpty() }
+        assertEquals("https://idiomiko.com/checkout?account=u1&plan=yearly&code=RUSBRA100", opened.single())
+        // Known by now, it is not asked about again.
+        onNodeWithTag("account-subscribe-monthly").performScrollTo().performClick()
+        assertEquals("https://idiomiko.com/checkout?account=u1&plan=monthly&code=RUSBRA100", opened.last())
+        assertEquals(listOf("RUSBRA10", "RUSBRA100"), accounts.asked)
+
+        onNodeWithTag("plans-coupon").performTextClearance()
+        onNodeWithTag("account-subscribe-monthly").performScrollTo().performClick()
+        assertEquals("https://idiomiko.com/checkout?account=u1&plan=monthly", opened.last())
+
+        // One the service cannot check is left to the checkout.
+        onNodeWithTag("plans-coupon").performTextInput("later")
+        onNodeWithTag("account-subscribe-monthly").performScrollTo().performClick()
+        waitUntil(timeoutMillis = 5_000) { opened.size == 4 }
+        assertEquals("https://idiomiko.com/checkout?account=u1&plan=monthly&code=LATER", opened.last())
     }
 
     @Test
@@ -886,7 +941,7 @@ class AccountScreenTest {
         show(accounts, overlay = overlay, plans = true)
         waitUntil(timeoutMillis = 5_000) { onAllNodesWithTag("account-subscribe-monthly").fetchSemanticsNodes().isNotEmpty() }
         onNodeWithTag("account-subscribe-monthly").performScrollTo().performClick()
-        assertEquals(listOf("https://idiomiko.com/checkout?account=u1"), opened)
+        assertEquals(listOf("https://idiomiko.com/checkout?account=u1&plan=monthly"), opened)
         assertTrue(overlay.opened.isEmpty())
     }
 

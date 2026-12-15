@@ -7,6 +7,7 @@ import com.idiomiko.core.domain.account.AccountInfo
 import com.idiomiko.core.domain.account.AccountProfile
 import com.idiomiko.core.domain.account.AccountProblem
 import com.idiomiko.core.domain.account.AccountRepository
+import com.idiomiko.core.domain.account.CouponInfo
 import com.idiomiko.core.domain.account.Plan
 import com.idiomiko.core.domain.account.PlanPeriod
 import com.idiomiko.core.domain.account.ProviderCredential
@@ -19,6 +20,7 @@ import com.idiomiko.sync.ApiError
 import com.idiomiko.sync.ApiErrors
 import com.idiomiko.sync.AppStorePurchase
 import com.idiomiko.sync.CodeRequest
+import com.idiomiko.sync.Coupon
 import com.idiomiko.sync.Device
 import com.idiomiko.sync.DeviceInfo
 import com.idiomiko.sync.ForgotRequest
@@ -223,6 +225,13 @@ class AccountClient(
     override suspend fun reportPurchase(receipt: StoreReceipt) = when (receipt) {
         is StoreReceipt.GooglePlay -> send(HttpMethod.Post, "/billing/google/purchases", json(GooglePlayPurchase.serializer(), GooglePlayPurchase(receipt.productId, receipt.purchaseToken)))
         is StoreReceipt.AppStore -> send(HttpMethod.Post, "/billing/apple/purchases", json(AppStorePurchase.serializer(), AppStorePurchase(receipt.signedTransaction)))
+    }
+
+    override suspend fun coupon(code: String): CouponInfo? = try {
+        val coupon = SyncJson.decodeFromString(Coupon.serializer(), exchange(HttpMethod.Get, "/billing/coupon", signedIn = true) { parameter("code", code) }.bodyAsText())
+        CouponInfo(coupon.valid, coupon.percentOff, coupon.freeForever)
+    } catch (_: AccountException) {
+        null
     }
 
     override suspend fun sendConfirmationCode() = send(HttpMethod.Post, "/me/email/send-code", null)

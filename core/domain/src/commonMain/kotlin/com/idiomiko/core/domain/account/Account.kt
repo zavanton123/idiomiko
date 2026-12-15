@@ -54,6 +54,9 @@ data class Plan(
 
 enum class PlanPeriod { MONTHLY, YEARLY }
 
+/** What a discount code does at the web checkout; [percentOff] is null when only the checkout tells. */
+data class CouponInfo(val valid: Boolean, val percentOff: Int? = null, val freeForever: Boolean = false)
+
 /** A device signed in to the account; [current] is this one. */
 data class SignedInDevice(val id: String, val name: String, val platform: String, val lastUsedAt: Instant, val current: Boolean)
 
@@ -141,6 +144,9 @@ interface AccountRepository {
 
     /** Paddle's checkout for the web app to open in place; null where the service does not sell on the web, or cannot be asked. */
     suspend fun webCheckout(): WebCheckoutSetup? = null
+
+    /** What the discount [code] does at the web checkout; null when the service cannot tell. */
+    suspend fun coupon(code: String): CouponInfo? = null
 
     /** How the service lets apps sign in besides a password; none when it cannot be asked. */
     suspend fun signInClients(): SignInClients

@@ -463,6 +463,11 @@ internal val zhSettingsMore: Map<String, String> = mapOf(
     "See plans" to "查看方案",
     // Sync given without paying (AccountScreen.kt)
     "Sync is included with this account at no cost." to "此账户可免费使用同步功能。",
+    "Coupon applied: free forever." to "优惠码已使用：永久免费。",
+    "Coupon applied: {0}% off." to "优惠码已使用：优惠 {0}%。",
+    "Coupon applied. The checkout shows the discount." to "优惠码已使用。折扣会在结账时显示。",
+    "This code is not valid. Correct it, or clear it to pay the full price." to "此优惠码无效。请更正,或清除后按全价支付。",
+    "This code could not be checked now. If it is valid, the checkout applies it." to "暂时无法检查此优惠码。如果有效,结账时会自动使用。",
     "Free forever." to "永久免费。",
     "Renews on {0}." to "将于 {0} 续订。",
     // Plans with their prices (PlansCard.kt)

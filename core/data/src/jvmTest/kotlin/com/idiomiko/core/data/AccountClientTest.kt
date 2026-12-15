@@ -5,6 +5,7 @@ import com.idiomiko.core.data.account.AccountServer
 import com.idiomiko.core.data.settings.InMemorySecureStore
 import com.idiomiko.core.domain.account.AccountException
 import com.idiomiko.core.domain.account.AccountProblem
+import com.idiomiko.core.domain.account.CouponInfo
 import com.idiomiko.core.domain.account.PlanPeriod
 import com.idiomiko.core.domain.account.SignInClients
 import com.idiomiko.core.domain.account.ProviderCredential
@@ -261,6 +262,25 @@ class AccountClientTest {
             """/api/v1/billing/google/purchases {"productId":"idiomiko.sync.yearly","purchaseToken":"token-1"}""",
             """/api/v1/billing/apple/purchases {"signedTransaction":"eyJhbGciOiJFUzI1NiJ9.e30.sig"}""",
         ), bodies)
+    }
+
+    /** A coupon code is looked up by the service; a service that cannot, or does not know how, leaves it open. */
+    @Test
+    fun aCouponIsLookedUp() = runTest {
+        secure.put("account.http://service.test.refresh_token", "refresh-1")
+        secure.put("account.http://service.test.email", "reader@example.com")
+        val client = client { request ->
+            when {
+                request.url.encodedPath == "/api/v1/auth/refresh" -> json(tokens("access-1", "refresh-1"))
+                request.url.encodedPath != "/api/v1/billing/coupon" -> respond("", HttpStatusCode.NotFound)
+                request.url.parameters["code"] == "FREE" -> json("""{"valid":true,"percentOff":100,"freeForever":true}""")
+                request.url.parameters["code"] == "WRONG" -> json("""{"valid":false}""")
+                else -> respond("", HttpStatusCode.NotFound)
+            }
+        }
+        assertEquals(CouponInfo(valid = true, percentOff = 100, freeForever = true), client.coupon("FREE"))
+        assertEquals(CouponInfo(valid = false), client.coupon("WRONG"))
+        assertNull(client.coupon("OTHER"))
     }
 
     /** The web checkout is offered where the stores do not sell: on the desktop and the web, not in the phone apps. */

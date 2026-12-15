@@ -97,6 +97,16 @@ data class Subscription(
     val freeForever: Boolean = false,
 )
 
+/** What a discount code does at the web checkout (`GET /billing/coupon?code=`), which itself says nothing of a wrong one. */
+@Serializable
+data class Coupon(
+    val valid: Boolean,
+    /** How much it takes off, in percent; null when it is not a plain percentage, and only the checkout tells. */
+    val percentOff: Int? = null,
+    /** Whether it takes the whole price off every renewal too. */
+    val freeForever: Boolean = false,
+)
+
 @Serializable
 data class Me(
     val id: String,
