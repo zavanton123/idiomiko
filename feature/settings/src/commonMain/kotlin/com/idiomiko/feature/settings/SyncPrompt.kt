@@ -10,7 +10,6 @@ import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.platform.LocalUriHandler
 import androidx.compose.ui.platform.testTag
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
@@ -72,10 +71,6 @@ data class SyncPromptState(
     val doneUnseen: Boolean = false,
     /** How a combining of two libraries, done in the background, ended (true when they are one), to be said once. */
     val combinedUnseen: Boolean? = null,
-    /** The app comes from Google Play or the App Store, whose rules allow no link to pay elsewhere. */
-    val storeBuild: Boolean = false,
-    /** Where the account can subscribe in the browser, once a sync was refused for want of a subscription; null without one. */
-    val checkoutUrl: String? = null,
 ) {
     /** The sync asked for was refused for want of a subscription. */
     val subscriptionNeeded: Boolean get() = step == SyncStep.FAILED && problem == AccountProblem.SUBSCRIPTION_REQUIRED
@@ -85,10 +80,8 @@ data class SyncPromptState(
 class SyncPromptViewModel(
     private val sync: SyncRunner,
     private val accounts: AccountRepository,
-    storeBuild: Boolean = false,
-    private val requests: AccountRequests = AccountRequests(),
 ) : ViewModel() {
-    private val _state = MutableStateFlow(SyncPromptState(available = accounts.available, signedIn = accounts.signedIn.value != null, storeBuild = storeBuild))
+    private val _state = MutableStateFlow(SyncPromptState(available = accounts.available, signedIn = accounts.signedIn.value != null))
     val state: StateFlow<SyncPromptState> = _state.asStateFlow()
 
     init {
@@ -125,31 +118,11 @@ class SyncPromptViewModel(
             } catch (e: AccountException) {
                 // The app-wide question about the cleared account takes over from here.
                 if (e.problem == AccountProblem.ACCOUNT_CLEARED) return@launch _state.update { it.copy(step = SyncStep.ASK, open = false) }
-                val checkout = if (e.problem == AccountProblem.SUBSCRIPTION_REQUIRED) checkout() else null
-                _state.update { it.copy(step = SyncStep.FAILED, problem = e.problem, problemText = e.message, checkoutUrl = checkout) }
+                _state.update { it.copy(step = SyncStep.FAILED, problem = e.problem, problemText = e.message) }
             } catch (e: Exception) {
                 _state.update { it.copy(step = SyncStep.FAILED, problem = AccountProblem.SERVER, problemText = e.message) }
             }
         }
-    }
-
-    /** Where the account can subscribe, for the dialog's Subscribe; none in the phone apps. */
-    private suspend fun checkout(): String? {
-        if (_state.value.storeBuild) return null
-        return try {
-            accounts.account().plan.checkoutUrl
-        } catch (e: CancellationException) {
-            throw e
-        } catch (_: Exception) {
-            // Without it the dialog still leads to the plans.
-            null
-        }
-    }
-
-    /** The checkout opened in the browser: the account page beneath it reads the plan again until the subscription arrives. */
-    fun checkoutOpened() {
-        requests.checkoutOpened()
-        close()
     }
 
     fun combineSeen() = _state.update { it.copy(combine = false) }
@@ -182,13 +155,10 @@ fun SyncPrompt(viewModel: SyncPromptViewModel, onOpenAccount: () -> Unit, onOpen
         viewModel.combinedSeen()
     }
     ToastHost(toast)
-    val uri = LocalUriHandler.current
     when {
         !state.open -> {}
         state.subscriptionNeeded -> SubscriptionNeededDialog(
-            state.storeBuild,
             onSeePlans = { viewModel.close(); onOpenPlans() },
-            onSubscribe = state.checkoutUrl?.let { url -> { viewModel.checkoutOpened(); onOpenPlans(); uri.openUri(url) } },
             onDismiss = viewModel::close,
         )
         else -> SyncDialog(state, viewModel, onOpenAccount = { viewModel.close(); onOpenAccount() })

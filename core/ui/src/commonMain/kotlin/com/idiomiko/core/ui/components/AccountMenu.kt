@@ -22,7 +22,6 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
-import androidx.compose.ui.platform.LocalUriHandler
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.contentDescription
@@ -49,8 +48,6 @@ internal fun AccountMenuButton(badge: AccountBadge?, onNavigate: (Route) -> Unit
     val label = tr("Account and settings")
     // A phone has no settings sidebar, so its settings start from the list of their pages.
     val settings = if (LocalWindowWidth.current.isCompact) Route.SettingsMenu else Route.Settings
-    // Read outside the menu, whose popup may have the platform's own.
-    val uri = LocalUriHandler.current
     // The menu anchors to its enclosing composable.
     Box {
         AppTooltip(badge?.let { it.name ?: it.email } ?: label) {
@@ -72,13 +69,11 @@ internal fun AccountMenuButton(badge: AccountBadge?, onNavigate: (Route) -> Unit
             AppMenuItem(text = { Text(tr("Export my data")) }, onClick = { go(Route.ExportData) }, modifier = Modifier.testTag("account-menu-export"))
             // The wide bar has Plans among its tabs; a phone's are in this menu.
             if (LocalWindowWidth.current.isCompact && LocalPlansOffered.current) AppMenuItem(text = { Text(tr("Plans")) }, onClick = { go(Route.Plans) }, modifier = Modifier.testTag("account-menu-plans"))
-            badge?.subscribeUrl?.let { url ->
-                AppMenuItem(
-                    text = { Text(tr("Subscribe"), color = MaterialTheme.colorScheme.primary) },
-                    onClick = { open = false; uri.openUri(url) },
-                    modifier = Modifier.testTag("account-menu-subscribe"),
-                )
-            }
+            else if (badge?.canSubscribe == true) AppMenuItem(
+                text = { Text(tr("Subscribe"), color = MaterialTheme.colorScheme.primary) },
+                onClick = { go(Route.Plans) },
+                modifier = Modifier.testTag("account-menu-subscribe"),
+            )
             AppMenuItem(text = { Text(tr("About")) }, onClick = { go(Route.About) })
             if (badge != null) {
                 AppDivider()

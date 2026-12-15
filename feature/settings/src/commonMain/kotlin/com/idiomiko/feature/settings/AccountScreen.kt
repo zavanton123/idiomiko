@@ -138,12 +138,8 @@ internal fun AccountContent(state: AccountUiState, actions: AccountViewModel?, o
 @Composable
 private fun SubscriptionQuestion(state: AccountUiState, actions: AccountViewModel?, onOpenPlans: () -> Unit) {
     if (!state.subscriptionNeeded) return
-    val uri = LocalUriHandler.current
-    val checkout = state.account?.plan?.checkoutUrl
     SubscriptionNeededDialog(
-        state.storeBuild,
         onSeePlans = { actions?.subscriptionSeen(); onOpenPlans() },
-        onSubscribe = checkout?.let { url -> { actions?.subscriptionSeen(); actions?.checkoutOpened(); uri.openUri(url) } },
         onDismiss = { actions?.subscriptionSeen() },
     )
 }

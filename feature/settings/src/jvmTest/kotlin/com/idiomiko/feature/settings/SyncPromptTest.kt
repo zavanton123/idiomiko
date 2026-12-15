@@ -107,13 +107,12 @@ class SyncPromptTest {
     /** The addresses opened in the browser. */
     private val opened = mutableListOf<String>()
 
-    private val requests = AccountRequests()
 
     /** The wide bar over a page, with the dialog hosted as the app hosts it. */
     private fun ComposeUiTest.showBar(
-        accounts: AccountRepository, sync: LibrarySync, runner: SyncRunner = SyncRunner(sync), storeBuild: Boolean = false, plansOffered: Boolean = true,
+        accounts: AccountRepository, sync: LibrarySync, runner: SyncRunner = SyncRunner(sync), plansOffered: Boolean = true,
     ): SyncPromptViewModel {
-        val viewModel = SyncPromptViewModel(runner, accounts, storeBuild, requests)
+        val viewModel = SyncPromptViewModel(runner, accounts)
         setContent {
             val state by viewModel.state.collectAsStateWithLifecycle()
             CompositionLocalProvider(LocalUriHandler provides object : UriHandler { override fun openUri(uri: String) { opened += uri } }, LocalPlansOffered provides plansOffered) { IdiomikoTheme {
@@ -242,9 +241,8 @@ class SyncPromptTest {
         onNodeWithTag("sync-confirm").performClick()
         waitUntil(timeoutMillis = 5_000) { onAllNodesWithContentDescription("Sync paused: needs a subscription").fetchSemanticsNodes().isNotEmpty() }
         assertEquals(0, onAllNodesWithContentDescription("Sync failed").fetchSemanticsNodes().size)
-        // Without a checkout to hand, the question leads to the Plans page.
+        // The question leads to the Plans page, where a plan is chosen.
         onNodeWithText("Sync is for subscribers").assertExists()
-        onNodeWithTag("subscription-subscribe").assertDoesNotExist()
         onNodeWithTag("subscription-plans").performClick()
         assertEquals(1, plansOpened)
         assertEquals(0, accountOpened)
@@ -255,32 +253,16 @@ class SyncPromptTest {
         waitUntil(timeoutMillis = 5_000) { onAllNodesWithContentDescription("Synced just now").fetchSemanticsNodes().isNotEmpty() }
     }
 
-    /** Subscribe opens the account's checkout in the browser, and the Plans page beneath it, which reads the plan again on the way back. */
-    @Test
-    fun aRefusedSyncLeadsToTheCheckout() = runDesktopComposeUiTest(width = 1600, height = 900) {
-        showBar(Accounts("reader@example.com", checkout = "https://idiomiko.com/checkout?account=u1"), Sync(refusal = AccountProblem.SUBSCRIPTION_REQUIRED))
-        onNodeWithTag("sync-button").performClick()
-        onNodeWithTag("sync-confirm").performClick()
-        waitUntil(timeoutMillis = 5_000) { onAllNodesWithTag("subscription-needed").fetchSemanticsNodes().isNotEmpty() }
-        onNodeWithText("Sync is part of Idiomiko Sync", substring = true).assertExists()
-        System.getenv("SYNC_SCREENSHOT")?.let { waitForIdle(); ImageIO.write(onAllNodes(isRoot()).onLast().captureToImage().toAwtImage(), "png", File(it.replace(".png", "-subscription.png"))) }
-        onNodeWithTag("subscription-subscribe").performClick()
-        assertEquals(listOf("https://idiomiko.com/checkout?account=u1"), opened)
-        assertEquals(1, plansOpened)
-        onNodeWithTag("subscription-needed").assertDoesNotExist()
-    }
-
     /** The App Store build's question names no price, link or website: it leads to the store's plans only. */
     @Test
     fun theAppStoreBuildLeadsOnlyToItsPlans() = runDesktopComposeUiTest(width = 400, height = 800) {
-        val viewModel = showBar(Accounts("reader@example.com", checkout = "https://idiomiko.com/checkout?account=u1"), Sync(refusal = AccountProblem.SUBSCRIPTION_REQUIRED), storeBuild = true)
+        val viewModel = showBar(Accounts("reader@example.com", checkout = "https://idiomiko.com/checkout?account=u1"), Sync(refusal = AccountProblem.SUBSCRIPTION_REQUIRED))
         viewModel.open()
         waitUntil(timeoutMillis = 5_000) { onAllNodesWithTag("sync-confirm").fetchSemanticsNodes().isNotEmpty() }
         onNodeWithTag("sync-confirm").performClick()
         waitUntil(timeoutMillis = 5_000) { onAllNodesWithTag("subscription-needed").fetchSemanticsNodes().isNotEmpty() }
         onNodeWithText("Sync is part of Idiomiko Sync", substring = true).assertExists()
         for (word in listOf("website", "\$")) assertEquals(0, onAllNodesWithText(word, substring = true, ignoreCase = true).fetchSemanticsNodes().size, word)
-        onNodeWithTag("subscription-subscribe").assertDoesNotExist()
         System.getenv("SYNC_SCREENSHOT")?.let { waitForIdle(); ImageIO.write(onAllNodes(isRoot()).onLast().captureToImage().toAwtImage(), "png", File(it.replace(".png", "-subscription-phone.png"))) }
         onNodeWithTag("subscription-plans").performClick()
         onNodeWithTag("subscription-needed").assertDoesNotExist()
@@ -294,14 +276,13 @@ class SyncPromptTest {
     fun withoutPlansOfferedARefusedSyncSaysSyncIsNotPartOfTheAccountYet() = runDesktopComposeUiTest(width = 1600, height = 900) {
         showBar(
             Accounts("reader@example.com", checkout = "https://idiomiko.com/checkout?account=u1"), Sync(refusal = AccountProblem.SUBSCRIPTION_REQUIRED),
-            storeBuild = true, plansOffered = false,
+            plansOffered = false,
         )
         onNodeWithTag("sync-button").performClick()
         onNodeWithTag("sync-confirm").performClick()
         waitUntil(timeoutMillis = 5_000) { onAllNodesWithTag("subscription-needed").fetchSemanticsNodes().isNotEmpty() }
         onNodeWithText("We've sent the details to your email address.").assertExists()
         for (word in listOf("subscri", "plan", "website", "\$")) assertEquals(0, onAllNodesWithText(word, substring = true, ignoreCase = true).fetchSemanticsNodes().size, word)
-        onNodeWithTag("subscription-subscribe").assertDoesNotExist()
         onNodeWithTag("subscription-plans").assertDoesNotExist()
         System.getenv("SYNC_SCREENSHOT")?.let { waitForIdle(); ImageIO.write(onAllNodes(isRoot()).onLast().captureToImage().toAwtImage(), "png", File(it.replace(".png", "-unavailable.png"))) }
         onNodeWithText("OK").performClick()

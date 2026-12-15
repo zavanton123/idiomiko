@@ -30,8 +30,8 @@ class AccountBadge(
     val name: String?,
     val picture: ByteArray?,
     val signOut: () -> Unit = {},
-    /** The website's page to subscribe on, while the account has no subscription; null otherwise and in the store builds. */
-    val subscribeUrl: String? = null,
+    /** Whether the menu offers Subscribe, which leads to the plans: while the account has no subscription, but not in the store builds. */
+    val canSubscribe: Boolean = false,
     /** The account menu opened: a moment to read the plan again, so Subscribe goes once the account has one. */
     val menuOpened: () -> Unit = {},
     val open: () -> Unit,

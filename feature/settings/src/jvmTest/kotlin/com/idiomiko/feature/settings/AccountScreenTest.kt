@@ -565,7 +565,8 @@ class AccountScreenTest {
         onNodeWithTag("account-plan-change").assertDoesNotExist()
         save("ACCOUNT_SCREENSHOT", "-plan-free")
         onNodeWithTag("account-plan-subscribe").performClick()
-        assertEquals(listOf("https://idiomiko.com/checkout?account=u1"), opened)
+        assertEquals(listOf<Route>(Route.Plans), navigated, "the plan is chosen in the app")
+        assertEquals(emptyList(), opened)
     }
 
     @Test
@@ -710,7 +711,7 @@ class AccountScreenTest {
         onNodeWithText("Enter a discount coupon").assertExists()
         save("ACCOUNT_SCREENSHOT", "-coupon")
         onNodeWithTag("account-subscribe-yearly").performScrollTo().performClick()
-        assertEquals(listOf("https://idiomiko.com/checkout?account=u1&code=RUSBRA100"), opened)
+        assertEquals(listOf("https://idiomiko.com/checkout?account=u1&plan=yearly&code=RUSBRA100"), opened)
     }
 
     @Test
@@ -719,7 +720,7 @@ class AccountScreenTest {
         show(accounts, plans = true)
         waitUntil(timeoutMillis = 5_000) { onAllNodesWithTag("account-subscribe-yearly").fetchSemanticsNodes().isNotEmpty() }
         onNodeWithTag("account-subscribe-yearly").performScrollTo().performClick()
-        assertEquals(listOf("https://api.example.com/checkout?account=u1"), opened)
+        assertEquals(listOf("https://api.example.com/checkout?account=u1&plan=yearly"), opened)
         onNodeWithText("The checkout opens in your browser. Come back here when it is done.").assertDoesNotExist()
         assertEquals(0, onAllNodesWithTag("account-manage").fetchSemanticsNodes().size)
         save("ACCOUNT_SCREENSHOT", "-subscribe")
@@ -829,10 +830,10 @@ class AccountScreenTest {
         onNodeWithTag("account-plans-note").assertDoesNotExist()
         onNodeWithTag("plan-sync").assertDoesNotExist()
         save("ACCOUNT_SCREENSHOT", "-plans")
-        // Both open the checkout, which asks for the period itself.
+        // Each opens the checkout for its own period, so the plans are not asked for twice.
         onNodeWithTag("account-subscribe-monthly").performScrollTo().performClick()
         onNodeWithTag("account-subscribe-yearly").performScrollTo().performClick()
-        assertEquals(List(2) { "https://idiomiko.com/checkout?account=u1" }, opened)
+        assertEquals(listOf("monthly", "yearly").map { "https://idiomiko.com/checkout?account=u1&plan=$it" }, opened)
     }
 
     /** Back from the checkout, the plan is read again until the subscription arrives, which may take a while: sync is on without a restart. */
@@ -842,7 +843,7 @@ class AccountScreenTest {
         show(accounts, requests = AccountRequests(checkPlanEvery = 100.milliseconds), plans = true)
         waitUntil(timeoutMillis = 5_000) { onAllNodesWithTag("account-subscribe-yearly").fetchSemanticsNodes().isNotEmpty() }
         onNodeWithTag("account-subscribe-yearly").performScrollTo().performClick()
-        assertEquals(listOf("https://idiomiko.com/checkout?account=u1"), opened)
+        assertEquals(listOf("https://idiomiko.com/checkout?account=u1&plan=yearly"), opened)
         Thread.sleep(300)
         onNode(hasTestTag("plan-current") and hasAnyAncestor(hasTestTag("plan-free"))).assertExists()
         // The payment reaches the account service a little later.
@@ -1070,7 +1071,6 @@ class AccountScreenTest {
         // Said once, for the sync asked for, leading to the plans or the checkout.
         waitUntil(timeoutMillis = 5_000) { onAllNodesWithTag("subscription-needed").fetchSemanticsNodes().isNotEmpty() }
         onNodeWithText("Sync is for subscribers").assertExists()
-        onNodeWithTag("subscription-subscribe").assertExists()
         shot("ACCOUNT_SCREENSHOT", "-subscription-needed")
         onNodeWithTag("subscription-plans").performClick()
         onNodeWithTag("subscription-needed").assertDoesNotExist()
@@ -1082,11 +1082,11 @@ class AccountScreenTest {
         onNodeWithText("Sync failed").assertDoesNotExist()
         save("ACCOUNT_SCREENSHOT", "-paused")
 
-        // Asked again, it is said again; the checkout opens in the browser.
+        // Asked again, it is said again.
         onNodeWithTag("account-sync-now").performScrollTo().performClick()
         waitUntil(timeoutMillis = 5_000) { onAllNodesWithTag("subscription-needed").fetchSemanticsNodes().isNotEmpty() }
-        onNodeWithTag("subscription-subscribe").performClick()
-        assertEquals(listOf("https://idiomiko.com/checkout?account=u1"), opened)
+        onNodeWithText("Not now").performClick()
+        assertTrue(opened.isEmpty())
         onNodeWithTag("subscription-needed").assertDoesNotExist()
     }
 

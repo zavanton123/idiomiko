@@ -1,7 +1,5 @@
 package com.idiomiko.core.ui.components
 
-import androidx.compose.ui.platform.UriHandler
-import androidx.compose.ui.platform.LocalUriHandler
 import androidx.compose.ui.test.onLast
 import androidx.compose.ui.test.onFirst
 import androidx.compose.ui.graphics.toPixelMap
@@ -132,20 +130,17 @@ class AppTopBarTest {
         assertEquals(1, signedOut)
     }
 
-    /** Without a subscription the menu offers Subscribe, which opens the website's page for it; with one, it does not. */
+    /** Without a subscription the menu offers Subscribe, which leads to the app's plans; with one, it does not. */
     @OptIn(ExperimentalTestApi::class)
     @Test
     fun withoutASubscriptionTheMenuOffersSubscribe() = runDesktopComposeUiTest(width = 1586, height = 1000) {
-        val opened = mutableListOf<String>()
+        val visited = mutableListOf<Route>()
         var menus = 0
-        var url by mutableStateOf<String?>("https://idiomiko.com/checkout?account=u1")
+        var free by mutableStateOf(true)
         setContent {
-            val badge = AccountBadge("ana@example.com", "Ana Reader", picture = null, subscribeUrl = url, menuOpened = { menus++ }) {}
+            val badge = AccountBadge("ana@example.com", "Ana Reader", picture = null, canSubscribe = free, menuOpened = { menus++ }) {}
             MaterialTheme {
-                CompositionLocalProvider(
-                    LocalAccountBadge provides badge,
-                    LocalUriHandler provides object : UriHandler { override fun openUri(uri: String) { opened += uri } },
-                ) { AppTopBar(title = "Home", onNavigate = {}, section = NavSection.HOME) }
+                CompositionLocalProvider(LocalAccountBadge provides badge) { AppTopBar(title = "Home", onNavigate = { visited += it }, section = NavSection.HOME) }
             }
         }
         onNodeWithText("Plans").assertExists()
@@ -155,9 +150,9 @@ class AppTopBarTest {
         onNodeWithTag("account-menu-plans").assertDoesNotExist()
         saveMenu("ACCOUNT_MENU_SCREENSHOT", "-subscribe")
         onNodeWithTag("account-menu-subscribe").performClick()
-        assertEquals(listOf("https://idiomiko.com/checkout?account=u1"), opened)
+        assertEquals(listOf<Route>(Route.Plans), visited)
 
-        url = null
+        free = false
         onNodeWithTag("account-avatar").performClick()
         waitUntil(timeoutMillis = 5_000) { onAllNodesWithTag("account-menu").fetchSemanticsNodes().isNotEmpty() }
         onNodeWithTag("account-menu-subscribe").assertDoesNotExist()
@@ -171,7 +166,7 @@ class AppTopBarTest {
         setContent {
             MaterialTheme {
                 ProvideWindowWidth {
-                    CompositionLocalProvider(LocalAccountBadge provides AccountBadge("ana@example.com", null, picture = null, subscribeUrl = "https://idiomiko.com/checkout") {}) {
+                    CompositionLocalProvider(LocalAccountBadge provides AccountBadge("ana@example.com", null, picture = null, canSubscribe = true) {}) {
                         AccountMenuButton(LocalAccountBadge.current, onNavigate = { visited += it })
                     }
                 }
@@ -179,9 +174,10 @@ class AppTopBarTest {
         }
         onNodeWithTag("account-avatar").performClick()
         waitUntil(timeoutMillis = 5_000) { onAllNodesWithTag("account-menu").fetchSemanticsNodes().isNotEmpty() }
-        val order = listOf("Account", "Settings", "Export my data", "Plans", "Subscribe", "About", "Sign out")
+        val order = listOf("Account", "Settings", "Export my data", "Plans", "About", "Sign out")
         val tops = order.map { onNodeWithText(it).fetchSemanticsNode().boundsInRoot.top }
-        assertEquals(tops.sorted(), tops, "Plans and Subscribe come just above About")
+        assertEquals(tops.sorted(), tops, "Plans comes just above About")
+        onNodeWithTag("account-menu-subscribe").assertDoesNotExist()
         onNodeWithTag("account-menu-plans").performClick()
         assertEquals(listOf<Route>(Route.Plans), visited)
     }

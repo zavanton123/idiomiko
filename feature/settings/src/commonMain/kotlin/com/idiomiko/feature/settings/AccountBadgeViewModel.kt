@@ -19,8 +19,8 @@ import kotlinx.coroutines.launch
 data class AccountBadgeState(
     val profile: AccountProfile? = null,
     val picture: ByteArray? = null,
-    /** Where to subscribe in the browser, while the account has no subscription. */
-    val checkoutUrl: String? = null,
+    /** The account has no subscription, and can buy one in the browser. */
+    val canSubscribe: Boolean = false,
 )
 
 /**
@@ -34,7 +34,7 @@ class AccountBadgeViewModel(private val accounts: AccountRepository) : ViewModel
     init {
         viewModelScope.launch {
             accounts.signedIn.map { it != null }.distinctUntilChanged().collect { signedIn ->
-                if (signedIn) readPlan() else _state.update { it.copy(checkoutUrl = null) }
+                if (signedIn) readPlan() else _state.update { it.copy(canSubscribe = false) }
             }
         }
         viewModelScope.launch {
@@ -60,7 +60,7 @@ class AccountBadgeViewModel(private val accounts: AccountRepository) : ViewModel
     private suspend fun readPlan() {
         try {
             val plan = accounts.account().plan
-            _state.update { it.copy(checkoutUrl = plan.checkoutUrl.takeIf { !plan.active }) }
+            _state.update { it.copy(canSubscribe = !plan.active && plan.checkoutUrl != null) }
         } catch (_: AccountException) {
             // Offline, or signed out meanwhile: the bar keeps what the device has.
         }

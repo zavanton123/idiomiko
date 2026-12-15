@@ -133,12 +133,12 @@ private fun WebPlanTiles(state: AccountUiState, actions: AccountViewModel?, onSi
     val note = planText(state)
     val inPlace = state.webCheckout?.takeIf { plan?.active == false }
     var coupon by rememberSaveable { mutableStateOf("") }
-    // Over the page where the web app can, each period its own price; else the service's checkout page, which asks for the period.
+    // Over the page where the web app can, each period its own price; else the service's checkout, which goes straight on to paying for the period.
     val subscribe: (PlanPeriod) -> (() -> Unit)? = { period ->
         when {
             onSignIn != null -> onSignIn
             inPlace?.price(period) != null -> { { actions?.subscribeInPlace(period) } }
-            checkout != null -> { { actions?.checkoutOpened(); uri.openUri(withCoupon(checkout, coupon)) } }
+            checkout != null -> { { actions?.checkoutOpened(); uri.openUri(checkoutLink(checkout, period, coupon)) } }
             else -> null
         }
     }
@@ -283,8 +283,10 @@ private fun CouponField(code: String, onChange: (String) -> Unit) {
 
 internal fun couponCode(typed: String): String = typed.filter { it in 'a'..'z' || it in 'A'..'Z' || it in '0'..'9' }.uppercase().take(40)
 
-/** The website's checkout [url] with the coupon [code] for it to fill in, when there is one. */
-internal fun withCoupon(url: String, code: String): String =
-    if (code.isEmpty()) url else url + (if ('?' in url) "&" else "?") + "code=" + code
+/** The service's checkout [url] for paying by [period], with the coupon [code] when there is one: it leads on to the seller's page for both. */
+internal fun checkoutLink(url: String, period: PlanPeriod, code: String): String {
+    val plan = if (period == PlanPeriod.MONTHLY) "monthly" else "yearly"
+    return url + (if ('?' in url) "&" else "?") + "plan=$plan" + if (code.isEmpty()) "" else "&code=$code"
+}
 
 private val COUPON_WIDTH = 320.dp

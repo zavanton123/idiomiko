@@ -159,13 +159,12 @@ private fun CurrentPlan(state: AccountUiState, plan: Plan, actions: AccountViewM
         plan.period == PlanPeriod.YEARLY -> tr("Idiomiko Sync, yearly")
         else -> SYNC_PLAN
     }
-    val checkout = plan.checkoutUrl?.takeIf { !plan.active && !state.storeBuild }
     val button: (@Composable () -> Unit)? = when {
         !plansOffered -> null
         !plan.active -> ({
             PrimaryButton(
                 tr("Subscribe"),
-                onClick = { if (checkout != null) { actions?.checkoutOpened(); uri.openUri(checkout) } else onOpenPlans() },
+                onClick = onOpenPlans,
                 modifier = Modifier.testTag("account-plan-subscribe"),
             )
         })

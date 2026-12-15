@@ -40,7 +40,7 @@ val settingsModule = module {
             clearing = get(),
         )
     }
-    viewModel { SyncPromptViewModel(get(), get(), storeBuild, get()) }
+    viewModel { SyncPromptViewModel(get(), get()) }
     viewModel { AccountClearedViewModel(get(), get()) }
     single { AccountRequests() }
     viewModel { AccountBadgeViewModel(get()) }

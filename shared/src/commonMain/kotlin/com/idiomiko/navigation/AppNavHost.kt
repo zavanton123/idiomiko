@@ -158,8 +158,7 @@ fun AppNavHost(openHome: Int = 0) {
         badgeState.profile?.let { p ->
             AccountBadge(
                 p.email, p.name, badgeState.picture, signOut = badgeModel::signOut,
-                // The stores sell in their own apps: the store builds never lead to the website's checkout.
-                subscribeUrl = badgeState.checkoutUrl.takeIf { !storeBuild },
+                canSubscribe = badgeState.canSubscribe && !storeBuild,
                 menuOpened = badgeModel::refreshPlan,
             ) { navController.navigate(Route.Account) { launchSingleTop = true } }
         }
