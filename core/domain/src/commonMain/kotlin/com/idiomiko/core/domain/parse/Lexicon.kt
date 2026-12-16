@@ -33,6 +33,9 @@ class Lexicon(
 
     operator fun contains(word: String): Boolean = word in words
 
+    /** Every word, for a parser that keeps a digest of them. */
+    internal val all: Set<String> get() = words
+
     /** Whether only the app's own word list has [word]: no frequency rank, no installed pack's entry. */
     fun isOwnOnly(word: String): Boolean = word in ownOnly
 

@@ -40,6 +40,9 @@ class LanguageTransformer internal constructor(data: List<String>) {
         private val anchoredStart = pattern.startsWith("^")
         private val anchoredEnd = pattern.endsWith("$") && !pattern.endsWith("\\$")
         val cheap: Boolean get() = literal != null
+
+        /** The letters every text the rule applies to ends in, two at most; empty when the pattern fixes none. */
+        val ending: String = literal?.takeIf { anchoredEnd }?.takeLast(2).orEmpty()
         private val regex: Regex by lazy { Regex(pattern, if (ignoreCase) setOf(RegexOption.IGNORE_CASE) else emptySet()) }
 
         fun matches(text: String): Boolean {
@@ -53,6 +56,12 @@ class LanguageTransformer internal constructor(data: List<String>) {
                 }
             }
             return regex.containsMatchIn(text)
+        }
+
+        /** The letters of the ending this rule takes off for good (過 and ぎ of 食べ過ぎる, 食べる); null when its pattern is no plain ending. */
+        fun lettersLost(): String? {
+            val ending = literal ?: return null
+            return ending.substring(op.apply(ending).orEmpty().commonPrefixWith(ending).length)
         }
 
         fun apply(text: String): String? {
@@ -184,6 +193,13 @@ class LanguageTransformer internal constructor(data: List<String>) {
     /** The display name of a transform ("past", "plural"), by the id a trace holds. */
     fun transformName(id: String): String = transforms.firstOrNull { it.id == id }?.name ?: id
 
+    /** The letters some rule takes off a word for good, or null when a rule's pattern does not tell. */
+    val lettersLost: Set<Char>? by lazy {
+        val lost = HashSet<Char>()
+        for (rule in transforms.flatMap { it.rules }) lost += (rule.lettersLost() ?: return@lazy null).toList()
+        lost
+    }
+
     val ruleCount: Int get() = transforms.sumOf { it.rules.size }
 
     /** One step of a deinflection: the rule applied, and the text it was applied to. */
@@ -191,19 +207,47 @@ class LanguageTransformer internal constructor(data: List<String>) {
 
     private class Path(val text: String, val conditions: Int, val frames: List<Frame>)
 
+    /** The rules of [transform], by number, that can apply to the words with a certain ending. */
+    private class Applicable(val transform: Transform, val rules: List<Int>) {
+        private val plain = rules.all { transform.rules[it].cheap }
+
+        /** Whether the transform is worth a look; plain endings are tested one by one anyway. */
+        fun mayMatch(text: String): Boolean = plain || transform.heuristic(text)
+    }
+
+    /**
+     * The rules that can apply to a word, in their order, by its last two letters, by its last letter
+     * where no rule has those two, and under "" for the rest: nearly every rule only takes off an
+     * ending, and a language has hundreds of them.
+     */
+    private val byEnding: Map<String, List<Applicable>> by lazy {
+        val endings = transforms.flatMapTo(hashSetOf("")) { transform -> transform.rules.map { it.ending } }
+        endings += endings.mapNotNull { it.lastOrNull()?.toString() }
+        endings.associateWith { ending ->
+            transforms.mapNotNull { transform ->
+                transform.rules.indices.filter { ending.endsWith(transform.rules[it].ending) }.takeIf { it.isNotEmpty() }?.let { Applicable(transform, it) }
+            }
+        }
+    }
+
+    private fun applicable(text: String): List<Applicable> =
+        byEnding[text.takeLast(2)] ?: byEnding[text.takeLast(1)] ?: byEnding.getValue("")
+
     /** The word itself and every word the rules can turn it into, nearest first. */
     fun transform(source: String): List<Deinflection> {
         val results = mutableListOf(Path(source, 0, emptyList()))
         var i = 0
         while (i < results.size && results.size < MAX_RESULTS) {
             val (text, conditions, frames) = results[i++].let { Triple(it.text, it.conditions, it.frames) }
-            for (transform in transforms) {
-                if (!transform.heuristic(text)) continue
-                transform.rules.forEachIndexed { j, rule ->
-                    if (!conditionsMatch(conditions, rule.conditionsIn) || !rule.matches(text)) return@forEachIndexed
+            for (applicable in applicable(text)) {
+                if (!applicable.mayMatch(text)) continue
+                val transform = applicable.transform
+                for (j in applicable.rules) {
+                    val rule = transform.rules[j]
+                    if (!conditionsMatch(conditions, rule.conditionsIn) || !rule.matches(text)) continue
                     // The same rule met again on the same text along one path would loop.
-                    if (frames.any { it.transform == transform.id && it.rule == j && it.text == text }) return@forEachIndexed
-                    val out = rule.apply(text) ?: return@forEachIndexed
+                    if (frames.any { it.transform == transform.id && it.rule == j && it.text == text }) continue
+                    val out = rule.apply(text) ?: continue
                     results += Path(out, rule.conditionsOut, listOf(Frame(transform.id, j, text)) + frames)
                 }
             }

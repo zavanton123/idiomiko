@@ -37,6 +37,9 @@ open class SegmentingParser(
     /** Whether [text] is a word: by default, one the lexicon lists. */
     protected open fun matches(text: String, lexicon: Lexicon): Boolean = text in lexicon
 
+    /** [matches] for one text, where a parser whose test is costly can keep its answers: the same stretches come again and again. */
+    protected open fun matcher(lexicon: Lexicon): (String) -> Boolean = { matches(it, lexicon) }
+
     /** Whether a word may end before [at] in [run], and the next begin there: anywhere, by default. */
     protected open fun canBreak(run: String, at: Int): Boolean = true
 
@@ -54,6 +57,7 @@ open class SegmentingParser(
         val wordChar = Regex("[${normalizeRegexEscapes(language.wordCharacters.trim()).ifEmpty { SpaceDelimitedParser.DEFAULT_WORD_CHARACTERS }}]")
         val splitChars = language.regexpSplitSentences.trim().ifEmpty { SpaceDelimitedParser.DEFAULT_SPLIT_SENTENCES }
         val lexicon = Lexicons[code]
+        val isKnown = lexicon?.let { matcher(it) }
         val tokens = mutableListOf<ParsedToken>()
         val paragraphs = prepared.split("\n")
         paragraphs.forEachIndexed { index, paragraph ->
@@ -66,7 +70,7 @@ open class SegmentingParser(
                 while (j < paragraph.length && isLetter(j) == isWord) j++
                 val run = paragraph.substring(i, j)
                 if (isWord) {
-                    segment(run, lexicon).forEach { tokens += ParsedToken(it, isWord = true) }
+                    segment(run, lexicon, isKnown).forEach { tokens += ParsedToken(it, isWord = true) }
                 } else {
                     tokens += nonWordTokens(paragraph, i, j, splitChars)
                 }
@@ -78,14 +82,16 @@ open class SegmentingParser(
     }
 
     /** The words of a stretch of letters, longest first from the left. */
-    fun segment(run: String, lexicon: Lexicon? = Lexicons[code]): List<String> {
+    fun segment(run: String, lexicon: Lexicon? = Lexicons[code]): List<String> = segment(run, lexicon, lexicon?.let { matcher(it) })
+
+    private fun segment(run: String, lexicon: Lexicon?, isKnown: ((String) -> Boolean)?): List<String> {
         val words = mutableListOf<String>()
         val unknown = StringBuilder()
-        Segmenters[code]?.of(run)?.let { return analysed(run, it, lexicon) }
+        Segmenters[code]?.of(run)?.let { return analysed(run, it, isKnown) }
         if (byFrequency && lexicon != null && lexicon.ranked) return likeliest(run, lexicon)
         var i = 0
         while (i < run.length) {
-            val end = lexicon?.let { longestMatch(run, i, it) }
+            val end = if (lexicon == null || isKnown == null) null else longestMatch(run, i, lexicon, isKnown)
             if (end == null) {
                 val next = unitEnd(run, i)
                 if (joinUnknown) unknown.append(run, i, next) else words += run.substring(i, next)
@@ -103,7 +109,7 @@ open class SegmentingParser(
         return words
     }
 
-    private fun analysed(run: String, analysis: Analysis, lexicon: Lexicon?): List<String> {
+    private fun analysed(run: String, analysis: Analysis, isKnown: ((String) -> Boolean)?): List<String> {
         val words = (analysis.words + 0 + run.length).filter { it in 0..run.length }.sorted()
         val pieces = (analysis.pieces + words).filter { it in 0..run.length }.sorted()
         val out = mutableListOf<String>()
@@ -112,7 +118,7 @@ open class SegmentingParser(
             while (i < to) {
                 val ends = pieces.filter { it in (i + 1)..to }
                 // The longest run of pieces the lexicon knows, else the next piece by itself (a name, a word it lacks).
-                val end = ends.lastOrNull { end -> lexicon != null && matches(lowercase(run.substring(i, end)), lexicon) } ?: ends.first()
+                val end = ends.lastOrNull { end -> isKnown != null && isKnown(lowercase(run.substring(i, end))) } ?: ends.first()
                 out += run.substring(i, end)
                 i = end
             }
@@ -201,10 +207,10 @@ open class SegmentingParser(
         }
     }
 
-    private fun longestMatch(run: String, start: Int, lexicon: Lexicon): Int? {
+    private fun longestMatch(run: String, start: Int, lexicon: Lexicon, isKnown: (String) -> Boolean): Int? {
         val limit = minOf(run.length, start + lexicon.maxLength + inflectionLength)
         for (end in limit downTo start + 1) {
-            if (canBreak(run, end) && matches(lowercase(run.substring(start, end)), lexicon)) return end
+            if (canBreak(run, end) && isKnown(lowercase(run.substring(start, end)))) return end
         }
         return null
     }

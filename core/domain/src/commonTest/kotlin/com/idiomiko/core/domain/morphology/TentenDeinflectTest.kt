@@ -23,6 +23,20 @@ class TentenDeinflectTest {
     }
 
     @Test
+    fun askingForAnyCandidateFindsWhatTheListHas() {
+        val japanese = Morphology.forLanguage("ja")!!
+        for ((form, word) in tentenDeinflectCases) {
+            assertEquals(japanese.candidates(form).any { it.text == word }, japanese.anyCandidate(form) { it == word }, "$form, $word")
+        }
+    }
+
+    @Test
+    fun theRulesTellWhichKanjiAnEndingTakes() {
+        val lost = Morphology.forLanguage("ja")!!.transformer!!.lettersLost!!
+        assertEquals(setOf('過', '出', '来', '気', '得', '致'), lost.filter { Japanese.isKanji(it) }.toSet())
+    }
+
+    @Test
     fun theAddedFormsNameTheirInflections() {
         val japanese = Morphology.forLanguage("ja")!!
         val names = japanese.candidates("食べないで").first { it.text == "食べる" }.transforms.let(japanese::inflectionNames)

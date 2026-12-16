@@ -44,6 +44,9 @@ internal object Japanese {
         kanjiVariants.split('\n').filter { it.isNotEmpty() }.associate { it.substringBefore('\t') to it.substringAfter('\t') }
     }
 
+    /** The first (mostly the only) characters of the variant kanji. */
+    private val variantStarts: Set<Char> by lazy { variants.keys.mapTo(HashSet()) { it.first() } }
+
     private fun prolongedHiragana(previous: Char): Char? = when (vowels[previous]) {
         "a" -> 'あ'
         "i" -> 'い'
@@ -208,7 +211,7 @@ internal object Japanese {
 
     /** Variant kanji as their standard forms (萬 as 万). */
     fun standardizeKanji(text: String): String {
-        if (text.none { it.code >= 0x3400 }) return text
+        if (text.none { it in variantStarts }) return text
         val result = StringBuilder()
         var i = 0
         while (i < text.length) {

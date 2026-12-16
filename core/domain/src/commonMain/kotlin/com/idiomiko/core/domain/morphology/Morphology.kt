@@ -34,6 +34,12 @@ class LanguageMorphology internal constructor(
         return out.values.sortedBy { it.transforms.size }
     }
 
+    /** Whether any of the [candidates] of [text] passes [test], without collecting them all first. */
+    fun anyCandidate(text: String, test: (String) -> Boolean): Boolean = preprocess(text).any { variant ->
+        val words = transformer?.transform(variant)?.map { it.text } ?: listOf(variant)
+        words.distinct().any { word -> postprocess(word).any(test) }
+    }
+
     /** The display names of a candidate's transforms ("-て", "past"), from the dictionary word outwards, each once in a row. */
     fun inflectionNames(transforms: List<String>): List<String> {
         val transformer = transformer ?: return emptyList()
@@ -57,8 +63,11 @@ class LanguageMorphology internal constructor(
     }
 
     private fun variants(text: String, processors: List<(String) -> List<String>>): List<String> {
+        if (processors.isEmpty()) return listOf(text)
         var current = linkedSetOf(text)
         for (process in processors) {
+            // Most processors leave most words as they are.
+            if (current.size == 1 && process(current.first()).all { it == current.first() }) continue
             val next = LinkedHashSet<String>()
             for (variant in current) {
                 for (processed in process(variant)) {
