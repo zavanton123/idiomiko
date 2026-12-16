@@ -26,8 +26,7 @@ class BookService(
             throw BookValidationException("Words per page must be between 1 and ${BookDraft.MAX_WORDS_PER_PAGE}")
         }
         val language = language(draft.languageId)
-        val pages = PageSplitter.split(draft.text, language, draft.wordsPerPage)
-            .map { NewPage(it, SentenceBuilder.wordCount(it, language)) }
+        val pages = PageSplitter.splitInSteps(draft.text, language, draft.wordsPerPage).map { NewPage(it.text, it.words) }
         if (pages.isEmpty()) throw BookValidationException("Text contains no words")
         val book = Book(
             languageId = language.id,
@@ -87,9 +86,10 @@ class BookService(
             throw BookValidationException("Words per page must be between 1 and ${BookDraft.MAX_WORDS_PER_PAGE}")
         }
         val language = language(book.languageId)
-        val texts = PageSplitter.split(draft.text, language, draft.wordsPerPage)
-        if (texts.isEmpty()) throw BookValidationException("Text contains no words")
-        val counts = texts.map { SentenceBuilder.wordCount(it, language) }
+        val split = PageSplitter.splitInSteps(draft.text, language, draft.wordsPerPage)
+        if (split.isEmpty()) throw BookValidationException("Text contains no words")
+        val texts = split.map { it.text }
+        val counts = split.map { it.words }
         val old = books.getPages(book.id)
         val oldStarts = old.runningFold(0) { sum, page -> sum + page.wordCount }
         val newStarts = counts.runningFold(0) { sum, count -> sum + count }

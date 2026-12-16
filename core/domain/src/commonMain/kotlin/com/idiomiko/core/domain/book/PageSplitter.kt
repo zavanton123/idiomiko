@@ -1,6 +1,7 @@
 package com.idiomiko.core.domain.book
 
 import com.idiomiko.core.domain.model.Language
+import com.idiomiko.core.domain.parse.Breaks
 import com.idiomiko.core.domain.parse.PARAGRAPH_MARK
 import com.idiomiko.core.domain.parse.ParsedToken
 import com.idiomiko.core.domain.parse.parseTokens
@@ -12,19 +13,48 @@ import com.idiomiko.core.domain.parse.parseTokens
  */
 object PageSplitter {
 
-    fun split(text: String, language: Language, wordsPerPage: Int): List<String> {
-        val pages = mutableListOf<String>()
-        for (segment in splitAtPageBreaks(text)) {
-            val tokens = language.parseTokens(segment)
-            for (group in groupTokens(tokens, wordsPerPage)) {
-                val pageText = group.joinToString("") { it.token }
-                    .replace("\r", "")
-                    .replace(PARAGRAPH_MARK, "\n")
-                    .trim()
-                if (pageText.isNotEmpty()) pages.add(pageText)
+    /** A page's text and how many words it has. */
+    data class Page(val text: String, val words: Int)
+
+    fun split(text: String, language: Language, wordsPerPage: Int): List<String> =
+        splitAtPageBreaks(text).flatMap { pages(language.parseTokens(it), wordsPerPage) }.map { it.text }
+
+    /**
+     * The pages [split] gives, with their words counted, read a stretch of paragraphs at a time: a long book
+     * takes seconds, and between stretches the browser, whose page has a single thread, gets to do the rest.
+     */
+    suspend fun splitInSteps(text: String, language: Language, wordsPerPage: Int): List<Page> {
+        val breaks = Breaks()
+        return splitAtPageBreaks(text).flatMap { segment ->
+            val tokens = mutableListOf<ParsedToken>()
+            for (stretch in stretches(segment)) {
+                if (tokens.isNotEmpty()) tokens += ParsedToken(PARAGRAPH_MARK, isWord = false, isEndOfSentence = true)
+                tokens += language.parseTokens(stretch)
+                breaks.take()
             }
+            pages(tokens, wordsPerPage)
         }
-        return pages
+    }
+
+    private fun pages(tokens: List<ParsedToken>, wordsPerPage: Int): List<Page> = groupTokens(tokens, wordsPerPage).mapNotNull { group ->
+        val pageText = group.joinToString("") { it.token }
+            .replace("\r", "")
+            .replace(PARAGRAPH_MARK, "\n")
+            .trim()
+        if (pageText.isEmpty()) null else Page(pageText, group.count { it.isWord })
+    }
+
+    /** [text] cut at ends of lines into pieces of at least [STRETCH] characters, which joined by line ends give it back. */
+    private fun stretches(text: String): List<String> {
+        val pieces = mutableListOf<String>()
+        var start = 0
+        while (true) {
+            val end = text.indexOf('\n', minOf(start + STRETCH, text.length))
+            if (end < 0) break
+            pieces += text.substring(start, end)
+            start = end + 1
+        }
+        return pieces + text.substring(start)
     }
 
     /** Breaks the full text at lines consisting of `---` only. */
@@ -71,4 +101,6 @@ object PageSplitter {
 
     private fun trimParagraphMarks(tokens: List<ParsedToken>): List<ParsedToken> =
         tokens.dropWhile { it.isEndOfParagraph }.dropLastWhile { it.isEndOfParagraph }
+
+    private const val STRETCH = 1000
 }
