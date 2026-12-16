@@ -1,0 +1,29 @@
+name: Report a bug
+description: Something does not work, or a word, text or translation is wrong
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What went wrong?
+      description: What you did, what happened, and what you expected. A screenshot helps.
+    validations:
+      required: true
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Where do you use Idiomiko?
+      options: [Android, iPhone or iPad, macOS, Windows, Linux, Browser]
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: It is on the About screen, in the menu under your picture.
+      placeholder: 0.37.0
+  - type: input
+    id: language
+    attributes:
+      label: Language you are learning
+      placeholder: Spanish

@@ -1,0 +1,16 @@
+name: Share an idea
+description: Something you would like Idiomiko to do
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like to be able to do?
+      description: Tell what you are trying to achieve; it often matters more than the exact button.
+    validations:
+      required: true
+  - type: input
+    id: language
+    attributes:
+      label: Language you are learning
+      placeholder: Spanish
