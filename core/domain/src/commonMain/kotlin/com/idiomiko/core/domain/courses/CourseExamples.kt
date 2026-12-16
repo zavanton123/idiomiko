@@ -3,6 +3,7 @@ package com.idiomiko.core.domain.courses
 import com.idiomiko.core.domain.language.LanguageCodes
 import com.idiomiko.core.domain.model.Language
 import com.idiomiko.core.domain.model.ZWS_STRING
+import com.idiomiko.core.domain.parse.Breaks
 import com.idiomiko.core.domain.parse.lowercase
 import com.idiomiko.core.domain.parse.parseTokens
 import com.idiomiko.core.domain.repository.TermRepository
@@ -131,6 +132,7 @@ class CourseExamplesProvider(
             indexes[language.id]?.takeIf { it.courseIds == ids }?.let { return it }
         }
         lexicons?.prepare(language)
+        val breaks = Breaks()
         val sentences = buildList {
             for (course in courses.courses(code)) {
                 for (lesson in course.lessons) {
@@ -141,6 +143,7 @@ class CourseExamplesProvider(
                         val text = tokens.filter { !it.isEndOfParagraph }.joinToString("") { it.token }.replace(ZWS_STRING, "").trim()
                         add(Indexed(text, words, ref))
                     }
+                    breaks.take()
                 }
             }
         }.distinctBy { it.text }
