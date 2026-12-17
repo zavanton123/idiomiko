@@ -17,7 +17,7 @@ on:
         type: boolean
         default: false
 
-# Read-only: the build jobs run Gradle, npm and CocoaPods code from many hands, so they may not change the
+# Read-only: the build jobs run Gradle and npm code from many hands, so they may not change the
 # repository or its releases. They upload what they built, and attach.yml, which runs no build code,
 # attaches it (see the attach-* jobs at the end).
 permissions:
@@ -45,8 +45,6 @@ jobs:
     runs-on: ubuntu-latest
     outputs:
       kind: ${{ steps.kind.outputs.kind }}
-      ios_mac: ${{ steps.ios.outputs.IOS_MAC }}
-      ios_sdk: ${{ steps.ios.outputs.IOS_SDK_MIN }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -59,8 +57,6 @@ jobs:
           kind=$(bash .github/scripts/release_kind.sh "$RELEASE_TAG" "$prerelease")
           echo "$RELEASE_TAG: $kind"
           echo "kind=$kind" >> "$GITHUB_OUTPUT"
-      - id: ios
-        run: grep -E '^IOS_[A-Z_]+=' .github/ios-build.env >> "$GITHUB_OUTPUT"
 
   android:
     name: Android APK and App Bundle
@@ -280,51 +276,6 @@ jobs:
           if-no-files-found: error
           retention-days: 3
 
-  # Unsigned, as the project has no Apple team: AltStore or Sideloadly sign it with the installer's own Apple ID.
-  ios:
-    name: iOS IPA (unsigned)
-    needs: kind
-    if: ${{ needs.kind.outputs.kind == 'release' }}
-    runs-on: ${{ needs.kind.outputs.ios_mac }}
-    steps:
-      - uses: actions/checkout@v4
-        with:
-          ref: ${{ github.event.release.tag_name || inputs.tag }}
-          persist-credentials: false
-      - uses: actions/setup-java@v4
-        with:
-          distribution: temurin
-          java-version: 21
-      - uses: gradle/actions/setup-gradle@v4
-      # From the branch or tag the workflow runs on, as an older commit being built may not have it.
-      - uses: actions/checkout@v4
-        with:
-          path: .ci
-          sparse-checkout: .github
-          persist-credentials: false
-      - name: Ready the Mac, or stop if its Xcode is too old for the App Store
-        run: .ci/.github/scripts/ios_mac.sh "${{ needs.kind.outputs.ios_sdk }}"
-      - name: Install pods
-        run: |
-          command -v pod >/dev/null || sudo gem install cocoapods
-          cd iosApp && pod install
-      - name: Build IPA
-        run: |
-          VERSION="${RELEASE_TAG#v}"
-          /usr/libexec/PlistBuddy -c "Set :CFBundleShortVersionString $VERSION" -c "Set :CFBundleVersion $GITHUB_RUN_NUMBER" iosApp/iosApp/Info.plist
-          xcodebuild -workspace iosApp/iosApp.xcworkspace -scheme iosApp -configuration Release \
-            -sdk iphoneos -destination 'generic/platform=iOS' -derivedDataPath "$RUNNER_TEMP/ios" \
-            CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY="" build
-          mkdir -p "$RUNNER_TEMP/ipa/Payload"
-          cp -R "$RUNNER_TEMP/ios/Build/Products/Release-iphoneos/"*.app "$RUNNER_TEMP/ipa/Payload/"
-          (cd "$RUNNER_TEMP/ipa" && zip -qry "$GITHUB_WORKSPACE/Idiomiko-$VERSION-ios-unsigned.ipa" Payload)
-      - uses: actions/upload-artifact@v4
-        with:
-          name: ios
-          path: Idiomiko-*.ipa
-          if-no-files-found: error
-          retention-days: 3
-
   windows:
     name: Windows MSI
     needs: kind
@@ -461,7 +412,7 @@ jobs:
             --jq '[.[].tagName | select(test("^v[0-9]+\\.[0-9]+\\.[0-9]+$"))] | sort_by(ltrimstr("v") | split(".") | map(tonumber)) | last')
           if [ -n "$TAG" ] && [ "$TAG" != "null" ]; then gh release edit "$TAG" --repo "$GITHUB_REPOSITORY" --latest; fi
 
-  # Each platform is attached as soon as its build is done, as the iOS one can take hours.
+  # Each platform is attached as soon as its build is done.
   attach-android:
     name: Attach android
     needs: android
@@ -499,19 +450,6 @@ jobs:
       attestations: write
     with:
       artifact: macos-intel
-      tag: ${{ github.event.release.tag_name || inputs.tag }}
-
-  attach-ios:
-    name: Attach ios
-    needs: ios
-    if: ${{ !inputs.dry_run }}
-    uses: ./.github/workflows/attach.yml
-    permissions:
-      contents: write
-      id-token: write
-      attestations: write
-    with:
-      artifact: ios
       tag: ${{ github.event.release.tag_name || inputs.tag }}
 
   attach-windows:
