@@ -1,9 +1,9 @@
 name: App Store
 
-# Signs the iOS app for the App Store and uploads it to App Store Connect. Every app release's build goes to the
-# TestFlight testers who joined by the public link; a beta (vX.Y.Z-beta.1) goes no further. A release (vX.Y.Z) also
-# goes to App Review as the next App Store version, with the release notes as "What's New", and is released as soon
-# as Apple approves it. By hand it builds any branch, tag or commit, and does the rest only when asked to.
+# Signs the iOS app for the App Store and uploads it to App Store Connect. A release (vX.Y.Z) goes to the TestFlight
+# testers who joined by the public link and to App Review as the next App Store version, with the release notes as
+# "What's New", and is released as soon as Apple approves it. Betas are Android only. By hand it builds any branch, tag
+# or commit, for example to try one in TestFlight, and does the rest only when asked to.
 on:
   release:
     types: [published]
@@ -62,7 +62,7 @@ jobs:
   testflight:
     name: iOS to TestFlight
     needs: kind
-    if: ${{ needs.kind.outputs.kind != 'data' }}
+    if: ${{ contains(fromJSON('["release", "manual"]'), needs.kind.outputs.kind) }}
     runs-on: ${{ inputs.runner || needs.kind.outputs.ios_mac }}
     outputs:
       version: ${{ steps.version.outputs.version }}

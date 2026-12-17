@@ -36,9 +36,9 @@ env:
   JBR_BUILD: b1163.110
 
 # What is published is told by the tag (release_kind.sh). A release (vX.Y.Z) is built for every platform and goes to
-# Google Play. A beta (vX.Y.Z-beta.1) is for testers: only the Android app is built, for Firebase App Distribution
-# and Google Play's open testing (appstore.yml sends the iPhone app to TestFlight). Data releases (courses-v1, freedict-v1, ...) only carry data files.
-# The last two hand the "latest" mark back to the newest release, which the app's updates and the README link to.
+# Google Play; appstore.yml sends the iPhone app. A beta (vX.Y.Z-beta.1) is for testers: only the Android app is built,
+# for Firebase App Distribution and Google Play's open testing. A quick beta (vX.Y.Z-quick.1) is only the APK on Firebase.
+# Data releases (courses-v1, freedict-v1, ...) only carry data files. All but a release hand the "latest" mark back to the newest release, which the app's updates and the README link to.
 jobs:
   kind:
     name: Release, beta or data
@@ -76,8 +76,10 @@ jobs:
       # Every release is signed with the same key, or installed apps could not update to it. The key and its
       # passwords are this step's alone, and the key file goes when the build is done.
       # The APK is for installing directly; Google Play takes only the App Bundle (.aab), signed with the same key.
+      # A quick beta goes nowhere but to Firebase, so it has no bundle.
       - name: Build and sign the release APK and App Bundle
         env:
+          KIND: ${{ needs.kind.outputs.kind }}
           ANDROID_KEYSTORE_BASE64: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
           ANDROID_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
           ANDROID_KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
@@ -88,10 +90,13 @@ jobs:
           trap 'rm -f "$ANDROID_KEYSTORE_FILE"' EXIT
           echo "$ANDROID_KEYSTORE_BASE64" | base64 --decode > "$ANDROID_KEYSTORE_FILE"
           VERSION="${RELEASE_TAG#v}"
-          ./gradlew --no-daemon :androidApp:assembleRelease :androidApp:bundleRelease \
-            -PreleaseVersion="$VERSION" -PversionCode="$GITHUB_RUN_NUMBER"
+          tasks=(:androidApp:assembleRelease)
+          if [ "$KIND" != quick ]; then tasks+=(:androidApp:bundleRelease); fi
+          ./gradlew --no-daemon "${tasks[@]}" -PreleaseVersion="$VERSION" -PversionCode="$GITHUB_RUN_NUMBER"
           cp androidApp/build/outputs/apk/release/androidApp-release.apk "Idiomiko-$VERSION.apk"
-          cp androidApp/build/outputs/bundle/release/androidApp-release.aab "Idiomiko-$VERSION.aab"
+          if [ "$KIND" != quick ]; then
+            cp androidApp/build/outputs/bundle/release/androidApp-release.aab "Idiomiko-$VERSION.aab"
+          fi
       - uses: actions/upload-artifact@v4
         with:
           name: android
@@ -128,7 +133,7 @@ jobs:
   play:
     name: Google Play
     needs: [kind, android]
-    if: ${{ needs.kind.outputs.kind != 'data' && (github.event_name == 'release' || inputs.play) }}
+    if: ${{ contains(fromJSON('["release", "beta"]'), needs.kind.outputs.kind) && (github.event_name == 'release' || inputs.play) }}
     runs-on: ubuntu-latest
     env:
       PLAY_SERVICE_ACCOUNT: ${{ secrets.PLAY_SERVICE_ACCOUNT }}
@@ -400,7 +405,7 @@ jobs:
     steps:
       # A beta published without the mark would be offered to everyone as the latest release.
       - name: Mark a beta as a pre-release
-        if: ${{ needs.kind.outputs.kind == 'beta' }}
+        if: ${{ contains(fromJSON('["beta", "quick"]'), needs.kind.outputs.kind) }}
         env:
           GH_TOKEN: ${{ github.token }}
         run: gh release edit "$RELEASE_TAG" --repo "$GITHUB_REPOSITORY" --prerelease

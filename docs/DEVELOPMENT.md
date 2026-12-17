@@ -127,19 +127,23 @@ target under Rosetta.
 
 The tag of a published GitHub release says who gets it (`.github/scripts/release_kind.sh`):
 
-| | Beta, `v0.37.0-beta.1` | Release, `v0.37.0` | Data, `courses-v1` |
-|---|---|---|---|
-| Firebase App Distribution | yes | yes | |
-| TestFlight's public link | yes | yes | |
-| App Store, once approved | | yes | |
-| Google Play's open testing | yes | | |
-| Google Play, to every user | | yes | |
-| Desktop apps, web app, the website, desktop updates | | yes | |
+| | Quick, `v0.37.0-quick.1` | Beta, `v0.37.0-beta.1` | Release, `v0.37.0` | Data, `courses-v1` |
+|---|---|---|---|---|
+| Firebase App Distribution | yes | yes | yes | |
+| Google Play's open testing | | yes | | |
+| Google Play, to every user | | | yes | |
+| TestFlight's public link | | | yes | |
+| App Store, once approved | | | yes | |
+| Desktop apps, web app, the website, desktop updates | | | yes | |
 
 ```bash
-gh release create v0.37.0-beta.1 --prerelease --notes "What to try"    # testers only
+gh release create v0.37.0-quick.1 --prerelease --notes "What to try"   # the APK on Firebase, nothing else
+gh release create v0.37.0-beta.1 --prerelease --notes "What to try"    # Android testers
 gh release create v0.37.0 --notes-file notes.md                        # everyone
 ```
+
+iPhone and Mac builds are made only for a release. To try the iPhone app before one, run the App Store workflow by hand
+with **testers** ticked.
 
 Number the betas up (`-beta.2`, …) and publish the release from the commit of the last good one. Do not turn a beta
 into a release by unticking its pre-release mark: that builds nothing. The stores take their "What's new" from the notes'
@@ -151,7 +155,7 @@ into a release by unticking its pre-release mark: that builds nothing. The store
 - The Mac the iPhone app is built on, and the oldest iOS SDK allowed, are in `.github/ios-build.env`.
   `.github/scripts/ios_mac.sh` picks the newest released Xcode on that Mac and stops the build when its SDK
   is older. When Apple announces a newer minimum (App Store Connect mails ITMS-90725), raise both lines there.
-- On iOS every beta of 0.37.0 is version 0.37.0 with a higher build number, as Apple allows numbers only. Outside
+- On iOS every build of 0.37.0 is version 0.37.0 with a higher build number, as Apple allows numbers only. Outside
   testers get a build after Apple's beta review.
 - Google Play publishes with the `PLAY_SERVICE_ACCOUNT` secret: the JSON key of the service account `play-publisher`,
   which the Play Console lets release this app and nothing else. Testers join by
@@ -166,7 +170,7 @@ into a release by unticking its pre-release mark: that builds nothing. The store
   (the keystore file encoded with `base64`), `ANDROID_KEYSTORE_PASSWORD`, `ANDROID_KEY_ALIAS`
   and `ANDROID_KEY_PASSWORD`. Without them the APK is signed with the debug key, which
   installs fine but cannot update an app signed with another key.
-- Data releases (`courses-v1`, `freedict-v1`, …) carry data files alone. Publishing one, or a beta, runs a job
+- Data releases (`courses-v1`, `freedict-v1`, …) carry data files alone. Publishing one, or a beta of either kind, runs a job
   that marks the newest app release as GitHub's latest again, since the website and the README's links read that.
 - The packaged desktop app gets the tag's version as `-Didiomiko.version`, which its updates compare.
 
