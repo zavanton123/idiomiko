@@ -22,8 +22,10 @@ env:
   FEED: http://127.0.0.1:8765/releases
 
 jobs:
+  # Mac builds are only made for releases, so this one is started by hand, after a change to the Mac updater.
   macos:
     name: macOS app bundle from the DMG
+    if: ${{ github.event_name == 'workflow_dispatch' }}
     runs-on: macos-latest
     steps:
       - uses: actions/checkout@v4
