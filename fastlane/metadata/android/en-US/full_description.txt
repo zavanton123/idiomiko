@@ -1,24 +1,25 @@
 Idiomiko turns anything you want to read into a language lesson. Open a story, an article or a whole book, tap the words you don't know yet, and watch the highlights fade as those words become yours.
 
 EVERY WORD IS A BUTTON
-• Words you haven't met yet are highlighted. Tap one to see its meaning and set how well you know it.
-• Five learning levels plus "well known" and "ignored", so each page shows at a glance what's new.
+• Words you haven't met yet are highlighted. Tap one to see its meaning, its dictionary entry and how it sounds, and set how well you know it.
+• Four learning levels plus "known" and "ignored", so each page shows at a glance what's new.
 • Save phrases and expressions as a single term.
 • Show a sentence's translation below it, or side by side.
 • Listen to any sentence at the speed you choose.
+• 42 themes and 27 fonts to read in.
 
 GRADED COURSES, FROM A1 TO C2
-Ready-made courses in 52 languages: short standalone stories built on the most common words, with up to 1,000 lessons per language. Each lesson is worked through in stages: read aloud, listen, answer questions, review the new words, quiz, flashcards, reverse translation and retelling.
+Ready-made courses in 90 languages: short standalone stories built on the most common words, with up to 1,000 lessons per language. Each lesson is worked through in stages: read aloud, listen, check the words, quiz, flashcards, reverse translation, questions and retelling. You can also make a course of your own texts.
 
 FLASHCARDS WITH SPACED REPETITION
-Cards are scheduled with FSRS, a modern memory model that learns from your answers. Every card keeps the sentence you met the word in. Import from Anki, or export to Anki and CSV.
+Cards are scheduled with FSRS, a modern memory model that learns from your answers. Every card keeps the sentence you met the word in. Show, type or say the answer, and export your cards to Anki or CSV.
 
 WORKS OFFLINE
-Download once, then learn anywhere: courses, dictionaries for 69 languages, neural voices and translation models all stay on your device and work with no connection.
+Download once, then learn anywhere: courses, a dictionary for every language, neural voices and translation models all stay on your device and work with no connection.
 
 READ WHAT YOU LOVE
-• Free books from Project Gutenberg and Wikisource, plus graded readers, each marked easy, medium or hard by the words you know.
-• About 235 news feeds in 68 languages, including easy-language news, and Wikipedia's most-read articles.
+• Search 16 free libraries, such as Project Gutenberg, Wikisource and graded readers, and see how much of each book you already know.
+• About 240 news sources in 68 languages, the easiest articles first, and Wikipedia articles on any topic.
 • Import EPUB, FB2, MOBI, AZW3, DOCX, PDF, web pages, subtitles, pasted text, or a photo of a printed page.
 
 LISTEN ON THE GO
@@ -29,8 +30,8 @@ Set a daily goal, keep a study streak, and see the words you've read and learned
 
 YOUR DATA IS YOURS
 • No ads.
-• Your library stays on your device. Back it up to a single file and restore it on any device.
+• Your data stays on your device. Back it up to a single file, or export everything as spreadsheets, an Anki deck and notes that open without the app.
 • Sync between your devices is optional and needs an Idiomiko account.
 • Idiomiko is free, open-source software under the GNU GPL.
 
-74 languages to read in · 52 with ready-made courses · interface in 9 languages · also on macOS, Windows, Linux and the web.
+92 languages to read in · 90 with ready-made courses · interface in 9 languages · also on macOS, Windows, Linux and the web.
